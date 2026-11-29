@@ -10,7 +10,11 @@ import {
   PRESS_COVERAGE,
   SECURITY_PILLARS,
 } from '../data/rhinonData';
+import { PANEL_CONTAINER, ScrollPanel } from './motion/ScrollPanel';
+import { ScrollRevealText } from './motion/ScrollRevealText';
 import { ResilientImage } from './ResilientImage';
+
+const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
 interface SecurityAndContactProps {
   presetTopic: string;
@@ -132,9 +136,10 @@ export function SecurityAndContact({
                   fallbackTitle="Security & Compliance"
                 />
               </div>
-              <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]">
-                Security and compliance, built in from day one
-              </h2>
+              <ScrollRevealText
+                text="Security and compliance, built in from day one"
+                className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]"
+              />
               <p className="text-base sm:text-lg text-[#535A61] leading-relaxed">
                 Every layer of our delivery pipeline is engineered around the compliance posture your
                 product must satisfy, so you ship rapidly without security debt.
@@ -167,12 +172,12 @@ export function SecurityAndContact({
                 <motion.button
                   key={pillar.num}
                   type="button"
-                  initial={{ opacity: 0, y: 16 }}
+                  initial={{ opacity: 0, y: 32 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.15 }}
-                  transition={{ duration: 0.4, delay: idx * 0.05, ease: [0.16, 1, 0.3, 1] }}
+                  transition={{ duration: 0.6, delay: (idx % 2) * 0.1 + Math.floor(idx / 2) * 0.06, ease: EASE_OUT }}
                   onClick={onOpenSecurityModal}
-                  className="text-left p-6 rounded-3xl metamask-card-glow border border-gray-200/80 hover:border-[#FF6A2B]/60 transition-colors flex flex-col gap-2 cursor-pointer"
+                  className="text-left p-6 rounded-3xl metamask-card-glow border border-gray-200/80 hover:border-[#FF6A2B]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(255,106,43,0.4)] transition-[border-color,box-shadow,translate] duration-300 flex flex-col gap-2 cursor-pointer"
                 >
                   <span className="font-label text-xs font-semibold text-[#FF6A2B] tabular-nums">
                     {pillar.num}
@@ -205,12 +210,13 @@ export function SecurityAndContact({
               </button>
             </div>
 
-            <div className="overflow-hidden py-2">
-              <div className="marquee-track gap-4">
-                {[...PRESS_COVERAGE, ...PRESS_COVERAGE.slice(0, 4)].map((item, idx) => (
+            <div className="marquee-mask overflow-hidden py-2">
+              <div className="marquee-track-slow">
+                {[...PRESS_COVERAGE, ...PRESS_COVERAGE].map((item, idx) => (
                   <div
                     key={`${item.outlet}-${idx}`}
-                    className="p-5 rounded-3xl bg-[#F4F5F7] border border-gray-200/70 min-w-64 shrink-0"
+                    aria-hidden={idx >= PRESS_COVERAGE.length ? 'true' : undefined}
+                    className="mr-4 p-5 rounded-3xl bg-[#F4F5F7] border border-gray-200/70 min-w-64 shrink-0"
                   >
                     <p className="font-display text-base font-bold text-[#121314]">{item.outlet}</p>
                     <p className="text-sm text-[#535A61] mt-1">{item.headline}</p>
@@ -222,17 +228,18 @@ export function SecurityAndContact({
         </div>
       </section>
 
-      {/* Signature MetaMask Gradient Bottom Conversion Banner */}
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 pb-10">
-        <div className="metamask-gradient rounded-[2rem] p-8 sm:p-14 lg:p-16 text-[#121314] grid lg:grid-cols-12 gap-8 items-center">
+      {/* Signature gradient conversion banner — expands to full-bleed as it scrolls in */}
+      <ScrollPanel tone="gradient" className="mb-10 sm:mb-14">
+        <div className={`${PANEL_CONTAINER} py-20 sm:py-28 grid lg:grid-cols-12 gap-8 items-center`}>
           <div className="lg:col-span-7 space-y-5">
             <span className="font-label text-xs uppercase tracking-[0.14em] font-semibold text-[#121314]/80">
               Start your build
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.03]">
-              Where your next <br />
-              AI product ships
-            </h2>
+            <ScrollRevealText
+              text={'Where your next\nAI product ships'}
+              dimOpacity={0.25}
+              className="font-display text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-[-0.04em] leading-[1.02]"
+            />
             <p className="text-base sm:text-lg text-[#121314]/85 max-w-xl">
               Speak directly with a senior engineering architect—not a salesperson—and leave with
               a fixed scope, timeline, and budget.
@@ -247,18 +254,24 @@ export function SecurityAndContact({
               </a>
             </div>
           </div>
-          <div className="lg:col-span-5 hidden sm:block">
-            <div className="rounded-3xl overflow-hidden bg-white/85 backdrop-blur-sm p-2 shadow-xl">
+          <motion.div
+            initial={{ opacity: 0, y: 40, rotate: 2 }}
+            whileInView={{ opacity: 1, y: 0, rotate: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.8, ease: EASE_OUT }}
+            className="lg:col-span-5 hidden sm:block"
+          >
+            <div className="float-y rounded-3xl overflow-hidden bg-white/85 backdrop-blur-sm p-2 shadow-2xl">
               <ResilientImage
                 src={GENERATED_IMAGES.mvpPods}
                 alt="RhinonLabs 3D AI velocity engineering visual"
-                className="w-full h-64 object-cover rounded-2xl"
+                className="w-full h-64 lg:h-72 object-cover rounded-2xl"
                 fallbackTitle="RhinonLabs Engineering"
               />
             </div>
-          </div>
+          </motion.div>
         </div>
-      </section>
+      </ScrollPanel>
 
       {/* Contact / Project Discussion Form */}
       <section id="contact" className="bg-[#F4F5F7] py-14 sm:py-20 border-t border-gray-200/70">
@@ -267,9 +280,10 @@ export function SecurityAndContact({
           className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start"
         >
           <div className="lg:col-span-5 flex flex-col gap-6">
-            <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]">
-              Tell us what you are building
-            </h2>
+            <ScrollRevealText
+              text="Tell us what you are building"
+              className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]"
+            />
             <p className="text-base sm:text-lg text-[#535A61] leading-relaxed">
               One 30-minute call, then a technical plan with a fixed scope, an exact price, and a
               target date. If an off-the-shelf tool would serve you better than a custom build, we
@@ -309,7 +323,13 @@ export function SecurityAndContact({
             </div>
           </div>
 
-          <div className="lg:col-span-7 p-6 sm:p-10 rounded-3xl bg-white border border-gray-200/80 shadow-sm">
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.7, ease: EASE_OUT }}
+            className="lg:col-span-7 p-6 sm:p-10 rounded-3xl bg-white border border-gray-200/80 shadow-sm"
+          >
             {submittedBrief ? (
               <div className="py-6 flex flex-col gap-4">
                 <div className="flex items-center gap-3 text-[#FF6A2B]">
@@ -474,7 +494,7 @@ export function SecurityAndContact({
                 </form>
               </>
             )}
-          </div>
+          </motion.div>
         </div>
       </section>
 
@@ -485,9 +505,10 @@ export function SecurityAndContact({
             <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
               FAQs
             </span>
-            <h2 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#121314]">
-              Questions engineering leaders ask
-            </h2>
+            <ScrollRevealText
+              text="Questions engineering leaders ask"
+              className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#121314]"
+            />
             <p className="text-base sm:text-lg text-[#535A61] max-w-2xl mx-auto">
               Clear answers on IP ownership, fixed-price Velocity Pods, private VPC security, and
               human-in-the-loop governance.
@@ -498,8 +519,12 @@ export function SecurityAndContact({
             {FAQS.map((item, idx) => {
               const isOpen = openFaqIdx === idx;
               return (
-                <div
+                <motion.div
                   key={item.q}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.5 }}
+                  transition={{ duration: 0.5, delay: Math.min(idx, 4) * 0.05, ease: EASE_OUT }}
                   className={`rounded-3xl border transition-colors ${
                     isOpen
                       ? 'bg-[#F4F5F7] border-[#121314]/20'
@@ -537,7 +562,7 @@ export function SecurityAndContact({
                       </motion.div>
                     )}
                   </AnimatePresence>
-                </div>
+                </motion.div>
               );
             })}
           </div>

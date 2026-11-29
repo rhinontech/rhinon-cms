@@ -171,3 +171,111 @@
     animation: none !important;
   }
 }
+
+/* ---------- Scroll choreography (ClickUp-style) ---------- */
+
+/* Anchored sections land below the floating header instead of under it. */
+section[id],
+#contact-form {
+  scroll-margin-top: 96px;
+}
+
+/* Soft fade at both ends of a marquee so items drift in and out. */
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.marquee-track-slow {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 48s linear infinite;
+}
+
+.marquee-track-slow:hover {
+  animation-play-state: paused;
+}
+
+/* Rotating gradient ring around a pill (hero eyebrow). */
+@property --ring-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes ringSpin {
+  to {
+    --ring-angle: 360deg;
+  }
+}
+
+.gradient-ring {
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    conic-gradient(from var(--ring-angle), #FF6A2B, #F5841F, #C882F5, #9B87F5, #49CCF9, #FF6A2B) border-box;
+  border: 1.5px solid transparent;
+  animation: ringSpin 3s linear infinite;
+}
+
+/* Slow-drifting light blooms behind dark panels. */
+@keyframes auroraDrift {
+  0% {
+    transform: translate3d(-6%, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, 6%, 0) scale(1.12);
+  }
+  100% {
+    transform: translate3d(-6%, 0, 0) scale(1);
+  }
+}
+
+.aurora-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: 0.55;
+  animation: auroraDrift 18s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Fine grain over dark panels, like ClickUp's noise texture. */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Floating chips that bob gently over hero imagery. */
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.float-y {
+  animation: floatY 5s ease-in-out infinite;
+}
+
+/* Hairline grid: 1px gaps over a tinted backdrop read as shared cell borders. */
+.hairline-grid {
+  background: #E5E7EB;
+  gap: 1px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track-slow,
+  .gradient-ring,
+  .aurora-blob,
+  .float-y {
+    animation: none !important;
+  }
+}
