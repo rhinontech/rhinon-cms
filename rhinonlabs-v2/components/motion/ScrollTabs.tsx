@@ -143,12 +143,12 @@ export function ScrollTabList({
         <span aria-hidden="true" className="relative w-px shrink-0 rounded-full bg-white/10">
           <motion.span
             style={{ scaleY: progress }}
-            className="absolute inset-0 origin-top bg-gradient-to-b from-white via-[#C882F5] to-[#FF6A2B]"
+            className="absolute inset-0 origin-top bg-gradient-to-b from-white via-[#8FA6FF] to-[#5B7BFF]"
           />
         </span>
         <div role="tablist" aria-label={ariaLabel} aria-orientation="vertical" className="flex-1 flex flex-col gap-1">
           {prompt && (
-            <p className="px-5 pb-3 font-label text-xs uppercase tracking-[0.14em] text-gray-500">
+            <p className="px-5 pb-3 font-label text-xs uppercase tracking-[0.14em] text-[#7D8DA8]">
               {prompt}
             </p>
           )}
@@ -172,7 +172,7 @@ export function ScrollTabList({
                 )}
                 <span
                   className={`relative flex items-center gap-3 text-base font-semibold transition-colors duration-300 ${
-                    active ? 'text-white' : 'text-gray-500 group-hover:text-gray-300'
+                    active ? 'text-white' : 'text-[#7D8DA8] group-hover:text-[#C5D3E8]'
                   }`}
                 >
                   {item.icon}
@@ -188,7 +188,7 @@ export function ScrollTabList({
                       transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                       className="relative block overflow-hidden"
                     >
-                      <span className="block pt-1.5 text-sm leading-relaxed text-gray-400">{item.note}</span>
+                      <span className="block pt-1.5 text-sm leading-relaxed text-[#A3B8CC]">{item.note}</span>
                     </motion.span>
                   )}
                 </AnimatePresence>
@@ -210,7 +210,7 @@ export function ScrollTabList({
               aria-selected={active}
               onClick={() => onSelect(i)}
               className={`shrink-0 whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
-                active ? 'bg-white text-[#121314]' : 'bg-white/5 border border-white/10 text-gray-300'
+                active ? 'bg-white text-[#0B0F19]' : 'bg-white/5 border border-white/10 text-[#C5D3E8]'
               }`}
             >
               {item.label}
@@ -227,7 +227,7 @@ export function ScrollConnector({ className = '' }: { className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start 0.85', 'end 0.45'] });
   return (
-    <div ref={ref} aria-hidden="true" className={`relative mx-auto w-px bg-[#24223E] ${className}`}>
+    <div ref={ref} aria-hidden="true" className={`relative mx-auto w-px bg-[#1A2140] ${className}`}>
       <motion.span
         style={{ scaleY: scrollYProgress }}
         className="absolute inset-0 origin-top bg-gradient-to-b from-white/0 via-white to-white"

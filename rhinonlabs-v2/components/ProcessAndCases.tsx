@@ -40,10 +40,10 @@ function ProcessStep({
         aria-hidden="true"
         className={`absolute left-0 top-6 flex h-10 w-10 items-center justify-center rounded-full border font-label text-xs font-semibold tabular-nums transition-all duration-500 ${
           isActive
-            ? 'border-transparent metamask-gradient text-white scale-110 shadow-[0_0_0_6px_rgba(255,106,43,0.12)]'
+            ? 'border-transparent brand-gradient text-white scale-110 shadow-[0_0_0_6px_rgba(28,43,255,0.12)]'
             : isDone
-              ? 'border-[#121314] bg-[#121314] text-white'
-              : 'border-gray-200 bg-white text-[#6B7280]'
+              ? 'border-[#0B0F19] bg-[#0B0F19] text-white'
+              : 'border-gray-200 bg-white text-[#6B7891]'
         }`}
       >
         {String(idx + 1).padStart(2, '0')}
@@ -51,15 +51,15 @@ function ProcessStep({
       <div
         className={`p-7 sm:p-8 rounded-3xl border transition-all duration-500 ${
           isActive
-            ? 'bg-white border-[#FF6A2B]/40 shadow-[0_30px_60px_-35px_rgba(255,106,43,0.45)] lg:translate-x-0'
-            : 'bg-[#F4F5F7] border-gray-200/70 lg:opacity-45 lg:translate-x-2'
+            ? 'bg-white border-[#1C2BFF]/40 shadow-[0_30px_60px_-35px_rgba(28,43,255,0.45)] lg:translate-x-0'
+            : 'bg-[#F2F5FC] border-gray-200/70 lg:opacity-45 lg:translate-x-2'
         }`}
       >
-        <span className="font-label text-xs uppercase tracking-wider text-[#FF6A2B] tabular-nums">
+        <span className="font-label text-xs uppercase tracking-wider text-[#1C2BFF] tabular-nums">
           {step.step}
         </span>
-        <h3 className="mt-2 font-display text-2xl font-bold text-[#121314]">{step.title}</h3>
-        <p className="mt-2 text-base text-[#535A61] leading-relaxed">{step.desc}</p>
+        <h3 className="mt-2 font-display text-2xl font-bold text-[#0B0F19]">{step.title}</h3>
+        <p className="mt-2 text-base text-[#4A5670] leading-relaxed">{step.desc}</p>
       </div>
     </li>
   );
@@ -115,14 +115,14 @@ export function ProcessAndCases({
           {/* Pinned intro — holds while the steps scroll past (ClickUp's sticky frame) */}
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28 flex flex-col gap-5">
-              <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
+              <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
                 How we deliver
               </span>
               <ScrollRevealText
                 text="AI Velocity Pods: Pay for outcomes, not hours"
-                className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#121314]"
+                className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
               />
-              <p className="text-lg text-[#535A61] leading-relaxed">
+              <p className="text-lg text-[#4A5670] leading-relaxed">
                 AI writes the first draft, senior engineers review and own every line, and tests run
                 on every commit. You know the full price before we start.
               </p>
@@ -136,13 +136,13 @@ export function ProcessAndCases({
                       animate={{ y: '0%', opacity: 1 }}
                       exit={{ y: '-100%', opacity: 0 }}
                       transition={{ duration: 0.45, ease: EASE_OUT }}
-                      className="block font-display text-[72px] leading-none font-extrabold tracking-[-0.05em] text-[#121314] tabular-nums"
+                      className="block font-display text-[72px] leading-none font-extrabold tracking-[-0.05em] text-[#0B0F19] tabular-nums"
                     >
                       {String(activeStep + 1).padStart(2, '0')}
                     </motion.span>
                   </AnimatePresence>
                 </div>
-                <span className="pb-2 font-label text-sm text-[#6B7280] tabular-nums">
+                <span className="pb-2 font-label text-sm text-[#6B7891] tabular-nums">
                   / {String(VELOCITY_STEPS.length).padStart(2, '0')}
                 </span>
               </div>
@@ -151,7 +151,7 @@ export function ProcessAndCases({
                 <button
                   type="button"
                   onClick={onOpenEstimator}
-                  className="group bg-[#121314] hover:bg-[#2A2D30] text-white font-semibold text-sm px-6 py-3 rounded-full transition-colors cursor-pointer inline-flex items-center gap-2"
+                  className="group bg-[#0B0F19] hover:bg-[#1A2238] text-white font-semibold text-sm px-6 py-3 rounded-full transition-colors cursor-pointer inline-flex items-center gap-2"
                 >
                   <span>Estimate an AI build in two minutes</span>
                   <ArrowUpRight
@@ -162,7 +162,7 @@ export function ProcessAndCases({
                 <button
                   type="button"
                   onClick={onOpenEstimator}
-                  className="bg-[#F4F5F7] hover:bg-gray-200/80 text-[#121314] font-semibold text-sm px-6 py-3 rounded-full transition-colors cursor-pointer"
+                  className="bg-[#F2F5FC] hover:bg-gray-200/80 text-[#0B0F19] font-semibold text-sm px-6 py-3 rounded-full transition-colors cursor-pointer"
                 >
                   How AI Velocity Pods work
                 </button>
@@ -178,7 +178,7 @@ export function ProcessAndCases({
             >
               <motion.div
                 style={{ scaleY: railProgress }}
-                className="absolute inset-0 origin-top bg-gradient-to-b from-[#FF6A2B] via-[#C882F5] to-[#9B87F5]"
+                className="absolute inset-0 origin-top bg-gradient-to-b from-[#1C2BFF] via-[#8FA6FF] to-[#5B7BFF]"
               />
             </div>
             <ol className="flex flex-col gap-6 lg:gap-[14vh] lg:py-[8vh]">
@@ -198,18 +198,18 @@ export function ProcessAndCases({
         </div>
       </section>
 
-      <section id="work" className="bg-[#F4F5F7] py-20 sm:py-24 border-y border-gray-200/70">
+      <section id="work" className="bg-[#F2F5FC] py-20 sm:py-24 border-y border-gray-200/70">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-3xl space-y-3">
-              <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
+              <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
                 Our work
               </span>
               <ScrollRevealText
                 text="Products we built, launched and still support"
-                className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#121314]"
+                className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
               />
-              <p className="text-lg text-[#535A61]">
+              <p className="text-lg text-[#4A5670]">
                 Each case study shows the problem, what we built, and the results—with figures
                 reported by each client.
               </p>
@@ -218,7 +218,7 @@ export function ProcessAndCases({
             <div className="flex items-center gap-3 shrink-0">
               <span
                 id="case-counter"
-                className="font-label text-sm font-semibold text-[#121314] tabular-nums mr-1"
+                className="font-label text-sm font-semibold text-[#0B0F19] tabular-nums mr-1"
               >
                 {caseIdx + 1} / {CASE_STUDIES.length}
               </span>
@@ -227,7 +227,7 @@ export function ProcessAndCases({
                 type="button"
                 onClick={handlePrev}
                 aria-label="Previous case studies"
-                className="w-11 h-11 rounded-full border border-gray-200 bg-white text-[#121314] hover:bg-[#121314] hover:text-white hover:border-[#121314] flex items-center justify-center cursor-pointer transition-colors"
+                className="w-11 h-11 rounded-full border border-gray-200 bg-white text-[#0B0F19] hover:bg-[#0B0F19] hover:text-white hover:border-[#0B0F19] flex items-center justify-center cursor-pointer transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" aria-hidden="true" />
               </button>
@@ -236,14 +236,14 @@ export function ProcessAndCases({
                 type="button"
                 onClick={handleNext}
                 aria-label="Next case studies"
-                className="w-11 h-11 rounded-full border border-gray-200 bg-white text-[#121314] hover:bg-[#121314] hover:text-white hover:border-[#121314] flex items-center justify-center cursor-pointer transition-colors"
+                className="w-11 h-11 rounded-full border border-gray-200 bg-white text-[#0B0F19] hover:bg-[#0B0F19] hover:text-white hover:border-[#0B0F19] flex items-center justify-center cursor-pointer transition-colors"
               >
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
               <button
                 type="button"
                 onClick={onOpenAllCases}
-                className="bg-[#121314] hover:bg-[#2A2D30] text-white text-sm font-semibold px-5 py-3 rounded-full ml-1 cursor-pointer whitespace-nowrap transition-colors"
+                className="bg-[#0B0F19] hover:bg-[#1A2238] text-white text-sm font-semibold px-5 py-3 rounded-full ml-1 cursor-pointer whitespace-nowrap transition-colors"
               >
                 All 13 case studies
               </button>
@@ -265,24 +265,24 @@ export function ProcessAndCases({
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.45, delay: idx * 0.06, ease: EASE_OUT }}
                 onClick={() => onSelectCase(c)}
-                className={`group h-full p-7 rounded-3xl bg-white border border-gray-200/80 hover:border-[#FF6A2B]/60 hover:shadow-[0_30px_60px_-35px_rgba(18,19,20,0.35)] hover:-translate-y-1 transition-[border-color,box-shadow,translate] duration-300 flex flex-col justify-between gap-5 cursor-pointer ${
+                className={`group h-full p-7 rounded-3xl bg-white border border-gray-200/80 hover:border-[#1C2BFF]/60 hover:shadow-[0_30px_60px_-35px_rgba(11,15,25,0.35)] hover:-translate-y-1 transition-[border-color,box-shadow,translate] duration-300 flex flex-col justify-between gap-5 cursor-pointer ${
                   idx === 2 ? 'hidden lg:flex' : ''
                 }`}
               >
                 <div className="space-y-2">
-                  <span className="font-label text-xs uppercase tracking-wider text-[#FF6A2B]">
+                  <span className="font-label text-xs uppercase tracking-wider text-[#1C2BFF]">
                     {c.cat}
                   </span>
-                  <h3 className="font-display text-2xl font-bold text-[#121314]">{c.name}</h3>
-                  <p className="text-sm text-[#535A61] leading-relaxed">{c.desc}</p>
+                  <h3 className="font-display text-2xl font-bold text-[#0B0F19]">{c.name}</h3>
+                  <p className="text-sm text-[#4A5670] leading-relaxed">{c.desc}</p>
                 </div>
-                <div className="flex flex-col gap-1.5 pt-4 border-t border-gray-100 text-sm font-semibold text-[#121314] tabular-nums">
+                <div className="flex flex-col gap-1.5 pt-4 border-t border-gray-100 text-sm font-semibold text-[#0B0F19] tabular-nums">
                   <span>{c.m1}</span>
                   <span>{c.m2}</span>
                 </div>
                 <div className="flex items-center justify-between gap-2 text-xs">
-                  <span className="font-label text-[#6B7280]">{c.tags}</span>
-                  <span className="font-semibold text-[#121314] transition-transform duration-300 group-hover:translate-x-1">
+                  <span className="font-label text-[#6B7891]">{c.tags}</span>
+                  <span className="font-semibold text-[#0B0F19] transition-transform duration-300 group-hover:translate-x-1">
                     Read details →
                   </span>
                 </div>

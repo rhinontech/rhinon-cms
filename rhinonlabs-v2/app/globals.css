@@ -1,44 +1,45 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-coral: #FF6A2B;
-  --color-brand-orange: #F5841F;
-  --color-brand-violet: #9B87F5;
-  --color-brand-lavender: #C882F5;
-  --color-brand-magenta: #FD71AF;
-  --color-brand-cyan: #49CCF9;
-  --color-brand-amber: #FFC800;
-  --color-obsidian: #121314;
-  --color-obsidian-surface: #1A1C1F;
-  --color-ink-primary: #121314;
-  --color-ink-secondary: #535A61;
-  --color-off-white: #F4F5F7;
-  --color-border-subtle: #E5E7EB;
+  /* Rhinon Labs palette — same values as the live rhinonlabs.com site. */
+  --color-brand-blue: #1C2BFF;       /* primary: CTAs, accents on light */
+  --color-brand-indigo: #5B7BFF;     /* secondary blue; accent on navy */
+  --color-brand-periwinkle: #8FA6FF;
+  --color-brand-mist: #C7D4FF;
+  --color-brand-teal: #2DD4BF;       /* second accent on navy */
+  --color-brand-violet: #A26BFF;     /* sparing nebula tint */
+  --color-obsidian: #0B0F19;         /* navy: panels, footer, ink */
+  --color-obsidian-surface: #111726;
+  --color-ink-primary: #0B0F19;
+  --color-ink-secondary: #4A5670;
+  --color-off-white: #F2F5FC;
+  --color-border-subtle: #E3E8F2;
 
-  --color-light-primary: #FF6A2B;
+  --color-light-primary: #1C2BFF;
   --color-light-on-primary: #FFFFFF;
-  --color-light-primary-container: #9B87F5;
+  --color-light-primary-container: #5B7BFF;
   --color-light-on-primary-container: #FFFFFF;
-  --color-light-secondary: #535A61;
+  --color-light-secondary: #4A5670;
   --color-light-on-secondary: #FFFFFF;
   --color-light-surface: #FFFFFF;
-  --color-light-surface-container: #F4F5F7;
-  --color-light-outline: #6B7280;
+  --color-light-surface-container: #F2F5FC;
+  --color-light-outline: #6B7891;
 
   --color-dark-primary: #FFFFFF;
-  --color-dark-on-primary: #121314;
-  --color-dark-surface: #121314;
-  --color-dark-surface-bright: #1E2024;
+  --color-dark-on-primary: #0B0F19;
+  --color-dark-surface: #0B0F19;
+  --color-dark-surface-bright: #161D2F;
   --color-dark-on-surface: #FFFFFF;
-  --color-dark-on-surface-variant: #A1A7AE;
-  --color-dark-outline: #8B929A;
-  --color-dark-outline-variant: #2A2D32;
+  --color-dark-on-surface-variant: #A3B8CC;
+  --color-dark-outline: #7D8DA8;
+  --color-dark-outline-variant: #1E2740;
 
   --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-title: "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
   --font-label: "Spline Sans Mono", monospace;
+  --font-serif: "Instrument Serif", Georgia, serif;
 
   --spacing-gutter-xs: 4px;
   --spacing-gutter-sm: 8px;
@@ -50,12 +51,28 @@
   --spacing-section-lg: 96px;
 }
 
-.metamask-gradient {
-  background: linear-gradient(125deg, #FF6A2B 0%, #F5841F 35%, #C882F5 75%, #9B87F5 100%);
+/* Electric-blue brand gradient (rhinonlabs #1C2BFF → #8FA6FF). */
+.brand-gradient {
+  background: linear-gradient(125deg, #1C2BFF 0%, #3A4BFF 40%, #5B7BFF 72%, #8FA6FF 100%);
 }
 
-.metamask-card-glow {
-  background: linear-gradient(180deg, #F8F9FA 0%, #F1F3F5 100%);
+/* Faint blue-tinted card surface for light sections. */
+.brand-card-glow {
+  background: linear-gradient(180deg, #F8FAFF 0%, #EEF2FC 100%);
+}
+
+/* rhinonlabs' italic serif accent, filled with the blue gradient. Padding keeps the
+   italic overhang and descenders inside the clipped background. */
+.serif-accent {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  background: linear-gradient(100deg, #1C2BFF 0%, #3D50FF 55%, #5B7BFF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding: 0 0.08em 0.12em 0.02em;
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -212,31 +229,9 @@ section[id],
 .gradient-ring {
   background:
     linear-gradient(#fff, #fff) padding-box,
-    conic-gradient(from var(--ring-angle), #FF6A2B, #F5841F, #C882F5, #9B87F5, #49CCF9, #FF6A2B) border-box;
+    conic-gradient(from var(--ring-angle), #1C2BFF, #5B7BFF, #8FA6FF, #2DD4BF, #5B7BFF, #1C2BFF) border-box;
   border: 1.5px solid transparent;
   animation: ringSpin 3s linear infinite;
-}
-
-/* Slow-drifting light blooms behind dark panels. */
-@keyframes auroraDrift {
-  0% {
-    transform: translate3d(-6%, 0, 0) scale(1);
-  }
-  50% {
-    transform: translate3d(4%, 6%, 0) scale(1.12);
-  }
-  100% {
-    transform: translate3d(-6%, 0, 0) scale(1);
-  }
-}
-
-.aurora-blob {
-  position: absolute;
-  border-radius: 9999px;
-  filter: blur(80px);
-  opacity: 0.55;
-  animation: auroraDrift 18s ease-in-out infinite;
-  will-change: transform;
 }
 
 /* Fine grain over dark panels, like ClickUp's noise texture. */
@@ -267,14 +262,13 @@ section[id],
 
 /* Hairline grid: 1px gaps over a tinted backdrop read as shared cell borders. */
 .hairline-grid {
-  background: #E5E7EB;
+  background: #E3E8F2;
   gap: 1px;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .marquee-track-slow,
   .gradient-ring,
-  .aurora-blob,
   .float-y {
     animation: none !important;
   }

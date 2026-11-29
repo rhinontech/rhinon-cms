@@ -13,8 +13,8 @@ interface ScrollPanelProps {
 }
 
 const TONE_CLASS: Record<PanelTone, string> = {
-  dark: 'bg-[#0B0C0E] text-white',
-  gradient: 'metamask-gradient text-[#121314]',
+  dark: 'bg-[#0B0F19] text-white',
+  gradient: 'brand-gradient text-white',
 };
 
 /**

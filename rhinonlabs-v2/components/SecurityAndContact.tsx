@@ -128,7 +128,7 @@ export function SecurityAndContact({
               transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
               className="lg:col-span-5 flex flex-col gap-5"
             >
-              <div className="overflow-hidden rounded-3xl border border-gray-200/80 bg-[#F4F5F7]">
+              <div className="overflow-hidden rounded-3xl border border-gray-200/80 bg-[#F2F5FC]">
                 <ResilientImage
                   src={GENERATED_IMAGES.coralShield}
                   alt="Cryptographic security shield 3D artwork"
@@ -138,29 +138,29 @@ export function SecurityAndContact({
               </div>
               <ScrollRevealText
                 text="Security and compliance, built in from day one"
-                className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]"
+                className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
               />
-              <p className="text-base sm:text-lg text-[#535A61] leading-relaxed">
+              <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">
                 Every layer of our delivery pipeline is engineered around the compliance posture your
                 product must satisfy, so you ship rapidly without security debt.
               </p>
-              <div className="flex flex-wrap items-center gap-3 text-xs font-label text-[#121314]">
+              <div className="flex flex-wrap items-center gap-3 text-xs font-label text-[#0B0F19]">
                 <span>ISO 27001</span>
-                <span aria-hidden="true" className="text-[#535A61]">
+                <span aria-hidden="true" className="text-[#4A5670]">
                   ·
                 </span>
                 <span>HIPAA BAA</span>
-                <span aria-hidden="true" className="text-[#535A61]">
+                <span aria-hidden="true" className="text-[#4A5670]">
                   ·
                 </span>
                 <span>PCI DSS</span>
-                <span aria-hidden="true" className="text-[#535A61]">
+                <span aria-hidden="true" className="text-[#4A5670]">
                   ·
                 </span>
                 <button
                   type="button"
                   onClick={onOpenSecurityModal}
-                  className="font-body text-sm font-semibold text-[#FF6A2B] hover:underline cursor-pointer"
+                  className="font-body text-sm font-semibold text-[#1C2BFF] hover:underline cursor-pointer"
                 >
                   How we protect your data →
                 </button>
@@ -177,15 +177,15 @@ export function SecurityAndContact({
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{ duration: 0.6, delay: (idx % 2) * 0.1 + Math.floor(idx / 2) * 0.06, ease: EASE_OUT }}
                   onClick={onOpenSecurityModal}
-                  className="text-left p-6 rounded-3xl metamask-card-glow border border-gray-200/80 hover:border-[#FF6A2B]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(255,106,43,0.4)] transition-[border-color,box-shadow,translate] duration-300 flex flex-col gap-2 cursor-pointer"
+                  className="text-left p-6 rounded-3xl brand-card-glow border border-gray-200/80 hover:border-[#1C2BFF]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.4)] transition-[border-color,box-shadow,translate] duration-300 flex flex-col gap-2 cursor-pointer"
                 >
-                  <span className="font-label text-xs font-semibold text-[#FF6A2B] tabular-nums">
+                  <span className="font-label text-xs font-semibold text-[#1C2BFF] tabular-nums">
                     {pillar.num}
                   </span>
-                  <span className="font-display text-lg font-bold text-[#121314]">
+                  <span className="font-display text-lg font-bold text-[#0B0F19]">
                     {pillar.title}
                   </span>
-                  <span className="text-sm text-[#535A61] leading-relaxed">{pillar.detail}</span>
+                  <span className="text-sm text-[#4A5670] leading-relaxed">{pillar.detail}</span>
                 </motion.button>
               ))}
             </div>
@@ -194,17 +194,17 @@ export function SecurityAndContact({
           <div className="pt-10 border-t border-gray-100 flex flex-col gap-6 overflow-hidden">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div className="space-y-1">
-                <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
+                <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
                   Awards and recognition
                 </span>
-                <h3 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#121314]">
+                <h3 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0B0F19]">
                   Recognized by the press and industry
                 </h3>
               </div>
               <button
                 type="button"
                 onClick={onOpenSecurityModal}
-                className="self-start sm:self-auto text-sm font-semibold text-[#121314] hover:text-[#FF6A2B] cursor-pointer whitespace-nowrap"
+                className="self-start sm:self-auto text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] cursor-pointer whitespace-nowrap"
               >
                 All press coverage →
               </button>
@@ -216,10 +216,10 @@ export function SecurityAndContact({
                   <div
                     key={`${item.outlet}-${idx}`}
                     aria-hidden={idx >= PRESS_COVERAGE.length ? 'true' : undefined}
-                    className="mr-4 p-5 rounded-3xl bg-[#F4F5F7] border border-gray-200/70 min-w-64 shrink-0"
+                    className="mr-4 p-5 rounded-3xl bg-[#F2F5FC] border border-gray-200/70 min-w-64 shrink-0"
                   >
-                    <p className="font-display text-base font-bold text-[#121314]">{item.outlet}</p>
-                    <p className="text-sm text-[#535A61] mt-1">{item.headline}</p>
+                    <p className="font-display text-base font-bold text-[#0B0F19]">{item.outlet}</p>
+                    <p className="text-sm text-[#4A5670] mt-1">{item.headline}</p>
                   </div>
                 ))}
               </div>
@@ -232,7 +232,7 @@ export function SecurityAndContact({
       <ScrollPanel tone="gradient" className="mb-10 sm:mb-14">
         <div className={`${PANEL_CONTAINER} py-20 sm:py-28 grid lg:grid-cols-12 gap-8 items-center`}>
           <div className="lg:col-span-7 space-y-5">
-            <span className="font-label text-xs uppercase tracking-[0.14em] font-semibold text-[#121314]/80">
+            <span className="font-label text-xs uppercase tracking-[0.14em] font-semibold text-white/80">
               Start your build
             </span>
             <ScrollRevealText
@@ -240,14 +240,14 @@ export function SecurityAndContact({
               dimOpacity={0.25}
               className="font-display text-4xl sm:text-5xl lg:text-7xl font-extrabold tracking-[-0.04em] leading-[1.02]"
             />
-            <p className="text-base sm:text-lg text-[#121314]/85 max-w-xl">
+            <p className="text-base sm:text-lg text-white/85 max-w-xl">
               Speak directly with a senior engineering architect—not a salesperson—and leave with
               a fixed scope, timeline, and budget.
             </p>
             <div className="pt-2">
               <a
                 href="#contact-form"
-                className="bg-[#121314] hover:bg-[#2A2D30] text-white font-semibold px-8 py-4 rounded-full text-base inline-flex items-center gap-2 transition-colors"
+                className="bg-white hover:bg-[#E8EDFF] text-[#0B0F19] font-semibold px-8 py-4 rounded-full text-base inline-flex items-center gap-2 transition-colors shadow-[0_12px_30px_-10px_rgba(4,7,13,0.45)]"
               >
                 <span>Start Project Discussion</span>
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -274,7 +274,7 @@ export function SecurityAndContact({
       </ScrollPanel>
 
       {/* Contact / Project Discussion Form */}
-      <section id="contact" className="bg-[#F4F5F7] py-14 sm:py-20 border-t border-gray-200/70">
+      <section id="contact" className="bg-[#F2F5FC] py-14 sm:py-20 border-t border-gray-200/70">
         <div
           id="contact-form"
           className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start"
@@ -282,41 +282,41 @@ export function SecurityAndContact({
           <div className="lg:col-span-5 flex flex-col gap-6">
             <ScrollRevealText
               text="Tell us what you are building"
-              className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]"
+              className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
             />
-            <p className="text-base sm:text-lg text-[#535A61] leading-relaxed">
+            <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">
               One 30-minute call, then a technical plan with a fixed scope, an exact price, and a
               target date. If an off-the-shelf tool would serve you better than a custom build, we
               will tell you on that call.
             </p>
-            <ul className="flex flex-col gap-3 text-base text-[#121314]">
+            <ul className="flex flex-col gap-3 text-base text-[#0B0F19]">
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#FF6A2B] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
                 <span>NDA signed before we look at anything</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#FF6A2B] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
                 <span>A senior engineer on the call, not a salesperson</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#FF6A2B] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
                 <span>A written scope, price, and date after the call</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#FF6A2B] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
                 <span>No obligation, and nothing to pay to find out</span>
               </li>
             </ul>
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
                 href="#contact-form"
-                className="px-6 py-3 rounded-full bg-white border border-gray-200 text-sm font-semibold text-[#121314] hover:bg-gray-50 transition-colors"
+                className="px-6 py-3 rounded-full bg-white border border-gray-200 text-sm font-semibold text-[#0B0F19] hover:bg-gray-50 transition-colors"
               >
                 Schedule 30-Min Call
               </a>
               <a
                 href="mailto:hello@rhinonlabs.com"
-                className="text-sm font-semibold text-[#121314] hover:text-[#FF6A2B] underline underline-offset-4"
+                className="text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] underline underline-offset-4"
               >
                 hello@rhinonlabs.com
               </a>
@@ -332,37 +332,37 @@ export function SecurityAndContact({
           >
             {submittedBrief ? (
               <div className="py-6 flex flex-col gap-4">
-                <div className="flex items-center gap-3 text-[#FF6A2B]">
+                <div className="flex items-center gap-3 text-[#1C2BFF]">
                   <CheckCircle2 className="w-8 h-8" aria-hidden="true" />
-                  <h3 className="font-display text-2xl font-bold text-[#121314]">
+                  <h3 className="font-display text-2xl font-bold text-[#0B0F19]">
                     Brief Received — Architect Assigned
                   </h3>
                 </div>
-                <p className="text-base text-[#535A61]">
-                  Thank you, <strong className="text-[#121314]">{submittedBrief.fullName}</strong>.
+                <p className="text-base text-[#4A5670]">
+                  Thank you, <strong className="text-[#0B0F19]">{submittedBrief.fullName}</strong>.
                   A senior engineering architect will reply to{' '}
-                  <strong className="text-[#121314]">{submittedBrief.email}</strong> within 12 hours
-                  regarding <strong className="text-[#121314]">{submittedBrief.need}</strong>
+                  <strong className="text-[#0B0F19]">{submittedBrief.email}</strong> within 12 hours
+                  regarding <strong className="text-[#0B0F19]">{submittedBrief.need}</strong>
                   {submittedBrief.ndaFirst ? ', with a mutual NDA attached first.' : '.'}
                 </p>
-                <div className="p-4 rounded-2xl bg-[#F4F5F7] border border-gray-200/70 text-sm text-[#535A61] flex flex-col gap-1">
+                <div className="p-4 rounded-2xl bg-[#F2F5FC] border border-gray-200/70 text-sm text-[#4A5670] flex flex-col gap-1">
                   <span>Direct architecture desk: hello@rhinonlabs.com</span>
                   <span>Delivery Hubs: San Francisco · London · Bengaluru · Dubai</span>
                 </div>
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="self-start px-6 py-3 rounded-full border border-gray-200 text-[#121314] text-sm font-semibold hover:bg-[#F4F5F7] transition-colors cursor-pointer"
+                  className="self-start px-6 py-3 rounded-full border border-gray-200 text-[#0B0F19] text-sm font-semibold hover:bg-[#F2F5FC] transition-colors cursor-pointer"
                 >
                   Submit another brief
                 </button>
               </div>
             ) : (
               <>
-                <h3 className="font-display text-2xl font-bold text-[#121314]">
+                <h3 className="font-display text-2xl font-bold text-[#0B0F19]">
                   Start Your Project Discussion
                 </h3>
-                <p className="text-sm text-[#6B7280] mb-6">
+                <p className="text-sm text-[#6B7891] mb-6">
                   Response guaranteed within 12 hours.
                 </p>
 
@@ -382,7 +382,7 @@ export function SecurityAndContact({
                   className="grid grid-cols-1 md:grid-cols-2 gap-4"
                 >
                   <label className="flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">Full name</span>
+                    <span className="text-sm font-semibold text-[#0B0F19]">Full name</span>
                     <input
                       ref={nameInputRef}
                       type="text"
@@ -390,28 +390,28 @@ export function SecurityAndContact({
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       placeholder="David Chen"
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     />
                   </label>
 
                   <label className="flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">Work email</span>
+                    <span className="text-sm font-semibold text-[#0B0F19]">Work email</span>
                     <input
                       type="email"
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@company.com"
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     />
                   </label>
 
                   <label className="flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">Country</span>
+                    <span className="text-sm font-semibold text-[#0B0F19]">Country</span>
                     <select
                       value={country}
                       onChange={(e) => setCountry(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     >
                       {Object.keys(COUNTRY_PHONE_CODES).map((c) => (
                         <option key={c} value={c}>
@@ -422,7 +422,7 @@ export function SecurityAndContact({
                   </label>
 
                   <label className="flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">
+                    <span className="text-sm font-semibold text-[#0B0F19]">
                       Phone ({phoneMeta.code})
                     </span>
                     <input
@@ -431,27 +431,27 @@ export function SecurityAndContact({
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder={phoneMeta.placeholder}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     />
                   </label>
 
                   <label className="flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">Company name</span>
+                    <span className="text-sm font-semibold text-[#0B0F19]">Company name</span>
                     <input
                       type="text"
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
                       placeholder="Acme Corp"
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     />
                   </label>
 
                   <label className="flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">What do you need?</span>
+                    <span className="text-sm font-semibold text-[#0B0F19]">What do you need?</span>
                     <select
                       value={need}
                       onChange={(e) => setNeed(e.target.value)}
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     >
                       {NEED_OPTIONS.map((opt) => (
                         <option key={opt} value={opt}>
@@ -462,14 +462,14 @@ export function SecurityAndContact({
                   </label>
 
                   <label className="md:col-span-2 flex flex-col gap-1.5">
-                    <span className="text-sm font-semibold text-[#121314]">Your request</span>
+                    <span className="text-sm font-semibold text-[#0B0F19]">Your request</span>
                     <textarea
                       rows={3}
                       required
                       value={requestText}
                       onChange={(e) => setRequestText(e.target.value)}
                       placeholder="Briefly describe your request, idea, or challenge."
-                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#121314] text-sm focus:border-[#121314] focus:outline-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 bg-white text-[#0B0F19] text-sm focus:border-[#0B0F19] focus:outline-none"
                     />
                   </label>
 
@@ -478,15 +478,15 @@ export function SecurityAndContact({
                       type="checkbox"
                       checked={ndaFirst}
                       onChange={(e) => setNdaFirst(e.target.checked)}
-                      className="rounded border-gray-300 text-[#121314] focus:ring-[#121314]"
+                      className="rounded border-gray-300 text-[#0B0F19] focus:ring-[#0B0F19]"
                     />
-                    <span className="text-sm text-[#535A61]">Send me an NDA first</span>
+                    <span className="text-sm text-[#4A5670]">Send me an NDA first</span>
                   </label>
 
                   <div className="md:col-span-2 pt-2">
                     <button
                       type="submit"
-                      className="w-full py-4 rounded-full bg-[#121314] hover:bg-[#2A2D30] text-white font-semibold text-base transition-colors cursor-pointer"
+                      className="w-full py-4 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-white font-semibold text-base transition-colors cursor-pointer"
                     >
                       Send my brief
                     </button>
@@ -502,14 +502,14 @@ export function SecurityAndContact({
       <section id="faqs" className="bg-white py-14 sm:py-20 border-t border-gray-100">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="text-center space-y-3">
-            <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
+            <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
               FAQs
             </span>
             <ScrollRevealText
               text="Questions engineering leaders ask"
-              className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#121314]"
+              className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
             />
-            <p className="text-base sm:text-lg text-[#535A61] max-w-2xl mx-auto">
+            <p className="text-base sm:text-lg text-[#4A5670] max-w-2xl mx-auto">
               Clear answers on IP ownership, fixed-price Velocity Pods, private VPC security, and
               human-in-the-loop governance.
             </p>
@@ -527,7 +527,7 @@ export function SecurityAndContact({
                   transition={{ duration: 0.5, delay: Math.min(idx, 4) * 0.05, ease: EASE_OUT }}
                   className={`rounded-3xl border transition-colors ${
                     isOpen
-                      ? 'bg-[#F4F5F7] border-[#121314]/20'
+                      ? 'bg-[#F2F5FC] border-[#0B0F19]/20'
                       : 'bg-white border-gray-200/80 hover:border-gray-300'
                   }`}
                 >
@@ -537,12 +537,12 @@ export function SecurityAndContact({
                     onClick={() => setOpenFaqIdx(isOpen ? null : idx)}
                     className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 cursor-pointer"
                   >
-                    <span className="font-display text-base sm:text-lg font-bold text-[#121314]">
+                    <span className="font-display text-base sm:text-lg font-bold text-[#0B0F19]">
                       {item.q}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 shrink-0 text-[#121314] transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-[#FF6A2B]' : ''
+                      className={`w-5 h-5 shrink-0 text-[#0B0F19] transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#1C2BFF]' : ''
                       }`}
                       aria-hidden="true"
                     />
@@ -556,7 +556,7 @@ export function SecurityAndContact({
                         transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
                         className="overflow-hidden"
                       >
-                        <p className="px-6 pb-6 text-sm sm:text-base text-[#535A61] leading-relaxed">
+                        <p className="px-6 pb-6 text-sm sm:text-base text-[#4A5670] leading-relaxed">
                           {item.a}
                         </p>
                       </motion.div>

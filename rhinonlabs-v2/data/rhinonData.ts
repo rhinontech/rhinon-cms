@@ -21,9 +21,13 @@ export const GENERATED_IMAGES = {
   labsCore: '/images/mm_labs_core_1795878886363.jpg',
 };
 
+// Brand assets shared with the live rhinonlabs.com site (same files as rhinonlabs/public).
 export const STITCH_IMAGES = {
-  logoLight: '/assets/Logo_Rhinon_Web_Full.png',
-  logoDark: '/assets/Logo_Rhinon_Web_Full.png',
+  /** White rhino + RHINON LABS wordmark — for dark backgrounds. */
+  logoLight: '/images/Logo_Rhinon_Labs_Light.png',
+  logoDark: '/images/Logo_Rhinon_Labs_Light.png',
+  /** Square blue rhino mark on black. */
+  brandMark: '/images/RhinonLabs_Dark.png',
 };
 
 export const IMPACT_TICKER = [
@@ -61,7 +65,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Agents in production',
     s2: '110+',
     l2: 'Workflows automated',
-    accentColor: '#FF6A2B',
+    accentColor: '#1C2BFF',
     image: GENERATED_IMAGES.aiDev,
     highlights: ['Autonomous Finance Teammates', 'ERP Sync & Audit Logs', 'Human Approval Gate'],
   },
@@ -75,7 +79,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'App store downloads',
     s2: '<120ms',
     l2: 'Matching latency',
-    accentColor: '#9B87F5',
+    accentColor: '#5B7BFF',
     image: GENERATED_IMAGES.mobile3d,
     highlights: ['Vernacular Voice Onboarding', 'Instant Employer Chat', 'Hyper-Scale Kubernetes'],
   },
@@ -89,7 +93,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Traceable audit logs',
     s2: 'EU AI Act',
     l2: 'Automated tiering',
-    accentColor: '#FF6A2B',
+    accentColor: '#1C2BFF',
     image: GENERATED_IMAGES.coralShield,
     highlights: ['4 Risk Tiers Tracked', '24/7 Policy Telemetry', 'Cryptographic Attestation'],
   },
@@ -103,7 +107,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Less after-hours charting',
     s2: '42%',
     l2: 'Fewer missed visits',
-    accentColor: '#9B87F5',
+    accentColor: '#5B7BFF',
     image: GENERATED_IMAGES.clinicalHelix,
     highlights: ['HIPAA BAA Standard', 'FHIR R4 Native Sync', 'Clinician Sign-Off Gate'],
   },
@@ -117,7 +121,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'End customers served',
     s2: '900K+',
     l2: 'Active advisors',
-    accentColor: '#F5841F',
+    accentColor: '#5B7BFF',
     image: GENERATED_IMAGES.webSaas,
     highlights: ['PCI-DSS Isolation', 'Real-Time Payout Ledger', 'Instant Digital KYC'],
   },
@@ -131,7 +135,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Compliance modules',
     s2: '99.4%',
     l2: 'Extraction accuracy',
-    accentColor: '#9B87F5',
+    accentColor: '#5B7BFF',
     image: GENERATED_IMAGES.agentsOrbit,
     highlights: ['DOT & NSC Audit Ready', 'Automated Driver Alerts', 'Live Dispatch Telemetry'],
   },
@@ -148,19 +152,19 @@ export const METRICS_STRIP = [
 export const VALUE_STRIP = [
   {
     iconName: 'bolt' as const,
-    iconBg: 'bg-[#FF6B35]/10 text-[#FF6B35]',
+    iconBg: 'bg-[#1C2BFF]/10 text-[#1C2BFF]',
     title: '3x–4x faster delivery',
     desc: 'Staff-level pods with governed AI acceleration on every commit—first production PR merged by day 4.',
   },
   {
     iconName: 'key' as const,
-    iconBg: 'bg-[#9B87F5]/15 text-[#7C5DFA]',
+    iconBg: 'bg-[#5B7BFF]/15 text-[#3A4BFF]',
     title: '100% IP & model ownership',
     desc: 'Your source code, prompts, fine-tuned weights, and private VPC infrastructure remain exclusively yours.',
   },
   {
     iconName: 'users' as const,
-    iconBg: 'bg-emerald-500/10 text-emerald-600',
+    iconBg: 'bg-[#2DD4BF]/10 text-[#0D9488]',
     title: '80+ senior engineers',
     desc: 'Zero junior bench billed at senior rates. 96% of clients expand with RhinonLabs for their next release.',
   },
@@ -187,7 +191,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
     formOption: 'AI or AI agents',
     image: GENERATED_IMAGES.aiDev,
     ctaLabel: 'Explore AI Engineering',
-    imageBg: 'bg-[#F4F5F7]',
+    imageBg: 'bg-[#F2F5FC]',
     imageFit: 'object-cover',
   },
   {
@@ -198,7 +202,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
     formOption: 'Mobile app',
     image: GENERATED_IMAGES.mobile3d,
     ctaLabel: 'Explore Mobile Apps',
-    imageBg: 'bg-[#F4F5F7]',
+    imageBg: 'bg-[#F2F5FC]',
     imageFit: 'object-cover',
   },
   {
@@ -209,7 +213,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
     formOption: 'Web app or platform',
     image: GENERATED_IMAGES.webSaas,
     ctaLabel: 'Explore Web Platforms',
-    imageBg: 'bg-[#F4F5F7]',
+    imageBg: 'bg-[#F2F5FC]',
     imageFit: 'object-cover',
   },
   {
@@ -228,25 +232,25 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
 export const WHY_PILLARS = [
   {
     iconName: 'bolt' as const,
-    iconColor: 'text-[#FF6A2B]',
+    iconColor: 'text-[#1C2BFF]',
     title: '3x–4x Faster delivery',
     desc: 'Senior-only pods with governed AI acceleration on every commit, first commit in 4 days.',
   },
   {
     iconName: 'shield' as const,
-    iconColor: 'text-[#9B87F5]',
+    iconColor: 'text-[#5B7BFF]',
     title: 'ISO 27001 & SOC 2 ready',
     desc: 'Certified security and quality governance on every engagement, with HIPAA and PCI controls.',
   },
   {
     iconName: 'key' as const,
-    iconColor: 'text-[#FF6A2B]',
+    iconColor: 'text-[#1C2BFF]',
     title: '100% IP ownership',
     desc: 'Your code, your models, your data, fully yours from the first commit under mutual NDA.',
   },
   {
     iconName: 'users' as const,
-    iconColor: 'text-[#9B87F5]',
+    iconColor: 'text-[#5B7BFF]',
     title: '80+ Senior engineers',
     desc: 'No junior bench billed at senior rates. Ever. 96% client retention across multi-phase builds.',
   },
@@ -263,42 +267,42 @@ export interface ServiceItem {
 export const SERVICES: ServiceItem[] = [
   {
     iconName: 'brain',
-    iconColor: 'text-[#9B87F5]',
+    iconColor: 'text-[#5B7BFF]',
     title: 'AI development',
     desc: 'LLM apps, enterprise RAG, computer vision and custom ML pipelines trained on your data and deployed inside your private cloud.',
     formOption: 'AI or AI agents',
   },
   {
     iconName: 'bot',
-    iconColor: 'text-[#FF6A2B]',
+    iconColor: 'text-[#1C2BFF]',
     title: 'AI agents and automation',
     desc: 'Autonomous agents that read, decide and act inside your CRM, ERP and documents, with a human approving every production write.',
     formOption: 'AI or AI agents',
   },
   {
     iconName: 'smartphone',
-    iconColor: 'text-[#9B87F5]',
+    iconColor: 'text-[#5B7BFF]',
     title: 'Mobile app development',
     desc: 'iOS, Android and Flutter applications engineered for speed, offline resilience, telemetry analytics, and seamless store launch.',
     formOption: 'Mobile app',
   },
   {
     iconName: 'globe',
-    iconColor: 'text-[#FF6A2B]',
+    iconColor: 'text-[#1C2BFF]',
     title: 'Web apps and platforms',
     desc: 'Customer portals, B2B SaaS architectures and real-time operational consoles built to scale cleanly from beta to millions.',
     formOption: 'Web app or platform',
   },
   {
     iconName: 'rocket',
-    iconColor: 'text-[#9B87F5]',
+    iconColor: 'text-[#5B7BFF]',
     title: 'MVP development',
     desc: 'Two-week architecture discovery followed by a production-grade MVP in 4 to 10 weeks, shipped by a team behind 320+ launches.',
     formOption: 'New product or MVP',
   },
   {
     iconName: 'userPlus',
-    iconColor: 'text-[#FF6A2B]',
+    iconColor: 'text-[#1C2BFF]',
     title: 'Hire dedicated developers',
     desc: 'Staff-level engineers matched to your exact stack in 48 hours, overlapping your timezone and shipping inside your repo.',
     formOption: 'Extend my team with developers',
@@ -331,7 +335,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'bpa',
     iconName: 'gitBranch',
-    color: 'text-[#FF6A2B]',
+    color: 'text-[#1C2BFF]',
     label: 'Business process automation',
     tagline: 'Replace brittle manual handoffs across finance, rev-ops, and procurement.',
     trigger: 'ERP Invoice / PO Event',
@@ -344,7 +348,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'workflow',
     iconName: 'workflow',
-    color: 'text-[#9B87F5]',
+    color: 'text-[#5B7BFF]',
     label: 'AI workflow automation',
     tagline: 'Autonomous multi-step agents triggered directly from Slack, CRM, or webhooks.',
     trigger: 'Inbound Lead or Support Ticket',
@@ -357,7 +361,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'idp',
     iconName: 'fileText',
-    color: 'text-[#FF6A2B]',
+    color: 'text-[#1C2BFF]',
     label: 'Intelligent document processing',
     tagline: 'Extract, validate, and structure PDFs, contracts, bills of lading, and claims.',
     trigger: 'Unstructured PDF / Scan Upload',
@@ -370,7 +374,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'voice',
     iconName: 'audioLines',
-    color: 'text-[#9B87F5]',
+    color: 'text-[#5B7BFF]',
     label: 'AI voice agent',
     tagline: 'Ultra-low-latency conversational voice agents for intake, triage, and booking.',
     trigger: 'Inbound / Outbound Call Stream',
@@ -383,7 +387,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'scribe',
     iconName: 'stethoscope',
-    color: 'text-[#FF6A2B]',
+    color: 'text-[#1C2BFF]',
     label: 'AI scribe for clinical notes',
     tagline: 'Ambient consultation capture formatted directly into structured EHR SOAP notes.',
     trigger: 'Clinician-Patient Encounter',
@@ -396,7 +400,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'prior-auth',
     iconName: 'clipboardCheck',
-    color: 'text-[#9B87F5]',
+    color: 'text-[#5B7BFF]',
     label: 'Prior authorization automation',
     tagline: 'Assemble clinical evidence packets and check payer policy rules in seconds.',
     trigger: 'Order / Procedure Referral',
@@ -409,7 +413,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'regulatory',
     iconName: 'scale',
-    color: 'text-[#FF6A2B]',
+    color: 'text-[#1C2BFF]',
     label: 'AI regulatory documents',
     tagline: 'Draft, trace, and audit compliance filings with cryptographic source citation.',
     trigger: 'Policy Update or Filing Cycle',
@@ -422,7 +426,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'healthcare',
     iconName: 'heartPulse',
-    color: 'text-[#9B87F5]',
+    color: 'text-[#5B7BFF]',
     label: 'Healthcare AI solutions',
     tagline: 'HIPAA-ready clinical triage, FHIR R4 interoperability, and patient follow-ups.',
     trigger: 'HL7 / FHIR R4 Clinical Event',
