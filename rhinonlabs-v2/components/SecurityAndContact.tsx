@@ -6,7 +6,7 @@ import { FormEvent, useEffect, useState } from 'react';
 import {
   COUNTRY_PHONE_CODES,
   FAQS,
-  GENERATED_IMAGES,
+  PHOTOS,
   PRESS_COVERAGE,
   SECURITY_PILLARS,
 } from '../data/rhinonData';
@@ -130,7 +130,7 @@ export function SecurityAndContact({
             >
               <div className="overflow-hidden rounded-3xl border border-gray-200/80 bg-[#F2F5FC]">
                 <ResilientImage
-                  src={GENERATED_IMAGES.coralShield}
+                  src={PHOTOS.security}
                   alt="Cryptographic security shield 3D artwork"
                   className="w-full h-60 object-cover"
                   fallbackTitle="Security & Compliance"
@@ -263,7 +263,7 @@ export function SecurityAndContact({
           >
             <div className="float-y rounded-3xl overflow-hidden bg-white/85 backdrop-blur-sm p-2 shadow-2xl">
               <ResilientImage
-                src={GENERATED_IMAGES.mvpPods}
+                src={PHOTOS.cta}
                 alt="RhinonLabs 3D AI velocity engineering visual"
                 className="w-full h-64 lg:h-72 object-cover rounded-2xl"
                 fallbackTitle="RhinonLabs Engineering"
