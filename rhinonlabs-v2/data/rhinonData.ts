@@ -31,10 +31,9 @@ export const PHOTOS = {
 // Brand assets shared with the live rhinonlabs.com site (same files as rhinonlabs/public).
 export const STITCH_IMAGES = {
   /** White rhino + RHINON LABS wordmark — for dark backgrounds. */
-  logoLight: '/images/Logo_Rhinon_Labs_Light.png',
-  logoDark: '/images/Logo_Rhinon_Labs_Light.png',
+  logoLight: '/images/photos/Logo_Rhinon_Labs_Light.png',
   /** Square blue rhino mark on black. */
-  brandMark: '/images/RhinonLabs_Dark.png',
+  brandMark: '/images/photos/RhinonLabs_Dark.png',
 };
 
 export const IMPACT_TICKER = [
