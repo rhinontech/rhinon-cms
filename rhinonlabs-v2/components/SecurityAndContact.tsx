@@ -483,7 +483,7 @@ export function SecurityAndContact({
         <div className="max-w-4xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="text-center space-y-3">
             <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
-              FAQs
+              <b>FAQs</b>
             </span>
             <h2 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#121314]">
               Questions engineering leaders ask

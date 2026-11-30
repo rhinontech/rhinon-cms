@@ -167,7 +167,66 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee-track {
+  .marquee-track,
+  .brain2-data-stream,
+  .brain2-gem {
     animation: none !important;
   }
 }
+
+.brain2-grid {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75);
+}
+
+.brain2-panel {
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(
+    120% 80% at 50% 0%,
+    rgba(255, 255, 255, 0.03) 0%,
+    rgba(12, 12, 15, 0) 70%
+  );
+}
+
+.brain2-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    500px circle at var(--mouse-x, 50%) var(--mouse-y, 0%),
+    rgba(139, 92, 246, 0.11),
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.brain2-panel:hover::before {
+  opacity: 1;
+}
+
+@keyframes brain2FlowDash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.brain2-data-stream {
+  stroke-dasharray: 6 6;
+  animation: brain2FlowDash 0.9s linear infinite;
+}
+
+@keyframes brain2SpinSlow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.brain2-gem {
+  background: conic-gradient(from 45deg, #ec4899, #8b5cf6, #06b6d4, #ec4899);
+  animation: brain2SpinSlow 3s linear infinite;
+}
+

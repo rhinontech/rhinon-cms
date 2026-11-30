@@ -15,6 +15,7 @@ import {
 import { ProcessAndCases } from '@/components/ProcessAndCases';
 import { SecurityAndContact } from '@/components/SecurityAndContact';
 import { ServicesAndSolutions } from '@/components/ServicesAndSolutions';
+import { RhinonBrainSection } from '@/components/RhinonBrainSection';
 import { CaseStudy, TestimonialItem } from '@/data/rhinonData';
 
 export default function HomePage() {
@@ -58,6 +59,8 @@ export default function HomePage() {
             onOpenAllCases={() => setAllCasesOpen(true)}
             onSelectCase={(cs) => setSelectedCase(cs)}
           />
+
+          <RhinonBrainSection onNavigateContact={handleNavigateContact} />
 
           <LabsAndIndustries
             onNavigateContact={handleNavigateContact}
