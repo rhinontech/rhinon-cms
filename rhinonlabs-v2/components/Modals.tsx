@@ -225,7 +225,7 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
               );
               onClose();
             }}
-            className="px-6 py-3 rounded-full bg-[#121314] text-white font-body text-label-lg hover:bg-[#2A2D30] transition-colors cursor-pointer whitespace-nowrap"
+            className="px-6 py-3 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer whitespace-nowrap"
           >
             Lock Scope on a 30-Min Call →
           </button>
@@ -316,7 +316,7 @@ export function CaseStudyModal({
                   `Building a platform similar to ${selectedCase.name} (${selectedCase.cat}).`
                 );
               }}
-              className="px-6 py-2.5 rounded-full bg-[#121314] text-white font-body text-label-lg hover:bg-[#2A2D30] transition-colors cursor-pointer"
+              className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
             >
               Build Something Similar →
             </button>
@@ -356,7 +356,7 @@ export function CaseStudyModal({
             key={c.name}
             type="button"
             onClick={() => onSelectCase(c)}
-            className="text-left p-4 rounded-lg bg-off-white border border-border-subtle hover:border-brand-violet transition-colors flex flex-col justify-between gap-3 cursor-pointer"
+            className="text-left p-4 rounded-lg bg-off-white border border-border-subtle hover:border-brand-indigo transition-colors flex flex-col justify-between gap-3 cursor-pointer"
           >
             <div>
               <span className="font-label text-label-sm uppercase text-light-primary">{c.cat}</span>
@@ -416,7 +416,7 @@ export function TestimonialModal({
               onClose();
               onNavigateContact('New product or MVP', `Inspired by ${testimonial.role} engagement.`);
             }}
-            className="px-6 py-2.5 rounded-full bg-[#121314] text-white font-body text-label-lg hover:bg-[#2A2D30] transition-colors cursor-pointer"
+            className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >
             Book A 30-Minute Call →
           </button>
@@ -484,7 +484,7 @@ export function SecurityPressModal({
                 'Requesting ISO 27001 / HIPAA security packet and NDA.'
               );
             }}
-            className="px-6 py-2.5 rounded-full bg-[#121314] text-white font-body text-label-lg hover:bg-[#2A2D30] transition-colors cursor-pointer"
+            className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >
             Request Security &amp; NDA Packet →
           </button>

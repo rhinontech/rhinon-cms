@@ -42,7 +42,7 @@ export default function HomePage() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div id="top" className="min-h-screen flex flex-col bg-white text-[#121314]">
+      <div id="top" className="min-h-screen flex flex-col bg-white text-[#0B0F19]">
         <Header
           onNavigateContact={handleNavigateContact}
           onOpenSecurityModal={() => setSecurityOpen(true)}

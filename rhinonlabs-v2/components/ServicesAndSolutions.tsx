@@ -24,14 +24,40 @@ import {
   Zap,
 } from 'lucide-react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'motion/react';
-import { useRef, useState } from 'react';
+import { ReactNode, useRef } from 'react';
 import {
   AUTOMATION_SOLUTIONS,
   BENTO_SERVICES,
   SERVICES,
   WHY_PILLARS,
 } from '../data/rhinonData';
+import { BackgroundVideo } from './motion/BackgroundVideo';
+import { PANEL_CONTAINER, ScrollPanel } from './motion/ScrollPanel';
+import { ScrollRevealText } from './motion/ScrollRevealText';
+import {
+  ScrollConnector,
+  ScrollTabList,
+  ScrollTabsTrack,
+  useScrollTabs,
+} from './motion/ScrollTabs';
 import { ResilientImage } from './ResilientImage';
+
+const EASE_OUT = [0.16, 1, 0.3, 1] as const;
+/** Pinned scroll spent on each AI solution before the next one takes over. */
+const SOLUTION_STEP_PX = 420;
+const pad2 = (n: number) => String(n).padStart(2, '0');
+
+/** Image layer that drifts against the scroll inside its rounded frame (depth cue). */
+function ParallaxMedia({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
+  const y = useTransform(scrollYProgress, [0, 1], ['-7%', '7%']);
+  return (
+    <div ref={ref}>
+      <motion.div style={{ y, scale: 1.16 }}>{children}</motion.div>
+    </div>
+  );
+}
 
 interface ServicesAndSolutionsProps {
   onNavigateContact: (presetTopic?: string, presetRequest?: string) => void;
@@ -40,26 +66,26 @@ interface ServicesAndSolutionsProps {
 function BentoIcon({ name }: { name: 'bot' | 'smartphone' | 'globe' | 'rocket' }) {
   switch (name) {
     case 'bot':
-      return <Bot className="w-6 h-6 text-[#FF6B35]" aria-hidden="true" />;
+      return <Bot className="w-6 h-6 text-[#1C2BFF]" aria-hidden="true" />;
     case 'smartphone':
-      return <Smartphone className="w-6 h-6 text-[#9B87F5]" aria-hidden="true" />;
+      return <Smartphone className="w-6 h-6 text-[#5B7BFF]" aria-hidden="true" />;
     case 'globe':
-      return <Globe className="w-6 h-6 text-[#FF6B35]" aria-hidden="true" />;
+      return <Globe className="w-6 h-6 text-[#1C2BFF]" aria-hidden="true" />;
     default:
-      return <Rocket className="w-6 h-6 text-[#9B87F5]" aria-hidden="true" />;
+      return <Rocket className="w-6 h-6 text-[#5B7BFF]" aria-hidden="true" />;
   }
 }
 
 function ValueIcon({ name }: { name: 'bolt' | 'shield' | 'key' | 'users' }) {
   switch (name) {
     case 'bolt':
-      return <Zap className="w-6 h-6 text-[#FF6B35]" aria-hidden="true" />;
+      return <Zap className="w-6 h-6 text-[#1C2BFF]" aria-hidden="true" />;
     case 'shield':
-      return <ShieldCheck className="w-6 h-6 text-[#9B87F5]" aria-hidden="true" />;
+      return <ShieldCheck className="w-6 h-6 text-[#5B7BFF]" aria-hidden="true" />;
     case 'key':
-      return <KeyRound className="w-6 h-6 text-[#FF6B35]" aria-hidden="true" />;
+      return <KeyRound className="w-6 h-6 text-[#1C2BFF]" aria-hidden="true" />;
     default:
-      return <Users className="w-6 h-6 text-[#9B87F5]" aria-hidden="true" />;
+      return <Users className="w-6 h-6 text-[#5B7BFF]" aria-hidden="true" />;
   }
 }
 
@@ -102,16 +128,8 @@ function SolutionIcon({ name, className }: { name: string; className: string }) 
 }
 
 export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutionsProps) {
-  const [selectedSolId, setSelectedSolId] = useState(AUTOMATION_SOLUTIONS[0].id);
-  const activeSol =
-    AUTOMATION_SOLUTIONS.find((s) => s.id === selectedSolId) ?? AUTOMATION_SOLUTIONS[0];
-
-  const solutionsStageRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: solutionsStageRef,
-    offset: ['start end', 'center center'],
-  });
-  const stageScale = useTransform(scrollYProgress, [0, 1], [0.97, 1]);
+  const solutionTabs = useScrollTabs(AUTOMATION_SOLUTIONS.length);
+  const activeSol = AUTOMATION_SOLUTIONS[solutionTabs.index] ?? AUTOMATION_SOLUTIONS[0];
 
   return (
     <>
@@ -124,14 +142,14 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
           className="text-center max-w-2xl mx-auto mb-12 sm:mb-14 space-y-4"
         >
-          <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
+          <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
             What we build
           </span>
-          <h2 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#121314]">
-            Your complete product <br />
-            &amp; AI engineering partner
-          </h2>
-          <p className="text-lg text-[#535A61]">
+          <ScrollRevealText
+            text={'Your complete product\n& AI engineering partner'}
+            className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+          />
+          <p className="text-lg text-[#4A5670]">
             Senior-only engineering pods delivering autonomous AI agents, mobile apps, and scalable
             web platforms—with a fixed price and 100% IP ownership.
           </p>
@@ -142,44 +160,46 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
             <motion.button
               key={card.id}
               type="button"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 48 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.4, delay: (idx % 2) * 0.08, ease: [0.16, 1, 0.3, 1] }}
+              transition={{ duration: 0.7, delay: (idx % 2) * 0.12, ease: EASE_OUT }}
               onClick={() => onNavigateContact(card.formOption, `Interested in ${card.title}: `)}
-              className="text-left metamask-card-glow rounded-3xl p-8 sm:p-10 border border-gray-200/80 hover:border-[#FF6A2B]/50 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 cursor-pointer group"
+              className="text-left brand-card-glow rounded-3xl p-8 sm:p-10 border border-gray-200/80 hover:border-[#1C2BFF]/50 hover:shadow-[0_30px_60px_-30px_rgba(28,43,255,0.35)] flex flex-col justify-between transition-[border-color,box-shadow,translate] duration-300 hover:-translate-y-1 cursor-pointer group"
             >
               <div>
                 <div className="flex items-center justify-between gap-4 mb-6">
                   <div className="w-12 h-12 rounded-2xl bg-white border border-gray-200/70 shadow-sm flex items-center justify-center">
                     <BentoIcon name={card.iconName} />
                   </div>
-                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#121314] group-hover:text-[#FF6A2B] transition-colors">
+                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0B0F19] group-hover:text-[#1C2BFF] transition-colors">
                     <span>{card.ctaLabel}</span>
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </span>
                 </div>
 
-                <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#121314] mb-3">
+                <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#0B0F19] mb-3">
                   {card.title}
                 </h3>
-                <p className="text-[#535A61] text-base leading-relaxed mb-8">{card.desc}</p>
+                <p className="text-[#4A5670] text-base leading-relaxed mb-8">{card.desc}</p>
               </div>
 
               <div
                 className={`relative rounded-2xl overflow-hidden border border-gray-200/70 ${card.imageBg}`}
               >
-                <motion.div
-                  animate={{ scale: [1, 1.025, 1] }}
-                  transition={{ duration: 6 + idx, repeat: Infinity, ease: 'easeInOut' }}
-                >
-                  <ResilientImage
-                    src={card.image}
-                    alt={`${card.title} 3D illustration`}
-                    className={`w-full h-56 sm:h-64 ${card.imageFit} transition-transform duration-500 group-hover:scale-[1.03]`}
-                    fallbackTitle={card.title}
-                  />
-                </motion.div>
+                <ParallaxMedia>
+                  <motion.div
+                    animate={{ scale: [1, 1.025, 1] }}
+                    transition={{ duration: 6 + idx, repeat: Infinity, ease: 'easeInOut' }}
+                  >
+                    <ResilientImage
+                      src={card.image}
+                      alt={`${card.title} 3D illustration`}
+                      className={`w-full h-56 sm:h-64 ${card.imageFit} transition-transform duration-500 group-hover:scale-[1.03]`}
+                      fallbackTitle={card.title}
+                    />
+                  </motion.div>
+                </ParallaxMedia>
                 <motion.div
                   aria-hidden="true"
                   animate={{ x: ['-120%', '220%'] }}
@@ -193,10 +213,10 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
                 />
                 <div className="absolute bottom-3 left-3 px-3 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-gray-200/80 shadow-sm flex items-center gap-2">
                   <span
-                    className="w-2 h-2 rounded-full bg-[#FF6A2B] animate-pulse"
+                    className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse"
                     aria-hidden="true"
                   />
-                  <span className="font-label text-[11px] uppercase tracking-wider text-[#121314] font-semibold">
+                  <span className="font-label text-[11px] uppercase tracking-wider text-[#0B0F19] font-semibold">
                     {idx === 0
                       ? 'Agentic Pipeline'
                       : idx === 1
@@ -212,26 +232,39 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
         </div>
 
         {/* All 6 Engineering Services Quick Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-8">
-          {SERVICES.map((service) => (
-            <button
+        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 hairline-grid rounded-3xl overflow-hidden border border-gray-200/80">
+          {SERVICES.map((service, idx) => (
+            <motion.button
               key={service.title}
               type="button"
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.55, delay: (idx % 3) * 0.08, ease: EASE_OUT }}
               onClick={() =>
                 onNavigateContact(service.formOption, `Interested in ${service.title}: `)
               }
-              className="text-left p-6 rounded-3xl bg-white border border-gray-200/80 hover:border-[#121314] transition-colors flex flex-col justify-between gap-3 cursor-pointer group"
+              className="relative text-left p-7 bg-white hover:bg-[#F7F9FE] transition-colors flex flex-col justify-between gap-3 cursor-pointer group overflow-hidden"
             >
-              <div className="flex items-center justify-between w-full">
-                <ServiceIcon
-                  name={service.iconName}
-                  className="w-5 h-5 text-[#121314] group-hover:text-[#FF6A2B] transition-colors"
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-[#1C2BFF]/0 blur-2xl transition-colors duration-500 group-hover:bg-[#1C2BFF]/15"
+              />
+              <div className="relative flex items-center justify-between w-full">
+                <span className="w-10 h-10 rounded-xl bg-[#F2F5FC] group-hover:bg-white group-hover:shadow-sm flex items-center justify-center transition-all duration-300 group-hover:-translate-y-0.5">
+                  <ServiceIcon
+                    name={service.iconName}
+                    className="w-5 h-5 text-[#0B0F19] group-hover:text-[#1C2BFF] transition-colors"
+                  />
+                </span>
+                <ArrowUpRight
+                  className="w-4 h-4 text-[#4A5670] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#0B0F19]"
+                  aria-hidden="true"
                 />
-                <ArrowUpRight className="w-4 h-4 text-[#535A61]" aria-hidden="true" />
               </div>
-              <h3 className="font-display text-lg font-bold text-[#121314]">{service.title}</h3>
-              <p className="text-sm text-[#535A61] leading-relaxed">{service.desc}</p>
-            </button>
+              <h3 className="relative font-display text-lg font-bold text-[#0B0F19]">{service.title}</h3>
+              <p className="relative text-sm text-[#4A5670] leading-relaxed">{service.desc}</p>
+            </motion.button>
           ))}
         </div>
       </section>
@@ -239,200 +272,235 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
       {/* Why RhinonLabs — 4-Column Pillar Strip */}
       <section id="why-us" className="max-w-7xl mx-auto px-5 sm:px-8 py-12">
         <div className="max-w-2xl mb-8 space-y-3">
-          <span className="font-label text-xs uppercase tracking-[0.14em] text-[#FF6A2B]">
+          <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
             Why RhinonLabs
           </span>
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#121314]">
-            Engineering that ships in weeks, not quarters
-          </h2>
+          <ScrollRevealText
+            text="Engineering that ships in weeks, not quarters"
+            className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
+          />
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {WHY_PILLARS.map((item, idx) => (
             <motion.div
               key={item.title}
-              initial={{ opacity: 0, y: 18 }}
+              initial={{ opacity: 0, y: 36 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.4, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1] }}
-              className="rounded-3xl p-7 bg-[#F4F5F7] border border-gray-200/60"
+              transition={{ duration: 0.6, delay: idx * 0.09, ease: EASE_OUT }}
+              className="rounded-3xl p-7 bg-[#F2F5FC] border border-gray-200/60 hover:bg-white hover:shadow-[0_20px_50px_-30px_rgba(11,15,25,0.35)] transition-[background-color,box-shadow] duration-300"
             >
               <div className="w-11 h-11 rounded-2xl bg-white border border-gray-200/70 shadow-sm flex items-center justify-center mb-5">
                 <ValueIcon name={item.iconName} />
               </div>
-              <h3 className="font-display text-lg font-bold text-[#121314] mb-2">{item.title}</h3>
-              <p className="text-[#535A61] text-sm leading-relaxed">{item.desc}</p>
+              <h3 className="font-display text-lg font-bold text-[#0B0F19] mb-2">{item.title}</h3>
+              <p className="text-[#4A5670] text-sm leading-relaxed">{item.desc}</p>
             </motion.div>
           ))}
         </div>
       </section>
 
-      {/* Dark Contrast AI Agents Showcase Block (MetaMask rounded-[2rem] bg-[#121314]) */}
-      <section id="solutions" className="max-w-7xl mx-auto px-5 sm:px-8 py-12">
-        <div className="rounded-[2rem] bg-[#121314] text-white p-6 sm:p-12 lg:p-14 overflow-hidden">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-            <div className="max-w-2xl space-y-4">
-              <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#FF6B35]">
-                AI solutions, ready to deploy
+      {/* Dark AI Agents panel — rests as a narrow card, opens to full-bleed, and inside it the
+          page scroll drives the solution tabs while the showcase stays pinned (ClickUp-style). */}
+      <ScrollPanel id="solutions" tone="dark" className="grain mt-10 sm:mt-14">
+        {/* Veo loop: agent network in navy/blue/teal, fading into the panel below the intro */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[860px] overflow-hidden">
+          <BackgroundVideo
+            src="/videos/solutions.mp4"
+            poster="/videos/solutions-poster.jpg"
+            className="h-full w-full object-cover object-[65%_center] opacity-60"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0B0F19]/55 via-[#0B0F19]/60 to-[#0B0F19]" />
+        </div>
+
+        <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-48 flex flex-col items-center text-center`}>
+          <span className="font-label text-xs uppercase tracking-[0.18em] text-[#5B7BFF]">
+            AI solutions, ready to deploy
+          </span>
+          <ScrollRevealText
+            text={'Hand repetitive work to\nAI agents you can trust'}
+            dimOpacity={0.22}
+            className="mt-5 max-w-4xl font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-[-0.04em] leading-[1.02]"
+          />
+          <p className="mt-6 max-w-2xl text-[#A3B8CC] text-lg leading-relaxed">
+            Custom AI automation built directly into your CRM, ERP, and clinical documents. A human
+            approves every write, and you own the code, prompts, and data.
+          </p>
+          <div className="mt-6 flex items-center gap-3 font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
+            <span>CRM</span>
+            <span aria-hidden="true">·</span>
+            <span>ERP</span>
+            <span aria-hidden="true">·</span>
+            <span>EHR</span>
+            <span aria-hidden="true">·</span>
+            <span>Documents</span>
+          </div>
+        </div>
+
+        <ScrollConnector className="mt-12 h-24 sm:h-36" />
+
+        <ScrollTabsTrack
+          trackRef={solutionTabs.trackRef}
+          frameRef={solutionTabs.frameRef}
+          count={AUTOMATION_SOLUTIONS.length}
+          stepPx={SOLUTION_STEP_PX}
+          className="pt-10"
+        >
+          <div className={PANEL_CONTAINER}>
+            <div className="mb-6 lg:mb-8 flex items-center justify-between gap-4 font-label text-xs uppercase tracking-[0.14em] text-[#7D8DA8]">
+              <span>Autonomous agent pipelines</span>
+              <span className="tabular-nums">
+                <span className="text-white">{pad2(solutionTabs.index + 1)}</span> /{' '}
+                {pad2(AUTOMATION_SOLUTIONS.length)}
               </span>
-              <h2 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08]">
-                Hand repetitive work to AI agents you can trust
-              </h2>
-              <p className="text-gray-400 text-lg leading-relaxed">
-                Custom AI automation built directly into your CRM, ERP, and clinical documents. A
-                human approves every write, and you own the code, prompts, and data.
-              </p>
             </div>
-            <div className="flex items-center gap-3 shrink-0 font-label text-xs uppercase tracking-wider text-gray-400">
-              <span>CRM</span>
-              <span aria-hidden="true">·</span>
-              <span>ERP</span>
-              <span aria-hidden="true">·</span>
-              <span>EHR</span>
-              <span aria-hidden="true">·</span>
-              <span>Documents</span>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
+              <div className="lg:col-span-5">
+                <ScrollTabList
+                  items={AUTOMATION_SOLUTIONS.map((sol) => ({
+                    key: sol.id,
+                    label: sol.label,
+                    note: sol.tagline,
+                    icon: (
+                      <SolutionIcon name={sol.iconName} className="w-4 h-4 shrink-0 text-[#2DD4BF]" />
+                    ),
+                  }))}
+                  index={solutionTabs.index}
+                  progress={solutionTabs.progress}
+                  onSelect={solutionTabs.select}
+                  ariaLabel="AI Automation Solutions"
+                  prompt="Automate anything..."
+                  layoutId="solutionTabSurface"
+                />
+              </div>
+
+              <div className="lg:col-span-7 relative">
+                <AnimatePresence mode="popLayout" initial={false}>
+                  <motion.div
+                    key={activeSol.id}
+                    initial={{ opacity: 0, y: 28, filter: 'blur(8px)' }}
+                    animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+                    exit={{ opacity: 0, y: -28, filter: 'blur(8px)' }}
+                    transition={{ duration: 0.45, ease: EASE_OUT }}
+                    className="rounded-3xl bg-[#0F1421] border border-white/10 p-5 sm:p-6 flex flex-col gap-5"
+                  >
+                    <div className="relative rounded-2xl overflow-hidden border border-white/10 bg-[#0B0F19]">
+                      <motion.div
+                        initial={{ scale: 1.1 }}
+                        animate={{ scale: 1 }}
+                        transition={{ duration: 1.2, ease: EASE_OUT }}
+                      >
+                        <ResilientImage
+                          src={activeSol.image}
+                          alt={`${activeSol.label} 3D visual`}
+                          className="w-full h-52 sm:h-60 object-cover"
+                          fallbackTitle={activeSol.label}
+                          fallbackSubtitle={activeSol.tagline}
+                          darkFallback
+                        />
+                      </motion.div>
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/40 to-transparent" />
+                      <div className="absolute bottom-4 left-4 right-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                        <div>
+                          <span className="font-label text-xs uppercase tracking-wider text-[#5B7BFF]">
+                            Autonomous Agent Pipeline
+                          </span>
+                          <h3 className="font-display text-2xl font-bold text-white mt-0.5">
+                            {activeSol.label}
+                          </h3>
+                        </div>
+                        <div className="sm:text-right shrink-0">
+                          <p className="font-display text-2xl sm:text-3xl font-extrabold text-[#2DD4BF] tabular-nums leading-none">
+                            {activeSol.outcomeStat}
+                          </p>
+                          <p className="text-xs text-[#C5D3E8] mt-1">{activeSol.outcomeLabel}</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* On desktop the tagline already shows under the active tab. */}
+                    <p className="lg:hidden text-base text-[#C5D3E8]">{activeSol.tagline}</p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                      <motion.div
+                        initial={{ opacity: 0, y: 12 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: 0.12, ease: EASE_OUT }}
+                        className="p-4 rounded-2xl bg-[#090D17] border border-white/10"
+                      >
+                        <span className="font-label text-[11px] uppercase tracking-wider text-[#A3B8CC]">
+                          01. Trigger
+                        </span>
+                        <p className="text-sm text-white mt-1">{activeSol.trigger}</p>
+                      </motion.div>
+                      <motion.div
+                        initial={{ opacity: 0, y: 12 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: 0.22, ease: EASE_OUT }}
+                        className="p-4 rounded-2xl bg-[#090D17] border border-[#2DD4BF]/40"
+                      >
+                        <span className="font-label text-[11px] uppercase tracking-wider text-[#2DD4BF]">
+                          02. Agent Action
+                        </span>
+                        <p className="text-sm text-white mt-1">{activeSol.agentAction}</p>
+                      </motion.div>
+                      <motion.div
+                        initial={{ opacity: 0, y: 12 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, delay: 0.32, ease: EASE_OUT }}
+                        className="p-4 rounded-2xl bg-[#090D17] border border-[#5B7BFF]/40"
+                      >
+                        <span className="font-label text-[11px] uppercase tracking-wider text-[#5B7BFF] flex items-center gap-1">
+                          <CheckCircle2 className="w-3.5 h-3.5" aria-hidden="true" />
+                          03. Human Gate
+                        </span>
+                        <p className="text-sm text-white mt-1">{activeSol.humanGate}</p>
+                      </motion.div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/10">
+                      <span className="text-sm text-[#A3B8CC]">
+                        Zero vendor lock-in · Deployed in your private cloud
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onNavigateContact(
+                            'AI or AI agents',
+                            `Looking to deploy ${activeSol.label} inside our workflows.`
+                          )
+                        }
+                        className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                      >
+                        <span>Deploy {activeSol.label}</span>
+                        <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                      </button>
+                    </div>
+                  </motion.div>
+                </AnimatePresence>
+              </div>
             </div>
           </div>
+        </ScrollTabsTrack>
 
+        {/* Discovery Callout Strip */}
+        <div className={`${PANEL_CONTAINER} pt-16 pb-20 sm:pb-28`}>
           <motion.div
-            ref={solutionsStageRef}
-            style={{ scale: stageScale }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.6, ease: EASE_OUT }}
+            className="p-6 sm:p-8 rounded-3xl bg-[#111726] border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
           >
-            <div
-              role="tablist"
-              aria-label="AI Automation Solutions"
-              className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5"
-            >
-              {AUTOMATION_SOLUTIONS.map((sol) => {
-                const isSelected = sol.id === activeSol.id;
-                return (
-                  <button
-                    key={sol.id}
-                    type="button"
-                    role="tab"
-                    aria-selected={isSelected}
-                    onClick={() => setSelectedSolId(sol.id)}
-                    className={`text-left px-4 py-3.5 rounded-2xl border transition-all duration-150 flex items-center justify-between gap-3 cursor-pointer ${
-                      isSelected
-                        ? 'bg-[#1E2024] border-[#FF6B35]/60 text-white'
-                        : 'bg-[#1A1C1F] border-white/10 text-gray-300 hover:border-white/25 hover:text-white'
-                    }`}
-                  >
-                    <div className="flex items-center gap-3 min-w-0">
-                      <SolutionIcon
-                        name={sol.iconName}
-                        className={`w-5 h-5 shrink-0 ${
-                          isSelected ? 'text-[#FF6B35]' : 'text-[#9B87F5]'
-                        }`}
-                      />
-                      <span className="text-sm font-semibold truncate">{sol.label}</span>
-                    </div>
-                    <ArrowRight
-                      className={`w-4 h-4 shrink-0 transition-transform ${
-                        isSelected ? 'text-[#FF6B35] translate-x-0.5' : 'text-gray-500'
-                      }`}
-                      aria-hidden="true"
-                    />
-                  </button>
-                );
-              })}
-            </div>
-
-            <div className="lg:col-span-7 rounded-3xl bg-[#1A1C1F] border border-white/10 p-5 sm:p-7 flex flex-col justify-between gap-5">
-              <AnimatePresence mode="wait">
-                <motion.div
-                  key={activeSol.id}
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: -8 }}
-                  transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
-                  className="flex flex-col gap-5"
-                >
-                  <div className="relative rounded-2xl overflow-hidden border border-white/10 bg-[#121314]">
-                    <ResilientImage
-                      src={activeSol.image}
-                      alt={`${activeSol.label} 3D visual`}
-                      className="w-full h-56 sm:h-68 object-cover"
-                      fallbackTitle={activeSol.label}
-                      fallbackSubtitle={activeSol.tagline}
-                      darkFallback
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#121314] via-[#121314]/40 to-transparent" />
-                    <div className="absolute bottom-4 left-4 right-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
-                      <div>
-                        <span className="font-label text-xs uppercase tracking-wider text-[#FF6B35]">
-                          Autonomous Agent Pipeline
-                        </span>
-                        <h3 className="font-display text-2xl font-bold text-white mt-0.5">
-                          {activeSol.label}
-                        </h3>
-                      </div>
-                      <div className="sm:text-right shrink-0">
-                        <p className="font-display text-2xl sm:text-3xl font-extrabold text-[#9B87F5] tabular-nums leading-none">
-                          {activeSol.outcomeStat}
-                        </p>
-                        <p className="text-xs text-gray-300 mt-1">{activeSol.outcomeLabel}</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <p className="text-base text-gray-300">{activeSol.tagline}</p>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                    <div className="p-4 rounded-2xl bg-[#121314] border border-white/10">
-                      <span className="font-label text-[11px] uppercase tracking-wider text-gray-400">
-                        01. Trigger
-                      </span>
-                      <p className="text-sm text-white mt-1">{activeSol.trigger}</p>
-                    </div>
-                    <div className="p-4 rounded-2xl bg-[#121314] border border-[#9B87F5]/40">
-                      <span className="font-label text-[11px] uppercase tracking-wider text-[#9B87F5]">
-                        02. Agent Action
-                      </span>
-                      <p className="text-sm text-white mt-1">{activeSol.agentAction}</p>
-                    </div>
-                    <div className="p-4 rounded-2xl bg-[#121314] border border-[#FF6B35]/40">
-                      <span className="font-label text-[11px] uppercase tracking-wider text-[#FF6B35] flex items-center gap-1">
-                        <CheckCircle2 className="w-3.5 h-3.5" aria-hidden="true" />
-                        03. Human Gate
-                      </span>
-                      <p className="text-sm text-white mt-1">{activeSol.humanGate}</p>
-                    </div>
-                  </div>
-
-                  <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/10">
-                    <span className="text-sm text-gray-400">
-                      Zero vendor lock-in · Deployed in your private cloud
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        onNavigateContact(
-                          'AI or AI agents',
-                          `Looking to deploy ${activeSol.label} inside our workflows.`
-                        )
-                      }
-                      className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#121314] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
-                    >
-                      <span>Deploy {activeSol.label}</span>
-                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                    </button>
-                  </div>
-                </motion.div>
-              </AnimatePresence>
-            </div>
-          </motion.div>
-
-          {/* Discovery Callout Strip */}
-          <div className="mt-8 p-6 sm:p-8 rounded-3xl bg-[#1A1C1F] border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div className="max-w-2xl space-y-2">
-              <span className="font-label text-xs uppercase tracking-wider text-[#9B87F5]">
+              <span className="font-label text-xs uppercase tracking-wider text-[#2DD4BF]">
                 AI AUTOMATION DISCOVERY
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
                 Not sure where to start? Find your best use cases in weeks.
               </h3>
-              <p className="text-base text-gray-400">
+              <p className="text-base text-[#A3B8CC]">
                 30 to 70% less time and cost on automated work in year one. That is the target we
                 plan against.
               </p>
@@ -447,18 +515,18 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
                     'Requesting an AI Automation Discovery Call to identify highest-ROI agent workflows.'
                   )
                 }
-                className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#121314] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
               >
                 <span>Book A Discovery Call</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
-              <p className="text-xs text-gray-400">
+              <p className="text-xs text-[#A3B8CC]">
                 Free 30-minute call first. NDA before you share anything.
               </p>
             </div>
-          </div>
+          </motion.div>
         </div>
-      </section>
+      </ScrollPanel>
     </>
   );
 }

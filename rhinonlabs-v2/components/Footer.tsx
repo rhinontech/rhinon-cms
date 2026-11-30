@@ -12,7 +12,7 @@ interface FooterProps {
 export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) {
   return (
     <>
-      <footer className="bg-[#121314] text-white pt-14 pb-10 border-t border-white/10">
+      <footer data-nav-theme="dark" className="bg-[#0B0F19] text-white pt-14 pb-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
             <div className="md:col-span-4 flex flex-col gap-3">
@@ -25,7 +25,7 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
                 darkFallback
               />
               <h3 className="font-display text-2xl font-bold text-white">Let&apos;s Connect!</h3>
-              <div className="flex flex-col gap-1.5 text-sm text-gray-400">
+              <div className="flex flex-col gap-1.5 text-sm text-[#A3B8CC]">
                 <a href="#contact" className="hover:text-white transition-colors">
                   Have an idea? Let&apos;s talk
                 </a>
@@ -34,7 +34,7 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
                 </a>
                 <a
                   href="mailto:hello@rhinonlabs.com"
-                  className="text-[#FF6B35] hover:underline font-medium"
+                  className="text-[#5B7BFF] hover:underline font-medium"
                 >
                   hello@rhinonlabs.com
                 </a>
@@ -42,27 +42,27 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
             </div>
 
             <div className="md:col-span-4 flex flex-col gap-1.5">
-              <span className="font-label text-xs uppercase tracking-wider text-gray-500">
+              <span className="font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
                 North America &amp; Europe
               </span>
-              <p className="text-sm text-gray-400">
+              <p className="text-sm text-[#A3B8CC]">
                 Dedicated Staff-Level Engineering Pods operating across US &amp; UK timezones
               </p>
               <p className="text-sm font-medium text-white">San Francisco · New York · London</p>
             </div>
 
             <div className="md:col-span-4 flex flex-col gap-1.5">
-              <span className="font-label text-xs uppercase tracking-wider text-gray-500">
+              <span className="font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
                 Middle East &amp; APAC
               </span>
-              <p className="text-sm text-gray-400">
+              <p className="text-sm text-[#A3B8CC]">
                 AI Architecture &amp; Delivery Centers serving Enterprise Clients in 22+ Countries
               </p>
               <p className="text-sm font-medium text-white">Dubai · Bengaluru · Singapore</p>
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-sm text-gray-400">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-sm text-[#A3B8CC]">
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">AI Services</span>
               <a href="#services" className="hover:text-white">
@@ -177,7 +177,7 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
             </div>
           </div>
 
-          <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-gray-500">
+          <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#7D8DA8]">
             <span>© 2026 RhinonLabs. All rights reserved.</span>
             <div className="flex flex-wrap items-center gap-4">
               <button
@@ -205,7 +205,7 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
       <button
         type="button"
         onClick={() => onNavigateContact()}
-        className="hidden md:inline-flex fixed bottom-6 right-6 z-40 items-center gap-2 px-5 py-3.5 rounded-full bg-[#121314] hover:bg-[#2A2D30] text-white border border-white/15 shadow-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
+        className="hidden md:inline-flex fixed bottom-6 right-6 z-40 items-center gap-2 px-5 py-3.5 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-white border border-white/15 shadow-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
       >
         <MessageSquare className="w-4 h-4" aria-hidden="true" />
         <span>Talk to an expert</span>

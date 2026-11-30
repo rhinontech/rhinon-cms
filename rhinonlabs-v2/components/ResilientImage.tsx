@@ -29,11 +29,11 @@ export function ResilientImage({
         aria-label={alt}
         className={`flex flex-col items-center justify-center text-center p-6 ${
           darkFallback
-            ? 'bg-gradient-to-br from-obsidian via-obsidian-surface to-brand-violet/20 text-dark-on-surface border border-dark-outline-variant'
-            : 'bg-gradient-to-br from-off-white via-light-surface-container to-brand-violet/10 text-ink-primary border border-border-subtle'
+            ? 'bg-gradient-to-br from-obsidian via-obsidian-surface to-brand-indigo/20 text-dark-on-surface border border-dark-outline-variant'
+            : 'bg-gradient-to-br from-off-white via-light-surface-container to-brand-indigo/10 text-ink-primary border border-border-subtle'
         } ${className}`}
       >
-        <Boxes className="w-8 h-8 text-brand-violet mb-2" aria-hidden="true" />
+        <Boxes className="w-8 h-8 text-brand-indigo mb-2" aria-hidden="true" />
         <span className="font-headline text-title-md">{fallbackTitle}</span>
         {fallbackSubtitle && (
           <span
