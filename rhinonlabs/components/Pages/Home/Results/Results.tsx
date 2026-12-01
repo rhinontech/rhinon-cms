@@ -117,13 +117,13 @@ export function Results() {
 
                     {/* Weekly — gauge */}
                     <Tile>
-                        <div className="flex h-full items-center justify-between gap-4 p-6">
-                            <div>
+                        <div className="flex h-full items-center justify-between gap-2 p-6">
+                            <div className="min-w-0">
                                 <Label>Release cadence</Label>
-                                <p className="rx-num mt-3 text-6xl font-semibold tracking-tighter leading-none">Weekly</p>
+                                <p className="rx-num mt-3 text-[42px] xl:text-5xl font-semibold tracking-tighter leading-none">Weekly</p>
                                 <p className="mt-2 text-xs text-white/55">releases to a live staging link</p>
                             </div>
-                            <svg viewBox="0 0 120 70" className="h-20 w-28 shrink-0" aria-hidden="true">
+                            <svg viewBox="0 0 120 70" className="h-14 w-20 shrink-0" aria-hidden="true">
                                 <defs><linearGradient id="rx-gauge" x1="0" x2="1"><stop offset="0" stopColor="#f59e0b" /><stop offset=".5" stopColor="#a26bff" /><stop offset="1" stopColor="#2dd4bf" /></linearGradient></defs>
                                 <path d="M10 60 A 50 50 0 0 1 110 60" fill="none" stroke="url(#rx-gauge)" strokeWidth="8" strokeLinecap="round" />
                                 <g className="rx-needle"><line x1="60" y1="60" x2="60" y2="18" stroke="#fff" strokeWidth="3" strokeLinecap="round" transform="translate(0 0)" /></g>
