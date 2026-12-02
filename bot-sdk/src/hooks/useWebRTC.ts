@@ -3,6 +3,7 @@ import { useRef, useState, useCallback, useEffect } from 'react';
 import { io, Socket } from 'socket.io-client';
 import { getSocketUrl } from '@/services/api';
 
+import { describeMicError } from '@/utils/micError';
 interface IncomingCall {
   from: string;
   fromName: string;
@@ -160,7 +161,7 @@ export const useWebRTC = ({ userId, enabled = true }: UseWebRTCProps): UseWebRTC
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch (err) {
       console.error('Mic access error:', err);
-      alert('Please allow microphone access to accept the call.');
+      alert(describeMicError(err));
       return;
     }
 

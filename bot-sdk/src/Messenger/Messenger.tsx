@@ -46,6 +46,7 @@ import useTracking from '@/utils/useTracking';
 import { useChatLogic } from '@src/screens/ChatScreen/useChatLogic';
 import { getSocketConversationsByUserId } from '@/services/chat/socketService';
 import { ChatHistoryScreen } from '@src/screens';
+import { describeMicError } from '@/utils/micError';
 
 interface MessengerProps {
   config?: SalesziumConfig | null;
@@ -519,7 +520,7 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch (err) {
       console.error('Mic access error:', err);
-      alert('Please allow microphone access to accept the call.');
+      alert(describeMicError(err));
       return;
     }
 
