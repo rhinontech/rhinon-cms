@@ -72,7 +72,9 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=()",
+            // microphone=(self): the Rhinon chat widget needs the mic to accept agent voice
+            // calls; "()" blocked it outright, overriding the visitor's browser permission.
+            value: "camera=(), microphone=(self), geolocation=()",
           },
           {
             key: "Cross-Origin-Opener-Policy",
