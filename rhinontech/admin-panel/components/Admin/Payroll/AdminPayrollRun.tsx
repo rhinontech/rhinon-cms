@@ -257,7 +257,7 @@ export function AdminPayrollRun() {
                   Last working day falls within this period for: {exiting.map((e) => e.fullName).join(", ")}
                 </p>
                 <Link href={`/${roleSlug}/payroll/settlements`} className="text-xs text-purple-900 dark:text-purple-200 underline mt-1 block">
-                  Pay them via Final Settlements →
+                  Pay them via Full & final →
                 </Link>
               </div>
             </div>

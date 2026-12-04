@@ -222,6 +222,8 @@ The last two rows are the product's honest strengths. The first six are where a 
 
 ### Priority 1: landing and navigation (user feedback)
 
+> Profiles and per-job Home: plan and build status in [PROFILES_AND_HOME_PLAN.md](PROFILES_AND_HOME_PLAN.md) (2026-12-05).
+
 > "The product is nice, but the user experience is very bad. People should land on the dashboard and know exactly what to do, without being confused about what is where." (Feedback received 25 November 2026.)
 
 That sentence describes two problems:

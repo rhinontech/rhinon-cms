@@ -256,7 +256,7 @@ export function Sidebar() {
 
   const sections = NAV_SECTIONS.map((section) => ({
     ...section,
-    links: section.items.filter((entry) => has(...entry.permissions) && !disabled.includes(entry.key)).map(toLink).filter(Boolean) as NavLink[],
+    links: section.items.filter((entry) => has(...entry.permissions) && !disabled.includes(MODULES[entry.key]?.parent ?? entry.key)).map(toLink).filter(Boolean) as NavLink[],
   })).filter((section) => section.links.length > 0);
 
   // The platform's own modules: the workspace list keys on being the platform's

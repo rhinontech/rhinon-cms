@@ -17,7 +17,7 @@ import { usePermissions } from "@/context/PermissionsContext";
  *
  * These used to be a single "Team" menu of up to 28 items. Each sidebar item
  * now gets only its own pages, and every URL stays where it was:
- * - people:      HR & People — directory, hiring, documents
+ * - people:      Employees — directory, hiring, documents
  * - time:        Attendance & Leave
  * - performance: Performance
  *
@@ -76,7 +76,7 @@ export function TeamSubNav({ section }: { section: "people" | "time" | "performa
           ]
         : []),
     ];
-    return <CollapsibleSubNav title="HR & People" items={items} />;
+    return <CollapsibleSubNav title="Employees" items={items} />;
   }
 
   if (section === "time") {
@@ -95,10 +95,10 @@ export function TeamSubNav({ section }: { section: "people" | "time" | "performa
                 ...(has("attendance:write", "employees:read")
                   ? [
                       { label: "Logs", href: `${attendanceBase}/logs`, icon: <TbCalendarStats size={16} /> },
-                      { label: "Approvals", href: `${attendanceBase}/approvals`, icon: <TbUsers size={16} /> },
+                      { label: "Corrections", href: `${attendanceBase}/approvals`, icon: <TbUsers size={16} /> },
                     ]
                   : []),
-                { label: "Attendance rules", href: `${attendanceBase}/governance`, icon: <TbTarget size={16} /> },
+                { label: "Shifts & rules", href: `${attendanceBase}/governance`, icon: <TbTarget size={16} /> },
               ],
             } satisfies SubNavItem,
           ]
@@ -115,7 +115,7 @@ export function TeamSubNav({ section }: { section: "people" | "time" | "performa
                 ? [
                     { label: "Overview", href: leaveBase, icon: <TbCalendarOff size={16} /> },
                     { label: "All requests", href: `${leaveBase}/requests`, icon: <TbCalendarEvent size={16} /> },
-                    { label: "Team calendar", href: `${leaveBase}/calendar`, icon: <TbCalendarStats size={16} /> },
+                    { label: "Leave calendar", href: `${leaveBase}/calendar`, icon: <TbCalendarStats size={16} /> },
                     { label: "Approvals", href: `${leaveBase}/approvals`, icon: <TbCheck size={16} /> },
                     { label: "Policies", href: `${leaveBase}/policies`, icon: <TbTarget size={16} /> },
                   ]
@@ -136,8 +136,8 @@ export function TeamSubNav({ section }: { section: "people" | "time" | "performa
     { label: "My reviews", href: `${performanceBase}/reviews`, icon: <TbStar size={18} /> },
     ...(isPerformanceAdmin
       ? [
-          { label: "Team", href: `${performanceBase}/team`, icon: <TbUsers size={18} /> },
-          { label: "Cycles", href: `${performanceBase}/cycles`, icon: <TbRefresh size={18} /> },
+          { label: "My team's reviews", href: `${performanceBase}/team`, icon: <TbUsers size={18} /> },
+          { label: "Review cycles", href: `${performanceBase}/cycles`, icon: <TbRefresh size={18} /> },
         ]
       : []),
   ];

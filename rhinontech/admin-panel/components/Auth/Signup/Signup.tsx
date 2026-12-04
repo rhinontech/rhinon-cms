@@ -1,6 +1,5 @@
 "use client";
 import { cn } from "@/lib/utils";
-import { Card, CardContent } from "@/components/ui/card";
 import adminImages from "@/constants/admin/images";
 import Cookies from "js-cookie";
 import Image from "next/image";
@@ -124,7 +123,7 @@ export function Signup({ className, ...props }: React.ComponentProps<"div">) {
       // The API key is shown once. Hand it to the Developers screen rather than
       // dropping it on the floor between here and the dashboard.
       if (data.apiKey) sessionStorage.setItem("rhinon.newApiKey", data.apiKey);
-      window.location.href = `/${data.roleSlug}/dashboard`;
+      window.location.href = `/${data.roleSlug}/setup`;
     } catch {
       setError("Something went wrong. Please try again.");
     } finally {
@@ -134,16 +133,16 @@ export function Signup({ className, ...props }: React.ComponentProps<"div">) {
 
   return (
     <div className={cn("flex flex-col gap-6", className)} {...props}>
-      <Card className="glass-modal border-0">
-        <CardContent className="p-6 sm:p-8">
+      {/* On the page itself, not in a card: the left column is already the form's space. */}
+      <div>
           <div className="flex flex-col gap-7">
-            <div className="flex flex-col items-center text-center">
-              <div className="mb-5 flex h-14 w-full items-center justify-center">
+            <div className="flex flex-col">
+              <div className="mb-6 flex h-12 items-center">
                 <Image
                   src={adminImages.Logo_Rhinon_Tech_Dark}
                   alt="Rhinon Tech"
                   priority
-                  className="h-12 w-auto object-contain"
+                  className="h-10 w-auto object-contain"
                 />
               </div>
               <h1 className="text-2xl font-semibold text-foreground">Create your workspace</h1>
@@ -281,7 +280,7 @@ export function Signup({ className, ...props }: React.ComponentProps<"div">) {
                 {loading ? "Creating workspace..." : "Create workspace"}
               </Button>
 
-              <p className="text-center text-sm text-muted-foreground">
+              <p className="text-sm text-muted-foreground">
                 Already have an account?{" "}
                 <Link
                   href="/auth/login"
@@ -292,9 +291,8 @@ export function Signup({ className, ...props }: React.ComponentProps<"div">) {
               </p>
             </form>
           </div>
-        </CardContent>
-      </Card>
-      <div className="text-muted-foreground text-center text-xs text-balance">
+      </div>
+      <div className="text-muted-foreground text-xs text-balance">
         We will email a confirmation link to the address above. Sending from your workspace switches on once you click it.
       </div>
     </div>

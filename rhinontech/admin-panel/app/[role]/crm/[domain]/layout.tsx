@@ -17,7 +17,7 @@ function CrmDomainNav({ children }: { children: React.ReactNode }) {
 
   const items = [
     { label: "Leads", href: base, icon: <TbUsers size={18} />, exact: true },
-    { label: "Accounts", href: `${base}/accounts`, icon: <TbBuilding size={18} /> },
+    { label: "Companies", href: `${base}/accounts`, icon: <TbBuilding size={18} /> },
     // One "Deals" item: the board and the list are two views of the same deals,
     // switched from the page header rather than shown as two different things.
     { label: "Deals", href: `${base}/pipeline`, icon: <TbLayoutKanban size={18} />, match: [`${base}/deals`] },

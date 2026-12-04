@@ -279,7 +279,7 @@ export function WorkChangesPage() {
           <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
             <SubNavToggle />
             <div className="min-w-0">
-              <h1 className="text-base font-semibold tracking-tight text-foreground truncate">Changes & Bugs</h1>
+              <h1 className="text-base font-semibold tracking-tight text-foreground truncate">Client requests</h1>
               <p className="hidden text-xs text-muted-foreground sm:block truncate">Project-wise grid for client-reported issues and requested changes.</p>
             </div>
           </div>

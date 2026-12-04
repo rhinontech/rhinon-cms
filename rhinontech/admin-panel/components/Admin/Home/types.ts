@@ -1,5 +1,32 @@
 /** GET /home/summary — mirrors HomeSummary in backend/src/services/homeSummary.ts. */
+export type HomeTab = "overview" | "me" | "sell" | "deliver" | "people";
+export type Profile = "sell" | "deliver" | "people";
+
+export interface DeskItem {
+  id: string;
+  title: string;
+  subtitle?: string | null;
+  at?: string | null;
+}
+
+/** One "Needs you" row: the server sends the numbers, the client owns the words and the link. */
+export interface DeskRow {
+  key: string;
+  count: number;
+  items?: DeskItem[];
+  meta?: Record<string, string | number | null>;
+}
+
+export interface Desk {
+  tab: Exclude<HomeTab, "overview">;
+  rows: DeskRow[];
+  kpis: Array<{ key: string; value: number }>;
+  latestPayslip?: { id: string; month: number; year: number } | null;
+}
+
 export interface HomeSummary {
+  tabs: { available: HomeTab[]; current: HomeTab };
+  desk: Desk | null;
   attention: {
     leaveApprovals?: number;
     attendanceApprovals?: number;
@@ -25,10 +52,16 @@ export interface HomeSummary {
 
 export type Goal = "sell" | "deliver" | "team";
 
-export type SetupStep = "verifyEmail" | "inviteTeam" | "importContacts" | "firstCampaign" | "firstProject" | "installChatbot" | "leaveTypes";
+export type SetupStep =
+  | "verifyEmail" | "inviteTeam" | "importContacts" | "firstCampaign" | "firstProject" | "installChatbot" | "leaveTypes"
+  | "importPeople" | "workRules" | "salarySetup" | "sharePortal";
 
 export interface SetupState {
   goal: Goal | null;
+  profiles: Profile[] | null;
+  teamSize: string | null;
+  completedAt: string | null;
+  skippedAt: string | null;
   dismissed: boolean;
   chatbotAllowed: boolean;
   steps: Record<SetupStep, boolean>;

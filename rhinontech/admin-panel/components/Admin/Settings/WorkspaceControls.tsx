@@ -11,6 +11,7 @@ import { apiFetch } from "@/lib/api";
 import { usePermissions } from "@/context/PermissionsContext";
 import { MODULES, NAV_SECTIONS } from "@/components/Admin/Common/navConfig";
 import { SettingsCard } from "@/components/Admin/Settings/parts";
+import { PROFILES } from "@/lib/profiles";
 
 /**
  * Switch off the modules this workspace doesn't use. A sales team shouldn't
@@ -38,13 +39,30 @@ export function ModuleSwitches() {
   };
 
   return (
-    <SettingsCard title="Modules" description="Turn off what your team doesn't use. It disappears from the menu, Home and search for everyone; you can turn it back on any time.">
+    <SettingsCard title="Modules" description="Choose what this workspace runs on Rhinon. What you turn off leaves the menu, Home and search for everyone. Nothing is deleted, and you can turn it back on any time.">
       <div className="grid gap-4 sm:grid-cols-3">
-        {NAV_SECTIONS.map((section) => (
-          <div key={section.key}>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">{section.label}</p>
+        {NAV_SECTIONS.map((section) => {
+          // Items that live inside another module (Hiring in Employees) switch with it.
+          const items = section.items.filter((item) => !MODULES[item.key].parent);
+          const keys = items.map((item) => item.key);
+          const anyOn = keys.some((k) => !off.includes(k));
+          const profile = PROFILES.find((p) => p.key === section.key);
+          return (
+          <div key={section.key} className="rounded-lg border border-border/70 p-3">
+            <div className="mb-3 flex items-start justify-between gap-3 border-b border-border/60 pb-3">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{section.label}</p>
+                {profile && <p className="text-sm font-medium text-foreground">{profile.title}</p>}
+              </div>
+              <Switch
+                checked={anyOn}
+                disabled={saving}
+                onCheckedChange={(on) => save(on ? off.filter((k) => !keys.includes(k)) : [...new Set([...off, ...keys])])}
+                aria-label={`All of ${section.label} on or off`}
+              />
+            </div>
             <ul className="space-y-2">
-              {section.items.map((item) => (
+              {items.map((item) => (
                 <li key={item.key} className="flex items-center justify-between gap-3">
                   <span className="text-sm">{MODULES[item.key].label}</span>
                   <Switch
@@ -57,7 +75,8 @@ export function ModuleSwitches() {
               ))}
             </ul>
           </div>
-        ))}
+          );
+        })}
       </div>
     </SettingsCard>
   );

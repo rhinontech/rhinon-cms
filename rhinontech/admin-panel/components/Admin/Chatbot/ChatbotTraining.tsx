@@ -131,7 +131,7 @@ export function ChatbotTraining() {
 
   if (missing) {
     return (
-      <PageShell title="Training">
+      <PageShell title="Knowledge">
         <Notice tone="info">
           Create the chatbot first. <Link href={base} className="font-medium underline underline-offset-2">Go to Overview →</Link>
         </Notice>
@@ -142,7 +142,7 @@ export function ChatbotTraining() {
   return (
     <PageShell
       width="wide"
-      title="Training"
+      title="Knowledge"
       subtitle="What the bot answers from. It never makes up facts beyond these."
       actions={
         canEdit && (

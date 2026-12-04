@@ -17,7 +17,7 @@ function ChatbotDomainNav({ children }: { children: React.ReactNode }) {
     { label: "Tickets", href: `${base}/tickets`, icon: <TbTicket size={18} /> },
     { label: "Help center", href: `${base}/help`, icon: <TbBook2 size={18} /> },
     { label: "Pop-ups", href: `${base}/campaigns`, icon: <TbSpeakerphone size={18} /> },
-    { label: "Training", href: `${base}/training`, icon: <TbSchool size={18} /> },
+    { label: "Knowledge", href: `${base}/training`, icon: <TbSchool size={18} /> },
     { label: "Appearance", href: `${base}/appearance`, icon: <TbBrush size={18} /> },
     { label: "Forms", href: `${base}/forms`, icon: <TbForms size={18} /> },
   ];

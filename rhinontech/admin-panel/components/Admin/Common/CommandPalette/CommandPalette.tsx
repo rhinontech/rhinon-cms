@@ -41,7 +41,7 @@ interface JumpTarget {
 const RECORD_GROUPS: Array<{ type: RecordType; heading: string; icon: IconType }> = [
   { type: "lead", heading: "Leads", icon: TbUser },
   { type: "deal", heading: "Deals", icon: TbCurrencyRupee },
-  { type: "account", heading: "Accounts", icon: TbBuilding },
+  { type: "account", heading: "Companies", icon: TbBuilding },
   { type: "project", heading: "Projects", icon: TbBriefcase },
   { type: "task", heading: "Tasks", icon: TbCheckbox },
   { type: "person", heading: "People", icon: TbUsers },
@@ -130,7 +130,7 @@ export function CommandPalette() {
     if (has(...APPROVAL_PERMISSIONS)) add("approvals", "Approvals", "Leave, attendance and reimbursements", hrefFor("approvals"), "approve requests pending");
     for (const section of NAV_SECTIONS) {
       for (const entry of section.items) {
-        if (!has(...entry.permissions) || disabled.includes(entry.key)) continue;
+        if (!has(...entry.permissions) || disabled.includes(MODULES[entry.key]?.parent ?? entry.key)) continue;
         const route = entryRoute(entry, has);
         if (route) add(entry.key, MODULES[entry.key].label, section.label, hrefFor(route), entry.description);
       }

@@ -2,7 +2,7 @@
 
 import { apiFetch } from "@/lib/api";
 
-type ClientEvent = "upgrade_clicked" | "search_used" | "home_attention_clicked" | "home_quick_action";
+type ClientEvent = "upgrade_clicked" | "search_used" | "home_attention_clicked" | "home_quick_action" | "home_tab" | "home_inline_action" | "home_shortcut";
 
 /**
  * Records a product event (first-party, see backend services/productEvents.ts).

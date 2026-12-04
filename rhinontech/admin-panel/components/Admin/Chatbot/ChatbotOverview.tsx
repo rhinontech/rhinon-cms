@@ -304,7 +304,7 @@ export function ChatbotOverview() {
           {/* Shortcuts */}
           <div className="grid gap-3 sm:grid-cols-3">
             <Shortcut href={`${base}/chats`} icon={<TbMessages size={18} />} title="Live chats" body="Read conversations and take over from the bot." />
-            <Shortcut href={`${base}/training`} icon={<TbSchool size={18} />} title="Training" body="The websites, documents and notes it answers from." />
+            <Shortcut href={`${base}/training`} icon={<TbSchool size={18} />} title="Knowledge" body="The websites, documents and notes it answers from." />
             <Shortcut href={`${base}/appearance`} icon={<TbBrush size={18} />} title="Appearance" body="Name, colour, greeting and tone of voice." />
           </div>
 

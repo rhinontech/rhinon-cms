@@ -8,6 +8,7 @@ import { Role } from "../models/Role";
 import { sequelize } from "../config/database";
 import { auditRequest, clientIp } from "../services/audit";
 import { generateApiKey } from "../services/orgProvisioning";
+import { SWITCHABLE_MODULES } from "../config/profiles";
 import {
   streamWorkspaceExport, scheduleDeletion, cancelDeletion, deletionState, DELETION_GRACE_DAYS,
 } from "../services/workspaceLifecycle";
@@ -52,8 +53,6 @@ router.get("/deletion", requireOwner, async (req: AuthRequest, res: Response) =>
   res.json(deletionState(org));
 });
 
-/** Modules an owner may switch off. Home, Settings and the platform's own modules always stay. */
-const SWITCHABLE_MODULES = ["crm", "outreach", "inbox", "chatbot", "analytics", "work", "chat", "meetings", "pages", "employees", "attendance", "payroll", "performance"];
 
 /**
  * PUT /workspace/modules — hide modules this workspace doesn't use, so a sales

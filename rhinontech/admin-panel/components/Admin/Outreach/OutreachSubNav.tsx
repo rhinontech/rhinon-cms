@@ -34,13 +34,13 @@ export function OutreachSubNav() {
       isCollapsible: true,
       isExpanded: pathname.startsWith(sequences),
       children: [
-        { label: "Workflows", href: `${sequences}/workflows`, icon: <TbGitBranch size={16} />, exact: false },
-        { label: "Enrollments", href: `${sequences}/enrollments`, icon: <TbUserCheck size={16} />, exact: false },
+        { label: "Sequences", href: `${sequences}/workflows`, icon: <TbGitBranch size={16} />, exact: false },
+        { label: "Enrolled leads", href: `${sequences}/enrollments`, icon: <TbUserCheck size={16} />, exact: false },
         { label: "Settings", href: `${sequences}/settings`, icon: <TbSettings size={16} />, exact: false },
       ],
     },
     { label: "Lists", href: `${outreach}/contacts`, icon: <TbUsersGroup size={18} /> },
-    { label: "LinkedIn", href: `${outreach}/publishing`, icon: <TbBrandLinkedin size={18} /> },
+    { label: "LinkedIn posts", href: `${outreach}/publishing`, icon: <TbBrandLinkedin size={18} /> },
     // Hidden — nobody uses these. The pages and their routes still exist, so
     // adding them here brings them straight back:
     // { label: "Manual send", href: `${outreach}/manual`, icon: <TbMailOpened size={18} /> },

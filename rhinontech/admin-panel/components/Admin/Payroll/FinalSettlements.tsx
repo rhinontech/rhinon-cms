@@ -191,7 +191,7 @@ export function FinalSettlements() {
       <div className="sticky top-0 z-10 flex items-center gap-4 h-16 px-5 border-b border-border glass-header">
         <SubNavToggle />
         <div>
-          <h1 className="text-base font-semibold tracking-tight">Final Settlements</h1>
+          <h1 className="text-base font-semibold tracking-tight">Full & final settlement</h1>
           <p className="text-xs text-muted-foreground">Pro-rated exit-month pay for offboarded members</p>
         </div>
       </div>

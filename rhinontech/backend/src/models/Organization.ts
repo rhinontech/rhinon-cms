@@ -47,8 +47,19 @@ export interface OrganizationSettings {
   termsAcceptedBy?: string;
   /** Set when the owner asks for a different plan; cleared once platform staff change it. */
   upgradeRequest?: { plan: string; note: string | null; at: string; by: string };
-  /** First-run Home: what the owner said they want to do first, and whether they hid the checklist. */
-  onboarding?: { goal?: "sell" | "deliver" | "team"; answeredAt?: string; dismissedAt?: string };
+  /**
+   * First run. `profiles` and `teamSize` come from the setup page (Sell / Deliver / People cards);
+   * `goal` is the older single "what do you want to do first?" answer, still read as a fallback.
+   */
+  onboarding?: {
+    goal?: "sell" | "deliver" | "team";
+    answeredAt?: string;
+    dismissedAt?: string;
+    profiles?: ("sell" | "deliver" | "people")[];
+    teamSize?: "solo" | "2-5" | "6-20" | "21-50" | "50+";
+    completedAt?: string;
+    skippedAt?: string;
+  };
   /** Set by platform staff to stop this workspace's outgoing mail (abuse response). */
   sendingPaused?: boolean;
   /** Sidebar modules the owner switched off for this workspace. */

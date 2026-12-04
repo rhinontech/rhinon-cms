@@ -146,7 +146,7 @@ export function SettingsAccounts() {
     (["inbox", "campaigns", "tickets"] as Module[]).some((m) => state?.preferences[m] === p);
 
   return (
-    <SettingsFrame title="Accounts" description="Your mailboxes and calendars, and which address each part of the platform uses">
+    <SettingsFrame title="Connected accounts" description="Your mailboxes and calendars, and which address each part of the platform uses">
       {error && <Notice tone="danger">{error}</Notice>}
       {!state && !error && <LoadingRows rows={3} />}
 

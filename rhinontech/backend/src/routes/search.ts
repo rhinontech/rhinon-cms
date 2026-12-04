@@ -1,6 +1,7 @@
 import { Router, Response } from "express";
 import { authenticate, requireInternal, AuthRequest } from "../middleware/authenticate";
 import { searchWorkspace } from "../services/search";
+import { workspaceContext } from "../services/homeTabs";
 
 /** GET /search?q= — the ⌘K search box. Internal staff only. */
 const router = Router();
@@ -17,7 +18,7 @@ router.get("/", async (req: AuthRequest, res: Response) => {
     return;
   }
   try {
-    res.json({ query: q, results: await searchWorkspace(req, q) });
+    res.json({ query: q, results: await searchWorkspace(req, q, (await workspaceContext(req)).disabled) });
   } catch (err) {
     console.error("[Search] failed:", err instanceof Error ? err.message : err);
     res.status(500).json({ message: "Search failed" });

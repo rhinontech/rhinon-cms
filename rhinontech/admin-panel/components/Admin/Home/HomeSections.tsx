@@ -12,7 +12,7 @@ import type { DashboardStats, HomeSummary } from "./types";
 
 /* ------------------------------------------------------------------ */
 
-function Card({ title, icon, action, children, testId, className }: { title: string; icon: React.ReactNode; action?: React.ReactNode; children: React.ReactNode; testId?: string; className?: string }) {
+export function Card({ title, icon, action, children, testId, className }: { title: string; icon: React.ReactNode; action?: React.ReactNode; children: React.ReactNode; testId?: string; className?: string }) {
   return (
     <section className={cn("overflow-hidden rounded-xl glass-card", className)} data-testid={testId}>
       <div className="flex items-center gap-2 border-b border-border px-5 py-3">
@@ -25,7 +25,7 @@ function Card({ title, icon, action, children, testId, className }: { title: str
   );
 }
 
-function SkeletonRows({ rows = 3 }: { rows?: number }) {
+export function SkeletonRows({ rows = 3 }: { rows?: number }) {
   return (
     <div className="space-y-3 p-5" aria-hidden>
       {Array.from({ length: rows }).map((_, i) => (

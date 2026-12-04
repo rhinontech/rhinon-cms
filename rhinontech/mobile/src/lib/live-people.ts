@@ -21,14 +21,17 @@ function syncToday() {
   } as never);
 }
 
-type ApiMe = ApiUser & { permissions?: string[]; role?: { name: string; slug: string } | null; organization?: { name: string; isPlatform?: boolean }; annualCompensation?: string; annualVariablePay?: string; bankAccountNumber?: string | null; pan?: string | null; pfUanNumber?: string | null };
+type ApiMe = ApiUser & { permissions?: string[]; role?: { name: string; slug: string } | null; organization?: { name: string; isPlatform?: boolean; disabledModules?: string[] }; annualCompensation?: string; annualVariablePay?: string; bankAccountNumber?: string | null; pan?: string | null; pfUanNumber?: string | null };
 
 const LEVEL: Record<string, Role> = { superadmin: "admin", admin: "admin", hr: "hr", manager: "manager", employee: "employee" };
 const DIRECT = ["dashboard", "inbox", "chat", "work", "pages", "meetings", "attendance", "leave", "payroll", "performance", "documents", "crm", "outreach", "chatbot", "analytics", "settings"];
 const PLATFORM_ONLY = new Set(["ideas", "content", "analytics"]);
 
+/** Modules that live inside another one switch off with it, as on the web (Leave in Attendance, Hiring in Employees). */
+const SWITCHED_WITH: Record<string, string> = { leave: "attendance", documents: "employees", hiring: "employees", people: "employees" };
+
 /** The app's resources (approvals, hiring, audit…) don't map 1:1 onto the API's `resource:action` grants. */
-function permsFor(all: boolean, granted: Set<string>, platform: boolean): Record<string, Perm> {
+function permsFor(all: boolean, granted: Set<string>, platform: boolean, disabled: Set<string> = new Set()): Record<string, Perm> {
   const can = (res: string, kind: "read" | "write") => all || granted.has(`${res}:${kind}`);
   const out: Record<string, Perm> = {};
   for (const r of DIRECT) out[r] = { read: can(r, "read") || can(r, "write"), write: can(r, "write") };
@@ -39,6 +42,8 @@ function permsFor(all: boolean, granted: Set<string>, platform: boolean): Record
   out.ideas = { read: platform && all, write: platform && all };
   out.content = { read: platform && (all || can("content", "read")), write: platform && (all || can("content", "write")) };
   if (!platform) for (const r of PLATFORM_ONLY) out[r] = { read: false, write: false };
+  // A module the owner switched off is off on the phone too: every screen and tile that checks access hides it.
+  for (const r of Object.keys(out)) if (disabled.has(r) || disabled.has(SWITCHED_WITH[r] ?? "")) out[r] = { read: false, write: false };
   return out;
 }
 
@@ -55,7 +60,7 @@ async function syncMe() {
   const level = LEVEL[slug] ?? "manager";
   ROLE_LABEL[level] = me.role?.name ?? ROLE_LABEL[level];
   const perms = defaultPerms();
-  perms[level] = permsFor(slug === "superadmin", new Set(me.permissions ?? []), !!me.organization?.isPlatform);
+  perms[level] = permsFor(slug === "superadmin", new Set(me.permissions ?? []), !!me.organization?.isPlatform, new Set(me.organization?.disabledModules ?? []));
   hydrate({ role: level, perms, isPlatformOrg: !!me.organization?.isPlatform });
   // pay details, masked: the phone never holds a full bank or PAN number
   const last = (v?: string | null, n = 4) => (v ? v.slice(-n) : "");

@@ -20,7 +20,7 @@ function WorkLayoutContent({ children }: { children: React.ReactNode }) {
     { label: "Tasks", href: `${base}/tasks`, icon: <TbCheckbox size={18} /> },
     { label: "Sprints", href: `${base}/sprints`, icon: <TbRocket size={18} /> },
     { label: "Weekly Plan", href: `${base}/plan`, icon: <TbCalendarWeek size={18} /> },
-    { label: "Changes & Bugs", href: `${base}/changes`, icon: <TbLayoutKanban size={18} /> },
+    { label: "Client requests", href: `${base}/changes`, icon: <TbLayoutKanban size={18} /> },
     { label: "Teams", href: `${base}/teams`, icon: <TbUsersGroup size={18} /> },
     // GitHub tracking is platform-only for now; the API enforces it too.
     ...(organization?.isPlatform ? [{ label: "Commits", href: `${base}/commits`, icon: <TbGitCommit size={18} /> }] : []),

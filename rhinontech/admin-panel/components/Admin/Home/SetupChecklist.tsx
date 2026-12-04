@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { useState } from "react";
 import { toast } from "sonner";
-import { TbArrowRight, TbBriefcase, TbCheck, TbTargetArrow, TbUsers, TbX } from "react-icons/tb";
+import { TbAdjustmentsHorizontal, TbArrowRight, TbCheck, TbX } from "react-icons/tb";
 import { apiFetch } from "@/lib/api";
 import { cn } from "@/lib/utils";
-import type { Goal, SetupState, SetupStep } from "./types";
+import type { Goal, Profile, SetupState, SetupStep } from "./types";
 
 const STEP_COPY: Record<SetupStep, { title: string; body: string }> = {
   verifyEmail: { title: "Confirm your email", body: "Sending switches on once you click the link we emailed you. You can resend it from the banner at the top." },
@@ -16,9 +16,13 @@ const STEP_COPY: Record<SetupStep, { title: string; body: string }> = {
   firstProject: { title: "Create your first project", body: "Plan the work in tasks, then share a portal with your client." },
   installChatbot: { title: "Put the AI chatbot on your website", body: "Train it on your site and paste one line of code." },
   leaveTypes: { title: "Set up leave types", body: "Casual, sick, earned: how many days of each, so your team can request time off." },
+  importPeople: { title: "Add your team", body: "Import a spreadsheet of employees, or add them one by one with their joining dates." },
+  workRules: { title: "Set shifts and attendance rules", body: "Working hours, grace time and weekly offs, so clock-ins and late marks are right." },
+  salarySetup: { title: "Set up salaries", body: "Salary structures for your people, so you can run payroll and send payslips." },
+  sharePortal: { title: "Share a project with a client", body: "Invite a client to the portal, so they follow progress and send requests there." },
 };
 
-/** The checklist follows what the owner said they want to do first. */
+/** The older single answer, before the setup page picked profiles. */
 const ORDER: Record<Goal | "none", SetupStep[]> = {
   sell: ["verifyEmail", "inviteTeam", "importContacts", "firstCampaign", "installChatbot"],
   deliver: ["verifyEmail", "inviteTeam", "firstProject", "importContacts", "installChatbot"],
@@ -26,61 +30,44 @@ const ORDER: Record<Goal | "none", SetupStep[]> = {
   none: ["verifyEmail", "inviteTeam", "importContacts", "firstProject", "installChatbot"],
 };
 
+/** The steps each profile adds, in the order a new workspace usually does them. */
+const PROFILE_STEPS: Record<Profile, SetupStep[]> = {
+  sell: ["importContacts", "firstCampaign", "installChatbot"],
+  deliver: ["firstProject", "sharePortal"],
+  people: ["importPeople", "leaveTypes", "workRules", "salarySetup"],
+};
+
 export function stepsFor(setup: SetupState): SetupStep[] {
+  const base: SetupStep[] = setup.profiles?.length
+    ? ["verifyEmail", "inviteTeam", ...setup.profiles.flatMap((p) => PROFILE_STEPS[p])]
+    : ORDER[setup.goal ?? "none"];
   // The chatbot is a paid add-on: no step for something the plan can't do.
-  return ORDER[setup.goal ?? "none"].filter((step) => step !== "installChatbot" || setup.chatbotAllowed);
+  return [...new Set(base)].filter((step) => step !== "installChatbot" || setup.chatbotAllowed);
 }
 
 export function setupComplete(setup: SetupState): boolean {
   return stepsFor(setup).every((step) => setup.steps[step]);
 }
 
-const GOALS: Array<{ goal: Goal; title: string; body: string; icon: React.ReactNode }> = [
-  { goal: "sell", title: "Win clients", body: "CRM, AI outreach and the website chatbot", icon: <TbTargetArrow size={20} /> },
-  { goal: "deliver", title: "Deliver projects", body: "Projects, tasks and a portal for clients", icon: <TbBriefcase size={20} /> },
-  { goal: "team", title: "Run my team", body: "People, attendance, leave and payroll", icon: <TbUsers size={20} /> },
-];
-
-/** "What do you want to do first?" — asked once, on the owner's first visit. */
-export function GoalQuestion({ onAnswer, onSkip }: { onAnswer: (goal: Goal) => void; onSkip: () => void }) {
-  const [saving, setSaving] = useState<Goal | null>(null);
-
-  const choose = async (goal: Goal) => {
-    setSaving(goal);
-    try {
-      await apiFetch("/home/onboarding", { method: "PUT", body: JSON.stringify({ goal }) });
-      onAnswer(goal);
-    } catch (err) {
-      toast.error(err instanceof Error ? err.message : "Could not save that. Please try again.");
-    } finally {
-      setSaving(null);
-    }
-  };
-
+/**
+ * Shown to the owner until they pick what the workspace runs on (the setup
+ * page after signup). Everything stays on until they do.
+ */
+export function TailorCard({ setupHref, onHide }: { setupHref: string; onHide: () => void }) {
   return (
-    <section className="rounded-xl glass-card p-5" data-testid="goal-question">
-      <div className="flex items-start justify-between gap-4">
-        <div>
-          <h2 className="text-base font-semibold text-foreground">What do you want to do first?</h2>
-          <p className="mt-0.5 text-sm text-muted-foreground">We will put the right next steps on this screen. Everything else stays one click away.</p>
-        </div>
-        <button onClick={onSkip} className="shrink-0 rounded-md px-2 py-1 text-xs text-muted-foreground hover:bg-muted hover:text-foreground">Not now</button>
+    <section className="flex flex-wrap items-center gap-4 rounded-xl glass-card p-5" data-testid="tailor-card">
+      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+        <TbAdjustmentsHorizontal size={20} />
+      </span>
+      <div className="min-w-0 flex-1">
+        <h2 className="text-base font-semibold text-foreground">Tailor Rhinon to your team</h2>
+        <p className="mt-0.5 text-sm text-muted-foreground">Pick what you run here (Sell, Deliver or People) and we will hide the rest and give each person a Home for their job.</p>
       </div>
-      <div className="mt-4 grid gap-3 sm:grid-cols-3">
-        {GOALS.map((g) => (
-          <button
-            key={g.goal}
-            onClick={() => choose(g.goal)}
-            disabled={saving !== null}
-            className="group flex items-start gap-3 rounded-xl border border-border bg-card/60 p-4 text-left transition-colors hover:border-primary/50 hover:bg-primary/5 disabled:opacity-60"
-          >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">{g.icon}</span>
-            <span className="min-w-0">
-              <span className="block text-sm font-semibold text-foreground">{saving === g.goal ? "Saving…" : g.title}</span>
-              <span className="mt-0.5 block text-xs text-muted-foreground">{g.body}</span>
-            </span>
-          </button>
-        ))}
+      <div className="flex items-center gap-2">
+        <button onClick={onHide} className="rounded-md px-3 py-1.5 text-xs text-muted-foreground hover:bg-muted hover:text-foreground">Not now</button>
+        <Link href={setupHref} prefetch={false} className="inline-flex items-center gap-1 rounded-lg bg-primary px-3.5 py-2 text-xs font-semibold text-primary-foreground hover:bg-primary/90">
+          Choose <TbArrowRight size={13} />
+        </Link>
       </div>
     </section>
   );

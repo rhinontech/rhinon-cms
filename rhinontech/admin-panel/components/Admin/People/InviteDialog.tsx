@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { NativeSelect } from "@/components/ui/native-select";
 import { apiFetch } from "@/lib/api";
+import { ROLE_HOME } from "@/lib/profiles";
 
 interface RoleOption { id: string; name: string; slug: string }
 
@@ -68,7 +69,13 @@ export function InviteDialog({ open, onClose, roles, onInvited }: { open: boolea
             <NativeSelect id="invite-role" value={chosen} onChange={(e) => setRoleId(e.target.value)} className="rounded-md border border-input bg-transparent px-3 py-2 text-sm">
               {options.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
             </NativeSelect>
-            <p className="text-xs text-muted-foreground">Decides what they can see. Change a role's access in Settings → Roles & Permissions.</p>
+            <p className="text-xs text-muted-foreground">
+              {(() => {
+                const home = ROLE_HOME[options.find((r) => r.id === chosen)?.slug ?? ""];
+                return home ? `Their Home opens on ${home}. ` : "";
+              })()}
+              Decides what they can see. Change a role's access in Settings → Roles & Permissions.
+            </p>
           </div>
         </form>
         <DialogFooter>

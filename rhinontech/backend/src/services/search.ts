@@ -4,6 +4,7 @@ import { hasPermission, type AuthRequest } from "../middleware/authenticate";
 import { mergeWhere, projectScopedWhere, projectVisibilityWhere } from "./workAccess";
 import { getVisiblePageIds } from "./pageAccess";
 import { scopeToOwner } from "./crmScope";
+import { moduleOn } from "../config/profiles";
 
 /** A CRM search obeys the same record scope as the CRM lists (own + unassigned without crm:viewAll). */
 function crmScoped(req: AuthRequest, where: Record<string | symbol, unknown>) {
@@ -48,12 +49,14 @@ async function safe<T>(label: string, run: () => Promise<T[]>): Promise<T[]> {
   }
 }
 
-export async function searchWorkspace(req: AuthRequest, query: string): Promise<SearchResult[]> {
+export async function searchWorkspace(req: AuthRequest, query: string, disabled: Set<string> = new Set()): Promise<SearchResult[]> {
   const like = likePattern(query);
   const can = (...perms: string[]) => hasPermission(req, ...perms);
+  // Records of modules the workspace switched off stay out of search, like their menus.
+  const on = (key: string) => moduleOn(disabled, key);
 
   const groups = await Promise.all([
-    can("crm:read", "outreach:read")
+    (on("crm") || on("outreach")) && can("crm:read", "outreach:read")
       ? safe("leads", async () =>
           (await Lead.findAll({
             where: crmScoped(req, { [Op.or]: [{ name: { [Op.iLike]: like } }, { company: { [Op.iLike]: like } }, { email: { [Op.iLike]: like } }] }),
@@ -68,7 +71,7 @@ export async function searchWorkspace(req: AuthRequest, query: string): Promise<
           }))
         )
       : [],
-    can("crm:read")
+    on("crm") && can("crm:read")
       ? safe("deals", async () =>
           (await Deal.findAll({
             where: crmScoped(req, { title: { [Op.iLike]: like } }),
@@ -78,7 +81,7 @@ export async function searchWorkspace(req: AuthRequest, query: string): Promise<
           })).map((d): SearchResult => ({ type: "deal", id: d.id, title: d.title, subtitle: d.status }))
         )
       : [],
-    can("crm:read")
+    on("crm") && can("crm:read")
       ? safe("accounts", async () =>
           (await Account.findAll({
             where: crmScoped(req, { [Op.or]: [{ name: { [Op.iLike]: like } }, { domain: { [Op.iLike]: like } }] }),
@@ -88,7 +91,7 @@ export async function searchWorkspace(req: AuthRequest, query: string): Promise<
           })).map((a): SearchResult => ({ type: "account", id: a.id, title: a.name, subtitle: a.domain ?? null }))
         )
       : [],
-    can("work:read")
+    on("work") && can("work:read")
       ? safe("projects", async () =>
           (await Project.findAll({
             where: mergeWhere({ name: { [Op.iLike]: like } }, await projectVisibilityWhere(req)),
@@ -98,7 +101,7 @@ export async function searchWorkspace(req: AuthRequest, query: string): Promise<
           })).map((p): SearchResult => ({ type: "project", id: p.id, title: p.name, subtitle: p.status }))
         )
       : [],
-    can("work:read")
+    on("work") && can("work:read")
       ? safe("tasks", async () =>
           (await Task.findAll({
             where: mergeWhere({ title: { [Op.iLike]: like } }, await projectScopedWhere(req)),
@@ -108,7 +111,7 @@ export async function searchWorkspace(req: AuthRequest, query: string): Promise<
           })).map((t): SearchResult => ({ type: "task", id: t.id, title: t.title, subtitle: t.status, projectId: t.projectId ?? null }))
         )
       : [],
-    can("people:read")
+    on("employees") && can("people:read")
       ? safe("people", async () =>
           (await User.findAll({
             where: {
@@ -127,7 +130,7 @@ export async function searchWorkspace(req: AuthRequest, query: string): Promise<
           }))
         )
       : [],
-    can("pages:read")
+    on("pages") && can("pages:read")
       ? safe("pages", async () => {
           const visible = await getVisiblePageIds(req.user!.userId);
           if (visible.size === 0) return [];

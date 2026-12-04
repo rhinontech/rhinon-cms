@@ -120,7 +120,7 @@ export function AccountsPage() {
           <div className="flex min-w-0 items-center gap-2.5">
             <SubNavToggle />
             <div className="min-w-0">
-              <h1 className="text-sm font-semibold tracking-tight text-foreground">Accounts</h1>
+              <h1 className="text-sm font-semibold tracking-tight text-foreground">Companies</h1>
               <p className="text-2xs tabular-nums text-muted-foreground">{count.toLocaleString("en-IN")} companies</p>
             </div>
           </div>

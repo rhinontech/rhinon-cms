@@ -15,7 +15,7 @@ export function SettingsSubNav() {
 
   const items: SubNavItem[] = [
     { label: "General", href: base, icon: <TbSettings size={18} />, exact: true },
-    { label: "Accounts", href: `${base}/accounts`, icon: <TbPlugConnected size={18} /> },
+    { label: "Connected accounts", href: `${base}/accounts`, icon: <TbPlugConnected size={18} /> },
     // Workspace-level: plan, sending domain, API access, the activity trail, your data.
     ...(has("settings:read")
       ? [

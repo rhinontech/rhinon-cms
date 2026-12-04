@@ -33,6 +33,11 @@ function encryptedColumn(name: string, length = 255) {
 /** Where a user's mail goes out from, per module: their platform address or a connected mailbox. */
 export type EmailIdentityChoice = "platform" | "GOOGLE" | "MICROSOFT";
 export type EmailModule = "inbox" | "campaigns" | "tickets" | "meetings";
+/** Per-person screen choices that should follow them across devices (the Home tab they last picked). */
+export interface UiPreferences {
+  homeTab?: "overview" | "me" | "sell" | "deliver" | "people";
+}
+
 export type EmailPreferences = Partial<Record<EmailModule, EmailIdentityChoice>>;
 
 /**
@@ -120,6 +125,7 @@ interface UserAttributes {
   totpRecoveryCodes?: string[] | null;
   totpLastStep?: number | null;
   emailPreferences?: EmailPreferences | null;
+  uiPreferences?: UiPreferences | null;
   createdAt?: Date;
   updatedAt?: Date;
 }
@@ -179,6 +185,7 @@ interface UserCreationAttributes
     | "totpRecoveryCodes"
     | "totpLastStep"
     | "emailPreferences"
+    | "uiPreferences"
   > {}
 
 export class User
@@ -247,6 +254,7 @@ export class User
   declare totpLastStep: number | null;
   /** Which address each module sends from (services/emailIdentity.ts). Missing = the platform address. */
   declare emailPreferences: EmailPreferences | null;
+  declare uiPreferences: UiPreferences | null;
   declare createdAt: Date;
   declare updatedAt: Date;
 
@@ -340,6 +348,7 @@ User.init(
     totpRecoveryCodes:     { type: DataTypes.JSONB,   allowNull: true, defaultValue: null },
     totpLastStep:          { type: DataTypes.INTEGER, allowNull: true, defaultValue: null },
     emailPreferences:      { type: DataTypes.JSONB,   allowNull: true, defaultValue: null },
+    uiPreferences:         { type: DataTypes.JSONB,   allowNull: true, defaultValue: null },
   },
   {
     sequelize,
