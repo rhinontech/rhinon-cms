@@ -239,9 +239,9 @@ router.delete("/campaigns/:id", canWrite, async (req, res) => {
 // ── Voice calls ────────────────────────────────────────────────────────
 
 // Short-lived TURN credentials for the agent's side of a call (services/turnCredentials.ts).
-router.get("/ice-servers", canRead, (req: AuthRequest, res) => {
+router.get("/ice-servers", canRead, async (req: AuthRequest, res) => {
   res.set("Cache-Control", "no-store");
-  res.json({ iceServers: iceServersFor(`agent-${req.user!.userId.slice(0, 8)}`) });
+  res.json({ iceServers: await iceServersFor(`agent-${req.user!.userId.slice(0, 8)}`) });
 });
 
 // ── Tickets ────────────────────────────────────────────────────────────

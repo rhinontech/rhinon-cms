@@ -61,7 +61,7 @@ router.post("/:token/join", async (req: Request, res: Response) => {
     env.jwtSecret,
     { expiresIn: "8h" }
   );
-  res.json({ guestToken, guestId: `guest:${guestId}`, title: found.title, iceServers: iceServersFor(`guest-${guestId.slice(0, 8)}`) });
+  res.json({ guestToken, guestId: `guest:${guestId}`, title: found.title, iceServers: await iceServersFor(`guest-${guestId.slice(0, 8)}`) });
 });
 
 export default router;

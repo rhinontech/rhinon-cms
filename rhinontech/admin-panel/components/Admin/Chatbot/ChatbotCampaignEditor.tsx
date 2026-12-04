@@ -515,17 +515,41 @@ function ConditionRow({ condition, onChange, onRemove }: { condition: CampaignCo
   );
 }
 
+/**
+ * An animated picture is shown on every page the widget runs on, so it has a
+ * hard size limit: a 980 KB GIF here was half the weight of the Rhinon Tech
+ * home page. Animated WebP is usually 70% smaller than the same GIF.
+ */
+const MAX_ANIMATED_BYTES = 500 * 1024;
+
+/** GIFs, and WebPs with an animation chunk. The cropper would flatten them to one PNG frame. */
+async function isAnimatedImage(file: File): Promise<boolean> {
+  if (file.type === "image/gif") return true;
+  if (file.type !== "image/webp") return false;
+  const head = new TextDecoder("latin1").decode(await file.slice(0, 64).arrayBuffer());
+  return head.includes("ANIM") || head.includes("ANMF");
+}
+
 function CampaignImage({ value, onChange }: { value?: string; onChange: (src: string | undefined) => void }) {
   const input = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<{ src: string; name: string } | null>(null);
 
-  const pick = (file: File | undefined) => {
+  const pick = async (file: File | undefined) => {
+    if (input.current) input.current.value = "";
     if (!file) return;
     if (!/^image\//.test(file.type)) return void toast.error("Choose an image file.");
+    if (await isAnimatedImage(file)) {
+      if (file.size > MAX_ANIMATED_BYTES) {
+        return void toast.error(
+          `This animation is ${Math.round(file.size / 1024)} KB; the limit is 500 KB because it loads on every page. Convert it to an animated WebP (usually 70% smaller) or shorten it.`
+        );
+      }
+      // Uploaded as it is: cropping would turn the animation into a still picture.
+      return void upload(file);
+    }
     const reader = new FileReader();
     reader.onload = () => setPending({ src: String(reader.result), name: file.name });
     reader.readAsDataURL(file);
-    if (input.current) input.current.value = "";
   };
 
   const upload = async (file: File) => {
@@ -539,7 +563,7 @@ function CampaignImage({ value, onChange }: { value?: string; onChange: (src: st
   };
 
   return (
-    <Field label="Image" hint="Shown at the top of the card, 300 × 160. Landscape pictures work best.">
+    <Field label="Image" hint="Shown at the top of the card, 300 × 160. Landscape pictures work best. Animated GIF or WebP up to 500 KB is uploaded uncropped, so size it 600 × 320.">
       <div className="flex items-center gap-3 rounded-xl border border-border p-3">
         <div className="flex h-16 w-28 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-muted">
           {value ? (
@@ -549,7 +573,7 @@ function CampaignImage({ value, onChange }: { value?: string; onChange: (src: st
             <TbPhoto size={20} className="text-muted-foreground" />
           )}
         </div>
-        <input ref={input} type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={(e) => pick(e.target.files?.[0])} />
+        <input ref={input} type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={(e) => void pick(e.target.files?.[0])} />
         <Button type="button" variant="outline" size="sm" onClick={() => input.current?.click()}>
           <TbUpload size={14} /> {value ? "Replace" : "Upload"}
         </Button>

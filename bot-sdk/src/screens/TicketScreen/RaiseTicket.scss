@@ -7,7 +7,7 @@
   /* take full width of parent */
   background: var(--bg-primary);
   overflow: hidden;
-  font-family: "Inter", sans-serif;
+  font-family: inherit;
   max-height: 400px;
   width: calc(100% - 40px);
   border-radius: 16px;
@@ -102,7 +102,7 @@
 
 .ticket-input-group input::placeholder,
 .ticket-input-group textarea::placeholder {
-  font-family: "DM Sans", sans-serif;
+  font-family: inherit;
   font-size: 14px;
   font-weight: 400;
   color: var(--text-tertiary);

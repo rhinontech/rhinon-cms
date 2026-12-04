@@ -15,6 +15,8 @@ interface CallPanelProps {
   isMuted: boolean;
   isSpeakerOn: boolean;
   minimized: boolean;
+  /** Still connecting after a while: the visitor's network may block calls. */
+  slowConnect?: boolean;
   onAccept: () => void;
   onDecline: () => void;
   onEnd: () => void;
@@ -39,6 +41,7 @@ export const CallPanel: React.FC<CallPanelProps> = ({
   isMuted,
   isSpeakerOn,
   minimized,
+  slowConnect = false,
   onAccept,
   onDecline,
   onEnd,
@@ -97,6 +100,11 @@ export const CallPanel: React.FC<CallPanelProps> = ({
         <p className='rh-call-name'>{callerName}</p>
         <p className='rh-call-brand'>{brandName}</p>
         <p className={`rh-call-status${view === 'live' ? ' is-live' : ''}`}>{status}</p>
+        {view === 'connecting' && slowConnect && (
+          <p className='rh-call-hint' role='status'>
+            Still connecting. Your network may be blocking calls; you can keep chatting instead.
+          </p>
+        )}
       </div>
 
       {view === 'incoming' ? (

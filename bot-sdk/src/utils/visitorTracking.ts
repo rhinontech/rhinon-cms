@@ -1,11 +1,29 @@
 // Visitor tracking utilities for campaign targeting
 
+let returningThisSession: boolean | null = null;
+
 /**
- * Check if the current visitor is returning or first-time
+ * Whether the visitor had been here before this browser session started.
+ *
+ * Decided once per session: initVisitorTracking marks the visitor as returning
+ * 5 seconds in, so reading the flag live made a "first-time visitors, after 12
+ * seconds" campaign impossible to match (it only showed when the widget
+ * happened to start late).
  */
 export const isReturningVisitor = (): boolean => {
-    const hasVisited = localStorage.getItem('saleszium_visitor_returning');
-    return hasVisited === 'true';
+    if (returningThisSession !== null) return returningThisSession;
+    try {
+        const session = sessionStorage.getItem('rhinon_visit_kind');
+        if (session) {
+            returningThisSession = session === 'returning';
+        } else {
+            returningThisSession = localStorage.getItem('saleszium_visitor_returning') === 'true';
+            sessionStorage.setItem('rhinon_visit_kind', returningThisSession ? 'returning' : 'first');
+        }
+    } catch {
+        returningThisSession = false;
+    }
+    return returningThisSession;
 };
 
 /**
@@ -50,6 +68,7 @@ export const getReferrerUrl = (): string => {
  * Call this once when the chatbot loads
  */
 export const initVisitorTracking = (): void => {
+    // Decide first-time vs returning for this session before the flag changes.
     // Mark as returning visitor after first visit
     if (!isReturningVisitor()) {
         // Set a flag to mark as returning on next visit

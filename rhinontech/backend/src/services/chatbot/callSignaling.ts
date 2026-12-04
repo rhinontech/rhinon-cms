@@ -11,6 +11,7 @@ import type { Server, Socket } from "socket.io";
  *   either  → end_call_manual                           hang up, or cancel while ringing
  *   both    ← call_ended_manual { reason }              the call is over for this socket
  *   agent   ← call_error { message }
+ *   both    → call_diagnostics { outcome, … }           how ICE connected or failed (logged only)
  *
  * Identity comes from the server, never the client: agents are the signed-in
  * user of an authenticated socket, visitors are the visitorId their widget
@@ -57,6 +58,10 @@ const agents = new Map<string, AgentIdentity>(); // socket id → agent
 const visitors = new Map<string, VisitorIdentity>(); // socket id → visitor
 const calls = new Map<string, Call>(); // call id → call
 const callBySocket = new Map<string, string>(); // socket id → call id
+/** The last call each socket was in, so a report sent just after hang-up still finds it. */
+const endedCallBySocket = new Map<string, string>();
+const diagnosticsSent = new Map<string, number>(); // socket id → reports accepted
+const MAX_DIAGNOSTICS_PER_SOCKET = 20;
 
 let ioRef: Server | null = null;
 let nextId = 0;
@@ -100,6 +105,7 @@ function finish(call: Call, reason: EndReason, by: string | null) {
   if (call.visitorSocketId) involved.add(call.visitorSocketId);
   for (const socketId of involved) {
     callBySocket.delete(socketId);
+    endedCallBySocket.set(socketId, call.id);
     if (socketId !== by) emit(socketId, "call_ended_manual", { reason, callId: call.id });
   }
   console.log(`[Call] ${call.id} ${reason}`);
@@ -111,6 +117,51 @@ function peerOf(socketId: string, to: unknown): string | null {
   if (!call || call.state !== "active" || typeof to !== "string") return null;
   const peer = socketId === call.agentSocketId ? call.visitorSocketId : call.agentSocketId;
   return peer && peer === to ? peer : null;
+}
+
+const CANDIDATE_TYPES = ["host", "srflx", "prflx", "relay"] as const;
+
+const short = (v: unknown, max = 80) => (typeof v === "string" ? v.slice(0, max) : undefined);
+const num = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? Math.round(v) : undefined);
+const counts = (v: unknown) => {
+  if (!v || typeof v !== "object") return undefined;
+  const out: Record<string, number> = {};
+  for (const type of CANDIDATE_TYPES) {
+    const n = num((v as Record<string, unknown>)[type]);
+    if (n) out[type] = n;
+  }
+  return out;
+};
+
+/**
+ * Keeps only the fields the clients are known to send, so a log line can't be
+ * stuffed with arbitrary data. The fields come from RTCPeerConnection.getStats().
+ */
+function cleanDiagnostics(raw: unknown, side: "agent" | "visitor") {
+  const d = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>;
+  const sel = (d.selected && typeof d.selected === "object" ? d.selected : null) as Record<string, unknown> | null;
+  return {
+    side,
+    outcome: short(d.outcome, 20),
+    elapsedMs: num(d.elapsedMs),
+    iceFallback: d.iceFallback === true ? true : undefined,
+    restarted: d.restarted === true ? true : undefined,
+    local: counts(d.local),
+    remote: counts(d.remote),
+    selected: sel
+      ? {
+          local: short(sel.local, 10),
+          localProtocol: short(sel.localProtocol, 10),
+          relayProtocol: short(sel.relayProtocol, 10),
+          relayServer: short(sel.relayServer, 80),
+          remote: short(sel.remote, 10),
+          remoteProtocol: short(sel.remoteProtocol, 10),
+          rttMs: num(sel.rttMs),
+        }
+      : undefined,
+    network: short(d.network, 20),
+    ua: short(d.ua, 160),
+  };
 }
 
 export function attachCallSignaling(io: Server, socket: Socket) {
@@ -191,6 +242,19 @@ export function attachCallSignaling(io: Server, socket: Socket) {
     });
   }
 
+  // How the call's ICE connected (or why it didn't), from either side. Logged so
+  // a "the call doesn't connect" report can be answered from pm2 logs: no relay
+  // candidates means the visitor's network blocked our TURN servers.
+  socket.on("call_diagnostics", (data: unknown) => {
+    const side = agents.has(socket.id) ? "agent" : visitors.has(socket.id) ? "visitor" : null;
+    const callId = callBySocket.get(socket.id) ?? endedCallBySocket.get(socket.id);
+    if (!side || !callId) return;
+    const sent = diagnosticsSent.get(socket.id) ?? 0;
+    if (sent >= MAX_DIAGNOSTICS_PER_SOCKET) return;
+    diagnosticsSent.set(socket.id, sent + 1);
+    console.log(`[Call] ${callId} diag ${JSON.stringify(cleanDiagnostics(data, side))}`);
+  });
+
   socket.on("end_call_manual", (data?: { reason?: unknown }) => {
     const call = calls.get(callBySocket.get(socket.id) ?? "");
     if (!call) return;
@@ -213,5 +277,7 @@ export function attachCallSignaling(io: Server, socket: Socket) {
     }
     agents.delete(socket.id);
     visitors.delete(socket.id);
+    endedCallBySocket.delete(socket.id);
+    diagnosticsSent.delete(socket.id);
   });
 }
