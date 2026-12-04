@@ -383,7 +383,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
               <div className="flex items-center gap-3.5">
                 <div className="relative h-12 w-12 overflow-hidden rounded-full border border-white/15">
                   <Image
-                    src={blog.authorAvatar || "https://github.com/prabhatpk.png"}
+                    src={blog.authorAvatar || "/founder.jfif"}
                     alt={blog.authorName}
                     fill
                     sizes="96px"
@@ -393,8 +393,14 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">
-                    By <span className="font-[500] text-foreground">{blog.authorName}</span>
-                    {/* <span className="text-muted-foreground"> · {blog.authorRole}</span> */}
+                    By{" "}
+                    <Link href="/about" className="font-[500] text-foreground hover:underline">
+                      {blog.authorName}
+                    </Link>
+                    <span className="text-muted-foreground">
+                      {" "}
+                      · {blog.authorRole || "Founder & Product Builder, Rhinon Labs"}
+                    </span>
                   </p>
                   <p className="mt-0.5 text-sm text-muted-foreground">
                     Published {format(new Date(blog.publishedAt), "MMM d, yyyy")}

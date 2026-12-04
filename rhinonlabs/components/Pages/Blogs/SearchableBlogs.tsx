@@ -89,10 +89,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
   const handlePageChange = (newPage: number) => {
     setCurrentPage(newPage);
     if (typeof window !== "undefined") {
-      const el = document.getElementById("all-articles-section");
-      if (el) {
-        el.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   };
 
@@ -240,7 +237,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
         )}
 
         {/* All Articles Section */}
-        <div id="all-articles-section" className="w-full max-w-[1200px] mx-auto px-6 relative z-10 scroll-mt-24">
+        <div id="all-articles-section" className="w-full max-w-[1200px] mx-auto px-6 relative z-10 scroll-mt-32">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8 border-b border-white/5 pb-6">
             <h2 className="text-2xl font-medium text-white">
               {searchQuery ? `Search Results (${filteredAll.length})` : "All Articles"}

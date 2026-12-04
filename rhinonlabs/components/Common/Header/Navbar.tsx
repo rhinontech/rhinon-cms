@@ -65,7 +65,7 @@ export function Navbar() {
                     <Image
                         src="/Logo_Rhinon_Labs_Light.png"
                         alt="Rhinon Labs"
-                        width={152}
+                        width={120}
                         height={40}
                         priority={true}
                         style={{ width: "auto", height: "auto" }}

@@ -159,7 +159,7 @@ export function LabsAndIndustries({
 
                       <div className="absolute top-3.5 left-3.5 hidden sm:flex px-3.5 py-1.5 rounded-full bg-[#0B0F19]/80 backdrop-blur-md border border-white/15 items-center gap-2">
                         <img
-                          src={STITCH_IMAGES.logoDark}
+                          src={STITCH_IMAGES.logoLight}
                           alt="RhinonLabs Logo"
                           referrerPolicy="no-referrer"
                           className="h-3.5 w-auto object-contain shrink-0"
