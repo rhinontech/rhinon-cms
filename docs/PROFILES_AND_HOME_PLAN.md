@@ -326,7 +326,7 @@ Sources: Zoho help center (Spaces, Set up Zoho One); Bitrix24 blog and help cent
 
 ## 11. Status
 
-Built on `feat/profile-homes` (branched off `beta`) on 2026-12-05. **Uncommitted, not deployed.**
+Built on `feat/profile-homes` (branched off `beta`) on 2026-12-05. **Pushed as d4e7fb4 to `origin/feat/profile-homes`; not merged or deployed.**
 
 | Phase | State | What landed |
 |---|---|---|
