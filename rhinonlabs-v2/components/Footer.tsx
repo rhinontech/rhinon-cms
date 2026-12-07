@@ -201,15 +201,6 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
           </div>
         </div>
       </footer>
-
-      <button
-        type="button"
-        onClick={() => onNavigateContact()}
-        className="hidden md:inline-flex fixed bottom-6 right-6 z-40 items-center gap-2 px-5 py-3.5 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-white border border-white/15 shadow-xl text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
-      >
-        <MessageSquare className="w-4 h-4" aria-hidden="true" />
-        <span>Talk to an expert</span>
-      </button>
     </>
   );
 }

@@ -19,6 +19,7 @@ import { ResilientImage } from './ResilientImage';
 
 interface HeroShowcaseProps {
   onNavigateContact: (presetTopic?: string) => void;
+  onOpenScheduler?: () => void;
 }
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
@@ -27,7 +28,7 @@ const HERO_LINES = ['AI-native engineering.', 'Ship in weeks.'];
 const ACCENT_LINE = 1;
 const SHOWCASE_INTERVAL_MS = 6000;
 
-export function HeroShowcase({ onNavigateContact }: HeroShowcaseProps) {
+export function HeroShowcase({ onNavigateContact, onOpenScheduler }: HeroShowcaseProps) {
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroProgress } = useScroll({
     target: heroRef,
@@ -117,7 +118,7 @@ export function HeroShowcase({ onNavigateContact }: HeroShowcaseProps) {
             >
               <button
                 type="button"
-                onClick={() => onNavigateContact()}
+                onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
                 className="group bg-[#0B0F19] hover:bg-[#1A2238] text-white font-semibold px-7 py-4 rounded-full text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Book A 30-Minute Call</span>
