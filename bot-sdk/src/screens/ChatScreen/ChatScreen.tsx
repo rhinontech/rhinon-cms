@@ -286,19 +286,8 @@ const ChatScreen: React.FC<ChatScreenProps> = (props) => {
   //   }
 
   //   // Step 2: Only after permission granted — proceed with connection
-  //   const peer = new RTCPeerConnection({
-  //     iceServers: [
-  //       {
-  //         urls: [
-  //           'stun:3.109.172.202:3478',
-  //           'turn:3.109.172.202:3478?transport=udp',
-  //           'turn:3.109.172.202:3478?transport=tcp',
-  //         ],
-  //         username: 'saleszium',
-  //         credential: 'rtWebRtc@123',
-  //       },
-  //     ],
-  //   });
+  //   // ICE servers come from utils/iceConfig.ts (credentials minted per call).
+  //   const peer = new RTCPeerConnection({ iceServers: await fetchIceServers(userId) });
   //   peerRef.current = peer;
 
   //   localStreamRef.current = stream;

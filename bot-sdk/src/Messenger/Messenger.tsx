@@ -8,6 +8,12 @@ import { getSocketUrl } from '@/services/api';
 const VOICE_CALLS_ENABLED = true;
 import type { Message, ChatScreenProps } from '@/types';
 import { fetchIceServers } from '@/utils/iceConfig';
+import { collectCallDiagnostics } from '@/utils/callDiagnostics';
+
+/** After ICE fails, how long to wait for the agent's ICE restart before hanging up. */
+const ICE_RECOVERY_MS = 15_000;
+/** How long "Connecting…" runs before the visitor is told their network may be the cause. */
+const SLOW_CONNECT_MS = 15_000;
 
 // Lazy load screens for better initial bundle size
 const ChatScreen = lazy(() => import('@/screens/ChatScreen/ChatScreen'));
@@ -79,6 +85,16 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
   const pendingCandidatesRef = useRef<RTCIceCandidateInit[]>([]);
   const pendingOfferRef = useRef<RTCSessionDescriptionInit | null>(null);
   const pendingOfferFromRef = useRef<string | null>(null);
+  // Call diagnostics and recovery (see handleAcceptCall).
+  const callStartedAtRef = useRef(0);
+  const iceFallbackRef = useRef(false);
+  const iceRestartedRef = useRef(false);
+  const connectedReportedRef = useRef(false);
+  const iceRecoveryTimerRef = useRef<number | null>(null);
+  const clearIceRecovery = () => {
+    if (iceRecoveryTimerRef.current) window.clearTimeout(iceRecoveryTimerRef.current);
+    iceRecoveryTimerRef.current = null;
+  };
 
   const [incomingCall, setIncomingCall] = useState<null | {
     from: string;
@@ -89,6 +105,7 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
   // A live call can shrink to a bar so the visitor keeps chatting.
   const [callMinimized, setCallMinimized] = useState(false);
   const [isConnecting, setIsConnecting] = useState(false);
+  const [slowConnect, setSlowConnect] = useState(false);
   const [activeCallName, setActiveCallName] = useState<string>('');
 
   // --- Audio control states ---
@@ -421,6 +438,8 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
         pendingOfferFromRef.current = from;
         return;
       }
+      // An offer on a live peer is the agent restarting ICE after a drop.
+      if (peerRef.current.remoteDescription) iceRestartedRef.current = true;
       await answerOffer(newSocket, offer, from);
     });
 
@@ -441,6 +460,7 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
     // The agent hung up, cancelled while it rang, the ring timed out, or the
     // visitor answered in another tab. Any of these stops the ring.
     const onCallEnded = () => {
+      clearIceRecovery();
       setIsInCall(false);
       setIsConnecting(false);
       setIncomingCall(null);
@@ -505,6 +525,14 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
     await flushPendingCandidates();
   };
 
+  // "Connecting…" that runs long almost always means the visitor's network
+  // blocks calls; say so instead of leaving them guessing.
+  useEffect(() => {
+    if (!isInCall || !isConnecting) return void setSlowConnect(false);
+    const timer = window.setTimeout(() => setSlowConnect(true), SLOW_CONNECT_MS);
+    return () => window.clearTimeout(timer);
+  }, [isInCall, isConnecting]);
+
   const handleAcceptCall = async () => {
     if (!incomingCall || !socket) return;
     const { from } = incomingCall;
@@ -526,8 +554,24 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
 
     // Step 2: Only after permission granted — proceed with connection
     // Fetched while the call still rings — the backend only issues TURN credentials then.
-    const peer = new RTCPeerConnection({ iceServers: await fetchIceServers(userId) });
+    const { iceServers, fallback } = await fetchIceServers(userId);
+    const peer = new RTCPeerConnection({ iceServers });
     peerRef.current = peer;
+    callStartedAtRef.current = Date.now();
+    iceFallbackRef.current = fallback;
+    iceRestartedRef.current = false;
+    connectedReportedRef.current = false;
+    clearIceRecovery();
+
+    const report = (outcome: 'connected' | 'failed') =>
+      collectCallDiagnostics(peer, {
+        outcome,
+        startedAt: callStartedAtRef.current,
+        iceFallback: iceFallbackRef.current,
+        restarted: iceRestartedRef.current,
+      })
+        .then((diagnostics) => socket.emit('call_diagnostics', diagnostics))
+        .catch(() => undefined);
 
     localStreamRef.current = stream;
     stream.getTracks().forEach((track) => peer.addTrack(track, stream));
@@ -546,12 +590,27 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
       console.log('ICE connection state:', state);
 
       if (state === 'connected' || state === 'completed') {
+        clearIceRecovery();
         setIsConnecting(false);
         setCallStartTime((prev) => prev ?? Date.now());
+        if (!connectedReportedRef.current) {
+          connectedReportedRef.current = true;
+          void report('connected');
+        }
       } else if (state === 'failed') {
-        console.error('ICE failed - no audio route could be established.');
-        setIsConnecting(false);
-        handleEndCall();
+        // The agent restarts ICE once after a failure; give it time to
+        // recover the call before hanging up.
+        setIsConnecting(true);
+        if (iceRecoveryTimerRef.current) return;
+        iceRecoveryTimerRef.current = window.setTimeout(() => {
+          iceRecoveryTimerRef.current = null;
+          if (peerRef.current !== peer) return;
+          console.error('ICE failed - no audio route could be established.');
+          void report('failed').finally(() => {
+            setIsConnecting(false);
+            handleEndCall();
+          });
+        }, ICE_RECOVERY_MS);
       } else if (state === 'disconnected') {
         setIsConnecting(true);
       }
@@ -611,6 +670,7 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
 
   const handleEndCall = () => {
     console.log('Ending call...');
+    clearIceRecovery();
 
     if (peerRef.current) {
       peerRef.current.close();
@@ -1088,6 +1148,7 @@ const Messenger: React.FC<MessengerProps> = ({ config }) => {
               {(incomingCall || isInCall) && (
                 <CallPanel
                   view={incomingCall ? 'incoming' : isConnecting ? 'connecting' : 'live'}
+                  slowConnect={slowConnect}
                   callerName={incomingCall?.fromName || activeCallName || 'Support'}
                   brandName={chatbot_config?.chatbotName ? `${chatbot_config.chatbotName} · Voice call` : 'Voice call'}
                   duration={callDuration}

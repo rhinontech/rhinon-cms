@@ -505,7 +505,7 @@ router.get("/call/ice-servers", rateLimit({ name: "widget-ice", windowMs: 60_000
   const visitorId = str(req.query.visitor_id, 128);
   res.set("Cache-Control", "no-store");
   if (!visitorId || !visitorHasCall(req.bot!.organizationId, visitorId)) return void res.status(403).json({ message: "No call in progress" });
-  res.json({ iceServers: iceServersFor(`visitor-${visitorId.slice(-8)}`) });
+  res.json({ iceServers: await iceServersFor(`visitor-${visitorId.slice(-8)}`) });
 }));
 
 // SEO tracking is out of scope; swallow the beacons quietly.

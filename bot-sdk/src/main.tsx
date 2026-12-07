@@ -23,7 +23,6 @@ export class ChatBotElement extends HTMLElement {
   private root: any = null;
 
   connectedCallback() {
-    console.log('[chat-bot] connected');
     this.render();
   }
 
@@ -45,7 +44,6 @@ export class ChatBotElement extends HTMLElement {
   }
 
   setConfig(config: RhinonChatConfig) {
-    console.log('[Messenger] Setting config:', config);
     this.config = config;
     if (this.root) {
       this.render();
@@ -58,18 +56,8 @@ if (!customElements.get('chat-bot')) {
   customElements.define('chat-bot', ChatBotElement);
 }
 
-/**
- * The widget's font. @font-face inside a shadow root is ignored by Chrome, so
- * it is added to the host page once. Harmless if the page already has Inter.
- */
-function loadFont() {
-  if (typeof document === 'undefined' || document.getElementById('rhinon-chat-font')) return;
-  const link = document.createElement('link');
-  link.id = 'rhinon-chat-font';
-  link.rel = 'stylesheet';
-  link.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap';
-  document.head.appendChild(link);
-}
+// No web font is added to the host page: doing so re-laid out the host's own
+// text (layout shift) and cost three requests. See styles/redesign.scss.
 
 // Track if manual initialization has been called
 let manuallyInitialized = false;
@@ -93,7 +81,6 @@ function initRhinonChat(config: RhinonChatConfig): ChatBotElement {
     return existing;
   }
 
-  loadFont();
   if (config.api_url) setApiBase(config.api_url);
   setCurrentAppId(config.app_id);
   setTestingMode(!!(config as any).admin && !!(config as any).adminTestingMode);

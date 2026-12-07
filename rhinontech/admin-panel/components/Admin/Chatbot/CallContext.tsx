@@ -4,6 +4,7 @@ import React, { createContext, useCallback, useContext, useEffect, useRef, useSt
 import type { Socket } from "socket.io-client";
 import { toast } from "sonner";
 import { fetchIceServers } from "./iceConfig";
+import { collectCallDiagnostics } from "./callDiagnostics";
 import { acquireChatSocket, releaseChatSocket } from "./chatbotApi";
 
 /**
@@ -32,6 +33,11 @@ export interface CallContextType {
 }
 
 const CallContext = createContext<CallContextType | null>(null);
+
+/** A dropped connection gets this long to come back by itself before we restart ICE. */
+const DISCONNECT_GRACE_MS = 4000;
+/** How long one ICE restart may take before the call is given up. */
+const RESTART_DEADLINE_MS = 12_000;
 
 const ENDED_MESSAGE: Record<string, string> = {
   missed: "No answer",
@@ -121,15 +127,68 @@ export function CallProvider({ children }: { children: React.ReactNode }) {
     for (const c of queued) await peer.addIceCandidate(new RTCIceCandidate(c)).catch(() => undefined);
   }, []);
 
-  /** The visitor picked up: we make the offer. */
+  /**
+   * The visitor picked up: we make the offer.
+   *
+   * If the connection drops or fails, ICE is restarted once (a fresh offer
+   * over the same signalling) before giving up: a mobile network flap or a
+   * lossy long-distance route often recovers. Either way, a diagnostics report
+   * goes to the backend so a failed call says why (see callDiagnostics.ts).
+   */
   const connect = useCallback(
     async (remoteSocketId: string) => {
       const socket = socketRef.current;
       const stream = localStreamRef.current;
       if (!socket || !stream) return;
       remoteSocketIdRef.current = remoteSocketId;
-      const peer = new RTCPeerConnection({ iceServers: await fetchIceServers() });
+      const { iceServers, fallback } = await fetchIceServers();
+      const peer = new RTCPeerConnection({ iceServers });
       peerRef.current = peer;
+      const startedAt = Date.now();
+      let restarted = false;
+      let reportedConnected = false;
+      let disconnectTimer: number | undefined;
+      let restartDeadline: number | undefined;
+      const isCurrent = () => peerRef.current === peer;
+      const clearTimers = () => {
+        window.clearTimeout(disconnectTimer);
+        window.clearTimeout(restartDeadline);
+        disconnectTimer = restartDeadline = undefined;
+      };
+      const report = (outcome: "connected" | "failed") =>
+        collectCallDiagnostics(peer, { outcome, startedAt, iceFallback: fallback, restarted })
+          .then((diagnostics) => socket.emit("call_diagnostics", diagnostics))
+          .catch(() => undefined);
+
+      const giveUp = () => {
+        clearTimers();
+        if (!isCurrent()) return;
+        toast.error("The call couldn't connect — no audio route to the visitor.");
+        void report("failed").finally(() => {
+          if (!isCurrent()) return;
+          socket.emit("end_call_manual", { reason: "failed" });
+          reset();
+        });
+      };
+
+      const restartIce = async () => {
+        if (!isCurrent()) return;
+        if (restarted) return giveUp();
+        restarted = true;
+        try {
+          peer.restartIce?.();
+          const offer = await peer.createOffer({ iceRestart: true });
+          await peer.setLocalDescription(offer);
+          socket.emit("offer_manual", { offer, to: remoteSocketId });
+          restartDeadline = window.setTimeout(() => {
+            const state = peer.iceConnectionState;
+            if (state !== "connected" && state !== "completed") giveUp();
+          }, RESTART_DEADLINE_MS);
+        } catch {
+          giveUp();
+        }
+      };
+
       stream.getTracks().forEach((track) => peer.addTrack(track, stream));
       peer.ontrack = (e) => {
         if (remoteAudioRef.current) remoteAudioRef.current.srcObject = e.streams[0];
@@ -138,16 +197,27 @@ export function CallProvider({ children }: { children: React.ReactNode }) {
         if (e.candidate) socket.emit("ice_candidate_manual", { candidate: e.candidate, to: remoteSocketId });
       };
       peer.oniceconnectionstatechange = () => {
+        if (!isCurrent()) return;
         const state = peer.iceConnectionState;
         if (state === "connected" || state === "completed") {
+          clearTimers();
           setPhase("live");
           setStartedAt((t) => t ?? Date.now());
+          if (!reportedConnected) {
+            reportedConnected = true;
+            void report("connected");
+          }
         } else if (state === "disconnected") {
           setPhase("connecting");
+          if (!disconnectTimer) {
+            disconnectTimer = window.setTimeout(() => {
+              disconnectTimer = undefined;
+              if (peer.iceConnectionState === "disconnected") void restartIce();
+            }, DISCONNECT_GRACE_MS);
+          }
         } else if (state === "failed") {
-          toast.error("The call couldn't connect — no audio route to the visitor.");
-          socket.emit("end_call_manual", { reason: "failed" });
-          reset();
+          setPhase("connecting");
+          void restartIce();
         }
       };
       const offer = await peer.createOffer();
