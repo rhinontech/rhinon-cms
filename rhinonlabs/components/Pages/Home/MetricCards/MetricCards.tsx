@@ -87,7 +87,7 @@ export default function MetricCards() {
       <div className="mx-auto grid max-w-[960px] grid-cols-1 gap-4 sm:grid-cols-3">
         <MetricCard
           index={0}
-          logo="/assets/home/sr-fitout.png"
+          logo="/assets/home/sr-fitout-white.png"
           logoAlt="SR Fitout"
           value="240+"
           label="Projects Delivered"
@@ -102,7 +102,7 @@ export default function MetricCards() {
         />
         <MetricCard
           index={2}
-          logo="/assets/home/furrcircle.png"
+          logo="/assets/home/furrcircle-light.png"
           logoAlt="FurrCircle"
           value="10+"
           label="Downloads on Google Play"
