@@ -1,10 +1,9 @@
 'use client';
 
-import { AlertCircle, ArrowUpRight, CheckCircle2, ChevronDown } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, ChevronDown } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
-import { FormEvent, useEffect, useState } from 'react';
+import { useState } from 'react';
 import {
-  COUNTRY_PHONE_CODES,
   FAQS,
   PHOTOS,
   PRESS_COVERAGE,
@@ -24,100 +23,11 @@ interface SecurityAndContactProps {
   nameInputRef: React.RefObject<HTMLInputElement | null>;
 }
 
-const NEED_OPTIONS = [
-  'New product or MVP',
-  'AI or AI agents',
-  'Mobile app',
-  'Web app or platform',
-  'Extend my team with developers',
-  'Fix or modernise an existing system',
-  'Something else',
-];
-
 export function SecurityAndContact({
-  presetTopic,
-  presetRequest,
   onOpenSecurityModal,
   onOpenScheduler,
-  nameInputRef,
 }: SecurityAndContactProps) {
-  const [fullName, setFullName] = useState('');
-  const [email, setEmail] = useState('');
-  const [country, setCountry] = useState('India');
-  const [phone, setPhone] = useState('');
-  const [company, setCompany] = useState('');
-  const [need, setNeed] = useState(NEED_OPTIONS[0]);
-  const [requestText, setRequestText] = useState('');
-  const [ndaFirst, setNdaFirst] = useState(false);
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
-
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
-  const [submittedBrief, setSubmittedBrief] = useState<{
-    fullName: string;
-    email: string;
-    need: string;
-    ndaFirst: boolean;
-  } | null>(null);
-
-  useEffect(() => {
-    if (presetTopic && NEED_OPTIONS.includes(presetTopic)) {
-      setNeed(presetTopic);
-    }
-  }, [presetTopic]);
-
-  useEffect(() => {
-    if (presetRequest) {
-      setRequestText(presetRequest);
-    }
-  }, [presetRequest]);
-
-  const phoneMeta = COUNTRY_PHONE_CODES[country] ?? COUNTRY_PHONE_CODES.India;
-
-  const handleSubmit = (e: FormEvent) => {
-    e.preventDefault();
-    setErrorMsg(null);
-
-    if (fullName.trim().length < 2) {
-      setErrorMsg('Please enter your full name so our architect knows who to address.');
-      return;
-    }
-
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email.trim())) {
-      setErrorMsg('Please provide a valid work email address.');
-      return;
-    }
-
-    const digits = phone.replace(/\D/g, '');
-    if (digits.length < 7) {
-      setErrorMsg('Please enter a valid contact phone number (at least 7 digits).');
-      return;
-    }
-
-    if (requestText.trim().length < 8) {
-      setErrorMsg('Please briefly describe what you are building (at least a few words).');
-      return;
-    }
-
-    setSubmittedBrief({
-      fullName: fullName.trim(),
-      email: email.trim(),
-      need,
-      ndaFirst,
-    });
-  };
-
-  const handleReset = () => {
-    setSubmittedBrief(null);
-    setFullName('');
-    setEmail('');
-    setPhone('');
-    setCompany('');
-    setRequestText('');
-    setNdaFirst(false);
-    setErrorMsg(null);
-  };
-
   return (
     <>
       <section id="security" className="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20">

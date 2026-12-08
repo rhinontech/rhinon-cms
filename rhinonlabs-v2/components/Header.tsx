@@ -68,12 +68,10 @@ export function Header({ onNavigateContact, onOpenSecurityModal, onOpenScheduler
               <a
                 href="#top"
                 aria-label="RhinonLabs Home"
-                className={`flex items-center shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0F19] rounded-full bg-[#0B0F19] px-4 py-1 shadow-sm border transition-colors duration-300 ${
-                  dark ? 'border-white/15' : 'border-white/10'
-                }`}
+                className="flex items-center shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0F19] rounded-md"
               >
                 <ResilientImage
-                  src={STITCH_IMAGES.logoLight}
+                  src={STITCH_IMAGES.logoDark}
                   alt="RhinonLabs Logo"
                   className="h-7 sm:h-8 w-auto object-contain"
                   fallbackTitle="RhinonLabs"
