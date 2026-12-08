@@ -1,12 +1,14 @@
 'use client';
 
+import Link from 'next/link';
+
 import { MessageSquare } from 'lucide-react';
 import { STITCH_IMAGES } from '../data/rhinonData';
 import { ResilientImage } from './ResilientImage';
 
 interface FooterProps {
-  onNavigateContact: (presetTopic?: string) => void;
-  onOpenSecurityModal: () => void;
+  onNavigateContact?: (presetTopic?: string) => void;
+  onOpenSecurityModal?: () => void;
 }
 
 export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) {
@@ -153,49 +155,45 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Company</span>
-              <a href="#why-us" className="hover:text-white">
+              <Link href="/about" className="hover:text-white">
                 About RhinonLabs
-              </a>
-              <a href="#work" className="hover:text-white">
+              </Link>
+              <Link href="/case-studies" className="hover:text-white">
                 Case Studies
-              </a>
-              <a href="#process" className="hover:text-white">
-                AI Velocity Pods
-              </a>
-              <a href="#solutions" className="hover:text-white">
-                Discovery Workshop
-              </a>
-              <a href="#services" className="hover:text-white">
-                Hire Developers
-              </a>
-              <a href="#contact" className="hover:text-white">
+              </Link>
+              <Link href="/blogs" className="hover:text-white">
+                Blogs &amp; Insights
+              </Link>
+              <Link href="/build" className="hover:text-white">
+                Build Your MVP
+              </Link>
+              <Link href="/tools" className="hover:text-white">
+                Tools &amp; Calculators
+              </Link>
+              <Link href="/contact-us" className="hover:text-white">
                 Contact Us
-              </a>
-              <a href="#faqs" className="hover:text-white">
-                FAQs
-              </a>
+              </Link>
+              <Link href="/schedule-call" className="hover:text-white">
+                Schedule a Call
+              </Link>
             </div>
           </div>
 
           <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#7D8DA8]">
             <span>© 2026 RhinonLabs. All rights reserved.</span>
             <div className="flex flex-wrap items-center gap-4">
-              <button
-                type="button"
-                onClick={onOpenSecurityModal}
-                className="hover:text-white cursor-pointer"
-              >
-                Security and Compliance
-              </button>
-              <a href="#faqs" className="hover:text-white">
+              <Link href="/services" className="hover:text-white">
+                All Services
+              </Link>
+              <Link href="/#faqs" className="hover:text-white">
                 FAQs
-              </a>
-              <a href="#contact" className="hover:text-white">
+              </Link>
+              <Link href="/privacy-terms" className="hover:text-white">
                 Privacy Policy
-              </a>
-              <a href="#contact" className="hover:text-white">
+              </Link>
+              <Link href="/privacy-terms" className="hover:text-white">
                 Terms and Conditions
-              </a>
+              </Link>
               <span>USA · UK · UAE · India</span>
             </div>
           </div>

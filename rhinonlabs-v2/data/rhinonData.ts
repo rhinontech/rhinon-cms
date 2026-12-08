@@ -34,7 +34,7 @@ export const STITCH_IMAGES = {
     logoLight: '/images/photos/Logo_Rhinon_Labs_Light.png',
   logoDark: '/images/photos/RhinonLabs_black.png',
   /** Square blue rhino mark on black. */
-  brandMark: '/images/photos/RhinonLabs_Dark.png',
+  brandMark: '/images/photos/RhinonLabs_Transparent.png',
 };
 
 export const IMPACT_TICKER = [

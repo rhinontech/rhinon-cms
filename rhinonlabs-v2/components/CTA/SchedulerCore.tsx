@@ -261,7 +261,7 @@ export default function SchedulerCore({ onClose, headingLevel = "h3" }: Schedule
             <div className="w-10 h-10 rounded-xl p-[1px] flex items-center justify-center ">
               <div className="w-full h-full rounded-[10px] flex items-center justify-center overflow-hidden">
                 <img
-                  src="/images/photos/RhinonLabs_Dark.png"
+                  src="/images/photos/RhinonLabs_Transparent.png"
                   alt="Rhinon Labs"
                   className="w-full h-full object-cover"
                 />

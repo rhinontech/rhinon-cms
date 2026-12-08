@@ -44,18 +44,10 @@ export default function HomePage() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div id="top" className="min-h-screen flex flex-col bg-white text-[#0B0F19]">
-        <Header
-          onNavigateContact={handleNavigateContact}
-          onOpenSecurityModal={() => setSecurityOpen(true)}
-          onOpenScheduler={() => setSchedulerOpen(true)}
-        />
-
-        <main className="flex-1">
-          <HeroShowcase
-            onNavigateContact={handleNavigateContact}
-            onOpenScheduler={() => setSchedulerOpen(true)}
-          />
+      <HeroShowcase
+        onNavigateContact={handleNavigateContact}
+        onOpenScheduler={() => setSchedulerOpen(true)}
+      />
 
           <ServicesAndSolutions
             onNavigateContact={handleNavigateContact}
@@ -81,12 +73,6 @@ export default function HomePage() {
             onOpenScheduler={() => setSchedulerOpen(true)}
             nameInputRef={nameInputRef}
           />
-        </main>
-
-        <Footer
-          onNavigateContact={handleNavigateContact}
-          onOpenSecurityModal={() => setSecurityOpen(true)}
-        />
 
         <EstimatorModal
           open={estimatorOpen}
@@ -121,7 +107,6 @@ export default function HomePage() {
           isOpen={schedulerOpen}
           onClose={() => setSchedulerOpen(false)}
         />
-      </div>
     </MotionConfig>
   );
 }
