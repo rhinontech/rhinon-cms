@@ -111,9 +111,6 @@ export function optimizeArticleImages(html: string): string {
   return html.replace(/<img\b([^>]*?)\bsrc="([^"]+)"([^>]*)>/gi, (whole, pre: string, src: string, post: string) => {
     const attrs = `${pre}${post}`.replace(/\s(loading|decoding|srcset|sizes)="[^"]*"/gi, "");
     const lazy = ' loading="lazy" decoding="async"';
-    if (!OPTIMIZABLE_IMAGE.test(src)) return `<img${attrs} src="${src}"${lazy}>`;
-    const at = (w: number) => `/_next/image?url=${encodeURIComponent(src)}&w=${w}&q=75`;
-    const srcset = ARTICLE_IMAGE_WIDTHS.map((w) => `${at(w)} ${w}w`).join(", ");
-    return `<img${attrs} src="${at(828)}" srcset="${srcset}" sizes="(min-width: 1280px) 760px, (min-width: 1024px) 60vw, 100vw"${lazy}>`;
+    return `<img${attrs} src="${src}"${lazy}>`;
   });
 }
