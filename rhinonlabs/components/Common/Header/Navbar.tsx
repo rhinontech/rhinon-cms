@@ -65,10 +65,9 @@ export function Navbar() {
                     <Image
                         src="/Logo_Rhinon_Labs_Light.png"
                         alt="Rhinon Labs"
-                        width={152}
+                        width={120}
                         height={40}
                         priority={true}
-                        style={{ width: "auto", height: "auto" }}
                         className="w-38 h-auto object-contain opacity-75 transition-opacity group-hover:opacity-100"
                     />
                     {/* <span className="text-2xl font-serif italic tracking-wide">Rhinon Labs</span> */}

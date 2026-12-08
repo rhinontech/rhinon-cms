@@ -6,6 +6,9 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinon
 
 export const COMPANY = {
   name: "Rhinon Labs",
+  legalName: "Rhinon Tech Private Limited",
+  cin: "U62090OD2025PTC050800",
+  foundingDate: "2024-06",
   url: SITE_URL,
   logo: `${SITE_URL}/Logo_Rhinon_Labs_Light.png`,
   tagline: "AI automation agency for startups and SMBs.",
@@ -13,14 +16,24 @@ export const COMPANY = {
   description:
     "AI automation agency for startups and SMBs. We build custom AI agents, workflow automations, and internal tools in fixed-scope 2–4-week sprints so teams scale operations without adding headcount.",
   address: {
-    locality: "Hyderabad",
-    region: "Telangana",
+    streetAddress:
+      "Plot No. 1696, Hanuman Nagar, 1st Lane, Medical Bank Colony, Near Bhabinipur Road",
+    locality: "Brahmapur",
+    region: "Odisha",
+    postalCode: "760004",
     country: "IN",
     countryName: "India",
+  },
+  founder: {
+    name: "Prabhat Patra",
+    jobTitle: "Founder & Product Builder",
+    linkedin: "https://www.linkedin.com/in/rhinon/",
+    image: `${SITE_URL}/founder.jfif`,
   },
   // Same number the site shows in the hero, contact page and floating button
   phone: "+91 8249 291 789",
   phoneE164: "+918249291789",
+  email: "prabhat@rhinontech.com",
   whatsapp: "https://wa.me/918249291789",
   // Same profiles the footer links to
   sameAs: [

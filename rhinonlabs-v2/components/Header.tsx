@@ -10,6 +10,7 @@ import { ResilientImage } from './ResilientImage';
 interface HeaderProps {
   onNavigateContact: (presetTopic?: string) => void;
   onOpenSecurityModal: () => void;
+  onOpenScheduler?: () => void;
 }
 
 const PRIMARY_LINKS = [
@@ -23,7 +24,7 @@ const SPY_IDS = PRIMARY_LINKS.map((l) => l.id);
 
 const EASE = 'ease-[cubic-bezier(0.16,1,0.3,1)]';
 
-export function Header({ onNavigateContact, onOpenSecurityModal }: HeaderProps) {
+export function Header({ onNavigateContact, onOpenSecurityModal, onOpenScheduler }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const { scrolled, onDark, activeId } = useHeaderScrollState(SPY_IDS);
   const dark = onDark && !menuOpen;
@@ -119,7 +120,7 @@ export function Header({ onNavigateContact, onOpenSecurityModal }: HeaderProps) 
             <div className="flex items-center gap-2.5 shrink-0">
               <button
                 type="button"
-                onClick={() => onNavigateContact()}
+                onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
                 className={`text-sm font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full transition-colors duration-300 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${
                   dark
                     ? 'bg-white text-[#0B0F19] hover:bg-gray-100 focus-visible:ring-white focus-visible:ring-offset-[#0F1424]'

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import RhinonChatLoader from "@/components/RhinonChat";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -37,6 +38,7 @@ export default function RootLayout({
       </head>
       <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#1C2BFF] selection:text-white">
         {children}
+        <RhinonChatLoader />
       </body>
     </html>
   );

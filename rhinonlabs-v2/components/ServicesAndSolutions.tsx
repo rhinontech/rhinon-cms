@@ -61,6 +61,7 @@ function ParallaxMedia({ children }: { children: ReactNode }) {
 
 interface ServicesAndSolutionsProps {
   onNavigateContact: (presetTopic?: string, presetRequest?: string) => void;
+  onOpenScheduler?: () => void;
 }
 
 function BentoIcon({ name }: { name: 'bot' | 'smartphone' | 'globe' | 'rocket' }) {
@@ -127,7 +128,7 @@ function SolutionIcon({ name, className }: { name: string; className: string }) 
   }
 }
 
-export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutionsProps) {
+export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: ServicesAndSolutionsProps) {
   const solutionTabs = useScrollTabs(AUTOMATION_SOLUTIONS.length);
   const activeSol = AUTOMATION_SOLUTIONS[solutionTabs.index] ?? AUTOMATION_SOLUTIONS[0];
 
@@ -510,10 +511,12 @@ export function ServicesAndSolutions({ onNavigateContact }: ServicesAndSolutions
               <button
                 type="button"
                 onClick={() =>
-                  onNavigateContact(
-                    'AI or AI agents',
-                    'Requesting an AI Automation Discovery Call to identify highest-ROI agent workflows.'
-                  )
+                  onOpenScheduler
+                    ? onOpenScheduler()
+                    : onNavigateContact(
+                        'AI or AI agents',
+                        'Requesting an AI Automation Discovery Call to identify highest-ROI agent workflows.'
+                      )
                 }
                 className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
               >

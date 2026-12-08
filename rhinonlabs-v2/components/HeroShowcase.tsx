@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowUpRight, Check, Cloud, CloudCog, Cpu } from 'lucide-react';
+import { ArrowUpRight, Check, } from 'lucide-react';
 import {
   AnimatePresence,
   motion,
@@ -11,6 +11,7 @@ import {
 import { Fragment, useRef, useState } from 'react';
 import { IMPACT_TICKER, SHOWCASE_ITEMS } from '../data/rhinonData';
 import { HeroProductShowcase } from './HeroProductShowcase';
+import { CloudPartners } from './CloudPartners';
 import { CountUp } from './motion/CountUp';
 import { ScrollRevealText } from './motion/ScrollRevealText';
 import { useAutoCycle } from './motion/useAutoCycle';
@@ -18,6 +19,7 @@ import { ResilientImage } from './ResilientImage';
 
 interface HeroShowcaseProps {
   onNavigateContact: (presetTopic?: string) => void;
+  onOpenScheduler?: () => void;
 }
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
@@ -26,7 +28,7 @@ const HERO_LINES = ['AI-native engineering.', 'Ship in weeks.'];
 const ACCENT_LINE = 1;
 const SHOWCASE_INTERVAL_MS = 6000;
 
-export function HeroShowcase({ onNavigateContact }: HeroShowcaseProps) {
+export function HeroShowcase({ onNavigateContact, onOpenScheduler }: HeroShowcaseProps) {
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroProgress } = useScroll({
     target: heroRef,
@@ -116,7 +118,7 @@ export function HeroShowcase({ onNavigateContact }: HeroShowcaseProps) {
             >
               <button
                 type="button"
-                onClick={() => onNavigateContact()}
+                onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
                 className="group bg-[#0B0F19] hover:bg-[#1A2238] text-white font-semibold px-7 py-4 rounded-full text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Book A 30-Minute Call</span>
@@ -329,29 +331,7 @@ export function HeroShowcase({ onNavigateContact }: HeroShowcaseProps) {
             </AnimatePresence>
           </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.6 }}
-            transition={{ duration: 0.5, ease: EASE_OUT }}
-            className="w-full pt-4 flex flex-wrap items-center justify-center gap-6 sm:gap-10 text-sm font-medium text-[#4A5670]"
-          >
-            <span className="font-label text-xs uppercase tracking-wider text-[#6B7891]">
-              Cloud &amp; AI Partners
-            </span>
-            <div className="flex items-center gap-2 text-[#0B0F19] font-semibold">
-              <Cloud className="w-4 h-4 text-[#5B7BFF]" aria-hidden="true" />
-              <span>Microsoft Azure</span>
-            </div>
-            <div className="flex items-center gap-2 text-[#0B0F19] font-semibold">
-              <Cpu className="w-4 h-4 text-[#1C2BFF]" aria-hidden="true" />
-              <span>AWS Partner Network</span>
-            </div>
-            <div className="flex items-center gap-2 text-[#0B0F19] font-semibold">
-              <CloudCog className="w-4 h-4 text-[#5B7BFF]" aria-hidden="true" />
-              <span>Google Cloud</span>
-            </div>
-          </motion.div>
+          <CloudPartners />
         </div>
       </section>
     </>

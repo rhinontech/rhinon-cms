@@ -15,6 +15,7 @@ import {
 import { ProcessAndCases } from '@/components/ProcessAndCases';
 import { SecurityAndContact } from '@/components/SecurityAndContact';
 import { ServicesAndSolutions } from '@/components/ServicesAndSolutions';
+import SchedulerModal from '@/components/CTA/SchedulerModal';
 import { CaseStudy, TestimonialItem } from '@/data/rhinonData';
 
 export default function HomePage() {
@@ -25,6 +26,7 @@ export default function HomePage() {
   const [selectedCase, setSelectedCase] = useState<CaseStudy | null>(null);
   const [selectedTestimonial, setSelectedTestimonial] = useState<TestimonialItem | null>(null);
   const [securityOpen, setSecurityOpen] = useState(false);
+  const [schedulerOpen, setSchedulerOpen] = useState(false);
 
   const nameInputRef = useRef<HTMLInputElement>(null);
 
@@ -46,12 +48,19 @@ export default function HomePage() {
         <Header
           onNavigateContact={handleNavigateContact}
           onOpenSecurityModal={() => setSecurityOpen(true)}
+          onOpenScheduler={() => setSchedulerOpen(true)}
         />
 
         <main className="flex-1">
-          <HeroShowcase onNavigateContact={handleNavigateContact} />
+          <HeroShowcase
+            onNavigateContact={handleNavigateContact}
+            onOpenScheduler={() => setSchedulerOpen(true)}
+          />
 
-          <ServicesAndSolutions onNavigateContact={handleNavigateContact} />
+          <ServicesAndSolutions
+            onNavigateContact={handleNavigateContact}
+            onOpenScheduler={() => setSchedulerOpen(true)}
+          />
 
           <ProcessAndCases
             onOpenEstimator={() => setEstimatorOpen(true)}
@@ -69,6 +78,7 @@ export default function HomePage() {
             presetTopic={presetTopic}
             presetRequest={presetRequest}
             onOpenSecurityModal={() => setSecurityOpen(true)}
+            onOpenScheduler={() => setSchedulerOpen(true)}
             nameInputRef={nameInputRef}
           />
         </main>
@@ -105,6 +115,11 @@ export default function HomePage() {
           open={securityOpen}
           onClose={() => setSecurityOpen(false)}
           onNavigateContact={handleNavigateContact}
+        />
+
+        <SchedulerModal
+          isOpen={schedulerOpen}
+          onClose={() => setSchedulerOpen(false)}
         />
       </div>
     </MotionConfig>

@@ -3,6 +3,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Blog / case-study covers live in the public S3 bucket (content/ prefix).
   images: {
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     qualities: [75, 90, 95],
     remotePatterns: [
@@ -33,11 +34,6 @@ const nextConfig: NextConfig = {
       {
         source: "/startup",
         destination: "/build",
-        permanent: true,
-      },
-      {
-        source: "/about",
-        destination: "/_about",
         permanent: true,
       },
       {
