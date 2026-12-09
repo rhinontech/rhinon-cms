@@ -40,6 +40,8 @@ import { Notification } from "./Notification";
 import { TaskTag } from "./TaskTag";
 import { Site } from "./Site";
 import { Blog } from "./Blog";
+import { ServicePage } from "./ServicePage";
+import { ServiceSettings, ServiceProject, ServiceTestimonial } from "./ServiceShared";
 import { CaseStudy } from "./CaseStudy";
 import { Event } from "./Event";
 import { EventGuest } from "./EventGuest";
@@ -538,6 +540,10 @@ export {
   TaskTag,
   Site,
   Blog,
+  ServicePage,
+  ServiceSettings,
+  ServiceProject,
+  ServiceTestimonial,
   CaseStudy,
   Event,
   EventGuest,

@@ -67,90 +67,66 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-sm text-[#A3B8CC]">
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">AI Services</span>
-              <a href="#services" className="hover:text-white">
-                AI Development
-              </a>
-              <a href="#services" className="hover:text-white">
-                AI Agent Development
-              </a>
-              <a href="#services" className="hover:text-white">
+              <Link href="/services/ai-integration" className="hover:text-white">
+                AI Integration Services
+              </Link>
+              <Link href="/services/ai-agents" className="hover:text-white">
+                AI Agents
+              </Link>
+              <Link href="/generative-ai-development" className="hover:text-white">
                 Generative AI
-              </a>
-              <a href="#services" className="hover:text-white">
+              </Link>
+              <Link href="/llm-development-company" className="hover:text-white">
                 LLM &amp; RAG Systems
-              </a>
-              <a href="#services" className="hover:text-white">
+              </Link>
+              <Link href="/private-ai-deployment" className="hover:text-white">
                 Private AI Deployment
-              </a>
-              <a href="#services" className="hover:text-white">
+              </Link>
+              <Link href="/computer-vision-software-development" className="hover:text-white">
                 Computer Vision
-              </a>
+              </Link>
             </div>
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Engineering</span>
-              <a href="#services" className="hover:text-white">
-                Mobile Apps
-              </a>
-              <a href="#services" className="hover:text-white">
-                iOS &amp; Android Apps
-              </a>
-              <a href="#services" className="hover:text-white">
-                Flutter Apps
-              </a>
-              <a href="#services" className="hover:text-white">
+              <Link href="/services/mobile-app-development" className="hover:text-white">
+                Mobile App Development
+              </Link>
+              <Link href="/services/android-application-development" className="hover:text-white">
+                Android App Development
+              </Link>
+              <Link href="/services/flutter-application-development" className="hover:text-white">
+                Flutter App Development
+              </Link>
+              <Link href="/web-application-development" className="hover:text-white">
                 Web Applications
-              </a>
-              <a href="#services" className="hover:text-white">
+              </Link>
+              <Link href="/mvp-development" className="hover:text-white">
                 MVP Development
-              </a>
-              <a href="#services" className="hover:text-white">
+              </Link>
+              <Link href="/devops-consulting-services" className="hover:text-white">
                 Cloud and DevOps
-              </a>
+              </Link>
             </div>
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">AI Solutions</span>
-              <a href="#solutions" className="hover:text-white">
-                Process Automation
-              </a>
-              <a href="#solutions" className="hover:text-white">
-                Workflow Automation
-              </a>
-              <a href="#solutions" className="hover:text-white">
-                Document Processing
-              </a>
-              <a href="#solutions" className="hover:text-white">
-                AI Voice Agent
-              </a>
-              <a href="#solutions" className="hover:text-white">
-                AI Clinical Scribe
-              </a>
-              <a href="#labs" className="hover:text-white">
-                RhinonLabs Labs
-              </a>
+              <Link href="/services/business-process-automation" className="hover:text-white">Process Automation</Link>
+              <Link href="/services/workflow-automation" className="hover:text-white">Workflow Automation</Link>
+              <Link href="/intelligent-document-processing" className="hover:text-white">Document Processing</Link>
+              <Link href="/ai-voice-agent" className="hover:text-white">AI Voice Agent</Link>
+              <Link href="/healthcare/ai-scribe-clinical-documentation" className="hover:text-white">AI Clinical Scribe</Link>
+              <Link href="/ai-platforms" className="hover:text-white">AI Platforms</Link>
             </div>
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Industries</span>
-              <a href="#industries" className="hover:text-white">
-                Healthcare Software
-              </a>
-              <a href="#industries" className="hover:text-white">
-                Fintech &amp; Banking
-              </a>
-              <a href="#industries" className="hover:text-white">
-                Retail and Ecommerce
-              </a>
-              <a href="#industries" className="hover:text-white">
-                Logistics
-              </a>
-              <a href="#industries" className="hover:text-white">
-                Real Estate
-              </a>
-              <a href="#industries" className="hover:text-white">
-                eLearning
-              </a>
+              <Link href="/healthcare/healthcare-software-development" className="hover:text-white">Healthcare Software</Link>
+              <Link href="/industries/fintech-software-development" className="hover:text-white">Fintech &amp; Banking</Link>
+              <Link href="/industries/retail-ecommerce-app-development" className="hover:text-white">Retail and Ecommerce</Link>
+              <Link href="/industries/logistics-software-development" className="hover:text-white">Logistics</Link>
+              <Link href="/industries/real-estate-app-development" className="hover:text-white">Real Estate</Link>
+              <Link href="/industries/elearning-app-development" className="hover:text-white">eLearning</Link>
             </div>
 
             <div className="flex flex-col gap-2">
