@@ -1,7 +1,7 @@
 // ONE schema for every service / solution / industry / healthcare / ai-platform page.
 // Admin saves one record of this shape. Any field left empty => that section is hidden.
 
-export type ServiceCategory = "services";
+export type ServiceCategory = "services" | "ai-ml";
 
 export type Titled = { title: string; text: string };
 
