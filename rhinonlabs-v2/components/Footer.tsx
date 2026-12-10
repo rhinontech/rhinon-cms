@@ -14,7 +14,7 @@ interface FooterProps {
 export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) {
   return (
     <>
-      <footer data-nav-theme="dark" className="bg-[#0B0F19] text-white pt-14 pb-10 border-t border-white/10">
+      <footer data-nav-theme="dark" className="relative z-10 bg-[#0B0F19] text-white pt-14 pb-10 border-t border-white/10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
             <div className="md:col-span-4 flex flex-col gap-3">

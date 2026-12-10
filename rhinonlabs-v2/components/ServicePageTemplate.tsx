@@ -1,7 +1,15 @@
 'use client';
 
+import Link from 'next/link';
 import type { ReactNode } from 'react';
-import type { ServicePageData, SharedData, Titled } from '@/types/servicePage';
+import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
+import type { ServicePageData, SharedData } from '@/types/servicePage';
+import {
+  TemplateFaqList,
+  TemplateInteractiveSteps,
+  TemplateSectionNav,
+  TemplateSpotlightCard,
+} from './TemplateInteractiveUI';
 
 const has = <T,>(a?: T[]) => !!a && a.length > 0;
 const initials = (n: string) =>
@@ -12,14 +20,18 @@ const initials = (n: string) =>
     .join('');
 
 const Img = ({ src, alt, fallback }: { src?: string; alt: string; fallback: ReactNode }) =>
-  src ? <img src={src} alt={alt} loading="lazy" className="w-full h-full object-cover" /> : <>{fallback}</>;
+  src ? (
+    <img src={src} alt={alt} loading="lazy" referrerPolicy="no-referrer" className="w-full h-full object-cover" />
+  ) : (
+    <>{fallback}</>
+  );
 
 export default function ServicePageTemplate({ s, shared }: { s: ServicePageData; shared: SharedData }) {
   const how = has(s.how) ? s.how! : shared.defaultHow;
   const after = s.afterLaunch ?? shared.defaultAfterLaunch;
   const wa = `https://wa.me/${shared.contact.whatsapp}`;
 
-  const sections: { key: string; eyebrow?: string; title: string; body: ReactNode }[] = [];
+  const sections: { key: string; eyebrow?: string; title: string; body: (isDark: boolean) => ReactNode }[] = [];
   const add = (cond: unknown, sec: (typeof sections)[number]) => {
     if (cond) sections.push(sec);
   };
@@ -28,31 +40,56 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'answers',
     eyebrow: 'In brief',
     title: `${s.hero.title}, in six answers.`,
-    body: (
+    body: (isDark) => (
       <div className="space-y-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {s.answers?.map((a) => (
-            <div key={a.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
-              <h3 className="font-display text-lg font-bold">{a.title}</h3>
-              <p className="text-[15px] opacity-85 leading-7">{a.text}</p>
-            </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {s.answers?.map((a, idx) => (
+            <TemplateSpotlightCard key={a.title} dark={isDark} className="p-6">
+              <div className="space-y-2.5">
+                <span className={`font-label text-[11px] font-semibold tabular-nums ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'}`}>
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                <h3 className={`font-display text-lg font-bold tracking-tight ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>
+                  {a.title}
+                </h3>
+                <p className={`text-[15px] leading-7 ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{a.text}</p>
+              </div>
+            </TemplateSpotlightCard>
           ))}
         </div>
-        <div className="p-6 rounded-3xl border border-current/15 bg-current/[0.04] flex flex-wrap items-center justify-between gap-4">
+        <div
+          className={`p-6 rounded-2xl border flex flex-wrap items-center justify-between gap-4 ${
+            isDark
+              ? 'border-[#1F2A44] bg-[#111827]/85'
+              : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md shadow-[0_12px_32px_-24px_rgba(11,15,25,0.2)]'
+          }`}
+        >
           <div className="flex items-center gap-3.5">
             <div className="w-12 h-12 rounded-full overflow-hidden bg-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center font-bold shrink-0">
               <Img src={shared.founder.photo} alt={shared.founder.name} fallback={initials(shared.founder.name)} />
             </div>
             <div>
-              <div className="font-bold text-sm">{shared.founder.name}</div>
-              <div className="text-xs opacity-70">{shared.founder.role}</div>
+              <div className={`font-bold text-sm ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>{shared.founder.name}</div>
+              <div className={`text-xs ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{shared.founder.role}</div>
             </div>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a href="/schedule-call" className="px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors">
-              Get my quote
-            </a>
-            <a href={wa} target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 rounded-full border border-current/20 text-sm font-semibold hover:opacity-80 transition-opacity">
+            <Link
+              href="/schedule-call"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+            >
+              Get my quote <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+            <a
+              href={wa}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`px-5 py-2.5 rounded-full border text-sm font-semibold transition-colors whitespace-nowrap shrink-0 ${
+                isDark
+                  ? 'border-[#2A3555] text-white hover:bg-white/5'
+                  : 'border-[#CBD5E1] text-[#0B0F19] hover:bg-[#F2F5FC]'
+              }`}
+            >
               Chat on WhatsApp
             </a>
           </div>
@@ -65,24 +102,25 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'overview',
     eyebrow: 'Overview',
     title: s.overview?.title ?? '',
-    body: (
-      <div className="space-y-8">
+    body: (isDark) => (
+      <div className="space-y-10">
         <div className="space-y-4 max-w-3xl">
           {s.overview?.paragraphs.map((p, i) => (
-            <p key={i} className="text-base opacity-80 leading-relaxed">{p}</p>
+            <p key={i} className={`text-base leading-relaxed ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>
+              {p}
+            </p>
           ))}
         </div>
         {s.workflow && (
-          <div className="space-y-6">
-            <h3 className="font-display text-2xl font-bold">{s.workflow.title}</h3>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {s.workflow.steps.map((x) => (
-                <div key={x.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
-                  <h4 className="font-display text-lg font-bold">{x.title}</h4>
-                  <p className="text-[15px] opacity-85 leading-7">{x.text}</p>
-                </div>
-              ))}
-            </div>
+          <div className="space-y-5">
+            <h3 className={`font-display text-2xl font-bold tracking-tight ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>
+              {s.workflow.title}
+            </h3>
+            <TemplateInteractiveSteps
+              dark={isDark}
+              columns={3}
+              items={s.workflow.steps.map((x) => ({ title: x.title, text: x.text }))}
+            />
           </div>
         )}
       </div>
@@ -93,16 +131,24 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'offerings',
     eyebrow: 'Services',
     title: s.offerings?.title ?? '',
-    body: (
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    body: (isDark) => (
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {s.offerings?.items.map((item) => (
-          <div key={item.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2.5">
-            <div className="w-10 h-10 rounded-xl bg-[#1C2BFF]/10 text-[#1C2BFF] flex items-center justify-center font-bold text-xs">
-              {initials(item.title)}
+          <TemplateSpotlightCard key={item.title} dark={isDark} className="p-6">
+            <div className="space-y-3">
+              <div
+                className={`w-10 h-10 rounded-xl flex items-center justify-center font-bold text-xs tabular-nums ${
+                  isDark ? 'bg-[#1C2BFF]/20 text-[#8FA6FF]' : 'bg-[#EEF3FF] text-[#1C2BFF]'
+                }`}
+              >
+                {initials(item.title)}
+              </div>
+              <h3 className={`font-display text-lg font-bold tracking-tight ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>
+                {item.title}
+              </h3>
+              <p className={`text-[15px] leading-7 ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{item.text}</p>
             </div>
-            <h3 className="font-display text-lg font-bold">{item.title}</h3>
-            <p className="text-[15px] opacity-85 leading-7">{item.text}</p>
-          </div>
+          </TemplateSpotlightCard>
         ))}
       </div>
     ),
@@ -112,13 +158,20 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'edge',
     eyebrow: 'Capabilities',
     title: s.edge?.title ?? '',
-    body: (
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-        {s.edge?.items.map((item) => (
-          <div key={item.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
-            <h3 className="font-display text-lg font-bold">{item.title}</h3>
-            <p className="text-[15px] opacity-85 leading-7">{item.text}</p>
-          </div>
+    body: (isDark) => (
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {s.edge?.items.map((item, idx) => (
+          <TemplateSpotlightCard key={item.title} dark={isDark} className="p-6">
+            <div className="space-y-2.5">
+              <span className={`font-label text-[11px] font-semibold tabular-nums ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'}`}>
+                {String(idx + 1).padStart(2, '0')}
+              </span>
+              <h3 className={`font-display text-lg font-bold tracking-tight ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>
+                {item.title}
+              </h3>
+              <p className={`text-[15px] leading-7 ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{item.text}</p>
+            </div>
+          </TemplateSpotlightCard>
         ))}
       </div>
     ),
@@ -126,29 +179,39 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
 
   add(s.pilot && has(s.pilot.columns), {
     key: 'pilot',
-    eyebrow: 'Trial / Discovery',
+    eyebrow: 'Discovery',
     title: s.pilot?.title ?? '',
-    body: (
+    body: (isDark) => (
       <div className="space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {s.pilot?.columns.map((col) => (
-            <div key={col.heading} className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-3">
-              <h3 className="font-display text-xl font-bold">{col.heading}</h3>
-              <ul className="space-y-2 text-sm opacity-80 list-disc pl-5">
-                {col.items.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
+            <TemplateSpotlightCard key={col.heading} dark={isDark} className="p-7">
+              <div className="space-y-4">
+                <h3 className={`font-display text-xl font-bold tracking-tight ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>
+                  {col.heading}
+                </h3>
+                <ul className={`space-y-2.5 text-sm ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>
+                  {col.items.map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <Check
+                        className={`w-4 h-4 shrink-0 mt-0.5 ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'}`}
+                        aria-hidden="true"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </TemplateSpotlightCard>
           ))}
         </div>
         {s.pilot?.cta && (
-          <a
+          <Link
             href="/schedule-call"
-            className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors"
+            className="inline-flex items-center gap-2 justify-center px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
           >
-            {s.pilot.cta}
-          </a>
+            {s.pilot.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
         )}
       </div>
     ),
@@ -158,50 +221,47 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'work',
     eyebrow: 'Delivered work',
     title: 'Platforms we built and run.',
-    body: (
+    body: () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {shared.projects.map((p, idx) => {
-          const panelColors = ['bg-[#0D4F4B]', 'bg-[#4338CA]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#6D28D9]'];
+          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
           const panelBg = panelColors[idx % panelColors.length];
           return (
             <a
               key={p.title}
               href={p.url ?? '#'}
-              className="group overflow-hidden min-h-[410px] rounded-3xl border border-gray-200 shadow-sm hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col bg-white"
+              className="group overflow-hidden min-h-[410px] rounded-2xl border border-[#E3E8F2] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-200 flex flex-col bg-white"
             >
-              {/* Top Image Half */}
-              <div className="w-full h-52 overflow-hidden bg-gray-50 relative">
-                {p.image && (
+              <div className="w-full h-52 overflow-hidden bg-[#F2F5FC] relative">
+                {p.image ? (
                   <img
                     src={p.image}
                     alt={p.title}
                     loading="lazy"
+                    referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                )}
-                <span className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-[#0B0F19] text-[11px] font-semibold shadow-sm">
-                  {p.category}
-                </span>
-                {p.live && (
-                  <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-white/95 text-emerald-600 text-[11px] font-semibold shadow-sm">
-                    ● Live
-                  </span>
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center text-xs font-medium text-[#6B7891]">
+                    {p.title}
+                  </div>
                 )}
               </div>
 
-              {/* Bottom Colored Panel */}
               <div className={`${panelBg} text-white p-6 flex-1 flex flex-col justify-between gap-5`}>
                 <div className="space-y-2">
+                  <div className="flex items-center justify-between gap-2 text-xs text-white/80 font-medium">
+                    <span>{p.category}</span>
+                    {p.live && <span className="text-emerald-300 font-semibold">Live</span>}
+                  </div>
                   <h3 className="font-display text-xl font-bold text-white leading-snug">{p.title}</h3>
-                  {p.description && (
-                    <p className="text-sm text-white/80 leading-relaxed line-clamp-3">{p.description}</p>
-                  )}
+                  {p.description && <p className="text-sm text-white/80 leading-relaxed line-clamp-3">{p.description}</p>}
                 </div>
 
                 {(has(p.stats) || has(p.tags)) && (
                   <div className="space-y-3 pt-3 border-t border-white/15">
                     {has(p.stats) && (
-                      <div className="flex gap-6">
+                      <div className="flex gap-6 tabular-nums">
                         {p.stats.slice(0, 2).map((x) => (
                           <div key={x.label}>
                             <div className="font-display font-bold text-xl text-white">{x.value}</div>
@@ -211,12 +271,8 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
                       </div>
                     )}
                     {has(p.tags) && (
-                      <div className="flex flex-wrap gap-1.5">
-                        {p.tags.map((t) => (
-                          <span key={t} className="text-[10px] font-semibold uppercase tracking-wider text-white/80">
-                            {t}
-                          </span>
-                        ))}
+                      <div className="text-[11px] font-medium text-white/75">
+                        {p.tags.join(' · ')}
                       </div>
                     )}
                   </div>
@@ -233,21 +289,35 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'refs',
     eyebrow: 'Client references',
     title: 'Signed references from teams we built for.',
-    body: (
+    body: (isDark) => (
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {shared.testimonials.map((t) => (
-          <figure key={t.name + t.role} className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-4">
-            <blockquote className="text-base leading-relaxed">“{t.quote}”</blockquote>
-            <figcaption className="text-sm flex items-center gap-3">
-              {t.photo && (
-                <img src={t.photo} alt={t.name} loading="lazy" className="w-10 h-10 rounded-full object-cover shrink-0" />
-              )}
-              <div>
-                <div className="font-bold">{t.name}</div>
-                <div className="opacity-70 text-xs">{t.role}</div>
-              </div>
-            </figcaption>
-          </figure>
+          <TemplateSpotlightCard key={t.name + t.role} dark={isDark} className="p-7">
+            <figure className="space-y-5 flex flex-col justify-between h-full">
+              <blockquote className={`text-base leading-relaxed ${isDark ? 'text-white/90' : 'text-[#0B0F19]'}`}>
+                “{t.quote}”
+              </blockquote>
+              <figcaption className="text-sm flex items-center gap-3 pt-2 border-t border-current/10">
+                {t.photo ? (
+                  <img
+                    src={t.photo}
+                    alt={t.name}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    className="w-10 h-10 rounded-full object-cover shrink-0"
+                  />
+                ) : (
+                  <span className="w-10 h-10 rounded-full bg-[#1C2BFF] text-white flex items-center justify-center font-bold text-xs shrink-0">
+                    {initials(t.name)}
+                  </span>
+                )}
+                <div>
+                  <div className={`font-bold ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>{t.name}</div>
+                  <div className={`text-xs ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{t.role}</div>
+                </div>
+              </figcaption>
+            </figure>
+          </TemplateSpotlightCard>
         ))}
       </div>
     ),
@@ -257,16 +327,12 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'how',
     eyebrow: 'How we work',
     title: 'How we work together.',
-    body: (
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        {how.map((step, idx) => (
-          <div key={step.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
-            <div className="text-xs font-bold text-[#1C2BFF]">0{idx + 1}</div>
-            <h3 className="font-display text-lg font-bold">{step.title}</h3>
-            <p className="text-[15px] opacity-85 leading-7">{step.text}</p>
-          </div>
-        ))}
-      </div>
+    body: (isDark) => (
+      <TemplateInteractiveSteps
+        dark={isDark}
+        columns={4}
+        items={how.map((step) => ({ title: step.title, text: step.text }))}
+      />
     ),
   });
 
@@ -274,17 +340,16 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'process',
     eyebrow: 'Process',
     title: 'How we deliver.',
-    body: (
-      <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
-        {s.process?.map((st, idx) => (
-          <div key={st.title} className="p-5 rounded-2xl border border-current/10 bg-current/[0.03] space-y-2">
-            <div className="text-xs font-bold text-[#1C2BFF]">0{idx + 1}</div>
-            <h3 className="font-display text-base font-bold">{st.title}</h3>
-            <p className="text-xs opacity-75">{st.text}</p>
-            <div className="text-[11px] font-semibold pt-1">{st.deliverable}</div>
-          </div>
-        ))}
-      </div>
+    body: (isDark) => (
+      <TemplateInteractiveSteps
+        dark={isDark}
+        columns={5}
+        items={(s.process ?? []).map((st) => ({
+          title: st.title,
+          text: st.text,
+          footer: st.deliverable,
+        }))}
+      />
     ),
   });
 
@@ -292,16 +357,28 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'pricing',
     eyebrow: 'Pricing',
     title: s.pricing?.title ?? '',
-    body: (
-      <div className="space-y-6">
-        {s.pricing?.range && <div className="font-display text-3xl font-bold text-[#1C2BFF]">{s.pricing.range}</div>}
-        {s.pricing?.intro && <p className="opacity-80 max-w-2xl">{s.pricing.intro}</p>}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+    body: (isDark) => (
+      <div className="space-y-7">
+        {s.pricing?.range && (
+          <div className={`font-display text-3xl sm:text-4xl font-extrabold tabular-nums ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'}`}>
+            {s.pricing.range}
+          </div>
+        )}
+        {s.pricing?.intro && (
+          <p className={`max-w-2xl leading-relaxed ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>
+            {s.pricing.intro}
+          </p>
+        )}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {s.pricing?.factors.map((f) => (
-            <div key={f.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
-              <h3 className="font-display text-lg font-bold">{f.title}</h3>
-              <p className="text-[15px] opacity-85 leading-7">{f.text}</p>
-            </div>
+            <TemplateSpotlightCard key={f.title} dark={isDark} className="p-6">
+              <div className="space-y-2">
+                <h3 className={`font-display text-lg font-bold tracking-tight ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>
+                  {f.title}
+                </h3>
+                <p className={`text-[15px] leading-7 ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{f.text}</p>
+              </div>
+            </TemplateSpotlightCard>
           ))}
         </div>
       </div>
@@ -312,27 +389,37 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'afterLaunch',
     eyebrow: 'After launch',
     title: 'What happens after launch.',
-    body: (
+    body: (isDark) => (
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {has(after.watch) && (
-          <div className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] space-y-3">
-            <h3 className="font-display text-xl font-bold">What we watch</h3>
-            <ul className="space-y-2 text-sm opacity-80 list-disc pl-5">
-              {after.watch.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
+          <TemplateSpotlightCard dark={isDark} className="p-7">
+            <div className="space-y-3">
+              <h3 className={`font-display text-xl font-bold ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>What we watch</h3>
+              <ul className={`space-y-2.5 text-sm ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>
+                {after.watch.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Check className={`w-4 h-4 shrink-0 mt-0.5 ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'}`} aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </TemplateSpotlightCard>
         )}
         {has(after.ship) && (
-          <div className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] space-y-3">
-            <h3 className="font-display text-xl font-bold">What we ship</h3>
-            <ul className="space-y-2 text-sm opacity-80 list-disc pl-5">
-              {after.ship.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
+          <TemplateSpotlightCard dark={isDark} className="p-7">
+            <div className="space-y-3">
+              <h3 className={`font-display text-xl font-bold ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>What we ship</h3>
+              <ul className={`space-y-2.5 text-sm ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>
+                {after.ship.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Check className={`w-4 h-4 shrink-0 mt-0.5 ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'}`} aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </TemplateSpotlightCard>
         )}
       </div>
     ),
@@ -342,77 +429,90 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'faqs',
     eyebrow: 'FAQs',
     title: 'Frequently asked questions.',
-    body: (
-      <div className="space-y-3 max-w-3xl">
-        {s.faqs?.map((f) => (
-          <div key={f.q} className="p-6 rounded-2xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
-            <h3 className="font-display text-base font-bold">{f.q}</h3>
-            <p className="text-[15px] opacity-85 leading-7">{f.a}</p>
-          </div>
-        ))}
-      </div>
-    ),
+    body: (isDark) => <TemplateFaqList items={s.faqs ?? []} dark={isDark} />,
   });
 
   return (
-    <div className="bg-white text-[#0B0F19] font-body">
-      {/* Hero */}
-      <section
-        className="relative overflow-hidden bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/images/photos/service-hero-bg.webp')" }}
-      >
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28 relative z-10">
-        <div className="max-w-3xl space-y-6">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] font-label text-[11px] uppercase tracking-[0.14em] font-semibold">
-            {s.nav}
-          </div>
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-[-0.04em] text-[#0B0F19] leading-[1.06]">
-            {s.hero.title}
-          </h1>
-          <p className="text-base sm:text-lg text-[#4A5670] leading-8 max-w-2xl">{s.hero.intro}</p>
-          <div className="flex flex-wrap items-center gap-4 pt-2">
-            <a
-              href="/schedule-call"
-              className="px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold shadow-sm transition-colors"
-            >
-              {s.hero.ctaLabel || 'Book a Free Discovery Call'}
-            </a>
-            {s.hero.ndaNote && <span className="text-xs text-[#6B7891]">{s.hero.ndaNote}</span>}
-          </div>
-          {has(shared.trustBadges) && (
-            <div className="flex flex-wrap items-center gap-2.5 pt-3">
-              {shared.trustBadges.map((badge) => (
-                <span
-                  key={badge}
-                  className="px-3.5 py-1.5 rounded-full bg-white/80 border border-gray-200 text-xs font-semibold text-[#0B0F19]"
-                >
-                  {badge}
-                </span>
-              ))}
+    <div className="bg-transparent text-[#0B0F19] font-body">
+      {/* Hero with clean flat vector SaaS illustration background */}
+      <section className="relative overflow-hidden bg-[#EEF8FF] text-[#0B0F19] border-b border-[#E3E8F2]">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-cover bg-right bg-no-repeat"
+          style={{ backgroundImage: "url('/images/photos/template-services-bg.jpg')" }}
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EEF8FF]/88 via-[#EEF8FF]/45 via-45% to-transparent max-lg:from-[#EEF8FF]/92 max-lg:via-[#EEF8FF]/70"
+        />
+
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 sm:py-32 relative z-10">
+          <div className="max-w-2xl space-y-6">
+            <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#1C2BFF]">
+              Services · {s.nav}
+            </p>
+            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[64px] font-extrabold tracking-[-0.04em] text-[#0B0F19] leading-[1.06] text-balance">
+              {s.hero.title}
+            </h1>
+            <p className="text-base sm:text-lg text-[#4A5670] leading-8 max-w-xl">{s.hero.intro}</p>
+            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <Link
+                href="/schedule-call"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold shadow-[0_12px_28px_-10px_rgba(28,43,255,0.45)] transition-colors whitespace-nowrap shrink-0"
+              >
+                {s.hero.ctaLabel || 'Book a Free Discovery Call'}
+                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+              {s.hero.ndaNote && <span className="text-xs text-[#4A5670]">{s.hero.ndaNote}</span>}
             </div>
-          )}
-        </div>
+            {has(shared.trustBadges) && (
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-4 border-t border-[#0B0F19]/10 text-xs font-medium text-[#4A5670]">
+                {shared.trustBadges.map((badge, i) => (
+                  <span key={badge} className="inline-flex items-center gap-2">
+                    {i > 0 && <span aria-hidden="true" className="text-[#CBD5E1]">·</span>}
+                    <span>{badge}</span>
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       </section>
 
-      {/* Alternating White / Black Sections */}
+      <TemplateSectionNav
+        items={sections.map((sec) => ({
+          key: sec.key,
+          label: sec.eyebrow || sec.title,
+        }))}
+      />
+
+      {/* Alternating Transparent / Obsidian Sections */}
       {sections.map((sec, idx) => {
         const isDark = idx % 2 === 1;
         return (
           <section
             key={sec.key}
-            className={`py-16 sm:py-20 ${isDark ? 'bg-[#0B0F19] text-white' : 'bg-white text-[#0B0F19] border-t border-gray-100'}`}
+            id={`sec-${sec.key}`}
+            className={`scroll-mt-32 py-16 sm:py-20 ${
+              isDark ? 'bg-[#0B0F19] text-white' : 'bg-transparent text-[#0B0F19] border-t border-gray-100'
+            }`}
           >
             <div className="max-w-7xl mx-auto px-5 sm:px-8 space-y-8 sm:space-y-10">
-              <div className="space-y-2 max-w-2xl">
+              <div className="space-y-2.5 max-w-2xl">
                 {sec.eyebrow && (
-                  <span className={`font-label text-xs uppercase tracking-[0.14em] ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'} font-semibold block`}>
-                    {sec.eyebrow}
+                  <span
+                    className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${
+                      isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'
+                    }`}
+                  >
+                    {String(idx + 1).padStart(2, '0')} · {sec.eyebrow}
                   </span>
                 )}
-                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.035em] leading-tight">{sec.title}</h2>
+                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.035em] leading-tight text-balance">
+                  {sec.title}
+                </h2>
               </div>
-              {sec.body}
+              {sec.body(isDark)}
             </div>
           </section>
         );
@@ -420,32 +520,36 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
 
       {/* Offices & Direct Contact */}
       {has(shared.offices) && (
-        <section className="py-14 bg-[#F2F5FC] border-t border-gray-200 text-[#0B0F19]">
+        <section className="py-14 bg-[#F2F5FC]/80 backdrop-blur-xs border-t border-[#E3E8F2] text-[#0B0F19]">
           <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
             {shared.offices.map((office) => (
-              <div key={office.city} className="p-6 rounded-2xl bg-white border border-gray-200 space-y-1.5">
-                <div className="font-display text-lg font-bold">{office.city}</div>
-                <p className="text-sm text-[#4A5670]">{office.address}</p>
-                <p className="text-xs text-[#1C2BFF] font-medium pt-1">
-                  {office.phone} · {office.email}
-                </p>
-              </div>
+              <TemplateSpotlightCard key={office.city} className="p-6">
+                <div className="space-y-1.5">
+                  <div className="font-display text-lg font-bold text-[#0B0F19]">{office.city}</div>
+                  <p className="text-sm text-[#4A5670]">{office.address}</p>
+                  <p className="text-xs text-[#1C2BFF] font-medium pt-1 tabular-nums">
+                    {office.phone} · {office.email}
+                  </p>
+                </div>
+              </TemplateSpotlightCard>
             ))}
-            <div className="p-6 rounded-2xl bg-white border border-gray-200 space-y-2 flex flex-col justify-between">
-              <div>
-                <div className="font-display text-lg font-bold">Direct Desk</div>
-                <p className="text-sm text-[#4A5670] mt-1">{shared.contact.email}</p>
-                <p className="text-sm text-[#4A5670]">{shared.contact.phone}</p>
+            <TemplateSpotlightCard className="p-6">
+              <div className="space-y-3 flex flex-col justify-between h-full">
+                <div>
+                  <div className="font-display text-lg font-bold text-[#0B0F19]">Direct Desk</div>
+                  <p className="text-sm text-[#4A5670] mt-1">{shared.contact.email}</p>
+                  <p className="text-sm text-[#4A5670] tabular-nums">{shared.contact.phone}</p>
+                </div>
+                <a
+                  href={wa}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-xs font-semibold transition-colors w-fit whitespace-nowrap shrink-0"
+                >
+                  Chat on WhatsApp
+                </a>
               </div>
-              <a
-                href={wa}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-xs font-semibold transition-colors w-fit"
-              >
-                Chat on WhatsApp
-              </a>
-            </div>
+            </TemplateSpotlightCard>
           </div>
         </section>
       )}

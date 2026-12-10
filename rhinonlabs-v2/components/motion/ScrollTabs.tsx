@@ -97,7 +97,7 @@ export function ScrollTabsTrack({
     // extra height (the pinned distance) is the spacer alone — and 0 below lg.
     <div className={className}>
       <div ref={trackRef} className="relative">
-        <div ref={frameRef} className="lg:sticky lg:top-24">
+        <div ref={frameRef} className="showcase-sticky-frame lg:sticky lg:top-24">
           {children}
         </div>
         <div aria-hidden="true" className="hidden lg:block" style={{ height: count * stepPx }} />
@@ -148,7 +148,7 @@ export function ScrollTabList({
         </span>
         <div role="tablist" aria-label={ariaLabel} aria-orientation="vertical" className="flex-1 flex flex-col gap-1">
           {prompt && (
-            <p className="px-5 pb-3 font-label text-xs uppercase tracking-[0.14em] text-[#7D8DA8]">
+            <p className="px-5 pb-3 font-label text-sm uppercase tracking-[0.12em] text-[#B8C7DC]">
               {prompt}
             </p>
           )}
@@ -161,7 +161,7 @@ export function ScrollTabList({
                 role="tab"
                 aria-selected={active}
                 onClick={() => onSelect(i)}
-                className="relative text-left rounded-2xl px-5 py-3.5 cursor-pointer group"
+                className="relative text-left rounded-2xl px-5 py-4 cursor-pointer group"
               >
                 {active && (
                   <motion.span
@@ -171,8 +171,8 @@ export function ScrollTabList({
                   />
                 )}
                 <span
-                  className={`relative flex items-center gap-3 text-base font-semibold transition-colors duration-300 ${
-                    active ? 'text-white' : 'text-[#7D8DA8] group-hover:text-[#C5D3E8]'
+                  className={`relative flex items-center gap-3 text-base xl:text-lg font-semibold transition-colors duration-300 ${
+                    active ? 'text-white' : 'text-[#B8C7DC] group-hover:text-white'
                   }`}
                 >
                   {item.icon}
@@ -188,7 +188,7 @@ export function ScrollTabList({
                       transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
                       className="relative block overflow-hidden"
                     >
-                      <span className="block pt-1.5 text-sm leading-relaxed text-[#A3B8CC]">{item.note}</span>
+                      <span className="block pt-2 text-base leading-relaxed text-[#D4DFED]">{item.note}</span>
                     </motion.span>
                   )}
                 </AnimatePresence>

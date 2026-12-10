@@ -69,35 +69,35 @@ export default function ToolsPage() {
   };
 
   return (
-    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip">
+    <div className="landing-polish relative flex flex-col text-[#0B0F19] selection:bg-[#1c2bff]/20 overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
 
       {/* Hero */}
-      <section className="relative overflow-hidden">
+      <section className="relative z-10 overflow-hidden">
         <div className="pt-40 max-sm:pt-28 pb-10 px-5 max-w-5xl mx-auto w-full flex flex-col items-center">
-          <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
+          <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC]/90 backdrop-blur-sm">
+            <span className="w-2 h-2 rounded-full bg-[#1C2BFF]" />
             <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tools</span>
           </div>
-          <h1 className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6">
+          <h1 className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-[#0B0F19] mb-6">
             Tools for founders &amp; <br className="hidden sm:block" />
-            <span className="font-display font-bold">small teams</span>
+            <span className="serif-accent font-normal text-[1.08em]">small teams</span>
           </h1>
-          <p className="text-[#4A5670] text-center sm:text-lg max-w-2xl">
+          <p className="text-[#4A5670] text-center sm:text-lg max-w-2xl bg-white/65 backdrop-blur-[2px] rounded-xl px-4 py-1">
             Free calculators and generators to help you automate operations, measure ROI, and make faster decisions — no login required.
           </p>
         </div>
       </section>
 
       {/* Tool cards */}
-      <section className="pb-16 pt-6 relative">
+      <section className="pb-16 pt-6 relative z-10">
         <div className="max-w-[1000px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
           {TOOLS.map((tool) => {
             const Icon = tool.icon;
             return (
               <Link key={tool.slug} href={`/tools/${tool.slug}`} className="block h-full">
-                <SpotlightCard className="group h-full">
+                <SpotlightCard className="group h-full bg-white/90 backdrop-blur-md border-gray-200/90 hover:border-[#1C2BFF]/30 shadow-[0_12px_36px_rgba(11,15,25,0.06)] transition-colors">
                   <div className="p-8 flex flex-col gap-5 h-full">
                     <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 flex items-center justify-center">
                       <Icon className="w-5 h-5 text-[#1C2BFF]" />
@@ -105,8 +105,8 @@ export default function ToolsPage() {
                     <div className="flex flex-col flex-1">
                       <span className="text-[10px] font-bold uppercase tracking-widest text-[#4A5670] mb-2">{tool.eyebrow}</span>
                       <h2 className="text-[22px] font-semibold text-[#0B0F19] mb-2 tracking-tight">{tool.title}</h2>
-                      <p className="text-[#6B7891] text-[15px] leading-relaxed mb-6">{tool.description}</p>
-                      <span className="mt-auto inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] group-hover:text-[#0B0F19] transition-colors">
+                      <p className="text-[#4A5670] text-[15px] leading-relaxed mb-6">{tool.description}</p>
+                      <span className="mt-auto inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] group-hover:text-[#1C2BFF] transition-colors">
                         {tool.cta} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                       </span>
                     </div>
@@ -119,10 +119,10 @@ export default function ToolsPage() {
       </section>
 
       {/* Supporting Hub Overview Content */}
-      <section className="pb-28 pt-12 border-t border-gray-200 max-w-[1000px] mx-auto px-6">
+      <section className="relative z-10 pb-28 pt-12 border-t border-gray-200 max-w-[1000px] mx-auto px-6">
         {/* Stacked Cards Layout matching SpotlightCard aesthetic */}
         <div className="flex flex-col gap-6 mb-16">
-          <SpotlightCard className="group">
+          <SpotlightCard className="group bg-white/90 backdrop-blur-md border-gray-200/90 shadow-[0_12px_36px_rgba(11,15,25,0.06)]">
             <div className="p-8 sm:p-10 flex flex-col gap-5">
               <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 flex items-center justify-center">
                 <ListChecks className="w-5 h-5 text-[#1C2BFF]" />
@@ -144,7 +144,7 @@ export default function ToolsPage() {
             </div>
           </SpotlightCard>
 
-          <SpotlightCard className="group">
+          <SpotlightCard className="group bg-white/90 backdrop-blur-md border-gray-200/90 shadow-[0_12px_36px_rgba(11,15,25,0.06)]">
             <div className="p-8 sm:p-10 flex flex-col gap-5">
               <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 flex items-center justify-center">
                 <Calculator className="w-5 h-5 text-[#1C2BFF]" />
@@ -164,7 +164,7 @@ export default function ToolsPage() {
                 </p>
                 <Link
                   href="/services"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] hover:text-[#0B0F19] transition-colors"
+                  className="inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] transition-colors"
                 >
                   Explore our custom engineering services <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </Link>

@@ -18,7 +18,7 @@ export function ToolFaqAccordion({ items }: { items: FAQItem[] }) {
         return (
           <div
             key={idx}
-            className="border relative overflow-hidden border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-4 sm:p-5 rounded-[12px] transition-colors"
+            className="border relative overflow-hidden border-gray-200/90 bg-white/90 backdrop-blur-md shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-4 sm:p-5 rounded-[12px] transition-colors"
           >
             {/* Background Glow matching site theme */}
             <div
@@ -38,13 +38,13 @@ export function ToolFaqAccordion({ items }: { items: FAQItem[] }) {
               className="w-full flex items-center justify-between text-left group cursor-pointer"
               aria-expanded={isOpen}
             >
-              <span className="text-base sm:text-lg font-[450] tracking-tight transition-colors pr-6 text-[#0B0F19] group-hover:text-[#0B0F19]">
+              <span className="text-base sm:text-lg font-[450] tracking-tight transition-colors pr-6 text-[#0B0F19] group-hover:text-[#1C2BFF]">
                 {faq.q}
               </span>
               <div
                 className={`w-8 h-8 rounded-full border flex items-center justify-center shrink-0 ml-2 transition-colors ${
                   isOpen
-                    ? "border-[#1c2bff]/40 bg-[#1c2bff]/20 text-white"
+                    ? "border-[#1C2BFF] bg-[#1C2BFF] text-white"
                     : "border-gray-200 text-[#6B7891] group-hover:bg-[#F2F5FC] group-hover:text-[#0B0F19]"
                 }`}
               >
@@ -58,7 +58,7 @@ export function ToolFaqAccordion({ items }: { items: FAQItem[] }) {
               }`}
             >
               <div className="overflow-hidden">
-                <p className="opacity-70 text-sm sm:text-[15px] leading-relaxed pr-6 border-t border-white/[0.06] pt-3 text-[#4A5670]">
+                <p className="text-sm sm:text-[15px] leading-relaxed pr-6 border-t border-gray-200/80 pt-3 text-[#4A5670]">
                   {faq.a}
                 </p>
               </div>

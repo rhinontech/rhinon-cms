@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowRight, Check, Sparkles, Terminal } from 'lucide-react';
+import { ArrowRight, Check, Terminal } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useState } from 'react';
 import {
@@ -8,11 +8,9 @@ import {
   CaseStudy,
   INDUSTRIES,
   LABS_PRODUCTS,
-  STITCH_IMAGES,
   TESTIMONIALS,
   TestimonialItem,
 } from '../data/rhinonData';
-import { BackgroundVideo } from './motion/BackgroundVideo';
 import { CountUp } from './motion/CountUp';
 import { PANEL_CONTAINER, ScrollPanel } from './motion/ScrollPanel';
 import { ScrollRevealText } from './motion/ScrollRevealText';
@@ -61,18 +59,7 @@ export function LabsAndIndustries({
     <>
       {/* RhinonLabs Labs — narrow card → full-bleed; inside, scroll steps through the products
           while the showcase stays pinned (ClickUp-style). */}
-      <ScrollPanel id="labs" tone="dark" className="grain">
-        {/* Veo loop: Rhinon Labs' circuit rhino on the right; intro text sits in the dark left */}
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[820px] overflow-hidden">
-          <BackgroundVideo
-            src="/videos/labs.mp4"
-            poster="/videos/labs-poster.jpg"
-            className="h-full w-full object-cover object-right opacity-45 lg:opacity-90"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0B0F19] from-35% via-[#0B0F19]/75 via-55% to-transparent to-85%" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#0B0F19]/30 via-transparent to-[#0B0F19]" />
-        </div>
-
+      <ScrollPanel id="labs" tone="dark">
         <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-44 lg:min-h-[640px] flex flex-col items-start text-left`}>
           <span className="font-label text-xs uppercase tracking-[0.18em] text-[#5B7BFF]">
             RhinonLabs Labs
@@ -108,7 +95,7 @@ export function LabsAndIndustries({
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
-              <div className="lg:col-span-4">
+              <div className="lg:col-span-3">
                 <ScrollTabList
                   items={LABS_PRODUCTS.map((lab) => ({
                     key: lab.id,
@@ -124,7 +111,7 @@ export function LabsAndIndustries({
                 />
               </div>
 
-              <div className="lg:col-span-8 relative">
+              <div className="lg:col-span-9 relative">
                 <AnimatePresence mode="popLayout" initial={false}>
                   <motion.div
                     key={activeLab.id}
@@ -132,7 +119,7 @@ export function LabsAndIndustries({
                     animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                     exit={{ opacity: 0, y: -28, filter: 'blur(8px)' }}
                     transition={{ duration: 0.45, ease: EASE_OUT }}
-                    className="rounded-3xl bg-[#0F1421] border border-white/10 p-5 sm:p-6 flex flex-col gap-5"
+                    className="showcase-card labs-showcase-card rounded-3xl bg-[#0B0F19] border border-white/15 p-5 sm:p-6 flex flex-col gap-4 shadow-[0_24px_70px_-36px_rgba(0,0,0,0.9)]"
                   >
                     <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0B0F19]">
                       <motion.div
@@ -143,7 +130,7 @@ export function LabsAndIndustries({
                         <ResilientImage
                           src={activeLab.image}
                           alt={`${activeLab.title} sculptural 3D product art`}
-                          className="w-full h-52 sm:h-60 lg:h-40 xl:h-44 object-cover"
+                          className="showcase-card-image w-full h-48 sm:h-52 lg:h-48 xl:h-52 object-cover"
                           fallbackTitle={activeLab.title}
                           fallbackSubtitle={activeLab.desc}
                           darkFallback
@@ -157,84 +144,71 @@ export function LabsAndIndustries({
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/30 to-transparent" />
 
-                      <div className="absolute top-3.5 left-3.5 hidden sm:flex px-3.5 py-1.5 rounded-full bg-[#0B0F19]/80 backdrop-blur-md border border-white/15 items-center gap-2">
-                        <img
-                          src={STITCH_IMAGES.logoLight}
-                          alt="RhinonLabs Logo"
-                          referrerPolicy="no-referrer"
-                          className="h-3.5 w-auto object-contain shrink-0"
-                        />
-                        <span className="h-3 w-px bg-white/20" aria-hidden="true" />
-                        <Sparkles className="w-3.5 h-3.5 text-[#5B7BFF] shrink-0" aria-hidden="true" />
-                        <span className="font-label text-[11px] uppercase tracking-wider text-white">
-                          DELEGATE ANY TASK
-                        </span>
-                      </div>
                       <div className="absolute top-3.5 right-3.5 px-3 py-1.5 rounded-full bg-[#0B0F19]/80 backdrop-blur-md border border-white/15 flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-[#2DD4BF] animate-pulse" aria-hidden="true" />
-                        <span className="font-label text-[11px] uppercase tracking-wider text-[#2DD4BF]">
+                        <span className="w-2 h-2 rounded-full bg-[#8FA6FF] animate-pulse" aria-hidden="true" />
+                        <span className="font-label text-xs uppercase tracking-wider text-[#AFC0FF]">
                           INFINITE MEMORY
                         </span>
                       </div>
 
-                      <div className="absolute bottom-4 left-4 right-4">
+                      <div className="absolute bottom-4 left-5 right-5">
                         <div className="flex items-center gap-2 font-label text-xs uppercase">
                           <span className="text-[#5B7BFF] font-semibold">{activeLab.badge1}</span>
                           <span aria-hidden="true" className="text-[#7D8DA8]">
                             ·
                           </span>
-                          <span className="text-[#2DD4BF] font-semibold">{activeLab.badge2}</span>
+                          <span className="text-[#AFC0FF] font-semibold">{activeLab.badge2}</span>
                         </div>
                         <h3 className="font-display text-2xl sm:text-3xl font-bold text-white mt-1">
                           {activeLab.title}
                         </h3>
-                        <p className="lg:hidden text-sm text-[#C5D3E8] mt-0.5">{activeLab.subtitle}</p>
+                        <p className="text-sm sm:text-base text-white mt-1">{activeLab.subtitle}</p>
                       </div>
                     </div>
 
-                    <p className="text-base text-[#C5D3E8] leading-relaxed">{activeLab.desc}</p>
+                    <p className="showcase-card-description text-base sm:text-lg text-[#E2E8F0] leading-relaxed">{activeLab.desc}</p>
 
-                    <div className="p-3.5 rounded-2xl bg-[#090D17] border border-white/10 flex items-start gap-3">
+                    <div className="showcase-card-example p-3 rounded-2xl bg-[#090D17] border border-white/10 flex items-start gap-3">
                       <Terminal className="w-4 h-4 text-[#5B7BFF] shrink-0 mt-1" aria-hidden="true" />
-                      <code className="font-label text-xs sm:text-sm text-gray-200 leading-relaxed">
+                      <code className="font-label text-sm sm:text-base text-white leading-relaxed">
                         {activeLab.agentExample}
                       </code>
                     </div>
 
-                    <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-[#C5D3E8]">
+                    <div className="showcase-card-capabilities flex flex-wrap gap-x-5 gap-y-3 text-base text-[#E2E8F0]">
                       {activeLab.capabilities.map((cap) => (
                         <span key={cap} className="inline-flex items-center gap-1.5">
-                          <Check className="w-4 h-4 text-[#2DD4BF] shrink-0" aria-hidden="true" />
+                          <Check className="w-4 h-4 text-[#AFC0FF] shrink-0" aria-hidden="true" />
                           <span>{cap}</span>
                         </span>
                       ))}
                     </div>
 
-                    <div className="grid grid-cols-3 gap-6 pt-4 border-t border-white/10">
+                    <div className="showcase-card-metrics grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-white/10">
                       <div>
                         <CountUp
                           value={activeLab.s1}
-                          className="block font-display text-2xl font-extrabold text-white tabular-nums whitespace-nowrap"
+                          className="block font-display text-2xl sm:text-3xl font-extrabold text-white tabular-nums whitespace-nowrap"
                         />
-                        <p className="text-xs text-[#A3B8CC] mt-0.5">{activeLab.l1}</p>
+                        <p className="text-sm text-[#D4DFED] mt-1 leading-snug">{activeLab.l1}</p>
                       </div>
                       <div>
                         <CountUp
                           value={activeLab.s2}
-                          className="block font-display text-2xl font-extrabold text-white tabular-nums whitespace-nowrap"
+                          className="block font-display text-2xl sm:text-3xl font-extrabold text-white tabular-nums whitespace-nowrap"
                         />
-                        <p className="text-xs text-[#A3B8CC] mt-0.5">{activeLab.l2}</p>
+                        <p className="text-sm text-[#D4DFED] mt-1 leading-snug">{activeLab.l2}</p>
                       </div>
                       <div>
                         <CountUp
                           value={activeLab.s3}
-                          className="block font-display text-2xl font-extrabold text-white tabular-nums whitespace-nowrap"
+                          className="block font-display text-2xl sm:text-3xl font-extrabold text-white tabular-nums whitespace-nowrap"
                         />
-                        <p className="text-xs text-[#A3B8CC] mt-0.5">{activeLab.l3}</p>
+                        <p className="text-sm text-[#D4DFED] mt-1 leading-snug">{activeLab.l3}</p>
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-3">
+                    <div className="showcase-card-actions flex flex-wrap items-center gap-3">
                       <button
                         type="button"
                         onClick={() =>
@@ -266,7 +240,7 @@ export function LabsAndIndustries({
                     <button
                       type="button"
                       onClick={() => labTabs.select((labTabs.index + 1) % LABS_PRODUCTS.length)}
-                      className="lg:hidden self-start text-sm font-semibold text-[#2DD4BF] hover:underline cursor-pointer whitespace-nowrap"
+                      className="lg:hidden self-start text-base font-semibold text-[#AFC0FF] hover:underline cursor-pointer whitespace-nowrap"
                     >
                       See next Labs product →
                     </button>

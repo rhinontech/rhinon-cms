@@ -190,12 +190,12 @@
 }
 
 /* Light theme for the restored company pages; retain their motion and interactions. */
-.company-page.company-page { color:#0B0F19 !important; background:#FFFFFF !important; }
-.company-page > .company-hero { background:radial-gradient(ellipse 55% 75% at 83% 8%,rgba(91,123,255,.17),transparent 70%),linear-gradient(180deg,#F7F9FF 0%,#FFFFFF 88%) !important; }
-.company-page #page-content > section { background:#FFFFFF !important; }
-.company-page #page-content > section:nth-child(even) { background:#F5F7FC !important; }
-.company-page > section:nth-last-child(2) { background:#F5F7FC !important; }
-.company-page > section:last-child { background:#FFFFFF !important; }
+.company-page.company-page { color:#0B0F19 !important; background:transparent !important; }
+.company-page > .company-hero { background:radial-gradient(ellipse 55% 75% at 83% 8%,rgba(91,123,255,.14),transparent 70%) !important; }
+.company-page #page-content > section { background:transparent !important; }
+.company-page #page-content > section:nth-child(even) { background:rgba(245,247,252,.72) !important; }
+.company-page > section:nth-last-child(2) { background:rgba(245,247,252,.72) !important; }
+.company-page > section:last-child { background:transparent !important; }
 .company-page h1,.company-page h2,.company-page h3 { color:#0B0F19 !important; }
 .company-page p { color:#4A5670; }
 .company-page .company-hero h1 { color:#0B0F19 !important; }
@@ -322,7 +322,7 @@ section[id],
 
 /* Shared polish for the pages carried over from the previous site build. */
 .landing-polish {
-  background-color: #fff;
+  background-color: transparent;
   background-image: radial-gradient(ellipse 70% 28rem at 50% 0%, rgba(91, 123, 255, 0.09), transparent 75%);
   color: #0B0F19;
   font-family: var(--font-body);
@@ -356,6 +356,71 @@ section[id],
 .hairline-grid {
   background: #E3E8F2;
   gap: 1px;
+}
+
+/* Keep pinned showcases readable when browser zoom or a short display reduces viewport height. */
+@media (max-height: 800px) and (min-width: 1024px) {
+  .showcase-sticky-frame {
+    top: max(84px, 15vh) !important;
+  }
+
+  .showcase-card {
+    padding: 10px !important;
+    gap: 6px !important;
+  }
+
+  .showcase-card-image {
+    height: 200px !important;
+    object-position: center 35% !important;
+    transform: scale(1.08);
+    transform-origin: center;
+  }
+
+  .showcase-card-description {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+  }
+
+  .solution-showcase-card .showcase-card-steps > div {
+    padding: 10px !important;
+  }
+
+  .solution-showcase-card .showcase-card-steps p {
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+  }
+
+  .solution-showcase-card .showcase-card-footer {
+    padding-top: 8px !important;
+  }
+
+  .solution-showcase-card .showcase-card-footer button {
+    padding-top: 9px !important;
+    padding-bottom: 9px !important;
+  }
+
+  .labs-showcase-card .showcase-card-example {
+    padding: 9px !important;
+  }
+
+  .labs-showcase-card .showcase-card-example code {
+    font-size: 12px !important;
+    line-height: 1.35 !important;
+  }
+
+  .labs-showcase-card .showcase-card-capabilities {
+    font-size: 13px !important;
+    row-gap: 6px !important;
+  }
+
+  .labs-showcase-card .showcase-card-metrics {
+    padding-top: 10px !important;
+  }
+
+  .labs-showcase-card .showcase-card-actions button {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

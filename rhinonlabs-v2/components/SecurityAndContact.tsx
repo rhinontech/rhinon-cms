@@ -239,7 +239,7 @@ export function SecurityAndContact({
       </section>
 
       {/* FAQs Accordion Section at Bottom */}
-      <section id="faqs" className="bg-white py-14 sm:py-20 border-t border-gray-100">
+      <section id="faqs" className="bg-transparent py-14 sm:py-20 border-t border-gray-100">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="text-center space-y-3">
             <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
