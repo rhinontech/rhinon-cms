@@ -28,6 +28,7 @@ export function ContentSubNav() {
   // AI drafting sits right under Blogs: topics in, draft posts out.
   items.splice(1, 0, { label: "AI Writer", href: `${base}/ai-writer`, icon: <TbSparkles size={18} /> });
   items.push({ label: "Services", href: `${base}/services`, icon: <TbBriefcase size={18} /> });
+  items.push({ label: "Solutions", href: `${base}/solutions`, icon: <TbSparkles size={18} /> });
 
   return <CollapsibleSubNav title={config?.label || "Content"} items={items} />;
 }

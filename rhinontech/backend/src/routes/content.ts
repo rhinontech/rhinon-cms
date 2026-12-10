@@ -8,6 +8,7 @@ import { authenticate, authorize, requirePlatformOrg, AuthRequest } from "../mid
 import { uploadBuffer, publicUrl } from "../services/storage";
 import eventsRouter from "./events";
 import servicePagesRouter from "./servicePages";
+import solutionsRouter from "./solutions";
 import { generateBlogDraft, readTimeFor, RHINONTECH_BRAND, RHINONLABS_BRAND, type LinkTarget } from "../services/blogGenerator";
 import { generateBlogImage } from "../services/aiImage";
 import { pingIndexNow } from "../services/indexNow";
@@ -70,6 +71,7 @@ const MAX_VIDEO_MB = 100;
 const uploadVideo = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_VIDEO_MB * 1024 * 1024 } });
 
 router.use("/services", servicePagesRouter);
+router.use("/solutions", solutionsRouter);
 
 router.use(authenticate);
 // The CMS behind rhinonlabs.com and uppercurve — not part of a customer's

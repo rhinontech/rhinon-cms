@@ -41,6 +41,7 @@ import { TaskTag } from "./TaskTag";
 import { Site } from "./Site";
 import { Blog } from "./Blog";
 import { ServicePage } from "./ServicePage";
+import { SolutionPage } from "./SolutionPage";
 import { ServiceSettings, ServiceProject, ServiceTestimonial } from "./ServiceShared";
 import { CaseStudy } from "./CaseStudy";
 import { Event } from "./Event";
@@ -541,6 +542,7 @@ export {
   Site,
   Blog,
   ServicePage,
+  SolutionPage,
   ServiceSettings,
   ServiceProject,
   ServiceTestimonial,

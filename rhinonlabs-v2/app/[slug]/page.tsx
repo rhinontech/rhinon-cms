@@ -1,23 +1,52 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
-import { fetchServicePage } from "@/lib/servicePages";
+import SolutionPageTemplate from "@/components/SolutionPageTemplate";
+import { fetchServicePage, fetchSolutionPage } from "@/lib/servicePages";
 
 export const revalidate = 300;
 
+async function resolveTopLevel(slug: string) {
+  const svc = await fetchServicePage("services", slug);
+  if (svc) return { type: "service" as const, data: svc };
+
+  const sol = await fetchSolutionPage("solutions", slug);
+  if (sol) return { type: "solution" as const, data: sol };
+
+  const aiSvc = await fetchServicePage("ai-ml", slug);
+  if (aiSvc) return { type: "service" as const, data: aiSvc };
+
+  const aiSol = await fetchSolutionPage("ai-ml", slug);
+  if (aiSol) return { type: "solution" as const, data: aiSol };
+
+  const hcSol = await fetchSolutionPage("healthcare", slug);
+  if (hcSol) return { type: "solution" as const, data: hcSol };
+
+  return null;
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const data = await fetchServicePage("services", slug);
-  if (!data) return {};
+  const match = await resolveTopLevel(slug);
+  if (!match) return {};
+  if (match.type === "service") {
+    return {
+      title: match.data.service.seo?.metaTitle || match.data.service.hero.title,
+      description: match.data.service.seo?.metaDesc || match.data.service.hero.intro,
+    };
+  }
   return {
-    title: data.service.seo?.metaTitle || data.service.hero.title,
-    description: data.service.seo?.metaDesc || data.service.hero.intro,
+    title: match.data.solution.seo?.metaTitle || match.data.solution.hero.title,
+    description: match.data.solution.seo?.metaDesc || match.data.solution.hero.intro,
   };
 }
 
-export default async function TopLevelServicePage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function TopLevelSlugPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const data = await fetchServicePage("services", slug);
-  if (!data) notFound();
-  return <ServicePageTemplate s={data.service} shared={data.shared} />;
+  const match = await resolveTopLevel(slug);
+  if (!match) notFound();
+  if (match.type === "service") {
+    return <ServicePageTemplate s={match.data.service} shared={match.data.shared} />;
+  }
+  return <SolutionPageTemplate s={match.data.solution} shared={match.data.shared} />;
 }

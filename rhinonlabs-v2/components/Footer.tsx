@@ -67,10 +67,10 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-sm text-[#A3B8CC]">
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">AI Services</span>
-              <Link href="/services/ai-integration" className="hover:text-white">
+              <Link href="/ai-integration" className="hover:text-white">
                 AI Integration Services
               </Link>
-              <Link href="/services/ai-agents" className="hover:text-white">
+              <Link href="/ai-agents" className="hover:text-white">
                 AI Agents
               </Link>
               <Link href="/generative-ai-development" className="hover:text-white">
@@ -89,13 +89,13 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Engineering</span>
-              <Link href="/services/mobile-app-development" className="hover:text-white">
+              <Link href="/mobile-app-development" className="hover:text-white">
                 Mobile App Development
               </Link>
-              <Link href="/services/android-application-development" className="hover:text-white">
+              <Link href="/android-application-development" className="hover:text-white">
                 Android App Development
               </Link>
-              <Link href="/services/flutter-application-development" className="hover:text-white">
+              <Link href="/flutter-application-development" className="hover:text-white">
                 Flutter App Development
               </Link>
               <Link href="/web-application-development" className="hover:text-white">
@@ -111,17 +111,17 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">AI Solutions</span>
-              <Link href="/services/business-process-automation" className="hover:text-white">Process Automation</Link>
-              <Link href="/services/workflow-automation" className="hover:text-white">Workflow Automation</Link>
+              <Link href="/business-process-automation" className="hover:text-white">Process Automation</Link>
+              <Link href="/workflow-automation" className="hover:text-white">Workflow Automation</Link>
               <Link href="/intelligent-document-processing" className="hover:text-white">Document Processing</Link>
               <Link href="/ai-voice-agent" className="hover:text-white">AI Voice Agent</Link>
-              <Link href="/healthcare/ai-scribe-clinical-documentation" className="hover:text-white">AI Clinical Scribe</Link>
+              <Link href="/ai-scribe-clinical-documentation" className="hover:text-white">AI Clinical Scribe</Link>
               <Link href="/ai-platforms" className="hover:text-white">AI Platforms</Link>
             </div>
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Industries</span>
-              <Link href="/healthcare/healthcare-software-development" className="hover:text-white">Healthcare Software</Link>
+              <Link href="/healthcare-software-development" className="hover:text-white">Healthcare Software</Link>
               <Link href="/industries/fintech-software-development" className="hover:text-white">Fintech &amp; Banking</Link>
               <Link href="/industries/retail-ecommerce-app-development" className="hover:text-white">Retail and Ecommerce</Link>
               <Link href="/industries/logistics-software-development" className="hover:text-white">Logistics</Link>
