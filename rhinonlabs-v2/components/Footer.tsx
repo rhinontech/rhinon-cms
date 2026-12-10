@@ -122,11 +122,11 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Industries</span>
               <Link href="/healthcare-software-development" className="hover:text-white">Healthcare Software</Link>
-              <Link href="/industries/fintech-software-development" className="hover:text-white">Fintech &amp; Banking</Link>
-              <Link href="/industries/retail-ecommerce-app-development" className="hover:text-white">Retail and Ecommerce</Link>
-              <Link href="/industries/logistics-software-development" className="hover:text-white">Logistics</Link>
-              <Link href="/industries/real-estate-app-development" className="hover:text-white">Real Estate</Link>
-              <Link href="/industries/elearning-app-development" className="hover:text-white">eLearning</Link>
+              <Link href="/fintech-software-development" className="hover:text-white">Fintech &amp; Banking</Link>
+              <Link href="/retail-ecommerce-app-development" className="hover:text-white">Retail and Ecommerce</Link>
+              <Link href="/logistics-software-development" className="hover:text-white">Logistics</Link>
+              <Link href="/real-estate-app-development" className="hover:text-white">Real Estate</Link>
+              <Link href="/elearning-app-development" className="hover:text-white">eLearning</Link>
             </div>
 
             <div className="flex flex-col gap-2">

@@ -1,0 +1,23 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import IndustryPageTemplate from "@/components/IndustryPageTemplate";
+import { fetchIndustryPage } from "@/lib/servicePages";
+
+export const revalidate = 300;
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const data = await fetchIndustryPage(slug);
+  if (!data) return {};
+  return {
+    title: data.industry.seo?.metaTitle || data.industry.hero.title,
+    description: data.industry.seo?.metaDesc || data.industry.hero.intro,
+  };
+}
+
+export default async function IndustrySlugPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const data = await fetchIndustryPage(slug);
+  if (!data) notFound();
+  return <IndustryPageTemplate s={data.industry} shared={data.shared} />;
+}

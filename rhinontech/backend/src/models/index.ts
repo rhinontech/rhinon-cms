@@ -42,6 +42,7 @@ import { Site } from "./Site";
 import { Blog } from "./Blog";
 import { ServicePage } from "./ServicePage";
 import { SolutionPage } from "./SolutionPage";
+import { IndustryPage } from "./IndustryPage";
 import { ServiceSettings, ServiceProject, ServiceTestimonial } from "./ServiceShared";
 import { CaseStudy } from "./CaseStudy";
 import { Event } from "./Event";
@@ -543,6 +544,7 @@ export {
   Blog,
   ServicePage,
   SolutionPage,
+  IndustryPage,
   ServiceSettings,
   ServiceProject,
   ServiceTestimonial,

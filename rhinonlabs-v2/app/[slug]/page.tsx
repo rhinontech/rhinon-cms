@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ServicePageTemplate from "@/components/ServicePageTemplate";
 import SolutionPageTemplate from "@/components/SolutionPageTemplate";
-import { fetchServicePage, fetchSolutionPage } from "@/lib/servicePages";
+import IndustryPageTemplate from "@/components/IndustryPageTemplate";
+import { fetchIndustryPage, fetchServicePage, fetchSolutionPage } from "@/lib/servicePages";
 
 export const revalidate = 300;
 
@@ -22,6 +23,9 @@ async function resolveTopLevel(slug: string) {
   const hcSol = await fetchSolutionPage("healthcare", slug);
   if (hcSol) return { type: "solution" as const, data: hcSol };
 
+  const ind = await fetchIndustryPage(slug);
+  if (ind) return { type: "industry" as const, data: ind };
+
   return null;
 }
 
@@ -33,6 +37,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
       title: match.data.service.seo?.metaTitle || match.data.service.hero.title,
       description: match.data.service.seo?.metaDesc || match.data.service.hero.intro,
+    };
+  }
+  if (match.type === "industry") {
+    return {
+      title: match.data.industry.seo?.metaTitle || match.data.industry.hero.title,
+      description: match.data.industry.seo?.metaDesc || match.data.industry.hero.intro,
     };
   }
   return {
@@ -47,6 +57,9 @@ export default async function TopLevelSlugPage({ params }: { params: Promise<{ s
   if (!match) notFound();
   if (match.type === "service") {
     return <ServicePageTemplate s={match.data.service} shared={match.data.shared} />;
+  }
+  if (match.type === "industry") {
+    return <IndustryPageTemplate s={match.data.industry} shared={match.data.shared} />;
   }
   return <SolutionPageTemplate s={match.data.solution} shared={match.data.shared} />;
 }

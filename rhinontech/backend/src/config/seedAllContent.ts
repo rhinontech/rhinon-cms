@@ -1,15 +1,18 @@
 import { sequelize } from "./database";
-import { ServicePage, SolutionPage } from "../models";
+import { IndustryPage, ServicePage, SolutionPage } from "../models";
 import { seedServiceDrafts } from "./seedServiceDrafts";
 import { seedSolutionDrafts } from "./seedSolutionDrafts";
+import { seedIndustryDrafts } from "./seedIndustryDrafts";
 
 async function run() {
   await sequelize.authenticate();
   await ServicePage.sync();
   await SolutionPage.sync();
+  await IndustryPage.sync();
   await seedServiceDrafts();
   await seedSolutionDrafts();
-  console.log("All Services & Solutions seeded successfully!");
+  await seedIndustryDrafts();
+  console.log("All Services, Solutions & Industries seeded successfully!");
   process.exit(0);
 }
 

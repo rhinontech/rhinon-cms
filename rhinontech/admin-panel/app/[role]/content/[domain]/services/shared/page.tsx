@@ -56,18 +56,23 @@ export default function ServiceSharedPage() {
   const [tSlugs, setTSlugs] = useState<string[]>([]);
 
   const loadAll = async () => {
-    const [settingsRes, projRes, testRes, svcRes, solRes] = await Promise.all([
+    const [settingsRes, projRes, testRes, svcRes, solRes, indRes] = await Promise.all([
       apiFetch<{ settings: unknown }>("/content/services/shared/settings").catch(() => ({ settings: {} })),
       apiFetch<{ projects: ProjectItem[] }>("/content/services/shared/projects").catch(() => ({ projects: [] })),
       apiFetch<{ testimonials: TestimonialItem[] }>("/content/services/shared/testimonials").catch(() => ({ testimonials: [] })),
       apiFetch<{ services: SlugOption[] }>("/content/services/admin/list").catch(() => ({ services: [] })),
       apiFetch<{ solutions: SlugOption[] }>("/content/solutions/admin/list").catch(() => ({ solutions: [] })),
+      apiFetch<{ industries: SlugOption[] }>("/content/industries/admin/list").catch(() => ({ industries: [] })),
     ]);
 
     setSettingsJson(JSON.stringify(settingsRes.settings, null, 2));
     setProjects(projRes.projects || []);
     setTestimonials(testRes.testimonials || []);
-    setSlugOptions([...(svcRes.services || []), ...(solRes.solutions || [])]);
+    setSlugOptions([
+      ...(svcRes.services || []),
+      ...(solRes.solutions || []),
+      ...(indRes.industries || []).map((i) => ({ ...i, category: "industries" })),
+    ]);
   };
 
   useEffect(() => {
