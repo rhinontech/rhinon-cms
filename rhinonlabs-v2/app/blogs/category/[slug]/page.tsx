@@ -120,7 +120,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   };
 
   return (
-    <div className="relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip min-h-screen">
+    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
 

@@ -8,7 +8,7 @@ import { motion } from 'framer-motion';
 
 const About = () => {
     return (
-        <div className="relative flex flex-col ">
+        <div className="landing-polish relative flex flex-col ">
             <motion.div
                 className="absolute inset-0 top-0 left-0 -z-10"
                 initial={{ opacity: 0, }}

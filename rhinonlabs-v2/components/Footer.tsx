@@ -64,7 +64,7 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 text-sm text-[#A3B8CC]">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 text-sm text-[#A3B8CC]">
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">AI Services</span>
               <Link href="/ai-integration" className="hover:text-white">
@@ -134,6 +134,15 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
               <Link href="/about" className="hover:text-white">
                 About RhinonLabs
               </Link>
+              <Link href="/company/careers" className="hover:text-white">
+                Careers
+              </Link>
+              <Link href="/how-we-work" className="hover:text-white">
+                How We Work
+              </Link>
+              <Link href="/how-we-work/fixed-scope-development" className="hover:text-white">
+                Fixed-Scope Development
+              </Link>
               <Link href="/case-studies" className="hover:text-white">
                 Case Studies
               </Link>
@@ -151,6 +160,25 @@ export function Footer({ onNavigateContact, onOpenSecurityModal }: FooterProps) 
               </Link>
               <Link href="/schedule-call" className="hover:text-white">
                 Schedule a Call
+              </Link>
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <span className="font-display text-sm font-bold text-white mb-1">Trust &amp; Compliance</span>
+              <Link href="/security-and-compliance" className="hover:text-white">
+                Security and Compliance
+              </Link>
+              <Link href="/hipaa-compliance" className="hover:text-white">
+                HIPAA Engineering
+              </Link>
+              <Link href="/gdpr-compliance" className="hover:text-white">
+                GDPR Engineering
+              </Link>
+              <Link href="/ip-protection" className="hover:text-white">
+                IP Protection
+              </Link>
+              <Link href="/privacy-terms" className="hover:text-white">
+                Privacy and Terms
               </Link>
             </div>
           </div>

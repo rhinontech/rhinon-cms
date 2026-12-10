@@ -85,7 +85,7 @@ const ContactUs = () => {
   };
 
   return (
-    <div className="bg-white text-[#0B0F19]">
+    <div className="landing-polish bg-white text-[#0B0F19]">
       {/* Hero Section */}
       <section className="max-w-7xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-10 text-center">
         <motion.div

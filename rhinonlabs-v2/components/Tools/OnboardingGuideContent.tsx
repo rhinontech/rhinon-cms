@@ -24,7 +24,7 @@ export function OnboardingGuideContent() {
   ];
 
   return (
-    <article className="mt-16 border-t border-gray-200 pt-16 max-w-4xl mx-auto px-5 text-[#0B0F19] print:hidden font-sans">
+    <article className="landing-polish mt-16 border-t border-[#E3E8F2] pt-16 max-w-4xl mx-auto px-5 text-[#0B0F19] print:hidden font-body">
       {/* Overview */}
       <div className="mb-16 text-center max-w-3xl mx-auto">
         <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-3 block">

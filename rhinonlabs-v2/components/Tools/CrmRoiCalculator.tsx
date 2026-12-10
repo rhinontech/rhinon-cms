@@ -71,7 +71,7 @@ export default function CrmRoiCalculator() {
   }
 
   return (
-    <div className="relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip">
+    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip">
       {/* Hero */}
       <section className="relative overflow-hidden">
         <motion.div
@@ -84,7 +84,7 @@ export default function CrmRoiCalculator() {
             <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
             <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tool</span>
           </div>
-          <h1 className="text-[36px] text-center sm:text-5xl md:text-[56px] font-display font-bold leading-[1.1] tracking-[-0.02em] py-2 text-transparent bg-clip-text bg-linear-to-b from-white to-white/80 mb-6">
+          <h1 className="text-[36px] text-center sm:text-5xl md:text-[56px] font-display font-extrabold leading-[1.06] tracking-[-0.04em] py-2 text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6">
             CRM <span className="font-display font-bold">ROI Calculator</span>
           </h1>
           <p className="text-[#4A5670] text-center sm:text-lg max-w-2xl">
@@ -98,7 +98,7 @@ export default function CrmRoiCalculator() {
           {/* Calculator card */}
           <form
             onSubmit={handleCalculate}
-            className="p-8 rounded-2xl border border-gray-200 shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] space-y-6"
+            className="p-6 sm:p-8 rounded-3xl border border-[#E3E8F2] bg-white shadow-[0_24px_64px_-42px_rgba(11,15,25,0.35)] space-y-6"
           >
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               <div className="space-y-1">

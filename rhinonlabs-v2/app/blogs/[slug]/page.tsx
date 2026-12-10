@@ -336,7 +336,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
       : null;
 
   return (
-    <div className="blog-theme relative min-h-screen bg-white selection:bg-white/20 overflow-x-clip">
+    <div className="landing-polish blog-theme relative min-h-screen bg-white selection:bg-[#1C2BFF]/20 overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {faqSchema && (
@@ -370,7 +370,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
           {/* Middle — scrollable article */}
           <article className="min-w-0">
             {/* Title + excerpt */}
-            <h1 className="text-2xl md:text-[2.4rem] font-[600] text-foreground leading-[1.08] tracking-tight mb-7">
+            <h1 className="font-display text-3xl md:text-[2.8rem] font-bold text-[#0B0F19] leading-[1.08] tracking-tight mb-7">
               {displayTitle}
             </h1>
             <p className="text-md md:text-lg text-[#4A5670] leading-relaxed mb-10">

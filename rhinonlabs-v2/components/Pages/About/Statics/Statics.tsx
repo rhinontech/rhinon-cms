@@ -38,7 +38,7 @@ const Statics = () => {
                 {proofPoints.map((p, i) => (
                     <motion.div
                         key={i}
-                        className="flex flex-col gap-3 bg-[#070a14] p-8"
+                        className="flex flex-col gap-3 rounded-3xl border border-[#E3E8F2] bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#B9C5FF] hover:shadow-xl"
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.7, ease: "easeOut", delay: i * 0.08 }}

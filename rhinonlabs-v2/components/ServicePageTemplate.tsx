@@ -32,9 +32,9 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
       <div className="space-y-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {s.answers?.map((a) => (
-            <div key={a.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] space-y-2">
+            <div key={a.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
               <h3 className="font-display text-lg font-bold">{a.title}</h3>
-              <p className="text-sm opacity-75 leading-relaxed">{a.text}</p>
+              <p className="text-[15px] opacity-85 leading-7">{a.text}</p>
             </div>
           ))}
         </div>
@@ -77,9 +77,9 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
             <h3 className="font-display text-2xl font-bold">{s.workflow.title}</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {s.workflow.steps.map((x) => (
-                <div key={x.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] space-y-2">
+                <div key={x.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
                   <h4 className="font-display text-lg font-bold">{x.title}</h4>
-                  <p className="text-sm opacity-75">{x.text}</p>
+                  <p className="text-[15px] opacity-85 leading-7">{x.text}</p>
                 </div>
               ))}
             </div>
@@ -96,12 +96,12 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     body: (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {s.offerings?.items.map((item) => (
-          <div key={item.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] space-y-2.5">
+          <div key={item.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2.5">
             <div className="w-10 h-10 rounded-xl bg-[#1C2BFF]/10 text-[#1C2BFF] flex items-center justify-center font-bold text-xs">
               {initials(item.title)}
             </div>
             <h3 className="font-display text-lg font-bold">{item.title}</h3>
-            <p className="text-sm opacity-75 leading-relaxed">{item.text}</p>
+            <p className="text-[15px] opacity-85 leading-7">{item.text}</p>
           </div>
         ))}
       </div>
@@ -115,9 +115,9 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     body: (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {s.edge?.items.map((item) => (
-          <div key={item.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] space-y-2">
+          <div key={item.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
             <h3 className="font-display text-lg font-bold">{item.title}</h3>
-            <p className="text-sm opacity-75">{item.text}</p>
+            <p className="text-[15px] opacity-85 leading-7">{item.text}</p>
           </div>
         ))}
       </div>
@@ -132,7 +132,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
       <div className="space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {s.pilot?.columns.map((col) => (
-            <div key={col.heading} className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] space-y-3">
+            <div key={col.heading} className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-3">
               <h3 className="font-display text-xl font-bold">{col.heading}</h3>
               <ul className="space-y-2 text-sm opacity-80 list-disc pl-5">
                 {col.items.map((item) => (
@@ -236,7 +236,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     body: (
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {shared.testimonials.map((t) => (
-          <figure key={t.name + t.role} className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] space-y-4">
+          <figure key={t.name + t.role} className="p-7 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-4">
             <blockquote className="text-base leading-relaxed">“{t.quote}”</blockquote>
             <figcaption className="text-sm flex items-center gap-3">
               {t.photo && (
@@ -260,10 +260,10 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     body: (
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {how.map((step, idx) => (
-          <div key={step.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] space-y-2">
+          <div key={step.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
             <div className="text-xs font-bold text-[#1C2BFF]">0{idx + 1}</div>
             <h3 className="font-display text-lg font-bold">{step.title}</h3>
-            <p className="text-sm opacity-75 leading-relaxed">{step.text}</p>
+            <p className="text-[15px] opacity-85 leading-7">{step.text}</p>
           </div>
         ))}
       </div>
@@ -298,9 +298,9 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
         {s.pricing?.intro && <p className="opacity-80 max-w-2xl">{s.pricing.intro}</p>}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {s.pricing?.factors.map((f) => (
-            <div key={f.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] space-y-2">
+            <div key={f.title} className="p-6 rounded-3xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
               <h3 className="font-display text-lg font-bold">{f.title}</h3>
-              <p className="text-sm opacity-75">{f.text}</p>
+              <p className="text-[15px] opacity-85 leading-7">{f.text}</p>
             </div>
           ))}
         </div>
@@ -345,9 +345,9 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     body: (
       <div className="space-y-3 max-w-3xl">
         {s.faqs?.map((f) => (
-          <div key={f.q} className="p-6 rounded-2xl border border-current/10 bg-current/[0.03] space-y-2">
+          <div key={f.q} className="p-6 rounded-2xl border border-current/10 bg-current/[0.03] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-300 space-y-2">
             <h3 className="font-display text-base font-bold">{f.q}</h3>
-            <p className="text-sm opacity-75 leading-relaxed">{f.a}</p>
+            <p className="text-[15px] opacity-85 leading-7">{f.a}</p>
           </div>
         ))}
       </div>
@@ -355,21 +355,21 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
   });
 
   return (
-    <div className="bg-white text-[#0B0F19]">
+    <div className="bg-white text-[#0B0F19] font-body">
       {/* Hero */}
       <section
         className="relative overflow-hidden bg-cover bg-center bg-no-repeat"
         style={{ backgroundImage: "url('/images/photos/service-hero-bg.webp')" }}
       >
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 py-16 sm:py-24 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28 relative z-10">
         <div className="max-w-3xl space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] font-label text-[11px] uppercase tracking-[0.14em] font-semibold">
             {s.nav}
           </div>
-          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[#0B0F19] leading-[1.08]">
+          <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-[-0.04em] text-[#0B0F19] leading-[1.06]">
             {s.hero.title}
           </h1>
-          <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">{s.hero.intro}</p>
+          <p className="text-base sm:text-lg text-[#4A5670] leading-8 max-w-2xl">{s.hero.intro}</p>
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
               href="/schedule-call"
@@ -403,14 +403,14 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
             key={sec.key}
             className={`py-16 sm:py-20 ${isDark ? 'bg-[#0B0F19] text-white' : 'bg-white text-[#0B0F19] border-t border-gray-100'}`}
           >
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 space-y-8">
+            <div className="max-w-7xl mx-auto px-5 sm:px-8 space-y-8 sm:space-y-10">
               <div className="space-y-2 max-w-2xl">
                 {sec.eyebrow && (
-                  <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF] font-semibold block">
+                  <span className={`font-label text-xs uppercase tracking-[0.14em] ${isDark ? 'text-[#8FA6FF]' : 'text-[#1C2BFF]'} font-semibold block`}>
                     {sec.eyebrow}
                   </span>
                 )}
-                <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight">{sec.title}</h2>
+                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.035em] leading-tight">{sec.title}</h2>
               </div>
               {sec.body}
             </div>

@@ -47,7 +47,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
   const displayedAll = searchQuery ? filteredAll : caseStudies.slice(2);
 
   return (
-    <div className="blog-theme min-h-screen bg-white relative selection:bg-[#1C2BFF]/50 flex flex-col pt-32 pb-24 overflow-hidden">
+    <div className="landing-polish blog-theme min-h-screen bg-white relative selection:bg-[#1C2BFF]/50 flex flex-col pt-32 pb-24 overflow-hidden">
       {/* Background Image with Mask matching Home Page theme */}
       <div className="absolute inset-0 top-64 max-sm:top-52 -z-10 opacity-30 pointer-events-none">
         <div className="mask-[linear-gradient(to_bottom,transparent,white_30%,white_60%,transparent)] mask-mode:luminance relative w-full h-full">
@@ -79,7 +79,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
           </motion.div>
           <motion.h1
             variants={fadeUpVariant}
-            className="text-[42px] sm:text-5xl md:text-7xl font-sans font-normal leading-[1.1] tracking-[-0.02em] text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6 py-2"
+            className="font-display text-[42px] sm:text-5xl md:text-7xl font-extrabold leading-[1.06] tracking-[-0.04em] text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6 py-2"
           >
             Selected{" "}
             <span className="font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
@@ -131,7 +131,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
         {/* Recent Work Section (Only visible when no search query is active) */}
         {!searchQuery && recentCaseStudies.length > 0 && (
           <div className="w-full max-w-[1200px] mx-auto px-6 mb-20 relative z-10">
-            <h2 className="text-2xl font-medium text-[#0B0F19] mb-8 border-b border-gray-200 pb-4">Recent Work</h2>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19] mb-8 border-b border-gray-200 pb-4">Recent Work</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {recentCaseStudies.map((cs, idx) => {
                 const cover = cs.image || cs.images?.[0] || FALLBACK_COVER;
@@ -188,7 +188,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
         {/* All Work Section */}
         <div className="w-full max-w-[1200px] mx-auto px-6 relative z-10">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8 border-b border-gray-200 pb-6">
-            <h2 className="text-2xl font-medium text-[#0B0F19]">
+            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19]">
               {searchQuery ? `Search Results (${filteredAll.length})` : "All Work"}
             </h2>
 

@@ -9,7 +9,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     fetchAllPublishedSolutions(),
   ]);
 
-  const staticRoutes = ["", "/about", "/blogs", "/build", "/case-studies", "/contact-us", "/services", "/tools", "/privacy-terms"].map(
+  const staticRoutes = ["", "/about", "/blogs", "/build", "/case-studies", "/contact-us", "/services", "/solutions", "/industries", "/tools", "/privacy-terms", "/company/careers", "/how-we-work", "/how-we-work/fixed-scope-development", "/security-and-compliance", "/hipaa-compliance", "/gdpr-compliance", "/ip-protection"].map(
     (path) => ({
       url: `${SITE_URL}${path}`,
       lastModified: new Date(),

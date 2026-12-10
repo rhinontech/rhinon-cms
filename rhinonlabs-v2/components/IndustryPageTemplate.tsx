@@ -12,7 +12,7 @@ const items = <T,>(a?: T[] | null): T[] => (a ?? []).filter(filled);
 const ini = (n: string) => n.split(" ").map((w) => w[0]).slice(0, 2).join("");
 
 const pal = (d: boolean) => ({
-  card: d ? "border-[#1F2A44] bg-[#111827]" : "border-[#E3E8F2] bg-white",
+  card: d ? "border-[#1F2A44] bg-[#111827] shadow-sm hover:border-[#3B4B72] hover:shadow-xl transition-all duration-300" : "border-[#E3E8F2] bg-white shadow-sm hover:border-[#B9C5FF] hover:shadow-xl transition-all duration-300",
   h: d ? "text-white" : "text-[#0B0F19]",
   p: d ? "text-[#A3B8CC]" : "text-[#4A5670]",
   ac: d ? "text-[#8A96FF]" : "text-[#1C2BFF]",
@@ -248,15 +248,15 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
   });
 
   return (
-    <main className="font-sans">
+    <main className="bg-white font-body text-[#0B0F19]">
       <section
-        className="relative overflow-hidden bg-cover bg-center bg-no-repeat px-5 py-20 text-[#0B0F19]"
+        className="relative overflow-hidden bg-cover bg-center bg-no-repeat px-5 py-20 sm:py-28 text-[#0B0F19]"
         style={{ backgroundImage: "url('/images/photos/service-hero-bg.webp')" }}
       >
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto max-w-7xl">
           <p className="text-sm text-[#4A5670]">Home / Industries / {s.nav}</p>
-          <h1 className="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl text-[#0B0F19]">{s.hero.title}</h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#4A5670]">{s.hero.intro}</p>
+          <h1 className="mt-3 max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.04em] sm:text-5xl md:text-6xl lg:text-7xl text-[#0B0F19]">{s.hero.title}</h1>
+          <p className="mt-5 max-w-2xl text-lg leading-8 text-[#4A5670]">{s.hero.intro}</p>
           <div className="mt-7 flex flex-wrap gap-3"><Btn href="#contact">{s.hero.ctaLabel || "Book a 30-minute technical call"}</Btn></div>
           {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#6B7891]">{s.hero.auditNote}</p>}
           {items(s.hero.pillars).length > 0 && (
@@ -278,7 +278,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
           <section key={x.key} id={x.key === "contact" ? "contact" : undefined} className={`px-5 py-20 ${d ? "bg-[#0B0F19]" : "bg-white"}`}>
             <div className="mx-auto max-w-6xl">
               {x.eyebrow && <span className={`inline-block rounded-full border px-3 py-1 text-xs font-semibold ${pal(d).ghost} ${pal(d).ac}`}>{x.eyebrow}</span>}
-              <h2 className={`mt-3 max-w-3xl text-3xl font-extrabold leading-tight tracking-tight md:text-4xl ${pal(d).h}`}>{x.title}</h2>
+              <h2 className={`mt-3 max-w-3xl font-display text-3xl font-extrabold leading-tight tracking-[-0.035em] sm:text-4xl lg:text-5xl ${pal(d).h}`}>{x.title}</h2>
               {x.intro && <p className={`mt-3 max-w-3xl leading-relaxed ${pal(d).p}`}>{x.intro}</p>}
               <div className="mt-8">{x.body(d)}</div>
             </div>

@@ -55,7 +55,7 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
   };
 
   return (
-    <div className="relative min-h-screen bg-white selection:bg-white/20 overflow-x-clip">
+    <div className="landing-polish relative min-h-screen bg-white selection:bg-[#1C2BFF]/20 overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
