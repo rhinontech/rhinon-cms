@@ -1,38 +1,42 @@
 import { Router, Response } from "express";
 import { ServicePage, ServiceSettings, ServiceProject, ServiceTestimonial } from "../models";
-import { authenticate, authorize, AuthRequest } from "../middleware/authenticate";
+import { authenticate, authorize, requirePlatformOrg, AuthRequest } from "../middleware/authenticate";
+import { revalidateSite } from "../services/revalidate";
+import {
+  pickFields,
+  sendError,
+  DEFAULT_SHARED_SETTINGS,
+  SERVICE_PAGE_FIELDS,
+  SERVICE_SETTINGS_FIELDS,
+  SERVICE_PROJECT_FIELDS,
+  SERVICE_TESTIMONIAL_FIELDS,
+} from "./contentPageHelpers";
 
 const router = Router();
 
-const DEFAULT_SHARED = {
-  founder: {
-    name: "",
-    role: "",
-    photo: "",
-    linkedin: "",
-    bio: "",
-  },
-  trustBadges: ["HIPAA Ready", "GDPR Compliant", "NDA First", "100% IP Ownership"],
-  defaultHow: [
-    { title: "Discovery & Scope", text: "We map your workflows, architecture, and fixed timeline in 48 hours." },
-    { title: "Design & Prototype", text: "Interactive Figma flows and system architecture signed off before coding." },
-    { title: "Sprint Delivery", text: "Weekly production demos with CI/CD, automated tests, and clean code." },
-    { title: "Launch & Scale", text: "Zero-downtime deployment, monitoring, and dedicated post-launch support." },
-  ],
-  defaultAfterLaunch: {
-    watch: ["99.9% uptime SLA monitoring", "Real-time error & latency alerts", "Security & dependency patching"],
-    ship: ["Bi-weekly feature iterations", "Performance & query optimization", "New AI workflow integrations"],
-  },
-  offices: [
-    { city: "Bengaluru", address: "HSR Layout, Sector 2, Bengaluru, India", phone: "+91 82492 91789", email: "hello@rhinonlabs.com" },
-    { city: "Dover", address: "8 The Green, Dover, DE 19901, USA", phone: "+1 (415) 890-4210", email: "hello@rhinonlabs.com" },
-  ],
-  contact: {
-    email: "hello@rhinonlabs.com",
-    phone: "+91 82492 91789",
-    whatsapp: "918249291789",
-  },
-};
+// This router is mounted ahead of content.ts's own `requirePlatformOrg`, and
+// these tables are global (not tenant-scoped): every write path must carry the
+// platform-org gate itself, or any customer workspace could edit rhinonlabs.com.
+const canRead = [authenticate, requirePlatformOrg, authorize("content:read")];
+const canWrite = [authenticate, requirePlatformOrg, authorize("content:write")];
+
+const asString = (v: unknown): string | undefined => (typeof v === "string" && v ? v : undefined);
+
+/** Site paths that render a service page: /services/:slug, the top-level /:slug, and the index. */
+function servicePaths(category: string, slug: string): string[] {
+  return [`/${slug}`, `/${category}/${slug}`, "/services"];
+}
+
+/** Shared settings/projects/testimonials feed every service page, so refresh them all. */
+async function revalidateAllServicePages(): Promise<void> {
+  const rows = await ServicePage.findAll({ attributes: ["slug", "category"] });
+  const paths = rows.flatMap((r) => servicePaths(r.category, r.slug));
+  // The site's revalidate endpoint accepts at most 20 paths per call.
+  const unique = [...new Set(paths)];
+  for (let i = 0; i < unique.length; i += 20) {
+    await revalidateSite(unique.slice(i, i + 20));
+  }
+}
 
 async function buildSharedForSlug(slug: string, relatedSlugs: string[] = []) {
   const [settingsRow, allProjects, allTestimonials, relatedRows] = await Promise.all([
@@ -47,7 +51,7 @@ async function buildSharedForSlug(slug: string, relatedSlugs: string[] = []) {
       : Promise.resolve([]),
   ]);
 
-  const settings = settingsRow ? settingsRow.toJSON() : DEFAULT_SHARED;
+  const settings = settingsRow ? settingsRow.toJSON() : DEFAULT_SHARED_SETTINGS;
   const projects = allProjects
     .map((p) => p.toJSON())
     .filter((p) => Array.isArray(p.services) && p.services.includes(slug));
@@ -84,9 +88,8 @@ async function buildSharedForSlug(slug: string, relatedSlugs: string[] = []) {
 router.get("/", async (req, res: Response) => {
   try {
     const where: Record<string, unknown> = { status: "published" };
-    if (req.query.category) {
-      where.category = req.query.category;
-    }
+    const category = asString(req.query.category);
+    if (category) where.category = category;
     const items = await ServicePage.findAll({
       where,
       attributes: ["id", "slug", "category", "nav", "seo", "hero", "updatedAt"],
@@ -94,28 +97,30 @@ router.get("/", async (req, res: Response) => {
     });
     res.json({ services: items });
   } catch (err: unknown) {
-    res.status(500).json({ error: err instanceof Error ? err.message : "Failed to fetch services" });
+    sendError(res, 500, "Failed to fetch services", err);
   }
 });
 
-// ─── Admin Routes (Authenticated) ─────────────────────────────────────────────
+// ─── Admin Routes (Platform org only) ─────────────────────────────────────────
 
-router.get("/admin/list", authenticate, authorize("content:read"), async (req: AuthRequest, res: Response) => {
+router.get("/admin/list", ...canRead, async (req: AuthRequest, res: Response) => {
   try {
     const where: Record<string, unknown> = {};
-    if (req.query.category) where.category = req.query.category;
-    if (req.query.status) where.status = req.query.status;
+    const category = asString(req.query.category);
+    const status = asString(req.query.status);
+    if (category) where.category = category;
+    if (status) where.status = status;
     const items = await ServicePage.findAll({
       where,
       order: [["updatedAt", "DESC"]],
     });
     res.json({ services: items });
   } catch (err: unknown) {
-    res.status(500).json({ error: err instanceof Error ? err.message : "Failed to list services" });
+    sendError(res, 500, "Failed to list services", err);
   }
 });
 
-router.get("/admin/:id", authenticate, authorize("content:read"), async (req: AuthRequest, res: Response) => {
+router.get("/admin/:id", ...canRead, async (req: AuthRequest, res: Response) => {
   try {
     const service = await ServicePage.findByPk(req.params.id);
     if (!service) {
@@ -124,121 +129,170 @@ router.get("/admin/:id", authenticate, authorize("content:read"), async (req: Au
     }
     res.json({ service });
   } catch (err: unknown) {
-    res.status(500).json({ error: err instanceof Error ? err.message : "Failed to load service" });
+    sendError(res, 500, "Failed to load service", err);
   }
 });
 
-router.post("/", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
+router.post("/", ...canWrite, async (req: AuthRequest, res: Response) => {
   try {
-    const created = await ServicePage.create(req.body);
+    const created = await ServicePage.create(pickFields(req.body, SERVICE_PAGE_FIELDS) as never);
+    void revalidateSite(servicePaths(created.category, created.slug));
     res.status(201).json({ service: created });
   } catch (err: unknown) {
-    res.status(400).json({ error: err instanceof Error ? err.message : "Failed to create service" });
+    sendError(res, 400, "Failed to create service", err);
   }
 });
 
-router.put("/:id", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
+router.put("/:id", ...canWrite, async (req: AuthRequest, res: Response) => {
   try {
     const service = await ServicePage.findByPk(req.params.id);
     if (!service) {
       res.status(404).json({ error: "Service page not found" });
       return;
     }
-    await service.update(req.body);
+    const old = { category: service.category, slug: service.slug };
+    await service.update(pickFields(req.body, SERVICE_PAGE_FIELDS) as never);
+    const moved = old.slug !== service.slug || old.category !== service.category;
+    void revalidateSite([
+      ...servicePaths(service.category, service.slug),
+      ...(moved ? servicePaths(old.category, old.slug) : []),
+    ]);
     res.json({ service });
   } catch (err: unknown) {
-    res.status(400).json({ error: err instanceof Error ? err.message : "Failed to update service" });
+    sendError(res, 400, "Failed to update service", err);
   }
 });
 
-router.delete("/:id", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
+router.delete("/:id", ...canWrite, async (req: AuthRequest, res: Response) => {
   try {
     const service = await ServicePage.findByPk(req.params.id);
     if (!service) {
       res.status(404).json({ error: "Service page not found" });
       return;
     }
+    const { category, slug } = service;
     await service.destroy();
+    void revalidateSite(servicePaths(category, slug));
     res.json({ deleted: true });
   } catch (err: unknown) {
-    res.status(500).json({ error: err instanceof Error ? err.message : "Failed to delete service" });
+    sendError(res, 500, "Failed to delete service", err);
   }
 });
 
-// ─── Shared Data Admin Routes ─────────────────────────────────────────────────
+// ─── Shared Data Admin Routes (Platform org only) ─────────────────────────────
 
-router.get("/shared/settings", authenticate, authorize("content:read"), async (_req: AuthRequest, res: Response) => {
+router.get("/shared/settings", ...canRead, async (_req: AuthRequest, res: Response) => {
   try {
     let settings = await ServiceSettings.findOne();
     if (!settings) {
-      settings = await ServiceSettings.create(DEFAULT_SHARED);
+      settings = await ServiceSettings.create(DEFAULT_SHARED_SETTINGS);
     }
     res.json({ settings });
   } catch (err: unknown) {
-    res.status(500).json({ error: err instanceof Error ? err.message : "Failed to load settings" });
+    sendError(res, 500, "Failed to load settings", err);
   }
 });
 
-router.put("/shared/settings", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
+router.put("/shared/settings", ...canWrite, async (req: AuthRequest, res: Response) => {
   try {
+    const patch = pickFields(req.body, SERVICE_SETTINGS_FIELDS);
     let settings = await ServiceSettings.findOne();
     if (!settings) {
-      settings = await ServiceSettings.create(req.body);
+      settings = await ServiceSettings.create({ ...DEFAULT_SHARED_SETTINGS, ...patch } as never);
     } else {
-      await settings.update(req.body);
+      await settings.update(patch as never);
     }
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
     res.json({ settings });
   } catch (err: unknown) {
-    res.status(400).json({ error: err instanceof Error ? err.message : "Failed to save settings" });
+    sendError(res, 400, "Failed to save settings", err);
   }
 });
 
-router.get("/shared/projects", authenticate, authorize("content:read"), async (_req: AuthRequest, res: Response) => {
-  const projects = await ServiceProject.findAll({ order: [["createdAt", "DESC"]] });
-  res.json({ projects });
+router.get("/shared/projects", ...canRead, async (_req: AuthRequest, res: Response) => {
+  try {
+    const projects = await ServiceProject.findAll({ order: [["createdAt", "DESC"]] });
+    res.json({ projects });
+  } catch (err: unknown) {
+    sendError(res, 500, "Failed to load projects", err);
+  }
 });
 
-router.post("/shared/projects", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const project = await ServiceProject.create(req.body);
-  res.status(201).json({ project });
+router.post("/shared/projects", ...canWrite, async (req: AuthRequest, res: Response) => {
+  try {
+    const project = await ServiceProject.create(pickFields(req.body, SERVICE_PROJECT_FIELDS) as never);
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
+    res.status(201).json({ project });
+  } catch (err: unknown) {
+    sendError(res, 400, "Failed to create project", err);
+  }
 });
 
-router.put("/shared/projects/:id", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const project = await ServiceProject.findByPk(req.params.id);
-  if (!project) { res.status(404).json({ error: "Not found" }); return; }
-  await project.update(req.body);
-  res.json({ project });
+router.put("/shared/projects/:id", ...canWrite, async (req: AuthRequest, res: Response) => {
+  try {
+    const project = await ServiceProject.findByPk(req.params.id);
+    if (!project) { res.status(404).json({ error: "Not found" }); return; }
+    await project.update(pickFields(req.body, SERVICE_PROJECT_FIELDS) as never);
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
+    res.json({ project });
+  } catch (err: unknown) {
+    sendError(res, 400, "Failed to update project", err);
+  }
 });
 
-router.delete("/shared/projects/:id", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const project = await ServiceProject.findByPk(req.params.id);
-  if (!project) { res.status(404).json({ error: "Not found" }); return; }
-  await project.destroy();
-  res.json({ deleted: true });
+router.delete("/shared/projects/:id", ...canWrite, async (req: AuthRequest, res: Response) => {
+  try {
+    const project = await ServiceProject.findByPk(req.params.id);
+    if (!project) { res.status(404).json({ error: "Not found" }); return; }
+    await project.destroy();
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
+    res.json({ deleted: true });
+  } catch (err: unknown) {
+    sendError(res, 500, "Failed to delete project", err);
+  }
 });
 
-router.get("/shared/testimonials", authenticate, authorize("content:read"), async (_req: AuthRequest, res: Response) => {
-  const testimonials = await ServiceTestimonial.findAll({ order: [["createdAt", "DESC"]] });
-  res.json({ testimonials });
+router.get("/shared/testimonials", ...canRead, async (_req: AuthRequest, res: Response) => {
+  try {
+    const testimonials = await ServiceTestimonial.findAll({ order: [["createdAt", "DESC"]] });
+    res.json({ testimonials });
+  } catch (err: unknown) {
+    sendError(res, 500, "Failed to load testimonials", err);
+  }
 });
 
-router.post("/shared/testimonials", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const testimonial = await ServiceTestimonial.create(req.body);
-  res.status(201).json({ testimonial });
+router.post("/shared/testimonials", ...canWrite, async (req: AuthRequest, res: Response) => {
+  try {
+    const testimonial = await ServiceTestimonial.create(pickFields(req.body, SERVICE_TESTIMONIAL_FIELDS) as never);
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
+    res.status(201).json({ testimonial });
+  } catch (err: unknown) {
+    sendError(res, 400, "Failed to create testimonial", err);
+  }
 });
 
-router.put("/shared/testimonials/:id", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const testimonial = await ServiceTestimonial.findByPk(req.params.id);
-  if (!testimonial) { res.status(404).json({ error: "Not found" }); return; }
-  await testimonial.update(req.body);
-  res.json({ testimonial });
+router.put("/shared/testimonials/:id", ...canWrite, async (req: AuthRequest, res: Response) => {
+  try {
+    const testimonial = await ServiceTestimonial.findByPk(req.params.id);
+    if (!testimonial) { res.status(404).json({ error: "Not found" }); return; }
+    await testimonial.update(pickFields(req.body, SERVICE_TESTIMONIAL_FIELDS) as never);
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
+    res.json({ testimonial });
+  } catch (err: unknown) {
+    sendError(res, 400, "Failed to update testimonial", err);
+  }
 });
 
-router.delete("/shared/testimonials/:id", authenticate, authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const testimonial = await ServiceTestimonial.findByPk(req.params.id);
-  if (!testimonial) { res.status(404).json({ error: "Not found" }); return; }
-  await testimonial.destroy();
-  res.json({ deleted: true });
+router.delete("/shared/testimonials/:id", ...canWrite, async (req: AuthRequest, res: Response) => {
+  try {
+    const testimonial = await ServiceTestimonial.findByPk(req.params.id);
+    if (!testimonial) { res.status(404).json({ error: "Not found" }); return; }
+    await testimonial.destroy();
+    void revalidateAllServicePages().catch((e) => console.error("[revalidate] services", e));
+    res.json({ deleted: true });
+  } catch (err: unknown) {
+    sendError(res, 500, "Failed to delete testimonial", err);
+  }
 });
 
 // Keep /:category/:slug last so it never shadows /admin/* or /shared/*
@@ -258,7 +312,7 @@ router.get("/:category/:slug", async (req, res: Response) => {
     const shared = await buildSharedForSlug(slug, serviceJson.relatedSlugs || []);
     res.json({ service: serviceJson, shared });
   } catch (err: unknown) {
-    res.status(500).json({ error: err instanceof Error ? err.message : "Failed to fetch service page" });
+    sendError(res, 500, "Failed to fetch service page", err);
   }
 });
 
