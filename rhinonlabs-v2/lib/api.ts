@@ -62,8 +62,8 @@ export interface CaseStudy {
   updatedAt?: string;
 }
 
-async function getJSON<T>(path: string): Promise<T | null> {
-  const res = await fetch(`${API_BASE}${path}`, { next: { revalidate: 300, tags: ["content"] },});
+async function getJSON<T>(path: string, revalidate = 300): Promise<T | null> {
+  const res = await fetch(`${API_BASE}${path}`, { next: { revalidate, tags: ["content"] },});
   if (res.status === 404) {
     return null;
   }
@@ -161,7 +161,7 @@ export async function getBlog(slug: string): Promise<Blog | null> {
 }
 
 export async function getCaseStudies(): Promise<CaseStudy[]> {
-  const caseStudies = (await getJSON<CaseStudy[]>("/public/case-studies")) ?? [];
+  const caseStudies = (await getJSON<CaseStudy[]>("/public/case-studies", 60)) ?? [];
   return caseStudies.map((cs) => normalizeBlog(cs) as CaseStudy);
 }
 

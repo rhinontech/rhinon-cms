@@ -1,0 +1,96 @@
+import { DataTypes, Model, Optional } from "sequelize";
+import { sequelize } from "../config/database";
+
+export type SolutionCategory = "solutions" | "healthcare" | "ai-ml";
+export type SolutionStatus = "draft" | "published";
+
+export interface SolutionPageAttributes {
+  id: string;
+  slug: string;
+  category: SolutionCategory;
+  status: SolutionStatus;
+  nav: string;
+  seo: { metaTitle?: string; metaDesc?: string; ogImage?: string };
+  hero: {
+    title?: string;
+    intro?: string;
+    ctaLabel?: string;
+    auditNote?: string;
+    image?: string;
+    badges?: { value: string; label: string }[];
+    pillars?: { title: string; text: string }[];
+  };
+  sections: Record<string, unknown>;
+  createdAt?: Date;
+  updatedAt?: Date;
+}
+
+type SolutionPageCreationAttributes = Optional<SolutionPageAttributes, "id" | "status" | "sections">;
+
+export class SolutionPage
+  extends Model<SolutionPageAttributes, SolutionPageCreationAttributes>
+  implements SolutionPageAttributes
+{
+  declare id: string;
+  declare slug: string;
+  declare category: SolutionCategory;
+  declare status: SolutionStatus;
+  declare nav: string;
+  declare seo: SolutionPageAttributes["seo"];
+  declare hero: SolutionPageAttributes["hero"];
+  declare sections: Record<string, unknown>;
+  declare readonly createdAt: Date;
+  declare readonly updatedAt: Date;
+}
+
+SolutionPage.init(
+  {
+    id: {
+      type: DataTypes.UUID,
+      defaultValue: DataTypes.UUIDV4,
+      primaryKey: true,
+    },
+    slug: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+    category: {
+      type: DataTypes.ENUM("solutions", "healthcare", "ai-ml"),
+      allowNull: false,
+    },
+    status: {
+      type: DataTypes.ENUM("draft", "published"),
+      defaultValue: "draft",
+      allowNull: false,
+    },
+    nav: {
+      type: DataTypes.STRING,
+      allowNull: false,
+    },
+    seo: {
+      type: DataTypes.JSONB,
+      allowNull: false,
+      defaultValue: {},
+    },
+    hero: {
+      type: DataTypes.JSONB,
+      allowNull: false,
+      defaultValue: {},
+    },
+    sections: {
+      type: DataTypes.JSONB,
+      allowNull: false,
+      defaultValue: {},
+    },
+  },
+  {
+    sequelize,
+    tableName: "solution_pages",
+    indexes: [
+      {
+        unique: true,
+        fields: ["category", "slug"],
+      },
+    ],
+  }
+);

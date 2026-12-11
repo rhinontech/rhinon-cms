@@ -31,7 +31,6 @@ import {
   SERVICES,
   WHY_PILLARS,
 } from '../data/rhinonData';
-import { BackgroundVideo } from './motion/BackgroundVideo';
 import { PANEL_CONTAINER, ScrollPanel } from './motion/ScrollPanel';
 import { ScrollRevealText } from './motion/ScrollRevealText';
 import {
@@ -303,17 +302,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
 
       {/* Dark AI Agents panel — rests as a narrow card, opens to full-bleed, and inside it the
           page scroll drives the solution tabs while the showcase stays pinned (ClickUp-style). */}
-      <ScrollPanel id="solutions" tone="dark" className="grain mt-10 sm:mt-14">
-        {/* Veo loop: agent network in navy/blue/teal, fading into the panel below the intro */}
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[860px] overflow-hidden">
-          <BackgroundVideo
-            src="/videos/solutions.mp4"
-            poster="/videos/solutions-poster.jpg"
-            className="h-full w-full object-cover object-[65%_center] opacity-60"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#0B0F19]/55 via-[#0B0F19]/60 to-[#0B0F19]" />
-        </div>
-
+      <ScrollPanel id="solutions" tone="dark" className="mt-10 sm:mt-14">
         <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-48 flex flex-col items-center text-center`}>
           <span className="font-label text-xs uppercase tracking-[0.18em] text-[#5B7BFF]">
             AI solutions, ready to deploy
@@ -357,14 +346,14 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
-              <div className="lg:col-span-5">
+              <div className="lg:col-span-4">
                 <ScrollTabList
                   items={AUTOMATION_SOLUTIONS.map((sol) => ({
                     key: sol.id,
                     label: sol.label,
                     note: sol.tagline,
                     icon: (
-                      <SolutionIcon name={sol.iconName} className="w-4 h-4 shrink-0 text-[#2DD4BF]" />
+                      <SolutionIcon name={sol.iconName} className="w-5 h-5 shrink-0 text-[#8FA6FF]" />
                     ),
                   }))}
                   index={solutionTabs.index}
@@ -376,7 +365,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                 />
               </div>
 
-              <div className="lg:col-span-7 relative">
+              <div className="lg:col-span-8 relative">
                 <AnimatePresence mode="popLayout" initial={false}>
                   <motion.div
                     key={activeSol.id}
@@ -384,7 +373,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                     animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                     exit={{ opacity: 0, y: -28, filter: 'blur(8px)' }}
                     transition={{ duration: 0.45, ease: EASE_OUT }}
-                    className="rounded-3xl bg-[#0F1421] border border-white/10 p-5 sm:p-6 flex flex-col gap-5"
+                    className="showcase-card solution-showcase-card rounded-3xl bg-[#0B0F19] border border-white/15 p-5 sm:p-6 flex flex-col gap-4 shadow-[0_24px_70px_-36px_rgba(0,0,0,0.9)]"
                   >
                     <div className="relative rounded-2xl overflow-hidden border border-white/10 bg-[#0B0F19]">
                       <motion.div
@@ -395,7 +384,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                         <ResilientImage
                           src={activeSol.image}
                           alt={`${activeSol.label} 3D visual`}
-                          className="w-full h-52 sm:h-60 object-cover"
+                          className="showcase-card-image w-full h-48 sm:h-52 xl:h-56 object-cover"
                           fallbackTitle={activeSol.label}
                           fallbackSubtitle={activeSol.tagline}
                           darkFallback
@@ -412,18 +401,18 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                           </h3>
                         </div>
                         <div className="sm:text-right shrink-0">
-                          <p className="font-display text-2xl sm:text-3xl font-extrabold text-[#2DD4BF] tabular-nums leading-none">
+                          <p className="font-display text-3xl sm:text-4xl font-extrabold text-[#AFC0FF] tabular-nums leading-none">
                             {activeSol.outcomeStat}
                           </p>
-                          <p className="text-xs text-[#C5D3E8] mt-1">{activeSol.outcomeLabel}</p>
+                          <p className="text-sm text-white mt-1">{activeSol.outcomeLabel}</p>
                         </div>
                       </div>
                     </div>
 
                     {/* On desktop the tagline already shows under the active tab. */}
-                    <p className="lg:hidden text-base text-[#C5D3E8]">{activeSol.tagline}</p>
+                    <p className="showcase-card-description text-base sm:text-lg text-[#E2E8F0] leading-relaxed">{activeSol.tagline}</p>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div className="showcase-card-steps grid grid-cols-1 sm:grid-cols-3 gap-3">
                       <motion.div
                         initial={{ opacity: 0, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -433,35 +422,35 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                         <span className="font-label text-[11px] uppercase tracking-wider text-[#A3B8CC]">
                           01. Trigger
                         </span>
-                        <p className="text-sm text-white mt-1">{activeSol.trigger}</p>
+                        <p className="text-base sm:text-lg text-white mt-2 leading-relaxed">{activeSol.trigger}</p>
                       </motion.div>
                       <motion.div
                         initial={{ opacity: 0, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.35, delay: 0.22, ease: EASE_OUT }}
-                        className="p-4 rounded-2xl bg-[#090D17] border border-[#2DD4BF]/40"
+                        className="p-4 rounded-2xl bg-[#090D17] border border-white/15"
                       >
-                        <span className="font-label text-[11px] uppercase tracking-wider text-[#2DD4BF]">
+                        <span className="font-label text-xs uppercase tracking-wider text-[#AFC0FF]">
                           02. Agent Action
                         </span>
-                        <p className="text-sm text-white mt-1">{activeSol.agentAction}</p>
+                        <p className="text-base sm:text-lg text-white mt-2 leading-relaxed">{activeSol.agentAction}</p>
                       </motion.div>
                       <motion.div
                         initial={{ opacity: 0, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.35, delay: 0.32, ease: EASE_OUT }}
-                        className="p-4 rounded-2xl bg-[#090D17] border border-[#5B7BFF]/40"
+                        className="p-4 rounded-2xl bg-[#090D17] border border-white/15"
                       >
                         <span className="font-label text-[11px] uppercase tracking-wider text-[#5B7BFF] flex items-center gap-1">
                           <CheckCircle2 className="w-3.5 h-3.5" aria-hidden="true" />
                           03. Human Gate
                         </span>
-                        <p className="text-sm text-white mt-1">{activeSol.humanGate}</p>
+                        <p className="text-base sm:text-lg text-white mt-2 leading-relaxed">{activeSol.humanGate}</p>
                       </motion.div>
                     </div>
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/10">
-                      <span className="text-sm text-[#A3B8CC]">
+                    <div className="showcase-card-footer flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/10">
+                      <span className="text-base text-[#D4DFED]">
                         Zero vendor lock-in · Deployed in your private cloud
                       </span>
                       <button
@@ -495,7 +484,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
             className="p-6 sm:p-8 rounded-3xl bg-[#111726] border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-6"
           >
             <div className="max-w-2xl space-y-2">
-              <span className="font-label text-xs uppercase tracking-wider text-[#2DD4BF]">
+              <span className="font-label text-xs uppercase tracking-wider text-[#AFC0FF]">
                 AI AUTOMATION DISCOVERY
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">

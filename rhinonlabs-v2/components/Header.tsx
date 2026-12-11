@@ -1,295 +1,333 @@
 'use client';
 
-import { Menu, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
-import { useEffect, useState } from 'react';
-import { STITCH_IMAGES } from '../data/rhinonData';
-import { useHeaderScrollState } from './motion/useHeaderScrollState';
+import Link from 'next/link';
+import { useEffect, useRef, useState } from 'react';
+import { MEGA_MENUS, type MegaMenuConfig } from '@/data/navData';
+import { STITCH_IMAGES } from '@/data/rhinonData';
 import { ResilientImage } from './ResilientImage';
 
 interface HeaderProps {
-  onNavigateContact: (presetTopic?: string) => void;
-  onOpenSecurityModal: () => void;
+  onNavigateContact?: (presetTopic?: string) => void;
+  onOpenSecurityModal?: () => void;
   onOpenScheduler?: () => void;
 }
 
-const PRIMARY_LINKS = [
-  { id: 'services', label: 'Services' },
-  { id: 'solutions', label: 'AI Solutions' },
-  { id: 'work', label: 'Case Studies' },
-  { id: 'labs', label: 'Labs' },
-  { id: 'industries', label: 'Industries' },
-];
-const SPY_IDS = PRIMARY_LINKS.map((l) => l.id);
+export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
+  const [activeMenu, setActiveMenu] = useState<MegaMenuConfig['id'] | null>(null);
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-const EASE = 'ease-[cubic-bezier(0.16,1,0.3,1)]';
-
-export function Header({ onNavigateContact, onOpenSecurityModal, onOpenScheduler }: HeaderProps) {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const { scrolled, onDark, activeId } = useHeaderScrollState(SPY_IDS);
-  const dark = onDark && !menuOpen;
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setMenuOpen(false);
+      if (e.key === 'Escape') {
+        setActiveMenu(null);
+        setMobileOpen(false);
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  const handleLinkClick = () => {
-    setMenuOpen(false);
+  const handleMouseEnter = (id: MegaMenuConfig['id']) => {
+    if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
+    setActiveMenu(id);
   };
 
-  const floating = scrolled || menuOpen;
+  const handleMouseLeave = () => {
+    closeTimerRef.current = setTimeout(() => {
+      setActiveMenu(null);
+    }, 140);
+  };
+
+  const currentMenu = MEGA_MENUS.find((m) => m.id === activeMenu) ?? null;
 
   return (
-    <>
-      <header id="site-header" className="fixed inset-x-0 top-0 z-50 px-3 sm:px-4 pointer-events-none">
-        <div
-          className={`pointer-events-auto relative mx-auto border transition-[max-width,margin,background-color,border-color,box-shadow,border-radius,color] duration-500 ${EASE} ${
-            floating
-              ? 'mt-3 max-w-6xl rounded-[28px] backdrop-blur-xl shadow-[0_12px_40px_-12px_rgba(11,15,25,0.25)]'
-              : 'mt-0 max-w-7xl rounded-none border-transparent bg-white/0 shadow-none'
-          } ${
-            floating
-              ? dark
-                ? 'bg-[#0F1424]/80 border-white/10 text-white'
-                : 'bg-white/80 border-gray-200/80 text-[#0B0F19]'
-              : 'text-[#0B0F19]'
-          }`}
-        >
-          <div
-            className={`flex items-center justify-between gap-6 transition-[height,padding] duration-500 ${EASE} ${
-              floating ? 'h-16 px-3 sm:px-4' : 'h-20 px-2 sm:px-4'
-            }`}
+    <header
+      id="site-header"
+      onMouseLeave={handleMouseLeave}
+      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
+        scrolled || activeMenu
+          ? 'bg-white/95 backdrop-blur-md border-b border-gray-200 shadow-sm'
+          : 'bg-white/90 backdrop-blur-md border-b border-gray-100'
+      }`}
+    >
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
+        <div className="flex items-center gap-8">
+          <Link
+            href="/"
+            aria-label="RhinonLabs Home"
+            className="flex items-center shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0F19] rounded-md"
           >
-            <div className="flex items-center gap-8 min-w-0">
-              <a
-                href="#top"
-                aria-label="RhinonLabs Home"
-                className={`flex items-center shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0F19] rounded-full bg-[#0B0F19] px-4 py-1 shadow-sm border transition-colors duration-300 ${
-                  dark ? 'border-white/15' : 'border-white/10'
-                }`}
-              >
-                <ResilientImage
-                  src={STITCH_IMAGES.logoLight}
-                  alt="RhinonLabs Logo"
-                  className="h-7 sm:h-8 w-auto object-contain"
-                  fallbackTitle="RhinonLabs"
-                  fallbackSubtitle=""
-                  darkFallback
-                />
-              </a>
+            <ResilientImage
+              src={STITCH_IMAGES.logoDark}
+              alt="RhinonLabs Logo"
+              className="h-7 sm:h-8 w-auto object-contain"
+              fallbackTitle="RhinonLabs"
+              fallbackSubtitle=""
+            />
+          </Link>
 
-              <nav
-                aria-label="Primary Navigation"
-                className="hidden lg:flex items-center gap-1 text-sm font-medium"
-              >
-                {PRIMARY_LINKS.map((link) => {
-                  const isActive = activeId === link.id;
-                  return (
-                    <a
-                      key={link.id}
-                      href={`#${link.id}`}
-                      aria-current={isActive ? 'true' : undefined}
-                      className={`relative px-3.5 py-2 rounded-full whitespace-nowrap transition-colors duration-300 ${
-                        isActive
-                          ? dark
-                            ? 'text-[#0B0F19]'
-                            : 'text-white'
-                          : dark
-                            ? 'text-[#C5D3E8] hover:text-white'
-                            : 'text-[#4A5670] hover:text-[#0B0F19]'
-                      }`}
+          <nav
+            aria-label="Primary Navigation"
+            className="hidden lg:flex items-center gap-1 text-sm font-medium text-[#0B0F19]"
+          >
+            {MEGA_MENUS.slice(0, 3).map((menu) => {
+              const isOpen = activeMenu === menu.id;
+              return (
+                <button
+                  key={menu.id}
+                  type="button"
+                  onMouseEnter={() => handleMouseEnter(menu.id)}
+                  onClick={() => setActiveMenu(isOpen ? null : menu.id)}
+                  aria-expanded={isOpen}
+                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
+                    isOpen
+                      ? 'bg-[#F2F5FC] text-[#1C2BFF] font-semibold'
+                      : 'text-[#0B0F19] hover:text-[#1C2BFF] hover:bg-gray-50'
+                  }`}
+                >
+                  <span>{menu.label}</span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                      isOpen ? 'rotate-180 text-[#1C2BFF]' : 'text-[#6B7891]'
+                    }`}
+                    aria-hidden="true"
+                  />
+                </button>
+              );
+            })}
+
+            <Link
+              href="/ai-platforms"
+              onMouseEnter={() => setActiveMenu(null)}
+              className="px-3.5 py-2 rounded-lg text-[#0B0F19] hover:text-[#1C2BFF] hover:bg-gray-50 transition-colors whitespace-nowrap"
+            >
+              AI Platforms
+            </Link>
+
+            {MEGA_MENUS.slice(3).map((menu) => {
+              const isOpen = activeMenu === menu.id;
+              return (
+                <button
+                  key={menu.id}
+                  type="button"
+                  onMouseEnter={() => handleMouseEnter(menu.id)}
+                  onClick={() => setActiveMenu(isOpen ? null : menu.id)}
+                  aria-expanded={isOpen}
+                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
+                    isOpen
+                      ? 'bg-[#F2F5FC] text-[#1C2BFF] font-semibold'
+                      : 'text-[#0B0F19] hover:text-[#1C2BFF] hover:bg-gray-50'
+                  }`}
+                >
+                  <span>{menu.label}</span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                      isOpen ? 'rotate-180 text-[#1C2BFF]' : 'text-[#6B7891]'
+                    }`}
+                    aria-hidden="true"
+                  />
+                </button>
+              );
+            })}
+          </nav>
+        </div>
+
+        <div className="flex items-center gap-2.5 shrink-0">
+          <button
+            type="button"
+            onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact?.())}
+            className="text-sm font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
+          >
+            <span className="sm:hidden">Book Call</span>
+            <span className="hidden sm:inline">Book A 30-Minute Call</span>
+          </button>
+
+          <button
+            id="menu-toggle-btn"
+            type="button"
+            aria-label="Toggle Menu"
+            aria-expanded={mobileOpen}
+            onClick={() => setMobileOpen((prev) => !prev)}
+            className="lg:hidden p-2.5 rounded-full border border-gray-200 text-[#0B0F19] hover:bg-gray-50 transition-colors cursor-pointer"
+          >
+            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
+        </div>
+      </div>
+
+      {/* Desktop Mega-Menu Dropdown */}
+      <AnimatePresence>
+        {currentMenu && (
+          <motion.div
+            key={currentMenu.id}
+            initial={{ opacity: 0, y: -6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
+            onMouseEnter={() => handleMouseEnter(currentMenu.id)}
+            className="hidden lg:block absolute left-0 right-0 top-full bg-white border-b border-gray-200 shadow-2xl z-40"
+          >
+            <div className="max-w-7xl mx-auto px-8 py-8">
+              {/* Header Row */}
+              <div className="flex items-center justify-between pb-5 mb-6 border-b border-gray-100">
+                <div className="flex items-baseline gap-3">
+                  <span className="font-display text-lg font-bold text-[#0B0F19]">
+                    {currentMenu.label}
+                  </span>
+                  <span className="text-sm text-[#6B7891]">{currentMenu.subtitle}</span>
+                </div>
+                <Link
+                  href={currentMenu.viewAllHref}
+                  onClick={() => setActiveMenu(null)}
+                  className="text-sm font-semibold text-[#1C2BFF] hover:underline"
+                >
+                  View all
+                </Link>
+              </div>
+
+              {/* 3 Columns + Promo Card */}
+              <div className="grid grid-cols-12 gap-8">
+                <div className="col-span-9 grid grid-cols-3 gap-8">
+                  {currentMenu.columns.map((col) => (
+                    <div key={col.title} className="space-y-3">
+                      <h3 className="font-label text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B7891]">
+                        {col.title}
+                      </h3>
+                      <ul className="space-y-2">
+                        {col.items.map((item) => (
+                          <li key={item.href}>
+                            <Link
+                              href={item.href}
+                              onClick={() => setActiveMenu(null)}
+                              className="text-sm text-[#0B0F19] hover:text-[#1C2BFF] transition-colors block py-0.5"
+                            >
+                              {item.label}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Right Promo Card */}
+                <div className="col-span-3">
+                  <div className="bg-[#F2F5FC] border border-gray-100 rounded-2xl p-5 flex flex-col justify-between h-full gap-4">
+                    <div className="space-y-2.5">
+                      <h4 className="font-display text-base font-bold text-[#0B0F19] leading-snug">
+                        {currentMenu.promo.title}
+                      </h4>
+                      <p className="text-xs text-[#4A5670] leading-relaxed">
+                        {currentMenu.promo.description}
+                      </p>
+                      <ul className="space-y-1.5 pt-1">
+                        {currentMenu.promo.bullets.map((bullet) => (
+                          <li
+                            key={bullet}
+                            className="flex items-start gap-2 text-xs text-[#4A5670]"
+                          >
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#1C2BFF] mt-1.5 shrink-0" />
+                            <span>{bullet}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <Link
+                      href={currentMenu.promo.ctaHref}
+                      onClick={() => setActiveMenu(null)}
+                      className="inline-flex items-center justify-center px-4 py-2.5 rounded-full border border-[#1C2BFF]/30 bg-white hover:bg-[#1C2BFF] text-[#1C2BFF] hover:text-white text-xs font-semibold transition-colors text-center"
                     >
-                      {isActive && (
-                        <motion.span
-                          layoutId="navActivePill"
-                          transition={{ type: 'spring', stiffness: 420, damping: 36 }}
-                          className={`absolute inset-0 rounded-full ${dark ? 'bg-white' : 'bg-[#0B0F19]'}`}
-                        />
-                      )}
-                      <span className="relative z-10">{link.label}</span>
-                    </a>
-                  );
-                })}
-              </nav>
-            </div>
-
-            <div className="flex items-center gap-2.5 shrink-0">
-              <button
-                type="button"
-                onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
-                className={`text-sm font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full transition-colors duration-300 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${
-                  dark
-                    ? 'bg-white text-[#0B0F19] hover:bg-gray-100 focus-visible:ring-white focus-visible:ring-offset-[#0F1424]'
-                    : 'bg-[#0B0F19] hover:bg-[#1A2238] text-white focus-visible:ring-[#0B0F19]'
-                }`}
-              >
-                <span className="sm:hidden">Book Call</span>
-                <span className="hidden sm:inline">Book A 30-Minute Call</span>
-              </button>
-
-              <button
-                id="menu-toggle-btn"
-                type="button"
-                aria-label="Toggle menu"
-                aria-expanded={menuOpen}
-                aria-controls="menu-drawer"
-                onClick={() => setMenuOpen((prev) => !prev)}
-                className={`p-2.5 rounded-full transition-colors duration-300 shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 ${
-                  dark
-                    ? 'bg-white/10 hover:bg-white/20 text-white focus-visible:ring-white'
-                    : 'bg-[#F2F5FC] hover:bg-gray-200/80 text-[#0B0F19] focus-visible:ring-[#0B0F19]'
-                }`}
-              >
-                <AnimatePresence mode="wait" initial={false}>
-                  <motion.span
-                    key={menuOpen ? 'close' : 'open'}
-                    initial={{ rotate: -90, opacity: 0 }}
-                    animate={{ rotate: 0, opacity: 1 }}
-                    exit={{ rotate: 90, opacity: 0 }}
-                    transition={{ duration: 0.18 }}
-                    className="block"
-                  >
-                    {menuOpen ? (
-                      <X className="w-5 h-5" aria-hidden="true" />
-                    ) : (
-                      <Menu className="w-5 h-5" aria-hidden="true" />
-                    )}
-                  </motion.span>
-                </AnimatePresence>
-              </button>
-            </div>
-          </div>
-
-          <AnimatePresence>
-            {menuOpen && (
-              <motion.div
-                id="menu-drawer"
-                initial={{ opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: 'auto' }}
-                exit={{ opacity: 0, height: 0 }}
-                transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
-                className="overflow-hidden"
-              >
-                <div className="border-t border-gray-100 px-4 sm:px-6 py-6 max-h-[70vh] overflow-y-auto">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div className="flex flex-col gap-2">
-                      <span className="font-label text-xs uppercase tracking-wider text-[#6B7891]">
-                        Engineering
-                      </span>
-                      <a
-                        href="#why-us"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        Why RhinonLabs
-                      </a>
-                      <a
-                        href="#services"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        Engineering Services
-                      </a>
-                      <a
-                        href="#process"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        AI Velocity Pods
-                      </a>
-                    </div>
-
-                    <div className="flex flex-col gap-2">
-                      <span className="font-label text-xs uppercase tracking-wider text-[#6B7891]">
-                        AI &amp; Labs
-                      </span>
-                      <a
-                        href="#solutions"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        AI Automation Solutions
-                      </a>
-                      <a
-                        href="#labs"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        RhinonLabs Labs Products
-                      </a>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setMenuOpen(false);
-                          onOpenSecurityModal();
-                        }}
-                        className="text-left text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5 cursor-pointer"
-                      >
-                        Security &amp; Compliance
-                      </button>
-                    </div>
-
-                    <div className="flex flex-col gap-2">
-                      <span className="font-label text-xs uppercase tracking-wider text-[#6B7891]">
-                        Proof
-                      </span>
-                      <a
-                        href="#work"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        13 Case Studies
-                      </a>
-                      <a
-                        href="#industries"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        Industries Served
-                      </a>
-                      <a
-                        href="#voices"
-                        onClick={handleLinkClick}
-                        className="text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5"
-                      >
-                        Client Voices
-                      </a>
-                    </div>
-
-                    <div className="flex flex-col gap-2">
-                      <span className="font-label text-xs uppercase tracking-wider text-[#6B7891]">
-                        Connect
-                      </span>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setMenuOpen(false);
-                          onNavigateContact();
-                        }}
-                        className="text-left text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] py-0.5 cursor-pointer"
-                      >
-                        Start Project Discussion
-                      </button>
-                      <a
-                        href="mailto:hello@rhinonlabs.com"
-                        className="text-sm text-[#4A5670] hover:text-[#1C2BFF]"
-                      >
-                        hello@rhinonlabs.com
-                      </a>
-                    </div>
+                      {currentMenu.promo.ctaLabel}
+                    </Link>
                   </div>
                 </div>
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </div>
-      </header>
-      {/* Spacer for the fixed header so the hero starts below it. */}
-      <div aria-hidden="true" className="h-20" />
-    </>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Mobile Drawer */}
+      <AnimatePresence>
+        {mobileOpen && (
+          <motion.div
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: 'auto' }}
+            exit={{ opacity: 0, height: 0 }}
+            className="lg:hidden bg-white border-t border-gray-100 max-h-[80vh] overflow-y-auto px-5 py-4 space-y-2"
+          >
+            {MEGA_MENUS.map((menu) => {
+              const isExpanded = mobileExpanded === menu.id;
+              return (
+                <div key={menu.id} className="border-b border-gray-100 pb-2">
+                  <button
+                    type="button"
+                    onClick={() => setMobileExpanded(isExpanded ? null : menu.id)}
+                    className="w-full flex items-center justify-between py-2.5 text-sm font-semibold text-[#0B0F19]"
+                  >
+                    <span>{menu.label}</span>
+                    <ChevronDown
+                      className={`w-4 h-4 text-[#6B7891] transition-transform ${
+                        isExpanded ? 'rotate-180 text-[#1C2BFF]' : ''
+                      }`}
+                    />
+                  </button>
+                  {isExpanded && (
+                    <div className="pl-3 pb-3 space-y-4">
+                      {menu.columns.map((col) => (
+                        <div key={col.title} className="space-y-1.5">
+                          <p className="font-label text-[10px] uppercase tracking-wider text-[#6B7891]">
+                            {col.title}
+                          </p>
+                          <div className="flex flex-col gap-1.5">
+                            {col.items.map((item) => (
+                              <Link
+                                key={item.href}
+                                href={item.href}
+                                onClick={() => setMobileOpen(false)}
+                                className="text-sm text-[#4A5670] hover:text-[#1C2BFF] py-0.5"
+                              >
+                                {item.label}
+                              </Link>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                      <Link
+                        href={menu.viewAllHref}
+                        onClick={() => setMobileOpen(false)}
+                        className="inline-block text-xs font-semibold text-[#1C2BFF]"
+                      >
+                        View all {menu.label} →
+                      </Link>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+            <Link
+              href="/ai-platforms"
+              onClick={() => setMobileOpen(false)}
+              className="block py-2.5 text-sm font-semibold text-[#0B0F19]"
+            >
+              AI Platforms
+            </Link>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </header>
   );
 }

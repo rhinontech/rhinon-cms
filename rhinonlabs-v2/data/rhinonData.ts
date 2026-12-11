@@ -31,9 +31,10 @@ export const PHOTOS = {
 // Brand assets shared with the live rhinonlabs.com site (same files as rhinonlabs/public).
 export const STITCH_IMAGES = {
   /** White rhino + RHINON LABS wordmark — for dark backgrounds. */
-  logoLight: '/images/photos/Logo_Rhinon_Labs_Light.png',
+    logoLight: '/images/photos/Logo_Rhinon_Labs_Light.png',
+  logoDark: '/images/photos/RhinonLabs_black.png',
   /** Square blue rhino mark on black. */
-  brandMark: '/images/photos/RhinonLabs_Dark.png',
+  brandMark: '/images/photos/RhinonLabs_Transparent.png',
 };
 
 export const IMPACT_TICKER = [
@@ -982,16 +983,6 @@ export const PRESS_COVERAGE = [
   { outlet: 'ISO 9001 Standards', headline: 'Governed AI Velocity Pod Delivery Quality' },
   { outlet: '320+ Launches', headline: 'Mobile, SaaS & AI Deployments Across 22+ Countries' },
 ];
-
-export const COUNTRY_PHONE_CODES: Record<string, { code: string; placeholder: string }> = {
-  India: { code: '+91', placeholder: '+91 98XXX XXXXX' },
-  'United States': { code: '+1', placeholder: '+1 (415) 555-0192' },
-  'United Kingdom': { code: '+44', placeholder: '+44 7700 900077' },
-  'United Arab Emirates': { code: '+971', placeholder: '+971 50 555 0142' },
-  Canada: { code: '+1', placeholder: '+1 (416) 555-0148' },
-  Australia: { code: '+61', placeholder: '+61 412 345 678' },
-  Singapore: { code: '+65', placeholder: '+65 9123 4567' },
-};
 
 export interface FaqItem {
   q: string;
