@@ -331,7 +331,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
           <section
             key={x.key}
             id={`sec-${x.key}`}
-            className={`scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
+            className={`scroll-mt-32 px-5 ${i === 0 ? 'pt-0 pb-20' : 'py-20'} ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
           >
             <div className="mx-auto max-w-6xl">
               {x.eyebrow && (

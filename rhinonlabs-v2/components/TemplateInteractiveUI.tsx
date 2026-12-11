@@ -58,7 +58,7 @@ export function TemplateSectionNav({ items }: { items: SectionNavItem[] }) {
       className="relative md:sticky md:top-[72px] z-30 border-y border-[#E3E8F2] bg-white/88 backdrop-blur-md"
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2.5">
+        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-2.5 pb-0">
           {items.map((item) => {
             const isActive = activeKey === item.key;
             return (

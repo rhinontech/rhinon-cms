@@ -493,7 +493,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
           <section
             key={sec.key}
             id={`sec-${sec.key}`}
-            className={`scroll-mt-32 py-16 sm:py-20 ${
+            className={`scroll-mt-32 ${idx === 0 ? 'pt-0 pb-16 sm:pb-20' : 'py-16 sm:py-20'} ${
               isDark ? 'bg-[#0B0F19] text-white' : 'bg-transparent text-[#0B0F19] border-t border-gray-100'
             }`}
           >
