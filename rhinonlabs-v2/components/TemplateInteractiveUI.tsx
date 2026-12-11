@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { motion, useMotionTemplate, useMotionValue } from 'motion/react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Minus, Plus, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Minus, Plus, Quote, ArrowUpRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import type { SharedData } from '@/types/servicePage';
 
@@ -118,13 +118,7 @@ export function TemplateProjectSlider({
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const [lastStartIndex, setLastStartIndex] = useState(0);
-  const cardBasis = projects.length >= 5
-    ? 'basis-[82%] sm:basis-[45%] lg:basis-[calc((100%_-_3.75rem)/4)] 2xl:basis-[calc((100%_-_5rem)/5)]'
-    : projects.length === 4
-      ? 'basis-[82%] sm:basis-[45%] lg:basis-[calc((100%_-_3.75rem)/4)]'
-      : projects.length >= 2
-        ? 'basis-[82%] sm:basis-[45%] lg:basis-[calc((100%_-_1.25rem)/2)]'
-        : 'basis-[82%] sm:basis-[45%] lg:basis-[70%]';
+  const cardBasis = 'basis-[78%] sm:basis-[44%] lg:basis-[28%] 2xl:basis-[21%]';
 
   const goTo = (index: number) => {
     const track = trackRef.current;
@@ -176,45 +170,60 @@ export function TemplateProjectSlider({
   if (projects.length === 0) return null;
 
   return (
-    <div>
+    <div className="relative left-1/2 w-[100dvw] max-w-[100vw] min-w-0 -translate-x-1/2">
       <div
         ref={trackRef}
         onScroll={updateActive}
-        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-3"
+        className="no-scrollbar flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth px-0 pb-3"
         aria-label="Project examples"
       >
         {projects.map((project, index) => {
           const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
           const panelBg = panelColors[index % panelColors.length];
           const card = (
-            <div className={cn('flex h-[455px] flex-col overflow-hidden rounded-2xl border border-white/15 shadow-sm transition hover:-translate-y-1 hover:shadow-xl', panelBg)}>
-              <div className="relative aspect-[3/2] w-full shrink-0 overflow-hidden bg-[#F2F5FC]">
+            <div className={cn('flex h-full min-h-[500px] flex-col overflow-hidden rounded-2xl border border-white/15 shadow-sm transition hover:-translate-y-1 hover:shadow-xl lg:min-h-[570px]', panelBg)}>
+              <div className="group/image relative aspect-[3/2] w-full shrink-0 overflow-hidden bg-[#F2F5FC]">
                 <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
                   <TemplateProjectImage src={project.image} title={project.title} />
                 </div>
-              </div>
-              <div className="flex flex-1 flex-col justify-between gap-4 p-5 text-white sm:p-6">
-                <div>
-                  <div className="flex items-center justify-between gap-2 text-xs font-medium text-white/75">
-                    <span className="uppercase tracking-wide">{project.category}</span>
-                    {project.live && <span className="font-semibold text-emerald-300">Live</span>}
-                  </div>
-                  <h3 className="mt-2 font-display text-xl font-bold leading-snug">{project.title}</h3>
-                  {project.description && <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/80">{project.description}</p>}
+                <div className="absolute inset-x-5 top-5 flex items-start justify-between gap-3 sm:inset-x-6">
+                  <span className="max-w-[75%] rounded-md bg-white px-3.5 py-2 text-sm font-semibold text-[#18213A] shadow-sm">
+                    {project.category}
+                  </span>
+                  {project.live && (
+                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-[#0B0F19] shadow-sm">
+                      <span className="h-2 w-2 rounded-full bg-[#1C2BFF]" /> Live
+                    </span>
+                  )}
                 </div>
-                {(project.stats.length > 0 || project.tags.length > 0) && (
-                  <div className="space-y-3 border-t border-white/15 pt-3">
-                    {project.stats.length > 0 && (
-                      <div className="flex gap-6 tabular-nums">
-                        {project.stats.slice(0, 2).map((stat) => (
-                          <div key={stat.label}>
-                            <div className="font-display text-xl font-bold">{stat.value}</div>
-                            <div className="text-[11px] text-white/75">{stat.label}</div>
-                          </div>
-                        ))}
+              </div>
+              <div className="flex min-h-[300px] flex-1 flex-col p-4 text-white sm:p-5 lg:min-h-[330px] lg:p-5">
+                <div className="min-h-0 flex-1">
+                  <div className="mb-5 inline-flex max-w-full items-center rounded-lg bg-white px-4 py-2.5 text-[#101727] shadow-sm">
+                    <span className="truncate font-display text-xl font-bold tracking-tight">{project.client || project.title}</span>
+                  </div>
+                  <h3 className="line-clamp-4 font-display text-2xl font-medium leading-[1.2] tracking-tight text-white sm:text-[28px]">
+                    {project.description || project.title}
+                  </h3>
+                </div>
+                {project.stats.length > 0 && (
+                  <div className="grid grid-cols-2 gap-4 border-y border-white/25 py-4 tabular-nums">
+                    {project.stats.slice(0, 2).map((stat) => (
+                      <div key={stat.label} className="min-w-0">
+                        <div className="font-display text-3xl font-bold leading-none sm:text-4xl">{stat.value}</div>
+                        <div className="mt-2 line-clamp-2 text-sm leading-snug text-white/85">{stat.label}</div>
                       </div>
-                    )}
-                    {project.tags.length > 0 && <div className="text-[11px] font-medium text-white/75">{project.tags.join(' · ')}</div>}
+                    ))}
+                  </div>
+                )}
+                {project.tags.length > 0 && (
+                  <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] font-bold uppercase tracking-wide text-white/85">
+                    {project.tags.map((tag, tagIndex) => (
+                      <span key={tag} className="inline-flex items-center gap-3">
+                        {tagIndex > 0 && <span className="text-white/55">•</span>}
+                        {tag}
+                      </span>
+                    ))}
                   </div>
                 )}
               </div>
@@ -222,11 +231,11 @@ export function TemplateProjectSlider({
           );
 
           return project.url ? (
-            <Link key={project.title} href={project.url} className={cn('group block shrink-0 snap-start', cardBasis)}>
+            <Link key={project.url || `${project.title}-${index}`} href={project.url} className={cn('group block h-auto shrink-0 snap-start', cardBasis)}>
               {card}
             </Link>
           ) : (
-            <article key={project.title} className={cn('group block shrink-0 snap-start', cardBasis)}>
+            <article key={project.url || `${project.title}-${index}`} className={cn('group block h-auto shrink-0 snap-start', cardBasis)}>
               {card}
             </article>
           );
@@ -269,7 +278,7 @@ export function TemplateTestimonialSlider({
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const [lastStartIndex, setLastStartIndex] = useState(0);
-  const cardBasis = 'basis-[88%] sm:basis-[62%] lg:basis-[calc((100%_-_2.5rem)/3)]';
+  const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
 
   const goTo = (index: number) => {
     const track = trackRef.current;
@@ -286,10 +295,7 @@ export function TemplateTestimonialSlider({
     const checkOverflow = () => {
       const maxScrollLeft = track.scrollWidth - track.clientWidth;
       const children = Array.from(track.children) as HTMLElement[];
-      const lastIndex = children.reduce((last, card, index) => {
-        const contentLeft = card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
-        return contentLeft <= maxScrollLeft + 2 ? index : last;
-      }, 0);
+      const lastIndex = maxScrollLeft > 2 ? Math.max(0, children.length - 1) : 0;
       setLastStartIndex(lastIndex);
       setActiveIndex((current) => Math.min(current, lastIndex));
     };
@@ -325,64 +331,68 @@ export function TemplateTestimonialSlider({
       <div
         ref={trackRef}
         onScroll={updateActive}
-        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-3"
+        className="no-scrollbar flex snap-x snap-mandatory flex-row items-stretch gap-4 overflow-x-auto scroll-smooth pb-2"
         aria-label="Client testimonials"
       >
-        {testimonials.map((testimonial) => (
-          <article key={testimonial.name + testimonial.role} className={cn('shrink-0 snap-start', cardBasis)}>
-            <TemplateSpotlightCard dark={dark} className="flex min-h-[290px] flex-col justify-between p-6 sm:p-7">
-              <blockquote className={cn('text-base leading-relaxed sm:text-lg', dark ? 'text-white/90' : 'text-[#0B0F19]')}>
-                “{testimonial.quote}”
-              </blockquote>
-              <div className={cn('mt-8 flex items-center gap-3 border-t pt-4', dark ? 'border-[#1F2A44]' : 'border-[#E3E8F2]')}>
-                <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] text-xs font-bold text-white">
-                  {testimonial.photo ? (
-                    <img src={testimonial.photo} alt={testimonial.name} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
-                  ) : testimonial.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}
-                </span>
-                <div className="min-w-0 text-sm">
-                  <div className={cn('truncate font-bold', dark ? 'text-white' : 'text-[#0B0F19]')}>{testimonial.name}</div>
-                  <div className={cn('truncate text-xs', dark ? 'text-[#A3B8CC]' : 'text-[#4A5670]')}>{testimonial.role}</div>
-                </div>
+        {testimonials.map((testimonial, index) => (
+          <article key={testimonial.name + testimonial.role} className="flex min-h-[260px] w-full shrink-0 snap-start self-stretch">
+            <div className={cn('flex h-full min-h-[260px] w-full flex-1 overflow-hidden rounded-xl border border-white/15 shadow-sm', panelColors[index % panelColors.length])}>
+              <div className="grid w-24 shrink-0 place-items-center border-r border-white/15 bg-white p-3 sm:w-44 sm:p-6">
+                {testimonial.companyLogo ? (
+                  <img src={testimonial.companyLogo} alt={`${testimonial.role || testimonial.name} logo`} loading="lazy" referrerPolicy="no-referrer" className="max-h-24 max-w-full object-contain sm:max-h-32" />
+                ) : (
+                  <span className="break-words text-center text-xs font-semibold text-[#56627A]">{testimonial.role || "Client"}</span>
+                )}
               </div>
-              {(testimonial.referenceUrl || testimonial.projectUrl || testimonial.videoUrl) && (
-                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
-                  {testimonial.referenceUrl && <Link href={testimonial.referenceUrl} className={dark ? 'text-[#8FA6FF] hover:underline' : 'text-[#1C2BFF] hover:underline'}>Read reference</Link>}
-                  {testimonial.projectUrl && <Link href={testimonial.projectUrl} className={dark ? 'text-[#8FA6FF] hover:underline' : 'text-[#1C2BFF] hover:underline'}>See project</Link>}
-                  {testimonial.videoUrl && <Link href={testimonial.videoUrl} className={dark ? 'text-[#8FA6FF] hover:underline' : 'text-[#1C2BFF] hover:underline'}>Watch story</Link>}
+              <div className="flex min-w-0 flex-1 flex-col justify-between gap-6 p-5 sm:p-8">
+                <div>
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="flex min-w-0 items-center gap-4">
+                    <span className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-full border-2 border-white/35 bg-white/15 text-sm font-bold text-white shadow-sm sm:h-16 sm:w-16">
+                      {testimonial.photo ? (
+                        <img src={testimonial.photo} alt={testimonial.name} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+                      ) : testimonial.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}
+                    </span>
+                    <div className="min-w-0 pt-1">
+                      <div className="break-words text-base font-bold leading-snug text-white sm:text-lg">{testimonial.name}</div>
+                      <div className="mt-1 break-words text-xs leading-relaxed text-white/75 sm:text-sm">{testimonial.role}</div>
+                    </div>
+                  </div>
+                    <Quote aria-hidden="true" className="mt-1 h-8 w-8 shrink-0 fill-white/15 text-white/45 sm:h-10 sm:w-10" />
+                  </div>
+                  <div className="mt-6 h-px w-14 bg-white/35" />
+                  <blockquote className="mt-4 whitespace-pre-wrap break-words text-sm leading-7 text-white/90 sm:text-base sm:leading-8">&ldquo;{testimonial.quote}&rdquo;</blockquote>
                 </div>
-              )}
-            </TemplateSpotlightCard>
+                {(testimonial.referenceUrl || testimonial.projectUrl || testimonial.videoUrl) && (
+                  <div className="flex flex-wrap gap-x-4 gap-y-2 text-xs font-semibold sm:text-sm">
+                    {testimonial.referenceUrl && <Link href={testimonial.referenceUrl} className="text-white hover:underline">Read reference</Link>}
+                    {testimonial.projectUrl && <Link href={testimonial.projectUrl} className="text-white hover:underline">See project</Link>}
+                    {testimonial.videoUrl && <Link href={testimonial.videoUrl} className="text-white hover:underline">Watch story</Link>}
+                  </div>
+                )}
+              </div>
+            </div>
           </article>
         ))}
       </div>
       <div className="mt-4 flex items-center justify-center gap-4">
-        <button
-          type="button"
-          aria-label="Previous testimonial"
-          disabled={lastStartIndex === 0 || activeIndex === 0}
+        <button type="button" aria-label="Previous testimonial" disabled={lastStartIndex === 0 || activeIndex === 0}
           onClick={() => goTo(Math.max(0, activeIndex - 1))}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
-        >
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40">
           <ArrowLeft size={16} />
         </button>
         <span className={cn('min-w-12 text-center text-xs font-medium tabular-nums', dark ? 'text-[#C5D3E8]' : 'text-[#4A5670]')} aria-live="polite">
           {activeIndex + 1} / {testimonials.length}
         </span>
-        <button
-          type="button"
-          aria-label="Next testimonial"
-          disabled={lastStartIndex === 0 || activeIndex >= lastStartIndex}
+        <button type="button" aria-label="Next testimonial" disabled={lastStartIndex === 0 || activeIndex >= lastStartIndex}
           onClick={() => goTo(Math.min(lastStartIndex, activeIndex + 1))}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
-        >
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40">
           <ArrowRight size={16} />
         </button>
       </div>
     </div>
   );
 }
-
 export function TemplateSpotlightCard({
   dark = false,
   className,

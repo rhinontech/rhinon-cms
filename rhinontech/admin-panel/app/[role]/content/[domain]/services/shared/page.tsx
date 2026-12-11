@@ -19,6 +19,7 @@ interface TestimonialItem {
   role: string;
   quote: string;
   photo?: string;
+  companyLogo?: string;
   referenceUrl?: string;
   projectUrl?: string;
   videoUrl?: string;
@@ -45,6 +46,7 @@ export default function ServiceSharedPage() {
   const [testimonialJsonError, setTestimonialJsonError] = useState("");
   const [savingTestimonialJson, setSavingTestimonialJson] = useState(false);
   const [tPhoto, setTPhoto] = useState("");
+  const [tCompanyLogo, setTCompanyLogo] = useState("");
 
   // New testimonial form
   const [tName, setTName] = useState("");
@@ -104,9 +106,9 @@ export default function ServiceSharedPage() {
   };
 
   const startJsonTestimonialEdit = (testimonial: TestimonialItem) => {
-    const { name, role, quote, photo, referenceUrl, projectUrl, videoUrl, services } = testimonial;
+    const { name, role, quote, photo, companyLogo, referenceUrl, projectUrl, videoUrl, services } = testimonial;
     setJsonEditingTestimonial(testimonial.id);
-    setTestimonialJson(JSON.stringify({ name, role, quote, photo, referenceUrl, projectUrl, videoUrl, services }, null, 2));
+    setTestimonialJson(JSON.stringify({ name, role, quote, photo, companyLogo, referenceUrl, projectUrl, videoUrl, services }, null, 2));
     setTestimonialJsonError("");
   };
 
@@ -139,6 +141,7 @@ export default function ServiceSharedPage() {
       role: value.role,
       quote: value.quote,
       photo: typeof value.photo === "string" ? value.photo : "",
+      companyLogo: typeof value.companyLogo === "string" ? value.companyLogo : "",
       referenceUrl: typeof value.referenceUrl === "string" ? value.referenceUrl : "",
       projectUrl: typeof value.projectUrl === "string" ? value.projectUrl : "",
       videoUrl: typeof value.videoUrl === "string" ? value.videoUrl : "",
@@ -174,6 +177,7 @@ export default function ServiceSharedPage() {
         role: tRole.trim(),
         quote: tQuote.trim(),
         photo: tPhoto || undefined,
+        companyLogo: tCompanyLogo || undefined,
         services: tSlugs,
       }),
     });
@@ -182,6 +186,7 @@ export default function ServiceSharedPage() {
     setTQuote("");
     setTSlugs([]);
     setTPhoto("");
+    setTCompanyLogo("");
     loadAll();
   };
 
@@ -189,6 +194,7 @@ export default function ServiceSharedPage() {
     setEditingTestimonial(testimonial.id);
     setTName(testimonial.name); setTRole(testimonial.role); setTQuote(testimonial.quote);
     setTPhoto(testimonial.photo || ""); setTSlugs(testimonial.services || []);
+    setTCompanyLogo(testimonial.companyLogo || "");
   };
 
   const saveTestimonialEdit = async (e: React.FormEvent) => {
@@ -196,10 +202,10 @@ export default function ServiceSharedPage() {
     if (!editingTestimonial || !tName.trim() || !tQuote.trim()) return;
     await apiFetch(`/content/services/shared/testimonials/${editingTestimonial}`, {
       method: "PUT",
-      body: JSON.stringify({ name: tName.trim(), role: tRole.trim(), quote: tQuote.trim(), photo: tPhoto, services: tSlugs }),
+      body: JSON.stringify({ name: tName.trim(), role: tRole.trim(), quote: tQuote.trim(), photo: tPhoto, companyLogo: tCompanyLogo, services: tSlugs }),
     });
     setEditingTestimonial(null);
-    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]);
+    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTCompanyLogo(""); setTSlugs([]);
     await loadAll();
   };
 
@@ -281,6 +287,7 @@ export default function ServiceSharedPage() {
               className="w-full px-3 py-2 border rounded-lg text-sm bg-background"
             />
             <ContentImageInput label="Client photo" value={tPhoto} onChange={setTPhoto} />
+            <ContentImageInput label="Company logo" value={tCompanyLogo} onChange={setTCompanyLogo} />
 
             <div className="space-y-1.5">
               <div className="flex items-center justify-between gap-3">
@@ -324,15 +331,15 @@ export default function ServiceSharedPage() {
             <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium">
               {editingTestimonial ? "Save Testimonial" : <><TbPlus className="w-4 h-4" /> Add Testimonial</>}
             </button>
-            {editingTestimonial && <button type="button" onClick={() => { setEditingTestimonial(null); setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]); }} className="ml-2 px-4 py-2 rounded-lg border text-sm">Cancel</button>}
+            {editingTestimonial && <button type="button" onClick={() => { setEditingTestimonial(null); setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTCompanyLogo(""); setTSlugs([]); }} className="ml-2 px-4 py-2 rounded-lg border text-sm">Cancel</button>}
           </form>
           <div className="space-y-2">
             {testimonials.map((t) => (
               <div key={t.id} className="space-y-3 rounded-xl border p-4">
                 <div className="flex items-center justify-between gap-4">
-                  <div className="min-w-0">
-                    <div className="text-sm font-semibold">{t.name} <span className="text-xs text-muted-foreground">({t.role})</span></div>
-                    <p className="mt-1 text-xs text-muted-foreground">&ldquo;{t.quote}&rdquo;</p>
+                  <div className="min-w-0 flex-1">
+                    <div className="break-words text-sm font-semibold">{t.name} <span className="text-xs text-muted-foreground">({t.role})</span></div>
+                    <p className="mt-1 line-clamp-2 break-words text-xs text-muted-foreground" title={t.quote}>&ldquo;{t.quote}&rdquo;</p>
                   </div>
                   <div className="flex shrink-0 items-center gap-2">
                     <button type="button" onClick={() => startTestimonialEdit(t)} className="rounded-lg border px-3 py-2 text-sm hover:bg-muted">Edit</button>

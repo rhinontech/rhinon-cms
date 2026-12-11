@@ -8,6 +8,7 @@ const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
 function toDeliveredWork(caseStudies: CaseStudy[]): SharedData["projects"] {
   return caseStudies.map((caseStudy) => ({
     title: caseStudy.title,
+    client: caseStudy.client || undefined,
     category: caseStudy.industry || caseStudy.category || "Case study",
     description: caseStudy.description,
     image: caseStudy.image || caseStudy.images?.[0] || undefined,

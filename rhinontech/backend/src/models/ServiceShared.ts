@@ -81,6 +81,7 @@ export interface ServiceTestimonialAttributes {
   name: string;
   role: string;
   photo?: string;
+  companyLogo?: string;
   quote: string;
   referenceUrl?: string;
   projectUrl?: string;
@@ -93,6 +94,7 @@ export class ServiceTestimonial extends Model<ServiceTestimonialAttributes, Opti
   declare name: string;
   declare role: string;
   declare photo?: string;
+  declare companyLogo?: string;
   declare quote: string;
   declare referenceUrl?: string;
   declare projectUrl?: string;
@@ -106,6 +108,7 @@ ServiceTestimonial.init(
     name: { type: DataTypes.STRING, allowNull: false },
     role: { type: DataTypes.STRING, allowNull: false },
     photo: { type: DataTypes.STRING, allowNull: true },
+    companyLogo: { type: DataTypes.STRING, allowNull: true },
     quote: { type: DataTypes.TEXT, allowNull: false },
     referenceUrl: { type: DataTypes.STRING, allowNull: true },
     projectUrl: { type: DataTypes.STRING, allowNull: true },

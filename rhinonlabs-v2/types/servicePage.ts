@@ -51,11 +51,11 @@ export type SharedData = {
   contact: { email: string; phone: string; whatsapp: string };
   // Pre-filtered by the API for this service slug (project.services includes slug):
   projects: {
-    title: string; category: string; description?: string; image?: string; url?: string; live?: boolean;
+    title: string; client?: string; category: string; description?: string; image?: string; url?: string; live?: boolean;
     stats: { value: string; label: string }[]; tags: string[];
   }[];
   testimonials: {
-    name: string; role: string; photo?: string; quote: string;
+    name: string; role: string; photo?: string; companyLogo?: string; quote: string;
     referenceUrl?: string; projectUrl?: string; videoUrl?: string;
   }[];
   related: { slug: string; href: string; title: string }[];
