@@ -7,6 +7,7 @@ import SolutionLeadForm from "./SolutionLeadForm";
 import {
   TemplateFaqList,
   TemplateInteractiveSteps,
+  TemplateProjectSlider,
   TemplateSectionNav,
   TemplateSpotlightCard,
 } from "./TemplateInteractiveUI";
@@ -184,28 +185,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
     key: "projects",
     eyebrow: "Case studies",
     title: "Platforms we built and run.",
-    body: (d) => (
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {projects.map((p) => (
-          <Link key={p.title} href={p.url || "#"} className="block h-full">
-            <TemplateSpotlightCard dark={d} className="p-5 sm:p-6 h-full flex flex-col justify-between">
-              <div>
-                <div className={`text-xs font-semibold uppercase tracking-wider ${pal(d).ac}`}>{p.category}</div>
-                <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{p.title}</h3>
-              </div>
-              <div className="mt-4 pt-3 border-t border-current/10 flex gap-5 tabular-nums">
-                {items(p.stats).slice(0, 2).map((x) => (
-                  <div key={x.label}>
-                    <b className={`block text-lg ${pal(d).ac}`}>{x.value}</b>
-                    <span className={`text-xs ${pal(d).p}`}>{x.label}</span>
-                  </div>
-                ))}
-              </div>
-            </TemplateSpotlightCard>
-          </Link>
-        ))}
-      </div>
-    ),
+    body: (d) => <TemplateProjectSlider projects={projects} dark={d} />,
   });
 
   const tm = items(shared.testimonials);

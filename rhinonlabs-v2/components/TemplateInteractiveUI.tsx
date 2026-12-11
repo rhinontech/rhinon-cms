@@ -1,9 +1,11 @@
 'use client';
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { motion, useMotionTemplate, useMotionValue } from 'motion/react';
-import { Minus, Plus, ArrowUpRight } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowLeft, ArrowRight, Minus, Plus, ArrowUpRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import type { SharedData } from '@/types/servicePage';
 
 export interface SectionNavItem {
   key: string;
@@ -80,6 +82,180 @@ export function TemplateSectionNav({ items }: { items: SectionNavItem[] }) {
         </div>
       </div>
     </nav>
+  );
+}
+
+function TemplateProjectImage({ src, title }: { src?: string; title: string }) {
+  const [failed, setFailed] = useState(false);
+
+  if (src && !failed) {
+    return (
+      <img
+        src={src}
+        alt={title}
+        loading="lazy"
+        referrerPolicy="no-referrer"
+        onError={() => setFailed(true)}
+        className="h-full w-full object-cover object-center"
+      />
+    );
+  }
+
+  return (
+    <div className="grid h-full w-full place-items-center bg-gradient-to-br from-[#EEF2FF] via-white to-[#DDE5FF] px-5 text-center">
+      <span className="font-display text-lg font-bold text-[#26335C]">{title}</span>
+    </div>
+  );
+}
+
+export function TemplateProjectSlider({
+  projects,
+  dark = false,
+}: {
+  projects: SharedData['projects'];
+  dark?: boolean;
+}) {
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [lastStartIndex, setLastStartIndex] = useState(0);
+  const cardBasis = projects.length >= 5
+    ? 'basis-[82%] sm:basis-[45%] lg:basis-[calc((100%_-_3.75rem)/4)] 2xl:basis-[calc((100%_-_5rem)/5)]'
+    : projects.length === 4
+      ? 'basis-[82%] sm:basis-[45%] lg:basis-[calc((100%_-_3.75rem)/4)]'
+      : projects.length >= 2
+        ? 'basis-[82%] sm:basis-[45%] lg:basis-[calc((100%_-_1.25rem)/2)]'
+        : 'basis-[82%] sm:basis-[45%] lg:basis-[70%]';
+
+  const goTo = (index: number) => {
+    const track = trackRef.current;
+    const card = track?.children.item(Math.min(index, lastStartIndex)) as HTMLElement | null;
+    if (!track || !card) return;
+    const left = card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+    track.scrollTo({ left, behavior: 'smooth' });
+    setActiveIndex(Math.min(index, lastStartIndex));
+  };
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const checkOverflow = () => {
+      const maxScrollLeft = track.scrollWidth - track.clientWidth;
+      const children = Array.from(track.children) as HTMLElement[];
+      const lastIndex = children.reduce((last, card, index) => {
+        const contentLeft = card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+        return contentLeft <= maxScrollLeft + 2 ? index : last;
+      }, 0);
+      setLastStartIndex(lastIndex);
+      setActiveIndex((current) => Math.min(current, lastIndex));
+    };
+    checkOverflow();
+    window.addEventListener('resize', checkOverflow);
+    return () => window.removeEventListener('resize', checkOverflow);
+  }, [projects.length, cardBasis]);
+
+  const updateActive = () => {
+    const track = trackRef.current;
+    if (!track) return;
+    if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 2) {
+      setActiveIndex(lastStartIndex);
+      return;
+    }
+    const children = Array.from(track.children) as HTMLElement[];
+    let nearestIndex = 0;
+    let nearestDistance = Number.POSITIVE_INFINITY;
+    children.forEach((card, index) => {
+      const distance = Math.abs(card.getBoundingClientRect().left - track.getBoundingClientRect().left);
+      if (distance < nearestDistance) {
+        nearestDistance = distance;
+        nearestIndex = index;
+      }
+    });
+    setActiveIndex(nearestIndex);
+  };
+
+  if (projects.length === 0) return null;
+
+  return (
+    <div>
+      <div
+        ref={trackRef}
+        onScroll={updateActive}
+        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-3"
+        aria-label="Project examples"
+      >
+        {projects.map((project, index) => {
+          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
+          const panelBg = panelColors[index % panelColors.length];
+          const card = (
+            <div className={cn('flex h-[455px] flex-col overflow-hidden rounded-2xl border border-white/15 shadow-sm transition hover:-translate-y-1 hover:shadow-xl', panelBg)}>
+              <div className="relative aspect-[3/2] w-full shrink-0 overflow-hidden bg-[#F2F5FC]">
+                <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
+                  <TemplateProjectImage src={project.image} title={project.title} />
+                </div>
+              </div>
+              <div className="flex flex-1 flex-col justify-between gap-4 p-5 text-white sm:p-6">
+                <div>
+                  <div className="flex items-center justify-between gap-2 text-xs font-medium text-white/75">
+                    <span className="uppercase tracking-wide">{project.category}</span>
+                    {project.live && <span className="font-semibold text-emerald-300">Live</span>}
+                  </div>
+                  <h3 className="mt-2 font-display text-xl font-bold leading-snug">{project.title}</h3>
+                  {project.description && <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/80">{project.description}</p>}
+                </div>
+                {(project.stats.length > 0 || project.tags.length > 0) && (
+                  <div className="space-y-3 border-t border-white/15 pt-3">
+                    {project.stats.length > 0 && (
+                      <div className="flex gap-6 tabular-nums">
+                        {project.stats.slice(0, 2).map((stat) => (
+                          <div key={stat.label}>
+                            <div className="font-display text-xl font-bold">{stat.value}</div>
+                            <div className="text-[11px] text-white/75">{stat.label}</div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                    {project.tags.length > 0 && <div className="text-[11px] font-medium text-white/75">{project.tags.join(' · ')}</div>}
+                  </div>
+                )}
+              </div>
+            </div>
+          );
+
+          return project.url ? (
+            <Link key={project.title} href={project.url} className={cn('group block shrink-0 snap-start', cardBasis)}>
+              {card}
+            </Link>
+          ) : (
+            <article key={project.title} className={cn('group block shrink-0 snap-start', cardBasis)}>
+              {card}
+            </article>
+          );
+        })}
+      </div>
+      <div className="mt-4 flex items-center justify-center gap-4">
+        <button
+          type="button"
+          aria-label="Previous project"
+          disabled={lastStartIndex === 0 || activeIndex === 0}
+          onClick={() => goTo(Math.max(0, activeIndex - 1))}
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          <ArrowLeft size={16} />
+        </button>
+        <span className={cn('min-w-12 text-center text-xs font-medium tabular-nums', dark ? 'text-[#C5D3E8]' : 'text-[#4A5670]')} aria-live="polite">
+          {activeIndex + 1} / {projects.length}
+        </span>
+        <button
+          type="button"
+          aria-label="Next project"
+          disabled={lastStartIndex === 0 || activeIndex >= lastStartIndex}
+          onClick={() => goTo(Math.min(lastStartIndex, activeIndex + 1))}
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          <ArrowRight size={16} />
+        </button>
+      </div>
+    </div>
   );
 }
 

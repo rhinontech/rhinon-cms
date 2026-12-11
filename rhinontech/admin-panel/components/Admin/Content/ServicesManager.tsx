@@ -64,7 +64,7 @@ export function ServicesManager() {
 
         <div className="flex items-center gap-2.5">
           <Link
-            href={`${basePath}/shared`}
+            href={`/${roleSlug}/content/${domain}/shared`}
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-border bg-card hover:bg-muted/50 text-xs font-medium transition-colors"
           >
             <TbSettings className="w-4 h-4" />

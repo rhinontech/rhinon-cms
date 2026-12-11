@@ -7,6 +7,7 @@ import SolutionLeadForm from "./SolutionLeadForm";
 import {
   TemplateFaqList,
   TemplateInteractiveSteps,
+  TemplateProjectSlider,
   TemplateSectionNav,
   TemplateSpotlightCard,
 } from "./TemplateInteractiveUI";
@@ -420,45 +421,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     title: "Products we have shipped, and the numbers behind them.",
     body: (d) => (
       <>
-        <div className="flex snap-x gap-5 overflow-x-auto pb-3">
-          {projects.map((p) => (
-            <Link
-              key={p.title}
-              href={p.url || "#"}
-              className="w-[310px] shrink-0 snap-start block"
-            >
-              <TemplateSpotlightCard dark={d} className="p-5 h-full flex flex-col justify-between">
-                <div>
-                  <div className={`flex justify-between text-xs ${pal(d).p}`}>
-                    <span>{p.category}</span>
-                    {p.live && <span className={`font-semibold ${d ? "text-emerald-400" : "text-emerald-600"}`}>Live</span>}
-                  </div>
-                  <div className={`my-3 grid aspect-[16/10] place-items-center overflow-hidden rounded-xl text-xs ${pal(d).tint} ${pal(d).p}`}>
-                    {p.image ? (
-                      <img src={p.image} alt={p.title} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
-                    ) : (
-                      p.title
-                    )}
-                  </div>
-                  <h3 className={`font-display font-bold ${pal(d).h}`}>{p.title}</h3>
-                  <div className="mt-2.5 flex gap-5 tabular-nums">
-                    {items(p.stats).slice(0, 2).map((x) => (
-                      <div key={x.label}>
-                        <b className={`block text-xl ${pal(d).ac}`}>{x.value}</b>
-                        <span className={`text-xs ${pal(d).p}`}>{x.label}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-                {items(p.tags).length > 0 && (
-                  <div className={`mt-3 pt-3 border-t ${d ? "border-[#1F2A44]" : "border-[#E3E8F2]"} text-xs ${pal(d).p}`}>
-                    {items(p.tags).join(" · ")}
-                  </div>
-                )}
-              </TemplateSpotlightCard>
-            </Link>
-          ))}
-        </div>
+        <TemplateProjectSlider projects={projects} dark={d} />
         <Banner d={d} text="Want to see a build like yours?" cta="Book a walkthrough" />
       </>
     ),

@@ -21,7 +21,7 @@ export function SolutionsManager() {
   const roleSlug = pathname.split("/")[1];
   const domain = params.domain as string;
   const basePath = `/${roleSlug}/content/${domain}/solutions`;
-  const sharedPath = `/${roleSlug}/content/${domain}/services/shared`;
+  const sharedPath = `/${roleSlug}/content/${domain}/shared`;
 
   const [solutions, setSolutions] = useState<SolutionRow[]>([]);
   const [loading, setLoading] = useState(true);

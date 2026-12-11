@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useParams, usePathname } from "next/navigation";
 import { TbArrowLeft, TbPlus, TbTrash } from "react-icons/tb";
 import { apiFetch } from "@/lib/api";
+import { ContentImageInput } from "@/components/Admin/Content/ContentImageInput";
 
 interface SlugOption {
   slug: string;
@@ -12,19 +13,15 @@ interface SlugOption {
   category: string;
 }
 
-interface ProjectItem {
-  id: string;
-  title: string;
-  category: string;
-  url?: string;
-  services: string[];
-}
-
 interface TestimonialItem {
   id: string;
   name: string;
   role: string;
   quote: string;
+  photo?: string;
+  referenceUrl?: string;
+  projectUrl?: string;
+  videoUrl?: string;
   services: string[];
 }
 
@@ -35,19 +32,14 @@ export default function ServiceSharedPage() {
   const domain = params.domain as string;
   const backPath = `/${roleSlug}/content/${domain}/services`;
 
-  const [tab, setTab] = useState<"settings" | "projects" | "testimonials">("settings");
+  const [tab, setTab] = useState<"settings" | "testimonials">("settings");
   const [settingsJson, setSettingsJson] = useState("");
   const [saving, setSaving] = useState(false);
 
   const [slugOptions, setSlugOptions] = useState<SlugOption[]>([]);
-  const [projects, setProjects] = useState<ProjectItem[]>([]);
   const [testimonials, setTestimonials] = useState<TestimonialItem[]>([]);
-
-  // New project form
-  const [pTitle, setPTitle] = useState("");
-  const [pCat, setPCat] = useState("Web Application");
-  const [pUrl, setPUrl] = useState("");
-  const [pSlugs, setPSlugs] = useState<string[]>([]);
+  const [editingTestimonial, setEditingTestimonial] = useState<string | null>(null);
+  const [tPhoto, setTPhoto] = useState("");
 
   // New testimonial form
   const [tName, setTName] = useState("");
@@ -56,9 +48,8 @@ export default function ServiceSharedPage() {
   const [tSlugs, setTSlugs] = useState<string[]>([]);
 
   const loadAll = async () => {
-    const [settingsRes, projRes, testRes, svcRes, solRes, indRes] = await Promise.all([
+    const [settingsRes, testRes, svcRes, solRes, indRes] = await Promise.all([
       apiFetch<{ settings: unknown }>("/content/services/shared/settings").catch(() => ({ settings: {} })),
-      apiFetch<{ projects: ProjectItem[] }>("/content/services/shared/projects").catch(() => ({ projects: [] })),
       apiFetch<{ testimonials: TestimonialItem[] }>("/content/services/shared/testimonials").catch(() => ({ testimonials: [] })),
       apiFetch<{ services: SlugOption[] }>("/content/services/admin/list").catch(() => ({ services: [] })),
       apiFetch<{ solutions: SlugOption[] }>("/content/solutions/admin/list").catch(() => ({ solutions: [] })),
@@ -66,13 +57,21 @@ export default function ServiceSharedPage() {
     ]);
 
     setSettingsJson(JSON.stringify(settingsRes.settings, null, 2));
-    setProjects(projRes.projects || []);
     setTestimonials(testRes.testimonials || []);
-    setSlugOptions([
+    const allOptions = [
       ...(svcRes.services || []),
       ...(solRes.solutions || []),
       ...(indRes.industries || []).map((i) => ({ ...i, category: "industries" })),
-    ]);
+    ];
+    const uniqueOptions = new Map<string, SlugOption>();
+    allOptions.forEach((option) => {
+      if (option.slug && !uniqueOptions.has(option.slug)) uniqueOptions.set(option.slug, option);
+    });
+    const duplicateWebOptions = new Set(["web-development", "website-design-and-development", "web-and-mobile"]);
+    setSlugOptions(Array.from(uniqueOptions.values()).filter((option) =>
+      !duplicateWebOptions.has(option.slug.toLowerCase()) &&
+      !["web development", "website design and development", "web and mobile"].includes((option.nav || "").trim().toLowerCase())
+    ));
   };
 
   useEffect(() => {
@@ -96,32 +95,6 @@ export default function ServiceSharedPage() {
     setList(list.includes(slug) ? list.filter((s) => s !== slug) : [...list, slug]);
   };
 
-  const addProject = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!pTitle.trim()) return;
-    await apiFetch("/content/services/shared/projects", {
-      method: "POST",
-      body: JSON.stringify({
-        title: pTitle.trim(),
-        category: pCat.trim(),
-        url: pUrl.trim() || undefined,
-        live: true,
-        stats: [],
-        tags: [],
-        services: pSlugs,
-      }),
-    });
-    setPTitle("");
-    setPUrl("");
-    setPSlugs([]);
-    loadAll();
-  };
-
-  const deleteProject = async (id: string) => {
-    await apiFetch(`/content/services/shared/projects/${id}`, { method: "DELETE" });
-    loadAll();
-  };
-
   const addTestimonial = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!tName.trim() || !tQuote.trim()) return;
@@ -131,6 +104,7 @@ export default function ServiceSharedPage() {
         name: tName.trim(),
         role: tRole.trim(),
         quote: tQuote.trim(),
+        photo: tPhoto || undefined,
         services: tSlugs,
       }),
     });
@@ -138,7 +112,26 @@ export default function ServiceSharedPage() {
     setTRole("");
     setTQuote("");
     setTSlugs([]);
+    setTPhoto("");
     loadAll();
+  };
+
+  const startTestimonialEdit = (testimonial: TestimonialItem) => {
+    setEditingTestimonial(testimonial.id);
+    setTName(testimonial.name); setTRole(testimonial.role); setTQuote(testimonial.quote);
+    setTPhoto(testimonial.photo || ""); setTSlugs(testimonial.services || []);
+  };
+
+  const saveTestimonialEdit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!editingTestimonial || !tName.trim() || !tQuote.trim()) return;
+    await apiFetch(`/content/services/shared/testimonials/${editingTestimonial}`, {
+      method: "PUT",
+      body: JSON.stringify({ name: tName.trim(), role: tRole.trim(), quote: tQuote.trim(), photo: tPhoto, services: tSlugs }),
+    });
+    setEditingTestimonial(null);
+    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]);
+    await loadAll();
   };
 
   const deleteTestimonial = async (id: string) => {
@@ -152,11 +145,11 @@ export default function ServiceSharedPage() {
         <Link href={backPath} className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground">
           <TbArrowLeft className="w-4 h-4" /> Back to Services
         </Link>
-        <h1 className="text-xl font-bold">Shared Service &amp; Solution Data</h1>
+        <h1 className="text-xl font-bold">Shared Data</h1>
       </div>
 
       <div className="flex gap-2">
-        {(["settings", "projects", "testimonials"] as const).map((t) => (
+        {(["settings", "testimonials"] as const).map((t) => (
           <button
             key={t}
             type="button"
@@ -189,82 +182,10 @@ export default function ServiceSharedPage() {
         </div>
       )}
 
-      {tab === "projects" && (
-        <div className="space-y-6">
-          <form onSubmit={addProject} className="p-5 border rounded-xl space-y-4 bg-card">
-            <h2 className="font-semibold text-sm">Add Delivered Project</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
-              <input
-                required
-                value={pTitle}
-                onChange={(e) => setPTitle(e.target.value)}
-                placeholder="Project Title (e.g. SR Fitout)"
-                className="px-3 py-2 border rounded-lg text-sm bg-background"
-              />
-              <input
-                value={pCat}
-                onChange={(e) => setPCat(e.target.value)}
-                placeholder="Category (e.g. Web Application)"
-                className="px-3 py-2 border rounded-lg text-sm bg-background"
-              />
-              <input
-                value={pUrl}
-                onChange={(e) => setPUrl(e.target.value)}
-                placeholder="URL (e.g. /case-studies/srfitout)"
-                className="px-3 py-2 border rounded-lg text-sm bg-background"
-              />
-            </div>
-
-            <div className="space-y-1.5">
-              <span className="text-xs font-medium text-muted-foreground">
-                Show on Services &amp; Solutions pages (select slugs):
-              </span>
-              <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto p-2 border rounded-lg">
-                {slugOptions.map((opt) => {
-                  const active = pSlugs.includes(opt.slug);
-                  return (
-                    <button
-                      key={`${opt.category}-${opt.slug}`}
-                      type="button"
-                      onClick={() => toggleSlug(pSlugs, setPSlugs, opt.slug)}
-                      className={`px-2.5 py-1 rounded-full text-xs border ${
-                        active ? "bg-primary text-primary-foreground border-primary" : "hover:bg-muted"
-                      }`}
-                    >
-                      {opt.nav || opt.slug} ({opt.category})
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium">
-              <TbPlus className="w-4 h-4" /> Add Project
-            </button>
-          </form>
-
-          <div className="space-y-2">
-            {projects.map((p) => (
-              <div key={p.id} className="p-4 border rounded-xl flex items-center justify-between gap-4">
-                <div>
-                  <div className="font-semibold text-sm">{p.title} <span className="text-xs text-muted-foreground">({p.category})</span></div>
-                  <div className="text-xs text-muted-foreground mt-1">
-                    Pages: {(p.services || []).join(", ") || "None"}
-                  </div>
-                </div>
-                <button type="button" onClick={() => deleteProject(p.id)} className="text-red-600 p-2 hover:bg-red-50 rounded-lg">
-                  <TbTrash className="w-4 h-4" />
-                </button>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
       {tab === "testimonials" && (
         <div className="space-y-6">
-          <form onSubmit={addTestimonial} className="p-5 border rounded-xl space-y-4 bg-card">
-            <h2 className="font-semibold text-sm">Add Client Testimonial</h2>
+          <form onSubmit={editingTestimonial ? saveTestimonialEdit : addTestimonial} className="p-5 border rounded-xl space-y-4 bg-card">
+            <h2 className="font-semibold text-sm">{editingTestimonial ? "Edit Client Testimonial" : "Add Client Testimonial"}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               <input
                 required
@@ -288,11 +209,28 @@ export default function ServiceSharedPage() {
               placeholder="Client quote..."
               className="w-full px-3 py-2 border rounded-lg text-sm bg-background"
             />
+            <ContentImageInput label="Client photo" value={tPhoto} onChange={setTPhoto} />
 
             <div className="space-y-1.5">
-              <span className="text-xs font-medium text-muted-foreground">
-                Show on Services &amp; Solutions pages (select slugs):
-              </span>
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-xs font-medium text-muted-foreground">
+                  Show on Services, Solutions &amp; Industries pages (select slugs):
+                </span>
+                <button
+                  type="button"
+                  disabled={slugOptions.length === 0}
+                  onClick={() => {
+                    const allSlugs = slugOptions.map((option) => option.slug);
+                    const allSelected = allSlugs.every((slug) => tSlugs.includes(slug));
+                    setTSlugs(allSelected ? [] : allSlugs);
+                  }}
+                  className="shrink-0 rounded-md border px-2.5 py-1 text-xs font-medium hover:bg-muted disabled:opacity-50"
+                >
+                  {slugOptions.length > 0 && slugOptions.every((option) => tSlugs.includes(option.slug))
+                    ? "Unselect all"
+                    : "Select all"}
+                </button>
+              </div>
               <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto p-2 border rounded-lg">
                 {slugOptions.map((opt) => {
                   const active = tSlugs.includes(opt.slug);
@@ -313,8 +251,9 @@ export default function ServiceSharedPage() {
             </div>
 
             <button type="submit" className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium">
-              <TbPlus className="w-4 h-4" /> Add Testimonial
+              {editingTestimonial ? "Save Testimonial" : <><TbPlus className="w-4 h-4" /> Add Testimonial</>}
             </button>
+            {editingTestimonial && <button type="button" onClick={() => { setEditingTestimonial(null); setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]); }} className="ml-2 px-4 py-2 rounded-lg border text-sm">Cancel</button>}
           </form>
 
           <div className="space-y-2">
@@ -323,10 +262,8 @@ export default function ServiceSharedPage() {
                 <div>
                   <div className="font-semibold text-sm">{t.name} <span className="text-xs text-muted-foreground">({t.role})</span></div>
                   <p className="text-xs text-muted-foreground mt-1">“{t.quote}”</p>
-                  <div className="text-xs text-muted-foreground mt-1">
-                    Pages: {(t.services || []).join(", ") || "None"}
-                  </div>
                 </div>
+                <button type="button" onClick={() => startTestimonialEdit(t)} className="px-3 py-2 border rounded-lg text-sm hover:bg-muted">Edit</button>
                 <button type="button" onClick={() => deleteTestimonial(t.id)} className="text-red-600 p-2 hover:bg-red-50 rounded-lg">
                   <TbTrash className="w-4 h-4" />
                 </button>

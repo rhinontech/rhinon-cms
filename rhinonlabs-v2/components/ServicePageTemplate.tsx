@@ -7,6 +7,7 @@ import type { ServicePageData, SharedData } from '@/types/servicePage';
 import {
   TemplateFaqList,
   TemplateInteractiveSteps,
+  TemplateProjectSlider,
   TemplateSectionNav,
   TemplateSpotlightCard,
 } from './TemplateInteractiveUI';
@@ -221,68 +222,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'work',
     eyebrow: 'Delivered work',
     title: 'Platforms we built and run.',
-    body: () => (
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {shared.projects.map((p, idx) => {
-          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
-          const panelBg = panelColors[idx % panelColors.length];
-          return (
-            <a
-              key={p.title}
-              href={p.url ?? '#'}
-              className="group overflow-hidden min-h-[410px] rounded-2xl border border-[#E3E8F2] shadow-sm hover:-translate-y-1 hover:shadow-xl transition-all duration-200 flex flex-col bg-white"
-            >
-              <div className="w-full h-52 overflow-hidden bg-[#F2F5FC] relative">
-                {p.image ? (
-                  <img
-                    src={p.image}
-                    alt={p.title}
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                ) : (
-                  <div className="w-full h-full flex items-center justify-center text-xs font-medium text-[#6B7891]">
-                    {p.title}
-                  </div>
-                )}
-              </div>
-
-              <div className={`${panelBg} text-white p-6 flex-1 flex flex-col justify-between gap-5`}>
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between gap-2 text-xs text-white/80 font-medium">
-                    <span>{p.category}</span>
-                    {p.live && <span className="text-emerald-300 font-semibold">Live</span>}
-                  </div>
-                  <h3 className="font-display text-xl font-bold text-white leading-snug">{p.title}</h3>
-                  {p.description && <p className="text-sm text-white/80 leading-relaxed line-clamp-3">{p.description}</p>}
-                </div>
-
-                {(has(p.stats) || has(p.tags)) && (
-                  <div className="space-y-3 pt-3 border-t border-white/15">
-                    {has(p.stats) && (
-                      <div className="flex gap-6 tabular-nums">
-                        {p.stats.slice(0, 2).map((x) => (
-                          <div key={x.label}>
-                            <div className="font-display font-bold text-xl text-white">{x.value}</div>
-                            <div className="text-[11px] text-white/75">{x.label}</div>
-                          </div>
-                        ))}
-                      </div>
-                    )}
-                    {has(p.tags) && (
-                      <div className="text-[11px] font-medium text-white/75">
-                        {p.tags.join(' · ')}
-                      </div>
-                    )}
-                  </div>
-                )}
-              </div>
-            </a>
-          );
-        })}
-      </div>
-    ),
+    body: () => <TemplateProjectSlider projects={shared.projects} />,
   });
 
   add(has(shared.testimonials), {

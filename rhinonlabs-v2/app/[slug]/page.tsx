@@ -5,7 +5,7 @@ import SolutionPageTemplate from "@/components/SolutionPageTemplate";
 import IndustryPageTemplate from "@/components/IndustryPageTemplate";
 import { fetchIndustryPage, fetchServicePage, fetchSolutionPage } from "@/lib/servicePages";
 
-export const revalidate = 300;
+export const revalidate = 60;
 
 async function resolveTopLevel(slug: string) {
   const svc = await fetchServicePage("services", slug);

@@ -20,7 +20,7 @@ export function IndustriesManager() {
   const roleSlug = pathname.split("/")[1];
   const domain = params.domain as string;
   const basePath = `/${roleSlug}/content/${domain}/industries`;
-  const sharedPath = `/${roleSlug}/content/${domain}/services/shared`;
+  const sharedPath = `/${roleSlug}/content/${domain}/shared`;
 
   const [industries, setIndustries] = useState<IndustryRow[]>([]);
   const [loading, setLoading] = useState(true);

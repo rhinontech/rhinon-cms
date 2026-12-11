@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import IndustryPageTemplate from "@/components/IndustryPageTemplate";
 import { fetchIndustryPage } from "@/lib/servicePages";
 
-export const revalidate = 300;
+export const revalidate = 60;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
