@@ -259,6 +259,130 @@ export function TemplateProjectSlider({
   );
 }
 
+export function TemplateTestimonialSlider({
+  testimonials,
+  dark = false,
+}: {
+  testimonials: SharedData['testimonials'];
+  dark?: boolean;
+}) {
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [lastStartIndex, setLastStartIndex] = useState(0);
+  const cardBasis = 'basis-[88%] sm:basis-[62%] lg:basis-[calc((100%_-_2.5rem)/3)]';
+
+  const goTo = (index: number) => {
+    const track = trackRef.current;
+    const card = track?.children.item(Math.min(index, lastStartIndex)) as HTMLElement | null;
+    if (!track || !card) return;
+    const left = card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+    track.scrollTo({ left, behavior: 'smooth' });
+    setActiveIndex(Math.min(index, lastStartIndex));
+  };
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const checkOverflow = () => {
+      const maxScrollLeft = track.scrollWidth - track.clientWidth;
+      const children = Array.from(track.children) as HTMLElement[];
+      const lastIndex = children.reduce((last, card, index) => {
+        const contentLeft = card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+        return contentLeft <= maxScrollLeft + 2 ? index : last;
+      }, 0);
+      setLastStartIndex(lastIndex);
+      setActiveIndex((current) => Math.min(current, lastIndex));
+    };
+    checkOverflow();
+    window.addEventListener('resize', checkOverflow);
+    return () => window.removeEventListener('resize', checkOverflow);
+  }, [testimonials.length]);
+
+  const updateActive = () => {
+    const track = trackRef.current;
+    if (!track) return;
+    if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 2) {
+      setActiveIndex(lastStartIndex);
+      return;
+    }
+    const children = Array.from(track.children) as HTMLElement[];
+    let nearestIndex = 0;
+    let nearestDistance = Number.POSITIVE_INFINITY;
+    children.forEach((card, index) => {
+      const distance = Math.abs(card.getBoundingClientRect().left - track.getBoundingClientRect().left);
+      if (distance < nearestDistance) {
+        nearestDistance = distance;
+        nearestIndex = index;
+      }
+    });
+    setActiveIndex(nearestIndex);
+  };
+
+  if (!testimonials.length) return null;
+
+  return (
+    <div>
+      <div
+        ref={trackRef}
+        onScroll={updateActive}
+        className="no-scrollbar flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-3"
+        aria-label="Client testimonials"
+      >
+        {testimonials.map((testimonial) => (
+          <article key={testimonial.name + testimonial.role} className={cn('shrink-0 snap-start', cardBasis)}>
+            <TemplateSpotlightCard dark={dark} className="flex min-h-[290px] flex-col justify-between p-6 sm:p-7">
+              <blockquote className={cn('text-base leading-relaxed sm:text-lg', dark ? 'text-white/90' : 'text-[#0B0F19]')}>
+                “{testimonial.quote}”
+              </blockquote>
+              <div className={cn('mt-8 flex items-center gap-3 border-t pt-4', dark ? 'border-[#1F2A44]' : 'border-[#E3E8F2]')}>
+                <span className="grid h-11 w-11 shrink-0 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] text-xs font-bold text-white">
+                  {testimonial.photo ? (
+                    <img src={testimonial.photo} alt={testimonial.name} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+                  ) : testimonial.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}
+                </span>
+                <div className="min-w-0 text-sm">
+                  <div className={cn('truncate font-bold', dark ? 'text-white' : 'text-[#0B0F19]')}>{testimonial.name}</div>
+                  <div className={cn('truncate text-xs', dark ? 'text-[#A3B8CC]' : 'text-[#4A5670]')}>{testimonial.role}</div>
+                </div>
+              </div>
+              {(testimonial.referenceUrl || testimonial.projectUrl || testimonial.videoUrl) && (
+                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm font-semibold">
+                  {testimonial.referenceUrl && <Link href={testimonial.referenceUrl} className={dark ? 'text-[#8FA6FF] hover:underline' : 'text-[#1C2BFF] hover:underline'}>Read reference</Link>}
+                  {testimonial.projectUrl && <Link href={testimonial.projectUrl} className={dark ? 'text-[#8FA6FF] hover:underline' : 'text-[#1C2BFF] hover:underline'}>See project</Link>}
+                  {testimonial.videoUrl && <Link href={testimonial.videoUrl} className={dark ? 'text-[#8FA6FF] hover:underline' : 'text-[#1C2BFF] hover:underline'}>Watch story</Link>}
+                </div>
+              )}
+            </TemplateSpotlightCard>
+          </article>
+        ))}
+      </div>
+      <div className="mt-4 flex items-center justify-center gap-4">
+        <button
+          type="button"
+          aria-label="Previous testimonial"
+          disabled={lastStartIndex === 0 || activeIndex === 0}
+          onClick={() => goTo(Math.max(0, activeIndex - 1))}
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          <ArrowLeft size={16} />
+        </button>
+        <span className={cn('min-w-12 text-center text-xs font-medium tabular-nums', dark ? 'text-[#C5D3E8]' : 'text-[#4A5670]')} aria-live="polite">
+          {activeIndex + 1} / {testimonials.length}
+        </span>
+        <button
+          type="button"
+          aria-label="Next testimonial"
+          disabled={lastStartIndex === 0 || activeIndex >= lastStartIndex}
+          onClick={() => goTo(Math.min(lastStartIndex, activeIndex + 1))}
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+        >
+          <ArrowRight size={16} />
+        </button>
+      </div>
+    </div>
+  );
+}
+
 export function TemplateSpotlightCard({
   dark = false,
   className,

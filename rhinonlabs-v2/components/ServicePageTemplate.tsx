@@ -10,6 +10,7 @@ import {
   TemplateProjectSlider,
   TemplateSectionNav,
   TemplateSpotlightCard,
+  TemplateTestimonialSlider,
 } from './TemplateInteractiveUI';
 
 const has = <T,>(a?: T[]) => !!a && a.length > 0;
@@ -229,38 +230,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     key: 'refs',
     eyebrow: 'Client references',
     title: 'Signed references from teams we built for.',
-    body: (isDark) => (
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {shared.testimonials.map((t) => (
-          <TemplateSpotlightCard key={t.name + t.role} dark={isDark} className="p-7">
-            <figure className="space-y-5 flex flex-col justify-between h-full">
-              <blockquote className={`text-base leading-relaxed ${isDark ? 'text-white/90' : 'text-[#0B0F19]'}`}>
-                “{t.quote}”
-              </blockquote>
-              <figcaption className="text-sm flex items-center gap-3 pt-2 border-t border-current/10">
-                {t.photo ? (
-                  <img
-                    src={t.photo}
-                    alt={t.name}
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                    className="w-10 h-10 rounded-full object-cover shrink-0"
-                  />
-                ) : (
-                  <span className="w-10 h-10 rounded-full bg-[#1C2BFF] text-white flex items-center justify-center font-bold text-xs shrink-0">
-                    {initials(t.name)}
-                  </span>
-                )}
-                <div>
-                  <div className={`font-bold ${isDark ? 'text-white' : 'text-[#0B0F19]'}`}>{t.name}</div>
-                  <div className={`text-xs ${isDark ? 'text-[#A3B8CC]' : 'text-[#4A5670]'}`}>{t.role}</div>
-                </div>
-              </figcaption>
-            </figure>
-          </TemplateSpotlightCard>
-        ))}
-      </div>
-    ),
+    body: (isDark) => <TemplateTestimonialSlider testimonials={shared.testimonials} dark={isDark} />,
   });
 
   add(has(how), {
@@ -433,7 +403,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
           <section
             key={sec.key}
             id={`sec-${sec.key}`}
-            className={`scroll-mt-32 ${idx === 0 ? 'pt-0 pb-16 sm:pb-20' : 'py-16 sm:py-20'} ${
+            className={`scroll-mt-32 ${idx === 0 ? 'pt-8 pb-16 sm:pt-10 sm:pb-20' : 'py-16 sm:py-20'} ${
               isDark ? 'bg-[#0B0F19] text-white' : 'bg-transparent text-[#0B0F19] border-t border-gray-100'
             }`}
           >

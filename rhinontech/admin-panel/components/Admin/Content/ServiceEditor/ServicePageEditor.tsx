@@ -82,6 +82,45 @@ const EMPTY_SERVICE = {
   relatedSlugs: [""] as string[],
 };
 
+function ServiceSectionJsonEditor({
+  value,
+  onApply,
+  onValidityChange,
+}: {
+  value: Record<string, unknown>;
+  onApply: (value: Record<string, unknown>) => void;
+  onValidityChange: (isValid: boolean) => void;
+}) {
+  const [text, setText] = useState(() => JSON.stringify(value, null, 2));
+  const [error, setError] = useState("");
+
+  return (
+    <div className="space-y-2">
+      <textarea
+        rows={16}
+        value={text}
+        spellCheck={false}
+        onChange={(e) => {
+          const next = e.target.value;
+          setText(next);
+          try {
+            const parsed: unknown = JSON.parse(next);
+            if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error();
+            onApply(parsed as Record<string, unknown>);
+            setError("");
+            onValidityChange(true);
+          } catch {
+            setError("Invalid JSON. Keep editing; valid JSON will be applied automatically.");
+            onValidityChange(false);
+          }
+        }}
+        className="w-full px-3 py-2 border rounded-lg font-mono text-xs bg-background"
+      />
+      {error && <p role="alert" className="text-xs text-red-600">{error}</p>}
+    </div>
+  );
+}
+
 export function ServicePageEditor({ id }: { id?: string }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -95,6 +134,7 @@ export function ServicePageEditor({ id }: { id?: string }) {
   const [saving, setSaving] = useState(false);
   const [preview, setPreview] = useState(false);
   const [data, setData] = useState(EMPTY_SERVICE);
+  const [sectionJsonInvalid, setSectionJsonInvalid] = useState(false);
 
   useEffect(() => {
     if (!id) return;
@@ -106,6 +146,7 @@ export function ServicePageEditor({ id }: { id?: string }) {
   }, [id]);
 
   const handleSave = async (status: "draft" | "published") => {
+    if (sectionJsonInvalid) return;
     setSaving(true);
     try {
       const payload = { ...data, status };
@@ -155,7 +196,7 @@ export function ServicePageEditor({ id }: { id?: string }) {
           </button>
           <button
             type="button"
-            disabled={saving}
+            disabled={saving || sectionJsonInvalid}
             onClick={() => handleSave("draft")}
             className="px-4 py-2 rounded-lg border text-sm font-medium hover:bg-muted disabled:opacity-50"
           >
@@ -163,7 +204,7 @@ export function ServicePageEditor({ id }: { id?: string }) {
           </button>
           <button
             type="button"
-            disabled={saving}
+            disabled={saving || sectionJsonInvalid}
             onClick={() => handleSave("published")}
             className="px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 disabled:opacity-50"
           >
@@ -195,7 +236,7 @@ export function ServicePageEditor({ id }: { id?: string }) {
               <button
                 key={t}
                 type="button"
-                onClick={() => setTab(idx)}
+                onClick={() => { setTab(idx); setSectionJsonInvalid(false); }}
                 className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
                   tab === idx ? "bg-primary text-primary-foreground" : "bg-muted/50 hover:bg-muted"
                 }`}
@@ -298,15 +339,14 @@ export function ServicePageEditor({ id }: { id?: string }) {
               </div>
             )}
 
-            {tab >= 2 && (
+            {tab >= 2 && tab < TABS.length && (
               <div className="space-y-2">
                 <p className="text-xs text-muted-foreground">
                   JSON editor for <strong>{TABS[tab]}</strong> (empty arrays/objects hide the section):
                 </p>
-                <textarea
+                <ServiceSectionJsonEditor
                   key={tab}
-                  rows={16}
-                  value={JSON.stringify(
+                  value={
                     tab === 2 ? { metrics: data.metrics, answers: data.answers }
                     : tab === 3 ? { overview: data.overview, workflow: data.workflow }
                     : tab === 4 ? { offerings: data.offerings, edge: data.edge }
@@ -314,19 +354,10 @@ export function ServicePageEditor({ id }: { id?: string }) {
                     : tab === 6 ? { how: data.how, process: data.process, tech: data.tech, afterLaunch: data.afterLaunch }
                     : tab === 7 ? { industries: data.industries, matrix: data.matrix }
                     : tab === 8 ? { pricing: data.pricing, models: data.models }
-                    : { faqs: data.faqs, relatedSlugs: data.relatedSlugs },
-                    null,
-                    2
-                  )}
-                  onChange={(e) => {
-                    try {
-                      const parsed = JSON.parse(e.target.value);
-                      setData((prev) => ({ ...prev, ...parsed }));
-                    } catch {
-                      // allow typing invalid JSON until valid
-                    }
-                  }}
-                  className="w-full px-3 py-2 border rounded-lg font-mono text-xs bg-background"
+                    : { faqs: data.faqs, relatedSlugs: data.relatedSlugs }
+                  }
+                  onApply={(parsed) => setData((prev) => ({ ...prev, ...parsed }) as typeof EMPTY_SERVICE)}
+                  onValidityChange={(valid) => setSectionJsonInvalid(!valid)}
                 />
               </div>
             )}

@@ -10,6 +10,7 @@ import {
   TemplateProjectSlider,
   TemplateSectionNav,
   TemplateSpotlightCard,
+  TemplateTestimonialSlider,
 } from "./TemplateInteractiveUI";
 
 const filled = (x: unknown): boolean =>
@@ -431,35 +432,8 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   add(tm.length, {
     key: "refs",
     eyebrow: "Client references",
-    title: "Signed references from teams we built for.",
-    body: (d) => (
-      <Grid cols={2}>
-        {tm.map((t) => (
-          <Card key={t.name + t.role} d={d}>
-            <p className={`leading-relaxed ${pal(d).h}`}>“{t.quote}”</p>
-            <div className="mt-4 flex items-center gap-3">
-              <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] text-sm font-bold text-white shrink-0">
-                {t.photo ? (
-                  <img src={t.photo} alt={t.name} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
-                ) : (
-                  ini(t.name)
-                )}
-              </span>
-              <div className="text-sm">
-                <b className={pal(d).h}>{t.name}</b>
-                <br />
-                <span className={pal(d).p}>{t.role}</span>
-              </div>
-            </div>
-            <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold">
-              {t.referenceUrl && <Link href={t.referenceUrl} className={`${pal(d).ac} hover:underline`}>Read the reference</Link>}
-              {t.projectUrl && <Link href={t.projectUrl} className={`${pal(d).ac} hover:underline`}>See the project</Link>}
-              {t.videoUrl && <Link href={t.videoUrl} className={`${pal(d).ac} hover:underline`}>Watch story</Link>}
-            </div>
-          </Card>
-        ))}
-      </Grid>
-    ),
+    title: "What our clients say.",
+    body: (d) => <TemplateTestimonialSlider testimonials={tm} dark={d} />,
   });
 
   const pr = s.pricing;
@@ -697,7 +671,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           <section
             key={x.key}
             id={`sec-${x.key}`}
-            className={`scroll-mt-32 px-5 ${i === 0 ? 'pt-0 pb-20' : 'py-20'} ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
+            className={`scroll-mt-32 px-5 ${i === 0 ? 'pt-8 pb-20 sm:pt-10' : 'py-20'} ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
           >
             <div className="mx-auto max-w-6xl">
               {x.eyebrow && (

@@ -10,6 +10,7 @@ import {
   TemplateProjectSlider,
   TemplateSectionNav,
   TemplateSpotlightCard,
+  TemplateTestimonialSlider,
 } from "./TemplateInteractiveUI";
 
 const filled = (x: unknown): boolean =>
@@ -193,18 +194,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
     key: "refs",
     eyebrow: "Client references",
     title: "What our clients say.",
-    body: (d) => (
-      <div className="grid gap-5 md:grid-cols-2">
-        {tm.map((t) => (
-          <TemplateSpotlightCard key={t.name + t.role} dark={d} className="p-6 sm:p-7">
-            <p className={`leading-relaxed ${pal(d).h}`}>“{t.quote}”</p>
-            <div className="mt-4 pt-3 border-t border-current/10 text-sm">
-              <b className={pal(d).h}>{t.name}</b> · <span className={pal(d).p}>{t.role}</span>
-            </div>
-          </TemplateSpotlightCard>
-        ))}
-      </div>
-    ),
+    body: (d) => <TemplateTestimonialSlider testimonials={tm} dark={d} />,
   });
 
   const pr = s.pricing;
@@ -311,7 +301,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
           <section
             key={x.key}
             id={`sec-${x.key}`}
-            className={`scroll-mt-32 px-5 ${i === 0 ? 'pt-0 pb-20' : 'py-20'} ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
+            className={`scroll-mt-32 px-5 ${i === 0 ? 'pt-8 pb-20 sm:pt-10' : 'py-20'} ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
           >
             <div className="mx-auto max-w-6xl">
               {x.eyebrow && (

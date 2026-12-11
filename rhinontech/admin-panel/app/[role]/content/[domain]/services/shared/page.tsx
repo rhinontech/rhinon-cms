@@ -35,10 +35,15 @@ export default function ServiceSharedPage() {
   const [tab, setTab] = useState<"settings" | "testimonials">("settings");
   const [settingsJson, setSettingsJson] = useState("");
   const [saving, setSaving] = useState(false);
+  const [settingsError, setSettingsError] = useState("");
 
   const [slugOptions, setSlugOptions] = useState<SlugOption[]>([]);
   const [testimonials, setTestimonials] = useState<TestimonialItem[]>([]);
   const [editingTestimonial, setEditingTestimonial] = useState<string | null>(null);
+  const [jsonEditingTestimonial, setJsonEditingTestimonial] = useState<string | null>(null);
+  const [testimonialJson, setTestimonialJson] = useState("");
+  const [testimonialJsonError, setTestimonialJsonError] = useState("");
+  const [savingTestimonialJson, setSavingTestimonialJson] = useState(false);
   const [tPhoto, setTPhoto] = useState("");
 
   // New testimonial form
@@ -80,14 +85,78 @@ export default function ServiceSharedPage() {
 
   const saveSettings = async () => {
     setSaving(true);
+    setSettingsError("");
     try {
+      const parsed = JSON.parse(settingsJson);
+      if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+        throw new Error("Settings JSON must be an object.");
+      }
       await apiFetch("/content/services/shared/settings", {
         method: "PUT",
-        body: settingsJson,
+        body: JSON.stringify(parsed),
       });
       alert("Shared settings saved!");
+    } catch (error) {
+      setSettingsError(error instanceof Error ? error.message : "Invalid settings JSON.");
     } finally {
       setSaving(false);
+    }
+  };
+
+  const startJsonTestimonialEdit = (testimonial: TestimonialItem) => {
+    const { name, role, quote, photo, referenceUrl, projectUrl, videoUrl, services } = testimonial;
+    setJsonEditingTestimonial(testimonial.id);
+    setTestimonialJson(JSON.stringify({ name, role, quote, photo, referenceUrl, projectUrl, videoUrl, services }, null, 2));
+    setTestimonialJsonError("");
+  };
+
+  const saveJsonTestimonial = async (id: string) => {
+    setTestimonialJsonError("");
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(testimonialJson);
+    } catch (error) {
+      setTestimonialJsonError(error instanceof Error ? error.message : "Invalid JSON.");
+      return;
+    }
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      setTestimonialJsonError("Testimonial JSON must be an object.");
+      return;
+    }
+
+    const value = parsed as Record<string, unknown>;
+    if (typeof value.name !== "string" || !value.name.trim() || typeof value.role !== "string" || typeof value.quote !== "string" || !value.quote.trim()) {
+      setTestimonialJsonError("Provide name, role, and quote as strings. Name and quote cannot be empty.");
+      return;
+    }
+    if (!Array.isArray(value.services) || value.services.some((slug) => typeof slug !== "string")) {
+      setTestimonialJsonError("Services must be an array of page slugs.");
+      return;
+    }
+
+    const payload = {
+      name: value.name.trim(),
+      role: value.role,
+      quote: value.quote,
+      photo: typeof value.photo === "string" ? value.photo : "",
+      referenceUrl: typeof value.referenceUrl === "string" ? value.referenceUrl : "",
+      projectUrl: typeof value.projectUrl === "string" ? value.projectUrl : "",
+      videoUrl: typeof value.videoUrl === "string" ? value.videoUrl : "",
+      services: value.services,
+    };
+    setSavingTestimonialJson(true);
+    try {
+      await apiFetch(`/content/services/shared/testimonials/${id}`, {
+        method: "PUT",
+        body: JSON.stringify(payload),
+      });
+      setJsonEditingTestimonial(null);
+      setTestimonialJson("");
+      await loadAll();
+    } catch (error) {
+      setTestimonialJsonError(error instanceof Error ? error.message : "Unable to save testimonial JSON.");
+    } finally {
+      setSavingTestimonialJson(false);
     }
   };
 
@@ -165,12 +234,14 @@ export default function ServiceSharedPage() {
 
       {tab === "settings" && (
         <div className="space-y-4">
+          <p className="text-sm text-muted-foreground">Edit the shared Founder &amp; Settings data as JSON.</p>
           <textarea
             rows={18}
             value={settingsJson}
-            onChange={(e) => setSettingsJson(e.target.value)}
+            onChange={(e) => { setSettingsJson(e.target.value); setSettingsError(""); }}
             className="w-full p-4 border rounded-xl font-mono text-xs bg-background"
           />
+          {settingsError && <p role="alert" className="text-sm text-red-600">{settingsError}</p>}
           <button
             type="button"
             disabled={saving}
@@ -255,18 +326,47 @@ export default function ServiceSharedPage() {
             </button>
             {editingTestimonial && <button type="button" onClick={() => { setEditingTestimonial(null); setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]); }} className="ml-2 px-4 py-2 rounded-lg border text-sm">Cancel</button>}
           </form>
-
           <div className="space-y-2">
             {testimonials.map((t) => (
-              <div key={t.id} className="p-4 border rounded-xl flex items-center justify-between gap-4">
-                <div>
-                  <div className="font-semibold text-sm">{t.name} <span className="text-xs text-muted-foreground">({t.role})</span></div>
-                  <p className="text-xs text-muted-foreground mt-1">“{t.quote}”</p>
+              <div key={t.id} className="space-y-3 rounded-xl border p-4">
+                <div className="flex items-center justify-between gap-4">
+                  <div className="min-w-0">
+                    <div className="text-sm font-semibold">{t.name} <span className="text-xs text-muted-foreground">({t.role})</span></div>
+                    <p className="mt-1 text-xs text-muted-foreground">&ldquo;{t.quote}&rdquo;</p>
+                  </div>
+                  <div className="flex shrink-0 items-center gap-2">
+                    <button type="button" onClick={() => startTestimonialEdit(t)} className="rounded-lg border px-3 py-2 text-sm hover:bg-muted">Edit</button>
+                    <button
+                      type="button"
+                      onClick={() => jsonEditingTestimonial === t.id ? setJsonEditingTestimonial(null) : startJsonTestimonialEdit(t)}
+                      className="rounded-lg border px-3 py-2 text-sm hover:bg-muted"
+                    >
+                      {jsonEditingTestimonial === t.id ? "Close JSON" : "Edit JSON"}
+                    </button>
+                    <button type="button" onClick={() => deleteTestimonial(t.id)} className="rounded-lg p-2 text-red-600 hover:bg-red-50" aria-label={`Delete testimonial by ${t.name}`}>
+                      <TbTrash className="h-4 w-4" />
+                    </button>
+                  </div>
                 </div>
-                <button type="button" onClick={() => startTestimonialEdit(t)} className="px-3 py-2 border rounded-lg text-sm hover:bg-muted">Edit</button>
-                <button type="button" onClick={() => deleteTestimonial(t.id)} className="text-red-600 p-2 hover:bg-red-50 rounded-lg">
-                  <TbTrash className="w-4 h-4" />
-                </button>
+                {jsonEditingTestimonial === t.id && (
+                  <div className="space-y-2 border-t pt-3">
+                    <textarea
+                      rows={12}
+                      value={testimonialJson}
+                      onChange={(e) => { setTestimonialJson(e.target.value); setTestimonialJsonError(""); }}
+                      spellCheck={false}
+                      aria-label={`JSON for testimonial by ${t.name}`}
+                      className="w-full rounded-lg border bg-background p-3 font-mono text-xs"
+                    />
+                    {testimonialJsonError && <p role="alert" className="text-sm text-red-600">{testimonialJsonError}</p>}
+                    <div className="flex gap-2">
+                      <button type="button" disabled={savingTestimonialJson} onClick={() => saveJsonTestimonial(t.id)} className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground disabled:opacity-50">
+                        {savingTestimonialJson ? "Saving..." : "Save JSON"}
+                      </button>
+                      <button type="button" onClick={() => { setJsonEditingTestimonial(null); setTestimonialJsonError(""); }} className="rounded-lg border px-4 py-2 text-sm">Cancel</button>
+                    </div>
+                  </div>
+                )}
               </div>
             ))}
           </div>
