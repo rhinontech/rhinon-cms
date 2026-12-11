@@ -45,8 +45,8 @@ const SOLUTION_ITEMS: { category: SolutionCategory; slug: string; nav: string }[
   // AI / ML (17)
 ];
 
-export async function seedSolutionDrafts() {
-  for (const item of SOLUTION_ITEMS) {
+export async function seedSolutionDrafts(limit = Infinity) {
+  for (const item of SOLUTION_ITEMS.slice(0, limit)) {
     await SolutionPage.findOrCreate({
       where: { category: item.category, slug: item.slug },
       defaults: {

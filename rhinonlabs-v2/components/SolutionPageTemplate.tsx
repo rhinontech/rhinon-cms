@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { inAnswers } from '@/lib/utils';
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import type { SolutionPageData } from "@/types/solutionPage";
@@ -8,7 +9,6 @@ import {
   TemplateFaqList,
   TemplateInteractiveSteps,
   TemplateProjectSlider,
-  TemplateSectionNav,
   TemplateSpotlightCard,
 } from "./TemplateInteractiveUI";
 
@@ -85,7 +85,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   add(answers.length, {
     key: "answers",
     eyebrow: "In brief",
-    title: s.answersTitle || `${s.nav}, in six answers.`,
+    title: s.answersTitle || `${s.nav}, ${inAnswers(answers.length)}`,
     body: (d) => {
       const p = pal(d);
       return (
@@ -684,20 +684,13 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
         </div>
       )}
 
-      <TemplateSectionNav
-        items={secs.map((x) => ({
-          key: x.key,
-          label: x.eyebrow || x.key,
-        }))}
-      />
-
       {secs.map((x, i) => {
         const d = i % 2 === 1;
         return (
           <section
             key={x.key}
             id={`sec-${x.key}`}
-            className={`scroll-mt-32 px-5 ${i === 0 ? 'pt-0 pb-20' : 'py-20'} ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
+            className={`scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
           >
             <div className="mx-auto max-w-6xl">
               {x.eyebrow && (

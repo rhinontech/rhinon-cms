@@ -4,17 +4,22 @@ import { ChevronDown, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
-import { MEGA_MENUS, type MegaMenuConfig } from '@/data/navData';
+import { MEGA_MENUS, type MegaMenuConfig } from "@/data/navData";
 import { STITCH_IMAGES } from '@/data/rhinonData';
 import { ResilientImage } from './ResilientImage';
 
 interface HeaderProps {
+  /** Built server-side from published CMS pages; falls back to the static config. */
+  menus?: MegaMenuConfig[];
   onNavigateContact?: (presetTopic?: string) => void;
   onOpenSecurityModal?: () => void;
   onOpenScheduler?: () => void;
 }
 
-export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
+export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler }: HeaderProps) {
+  // Company always sits after the "AI Platforms" link; the CMS menus come before it.
+  const leadingMenus = menus.filter((m) => m.id !== "company");
+  const trailingMenus = menus.filter((m) => m.id === "company");
   const [activeMenu, setActiveMenu] = useState<MegaMenuConfig['id'] | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
@@ -50,7 +55,7 @@ export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
     }, 140);
   };
 
-  const currentMenu = MEGA_MENUS.find((m) => m.id === activeMenu) ?? null;
+  const currentMenu = menus.find((m) => m.id === activeMenu) ?? null;
 
   return (
     <header
@@ -82,7 +87,7 @@ export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
             aria-label="Primary Navigation"
             className="hidden lg:flex items-center gap-1 text-sm font-medium text-[#0B0F19]"
           >
-            {MEGA_MENUS.slice(0, 3).map((menu) => {
+            {leadingMenus.map((menu) => {
               const isOpen = activeMenu === menu.id;
               return (
                 <button
@@ -116,7 +121,7 @@ export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
               AI Platforms
             </Link>
 
-            {MEGA_MENUS.slice(3).map((menu) => {
+            {trailingMenus.map((menu) => {
               const isOpen = activeMenu === menu.id;
               return (
                 <button
@@ -199,11 +204,15 @@ export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
 
               {/* 3 Columns + Promo Card */}
               <div className="grid grid-cols-12 gap-8">
-                <div className="col-span-9 grid grid-cols-3 gap-8">
-                  {currentMenu.columns.map((col) => (
-                    <div key={col.title} className="space-y-3">
+                <div
+                  className="col-span-9 grid gap-8"
+                  // Three columns normally; a fourth ("More") fits on the same row instead of wrapping.
+                  style={{ gridTemplateColumns: `repeat(${Math.min(Math.max(currentMenu.columns.length, 3), 4)}, minmax(0, 1fr))` }}
+                >
+                  {currentMenu.columns.map((col, i) => (
+                    <div key={`${col.title}-${i}`} className="space-y-3">
                       <h3 className="font-label text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B7891]">
-                        {col.title}
+                        {col.title || "\u00A0"}
                       </h3>
                       <ul className="space-y-2">
                         {col.items.map((item) => (
@@ -269,7 +278,7 @@ export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
             exit={{ opacity: 0, height: 0 }}
             className="lg:hidden bg-white border-t border-gray-100 max-h-[80vh] overflow-y-auto px-5 py-4 space-y-2"
           >
-            {MEGA_MENUS.map((menu) => {
+            {menus.map((menu) => {
               const isExpanded = mobileExpanded === menu.id;
               return (
                 <div key={menu.id} className="border-b border-gray-100 pb-2">
@@ -287,11 +296,13 @@ export function Header({ onNavigateContact, onOpenScheduler }: HeaderProps) {
                   </button>
                   {isExpanded && (
                     <div className="pl-3 pb-3 space-y-4">
-                      {menu.columns.map((col) => (
-                        <div key={col.title} className="space-y-1.5">
-                          <p className="font-label text-[10px] uppercase tracking-wider text-[#6B7891]">
-                            {col.title}
-                          </p>
+                      {menu.columns.map((col, i) => (
+                        <div key={`${col.title}-${i}`} className="space-y-1.5">
+                          {col.title && (
+                            <p className="font-label text-[10px] uppercase tracking-wider text-[#6B7891]">
+                              {col.title}
+                            </p>
+                          )}
                           <div className="flex flex-col gap-1.5">
                             {col.items.map((item) => (
                               <Link

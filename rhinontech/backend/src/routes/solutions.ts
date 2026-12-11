@@ -6,7 +6,7 @@ import { pickFields, sendError, DEFAULT_SHARED_SETTINGS } from "./contentPageHel
 
 const router = Router();
 
-const ALLOWED_FIELDS = ["slug", "category", "status", "nav", "seo", "hero", "sections"] as const;
+const ALLOWED_FIELDS = ["slug", "category", "status", "nav", "menuGroup", "seo", "hero", "sections"] as const;
 
 const pickAllowed = (body: unknown) => pickFields(body, ALLOWED_FIELDS);
 
@@ -92,7 +92,7 @@ router.get("/", async (req, res: Response) => {
     if (typeof req.query.category === "string" && req.query.category) where.category = req.query.category;
     const items = await SolutionPage.findAll({
       where,
-      attributes: ["id", "slug", "category", "nav", "seo", "hero", "updatedAt"],
+      attributes: ["id", "slug", "category", "nav", "menuGroup", "seo", "hero", "updatedAt"],
       order: [["updatedAt", "DESC"]],
     });
     res.json({ solutions: items });

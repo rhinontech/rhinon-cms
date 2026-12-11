@@ -6,7 +6,7 @@ import { pickFields, sendError, DEFAULT_SHARED_SETTINGS } from "./contentPageHel
 
 const router = Router();
 
-const ALLOWED_FIELDS = ["slug", "status", "nav", "seo", "hero", "sections"] as const;
+const ALLOWED_FIELDS = ["slug", "status", "nav", "menuGroup", "seo", "hero", "sections"] as const;
 
 const pickAllowed = (body: unknown) => pickFields(body, ALLOWED_FIELDS);
 
@@ -76,7 +76,7 @@ router.get("/", async (_req, res: Response) => {
   try {
     const items = await IndustryPage.findAll({
       where: { status: "published" },
-      attributes: ["id", "slug", "nav", "seo", "hero", "updatedAt"],
+      attributes: ["id", "slug", "nav", "menuGroup", "seo", "hero", "updatedAt"],
       order: [["updatedAt", "DESC"]],
     });
     res.json({ industries: items });

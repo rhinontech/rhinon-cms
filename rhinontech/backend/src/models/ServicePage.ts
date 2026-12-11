@@ -11,6 +11,8 @@ export interface ServicePageAttributes {
   category: ServiceCategory;
   status: ServicePageStatus;
   nav: string;
+  /** Mega-menu column on the website, e.g. "AI Development". Null → "More". */
+  menuGroup?: string | null;
   seo: { metaTitle: string; metaDesc: string; ogImage?: string };
   hero: {
     title: string;
@@ -50,6 +52,7 @@ export class ServicePage extends Model<ServicePageAttributes, ServicePageCreatio
   declare category: ServiceCategory;
   declare status: ServicePageStatus;
   declare nav: string;
+  declare menuGroup: string | null;
   declare seo: ServicePageAttributes["seo"];
   declare hero: ServicePageAttributes["hero"];
   declare metrics: ServicePageAttributes["metrics"];
@@ -96,6 +99,10 @@ ServicePage.init(
     nav: {
       type: DataTypes.STRING,
       allowNull: false,
+    },
+    menuGroup: {
+      type: DataTypes.STRING,
+      allowNull: true,
     },
     seo: {
       type: DataTypes.JSONB,

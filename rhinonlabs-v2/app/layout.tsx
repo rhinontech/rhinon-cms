@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import RhinonChatLoader from "@/components/RhinonChat";
 import { SiteShell } from "@/components/SiteShell";
+import { getNavMenus } from "@/lib/navMenus";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -22,11 +22,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const menus = await getNavMenus();
+
   return (
     <html lang="en" className="scroll-smooth" suppressHydrationWarning>
       <head>
@@ -38,8 +40,7 @@ export default function RootLayout({
         />
       </head>
       <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#1C2BFF] selection:text-white" suppressHydrationWarning>
-        <SiteShell>{children}</SiteShell>
-        <RhinonChatLoader />
+        <SiteShell menus={menus}>{children}</SiteShell>
       </body>
     </html>
   );

@@ -28,8 +28,8 @@ const INDUSTRY_ITEMS: { slug: string; nav: string }[] = [
   { slug: "pet-tech", nav: "Pet Care and Pet Tech" },
 ];
 
-export async function seedIndustryDrafts() {
-  for (const item of INDUSTRY_ITEMS) {
+export async function seedIndustryDrafts(limit = Infinity) {
+  for (const item of INDUSTRY_ITEMS.slice(0, limit)) {
     await IndustryPage.findOrCreate({
       where: { slug: item.slug },
       defaults: {

@@ -92,7 +92,7 @@ router.get("/", async (req, res: Response) => {
     if (category) where.category = category;
     const items = await ServicePage.findAll({
       where,
-      attributes: ["id", "slug", "category", "nav", "seo", "hero", "updatedAt"],
+      attributes: ["id", "slug", "category", "nav", "menuGroup", "seo", "hero", "updatedAt"],
       order: [["updatedAt", "DESC"]],
     });
     res.json({ services: items });

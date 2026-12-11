@@ -20,7 +20,7 @@ export function sendError(res: Response, status: number, message: string, err: u
 }
 
 export const SERVICE_PAGE_FIELDS = [
-  "slug", "category", "status", "nav", "seo", "hero", "metrics", "answers", "overview",
+  "slug", "category", "status", "nav", "menuGroup", "seo", "hero", "metrics", "answers", "overview",
   "workflow", "offerings", "edge", "pilot", "how", "process", "tech", "afterLaunch",
   "industries", "matrix", "pricing", "models", "faqs", "relatedSlugs",
 ] as const;
