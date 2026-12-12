@@ -257,8 +257,10 @@ function buildServicePayload(item: { category: ServiceCategory; slug: string; na
   };
 }
 
-export async function seedServiceDrafts() {
-  for (const item of DRAFT_ITEMS) {
+// sampleProof: the SR Fitout testimonial below is placeholder copy
+// (the quote is not in the real case study) — keep them off prod until verified.
+export async function seedServiceDrafts(limit = Infinity, sampleProof = true) {
+  for (const item of DRAFT_ITEMS.slice(0, limit)) {
     const payload = buildServicePayload(item);
     const existing = await ServicePage.findOne({
       where: { category: item.category, slug: item.slug },
@@ -302,6 +304,8 @@ export async function seedServiceDrafts() {
   };
   if (settings) await settings.update(sharedPayload);
   else await ServiceSettings.create(sharedPayload);
+
+  if (!sampleProof) return;
 
   const testCount = await ServiceTestimonial.count();
   if (testCount === 0) {

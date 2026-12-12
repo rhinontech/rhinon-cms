@@ -63,8 +63,8 @@ const INDUSTRY_ITEMS: { slug: string; nav: string }[] = [
   { slug: "legacy-ai-modernization", nav: "Legacy AI Modernization" },
 ];
 
-export async function seedIndustryDrafts() {
-  for (const item of INDUSTRY_ITEMS) {
+export async function seedIndustryDrafts(limit = Infinity) {
+  for (const item of INDUSTRY_ITEMS.slice(0, limit)) {
     const [page] = await IndustryPage.findOrCreate({
       where: { slug: item.slug },
       defaults: {

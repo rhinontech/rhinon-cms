@@ -2,13 +2,13 @@
 
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { inAnswers } from '@/lib/utils';
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import type { ServicePageData, SharedData } from '@/types/servicePage';
 import {
   TemplateFaqList,
   TemplateInteractiveSteps,
   TemplateProjectSlider,
-  TemplateSectionNav,
   TemplateSpotlightCard,
   TemplateTestimonialSlider,
 } from './TemplateInteractiveUI';
@@ -41,7 +41,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
   add(has(s.answers), {
     key: 'answers',
     eyebrow: 'In brief',
-    title: `${s.hero.title}, in six answers.`,
+    title: `${s.hero.title}, ${inAnswers(s.answers?.length ?? 0)}`,
     body: (isDark) => (
       <div className="space-y-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -389,13 +389,6 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
         </div>
       </section>
 
-      <TemplateSectionNav
-        items={sections.map((sec) => ({
-          key: sec.key,
-          label: sec.eyebrow || sec.title,
-        }))}
-      />
-
       {/* Alternating Transparent / Obsidian Sections */}
       {sections.map((sec, idx) => {
         const isDark = idx % 2 === 1;
@@ -403,7 +396,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
           <section
             key={sec.key}
             id={`sec-${sec.key}`}
-            className={`scroll-mt-32 ${idx === 0 ? 'pt-8 pb-16 sm:pt-10 sm:pb-20' : 'py-16 sm:py-20'} ${
+            className={`scroll-mt-32 py-16 sm:py-20 ${
               isDark ? 'bg-[#0B0F19] text-white' : 'bg-transparent text-[#0B0F19] border-t border-gray-100'
             }`}
           >
