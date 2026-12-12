@@ -212,7 +212,13 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                   {currentMenu.columns.map((col, i) => (
                     <div key={`${col.title}-${i}`} className="space-y-3">
                       <h3 className="font-label text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6B7891]">
-                        {col.title || "\u00A0"}
+                        {col.href ? (
+                          <Link href={col.href} onClick={() => setActiveMenu(null)} className="hover:text-[#1C2BFF] transition-colors">
+                            {col.title}
+                          </Link>
+                        ) : (
+                          col.title || "\u00A0"
+                        )}
                       </h3>
                       <ul className="space-y-2">
                         {col.items.map((item) => (

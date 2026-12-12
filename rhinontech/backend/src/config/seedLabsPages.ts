@@ -104,6 +104,10 @@ export async function seedLabsPages(opts: { dryRun?: boolean; force?: boolean; s
   const force = Boolean(opts.force);
   const status = opts.status ?? "published";
   const pages = readPages();
+  // The models select showInMenu, so the column must exist even for a dry run (additive DDL).
+  for (const table of ["service_pages", "solution_pages", "industry_pages"]) {
+    await sequelize.query(`ALTER TABLE "${table}" ADD COLUMN IF NOT EXISTS "showInMenu" BOOLEAN NOT NULL DEFAULT false`);
+  }
   const categories = await ensureCategories("enum_solution_pages_category", NEW_SOLUTION_CATEGORIES, dryRun);
   const serviceCategories = await ensureCategories("enum_service_pages_category", ["ai-ml"], dryRun);
 
@@ -157,8 +161,37 @@ export async function seedLabsPages(opts: { dryRun?: boolean; force?: boolean; s
     `${dryRun ? "[dry-run] " : ""}Labs pages: ${pages.length} files · ${tally.created} created · ` +
       `${tally.updated} updated · ${tally.skipped.length} kept (edited in admin)`
   );
-  if (tally.skipped.length) console.log("Kept:", tally.skipped.join(", "));
+  if (tally.skipped.length && tally.skipped.length <= 20) console.log("Kept:", tally.skipped.join(", "));
   return tally;
+}
+
+/**
+ * Default mega-menu picks (labsPages/menuFeatured.json). Applied per table only
+ * while nothing there is featured yet, so choices made in admin are never undone.
+ */
+export async function applyMenuDefaults(dryRun = false) {
+  const picks = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, "../menuFeatured.json"), "utf8")) as Record<string, string[]>;
+  for (const [table, slugs] of Object.entries(picks)) {
+    if (dryRun) {
+      console.log(`[dry-run] would feature ${slugs.length} ${table} in the menu (if none featured yet)`);
+      continue;
+    }
+    // Additive; boot-time sync adds the same column.
+    await sequelize.query(`ALTER TABLE "${table}" ADD COLUMN IF NOT EXISTS "showInMenu" BOOLEAN NOT NULL DEFAULT false`);
+    const [rows] = await sequelize.query(`SELECT count(*)::int AS n FROM "${table}" WHERE "showInMenu"`);
+    if ((rows as { n: number }[])[0].n > 0) {
+      console.log(`${table}: menu already curated, left as is`);
+      continue;
+    }
+    await sequelize.query(`UPDATE "${table}" SET "showInMenu" = true WHERE slug IN (:slugs)`, { replacements: { slugs } });
+    console.log(`${table}: featured ${slugs.length} pages in the menu`);
+  }
+  // Was filed under a Solutions column; it is a service.
+  if (!dryRun) {
+    await sequelize.query(
+      `UPDATE service_pages SET "menuGroup" = 'AI, INTERNAL SYSTEMS & SUPPORT' WHERE slug = 'ecommerce-customer-service-automation' AND "menuGroup" = 'BUSINESS AUTOMATION'`
+    );
+  }
 }
 
 if (require.main === module) {
@@ -169,6 +202,7 @@ if (require.main === module) {
       force: process.env.LABS_FORCE === "1",
       status: process.env.LABS_STATUS === "draft" ? "draft" : "published",
     });
+    await applyMenuDefaults(process.env.LABS_DRY_RUN === "1");
     process.exit(0);
   })().catch((err) => {
     console.error("Labs page seed failed:", err);

@@ -10,6 +10,8 @@ export interface IndustryPageAttributes {
   nav: string;
   /** Mega-menu column on the website, e.g. "AI Development". Null → "More". */
   menuGroup?: string | null;
+  /** Featured in the website mega-menu (max ~6 per column). */
+  showInMenu?: boolean;
   seo: { metaTitle?: string; metaDesc?: string; ogImage?: string };
   hero: {
     title?: string;
@@ -36,6 +38,7 @@ export class IndustryPage
   declare status: IndustryStatus;
   declare nav: string;
   declare menuGroup: string | null;
+  declare showInMenu: boolean;
   declare seo: IndustryPageAttributes["seo"];
   declare hero: IndustryPageAttributes["hero"];
   declare sections: Record<string, unknown>;
@@ -67,6 +70,11 @@ IndustryPage.init(
     menuGroup: {
       type: DataTypes.STRING,
       allowNull: true,
+    },
+    showInMenu: {
+      type: DataTypes.BOOLEAN,
+      allowNull: false,
+      defaultValue: false,
     },
     seo: {
       type: DataTypes.JSONB,

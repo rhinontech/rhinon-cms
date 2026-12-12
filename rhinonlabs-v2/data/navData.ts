@@ -5,6 +5,8 @@ export interface NavLinkItem {
 
 export interface NavColumn {
   title: string;
+  /** Column heading links here (category landing page or hub). */
+  href?: string;
   items: NavLinkItem[];
 }
 
@@ -32,10 +34,6 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
     subtitle: 'AI engineering and product engineering from one team.',
     viewAllHref: '/services',
     columns: [
-      {
-        title: 'CATEGORY LANDING PAGES',
-        items: [],
-      },
       {
         title: 'AI DEVELOPMENT',
         items: [

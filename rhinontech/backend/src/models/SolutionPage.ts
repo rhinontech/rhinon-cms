@@ -19,6 +19,8 @@ export interface SolutionPageAttributes {
   nav: string;
   /** Mega-menu column on the website, e.g. "AI Development". Null → "More". */
   menuGroup?: string | null;
+  /** Featured in the website mega-menu (max ~6 per column). */
+  showInMenu?: boolean;
   seo: { metaTitle?: string; metaDesc?: string; ogImage?: string };
   hero: {
     title?: string;
@@ -46,6 +48,7 @@ export class SolutionPage
   declare status: SolutionStatus;
   declare nav: string;
   declare menuGroup: string | null;
+  declare showInMenu: boolean;
   declare seo: SolutionPageAttributes["seo"];
   declare hero: SolutionPageAttributes["hero"];
   declare sections: Record<string, unknown>;
@@ -80,6 +83,11 @@ SolutionPage.init(
     menuGroup: {
       type: DataTypes.STRING,
       allowNull: true,
+    },
+    showInMenu: {
+      type: DataTypes.BOOLEAN,
+      allowNull: false,
+      defaultValue: false,
     },
     seo: {
       type: DataTypes.JSONB,

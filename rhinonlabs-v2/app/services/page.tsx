@@ -1,3 +1,4 @@
+import HubDirectory from "@/components/HubDirectory";
 import keywordPages from "@/data/keywordPages.json";
 import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
 import type { Metadata } from 'next';
@@ -12,5 +13,5 @@ export const metadata: Metadata = {
 
 export default async function ServicesPage() {
   const caseStudies = await getCaseStudies().catch(() => []);
-  return <><ServicesLanding heading={keywordPages["/services"].heading} caseStudies={caseStudies} /><KeywordGuide path="/services" /></>;
+  return <><ServicesLanding heading={keywordPages["/services"].heading} caseStudies={caseStudies} /><HubDirectory hub="services" title="All services" /><KeywordGuide path="/services" /></>;
 }

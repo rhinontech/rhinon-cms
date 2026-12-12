@@ -86,6 +86,7 @@ export function StructuredPageEditor({ id, config }: { id?: string; config: Stru
       slug: "",
       nav: "",
       menuGroup: "",
+      showInMenu: false,
       status: "draft",
       category: config.categories?.[0]?.value,
       seo: { metaTitle: "", metaDesc: "", ogImage: "" },
@@ -116,6 +117,7 @@ export function StructuredPageEditor({ id, config }: { id?: string; config: Stru
           slug: r.slug || "",
           nav: r.nav || "",
           menuGroup: r.menuGroup || "",
+          showInMenu: Boolean(r.showInMenu),
           status: r.status || "draft",
           category: r.category ?? empty.category,
           seo: { ...empty.seo, ...r.seo },
@@ -159,6 +161,7 @@ export function StructuredPageEditor({ id, config }: { id?: string; config: Stru
       status,
       nav: data.nav.trim(),
       menuGroup: data.menuGroup || null,
+      showInMenu: Boolean(data.showInMenu),
       seo: prune(data.seo) ?? {},
       hero: prune(data.hero) ?? {},
       ...(config.categories ? { category: data.category } : {}),
@@ -243,6 +246,14 @@ export function StructuredPageEditor({ id, config }: { id?: string; config: Stru
                     <option value={data.menuGroup}>{data.menuGroup} (unknown)</option>
                   )}
                 </select>
+                <label className="mt-2 flex items-center gap-2 text-sm">
+                  <input
+                    type="checkbox"
+                    checked={Boolean(data.showInMenu)}
+                    onChange={(e) => setData({ ...data, showInMenu: e.target.checked })}
+                  />
+                  Show in website menu (up to 6 per column; the rest stay on the hub pages)
+                </label>
               </Field>
               <Field label="Slug *" hint={`Page URL: /${slugify(data.slug) || "slug"}`} className="md:col-span-2">
                 <input

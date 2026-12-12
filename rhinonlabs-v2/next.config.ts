@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Lets a second dev/build run beside a running dev server without clobbering .next.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   // Blog / case-study covers live in the public S3 bucket (content/ prefix).
   images: {
     unoptimized: true,

@@ -1,4 +1,4 @@
-import { contentPagePath } from "@/lib/contentPaths";
+import HubDirectory from "@/components/HubDirectory";
 import keywordPages from "@/data/keywordPages.json";
 import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
 import type { Metadata } from 'next';
@@ -6,7 +6,6 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Check, Sparkles } from 'lucide-react';
 import { CaseStudies } from '@/components/Pages/Home/CaseStudy/CaseStudies';
 import { getCaseStudies } from '@/lib/api';
-import { fetchAllPublishedIndustries } from '@/lib/servicePages';
 
 export const revalidate = 300;
 
@@ -15,23 +14,6 @@ export const metadata: Metadata = {
   description: 'Software and AI built around the rules, systems and users of healthcare, finance, commerce, operations, education and more.',
 };
 
-const groups = [
-  { title: 'Healthcare and life sciences', intro: 'Clinical, patient and payer software designed for privacy, interoperability and the workflows of care.', items: [
-    ['Healthcare software development', 'Custom platforms for providers, payers and digital health companies.'], ['Healthcare app development', 'Secure, accessible apps for patients and clinicians.'], ['Healthcare AI solutions', 'AI for documentation, triage, prior authorization and care operations.'], ['EMR and EHR software development', 'Electronic health records built around clinical workflows.'], ['Telemedicine app development', 'Virtual visits, e-prescriptions and remote care tools.'], ['Medical device software development', 'Device software, companion apps and connected data systems.'],
-  ] },
-  { title: 'Finance, banking and insurance', intro: 'Secure, auditable software for money, risk and policies, with identity and access controls in mind.', items: [
-    ['Financial software development', 'Fintech products for lending, payments, investing and personal finance.'], ['Banking software development', 'Digital banking, onboarding and core system integrations.'], ['Insurance software development', 'Policy administration, claims and underwriting tools.'],
-  ] },
-  { title: 'Retail, food and hospitality', intro: 'Customer apps and business systems built for busy storefronts, payments and fast-moving inventory.', items: [
-    ['Retail and ecommerce app development', 'Online stores, loyalty and in-store apps for better customer experiences.'], ['Food delivery app development', 'Customer, restaurant and courier apps with live order tracking.'], ['Restaurant management software', 'Ordering, kitchen, table and inventory tools for restaurant teams.'],
-  ] },
-  { title: 'Logistics, industry and property', intro: 'Operations software that connects teams, equipment and field work, including when connectivity is limited.', items: [
-    ['Logistics software development', 'Fleet, freight, dispatch and warehouse systems with live tracking.'], ['Manufacturing software development', 'Production, quality and maintenance tools connected to operations.'], ['Construction software development', 'Project, site and procurement tools for contractors and developers.'], ['Real estate app development', 'Listing, booking, property management and tenant apps.'], ['Agriculture software development', 'Farm management, crop data and supply chain tools for agritech.'], ['EV charging app development', 'Apps for discovering, booking and managing charging stations.'],
-  ] },
-  { title: 'Education, media and lifestyle', intro: 'Digital products designed for learning, entertainment and everyday engagement.', items: [
-    ['eLearning app development', 'Courses, live classes and assessments for schools and edtech teams.'], ['Entertainment app development', 'Streaming, events and fan experiences with subscriptions and payments.'], ['eSports app development', 'Tournament, team management and live score platforms.'], ['News and magazine app development', 'Publishing apps with paywalls, alerts and personalized feeds.'], ['Fitness app development', 'Workout, coaching and wearable-connected apps.'], ['Travel tech app development', 'Booking, itinerary and travel operations tools.'],
-  ] },
-];
 
 const starts = [
   ['Have an idea', 'Discovery workshop', 'Map users, sector requirements and existing systems before the build.', 'Plan the product'],
@@ -50,8 +32,7 @@ const faqs = [
 ];
 
 export default async function IndustriesHubPage() {
-  const [industries, caseStudies] = await Promise.all([fetchAllPublishedIndustries(), getCaseStudies().catch(() => [])]);
-  const publishedByName = new Map(industries.map((industry) => [industry.nav.toLowerCase(), industry]));
+  const caseStudies = await getCaseStudies().catch(() => []);
 
   return (
     <main className="overflow-hidden bg-white text-[#0B0F19]">
@@ -60,7 +41,7 @@ export default async function IndustriesHubPage() {
         <div className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-[#E3E8F2] bg-[#E3E8F2] sm:grid-cols-4">{[['320+', 'products launched'], ['80+', 'senior engineers'], ['22+', 'countries served'], ['96%', 'client retention']].map(([value, label]) => <div key={label} className="bg-white px-5 py-6 sm:px-6"><p className="font-display text-3xl font-extrabold tracking-tight">{value}</p><p className="mt-1 text-sm text-[#6B7891]">{label}</p></div>)}</div>
       </div></section>
 
-      <section id="all-industries" className="scroll-mt-24 px-5 py-16 sm:py-24"><div className="mx-auto max-w-7xl"><div className="mb-11 max-w-3xl"><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">All industries</p><h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Sector knowledge meets product engineering.</h2><p className="mt-4 text-lg leading-7 text-[#4A5670]">Explore the industries we support and the products we build for them.</p></div><div className="space-y-6">{groups.map((group, i) => <section key={group.title} className="overflow-hidden rounded-3xl border border-[#E3E8F2] bg-white shadow-[0_12px_40px_-34px_rgba(11,15,25,0.35)]"><div className="border-b border-[#E3E8F2] bg-gradient-to-r from-[#F7F9FF] to-white p-6 sm:p-8"><span className="font-label text-xs text-[#1C2BFF]">0{i + 1} / INDUSTRY GROUP</span><h3 className="mt-2 font-display text-2xl font-bold tracking-tight sm:text-3xl">{group.title}</h3><p className="mt-2 max-w-3xl leading-7 text-[#6B7891]">{group.intro}</p>{i === 0 && <Link href="/healthcare" className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[#1C2BFF]">Explore healthcare software development <ArrowRight size={15}/></Link>}</div><div className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">{group.items.map(([title, description]) => { const industry = publishedByName.get(title.toLowerCase()) ?? industries.find((item) => item.nav.toLowerCase().includes(title.split(' ')[0].toLowerCase())); return <Link href={industry ? contentPagePath("industries", industry.slug) : '/contact-us'} key={title} className="group/card rounded-2xl border border-[#E8ECF4] bg-[#FAFBFF] p-5 transition hover:-translate-y-0.5 hover:border-[#AAB8FF] hover:bg-white hover:shadow-lg"><h4 className="font-display text-lg font-bold tracking-tight">{title}</h4><p className="mt-2 min-h-12 text-[15px] leading-6 text-[#5D6980]">{description}</p><span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[#1C2BFF]">{industry ? 'See the industry page' : 'Discuss your industry'}<ArrowRight size={15} className="transition-transform group-hover/card:translate-x-1"/></span></Link>; })}</div></section>)}</div></div></section>
+      <HubDirectory hub="industries" title="All industries" />
 
       <section className="bg-[#F5F7FC] px-5 py-16 sm:py-24"><div className="mx-auto max-w-7xl"><div className="max-w-2xl"><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Ways to start</p><h2 className="mt-3 font-display text-3xl font-bold sm:text-5xl">Not sure where your project fits?</h2><p className="mt-4 text-lg leading-7 text-[#4A5670]">Start with a clear plan, an estimate or a focused first release.</p></div><div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{starts.map(([label, title, text, meta]) => <Link href="/contact-us" key={title} className="flex min-h-64 flex-col rounded-3xl border border-[#E3E8F2] bg-white p-6 transition hover:-translate-y-1 hover:shadow-xl"><span className="text-xs font-bold uppercase tracking-widest text-[#1C2BFF]">{label}</span><h3 className="mt-4 font-display text-xl font-bold">{title}</h3><p className="mt-2 flex-1 text-sm leading-6 text-[#6B7891]">{text}</p><span className="mt-5 flex items-center justify-between border-t border-[#E3E8F2] pt-4 text-sm font-semibold">{meta}<ArrowRight size={16} className="text-[#1C2BFF]"/></span></Link>)}</div></div></section>
 

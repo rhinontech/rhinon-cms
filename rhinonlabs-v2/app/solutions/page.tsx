@@ -1,3 +1,4 @@
+import HubDirectory from "@/components/HubDirectory";
 import keywordPages from "@/data/keywordPages.json";
 import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
 import type { Metadata } from 'next';
@@ -19,5 +20,5 @@ export default async function SolutionsHubPage() {
     getCaseStudies().catch(() => []),
   ]);
 
-  return <><SolutionsLanding heading={keywordPages["/solutions"].heading} solutions={solutions} caseStudies={caseStudies} /><KeywordGuide path="/solutions" /></>;
+  return <><SolutionsLanding heading={keywordPages["/solutions"].heading} solutions={solutions} caseStudies={caseStudies} /><HubDirectory hub="solutions" title="All solutions" /><KeywordGuide path="/solutions" /></>;
 }
