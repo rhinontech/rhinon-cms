@@ -1,11 +1,19 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, Check, HeartPulse } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import { fetchAllPublishedSolutions } from '@/lib/servicePages';
-import { AiReviewDoodle, ConversationDoodle, HeroDoodle, PainDoodles, StepDoodles } from '@/components/doodles/HealthcareDoodles';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+import { ScrollPanel } from '@/components/motion/ScrollPanel';
+import { TemplateFaqList } from '@/components/TemplateInteractiveUI';
+import { EyebrowPill } from '@/components/ui/eyebrow-pill';
+import {
+  AiReviewDoodle,
+  ConversationDoodle,
+  HeroDoodle,
+  PainDoodles,
+  StepDoodles,
+} from '@/components/doodles/HealthcareDoodles';
 
-// Hand-written landing page. Only the "Healthcare solutions" links are live:
-// a sub-page appears once it is published in the CMS, so nothing here 404s.
 export const revalidate = 300;
 
 export const metadata: Metadata = {
@@ -15,7 +23,13 @@ export const metadata: Metadata = {
   alternates: { canonical: '/healthcare' },
 };
 
-const audiences = ['EHR-adjacent products', 'Revenue cycle', 'Payer platforms', 'Practice management', 'Care operations'];
+const audiences = [
+  'EHR-adjacent products',
+  'Revenue cycle',
+  'Payer platforms',
+  'Practice management',
+  'Care operations',
+];
 
 const pains = [
   ['Every customer runs a different EHR', 'Each new enterprise deal brings another integration, data format and sandbox to work through.'],
@@ -36,7 +50,14 @@ const capabilities = [
   ['Additional engineering capacity', 'Senior engineers who join your team for a defined initiative and work inside your process.'],
 ];
 
-const standards = ['HL7 FHIR R4', 'SMART on FHIR', 'HL7 v2', 'CDS Hooks', 'X12 EDI', 'OAuth 2.0 / OpenID Connect'];
+const standards = [
+  'HL7 FHIR R4',
+  'SMART on FHIR',
+  'HL7 v2',
+  'CDS Hooks',
+  'X12 EDI',
+  'OAuth 2.0 / OpenID Connect',
+];
 
 const aiPrinciples = [
   ['Bounded tasks', 'AI drafts, classifies, retrieves or suggests within a defined workflow, never open-ended.'],
@@ -51,7 +72,6 @@ const steps = [
   ['04', 'Handover', 'Documentation, tests and runbooks so your team can own and extend what we built.'],
 ];
 
-/** Healthcare pages the CMS may publish. Listed here so the hub only links the live ones. */
 const healthcareSolutions: { slug: string; title: string; text: string }[] = [
   { slug: 'healthcare-software-development', title: 'Healthcare software development', text: 'Custom platforms for HealthTech and digital health companies.' },
   { slug: 'healthtech-app-development', title: 'HealthTech app development', text: 'Product engineering for healthcare SaaS teams.' },
@@ -67,21 +87,21 @@ const healthcareSolutions: { slug: string; title: string; text: string }[] = [
 ];
 
 const faqs = [
-  ['Who do you build healthcare software for?', 'Independent HealthTech companies: teams building EHR-adjacent, revenue-cycle, payer, practice-management and care-operations software. We work with your product and engineering team rather than replacing it.'],
-  ['Do you work with FHIR and HL7?', 'Yes. We build FHIR R4 integrations, SMART on FHIR apps and HL7 v2 interfaces, and test them against vendor and public sandboxes before they touch production data.'],
-  ['Can you integrate with Epic, Cerner (Oracle Health) or athenahealth?', 'We scope each EHR integration around the vendor’s APIs, app programme and your customers’ setup. Access requirements differ by vendor, so we confirm them during the workflow review.'],
-  ['How do you handle HIPAA and patient data?', 'We agree security, privacy and compliance responsibilities with you before any work starts, and design access, logging and data handling around them. Where possible we build and test with synthetic data. Read more on our healthcare data engineering page.'],
-  ['How do you add AI to a healthcare product safely?', 'We keep AI to bounded tasks such as drafting, extracting or suggesting, and keep an authorised person responsible for any decision with clinical, financial or coverage impact.'],
-  ['How much does healthcare software development cost?', 'It depends on scope, integrations and security requirements. Most engagements start with a short fixed-scope sprint, so you get a working result and a written estimate for the rest.'],
+  { q: 'Who do you build healthcare software for?', a: 'Independent HealthTech companies: teams building EHR-adjacent, revenue-cycle, payer, practice-management and care-operations software. We work with your product and engineering team rather than replacing it.' },
+  { q: 'Do you work with FHIR and HL7?', a: 'Yes. We build FHIR R4 integrations, SMART on FHIR apps and HL7 v2 interfaces, and test them against vendor and public sandboxes before they touch production data.' },
+  { q: 'Can you integrate with Epic, Cerner (Oracle Health) or athenahealth?', a: 'We scope each EHR integration around the vendor’s APIs, app programme and your customers’ setup. Access requirements differ by vendor, so we confirm them during the workflow review.' },
+  { q: 'How do you handle HIPAA and patient data?', a: 'We agree security, privacy and compliance responsibilities with you before any work starts, and design access, logging and data handling around them. Where possible we build and test with synthetic data. Read more on our healthcare data engineering page.' },
+  { q: 'How do you add AI to a healthcare product safely?', a: 'We keep AI to bounded tasks such as drafting, extracting or suggesting, and keep an authorised person responsible for any decision with clinical, financial or coverage impact.' },
+  { q: 'How much does healthcare software development cost?', a: 'It depends on scope, integrations and security requirements. Most engagements start with a short fixed-scope sprint, so you get a working result and a written estimate for the rest.' },
 ];
 
 const faqJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: faqs.map(([question, answer]) => ({
+  mainEntity: faqs.map(({ q, a }) => ({
     '@type': 'Question',
-    name: question,
-    acceptedAnswer: { '@type': 'Answer', text: answer },
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
   })),
 };
 
@@ -95,40 +115,62 @@ export default async function HealthcareLandingPage() {
   const liveSolutions = healthcareSolutions.filter((s) => live.has(s.slug));
 
   return (
-    <main className="overflow-hidden bg-white text-[#0B0F19]">
+    <main className="overflow-hidden text-[#0B0F19]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       {/* Hero */}
-      <section className="relative isolate px-5 pb-14 pt-16 sm:pb-20 sm:pt-24">
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_70%_10%,rgba(45,212,191,0.16),transparent_45%),radial-gradient(ellipse_at_20%_0%,rgba(91,123,255,0.14),transparent_40%),linear-gradient(180deg,#F7F9FF,white_80%)]" />
+      <section className="relative pt-14 sm:pt-20 pb-16 sm:pb-24 px-5 sm:px-6 lg:px-8 border-b border-gray-200/70">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 top-0 h-[540px] -z-10"
+          style={{
+            background:
+              'radial-gradient(ellipse 68% 60% at 72% 0%, rgba(28,43,255,0.09) 0%, transparent 62%)',
+          }}
+        />
         <div className="mx-auto max-w-7xl">
-          <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#DDE4FF] bg-white/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
-              <HeartPulse size={14} /> Healthcare &amp; HealthTech
-            </span>
-            <h1 className="font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.045em] sm:text-6xl">
-              Healthcare software development <span className="text-[#1C2BFF]">for HealthTech companies.</span>
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-[#4A5670]">
-              Healthcare software rarely exists in isolation. Your product has to exchange data with other systems, support complex workflows and meet enterprise buyer expectations, without disrupting the people who depend on it. We engineer those connections and product capabilities.
-            </p>
-            <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-              <Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#1C2BFF] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#1522D9]">
-                Discuss your HealthTech product <ArrowUpRight size={17} />
-              </Link>
-              <Link href="/schedule-call" className="inline-flex items-center gap-2 rounded-full border border-[#D5DCEB] bg-white px-6 py-3.5 font-semibold text-[#0B0F19] transition hover:border-[#AAB8FF]">
-                Book a call <ArrowRight size={17} />
-              </Link>
+          <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+            <div>
+              <EyebrowPill className="mb-5">HEALTHCARE &amp; HEALTHTECH</EyebrowPill>
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.04] tracking-[-0.04em] text-[#0B0F19]">
+                Healthcare software development{' '}
+                <span className="serif-accent text-[1.08em]">for HealthTech companies.</span>
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#4A5670]">
+                Healthcare software rarely exists in isolation. Your product has to exchange data with other systems, support complex workflows and meet enterprise buyer expectations, without disrupting the people who depend on it. We engineer those connections and product capabilities.
+              </p>
+              <div className="mt-9 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/contact-us"
+                  className="group inline-flex items-center gap-2 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] px-7 py-3.5 text-sm font-semibold text-white transition-colors"
+                >
+                  Discuss your HealthTech product
+                  <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </Link>
+                <Link
+                  href="/schedule-call"
+                  className="inline-flex items-center gap-2 rounded-full bg-white/90 backdrop-blur-sm hover:bg-white border border-gray-200/90 px-6 py-3.5 text-sm font-semibold text-[#0B0F19] transition-colors"
+                >
+                  Book a call
+                  <ArrowRight className="w-4 h-4 text-[#1C2BFF]" />
+                </Link>
+              </div>
             </div>
+            <HeroDoodle className="mx-auto w-full max-w-md lg:max-w-none" />
           </div>
-          <HeroDoodle className="mx-auto w-full max-w-md lg:max-w-none" />
-          </div>
-          <div className="mt-14 rounded-3xl border border-[#E3E8F2] bg-white/80 p-6 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#6B7891]">Built for independent healthcare software vendors</p>
-            <div className="mt-4 flex flex-wrap gap-2">
+
+          <div className="mt-14 brand-card-glow rounded-3xl border border-gray-200/80 p-6 sm:p-8">
+            <p className="font-label text-[11px] font-semibold uppercase tracking-[0.16em] text-[#6B7891]">
+              BUILT FOR INDEPENDENT HEALTHCARE SOFTWARE VENDORS
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2.5">
               {audiences.map((a) => (
-                <span key={a} className="rounded-full border border-[#E3E8F2] bg-[#F7F9FF] px-4 py-2 text-sm font-semibold text-[#2A3550]">{a}</span>
+                <span
+                  key={a}
+                  className="rounded-full border border-gray-200/80 bg-white px-4 py-2 text-sm font-semibold text-[#0B0F19]"
+                >
+                  {a}
+                </span>
               ))}
             </div>
           </div>
@@ -136,22 +178,34 @@ export default async function HealthcareLandingPage() {
       </section>
 
       {/* Problems */}
-      <section className="bg-[#F5F7FC] px-5 py-16 sm:py-24">
+      <section className="bg-[#F2F5FC]/70 border-b border-gray-200/70 px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">The challenge</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Selling software into healthcare is an engineering problem.</h2>
+          <div className="max-w-3xl mb-12">
+            <EyebrowPill className="mb-4">THE CHALLENGE</EyebrowPill>
+            <ScrollRevealText
+              text="Selling software into healthcare is an engineering problem."
+              className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+            />
           </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {pains.map(([title, text], i) => {
               const Doodle = PainDoodles[i];
               return (
-              <div key={title} className="rounded-3xl border border-[#E3E8F2] bg-white p-6">
-                <div className="mb-5 flex h-28 items-center justify-center rounded-2xl bg-[#F7F9FF]"><Doodle /></div>
-                <span className="font-label text-xs text-[#1C2BFF]">0{i + 1}</span>
-                <h3 className="mt-3 font-display text-lg font-bold tracking-tight">{title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#5D6980]">{text}</p>
-              </div>
+                <div
+                  key={title}
+                  className="rounded-3xl border border-gray-200/80 bg-white/95 backdrop-blur-sm p-6 transition-all duration-300 hover:border-[#1C2BFF]/50 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.24)]"
+                >
+                  <div className="mb-5 flex h-28 items-center justify-center rounded-2xl bg-[#F8FAFF] border border-gray-200/60">
+                    <Doodle />
+                  </div>
+                  <span className="font-label text-[11px] font-semibold uppercase tracking-[0.16em] text-[#1C2BFF]">
+                    0{i + 1}
+                  </span>
+                  <h3 className="mt-2.5 font-display text-lg font-bold tracking-tight text-[#0B0F19]">
+                    {title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#4A5670]">{text}</p>
+                </div>
               );
             })}
           </div>
@@ -159,40 +213,66 @@ export default async function HealthcareLandingPage() {
       </section>
 
       {/* Capabilities */}
-      <section id="capabilities" className="scroll-mt-24 px-5 py-16 sm:py-24">
+      <section id="capabilities" className="scroll-mt-24 px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-11 max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">What we help build</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Product engineering across the healthcare stack.</h2>
-            <p className="mt-4 text-lg leading-7 text-[#4A5670]">From the integration layer to the features your customers see.</p>
+          <div className="mb-12 max-w-3xl">
+            <EyebrowPill className="mb-4">WHAT WE HELP BUILD</EyebrowPill>
+            <ScrollRevealText
+              text="Product engineering across the healthcare stack."
+              className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+            />
+            <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#4A5670]">
+              From the integration layer to the features your customers see.
+            </p>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {capabilities.map(([title, text]) => (
-              <div key={title} className="rounded-2xl border border-[#E8ECF4] bg-[#FAFBFF] p-6">
-                <Check className="mb-4 text-[#1C2BFF]" size={19} />
-                <h3 className="font-display text-lg font-bold tracking-tight">{title}</h3>
-                <p className="mt-2 text-[15px] leading-6 text-[#5D6980]">{text}</p>
+              <div
+                key={title}
+                className="rounded-3xl border border-gray-200/80 bg-white/95 backdrop-blur-sm p-6 sm:p-7 transition-all duration-300 hover:border-[#1C2BFF]/50 hover:shadow-[0_18px_40px_-24px_rgba(28,43,255,0.2)]"
+              >
+                <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-xl bg-[#EEF2FF] text-[#1C2BFF]">
+                  <Check className="w-4 h-4" />
+                </div>
+                <h3 className="font-display text-lg font-bold tracking-tight text-[#0B0F19]">
+                  {title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#4A5670]">{text}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Interoperability */}
-      <section className="bg-[#0B0F19] px-5 py-16 text-white sm:py-24">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8FA6FF]">Interoperability</p>
-            <h2 className="mt-3 font-display text-3xl font-bold sm:text-5xl">Connected by standards, not by spreadsheets.</h2>
-            <p className="mt-4 max-w-xl leading-7 text-[#C5D3E8]">
-              The CMS Interoperability and Prior Authorization rule and ONC’s updated FHIR implementation guides have made standards-based APIs a product requirement for many payer- and provider-connected companies. We build integrations that hold up against real vendor sandboxes and real customer data shapes.
+      {/* Interoperability (Sleek High-Contrast Dark Band) */}
+      <section className="relative overflow-hidden bg-[#0B0F19] text-white px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-32 right-0 h-[440px] w-[440px] rounded-full opacity-25 blur-3xl"
+          style={{ background: 'radial-gradient(circle, rgba(28,43,255,0.65), transparent 70%)' }}
+        />
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-12 items-start relative z-10">
+          <div className="lg:col-span-6">
+            <EyebrowPill tone="dark" className="mb-4">INTEROPERABILITY</EyebrowPill>
+            <ScrollRevealText
+              text="Connected by standards, not by spreadsheets."
+              dimOpacity={0.28}
+              className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-white"
+            />
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-[#CBD5E1]">
+              The CMS Interoperability and Prior Authorization rule and ONC&apos;s updated FHIR implementation guides have made standards-based APIs a product requirement for many payer- and provider-connected companies. We build integrations that hold up against real vendor sandboxes and real customer data shapes.
             </p>
           </div>
-          <div className="grid content-start gap-3 sm:grid-cols-2">
+          <div className="lg:col-span-6 grid content-start gap-3.5 sm:grid-cols-2">
             {standards.map((s) => (
-              <div key={s} className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-5">
-                <Check className="shrink-0 text-[#2DD4BF]" size={19} />
-                <span className="font-semibold">{s}</span>
+              <div
+                key={s}
+                className="flex items-center gap-3.5 rounded-2xl border border-white/15 bg-white/[0.06] p-5 transition-colors hover:border-[#5B7BFF]/60 hover:bg-white/[0.09]"
+              >
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-[#1C2BFF]/20 text-[#7C97FF]">
+                  <Check className="w-4 h-4" />
+                </div>
+                <span className="font-display font-bold text-white">{s}</span>
               </div>
             ))}
           </div>
@@ -200,23 +280,34 @@ export default async function HealthcareLandingPage() {
       </section>
 
       {/* AI */}
-      <section className="px-5 py-16 sm:py-24">
+      <section className="px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl">
           <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Healthcare AI</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">AI with people still accountable.</h2>
-            <p className="mt-4 text-lg leading-7 text-[#4A5670]">
-              In healthcare, AI should not replace expert judgment. We build bounded workflows where the system drafts, classifies, retrieves or suggests, and an authorised person stays responsible for consequential decisions.
-            </p>
+            <div className="max-w-3xl">
+              <EyebrowPill className="mb-4">HEALTHCARE AI</EyebrowPill>
+              <ScrollRevealText
+                text="AI with people still accountable."
+                className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+              />
+              <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#4A5670]">
+                In healthcare, AI should not replace expert judgment. We build bounded workflows where the system drafts, classifies, retrieves or suggests, and an authorised person stays responsible for consequential decisions.
+              </p>
+            </div>
+            <AiReviewDoodle className="mx-auto w-full max-w-sm" />
           </div>
-          <AiReviewDoodle className="mx-auto w-full max-w-sm" />
-          </div>
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
-            {aiPrinciples.map(([title, text]) => (
-              <div key={title} className="rounded-3xl border border-[#E3E8F2] bg-gradient-to-b from-[#F7F9FF] to-white p-6">
-                <h3 className="font-display text-xl font-bold tracking-tight">{title}</h3>
-                <p className="mt-2 text-[15px] leading-6 text-[#5D6980]">{text}</p>
+          <div className="mt-12 grid gap-5 md:grid-cols-3">
+            {aiPrinciples.map(([title, text], idx) => (
+              <div
+                key={title}
+                className="brand-card-glow rounded-3xl border border-gray-200/80 p-7"
+              >
+                <span className="font-label text-[11px] font-semibold uppercase tracking-[0.16em] text-[#1C2BFF]">
+                  0{idx + 1} / PRINCIPLE
+                </span>
+                <h3 className="mt-3 font-display text-xl font-bold tracking-tight text-[#0B0F19]">
+                  {title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#4A5670]">{text}</p>
               </div>
             ))}
           </div>
@@ -224,21 +315,34 @@ export default async function HealthcareLandingPage() {
       </section>
 
       {/* How we work */}
-      <section className="bg-[#F5F7FC] px-5 py-16 sm:py-24">
+      <section className="bg-[#F2F5FC]/70 border-y border-gray-200/70 px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">How we work</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Start small, prove the hard part first.</h2>
+          <div className="max-w-3xl mb-12">
+            <EyebrowPill className="mb-4">HOW WE WORK</EyebrowPill>
+            <ScrollRevealText
+              text="Start small, prove the hard part first."
+              className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+            />
           </div>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map(([num, title, text], i) => {
               const Doodle = StepDoodles[i];
               return (
-              <div key={num} className="flex flex-col rounded-3xl border border-[#E3E8F2] bg-white p-6">
-                <div className="flex items-start justify-between"><span className="font-display text-3xl font-extrabold text-[#1C2BFF]">{num}</span><Doodle /></div>
-                <h3 className="mt-4 font-display text-xl font-bold">{title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#6B7891]">{text}</p>
-              </div>
+                <div
+                  key={num}
+                  className="flex flex-col rounded-3xl border border-gray-200/80 bg-white/95 backdrop-blur-sm p-6 sm:p-7"
+                >
+                  <div className="flex items-start justify-between">
+                    <span className="font-display text-3xl font-extrabold text-[#1C2BFF] tabular-nums">
+                      {num}
+                    </span>
+                    <Doodle />
+                  </div>
+                  <h3 className="mt-4 font-display text-xl font-bold text-[#0B0F19]">
+                    {title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#4A5670]">{text}</p>
+                </div>
               );
             })}
           </div>
@@ -247,19 +351,29 @@ export default async function HealthcareLandingPage() {
 
       {/* Published healthcare sub-pages */}
       {liveSolutions.length > 0 && (
-        <section className="px-5 py-16 sm:py-24">
+        <section className="px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
           <div className="mx-auto max-w-7xl">
-            <div className="mb-11 max-w-3xl">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Healthcare solutions</p>
-              <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Explore by product type.</h2>
+            <div className="mb-12 max-w-3xl">
+              <EyebrowPill className="mb-4">HEALTHCARE SOLUTIONS</EyebrowPill>
+              <ScrollRevealText
+                text="Explore by product type."
+                className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+              />
             </div>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {liveSolutions.map((s) => (
-                <Link key={s.slug} href={live.get(s.slug)!} className="group/card rounded-2xl border border-[#E8ECF4] bg-[#FAFBFF] p-5 transition hover:-translate-y-0.5 hover:border-[#AAB8FF] hover:bg-white hover:shadow-lg">
-                  <h3 className="font-display text-lg font-bold tracking-tight">{s.title}</h3>
-                  <p className="mt-2 text-[15px] leading-6 text-[#5D6980]">{s.text}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[#1C2BFF]">
-                    Learn more <ArrowRight size={15} className="transition-transform group-hover/card:translate-x-1" />
+                <Link
+                  key={s.slug}
+                  href={live.get(s.slug)!}
+                  className="group/card flex flex-col rounded-2xl border border-gray-200/80 bg-white/95 backdrop-blur-sm p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1C2BFF]/60 hover:shadow-[0_18px_40px_-24px_rgba(28,43,255,0.24)]"
+                >
+                  <h3 className="font-display text-lg font-bold tracking-tight text-[#0B0F19] group-hover/card:text-[#1C2BFF] transition-colors">
+                    {s.title}
+                  </h3>
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#4A5670]">{s.text}</p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF]">
+                    Learn more
+                    <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/card:translate-x-1" />
                   </span>
                 </Link>
               ))}
@@ -268,67 +382,93 @@ export default async function HealthcareLandingPage() {
         </section>
       )}
 
-      {/* Security */}
-      <section className="px-5 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl rounded-3xl border border-[#E3E8F2] bg-white p-7 sm:p-10">
+      {/* Security callout (Sleek Dark Card) */}
+      <section className="px-5 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl rounded-3xl bg-[#0B0F19] text-white border border-white/10 p-7 sm:p-10 shadow-[0_24px_60px_-34px_rgba(11,15,25,0.55)]">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="max-w-3xl">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Security and privacy</p>
-              <h2 className="mt-3 font-display text-2xl font-bold tracking-tight sm:text-4xl">Responsibilities agreed before any data moves.</h2>
-              <p className="mt-4 leading-7 text-[#5D6980]">
+              <EyebrowPill tone="dark" className="mb-4">SECURITY &amp; PRIVACY</EyebrowPill>
+              <h2 className="font-display text-2xl sm:text-4xl font-extrabold tracking-[-0.03em] text-white">
+                Responsibilities agreed before any data moves.
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-[#CBD5E1]">
                 We plan access control, audit logging, encryption and data handling as part of the architecture, agree who is responsible for what during the workflow review, and build and test with synthetic data wherever we can.
               </p>
             </div>
-            <Link href="/hipaa-compliance" className="inline-flex items-center gap-2 self-start rounded-full border border-[#D5DCEB] px-5 py-3 text-sm font-semibold transition hover:border-[#AAB8FF]">
-              Healthcare data engineering <ArrowRight size={16} className="text-[#1C2BFF]" />
+            <Link
+              href="/hipaa-compliance"
+              className="group inline-flex items-center gap-2 self-start rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] px-6 py-3.5 text-sm font-semibold text-white transition-colors"
+            >
+              Healthcare data engineering
+              <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="px-5 pb-16 sm:pb-24">
-        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+      <section className="px-5 sm:px-6 lg:px-8 py-20 sm:py-28">
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] items-start">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">FAQ</p>
-            <h2 className="mt-3 font-display text-3xl font-bold sm:text-5xl">Questions about healthcare software.</h2>
-            <p className="mt-4 text-[#6B7891]">
-              Something else? <Link className="font-semibold text-[#1C2BFF]" href="/contact-us">Ask an engineer.</Link>
+            <EyebrowPill className="mb-4">COMMON QUESTIONS</EyebrowPill>
+            <ScrollRevealText
+              text="Questions about healthcare software."
+              className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+            />
+            <p className="mt-4 text-base text-[#4A5670]">
+              Something else?{' '}
+              <Link className="font-semibold text-[#1C2BFF] hover:underline" href="/contact-us">
+                Ask an engineer.
+              </Link>
             </p>
           </div>
-          <div className="divide-y divide-[#E3E8F2] border-y border-[#E3E8F2]">
-            {faqs.map(([question, answer]) => (
-              <details key={question} className="group py-5">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
-                  {question}
-                  <ArrowRight className="shrink-0 text-[#1C2BFF] transition-transform group-open:rotate-90" size={17} />
-                </summary>
-                <p className="max-w-3xl pt-3 pr-8 text-[15px] leading-7 text-[#5D6980]">{answer}</p>
-              </details>
-            ))}
-          </div>
+          <TemplateFaqList items={faqs} />
         </div>
       </section>
 
       {/* CTA */}
-      <section id="contact" className="px-5 pb-16 sm:pb-24">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#1C2BFF] via-[#394DFF] to-[#7590FF] px-7 py-12 text-white sm:px-12 sm:py-16">
-          <div className="max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/75">Show us the workflow</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Tell us what your healthcare product needs next.</h2>
-            <p className="mt-4 max-w-2xl leading-7 text-white/90">
-              An integration your customers keep asking for, an AI feature on the roadmap, or a module that needs modernising. Talk it through with an engineer and get a practical next step.
-            </p>
-            <ul className="mt-6 grid gap-2 text-sm text-white/95 sm:grid-cols-2">
-              {['Senior engineering input from the first call', 'Fixed-scope sprint before a larger commitment', 'NDA available when needed', 'No obligation to proceed'].map((item) => (
-                <li className="flex items-center gap-2" key={item}><Check size={16} />{item}</li>
-              ))}
-            </ul>
-            <Link href="/contact-us" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-[#1725D9] transition hover:bg-[#EEF1FF]">
-              Discuss your HealthTech product <ArrowUpRight size={17} />
-            </Link>
-          </div>
-          <ConversationDoodle className="pointer-events-none absolute bottom-10 right-10 hidden w-64 lg:block xl:w-72" />
+      <section id="contact" className="px-5 sm:px-6 lg:px-8 pb-20 sm:pb-28">
+        <div className="mx-auto max-w-7xl">
+          <ScrollPanel tone="gradient" className="relative px-7 py-12 sm:px-14 sm:py-16">
+            <div className="max-w-3xl relative z-10">
+              <EyebrowPill tone="dark" className="mb-4">SHOW US THE WORKFLOW</EyebrowPill>
+              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-white">
+                Tell us what your healthcare product needs next.
+              </h2>
+              <p className="mt-4 max-w-2xl text-base sm:text-lg leading-relaxed text-white/90">
+                An integration your customers keep asking for, an AI feature on the roadmap, or a module that needs modernising. Talk it through with an engineer and get a practical next step.
+              </p>
+              <ul className="mt-7 grid gap-2.5 text-sm text-white/95 sm:grid-cols-2">
+                {[
+                  'Senior engineering input from the first call',
+                  'Fixed-scope sprint before a larger commitment',
+                  'NDA available when needed',
+                  'No obligation to proceed',
+                ].map((item) => (
+                  <li className="flex items-center gap-2.5" key={item}>
+                    <Check className="w-4 h-4 shrink-0 text-white" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-9 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/contact-us"
+                  className="group inline-flex items-center gap-2 rounded-full bg-white hover:bg-[#EEF2FF] px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-colors"
+                >
+                  Discuss your HealthTech product
+                  <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </Link>
+                <Link
+                  href="/schedule-call"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 hover:bg-white/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors"
+                >
+                  Book a call
+                </Link>
+              </div>
+            </div>
+            <ConversationDoodle className="pointer-events-none absolute bottom-10 right-10 hidden w-64 lg:block xl:w-72" />
+          </ScrollPanel>
         </div>
       </section>
     </main>

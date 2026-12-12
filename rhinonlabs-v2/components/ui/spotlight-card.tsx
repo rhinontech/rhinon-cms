@@ -1,17 +1,16 @@
-"use client";
+'use client';
 
-import { useMotionTemplate, useMotionValue, motion } from "motion/react";
-import { cn } from "@/lib/utils";
+import { motion, useMotionTemplate, useMotionValue } from 'motion/react';
+import { cn } from '@/lib/utils';
 
 /**
- * Aceternity-style card spotlight: a radial glow that follows the cursor.
- * Wraps the site's standard glass card styling.
+ * Light-mode landing-aligned card with a subtle brand-blue cursor glow.
  */
 export function SpotlightCard({
   children,
   className,
   radius = 320,
-  color = "rgba(28, 43, 255, 0.18)",
+  color = 'rgba(28, 43, 255, 0.08)',
 }: {
   children: React.ReactNode;
   className?: string;
@@ -29,9 +28,12 @@ export function SpotlightCard({
         x.set(e.clientX - r.left);
         y.set(e.clientY - r.top);
       }}
-      onMouseLeave={() => { x.set(-radius); y.set(-radius); }}
+      onMouseLeave={() => {
+        x.set(-radius);
+        y.set(-radius);
+      }}
       className={cn(
-        "group/spotlight relative overflow-hidden rounded-2xl bg-color-card border border-border/7 shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)]",
+        'group/spotlight relative overflow-hidden rounded-3xl bg-white border border-gray-200/80 shadow-[0_12px_36px_-28px_rgba(11,15,25,0.22)] hover:border-[#1C2BFF]/50 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.28)] transition-all duration-300',
         className,
       )}
     >

@@ -5,12 +5,15 @@ import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import type { SolutionPageData } from "@/types/solutionPage";
 import type { SharedData } from "@/types/servicePage";
 import SolutionLeadForm from "./SolutionLeadForm";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 import {
+  SplitHeroTitle,
   TemplateFaqList,
   TemplateInteractiveSteps,
   TemplateProjectSlider,
-  TemplateSpotlightCard,
   TemplateTestimonialSlider,
+  TemplateSpotlightCard,
 } from "./TemplateInteractiveUI";
 
 const filled = (x: unknown): boolean =>
@@ -21,38 +24,65 @@ const items = <T,>(a?: T[] | null): T[] => (a ?? []).filter(filled);
 const ini = (n: string) => n.split(" ").map((w) => w[0]).slice(0, 2).join("");
 const CAT: Record<string, string> = { solutions: "Solutions", healthcare: "Healthcare", "ai-ml": "AI Solutions" };
 
-const pal = (d: boolean) => ({
-  h: d ? "text-white" : "text-[#0B0F19]",
-  p: d ? "text-[#A3B8CC]" : "text-[#4A5670]",
-  ac: d ? "text-[#8FA6FF]" : "text-[#1C2BFF]",
-  ghost: d ? "border-[#2A3555] text-white hover:bg-white/5" : "border-[#CBD5E1] text-[#0B0F19] hover:bg-[#F2F5FC]",
-  tint: d ? "bg-[#0F1626]/90 border-[#1F2A44]" : "bg-white/88 backdrop-blur-md border-[#E3E8F2]",
-});
-
-function Btn({ href, d, ghost, children }: { href: string; d?: boolean; ghost?: boolean; children: ReactNode }) {
+function Btn({
+  href,
+  ghost,
+  dark,
+  children,
+}: {
+  href: string;
+  ghost?: boolean;
+  dark?: boolean;
+  children: ReactNode;
+}) {
   const cls = `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 ${
-    ghost ? `border ${pal(!!d).ghost}` : "bg-[#1C2BFF] hover:bg-[#1522D9] text-white shadow-sm"
+    ghost
+      ? dark
+        ? "bg-white/10 hover:bg-white/15 border border-white/20 text-white"
+        : "bg-white/90 backdrop-blur-sm hover:bg-white border border-gray-200/90 text-[#0B0F19]"
+      : "bg-[#1C2BFF] hover:bg-[#1522D9] text-white shadow-[0_12px_28px_-14px_rgba(28,43,255,0.6)]"
   }`;
   return href.startsWith("/") || href.startsWith("#")
     ? <Link href={href} className={cls}>{children}</Link>
     : <a href={href} className={cls} target="_blank" rel="noopener noreferrer">{children}</a>;
 }
 
-function Banner({ d, text, cta, href = "#contact" }: { d: boolean; text: string; cta: string; href?: string }) {
+function Banner({
+  text,
+  cta,
+  href = "#contact",
+  dark = false,
+}: {
+  text: string;
+  cta: string;
+  href?: string;
+  dark?: boolean;
+}) {
   return (
-    <div className={`mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border p-6 ${pal(d).tint}`}>
-      <p className={`max-w-2xl text-base font-semibold ${pal(d).h}`}>{text}</p>
-      <Btn href={href} d={d}>{cta}</Btn>
+    <div
+      className={`mt-10 flex flex-wrap items-center justify-between gap-4 rounded-3xl border p-6 sm:p-7 ${
+        dark
+          ? "border-white/15 bg-white/[0.06]"
+          : "border-white/10 bg-[#0B0F19] text-white shadow-[0_24px_60px_-34px_rgba(11,15,25,0.55)]"
+      }`}
+    >
+      <p className="max-w-2xl font-display text-lg font-extrabold tracking-[-0.02em] text-white">
+        {text}
+      </p>
+      <Btn href={href}>{cta}</Btn>
     </div>
   );
 }
 
-function Checks({ d, list }: { d: boolean; list: string[] }) {
+function Checks({ list, dark = false }: { list: string[]; dark?: boolean }) {
   return (
-    <ul className={`mt-3 space-y-2 text-sm ${pal(d).p}`}>
+    <ul className={`mt-3 space-y-2.5 text-sm ${dark ? "text-[#CBD5E1]" : "text-[#4A5670]"}`}>
       {items(list).map((i) => (
         <li key={i} className="flex items-start gap-2.5">
-          <Check className={`w-4 h-4 shrink-0 mt-0.5 ${pal(d).ac}`} aria-hidden="true" />
+          <Check
+            className={`w-4 h-4 shrink-0 mt-0.5 ${dark ? "text-[#7C97FF]" : "text-[#1C2BFF]"}`}
+            aria-hidden="true"
+          />
           <span>{i}</span>
         </li>
       ))}
@@ -61,21 +91,40 @@ function Checks({ d, list }: { d: boolean; list: string[] }) {
 }
 
 const Grid = ({ cols = 3, children }: { cols?: 2 | 3 | 4; children: ReactNode }) => (
-  <div className={`grid gap-5 sm:grid-cols-2 ${cols === 3 ? "lg:grid-cols-3" : cols === 4 ? "lg:grid-cols-4" : ""}`}>{children}</div>
+  <div className={`grid gap-6 sm:grid-cols-2 ${cols === 3 ? "lg:grid-cols-3" : cols === 4 ? "lg:grid-cols-4" : ""}`}>
+    {children}
+  </div>
 );
 
-function Card({ d, title, text, children }: { d: boolean; title?: string; text?: string; children?: ReactNode }) {
-  const p = pal(d);
+function Card({
+  title,
+  text,
+  dark = false,
+  children,
+}: {
+  title?: string;
+  text?: string;
+  dark?: boolean;
+  children?: ReactNode;
+}) {
   return (
-    <TemplateSpotlightCard dark={d} className="p-6 sm:p-7">
-      {title && <h3 className={`font-display text-lg font-bold tracking-tight ${p.h}`}>{title}</h3>}
-      {text && <p className={`mt-2 text-[15px] leading-7 ${p.p}`}>{text}</p>}
+    <TemplateSpotlightCard dark={dark} className="p-7">
+      {title && (
+        <h3 className={`font-display text-lg font-extrabold tracking-[-0.02em] ${dark ? "text-white" : "text-[#0B0F19]"}`}>
+          {title}
+        </h3>
+      )}
+      {text && (
+        <p className={`mt-2 text-sm sm:text-[15px] leading-relaxed ${dark ? "text-[#CBD5E1]" : "text-[#4A5670]"}`}>
+          {text}
+        </p>
+      )}
       {children}
     </TemplateSpotlightCard>
   );
 }
 
-type Sec = { key: string; eyebrow?: string; title: string; intro?: string; body: (d: boolean) => ReactNode };
+type Sec = { key: string; eyebrow?: string; title: string; intro?: string; dark?: boolean; body: (dark: boolean) => ReactNode };
 
 export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageData; shared: SharedData }) {
   const wa = `https://wa.me/${shared.contact.whatsapp}`;
@@ -85,55 +134,55 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const answers = items(s.answers);
   add(answers.length, {
     key: "answers",
-    eyebrow: "In brief",
+    eyebrow: "In Brief",
     title: s.answersTitle || `${s.nav}, ${inAnswers(answers.length)}`,
-    body: (d) => {
-      const p = pal(d);
-      return (
-        <>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {answers.map((a, idx) => (
-              <TemplateSpotlightCard key={a.title} dark={d} className="p-6">
-                <div className="space-y-2">
-                  <span className={`font-label text-[11px] font-semibold tabular-nums ${p.ac}`}>
-                    {String(idx + 1).padStart(2, "0")}
-                  </span>
-                  <h3 className={`font-display text-lg font-bold tracking-tight ${p.h}`}>{a.title}</h3>
-                  <p className={`text-sm leading-relaxed ${p.p}`}>{a.text}</p>
-                </div>
-              </TemplateSpotlightCard>
-            ))}
-          </div>
-          <div className={`mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border p-5 sm:p-6 ${p.tint}`}>
-            <div className="flex items-center gap-3.5">
-              <span className="grid h-13 w-13 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] font-bold text-white shrink-0">
-                {shared.founder.photo ? (
-                  <img src={shared.founder.photo} alt={shared.founder.name} referrerPolicy="no-referrer" className="h-full w-full object-cover" />
-                ) : (
-                  ini(shared.founder.name)
+    body: () => (
+      <>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {answers.map((a, idx) => (
+            <TemplateSpotlightCard key={a.title} className="p-7">
+              <div className="space-y-2.5">
+                <span className="font-label text-xs font-semibold tabular-nums text-[#1C2BFF]">
+                  {String(idx + 1).padStart(2, "0")}
+                </span>
+                <h3 className="font-display text-lg font-extrabold tracking-[-0.02em] text-[#0B0F19]">
+                  {a.title}
+                </h3>
+                <p className="text-sm sm:text-[15px] leading-relaxed text-[#4A5670]">{a.text}</p>
+              </div>
+            </TemplateSpotlightCard>
+          ))}
+        </div>
+
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-[#0B0F19] text-white border border-white/10 shadow-[0_24px_60px_-34px_rgba(11,15,25,0.55)] p-6 sm:p-7">
+          <div className="flex items-center gap-3.5">
+            <span className="grid h-12 w-12 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] font-bold text-white shrink-0 ring-2 ring-white/15">
+              {shared.founder.photo ? (
+                <img src={shared.founder.photo} alt={shared.founder.name} referrerPolicy="no-referrer" className="h-full w-full object-cover" />
+              ) : (
+                ini(shared.founder.name)
+              )}
+            </span>
+            <div>
+              <div className="font-display font-bold text-sm text-white">{shared.founder.name}</div>
+              <div className="text-xs text-[#CBD5E1]">
+                {shared.founder.role}
+                {shared.founder.linkedin && (
+                  <>
+                    {" · "}
+                    <a href={shared.founder.linkedin} className="text-[#7C97FF] hover:underline">LinkedIn</a>
+                  </>
                 )}
-              </span>
-              <div>
-                <div className={`font-semibold text-sm ${p.h}`}>{shared.founder.name}</div>
-                <div className={`text-xs ${p.p}`}>
-                  {shared.founder.role}
-                  {shared.founder.linkedin && (
-                    <>
-                      {" · "}
-                      <a href={shared.founder.linkedin} className={`${p.ac} hover:underline`}>LinkedIn</a>
-                    </>
-                  )}
-                </div>
               </div>
             </div>
-            <div className="flex flex-wrap gap-3">
-              <Btn href="#contact" d={d}>{s.hero.ctaLabel || "Get my quote"}</Btn>
-              <Btn href={wa} d={d} ghost>Chat on WhatsApp</Btn>
-            </div>
           </div>
-        </>
-      );
-    },
+          <div className="flex flex-wrap gap-3">
+            <Btn href="#contact">{s.hero.ctaLabel || "Get My Quote"}</Btn>
+            <Btn href={wa} ghost dark>Chat on WhatsApp</Btn>
+          </div>
+        </div>
+      </>
+    ),
   });
 
   const ov = s.overview;
@@ -141,12 +190,12 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     key: "overview",
     eyebrow: "Overview",
     title: ov?.title ?? "",
-    body: (d) => (
+    body: () => (
       <>
         {items(ov?.paragraphs).map((t, i) => (
-          <p key={i} className={`mb-4 max-w-3xl leading-relaxed ${pal(d).p}`}>{t}</p>
+          <p key={i} className="mb-4 max-w-3xl text-base sm:text-lg leading-relaxed text-[#4A5670]">{t}</p>
         ))}
-        {filled(ov?.callout) && <Banner d={d} text={ov!.callout!.text} cta={ov!.callout!.cta} />}
+        {filled(ov?.callout) && <Banner text={ov!.callout!.text} cta={ov!.callout!.cta} />}
       </>
     ),
   });
@@ -154,22 +203,22 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const tr = s.tracks, trItems = items(tr?.items);
   add(trItems.length, {
     key: "tracks",
-    eyebrow: "Two ways in",
+    eyebrow: "Two Ways In",
     title: tr?.title ?? "",
     intro: tr?.intro,
-    body: (d) => (
+    body: () => (
       <Grid cols={2}>
         {trItems.map((t) => (
-          <Card key={t.title} d={d}>
-            <div className={`text-xs font-semibold uppercase tracking-wider ${pal(d).ac}`}>{t.label}</div>
-            <h3 className={`mt-1.5 font-display text-xl font-bold ${pal(d).h}`}>{t.title}</h3>
-            <p className={`mt-2 text-sm italic ${pal(d).p}`}>{t.problem}</p>
-            <Checks d={d} list={t.bullets} />
-            <p className={`mt-4 pt-3 border-t ${d ? "border-[#1F2A44]" : "border-[#E3E8F2]"} text-sm font-semibold ${pal(d).h}`}>
-              Success metric: <span className="font-normal">{t.success}</span>
+          <Card key={t.title}>
+            <div className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">{t.label}</div>
+            <h3 className="mt-2 font-display text-xl font-extrabold tracking-[-0.02em] text-[#0B0F19]">{t.title}</h3>
+            <p className="mt-2 text-sm italic text-[#4A5670]">{t.problem}</p>
+            <Checks list={t.bullets} />
+            <p className="mt-5 pt-4 border-t border-gray-100 text-sm font-semibold text-[#0B0F19]">
+              Success metric: <span className="font-normal text-[#4A5670]">{t.success}</span>
             </p>
             {t.cta && (
-              <Link href="#contact" className={`mt-3 inline-flex items-center gap-1.5 text-sm font-semibold ${pal(d).ac} hover:underline`}>
+              <Link href="#contact" className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline">
                 {t.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             )}
@@ -182,32 +231,27 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const ba = s.beforeAfter, baRows = items(ba?.rows);
   add(baRows.length, {
     key: "beforeAfter",
-    eyebrow: "What changes",
+    eyebrow: "What Changes",
     title: ba?.title ?? "",
     intro: ba?.intro,
-    body: (d) => (
-      <div className={`overflow-x-auto rounded-2xl border ${pal(d).tint}`}>
+    body: () => (
+      <div className="overflow-x-auto rounded-3xl border border-gray-200/80 bg-white/95 backdrop-blur-sm">
         <table className="w-full min-w-[640px] text-left text-sm">
           <thead>
-            <tr>
-              <th className={`p-4 font-display ${pal(d).h}`}>Step</th>
-              <th className={`p-4 font-display ${pal(d).h}`}>Today</th>
-              <th className="bg-[#1C2BFF] p-4 font-display text-white">With {ba?.withLabel || s.nav}</th>
+            <tr className="bg-[#F8FAFF]">
+              <th className="p-5 font-display font-extrabold text-[#0B0F19]">Step</th>
+              <th className="p-5 font-display font-extrabold text-[#0B0F19]">Today</th>
+              <th className="bg-[#1C2BFF] p-5 font-display font-extrabold text-white">With {ba?.withLabel || s.nav}</th>
             </tr>
           </thead>
           <tbody>
             {baRows.map((r) => (
-              <tr
-                key={r.step}
-                className={`border-t transition-colors ${
-                  d ? "border-[#1F2A44] hover:bg-white/[0.03]" : "border-[#E3E8F2] hover:bg-[#F7F9FF]"
-                }`}
-              >
-                <td className={`p-4 font-semibold ${pal(d).h}`}>{r.step}</td>
-                <td className={`p-4 ${pal(d).p}`}>{r.today}</td>
-                <td className={`p-4 ${pal(d).h}`}>
+              <tr key={r.step} className="border-t border-gray-200/70 hover:bg-[#F8FAFF] transition-colors">
+                <td className="p-5 font-semibold text-[#0B0F19]">{r.step}</td>
+                <td className="p-5 text-[#4A5670]">{r.today}</td>
+                <td className="p-5 text-[#0B0F19]">
                   <span className="inline-flex items-start gap-2">
-                    <Check className={`w-4 h-4 shrink-0 mt-0.5 ${pal(d).ac}`} aria-hidden="true" />
+                    <Check className="w-4 h-4 shrink-0 mt-0.5 text-[#1C2BFF]" aria-hidden="true" />
                     <span>{r.withUs}</span>
                   </span>
                 </td>
@@ -222,12 +266,11 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const hw = s.howItWorks, hwSteps = items(hw?.steps);
   add(hwSteps.length, {
     key: "how",
-    eyebrow: "How it works",
+    eyebrow: "How It Works",
     title: hw?.title ?? "",
     intro: hw?.intro,
-    body: (d) => (
+    body: () => (
       <TemplateInteractiveSteps
-        dark={d}
         columns={4}
         items={hwSteps.map((st) => ({
           stepLabel: st.label,
@@ -244,16 +287,16 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     eyebrow: "Workflows",
     title: wf?.title ?? "",
     intro: wf?.intro,
-    body: (d) => (
+    body: () => (
       <Grid>
         {wfItems.map((w) => (
-          <Card key={w.title} d={d}>
-            {w.tag && <div className={`text-xs font-semibold uppercase tracking-wider ${pal(d).ac}`}>{w.tag}</div>}
-            <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{w.title}</h3>
+          <Card key={w.title}>
+            {w.tag && <div className="font-label text-[11px] uppercase tracking-[0.14em] text-[#1C2BFF]">{w.tag}</div>}
+            <h3 className="mt-2 font-display text-lg font-extrabold text-[#0B0F19]">{w.title}</h3>
             {([["Software", w.software], ["Your team", w.team], ["Watch", w.watch]] as const).map(([k, v]) =>
               v ? (
-                <p key={k} className={`mt-3 text-sm ${pal(d).p}`}>
-                  <b className={pal(d).h}>{k}: </b>{v}
+                <p key={k} className="mt-3 text-sm text-[#4A5670]">
+                  <b className="text-[#0B0F19]">{k}: </b>{v}
                 </p>
               ) : null,
             )}
@@ -266,23 +309,23 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const cp = s.capabilities, cpItems = items(cp?.items);
   add(cpItems.length, {
     key: "capabilities",
-    eyebrow: "What it handles",
+    eyebrow: "What It Handles",
     title: cp?.title ?? "",
     intro: cp?.intro,
-    body: (d) => (
+    body: () => (
       <>
         <Grid>
           {cpItems.map((c) => (
-            <Card key={c.title} d={d} title={c.title} text={c.text}>
+            <Card key={c.title} title={c.title} text={c.text}>
               {c.linkLabel && c.linkHref && (
-                <Link href={c.linkHref} className={`mt-3 inline-flex items-center gap-1.5 text-sm font-semibold ${pal(d).ac} hover:underline`}>
+                <Link href={c.linkHref} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline">
                   {c.linkLabel} <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               )}
             </Card>
           ))}
         </Grid>
-        {filled(cp?.banner) && <Banner d={d} text={cp!.banner!.text} cta={cp!.banner!.cta} />}
+        {filled(cp?.banner) && <Banner text={cp!.banner!.text} cta={cp!.banner!.cta} />}
       </>
     ),
   });
@@ -290,28 +333,28 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const cs = items(s.caseStudies);
   add(cs.length, {
     key: "cases",
-    eyebrow: "Case studies",
+    eyebrow: "Case Studies",
     title: "Products our engineers built, and who stays in charge.",
-    body: (d) => (
+    body: () => (
       <Grid>
         {cs.map((c) => (
-          <Card key={c.title} d={d}>
+          <Card key={c.title}>
             {c.image && (
-              <div className="mb-4 aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#F2F5FC]">
+              <div className="mb-5 aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#F2F5FC]">
                 <img src={c.image} alt={c.title} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
               </div>
             )}
-            <div className={`text-xs font-semibold uppercase tracking-wider ${pal(d).ac}`}>{c.tag}</div>
-            <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{c.title}</h3>
+            <div className="font-label text-[11px] uppercase tracking-[0.14em] text-[#1C2BFF]">{c.tag}</div>
+            <h3 className="mt-2 font-display text-lg font-extrabold text-[#0B0F19]">{c.title}</h3>
             {([["The problem", c.problem], ["What we built", c.built], ["Who stays in charge", c.human]] as const).map(([k, v]) =>
               v ? (
-                <p key={k} className={`mt-3 text-sm ${pal(d).p}`}>
-                  <b className={pal(d).h}>{k}: </b>{v}
+                <p key={k} className="mt-3 text-sm text-[#4A5670]">
+                  <b className="text-[#0B0F19]">{k}: </b>{v}
                 </p>
               ) : null,
             )}
             {c.url && (
-              <Link href={c.url} className={`mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${pal(d).ac} hover:underline`}>
+              <Link href={c.url} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline">
                 Read the case study <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             )}
@@ -324,12 +367,11 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const dl = s.delivery, dlStages = items(dl?.stages);
   add(dlStages.length, {
     key: "delivery",
-    eyebrow: "How we deliver",
+    eyebrow: "How We Deliver",
     title: dl?.title ?? "",
     intro: dl?.intro,
-    body: (d) => (
+    body: () => (
       <TemplateInteractiveSteps
-        dark={d}
         columns={5}
         items={dlStages.map((st, i) => ({
           stepLabel: `Stage ${String(i + 1).padStart(2, "0")}`,
@@ -347,24 +389,27 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     eyebrow: "Compliance",
     title: co?.title ?? "",
     intro: co?.intro,
-    body: (d) => (
+    dark: true,
+    body: (dark) => (
       <>
         <Grid cols={2}>
           {coCards.map((c, i) => (
-            <Card key={c.title} d={d}>
-              <div className={`font-label text-xs font-bold tabular-nums ${pal(d).ac}`}>{String(i + 1).padStart(2, "0")}</div>
-              <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{c.title}</h3>
-              <p className={`mt-2 text-sm leading-relaxed ${pal(d).p}`}>{c.text}</p>
+            <Card key={c.title} dark={dark}>
+              <div className="font-label text-xs font-bold tabular-nums text-[#7C97FF]">{String(i + 1).padStart(2, "0")}</div>
+              <h3 className="mt-2 font-display text-lg font-extrabold text-white">{c.title}</h3>
+              <p className="mt-2 text-sm sm:text-[15px] leading-relaxed text-[#CBD5E1]">{c.text}</p>
             </Card>
           ))}
         </Grid>
         {filled(co?.wontDo) && (
-          <div className="mt-8 rounded-2xl border border-dashed border-[#1C2BFF]/60 p-6">
-            <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{co!.wontDo!.title || "What we will not do"}</h3>
-            <Checks d={d} list={co!.wontDo!.items} />
+          <div className="mt-8 rounded-3xl border border-dashed border-[#5B7BFF]/45 bg-white/[0.05] p-7">
+            <h3 className="font-display text-lg font-extrabold text-white">
+              {co!.wontDo!.title || "What we will not do"}
+            </h3>
+            <Checks list={co!.wontDo!.items} dark />
           </div>
         )}
-        {co?.cta && <div className="mt-6"><Btn href="#contact" d={d}>{co.cta}</Btn></div>}
+        {co?.cta && <div className="mt-6"><Btn href="#contact">{co.cta}</Btn></div>}
       </>
     ),
   });
@@ -372,14 +417,14 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const ig = s.integrity, igCols = items(ig?.columns);
   add(igCols.length, {
     key: "integrity",
-    eyebrow: "Safety and trust",
+    eyebrow: "Safety & Trust",
     title: ig?.title ?? "",
     intro: ig?.intro,
-    body: (d) => (
+    body: () => (
       <Grid cols={4}>
         {igCols.map((c) => (
-          <Card key={c.heading} d={d} title={c.heading}>
-            <Checks d={d} list={c.bullets} />
+          <Card key={c.heading} title={c.heading}>
+            <Checks list={c.bullets} />
           </Card>
         ))}
       </Grid>
@@ -389,28 +434,28 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const op = s.options, opItems = items(op?.items);
   add(opItems.length, {
     key: "options",
-    eyebrow: "Build or buy",
+    eyebrow: "Build or Buy",
     title: op?.title ?? "",
     intro: op?.intro,
-    body: (d) => (
+    body: () => (
       <>
         <Grid>
           {opItems.map((o) => (
-            <Card key={o.title} d={d}>
-              <div className={`text-xs font-semibold uppercase tracking-wider ${pal(d).ac}`}>{o.tag}</div>
-              <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{o.title}</h3>
-              <p className={`mt-2 text-sm ${pal(d).p}`}>{o.when}</p>
+            <Card key={o.title}>
+              <div className="font-label text-[11px] uppercase tracking-[0.14em] text-[#1C2BFF]">{o.tag}</div>
+              <h3 className="mt-2 font-display text-lg font-extrabold text-[#0B0F19]">{o.title}</h3>
+              <p className="mt-2 text-sm text-[#4A5670]">{o.when}</p>
               {([["We add", o.adds], ["Watch for", o.watch], ["Best for", o.best]] as const).map(([k, v]) =>
                 v ? (
-                  <p key={k} className={`mt-2.5 text-sm ${pal(d).p}`}>
-                    <b className={pal(d).h}>{k}: </b>{v}
+                  <p key={k} className="mt-2.5 text-sm text-[#4A5670]">
+                    <b className="text-[#0B0F19]">{k}: </b>{v}
                   </p>
                 ) : null,
               )}
             </Card>
           ))}
         </Grid>
-        {op?.note && <p className={`mt-6 text-sm ${pal(d).p}`}>{op.note}</p>}
+        {op?.note && <p className="mt-6 text-sm text-[#4A5670]">{op.note}</p>}
       </>
     ),
   });
@@ -418,12 +463,13 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const projects = items(shared.projects);
   add(projects.length, {
     key: "projects",
-    eyebrow: "In production",
+    eyebrow: "In Production",
     title: "Products we have shipped, and the numbers behind them.",
-    body: (d) => (
+    dark: true,
+    body: (dark) => (
       <>
-        <TemplateProjectSlider projects={projects} dark={d} />
-        <Banner d={d} text="Want to see a build like yours?" cta="Book a walkthrough" />
+        <TemplateProjectSlider projects={projects} dark={dark} align="6xl" />
+        <Banner text="Want to see a build like yours?" cta="Book a Walkthrough" dark={dark} />
       </>
     ),
   });
@@ -431,9 +477,9 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const tm = items(shared.testimonials);
   add(tm.length, {
     key: "refs",
-    eyebrow: "Client references",
-    title: "What our clients say.",
-    body: (d) => <TemplateTestimonialSlider testimonials={tm} dark={d} />,
+    eyebrow: "Client References",
+    title: "Signed references from teams we built for.",
+    body: (dark) => <TemplateTestimonialSlider testimonials={tm} dark={dark} />,
   });
 
   const pr = s.pricing;
@@ -441,20 +487,24 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     key: "pricing",
     eyebrow: "Pricing",
     title: pr?.title ?? "",
-    body: (d) => (
+    body: () => (
       <>
-        {pr?.range && <p className={`font-display text-3xl sm:text-4xl font-extrabold tabular-nums ${pal(d).ac}`}>{pr.range}</p>}
+        {pr?.range && (
+          <p className="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] tabular-nums text-[#1C2BFF]">
+            {pr.range}
+          </p>
+        )}
         {items(pr?.paragraphs).map((t, i) => (
-          <p key={i} className={`mt-4 max-w-3xl leading-relaxed ${pal(d).p}`}>{t}</p>
+          <p key={i} className="mt-4 max-w-3xl text-base leading-relaxed text-[#4A5670]">{t}</p>
         ))}
         {items(pr?.factors).length > 0 && (
           <div className="mt-8">
             <Grid>
-              {items(pr?.factors).map((f) => <Card key={f.title} d={d} title={f.title} text={f.text} />)}
+              {items(pr?.factors).map((f) => <Card key={f.title} title={f.title} text={f.text} />)}
             </Grid>
           </div>
         )}
-        {filled(pr?.cta) && <Banner d={d} text={pr!.cta!.text} cta={pr!.cta!.label} />}
+        {filled(pr?.cta) && <Banner text={pr!.cta!.text} cta={pr!.cta!.label} />}
       </>
     ),
   });
@@ -465,9 +515,9 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     eyebrow: "Integration",
     title: it?.title ?? "",
     intro: it?.intro,
-    body: (d) => (
+    body: () => (
       <Grid cols={4}>
-        {itItems.map((i) => <Card key={i.title} d={d} title={i.title} text={i.text} />)}
+        {itItems.map((i) => <Card key={i.title} title={i.title} text={i.text} />)}
       </Grid>
     ),
   });
@@ -477,23 +527,22 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     key: "models",
     eyebrow: "Engagement",
     title: "Ways to work together.",
-    body: (d) => (
+    body: () => (
       <Grid>
         {md.map((m) => (
           <TemplateSpotlightCard
             key={m.title}
-            dark={d}
-            className={`p-6 sm:p-7 ${m.featured ? "!border-[#1C2BFF]" : ""}`}
+            className={`p-7 ${m.featured ? "border-[#1C2BFF]" : ""}`}
           >
             {m.featured && (
-              <div className={`text-[11px] font-semibold uppercase tracking-wider mb-1 ${pal(d).ac}`}>
-                Most chosen
+              <div className="font-label text-[11px] uppercase tracking-[0.14em] text-[#1C2BFF] mb-2">
+                Most Chosen
               </div>
             )}
-            <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{m.title}</h3>
-            <p className={`mt-2 text-sm leading-relaxed ${pal(d).p}`}>{m.text}</p>
-            <p className={`mt-3 pt-3 border-t ${d ? "border-[#1F2A44]" : "border-[#E3E8F2]"} text-sm ${pal(d).p}`}>
-              <b className={pal(d).h}>Best for: </b>{m.bestFor}
+            <h3 className="font-display text-lg font-extrabold text-[#0B0F19]">{m.title}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-[#4A5670]">{m.text}</p>
+            <p className="mt-4 pt-3 border-t border-gray-100 text-sm text-[#4A5670]">
+              <b className="text-[#0B0F19]">Best for: </b>{m.bestFor}
             </p>
           </TemplateSpotlightCard>
         ))}
@@ -506,15 +555,15 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     key: "related",
     eyebrow: "Related",
     title: "Where this connects to the rest.",
-    body: (d) => (
+    body: () => (
       <>
         {rel.length > 0 && (
           <Grid>
             {rel.map((r) => (
               <Link key={r.href} href={r.href} className="block h-full">
-                <TemplateSpotlightCard dark={d} className="p-6 h-full">
-                  <h3 className={`font-display font-bold ${pal(d).h}`}>{r.title}</h3>
-                  <p className={`mt-2 text-sm ${pal(d).p}`}>{r.text}</p>
+                <TemplateSpotlightCard className="p-7 h-full">
+                  <h3 className="font-display text-lg font-extrabold text-[#0B0F19]">{r.title}</h3>
+                  <p className="mt-2 text-sm text-[#4A5670]">{r.text}</p>
                 </TemplateSpotlightCard>
               </Link>
             ))}
@@ -524,8 +573,8 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           <div className="mt-8">
             <Grid cols={2}>
               {offices.map((o) => (
-                <Card key={o.city} d={d} title={o.city}>
-                  <p className={`mt-2 text-sm tabular-nums ${pal(d).p}`}>
+                <Card key={o.city} title={o.city}>
+                  <p className="mt-2 text-sm tabular-nums text-[#4A5670]">
                     {o.address}<br />{o.phone}<br />{o.email}
                   </p>
                 </Card>
@@ -542,7 +591,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     key: "faq",
     eyebrow: "FAQ",
     title: `${s.nav} FAQs.`,
-    body: (d) => <TemplateFaqList items={faqs} dark={d} />,
+    body: () => <TemplateFaqList items={faqs} />,
   });
 
   const fc = s.finalCta;
@@ -550,26 +599,25 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     key: "contact",
     eyebrow: "Contact",
     title: fc?.title || `Scope your ${s.nav} project.`,
-    body: (d) => (
-      <div id="contact" className="scroll-mt-32 grid gap-10 lg:grid-cols-2 items-start">
-        <div>
-          {fc?.text && <p className={`max-w-xl leading-relaxed ${pal(d).p}`}>{fc.text}</p>}
+    body: () => (
+      <div id="contact" className="scroll-mt-28 grid gap-10 lg:grid-cols-2 items-start">
+        <div className="space-y-5">
+          {fc?.text && <p className="max-w-xl text-base leading-relaxed text-[#4A5670]">{fc.text}</p>}
           {items(fc?.bullets).length > 0 && (
-            <>
-              <p className={`mt-6 font-semibold ${pal(d).h}`}>What happens next</p>
-              <Checks d={d} list={fc!.bullets} />
-            </>
+            <div>
+              <p className="font-display font-bold text-[#0B0F19]">What happens next</p>
+              <Checks list={fc!.bullets} />
+            </div>
           )}
-          <p className={`mt-6 text-sm tabular-nums ${pal(d).p}`}>
-            <b className={pal(d).h}>{shared.contact.email}</b>
-            <br />
-            {shared.contact.phone}
-          </p>
-          <div className="mt-4">
-            <Btn href={wa} d={d} ghost>Chat on WhatsApp</Btn>
+          <div className="pt-2 text-sm tabular-nums text-[#4A5670]">
+            <p className="font-semibold text-[#0B0F19]">{shared.contact.email}</p>
+            <p>{shared.contact.phone}</p>
+          </div>
+          <div>
+            <Btn href={wa} ghost>Chat on WhatsApp</Btn>
           </div>
         </div>
-        <div className="rounded-2xl border border-[#E3E8F2] bg-white p-6 sm:p-7 shadow-[0_18px_42px_-28px_rgba(11,15,25,0.28)]">
+        <div className="rounded-3xl border border-gray-200/80 bg-white/95 backdrop-blur-sm p-7 sm:p-8 shadow-[0_24px_60px_-38px_rgba(11,15,25,0.18)]">
           <SolutionLeadForm needs={[s.nav]} current={s.nav} />
         </div>
       </div>
@@ -579,48 +627,56 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
   const badges = items(shared.trustBadges);
 
   return (
-    <main className="bg-transparent font-body text-[#0B0F19]">
-      {/* Hero with clean flat vector SaaS illustration background */}
-      <section className="relative overflow-hidden bg-[#EEF8FF] border-b border-[#E3E8F2] px-5 py-24 sm:py-32 text-[#0B0F19]">
-        <div
+    <div className="font-body text-[#0B0F19]">
+      {/* Hero with Newly Generated Right-Aligned Solutions Background Image */}
+      <section className="relative overflow-hidden bg-[#EEF8FF] pt-14 sm:pt-20 pb-16 sm:pb-24 border-b border-gray-200/70">
+        <img
+          src="/images/photos/template-solutions-bg.png"
+          alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-cover bg-right bg-no-repeat"
-          style={{ backgroundImage: "url('/images/photos/template-solutions-bg.jpg')" }}
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right select-none"
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EEF8FF]/88 via-[#EEF8FF]/45 via-45% to-transparent max-lg:from-[#EEF8FF]/92 max-lg:via-[#EEF8FF]/70"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EEF8FF]/95 via-[#EEF8FF]/75 to-transparent lg:from-[#EEF8FF]/85 lg:via-[#EEF8FF]/35 lg:to-transparent"
         />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
           <div className={`grid gap-10 ${s.hero.image ? "lg:grid-cols-2" : ""} items-center`}>
-            <div className="max-w-2xl">
-              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#1C2BFF]">
-                Home · {CAT[s.category] ?? "Solutions"} · {s.nav}
-              </p>
-              <h1 className="mt-4 max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.04em] sm:text-5xl md:text-6xl lg:text-[64px] text-[#0B0F19] text-balance">
-                {s.hero.title}
+            <div className="max-w-2xl space-y-5">
+              <EyebrowPill>
+                {CAT[s.category] ?? "Solutions"} · {s.nav}
+              </EyebrowPill>
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.04] tracking-[-0.04em] text-[#0B0F19]">
+                <SplitHeroTitle title={s.hero.title} />
               </h1>
-              <p className="mt-5 max-w-xl text-lg leading-8 text-[#4A5670]">{s.hero.intro}</p>
+              <p className="max-w-xl text-base sm:text-lg leading-relaxed text-[#364156]">
+                {s.hero.intro}
+              </p>
+
               {items(s.hero.badges).length > 0 && (
-                <div className="mt-6 flex flex-wrap gap-6 tabular-nums">
+                <div className="flex flex-wrap gap-6 pt-1 tabular-nums">
                   {items(s.hero.badges).map((b) => (
                     <div key={b.label} className="text-sm text-[#0B0F19]">
-                      <b className="text-[#1C2BFF] font-bold">{b.value}</b>{" "}
-                      <span className="text-[#4A5670]">{b.label}</span>
+                      <b className="font-display text-lg font-extrabold text-[#1C2BFF]">{b.value}</b>{" "}
+                      <span className="text-[#364156]">{b.label}</span>
                     </div>
                   ))}
                 </div>
               )}
-              <div className="mt-7 flex flex-wrap items-center gap-3">
+
+              <div className="pt-2 flex flex-wrap items-center gap-3.5">
                 <Btn href="#contact">
-                  {s.hero.ctaLabel} <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  <span>{s.hero.ctaLabel || "Book a Discovery Call"}</span>
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </Btn>
+                <Btn href={wa} ghost>Chat on WhatsApp</Btn>
               </div>
-              {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#4A5670]">{s.hero.auditNote}</p>}
+              {s.hero.auditNote && <p className="text-xs text-[#4A5670]">{s.hero.auditNote}</p>}
             </div>
+
             {s.hero.image && (
-              <div className="overflow-hidden rounded-2xl border border-[#E3E8F2] bg-white/88 shadow-xl">
+              <div className="overflow-hidden rounded-3xl border border-gray-200/80 bg-white/90 shadow-[0_24px_60px_-36px_rgba(11,15,25,0.22)]">
                 <img
                   src={s.hero.image}
                   alt={s.hero.title}
@@ -632,12 +688,12 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           </div>
 
           {items(s.hero.pillars).length > 0 && (
-            <div className="mt-12 grid gap-4 md:grid-cols-3">
+            <div className="mt-12 grid gap-5 md:grid-cols-3">
               {items(s.hero.pillars).map((p) => (
-                <TemplateSpotlightCard key={p.title} className="p-5">
-                  <b className="font-display text-[#0B0F19] block">{p.title}</b>
+                <div key={p.title} className="rounded-3xl bg-white/90 backdrop-blur-sm border border-gray-200/80 p-6 shadow-[0_14px_34px_-24px_rgba(11,15,25,0.18)]">
+                  <b className="font-display text-base font-extrabold text-[#0B0F19] block">{p.title}</b>
                   <p className="mt-1.5 text-sm text-[#4A5670] leading-relaxed">{p.text}</p>
-                </TemplateSpotlightCard>
+                </div>
               ))}
             </div>
           )}
@@ -645,13 +701,13 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
       </section>
 
       {items(s.proof).length > 0 && (
-        <div className="border-b border-[#E3E8F2] bg-white/85 backdrop-blur-md px-5 py-8">
-          <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
+        <div className="border-b border-gray-200/70 bg-white/80 backdrop-blur-sm py-10 px-5 sm:px-8">
+          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
             {items(s.proof).map((x) => (
               <div key={x.name}>
-                <div className="text-sm text-[#4A5670]">{x.name}</div>
-                <b className="font-display text-3xl text-[#1C2BFF]">{x.value}</b>
-                <div className="text-xs text-[#4A5670]">{x.label}</div>
+                <div className="font-label text-[11px] uppercase tracking-[0.12em] text-[#6B7891]">{x.name}</div>
+                <b className="font-display text-3xl font-extrabold text-[#1C2BFF] mt-1 block">{x.value}</b>
+                <div className="text-xs text-[#4A5670] mt-0.5">{x.label}</div>
               </div>
             ))}
           </div>
@@ -659,41 +715,67 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
       )}
 
       {secs.map((x, i) => {
-        const d = i % 2 === 1;
+        const isDark = Boolean(x.dark);
+        const isSoft = !isDark && i % 2 === 0;
         return (
           <section
             key={x.key}
             id={`sec-${x.key}`}
-            className={`scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
+            className={`scroll-mt-28 py-20 sm:py-24 ${
+              isDark
+                ? "bg-[#0B0F19] text-white relative overflow-hidden"
+                : isSoft
+                  ? "bg-[#F2F5FC]/70 border-y border-gray-200/70"
+                  : ""
+            }`}
           >
-            <div className="mx-auto max-w-6xl">
+            {isDark && (
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -top-32 right-0 h-[420px] w-[420px] rounded-full opacity-25 blur-3xl"
+                style={{ background: "radial-gradient(circle, rgba(28,43,255,0.65), transparent 70%)" }}
+              />
+            )}
+            <div className="mx-auto max-w-7xl px-5 sm:px-8 relative z-10">
               {x.eyebrow && (
-                <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
+                <EyebrowPill tone={isDark ? "dark" : "light"}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}
-                </span>
+                </EyebrowPill>
               )}
-              <h2 className={`mt-3 max-w-3xl font-display text-3xl font-extrabold leading-tight tracking-[-0.035em] sm:text-4xl lg:text-5xl text-balance ${pal(d).h}`}>
-                {x.title}
-              </h2>
-              {x.intro && <p className={`mt-3 max-w-3xl leading-relaxed ${pal(d).p}`}>{x.intro}</p>}
-              <div className="mt-8">{x.body(d)}</div>
+              <ScrollRevealText
+                text={x.title}
+                dimOpacity={isDark ? 0.28 : 0.16}
+                className={`mt-4 max-w-3xl font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.08] tracking-[-0.03em] ${
+                  isDark ? "text-white" : "text-[#0B0F19]"
+                }`}
+              />
+              {x.intro && (
+                <p
+                  className={`mt-3 max-w-3xl text-base sm:text-lg leading-relaxed ${
+                    isDark ? "text-[#CBD5E1]" : "text-[#4A5670]"
+                  }`}
+                >
+                  {x.intro}
+                </p>
+              )}
+              <div className="mt-10">{x.body(isDark)}</div>
             </div>
           </section>
         );
       })}
 
       {badges.length > 0 && (
-        <div className="bg-[#0B0F19] border-t border-[#1F2A44] px-5 py-7">
-          <div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
+        <div className="bg-white/80 backdrop-blur-sm border-t border-gray-200/70 px-5 py-8">
+          <div className="mx-auto flex max-w-7xl flex-wrap justify-center gap-x-5 gap-y-2 font-label text-xs uppercase tracking-[0.1em] text-[#6B7891]">
             {badges.map((b, i) => (
               <span key={b} className="inline-flex items-center gap-2">
-                {i > 0 && <span aria-hidden="true" className="text-[#2A3555]">·</span>}
+                {i > 0 && <span aria-hidden="true">·</span>}
                 <span>{b}</span>
               </span>
             ))}
           </div>
         </div>
       )}
-    </main>
+    </div>
   );
 }

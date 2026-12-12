@@ -1,8 +1,12 @@
-"use client";
+'use client';
 
-import { useState } from "react";
-import { Plus, Minus } from "lucide-react";
-import type { BlogFaq as BlogFaqItem } from "@/lib/api";
+import { useState } from 'react';
+import { ChevronDown } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
+import type { BlogFaq as BlogFaqItem } from '@/lib/api';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+
+const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
 export function BlogFaq({ faqs }: { faqs: BlogFaqItem[] }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -10,10 +14,14 @@ export function BlogFaq({ faqs }: { faqs: BlogFaqItem[] }) {
   if (!faqs.length) return null;
 
   return (
-    <section className="mt-20 scroll-mt-32" id="faq">
-      <h2 className="mb-8 text-2xl md:text-3xl font-[600] tracking-tight text-foreground">
-        Frequently asked questions
-      </h2>
+    <section className="mt-16 scroll-mt-32" id="faq">
+      <p className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF] mb-2">
+        Common Questions
+      </p>
+      <ScrollRevealText
+        text="Frequently asked questions."
+        className="mb-8 font-display text-2xl md:text-3xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
+      />
 
       <div className="space-y-3">
         {faqs.map((faq, index) => {
@@ -21,36 +29,43 @@ export function BlogFaq({ faqs }: { faqs: BlogFaqItem[] }) {
           return (
             <div
               key={index}
-              className={`rounded-2xl border transition-colors ${
-                isOpen ? "border-[#1C2BFF]/40 bg-[#F2F5FC]" : "border-gray-200 bg-white hover:border-gray-300"
+              className={`rounded-3xl border transition-colors ${
+                isOpen
+                  ? 'border-[#1C2BFF]/35 bg-[#F2F5FC]'
+                  : 'border-gray-200/80 bg-white hover:border-gray-300'
               }`}
             >
               <button
                 type="button"
                 onClick={() => setOpenIndex(isOpen ? null : index)}
                 aria-expanded={isOpen}
-                className="flex w-full items-center justify-between gap-6 px-6 py-5 text-left"
+                className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
               >
-                <span className="text-base md:text-lg font-[500] text-foreground">{faq.question}</span>
-                <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border transition-all ${
-                    isOpen ? "border-white/40 bg-white text-slate-950" : "border-white/15 text-[#4A5670]"
-                  }`}
-                >
-                  {isOpen ? <Minus size={16} /> : <Plus size={16} />}
+                <span className="font-display text-base md:text-lg font-bold tracking-[-0.015em] text-[#0B0F19]">
+                  {faq.question}
                 </span>
+                <ChevronDown
+                  className={`w-5 h-5 shrink-0 transition-transform duration-200 ${
+                    isOpen ? 'rotate-180 text-[#1C2BFF]' : 'text-[#4A5670]'
+                  }`}
+                />
               </button>
-              <div
-                className={`grid transition-all duration-300 ease-in-out ${
-                  isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
-                }`}
-              >
-                <div className="overflow-hidden">
-                  <p className="px-6 pb-6 text-base leading-relaxed text-[#4A5670] whitespace-pre-line">
-                    {faq.answer}
-                  </p>
-                </div>
-              </div>
+
+              <AnimatePresence initial={false}>
+                {isOpen && (
+                  <motion.div
+                    initial={{ height: 0, opacity: 0 }}
+                    animate={{ height: 'auto', opacity: 1 }}
+                    exit={{ height: 0, opacity: 0 }}
+                    transition={{ duration: 0.22, ease: EASE_OUT }}
+                    className="overflow-hidden"
+                  >
+                    <p className="px-6 pb-6 text-sm sm:text-base leading-relaxed text-[#4A5670] whitespace-pre-line">
+                      {faq.answer}
+                    </p>
+                  </motion.div>
+                )}
+              </AnimatePresence>
             </div>
           );
         })}

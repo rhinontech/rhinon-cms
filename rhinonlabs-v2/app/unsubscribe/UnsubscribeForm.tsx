@@ -1,39 +1,38 @@
-"use client";
+'use client';
 
-import { useSearchParams } from "next/navigation";
-import { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useSearchParams } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import {
-  MailX,
-  CheckCircle2,
   AlertCircle,
-  Mail,
-  ArrowRight,
-  ShieldCheck,
+  ArrowUpRight,
+  CheckCircle2,
   ChevronRight,
-  Sparkles,
-} from "lucide-react";
-import Link from "next/link";
-import { submitUnsubscribe } from "@/lib/api";
+  Mail,
+  MailX,
+  ShieldCheck,
+} from 'lucide-react';
+import Link from 'next/link';
+import { submitUnsubscribe } from '@/lib/api';
+import { EyebrowPill } from '@/components/ui/eyebrow-pill';
 
 const PRESET_REASONS = [
-  "I no longer want to receive these emails",
-  "The content is not relevant to me",
-  "I receive too many emails",
-  "I never signed up for this mailing list",
-  "The content is not what I expected",
-  "Other",
+  'I no longer want to receive these emails',
+  'The content is not relevant to me',
+  'I receive too many emails',
+  'I never signed up for this mailing list',
+  'The content is not what I expected',
+  'Other',
 ];
 
 export default function UnsubscribeForm() {
   const searchParams = useSearchParams();
-  const emailParam = searchParams.get("email") || "";
-  // The signature in the email's link covers that exact address.
-  const signature = searchParams.get("t") || "";
+  const emailParam = searchParams.get('email') || '';
+  const signature = searchParams.get('t') || '';
 
-  const [email, setEmail] = useState("");
-  const [selectedReason, setSelectedReason] = useState<string>("");
-  const [customReason, setCustomReason] = useState<string>("");
+  const [email, setEmail] = useState('');
+  const [selectedReason, setSelectedReason] = useState<string>('');
+  const [customReason, setCustomReason] = useState<string>('');
   const [isEditingEmail, setIsEditingEmail] = useState(false);
 
   const [loading, setLoading] = useState(false);
@@ -49,8 +48,7 @@ export default function UnsubscribeForm() {
     }
   }, [emailParam]);
 
-  const finalReason =
-    selectedReason === "Other" ? customReason.trim() : selectedReason;
+  const finalReason = selectedReason === 'Other' ? customReason.trim() : selectedReason;
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -58,17 +56,17 @@ export default function UnsubscribeForm() {
 
     const trimmedEmail = email.trim();
     if (!trimmedEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
-      setError("Please enter a valid email address.");
+      setError('Please enter a valid email address.');
       return;
     }
 
     if (!selectedReason) {
-      setError("Please select a reason for unsubscribing.");
+      setError('Please select a reason for unsubscribing.');
       return;
     }
 
-    if (selectedReason === "Other" && !customReason.trim()) {
-      setError("Please specify your reason in the text box below.");
+    if (selectedReason === 'Other' && !customReason.trim()) {
+      setError('Please specify your reason in the text box below.');
       return;
     }
 
@@ -78,81 +76,77 @@ export default function UnsubscribeForm() {
       await submitUnsubscribe({
         email: trimmedEmail,
         reason: finalReason,
-        // Only valid for the address the link was made for; if the person typed a
-        // different one, send it unsigned rather than have it refused.
-        ...(signature && trimmedEmail.toLowerCase() === emailParam.trim().toLowerCase() ? { t: signature } : {}),
+        ...(signature && trimmedEmail.toLowerCase() === emailParam.trim().toLowerCase()
+          ? { t: signature }
+          : {}),
       });
       setSubmitted(true);
-    } catch (err: any) {
-      setError(err.message || "Failed to process unsubscribe request. Please try again.");
+    } catch (err: unknown) {
+      const msg = err instanceof Error ? err.message : 'Failed to process unsubscribe request. Please try again.';
+      setError(msg);
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-[#07090E] text-neutral-100 flex flex-col justify-center items-center px-4 py-20 relative overflow-hidden">
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[350px] bg-blue-600/10 blur-[130px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-[400px] h-[250px] bg-indigo-600/10 blur-[110px] rounded-full pointer-events-none" />
-
-      <div className="w-full max-w-xl relative z-10">
+    <div className="min-h-[80vh] text-[#0B0F19] flex flex-col justify-center items-center px-5 py-16 sm:py-24">
+      <div className="w-full max-w-xl">
         <AnimatePresence mode="wait">
           {!submitted ? (
             <motion.div
               key="form-view"
-              initial={{ opacity: 0, y: 18 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.96 }}
+              exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.3 }}
-              className="bg-[#0D1117]/80 backdrop-blur-xl border border-neutral-800/80 rounded-2xl p-6 sm:p-9 shadow-2xl shadow-black/60"
+              className="bg-white/95 backdrop-blur-sm border border-gray-200/80 rounded-3xl p-7 sm:p-10 shadow-[0_24px_60px_-38px_rgba(11,15,25,0.18)]"
             >
-              {/* Header Badge & Title */}
-              <div className="flex items-center space-x-2 text-xs uppercase tracking-widest text-neutral-400 font-medium mb-3">
-                <span className="inline-flex items-center justify-center p-1.5 rounded-lg bg-red-500/10 text-red-400 border border-red-500/20">
+              <div className="flex items-center gap-3 mb-5">
+                <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#F2F5FC] text-[#1C2BFF] border border-[#1C2BFF]/15">
                   <MailX className="w-4 h-4" />
                 </span>
-                <span>Email Preferences</span>
+                <EyebrowPill>Email Preferences</EyebrowPill>
               </div>
 
-              <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#0B0F19] mb-2">
-                Unsubscribe from emails
+              <h1 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.035em] text-[#0B0F19] mb-2">
+                Unsubscribe from{' '}
+                <span className="serif-accent text-[1.08em]">emails.</span>
               </h1>
-              <p className="text-neutral-400 text-sm leading-relaxed mb-6">
-                We are sorry to see you go. Please confirm your email and let us know why you would like to unsubscribe so we can improve.
+              <p className="text-[#4A5670] text-sm sm:text-base leading-relaxed mb-7">
+                Please confirm your email address and let us know why you would like to opt out so we can keep our messages relevant.
               </p>
 
               <form onSubmit={handleSubmit} className="space-y-6">
-                {/* Email Section */}
                 <div>
-                  <label className="block text-xs font-semibold text-neutral-300 uppercase tracking-wider mb-2">
+                  <label className="block font-label text-xs uppercase tracking-[0.12em] text-[#4A5670] mb-2">
                     Email Address
                   </label>
 
                   {isEditingEmail ? (
                     <div className="relative">
-                      <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400" />
+                      <Mail className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-[#6B7891]" />
                       <input
                         type="email"
                         required
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="your-email@domain.com"
-                        className="w-full bg-[#161B22] border border-neutral-700/80 rounded-xl pl-10 pr-4 py-2.5 text-sm text-[#0B0F19] placeholder-neutral-500 focus:outline-none focus:border-blue-500/80 focus:ring-1 focus:ring-blue-500/80 transition-colors"
+                        className="w-full bg-[#F8FAFF] border border-gray-200 rounded-2xl pl-11 pr-4 py-3.5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:outline-none focus:border-[#1C2BFF] focus:bg-white focus:ring-2 focus:ring-[#1C2BFF]/15 transition-all"
                       />
                     </div>
                   ) : (
-                    <div className="flex items-center justify-between bg-[#161B22] border border-neutral-800 px-4 py-3 rounded-xl">
-                      <div className="flex items-center space-x-3 truncate">
-                        <Mail className="w-4 h-4 text-blue-400 shrink-0" />
-                        <span className="text-sm font-medium text-neutral-200 truncate">
+                    <div className="flex items-center justify-between bg-[#F2F5FC] border border-gray-200 px-4 py-3.5 rounded-2xl">
+                      <div className="flex items-center gap-3 truncate">
+                        <Mail className="w-4 h-4 text-[#1C2BFF] shrink-0" />
+                        <span className="text-sm font-semibold text-[#0B0F19] truncate">
                           {email}
                         </span>
                       </div>
                       <button
                         type="button"
                         onClick={() => setIsEditingEmail(true)}
-                        className="text-xs text-blue-400 hover:text-blue-300 transition-colors shrink-0 ml-3 underline underline-offset-2 font-medium"
+                        className="text-xs text-[#1C2BFF] hover:text-[#1522D9] transition-colors shrink-0 ml-3 font-semibold cursor-pointer"
                       >
                         Change
                       </button>
@@ -160,59 +154,50 @@ export default function UnsubscribeForm() {
                   )}
                 </div>
 
-                {/* Reason Selection */}
                 <div>
-                  <label className="block text-xs font-semibold text-neutral-300 uppercase tracking-wider mb-3">
-                    Reason for unsubscribing <span className="text-red-400">*</span>
+                  <label className="block font-label text-xs uppercase tracking-[0.12em] text-[#4A5670] mb-3">
+                    Reason for unsubscribing <span className="text-[#1C2BFF]">*</span>
                   </label>
 
                   <div className="space-y-2.5">
                     {PRESET_REASONS.map((reason) => {
                       const isSelected = selectedReason === reason;
                       return (
-                        <label
+                        <button
                           key={reason}
+                          type="button"
                           onClick={() => setSelectedReason(reason)}
-                          className={`flex items-center justify-between p-3.5 rounded-xl border cursor-pointer transition-all duration-200 ${
+                          className={`w-full flex items-center justify-between p-3.5 rounded-2xl border text-left cursor-pointer transition-all duration-200 ${
                             isSelected
-                              ? "bg-blue-600/10 border-blue-500/50 text-white shadow-sm"
-                              : "bg-[#161B22]/50 border-neutral-800/80 hover:bg-[#161B22] hover:border-neutral-700 text-neutral-300"
+                              ? 'bg-[#F2F5FC] border-[#1C2BFF] text-[#0B0F19]'
+                              : 'bg-white border-gray-200 hover:border-gray-300 text-[#4A5670]'
                           }`}
                         >
-                          <div className="flex items-center space-x-3 text-sm">
+                          <div className="flex items-center gap-3 text-sm">
                             <div
-                              className={`w-4 h-4 rounded-full border flex items-center justify-center transition-colors ${
+                              className={`w-4 h-4 rounded-full border flex items-center justify-center transition-colors shrink-0 ${
                                 isSelected
-                                  ? "border-blue-400 bg-blue-500"
-                                  : "border-neutral-600 bg-transparent"
+                                  ? 'border-[#1C2BFF] bg-[#1C2BFF]'
+                                  : 'border-gray-300 bg-white'
                               }`}
                             >
-                              {isSelected && (
-                                <div className="w-1.5 h-1.5 rounded-full bg-white" />
-                              )}
+                              {isSelected && <div className="w-1.5 h-1.5 rounded-full bg-white" />}
                             </div>
-                            <span className="font-normal">{reason}</span>
+                            <span className={isSelected ? 'font-semibold text-[#0B0F19]' : 'font-medium'}>
+                              {reason}
+                            </span>
                           </div>
-                          {isSelected && (
-                            <motion.span
-                              initial={{ scale: 0 }}
-                              animate={{ scale: 1 }}
-                              className="text-blue-400"
-                            >
-                              <ChevronRight className="w-4 h-4" />
-                            </motion.span>
-                          )}
-                        </label>
+                          {isSelected && <ChevronRight className="w-4 h-4 text-[#1C2BFF] shrink-0" />}
+                        </button>
                       );
                     })}
                   </div>
 
-                  {/* "Other" free-text input */}
                   <AnimatePresence>
-                    {selectedReason === "Other" && (
+                    {selectedReason === 'Other' && (
                       <motion.div
                         initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: "auto" }}
+                        animate={{ opacity: 1, height: 'auto' }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.2 }}
                         className="mt-3 overflow-hidden"
@@ -221,90 +206,78 @@ export default function UnsubscribeForm() {
                           rows={3}
                           value={customReason}
                           onChange={(e) => setCustomReason(e.target.value)}
-                          placeholder="Please tell us a bit more about why you are unsubscribing..."
-                          className="w-full bg-[#161B22] border border-neutral-700/80 rounded-xl p-3 text-sm text-[#0B0F19] placeholder-neutral-500 focus:outline-none focus:border-blue-500/80 focus:ring-1 focus:ring-blue-500/80 transition-colors resize-none"
+                          placeholder="Tell us a bit more about why you are unsubscribing..."
+                          className="w-full bg-[#F8FAFF] border border-gray-200 rounded-2xl p-3.5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:outline-none focus:border-[#1C2BFF] focus:bg-white transition-all resize-none"
                         />
                       </motion.div>
                     )}
                   </AnimatePresence>
                 </div>
 
-                {/* Error Alert */}
                 {error && (
-                  <motion.div
-                    initial={{ opacity: 0, y: -4 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    className="flex items-start space-x-2.5 p-3.5 bg-red-500/10 border border-red-500/20 rounded-xl text-red-300 text-xs leading-relaxed"
-                  >
-                    <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-400" />
+                  <div className="flex items-start gap-2.5 p-4 bg-red-50 border border-red-200 rounded-2xl text-red-700 text-xs leading-relaxed">
+                    <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-600" />
                     <span>{error}</span>
-                  </motion.div>
+                  </div>
                 )}
 
-                {/* Submit Action */}
-                <div className="pt-2">
-                  <button
-                    type="submit"
-                    disabled={loading}
-                    className="w-full bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-600 text-white font-medium py-3 px-5 rounded-xl text-sm transition-all duration-200 flex items-center justify-center space-x-2 shadow-lg shadow-red-500/20 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
-                  >
-                    {loading ? (
-                      <div className="flex items-center space-x-2">
-                        <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                        <span>Processing...</span>
-                      </div>
-                    ) : (
-                      <>
-                        <span>Unsubscribe</span>
-                        <ArrowRight className="w-4 h-4" />
-                      </>
-                    )}
-                  </button>
-                </div>
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="w-full rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold py-3.5 px-6 text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
+                >
+                  {loading ? (
+                    <>
+                      <span className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                      <span>Processing…</span>
+                    </>
+                  ) : (
+                    <>
+                      <span>Confirm Unsubscribe</span>
+                      <ArrowUpRight className="w-4 h-4" />
+                    </>
+                  )}
+                </button>
 
-                <div className="flex items-center justify-center space-x-2 text-xs text-neutral-500 pt-2">
-                  <ShieldCheck className="w-3.5 h-3.5 text-neutral-400" />
+                <div className="flex items-center justify-center gap-2 text-xs text-[#6B7891]">
+                  <ShieldCheck className="w-3.5 h-3.5 text-[#1C2BFF]" />
                   <span>Your request is processed immediately.</span>
                 </div>
               </form>
             </motion.div>
           ) : (
-            /* Success confirmation card */
             <motion.div
               key="success-view"
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 0, scale: 0.97 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.3 }}
-              className="bg-[#0D1117]/90 backdrop-blur-xl border border-neutral-800 rounded-2xl p-8 sm:p-10 text-center shadow-2xl shadow-black/60"
+              className="bg-white/95 backdrop-blur-sm border border-gray-200/80 rounded-3xl p-8 sm:p-10 text-center shadow-[0_24px_60px_-38px_rgba(11,15,25,0.18)] space-y-5"
             >
-              <div className="w-16 h-16 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-lg shadow-emerald-500/10">
-                <CheckCircle2 className="w-8 h-8" />
+              <div className="w-14 h-14 bg-[#F2F5FC] border border-[#1C2BFF]/20 text-[#1C2BFF] rounded-2xl flex items-center justify-center mx-auto">
+                <CheckCircle2 className="w-7 h-7" />
               </div>
 
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#0B0F19] tracking-tight mb-2">
-                You have been unsubscribed
+              <h2 className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] text-[#0B0F19]">
+                You have been unsubscribed.
               </h2>
 
-              <p className="text-neutral-400 text-sm max-w-md mx-auto leading-relaxed mb-6">
-                Your email <strong className="text-neutral-200 font-medium">{email}</strong> has been removed from our communications list. You won&apos;t receive marketing emails from us.
+              <p className="text-[#4A5670] text-sm sm:text-base max-w-md mx-auto leading-relaxed">
+                Your email <strong className="text-[#0B0F19]">{email}</strong> has been removed from our communications list.
               </p>
 
-              <div className="bg-[#161B22] border border-neutral-800/80 rounded-xl p-4 mb-8 text-left text-xs text-neutral-400 space-y-1.5">
-                <div className="text-neutral-300 font-medium flex items-center space-x-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-blue-400" />
-                  <span>Feedback recorded</span>
-                </div>
-                <p className="text-neutral-400 italic">
-                  &ldquo;{finalReason}&rdquo;
+              <div className="bg-[#F2F5FC] border border-gray-200/80 rounded-2xl p-4 text-left text-xs text-[#4A5670]">
+                <p className="font-label uppercase tracking-[0.12em] text-[#1C2BFF] mb-1">
+                  Feedback recorded
                 </p>
+                <p className="italic">&ldquo;{finalReason}&rdquo;</p>
               </div>
 
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+              <div className="pt-2">
                 <Link
                   href="/"
-                  className="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-neutral-800 hover:bg-neutral-700 text-neutral-200 text-sm font-medium transition-colors inline-flex items-center justify-center space-x-2"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors"
                 >
-                  <span>Return to Homepage</span>
+                  Return to Homepage
                 </Link>
               </div>
             </motion.div>

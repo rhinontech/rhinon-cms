@@ -1,15 +1,15 @@
-"use client";
+'use client';
 
-import { useEffect, useState } from "react";
-import { ChevronRight } from "lucide-react";
-import type { TocItem } from "./blocks";
+import { useEffect, useState } from 'react';
+import { ChevronRight } from 'lucide-react';
+import type { TocItem } from './blocks';
 
 export function TableOfContents({
   items,
-  variant = "desktop",
+  variant = 'desktop',
 }: {
   items: TocItem[];
-  variant?: "mobile" | "desktop";
+  variant?: 'mobile' | 'desktop';
 }) {
   const [activeId, setActiveId] = useState<string | null>(null);
 
@@ -17,7 +17,7 @@ export function TableOfContents({
     if (items.length < 2) return;
 
     const handleScroll = () => {
-      const scrollPosition = window.scrollY + 140; // 140px offset for header
+      const scrollPosition = window.scrollY + 140;
       let currentActiveId: string | null = null;
 
       for (const item of items) {
@@ -33,11 +33,11 @@ export function TableOfContents({
       setActiveId(currentActiveId);
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
 
     return () => {
-      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener('scroll', handleScroll);
     };
   }, [items]);
 
@@ -45,44 +45,46 @@ export function TableOfContents({
 
   const nav = (
     <nav aria-label="Table of contents">
-      <ul className="space-y-4">
-        {items.map((item) => (
-          <li key={item.id}>
-            <a
-              href={`#${item.id}`}
-              onClick={(e) => {
-                e.preventDefault();
-                const el = document.getElementById(item.id);
-                if (el) {
-                  el.scrollIntoView({ behavior: "smooth" });
-                  window.history.pushState(null, "", `#${item.id}`);
-                }
-              }}
-              className={`group flex items-start gap-2.5 text-sm leading-snug transition-colors ${
-                activeId === item.id
-                  ? "font-[500] text-foreground"
-                  : " text-[#4A5670] hover:text-foreground"
-              }`}
-            >
-              <ChevronRight
-                size={14}
-                className={`mt-0.5 shrink-0 transition-colors ${
-                  activeId === item.id ? "text-foreground" : "text-[#4A5670]/60 group-hover:text-foreground"
+      <ul className="space-y-3">
+        {items.map((item) => {
+          const isActive = activeId === item.id;
+          return (
+            <li key={item.id}>
+              <a
+                href={`#${item.id}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  const el = document.getElementById(item.id);
+                  if (el) {
+                    el.scrollIntoView({ behavior: 'smooth' });
+                    window.history.pushState(null, '', `#${item.id}`);
+                  }
+                }}
+                className={`group flex items-start gap-2 text-sm leading-snug transition-colors ${
+                  isActive
+                    ? 'font-semibold text-[#1C2BFF]'
+                    : 'text-[#4A5670] hover:text-[#0B0F19]'
                 }`}
-              />
-              {item.text}
-            </a>
-          </li>
-        ))}
+              >
+                <ChevronRight
+                  size={14}
+                  className={`mt-0.5 shrink-0 transition-colors ${
+                    isActive ? 'text-[#1C2BFF]' : 'text-[#6B7891] group-hover:text-[#0B0F19]'
+                  }`}
+                />
+                <span>{item.text}</span>
+              </a>
+            </li>
+          );
+        })}
       </ul>
     </nav>
   );
 
-  if (variant === "mobile") {
-    // Compact disclosure rendered above the article on small screens.
+  if (variant === 'mobile') {
     return (
-      <details className="mb-12 rounded-2xl border border-gray-200 bg-[#F2F5FC] p-5 lg:hidden">
-        <summary className="cursor-pointer list-none text-lg font-[500] tracking-tight text-foreground">
+      <details className="mb-10 rounded-3xl border border-gray-200/80 bg-[#F2F5FC] p-5 lg:hidden">
+        <summary className="cursor-pointer list-none font-display text-base font-bold tracking-tight text-[#0B0F19]">
           Table of contents
         </summary>
         <div className="mt-4">{nav}</div>
@@ -90,10 +92,11 @@ export function TableOfContents({
     );
   }
 
-  // Desktop rail — stickiness is applied by the page-level wrapper.
   return (
-    <div>
-      <p className="mb-6 text-xl font-[500] tracking-tight text-foreground">Table of contents</p>
+    <div className="rounded-3xl border border-gray-200/80 bg-[#F8FAFF] p-5">
+      <p className="mb-4 font-label text-[11px] uppercase tracking-[0.14em] text-[#1C2BFF]">
+        On This Page
+      </p>
       {nav}
     </div>
   );

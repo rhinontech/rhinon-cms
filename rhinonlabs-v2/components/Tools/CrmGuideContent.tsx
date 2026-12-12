@@ -1,7 +1,8 @@
-import React from "react";
 import Link from "next/link";
-import { ArrowRight, Calculator, TrendingUp, Clock, HelpCircle, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, Calculator, CheckCircle2, Clock, TrendingUp } from "lucide-react";
 import { ToolFaqAccordion } from "./ToolFaqAccordion";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
 export function CrmGuideContent() {
   const faqs = [
@@ -24,124 +25,133 @@ export function CrmGuideContent() {
   ];
 
   return (
-    <article className="landing-polish mt-16 border-t border-[#E3E8F2] pt-16 max-w-4xl mx-auto px-5 text-[#0B0F19] font-body">
-      {/* Overview */}
-      <div className="mb-16 text-center max-w-3xl mx-auto">
-        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-3 block">
-          Sales Operations Math
-        </span>
-        <h2 className="text-3xl sm:text-4xl font-semibold text-[#0B0F19] tracking-tight mb-6">
-          The Hidden Cost of Managing Deals in Spreadsheets
-        </h2>
-        <p className="text-[#4A5670] leading-relaxed mb-4 text-base sm:text-lg">
-          In early-stage companies and boutique agencies, sales often start in Google Sheets or Notion. While free and flexible initially, spreadsheets quickly become an invisible revenue leak as deal volume expands. Without automated triggers, status stages depend entirely on individual rep memory.
-        </p>
-        <p className="text-[#4A5670] leading-relaxed text-sm sm:text-base">
-          This calculator measures two crucial dimensions of sales operational loss: <strong className="text-[#0B0F19]">unrealized revenue from dropped leads</strong> and <strong className="text-[#0B0F19]">wasted rep hours spent on repetitive reporting</strong> instead of talking to qualified prospects.
-        </p>
-      </div>
-
-      {/* The Math & Methodology */}
-      <div className="mb-16">
-        <div className="mb-8 text-center sm:text-left">
-          <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-2 block">
-            How The Numbers Work
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-semibold text-[#0B0F19] tracking-tight">
-            The ROI Calculation Methodology
-          </h2>
+    <div className="bg-[#F2F5FC]/70 border-t border-gray-200/70 text-[#0B0F19]">
+      <article className="max-w-5xl mx-auto px-5 sm:px-8 py-20 sm:py-28 space-y-20">
+        {/* Overview */}
+        <div className="max-w-3xl space-y-4">
+          <EyebrowPill>Sales Operations Math</EyebrowPill>
+          <ScrollRevealText
+            text="The hidden cost of managing deals in spreadsheets."
+            className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+          />
+          <p className="text-[#4A5670] leading-relaxed text-base sm:text-lg pt-2">
+            In early-stage companies and boutique agencies, sales often start in Google Sheets or Notion. While free and flexible initially, spreadsheets quickly become an invisible revenue leak as deal volume expands. Without automated triggers, status stages depend entirely on individual rep memory.
+          </p>
+          <p className="text-[#4A5670] leading-relaxed text-sm sm:text-base">
+            This calculator measures two crucial dimensions of sales operational loss:{" "}
+            <strong className="text-[#0B0F19]">unrealized revenue from dropped leads</strong> and{" "}
+            <strong className="text-[#0B0F19]">wasted rep hours spent on repetitive reporting</strong>{" "}
+            instead of talking to qualified prospects.
+          </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <TrendingUp className="w-5 h-5 text-[#0B0F19]" />
-            </div>
-            <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
-                Factor 01
-              </span>
-              <h3 className="text-lg font-semibold text-[#0B0F19] mb-2">Win Rate Uplift</h3>
-              <p className="text-[#4A5670] text-sm leading-relaxed">
-                Based on enterprise sales benchmarks, automated reminders and stage clarity boost deal closure by an average of 25% to 29% across mid-market and SMB sales cycles.
-              </p>
-            </div>
-          </div>
 
-          <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <Clock className="w-5 h-5 text-[#0B0F19]" />
-            </div>
-            <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
-                Factor 02
-              </span>
-              <h3 className="text-lg font-semibold text-[#0B0F19] mb-2">Reclaimed Hours</h3>
-              <p className="text-[#4A5670] text-sm leading-relaxed">
-                Sales reps spend an average of 10+ hours weekly logging status updates, updating sheets, and compiling status emails. Modern CRM integrations automate up to 60% of this manual entry.
-              </p>
-            </div>
-          </div>
-
-          <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <Calculator className="w-5 h-5 text-[#0B0F19]" />
-            </div>
-            <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
-                Factor 03
-              </span>
-              <h3 className="text-lg font-semibold text-[#0B0F19] mb-2">Direct Payback</h3>
-              <p className="text-[#4A5670] text-sm leading-relaxed">
-                By calculating annual deal throughput against improved conversion percentages, the model illustrates the incremental gross revenue generated from existing lead pipelines.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Real-World Case Example */}
-      <div className="mb-16 border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-7 sm:p-8 rounded-[12px]">
-        <h3 className="text-xl font-semibold text-[#0B0F19] mb-3">Example: 5-Person Sales Team Case Study</h3>
-        <p className="text-[#4A5670] text-sm sm:text-base leading-relaxed mb-4">
-          Consider an Indian B2B service agency with 5 account executives closing ₹50,000 average contract values at a baseline 20% win rate. When transitioning from disparate sheets to a unified operational CRM:
-        </p>
-        <ul className="space-y-3 text-sm text-[#4A5670] mb-4">
-          <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
-            <span>Win rate lifts from 20% to ~25.8% through prompt multi-touch follow-ups.</span>
-          </li>
-          <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
-            <span>Over 1,200 annual manual reporting hours are redirected toward active deal discovery.</span>
-          </li>
-          <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
-            <span>Generates over ₹75 Lakhs in incremental pipeline revenue within 12 months.</span>
-          </li>
-        </ul>
-      </div>
-
-      {/* Internal Link to Custom Dashboards */}
-      <div className="mb-16 border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-8 rounded-[12px] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+        {/* Methodology */}
         <div>
-          <h3 className="text-lg font-semibold text-[#0B0F19] mb-1">Need a custom sales &amp; operations dashboard?</h3>
-          <p className="text-sm text-[#4A5670]">Learn how we consolidate scattered CRM and accounting tools into one unified internal platform.</p>
-        </div>
-        <Link
-          href="/services/internal-dashboards"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gray-100 hover:bg-white/20 text-[#0B0F19] text-sm font-medium transition-colors shrink-0"
-        >
-          Explore Dashboards <ArrowRight className="w-4 h-4" />
-        </Link>
-      </div>
+          <div className="space-y-3 mb-8">
+            <EyebrowPill>How The Numbers Work</EyebrowPill>
+            <ScrollRevealText
+              text="The ROI calculation methodology."
+              className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] leading-[1.1] text-[#0B0F19]"
+            />
+          </div>
 
-      {/* FAQs */}
-      <div className="mb-16">
-        <h2 className="text-2xl sm:text-3xl font-semibold text-[#0B0F19] tracking-tight mb-6 flex items-center gap-2">
-          <HelpCircle className="w-6 h-6 text-[#4A5670]" /> Frequently Asked Questions
-        </h2>
-        <ToolFaqAccordion items={faqs} />
-      </div>
-    </article>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {[
+              {
+                icon: TrendingUp,
+                step: "Factor 01",
+                title: "Win Rate Uplift",
+                body: "Based on enterprise sales benchmarks, automated reminders and stage clarity boost deal closure by an average of 25% to 29% across mid-market and SMB sales cycles.",
+              },
+              {
+                icon: Clock,
+                step: "Factor 02",
+                title: "Reclaimed Hours",
+                body: "Sales reps spend an average of 10+ hours weekly logging status updates, updating sheets, and compiling status emails. Modern CRM workflows automate up to 60% of this manual entry.",
+              },
+              {
+                icon: Calculator,
+                step: "Factor 03",
+                title: "Direct Payback",
+                body: "By calculating annual deal throughput against improved conversion percentages, the model illustrates the incremental gross revenue generated from existing lead pipelines.",
+              },
+            ].map(({ icon: Icon, step, title, body }) => (
+              <div
+                key={step}
+                className="rounded-3xl bg-white/95 backdrop-blur-sm border border-gray-200/80 p-7 flex flex-col gap-4 hover:border-[#1C2BFF]/40 transition-colors"
+              >
+                <div className="w-11 h-11 rounded-2xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
+                  <Icon className="w-5 h-5" />
+                </div>
+                <div>
+                  <p className="font-label text-[11px] uppercase tracking-[0.14em] text-[#6B7891] mb-1.5">
+                    {step}
+                  </p>
+                  <h3 className="font-display text-lg font-extrabold tracking-[-0.02em] text-[#0B0F19] mb-2">
+                    {title}
+                  </h3>
+                  <p className="text-[#4A5670] text-sm leading-relaxed">{body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Real-World Case Example */}
+        <div className="rounded-3xl bg-white/95 backdrop-blur-sm border border-gray-200/80 p-8 sm:p-10 space-y-5">
+          <EyebrowPill>Worked Example</EyebrowPill>
+          <h3 className="font-display text-2xl font-extrabold tracking-[-0.025em] text-[#0B0F19]">
+            5-Person Sales Team Case Study
+          </h3>
+          <p className="text-[#4A5670] text-sm sm:text-base leading-relaxed">
+            Consider an Indian B2B service agency with 5 account executives closing ₹50,000 average contract values at a baseline 20% win rate. When transitioning from disparate sheets to a unified operational CRM:
+          </p>
+          <ul className="space-y-3 text-sm sm:text-base text-[#4A5670]">
+            {[
+              "Win rate lifts from 20% to ~25.8% through prompt multi-touch follow-ups.",
+              "Over 1,200 annual manual reporting hours are redirected toward active deal discovery.",
+              "Generates over ₹75 Lakhs in incremental pipeline revenue within 12 months.",
+            ].map((point) => (
+              <li key={point} className="flex items-start gap-3">
+                <CheckCircle2 className="w-4 h-4 text-[#1C2BFF] shrink-0 mt-1" />
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Internal Link Card (Sleek Dark Block) */}
+        <div className="rounded-3xl bg-[#0B0F19] text-white border border-white/10 p-7 sm:p-9 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 shadow-[0_24px_60px_-34px_rgba(11,15,25,0.55)]">
+          <div className="space-y-2">
+            <EyebrowPill tone="dark">Custom Internal Software</EyebrowPill>
+            <h3 className="font-display text-xl font-extrabold tracking-[-0.02em] text-white">
+              Need a custom sales &amp; operations dashboard?
+            </h3>
+            <p className="text-sm text-[#CBD5E1]">
+              Learn how we consolidate scattered CRM and accounting tools into one unified internal platform.
+            </p>
+          </div>
+          <Link
+            href="/services/internal-dashboards"
+            className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors shrink-0"
+          >
+            <span>Explore Dashboards</span>
+            <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </Link>
+        </div>
+
+        {/* FAQs */}
+        <div>
+          <div className="space-y-3 mb-8">
+            <EyebrowPill>Common Questions</EyebrowPill>
+            <ScrollRevealText
+              text="Frequently asked questions."
+              className="font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] leading-[1.1] text-[#0B0F19]"
+            />
+          </div>
+          <ToolFaqAccordion items={faqs} />
+        </div>
+      </article>
+    </div>
   );
 }

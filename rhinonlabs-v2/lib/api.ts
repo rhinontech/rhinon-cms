@@ -162,14 +162,14 @@ export async function getBlog(slug: string): Promise<Blog | null> {
 }
 
 export async function getCaseStudies(): Promise<CaseStudy[]> {
-  const caseStudies = (await getJSON<CaseStudy[]>("/public/case-studies", 60)) ?? [];
-  //const caseStudies = (await getJSON<CaseStudy[]>(`/public/${encodeURIComponent(CONTENT_ORG_SLUG)}/case-studies?domain=rhinonlabs`, 60)) ?? [];
+  // const caseStudies = (await getJSON<CaseStudy[]>("/public/case-studies", 60)) ?? [];
+  const caseStudies = (await getJSON<CaseStudy[]>(`/public/${encodeURIComponent(CONTENT_ORG_SLUG)}/case-studies?domain=rhinonlabs`, 60)) ?? [];
     return caseStudies.map((cs) => normalizeBlog(cs) as CaseStudy);
 }
 
 export async function getCaseStudy(slug: string): Promise<CaseStudy | null> {
-  return normalizeBlog(await getJSON<CaseStudy>(`/public/case-studies/${encodeURIComponent(slug)}`));
-  //return normalizeBlog(await getJSON<CaseStudy>(`/public/${encodeURIComponent(CONTENT_ORG_SLUG)}/case-studies/${encodeURIComponent(slug)}?domain=rhinonlabs`));
+  // return normalizeBlog(await getJSON<CaseStudy>(`/public/case-studies/${encodeURIComponent(slug)}`));
+  return normalizeBlog(await getJSON<CaseStudy>(`/public/${encodeURIComponent(CONTENT_ORG_SLUG)}/case-studies/${encodeURIComponent(slug)}?domain=rhinonlabs`));
 }
 
 export interface PlatformLeadPayload {

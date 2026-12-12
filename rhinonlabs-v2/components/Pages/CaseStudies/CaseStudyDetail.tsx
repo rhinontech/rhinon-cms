@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowUpRight, ShieldCheck } from "lucide-react";
 import type { CaseStudy } from "@/lib/api";
 import { MarkdownRenderer } from "@/components/Common/Markdown/MarkdownRenderer";
 import { BlockRenderer } from "@/components/Common/Blog/BlockRenderer";
@@ -8,8 +8,9 @@ import { TableOfContents } from "@/components/Common/Blog/TableOfContents";
 import { BlogSideRail } from "@/components/Common/Blog/BlogSideRail";
 import { extractToc } from "@/components/Common/Blog/blocks";
 import StickyCallButton from "@/components/Common/CTA/StickyCallButton";
-
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 import { SCHEMA_IDS } from "@/lib/site";
+
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
 
 export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy }) {
@@ -23,7 +24,6 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
 
   const caseStudySchema = {
     "@context": "https://schema.org",
-    // Article (not generic CreativeWork) so the page is eligible for article rich results.
     "@type": "Article",
     headline: caseStudy.title,
     name: caseStudy.title,
@@ -55,83 +55,72 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
   };
 
   return (
-    <div className="landing-polish relative min-h-screen bg-white selection:bg-[#1C2BFF]/20 overflow-x-clip">
+    <div className="text-[#0B0F19] overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      <div className="max-w-[1400px] mx-auto px-16 pt-28 pb-24 relative">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-24">
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-12 flex items-center gap-2 text-sm">
-          <Link href="/case-studies" className="font-bold text-foreground transition-opacity hover:opacity-70">
+        <nav aria-label="Breadcrumb" className="mb-10 flex items-center gap-2 text-xs sm:text-sm text-[#6B7891]">
+          <Link href="/case-studies" className="font-semibold text-[#0B0F19] hover:text-[#1C2BFF] transition-colors">
             Case Studies
           </Link>
-          <span className="text-[#4A5670]/60">»</span>
-          <span className="font-medium text-[#4A5670]">{category}</span>
-          <span className="text-[#4A5670]/60">»</span>
-          <span className="truncate font-medium text-[#4A5670]">{caseStudy.title}</span>
+          <span>/</span>
+          <span>{category}</span>
+          <span>/</span>
+          <span className="truncate text-[#4A5670]">{caseStudy.title}</span>
         </nav>
 
-        {/* 3-column layout: sticky TOC | scrollable article | sticky side rail */}
-        <div className="lg:grid lg:grid-cols-[240px_minmax(0,1fr)_320px] lg:gap-10 xl:grid-cols-[240px_minmax(0,1fr)_256px] xl:gap-12 relative">
-          {/* Left — Table of contents (sticky) */}
-          <aside className="hidden lg:block self-start sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto pr-1">
+        {/* 3-column layout */}
+        <div className="lg:grid lg:grid-cols-[220px_minmax(0,1fr)_270px] lg:gap-10 xl:gap-12 relative">
+          {/* Left TOC */}
+          <aside className="hidden lg:block self-start sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto">
             <TableOfContents items={toc} />
           </aside>
 
-          {/* Middle — scrollable article */}
+          {/* Main article */}
           <article className="min-w-0">
-            <span className="mb-5 inline-block text-xs font-black uppercase tracking-[0.2em] text-[#4A5670]">
-              {category}
-            </span>
+            <EyebrowPill className="mb-4">{category}</EyebrowPill>
 
-            {/* Title + description */}
-            <h1 className="text-2xl md:text-[2.4rem] font-black text-foreground leading-[1.08] tracking-tight mb-7">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-[#0B0F19] leading-[1.08] tracking-[-0.035em] mb-5">
               {caseStudy.title}
             </h1>
-            <p className="text-md md:text-lg text-[#4A5670] leading-relaxed mb-10">
+            <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed mb-8">
               {caseStudy.description}
             </p>
 
             {/* Project facts row */}
-            <div className="mb-10 flex flex-wrap items-center gap-x-10 gap-y-4 border-b border-gray-200 pb-10">
-              {caseStudy.client && (
-                <Fact label="Client" value={caseStudy.client} />
-              )}
-              {caseStudy.industry && (
-                <Fact label="Industry" value={caseStudy.industry} />
-              )}
-              {caseStudy.timeline && (
-                <Fact label="Timeline" value={caseStudy.timeline} />
-              )}
-              {caseStudy.date && (
-                <Fact label="Date" value={caseStudy.date} />
-              )}
+            <div className="mb-10 flex flex-wrap items-center gap-x-10 gap-y-4 border-y border-gray-200/80 py-6">
+              {caseStudy.client && <Fact label="Client" value={caseStudy.client} />}
+              {caseStudy.industry && <Fact label="Industry" value={caseStudy.industry} />}
+              {caseStudy.timeline && <Fact label="Timeline" value={caseStudy.timeline} />}
+              {caseStudy.date && <Fact label="Date" value={caseStudy.date} />}
               {caseStudy.liveLink && (
                 <a
                   href={caseStudy.liveLink}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-2 text-sm font-bold text-foreground transition-colors hover:opacity-70"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] px-4 py-2 text-xs font-semibold text-white transition-colors"
                 >
-                  <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75" />
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-                  </span>
-                  Visit live site <ArrowRight size={14} />
+                  <span>Visit Live Site</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
               )}
             </div>
 
             {/* Headline stats */}
             {stats.length > 0 && (
-              <div className="mb-12 flex flex-wrap gap-x-12 gap-y-6">
+              <div className="mb-10 grid grid-cols-2 sm:grid-cols-3 gap-4">
                 {stats.map((stat, i) => (
-                  <div key={i}>
-                    <p className="text-3xl md:text-4xl font-black tracking-tight text-foreground">
+                  <div
+                    key={i}
+                    className="rounded-3xl brand-card-glow border border-gray-200/80 p-5 sm:p-6"
+                  >
+                    <p className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19] tabular-nums">
                       {stat.value}
-                      <span className="text-lg text-[#4A5670]">{stat.suffix}</span>
+                      <span className="text-lg text-[#1C2BFF]">{stat.suffix}</span>
                     </p>
-                    <p className="mt-1 text-sm text-[#4A5670]">{stat.label}</p>
+                    <p className="mt-1.5 text-xs sm:text-sm text-[#4A5670]">{stat.label}</p>
                   </div>
                 ))}
               </div>
@@ -139,7 +128,7 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
 
             {/* Cover image */}
             {cover && (
-              <div className="relative mb-14 aspect-video w-full overflow-hidden rounded-3xl border border-gray-200">
+              <div className="relative mb-12 aspect-video w-full overflow-hidden rounded-3xl border border-gray-200/80 bg-[#F2F5FC]">
                 <Image
                   src={cover}
                   alt={caseStudy.title}
@@ -158,16 +147,17 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
             {blocks ? (
               <BlockRenderer blocks={blocks} />
             ) : caseStudy.content ? (
-              <div className="prose prose-invert max-w-none">
-                <MarkdownRenderer content={caseStudy.content} />
-              </div>
+              <MarkdownRenderer content={caseStudy.content} />
             ) : null}
 
             {/* Gallery */}
             {gallery.length > 0 && (
-              <div className="mt-14 space-y-8">
+              <div className="mt-12 space-y-6">
                 {gallery.map((img, i) => (
-                  <div key={i} className="relative aspect-video w-full overflow-hidden rounded-3xl border border-gray-200">
+                  <div
+                    key={i}
+                    className="relative aspect-video w-full overflow-hidden rounded-3xl border border-gray-200/80 bg-[#F2F5FC]"
+                  >
                     <Image
                       src={img}
                       alt={`${caseStudy.title} screenshot ${i + 1}`}
@@ -182,20 +172,25 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
               </div>
             )}
 
-            {/* Quote / outcome */}
+            {/* Outcome / Quote (Sleek Dark Card) */}
             {(caseStudy.quote || caseStudy.result) && (
-              <div className="mt-16 space-y-6 border-l-2 border-gray-300 pl-6">
+              <div className="mt-14 rounded-3xl bg-[#0B0F19] text-white border border-white/10 p-7 sm:p-9 space-y-4 shadow-[0_24px_60px_-34px_rgba(11,15,25,0.55)]">
+                <EyebrowPill tone="dark">Verified Outcome</EyebrowPill>
                 {caseStudy.result && (
-                  <p className="text-lg font-semibold text-foreground">{caseStudy.result}</p>
+                  <p className="font-display text-xl font-extrabold tracking-[-0.02em] text-white">
+                    {caseStudy.result}
+                  </p>
                 )}
                 {caseStudy.quote && (
-                  <p className="text-lg italic leading-relaxed text-[#4A5670]">{caseStudy.quote}</p>
+                  <p className="text-base italic leading-relaxed text-[#CBD5E1]">
+                    &ldquo;{caseStudy.quote}&rdquo;
+                  </p>
                 )}
               </div>
             )}
 
-            {/* Side rail content stacks below the article on mobile */}
-            <div className="mt-14 lg:hidden">
+            {/* Mobile Side Rail */}
+            <div className="mt-12 lg:hidden">
               <BlogSideRail
                 url={pageUrl}
                 heading="Want results like this for your product?"
@@ -204,11 +199,31 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
               />
             </div>
 
-            <ContactCta />
+            {/* Bottom Contact CTA */}
+            <div className="mt-16 rounded-3xl brand-gradient p-8 sm:p-10 text-white flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-[0_28px_70px_-38px_rgba(28,43,255,0.55)]">
+              <div className="space-y-3">
+                <div className="inline-flex items-center gap-2 text-white/90">
+                  <ShieldCheck className="w-4 h-4" />
+                  <span className="font-label text-[11px] uppercase tracking-[0.14em]">
+                    Real Project · Real Results
+                  </span>
+                </div>
+                <p className="font-display text-2xl font-extrabold tracking-[-0.025em] text-white">
+                  Ready to build something like this?
+                </p>
+              </div>
+              <Link
+                href="/contact-us"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-white hover:bg-[#F2F5FC] px-7 py-3.5 text-sm font-semibold text-[#0B0F19] transition-colors shrink-0"
+              >
+                <span>Start a Project</span>
+                <ArrowUpRight className="w-4 h-4 text-[#1C2BFF] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </div>
           </article>
 
-          {/* Right — CTA card (sticky) */}
-          <aside className="hidden lg:block self-start sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto pr-1">
+          {/* Right sticky rail */}
+          <aside className="hidden lg:block self-start sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto">
             <BlogSideRail
               url={pageUrl}
               heading="Want results like this for your product?"
@@ -218,6 +233,7 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
           </aside>
         </div>
       </div>
+
       <StickyCallButton />
     </div>
   );
@@ -226,35 +242,8 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
 function Fact({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <p className="text-[10px] font-bold uppercase tracking-widest text-[#4A5670]">{label}</p>
-      <p className="mt-1 text-sm font-semibold text-foreground">{value}</p>
-    </div>
-  );
-}
-
-function ContactCta() {
-  return (
-    <div className="relative mt-20 flex flex-col items-center justify-between gap-8 overflow-hidden rounded-3xl border border-gray-200 bg-[#F2F5FC] p-8 md:flex-row md:p-10">
-      <div className="pointer-events-none absolute top-0 left-0 p-8 opacity-[0.04]">
-        <Sparkles size={200} className="text-[#0B0F19]" />
-      </div>
-
-      <div className="space-y-4 text-center md:text-left">
-        <div className="flex items-center justify-center gap-3 text-foreground md:justify-start">
-          <ShieldCheck size={20} />
-          <span className="text-[10px] font-black uppercase tracking-[0.2em]">Real project, real results</span>
-        </div>
-        <p className="text-xl font-black text-foreground">Ready to build something like this?</p>
-      </div>
-
-      <div className="flex gap-4">
-        <Link
-          href="/contact-us"
-          className="flex h-14 items-center rounded-2xl bg-white px-10 text-xs font-black uppercase tracking-widest text-slate-950 transition-all hover:bg-white/90 hover:translate-y-[-2px]"
-        >
-          Start a Project
-        </Link>
-      </div>
+      <p className="font-label text-[10px] uppercase tracking-[0.14em] text-[#6B7891]">{label}</p>
+      <p className="mt-1 text-sm font-semibold text-[#0B0F19]">{value}</p>
     </div>
   );
 }

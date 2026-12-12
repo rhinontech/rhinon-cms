@@ -1,13 +1,53 @@
 'use client';
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { motion, useMotionTemplate, useMotionValue } from 'motion/react';
+import { AnimatePresence, motion, useMotionTemplate, useMotionValue } from 'motion/react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Minus, Plus, Quote, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronDown, Quote } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import type { SharedData } from '@/types/servicePage';
 
-function TemplateProjectImage({ src, title }: { src?: string; title: string }) {
+const EASE_OUT = [0.16, 1, 0.3, 1] as const;
+
+/**
+ * Splits a dynamic CMS hero title so the closing phrase receives the signature
+ * landing-page `serif-accent` treatment (matching "AI-native engineering. Ship in weeks.").
+ */
+export function SplitHeroTitle({ title }: { title: string }) {
+  const trimmed = title.trim();
+  const punctMatch = trimmed.match(/^(.+?[.:\u2014Ã¢â‚¬â€œ-])\s+(.+)$/);
+  if (punctMatch) {
+    return (
+      <>
+        {punctMatch[1]}{' '}
+        <span className="serif-accent text-[1.08em]">{punctMatch[2]}</span>
+      </>
+    );
+  }
+  const words = trimmed.split(/\s+/);
+  if (words.length <= 2) {
+    return <span className="serif-accent text-[1.08em]">{trimmed}</span>;
+  }
+  const accentCount = words.length >= 6 ? 3 : 2;
+  const lead = words.slice(0, words.length - accentCount).join(' ');
+  const tail = words.slice(words.length - accentCount).join(' ');
+  return (
+    <>
+      {lead}{' '}
+      <span className="serif-accent text-[1.08em]">{tail}</span>
+    </>
+  );
+}
+
+function TemplateProjectImage({
+  src,
+  title,
+  dark = false,
+}: {
+  src?: string;
+  title: string;
+  dark?: boolean;
+}) {
   const [failed, setFailed] = useState(false);
 
   if (src && !failed) {
@@ -18,14 +58,28 @@ function TemplateProjectImage({ src, title }: { src?: string; title: string }) {
         loading="lazy"
         referrerPolicy="no-referrer"
         onError={() => setFailed(true)}
-        className="h-full w-full object-cover object-center"
+        className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
       />
     );
   }
 
   return (
-    <div className="grid h-full w-full place-items-center bg-gradient-to-br from-[#EEF2FF] via-white to-[#DDE5FF] px-5 text-center">
-      <span className="font-display text-lg font-bold text-[#26335C]">{title}</span>
+    <div
+      className={cn(
+        'grid h-full w-full place-items-center px-5 text-center',
+        dark
+          ? 'bg-gradient-to-br from-[#131A2C] via-[#0F1525] to-[#1A2542]'
+          : 'bg-gradient-to-br from-[#F8FAFF] via-white to-[#EEF2FC]',
+      )}
+    >
+      <span
+        className={cn(
+          'font-display text-lg font-extrabold tracking-tight',
+          dark ? 'text-white' : 'text-[#0B0F19]',
+        )}
+      >
+        {title}
+      </span>
     </div>
   );
 }
@@ -33,13 +87,16 @@ function TemplateProjectImage({ src, title }: { src?: string; title: string }) {
 export function TemplateProjectSlider({
   projects,
   dark = false,
+  align = '7xl',
 }: {
   projects: SharedData['projects'];
   dark?: boolean;
+  align?: '6xl' | '7xl';
 }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
   const [lastStartIndex, setLastStartIndex] = useState(0);
+  const [hasOverflow, setHasOverflow] = useState(false);
   const cardBasis = 'basis-[78%] sm:basis-[44%] lg:basis-[28%] 2xl:basis-[21%]';
 
   const goTo = (index: number) => {
@@ -56,6 +113,7 @@ export function TemplateProjectSlider({
     if (!track) return;
     const checkOverflow = () => {
       const maxScrollLeft = track.scrollWidth - track.clientWidth;
+      setHasOverflow(maxScrollLeft > 2);
       const children = Array.from(track.children) as HTMLElement[];
       const lastIndex = children.reduce((last, card, index) => {
         const contentLeft = card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
@@ -96,7 +154,17 @@ export function TemplateProjectSlider({
       <div
         ref={trackRef}
         onScroll={updateActive}
-        className="no-scrollbar flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth px-0 pb-3"
+        className="no-scrollbar flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto scroll-smooth pb-3 pr-5 sm:pr-8"
+        style={{
+          paddingLeft:
+            align === '6xl'
+              ? 'max(1.25rem, calc((100vw - 72rem) / 2 + 1.25rem))'
+              : 'max(1.25rem, calc((100vw - 80rem) / 2 + 2rem))',
+          scrollPaddingLeft:
+            align === '6xl'
+              ? 'max(1.25rem, calc((100vw - 72rem) / 2 + 1.25rem))'
+              : 'max(1.25rem, calc((100vw - 80rem) / 2 + 2rem))',
+        }}
         aria-label="Project examples"
       >
         {projects.map((project, index) => {
@@ -315,6 +383,7 @@ export function TemplateTestimonialSlider({
     </div>
   );
 }
+
 export function TemplateSpotlightCard({
   dark = false,
   className,
@@ -326,8 +395,9 @@ export function TemplateSpotlightCard({
 }) {
   const x = useMotionValue(-320);
   const y = useMotionValue(-320);
-  const spotColor = dark ? 'rgba(91, 123, 255, 0.16)' : 'rgba(28, 43, 255, 0.08)';
-  const background = useMotionTemplate`radial-gradient(280px circle at ${x}px ${y}px, ${spotColor}, transparent 80%)`;
+  const background = useMotionTemplate`radial-gradient(280px circle at ${x}px ${y}px, ${
+    dark ? 'rgba(91, 123, 255, 0.16)' : 'rgba(28, 43, 255, 0.08)'
+  }, transparent 80%)`;
 
   return (
     <div
@@ -341,16 +411,16 @@ export function TemplateSpotlightCard({
         y.set(-320);
       }}
       className={cn(
-        'group/card relative overflow-hidden rounded-2xl border transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5',
+        'group/card relative overflow-hidden rounded-3xl border transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1',
         dark
-          ? 'border-[#1F2A44] bg-[#111827]/92 backdrop-blur-md hover:border-[#4F6BFF]/50 shadow-[0_18px_48px_-32px_rgba(0,0,0,0.85)]'
-          : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#1C2BFF]/35 shadow-[0_14px_38px_-28px_rgba(11,15,25,0.22)]',
+          ? 'border-white/15 bg-white/[0.05] hover:border-[#5B7BFF]/60 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.45)]'
+          : 'border-gray-200/80 bg-white/95 backdrop-blur-sm hover:border-[#1C2BFF]/50 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.28)]',
         className,
       )}
     >
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-200 group-hover/card:opacity-100"
+        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover/card:opacity-100"
         style={{ background }}
       />
       <div className="relative z-10 h-full">{children}</div>
@@ -387,90 +457,88 @@ export function TemplateInteractiveSteps({
           : 'grid-cols-1 md:grid-cols-3';
 
   return (
-    <div className="space-y-4">
-      <div className={`grid gap-4 ${gridClass}`}>
-        {items.map((item, idx) => {
-          const isSelected = idx === selectedIdx;
-          const num = item.stepLabel || String(idx + 1).padStart(2, '0');
-          return (
-            <button
-              key={item.title}
-              type="button"
-              onClick={() => setSelectedIdx(idx)}
-              onMouseEnter={() => setSelectedIdx(idx)}
-              className={cn(
-                'text-left rounded-2xl border p-5 sm:p-6 transition-all duration-200 flex flex-col justify-between gap-4 cursor-pointer',
-                isSelected
-                  ? dark
-                    ? 'border-[#5B7BFF] bg-[#141D33] shadow-[0_14px_34px_-22px_rgba(91,123,255,0.5)]'
-                    : 'border-[#1C2BFF] bg-white shadow-[0_16px_38px_-24px_rgba(28,43,255,0.28)]'
-                  : dark
-                    ? 'border-[#1F2A44] bg-[#0F1626]/90 hover:border-[#3B4B72]'
-                    : 'border-[#E3E8F2] bg-white/88 backdrop-blur-md hover:border-[#B9C5FF]',
-              )}
-            >
-              <div className="space-y-2.5 w-full">
-                <div className="flex items-center justify-between gap-2">
-                  <span
-                    className={cn(
-                      'font-label text-xs font-semibold tabular-nums',
-                      isSelected
-                        ? dark
-                          ? 'text-[#8FA6FF]'
-                          : 'text-[#1C2BFF]'
-                        : dark
-                          ? 'text-[#7D8DA8]'
-                          : 'text-[#6B7891]',
-                    )}
-                  >
-                    {num}
-                    {item.badge ? ` · ${item.badge}` : ''}
-                  </span>
-                  <ArrowUpRight
-                    className={cn(
-                      'w-3.5 h-3.5 shrink-0 transition-transform duration-200',
-                      isSelected
-                        ? dark
-                          ? 'text-[#8FA6FF] translate-x-0.5 -translate-y-0.5'
-                          : 'text-[#1C2BFF] translate-x-0.5 -translate-y-0.5'
-                        : 'opacity-30',
-                    )}
-                    aria-hidden="true"
-                  />
-                </div>
-                <h3
+    <div className={`grid gap-5 ${gridClass}`}>
+      {items.map((item, idx) => {
+        const isSelected = idx === selectedIdx;
+        const num = item.stepLabel || String(idx + 1).padStart(2, '0');
+        return (
+          <button
+            key={item.title}
+            type="button"
+            onClick={() => setSelectedIdx(idx)}
+            onMouseEnter={() => setSelectedIdx(idx)}
+            className={cn(
+              'text-left rounded-3xl border p-6 sm:p-7 transition-all duration-200 flex flex-col justify-between gap-4 cursor-pointer',
+              dark
+                ? isSelected
+                  ? 'border-[#5B7BFF] bg-white/[0.09] shadow-[0_20px_44px_-28px_rgba(28,43,255,0.45)]'
+                  : 'border-white/15 bg-white/[0.04] hover:border-[#5B7BFF]/50'
+                : isSelected
+                  ? 'border-[#1C2BFF] bg-white/95 backdrop-blur-sm shadow-[0_20px_44px_-28px_rgba(28,43,255,0.32)]'
+                  : 'border-gray-200/80 bg-white/95 backdrop-blur-sm hover:border-[#1C2BFF]/40',
+            )}
+          >
+            <div className="space-y-2.5 w-full">
+              <div className="flex items-center justify-between gap-2">
+                <span
                   className={cn(
-                    'font-display text-lg font-bold tracking-tight',
-                    dark ? 'text-white' : 'text-[#0B0F19]',
-                  )}
-                >
-                  {item.title}
-                </h3>
-                <p
-                  className={cn(
-                    'text-sm leading-relaxed',
-                    dark ? 'text-[#A3B8CC]' : 'text-[#4A5670]',
-                  )}
-                >
-                  {item.text}
-                </p>
-              </div>
-              {item.footer && (
-                <div
-                  className={cn(
-                    'pt-3 border-t text-xs font-medium w-full',
+                    'font-label text-xs uppercase tracking-[0.12em] font-semibold tabular-nums',
                     dark
-                      ? 'border-[#1F2A44] text-[#C7D4FF]'
-                      : 'border-[#E3E8F2] text-[#0B0F19]',
+                      ? isSelected
+                        ? 'text-[#7C97FF]'
+                        : 'text-[#94A3B8]'
+                      : isSelected
+                        ? 'text-[#1C2BFF]'
+                        : 'text-[#6B7891]',
                   )}
                 >
-                  {item.footer}
-                </div>
-              )}
-            </button>
-          );
-        })}
-      </div>
+                  {num}
+                  {item.badge ? ` Ã‚Â· ${item.badge}` : ''}
+                </span>
+                <ArrowUpRight
+                  className={cn(
+                    'w-4 h-4 shrink-0 transition-transform duration-200',
+                    dark
+                      ? isSelected
+                        ? 'text-[#7C97FF] translate-x-0.5 -translate-y-0.5'
+                        : 'text-white/30'
+                      : isSelected
+                        ? 'text-[#1C2BFF] translate-x-0.5 -translate-y-0.5'
+                        : 'text-[#6B7891]/40',
+                  )}
+                  aria-hidden="true"
+                />
+              </div>
+              <h3
+                className={cn(
+                  'font-display text-lg font-extrabold tracking-[-0.02em]',
+                  dark ? 'text-white' : 'text-[#0B0F19]',
+                )}
+              >
+                {item.title}
+              </h3>
+              <p
+                className={cn(
+                  'text-sm leading-relaxed',
+                  dark ? 'text-[#CBD5E1]' : 'text-[#4A5670]',
+                )}
+              >
+                {item.text}
+              </p>
+            </div>
+            {item.footer && (
+              <div
+                className={cn(
+                  'pt-3.5 border-t text-xs font-semibold w-full',
+                  dark ? 'border-white/10 text-white' : 'border-gray-100 text-[#0B0F19]',
+                )}
+              >
+                {item.footer}
+              </div>
+            )}
+          </button>
+        );
+      })}
     </div>
   );
 }
@@ -492,66 +560,64 @@ export function TemplateFaqList({
           <div
             key={faq.q}
             className={cn(
-              'rounded-2xl border transition-colors duration-200',
+              'rounded-3xl border transition-colors duration-200',
               dark
                 ? isOpen
-                  ? 'border-[#5B7BFF]/60 bg-[#141D33]'
-                  : 'border-[#1F2A44] bg-[#111827]/90 hover:border-[#3B4B72]'
+                  ? 'border-[#5B7BFF]/60 bg-white/[0.08]'
+                  : 'border-white/15 bg-white/[0.04] hover:border-white/25'
                 : isOpen
-                  ? 'border-[#1C2BFF]/35 bg-white shadow-[0_12px_32px_-24px_rgba(28,43,255,0.28)]'
-                  : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#B9C5FF]',
+                  ? 'border-[#1C2BFF]/35 bg-white/95 backdrop-blur-sm shadow-[0_18px_40px_-28px_rgba(28,43,255,0.24)]'
+                  : 'border-gray-200/80 bg-white/95 backdrop-blur-sm hover:border-gray-300',
             )}
           >
             <button
               type="button"
               onClick={() => setOpenIndex(isOpen ? null : idx)}
               aria-expanded={isOpen}
-              className="w-full flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 text-left cursor-pointer"
+              className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
             >
               <span
                 className={cn(
-                  'font-display text-base sm:text-lg font-semibold tracking-tight',
+                  'font-display text-base sm:text-lg font-bold tracking-[-0.015em]',
                   dark ? 'text-white' : 'text-[#0B0F19]',
                 )}
               >
                 {faq.q}
               </span>
-              <span
+              <ChevronDown
                 className={cn(
-                  'w-8 h-8 rounded-full border flex items-center justify-center shrink-0 transition-colors',
-                  isOpen
-                    ? 'border-[#1C2BFF] bg-[#1C2BFF] text-white'
-                    : dark
-                      ? 'border-[#2A3555] text-[#A3B8CC]'
-                      : 'border-[#E3E8F2] text-[#4A5670]',
+                  'w-5 h-5 shrink-0 transition-transform duration-200',
+                  dark
+                    ? isOpen
+                      ? 'rotate-180 text-[#7C97FF]'
+                      : 'text-[#94A3B8]'
+                    : isOpen
+                      ? 'rotate-180 text-[#1C2BFF]'
+                      : 'text-[#4A5670]',
                 )}
-              >
-                {isOpen ? (
-                  <Minus className="w-4 h-4" aria-hidden="true" />
-                ) : (
-                  <Plus className="w-4 h-4" aria-hidden="true" />
-                )}
-              </span>
+                aria-hidden="true"
+              />
             </button>
-            <div
-              className={cn(
-                'grid transition-all duration-200 ease-out',
-                isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0',
-              )}
-            >
-              <div className="overflow-hidden">
-                <p
-                  className={cn(
-                    'px-5 sm:px-6 pb-5 pt-3 border-t text-sm sm:text-[15px] leading-relaxed',
-                    dark
-                      ? 'border-[#1F2A44] text-[#A3B8CC]'
-                      : 'border-[#E3E8F2] text-[#4A5670]',
-                  )}
+            <AnimatePresence initial={false}>
+              {isOpen && (
+                <motion.div
+                  initial={{ height: 0, opacity: 0 }}
+                  animate={{ height: 'auto', opacity: 1 }}
+                  exit={{ height: 0, opacity: 0 }}
+                  transition={{ duration: 0.22, ease: EASE_OUT }}
+                  className="overflow-hidden"
                 >
-                  {faq.a}
-                </p>
-              </div>
-            </div>
+                  <p
+                    className={cn(
+                      'px-6 pb-6 text-sm sm:text-base leading-relaxed',
+                      dark ? 'text-[#CBD5E1]' : 'text-[#4A5670]',
+                    )}
+                  >
+                    {faq.a}
+                  </p>
+                </motion.div>
+              )}
+            </AnimatePresence>
           </div>
         );
       })}

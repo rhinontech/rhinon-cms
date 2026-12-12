@@ -1,59 +1,58 @@
 'use client';
 
-import { ArrowUpRight, ChevronDown, HelpCircle, MessageSquareMore } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, HelpCircle } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import Link from 'next/link';
 import { useState } from 'react';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+import { EyebrowPill } from '@/components/ui/eyebrow-pill';
 import { trackClickWhatsApp } from '@/lib/analytics-events';
 import { faqs } from './faqs';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
-export function FAQ({ items = faqs }: { items?: { question: string; answer: string }[] } = {}) {
+export function FAQ({
+  items = faqs,
+  eyebrow = "FAQ's",
+  title = 'Frequently asked questions.',
+}: {
+  items?: { question: string; answer: string }[];
+  eyebrow?: string;
+  title?: string;
+} = {}) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const [showAll, setShowAll] = useState(false);
 
   const visibleFaqs = showAll ? items : items.slice(0, 5);
 
   return (
-    <section id="faqs" className="bg-white py-16 sm:py-24 border-t border-gray-100">
+    <section id="faqs" className="bg-[#F2F5FC]/70 py-20 sm:py-28 border-y border-gray-200/70">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.5, ease: EASE_OUT }}
-          className="text-center space-y-3 mb-12 sm:mb-16"
-        >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF]">
-            <MessageSquareMore className="w-3.5 h-3.5" aria-hidden="true" />
-            <span className="font-label text-[11px] uppercase tracking-[0.14em] font-semibold">
-              FAQs
-            </span>
-          </div>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#0B0F19]">
-            Frequently Asked Questions
-          </h2>
-        </motion.div>
+        <div className="max-w-2xl space-y-3 mb-12 sm:mb-16">
+          <EyebrowPill>{eyebrow}</EyebrowPill>
+          <ScrollRevealText
+            text={title}
+            className="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
+          />
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          {/* Left Side: Still Have Questions Card */}
+          {/* Left Side: Sleek High-Contrast Dark Still Have Questions Card */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.5, ease: EASE_OUT }}
+            transition={{ duration: 0.45, ease: EASE_OUT }}
             className="lg:col-span-4 lg:sticky lg:top-28"
           >
-            <div className="p-8 rounded-3xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-center space-y-4">
-              <div className="w-12 h-12 rounded-2xl bg-white border border-gray-200 text-[#1C2BFF] flex items-center justify-center mx-auto shadow-sm">
+            <div className="p-8 rounded-3xl bg-[#0B0F19] border border-white/10 text-white space-y-4 shadow-[0_28px_60px_-34px_rgba(11,15,25,0.55)]">
+              <div className="w-12 h-12 rounded-2xl bg-[#1C2BFF]/20 border border-[#1C2BFF]/40 text-[#8EA2FF] flex items-center justify-center">
                 <HelpCircle className="w-6 h-6" aria-hidden="true" />
               </div>
-              <h3 className="font-display text-2xl font-bold text-[#0B0F19]">
+              <h3 className="font-display text-2xl font-extrabold tracking-[-0.02em] text-white">
                 Still Have Questions?
               </h3>
-              <p className="text-sm sm:text-base text-[#4A5670] leading-relaxed">
+              <p className="text-sm sm:text-base text-white/75 leading-relaxed">
                 Still have questions? Feel free to get in touch with us today!
               </p>
               <div className="pt-2">
@@ -62,10 +61,10 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                   onClick={() => trackClickWhatsApp('faq_section')}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold shadow-sm transition-colors"
+                  className="group inline-flex w-full items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors"
                 >
                   <span>Ask a Question</span>
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -76,16 +75,12 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
             {visibleFaqs.map((item, idx) => {
               const isOpen = openIndex === idx;
               return (
-                <motion.div
+                <div
                   key={item.question}
-                  initial={{ opacity: 0, y: 12 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.1 }}
-                  transition={{ duration: 0.35, delay: Math.min(idx * 0.04, 0.2), ease: EASE_OUT }}
-                  className={`rounded-2xl border transition-colors ${
+                  className={`rounded-3xl border transition-colors ${
                     isOpen
-                      ? 'bg-[#F2F5FC] border-[#1C2BFF]/30'
-                      : 'bg-white border-gray-200 hover:border-gray-300'
+                      ? 'bg-white/95 backdrop-blur-sm border-[#1C2BFF]/35 shadow-[0_18px_40px_-28px_rgba(28,43,255,0.28)]'
+                      : 'bg-white/95 backdrop-blur-sm border-gray-200/80 hover:border-gray-300'
                   }`}
                 >
                   <button
@@ -94,12 +89,12 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
                     className="w-full p-5 sm:p-6 flex items-center justify-between gap-4 text-left cursor-pointer"
                   >
-                    <span className="font-display text-base sm:text-lg font-bold text-[#0B0F19]">
+                    <span className="font-display text-base sm:text-lg font-bold tracking-[-0.015em] text-[#0B0F19]">
                       {item.question}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 shrink-0 text-[#4A5670] transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-[#1C2BFF]' : ''
+                      className={`w-5 h-5 shrink-0 transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#1C2BFF]' : 'text-[#4A5670]'
                       }`}
                       aria-hidden="true"
                     />
@@ -114,24 +109,38 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                         transition={{ duration: 0.22, ease: EASE_OUT }}
                         className="overflow-hidden"
                       >
-                        <p className="px-5 sm:px-6 pb-5 sm:pb-6 text-sm sm:text-base text-[#4A5670] leading-relaxed">
+                        <p className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-[#4A5670] leading-relaxed">
                           {item.answer}
                         </p>
                       </motion.div>
                     )}
                   </AnimatePresence>
-                </motion.div>
+                </div>
               );
             })}
 
             {items.length > 5 && (
-              <div className="pt-3 flex justify-center">
+              <div className="pt-3 flex justify-start">
                 <button
                   type="button"
-                  onClick={() => setShowAll((prev) => !prev)}
-                  className="px-6 py-2.5 rounded-full border border-gray-200 bg-white hover:border-[#1C2BFF] text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] transition-colors cursor-pointer"
+                  onClick={() => {
+                    if (showAll) {
+                      setShowAll(false);
+                      const faqsHeader = document.getElementById('faqs');
+                      if (faqsHeader) {
+                        faqsHeader.scrollIntoView({ behavior: 'smooth' });
+                      }
+                    } else {
+                      setShowAll(true);
+                    }
+                  }}
+                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-gray-200/80 bg-white/95 backdrop-blur-sm hover:border-[#1C2BFF] text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] transition-colors cursor-pointer"
                 >
-                  {showAll ? 'Show Fewer Questions' : `View All ${items.length} Questions`}
+                  <span>{showAll ? 'Show less' : 'See more questions'}</span>
+                  <ChevronDown
+                    className={`w-4 h-4 transition-transform ${showAll ? 'rotate-180' : ''}`}
+                    aria-hidden="true"
+                  />
                 </button>
               </div>
             )}
