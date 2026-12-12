@@ -1,3 +1,5 @@
+import keywordPages from "@/data/keywordPages.json";
+import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -16,17 +18,17 @@ import {
 import { COMPANY, SCHEMA_IDS, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Us — Rhinon Labs",
+  ...keywordMetadata("/about-us"),
   description:
     "Rhinon Labs is an AI automation and custom software studio founded in 2024, helping startups and SMBs ship AI agents, workflow automations, and internal tools in 2–4 week sprints.",
   alternates: {
-    canonical: `${SITE_URL}/about`,
+    canonical: `${SITE_URL}/about-us`,
   },
   openGraph: {
     title: "About Us | Rhinon Labs",
     description:
       "Meet the team behind Rhinon Labs (operated by Rhinon Tech Private Limited). Custom AI agents, workflow automations, and internal tools.",
-    url: `${SITE_URL}/about`,
+    url: `${SITE_URL}/about-us`,
     type: "website",
     images: [
       {
@@ -49,8 +51,8 @@ export default function AboutPage() {
   const aboutSchema = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "@id": `${SITE_URL}/about#webpage`,
-    url: `${SITE_URL}/about`,
+    "@id": `${SITE_URL}/about-us#webpage`,
+    url: `${SITE_URL}/about-us`,
     name: "About Us — Rhinon Labs",
     isPartOf: { "@id": SCHEMA_IDS.website },
     about: { "@id": SCHEMA_IDS.organization },
@@ -65,6 +67,7 @@ export default function AboutPage() {
   };
 
   return (
+    <>
     <div className="min-h-screen bg-white pt-32 pb-24 px-6 relative overflow-hidden">
       <script
         type="application/ld+json"
@@ -91,12 +94,7 @@ export default function AboutPage() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-sans font-normal tracking-tight text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] leading-[1.1] max-w-3xl mx-auto">
-            Built for teams that want to{" "}
-            <span className="font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 pr-1">
-              scale without bloat
-            </span>
-          </h1>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-sans font-normal tracking-tight text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] leading-[1.1] max-w-3xl mx-auto">{keywordPages["/about-us"].heading}</h1>
 
           <p className="text-base sm:text-lg text-[#0B0F19] max-w-2xl mx-auto leading-relaxed">
             Rhinon Labs is an AI automation and custom software studio founded in 2024 to help startups and SMBs
@@ -380,5 +378,7 @@ export default function AboutPage() {
         </section>
       </div>
     </div>
+      <KeywordGuide path="/about-us" />
+    </>
   );
 }

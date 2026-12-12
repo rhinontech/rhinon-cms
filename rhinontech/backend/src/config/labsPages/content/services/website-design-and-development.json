@@ -1,0 +1,270 @@
+{
+  "n": 19,
+  "type": "service",
+  "category": "services",
+  "slug": "website-design-and-development",
+  "nav": "Website Design and Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "SaaS Website Design Agency | Rhinon Labs",
+    "metaDesc": "Marketing websites for SaaS and service businesses: fast Next.js or Webflow builds, a CMS your team can edit, technical SEO and conversion-ready landing pages."
+  },
+  "hero": {
+    "title": "Website Development Company for SaaS and Service Businesses",
+    "intro": "We design and build marketing sites that load fast, rank, and let your marketing team publish without a developer. Next.js with a headless CMS when you need flexibility, Webflow or WordPress when your team wants visual editing.",
+    "pillars": [
+      {
+        "title": "Fast on mobile",
+        "text": "Core Web Vitals checked on real mid-range phones."
+      },
+      {
+        "title": "Editable by marketing",
+        "text": "A CMS with page blocks your team can rearrange safely."
+      },
+      {
+        "title": "Built to rank",
+        "text": "Technical SEO handled in the build, not patched afterwards."
+      }
+    ],
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A designed and built website, CMS with reusable blocks, analytics and conversion events, redirects from the old site and handover training."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies, B2B service firms and startups replacing a slow template site or launching a new product."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused marketing site typically ships in 4 to 10 weeks, depending on page count and content readiness."
+    },
+    {
+      "title": "Team",
+      "text": "A designer, a front-end engineer and a content-minded SEO reviewer."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, CMS, domain, hosting and analytics accounts."
+    },
+    {
+      "title": "Platforms",
+      "text": "Next.js with Sanity, Contentful or Payload, Webflow, and WordPress and Webflow development for teams that prefer visual editors."
+    }
+  ],
+  "overview": {
+    "title": "Website Development Services for Small Business and SaaS Teams",
+    "paragraphs": [
+      "A small business site has one job: turn a visitor into a call, a demo booking or a signup. Website development services for small business teams should start with that conversion path, then design the pages around it. We map the main visitor types, the questions each one asks, and the page that answers them, before a pixel is drawn.",
+      "Technical SEO for websites is part of the build: clean URL structure, canonical tags, XML sitemaps, schema markup for products and FAQs, redirects from every old URL, and server-rendered pages that search engines can read. We do not promise rankings, but we make sure nothing in the build holds them back."
+    ]
+  },
+  "workflow": {
+    "title": "How a Site Comes Together",
+    "steps": [
+      {
+        "title": "Sitemap and messaging",
+        "text": "Agree pages, audiences and the one action each page should drive."
+      },
+      {
+        "title": "Design system",
+        "text": "Type, colour, spacing and page blocks designed in Figma."
+      },
+      {
+        "title": "Build and CMS",
+        "text": "Pages built from blocks, content migrated and redirects mapped."
+      },
+      {
+        "title": "Launch checks",
+        "text": "Speed, SEO, analytics events and forms tested before DNS switch."
+      }
+    ],
+    "banner": {
+      "text": "Site slow or hard to edit? Send us the URL and we will point out the fixes.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "CMS Website Development and Design",
+    "items": [
+      {
+        "title": "Website Performance Optimization",
+        "text": "Image pipelines, font loading, script trimming and caching tuned until Largest Contentful Paint and layout shift are in the green on mobile."
+      },
+      {
+        "title": "Website Development Cost",
+        "text": "Cost depends on page templates, custom interactions, CMS choice and how much content needs writing or migrating. We price templates, not pages."
+      },
+      {
+        "title": "Landing Page Development",
+        "text": "Campaign pages built from your block library so marketing can launch and A/B test new pages without engineering tickets."
+      },
+      {
+        "title": "Headless CMS Builds",
+        "text": "Next.js front ends with Sanity, Contentful or Payload, with live preview and role-based publishing."
+      },
+      {
+        "title": "Site Migrations",
+        "text": "Moves from WordPress, Wix or Squarespace with full URL redirect maps and content checks."
+      },
+      {
+        "title": "Analytics and Conversion Tracking",
+        "text": "GA4 events, form tracking, CRM handoff to HubSpot and consent banners set up and tested."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Pick Us for Their Site",
+    "items": [
+      {
+        "title": "Engineers, not just designers",
+        "text": "Performance and SEO are built by people who write the code."
+      },
+      {
+        "title": "Content model first",
+        "text": "Reusable blocks keep pages consistent as the site grows."
+      },
+      {
+        "title": "No lock-in",
+        "text": "You own the repo, CMS and hosting accounts."
+      },
+      {
+        "title": "Post-launch support",
+        "text": "Fixes and new pages after launch without a new contract."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Audit the current site, analytics and competitors' structure.",
+      "deliverable": "Site audit and sitemap"
+    },
+    {
+      "title": "Design",
+      "text": "Wireframes, design system and key page designs.",
+      "deliverable": "Figma designs"
+    },
+    {
+      "title": "Build",
+      "text": "Front end, CMS and integrations with weekly staging reviews.",
+      "deliverable": "Staging site"
+    },
+    {
+      "title": "QA",
+      "text": "Speed, accessibility, SEO and cross-browser checks.",
+      "deliverable": "QA report"
+    },
+    {
+      "title": "Launch",
+      "text": "DNS cutover, redirects live and search console monitoring.",
+      "deliverable": "Live site and editor guide"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Tailwind CSS"
+    },
+    {
+      "name": "Sanity"
+    },
+    {
+      "name": "Payload CMS"
+    },
+    {
+      "name": "Webflow"
+    },
+    {
+      "name": "WordPress"
+    },
+    {
+      "name": "Vercel"
+    },
+    {
+      "name": "GA4"
+    },
+    {
+      "name": "Figma"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "What a Website Costs",
+    "range": "",
+    "intro": "Template count and content work matter more than page count.",
+    "paragraphs": [
+      "A site with five or six templates and ready content is the lightest build. Custom animation, many integrations, multi-language content or large migrations add effort. We give a fixed estimate after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Templates",
+        "text": "Each unique page layout needs design and build."
+      },
+      {
+        "title": "Content",
+        "text": "Copywriting and migration take as long as design on many projects."
+      },
+      {
+        "title": "Integrations",
+        "text": "CRM, booking and product data feeds add build time."
+      },
+      {
+        "title": "Platform",
+        "text": "Headless builds need more engineering than Webflow."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use Webflow, WordPress or Next.js?",
+      "a": "Webflow suits marketing-led teams who want visual editing. WordPress fits content-heavy sites with plugins. Next.js fits sites that share code or data with your product."
+    },
+    {
+      "q": "Will our rankings drop after a redesign?",
+      "a": "Not if redirects, metadata and content are carried over properly. We map every old URL and monitor Search Console after launch."
+    },
+    {
+      "q": "Can our team edit the site without developers?",
+      "a": "Yes. We build a block library in the CMS and train your team on it."
+    },
+    {
+      "q": "Do you write the copy?",
+      "a": "We can draft it from your input, or work with your copywriter. Content readiness often sets the timeline."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We offer support and maintenance for fixes, new templates and performance checks."
+    }
+  ],
+  "relatedSlugs": [
+    "ui-ux-design",
+    "web-development",
+    "web-application-development"
+  ],
+  "finalCta": {
+    "title": "Get a Site Your Team Can Run Without Us",
+    "text": "Send us your current site and goals. We will come back with a sitemap and estimate.",
+    "bullets": [
+      "Fast on real phones",
+      "CMS your marketers can use",
+      "Technical SEO done in the build"
+    ]
+  }
+}

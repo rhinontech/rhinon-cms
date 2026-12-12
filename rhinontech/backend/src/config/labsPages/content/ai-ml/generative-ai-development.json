@@ -1,0 +1,273 @@
+{
+  "n": 109,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "generative-ai-development",
+  "nav": "Generative AI Development",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Generative AI Company Building Product Features | Rhinon Labs",
+    "metaDesc": "Generative AI features built into your product: drafting, summaries, structured extraction and copilots with review screens, cost tracking and eval sets."
+  },
+  "hero": {
+    "title": "Build a Generative AI App Your Users Trust With Real Work",
+    "intro": "Generating text is easy. Generating a site report, a proposal or a policy summary that a user will sign their name under is not. Our generative AI development services focus on the parts around the model: structured outputs, review and edit screens, source citations, prompt versioning and a per-feature cost meter.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Drafts, not decisions",
+        "text": "Generated content lands in an editor with accept, edit and reject, never straight into a record."
+      },
+      {
+        "title": "Structured outputs",
+        "text": "Models return typed JSON validated against a schema, so your app can trust the shape."
+      },
+      {
+        "title": "Cost per feature",
+        "text": "Token spend is tracked per feature and per customer from the first release."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "One or more generative features in your app, with a review interface, prompt and model versioning, evaluation sets and usage dashboards."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies adding AI to an existing product, and founders building a new product where generation is the core value."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused generative feature or MVP usually ships in 4 to 10 weeks. Unclear scope starts with a 2 or 4 week discovery."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a full-stack engineer for the review and editing UI, and an AI engineer who owns prompts, retrieval and evaluation."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation sets and model accounts. Nothing depends on a Rhinon-held key."
+    },
+    {
+      "title": "Models",
+      "text": "Claude, OpenAI and Gemini through a common adapter, with open models where data or cost calls for them."
+    }
+  ],
+  "overview": {
+    "title": "Choosing a Generative AI Platform Without Locking Yourself In",
+    "paragraphs": [
+      "The model you pick today will not be the best value in a year. We treat the generative AI platform as a replaceable part: prompts live in versioned files, calls go through one adapter, and every feature has an evaluation set. When a cheaper or better model ships, you rerun the set and switch if it passes.",
+      "The bigger decisions are about your data. A feature that drafts from the user's own records needs retrieval and permission checks. That is where retrieval augmented generation development comes in: indexing your content, filtering by what the user is allowed to see, and citing sources in the draft.",
+      "Then there is the interface. Users need to see what was generated, what it was based on, and how to change it. We spend as much time on that review screen as on the prompt, because it decides whether people use the feature twice."
+    ]
+  },
+  "workflow": {
+    "title": "How a generative feature handles one request",
+    "steps": [
+      {
+        "title": "Gather context",
+        "text": "Pull the records, documents and settings the user is allowed to see."
+      },
+      {
+        "title": "Generate",
+        "text": "Call the model with a versioned prompt and a JSON schema for the output."
+      },
+      {
+        "title": "Validate",
+        "text": "Check the schema, flag missing citations and catch banned terms before the user sees it."
+      },
+      {
+        "title": "Review and save",
+        "text": "The user edits and accepts. Only accepted content is written, with a log of what changed."
+      }
+    ],
+    "banner": {
+      "text": "Show us the document your users write by hand today. We will show you a generated first draft.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Generative AI Apps and Features We Build",
+    "items": [
+      {
+        "title": "What Is GenAI, and Which Parts Belong in Your Product",
+        "text": "Generative AI produces new text, images or code from a prompt and context. In a product, the useful parts are usually drafting, summarizing, rewriting and extracting structure, and we help you pick the one your users will feel first."
+      },
+      {
+        "title": "Is Copilot a Generative AI Tool, or Do You Need Your Own?",
+        "text": "Microsoft 365 Copilot is a generative AI assistant, and it is good inside Word, Outlook and Teams. It does not know your product's data model or act inside your app, so features your customers use still need to be built into your product."
+      },
+      {
+        "title": "Working With a RAG Development Company on Your Private Data",
+        "text": "When drafts must reflect your documents or your customers' records, we build the retrieval layer: chunking, embeddings in pgvector, permission filters and source citations in the output."
+      },
+      {
+        "title": "Document and Report Drafting",
+        "text": "Daily construction site reports, sales proposals, visit summaries inside HealthTech products, or quarterly business reviews drafted from structured data and notes. Users get a first draft in the format they already use."
+      },
+      {
+        "title": "Summaries and Rewrites",
+        "text": "Summaries of long threads, meeting notes or case histories, and rewrites for tone or reading level. Each summary links back to the parts of the source it used."
+      },
+      {
+        "title": "Prompt and Model Operations",
+        "text": "Versioned prompts, an evaluation runner in CI, per-feature token dashboards and alerts when costs or failure rates move."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What we do differently",
+    "items": [
+      {
+        "title": "Evaluation sets from day one",
+        "text": "Every feature ships with test cases and a pass bar agreed with you."
+      },
+      {
+        "title": "Users stay in control",
+        "text": "Generated content needs an explicit accept before it changes a record."
+      },
+      {
+        "title": "Portable by design",
+        "text": "One adapter for model calls means switching providers is a config change plus an eval run."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You try the feature with real inputs every week."
+      },
+      {
+        "title": "Tenant-aware retrieval",
+        "text": "In multi-tenant SaaS, retrieval filters by tenant and role before anything reaches the model."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Feature selection",
+      "text": "Pick the generative feature with the clearest user value and the data to support it.",
+      "deliverable": "Feature brief with success criteria"
+    },
+    {
+      "title": "Prototype",
+      "text": "Test prompts against real inputs to see what the model can and cannot do.",
+      "deliverable": "Prompt prototype and sample outputs"
+    },
+    {
+      "title": "Build",
+      "text": "Context gathering, generation, validation and the review interface inside your app.",
+      "deliverable": "Feature on staging"
+    },
+    {
+      "title": "Evaluate",
+      "text": "Run the evaluation set, review failures with your team and set the launch bar.",
+      "deliverable": "Evaluation report"
+    },
+    {
+      "title": "Launch and monitor",
+      "text": "Release behind a flag, watch accept rates and costs, and tune.",
+      "deliverable": "Production release and usage dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What a generative AI build costs",
+    "range": "",
+    "intro": "Cost depends on how much context each feature needs and how much review interface users need around it.",
+    "paragraphs": [
+      "A single drafting feature over data you already store is a small build. Features that need retrieval over large document sets, per-tenant permissions and a rich editor take longer.",
+      "Running cost is mostly model tokens. We estimate it per request and per customer during discovery, and track it per feature after launch."
+    ],
+    "factors": [
+      {
+        "title": "Context sources",
+        "text": "Each data source the model reads needs extraction, indexing and permission checks."
+      },
+      {
+        "title": "Review interface",
+        "text": "Inline editing, diffs and citations take more UI work than a plain text box."
+      },
+      {
+        "title": "Quality bar",
+        "text": "Higher-stakes outputs need larger evaluation sets and more review rounds."
+      },
+      {
+        "title": "Model choice",
+        "text": "Larger models cost more per token; smaller ones may need more prompt work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which model will you use?",
+      "a": "Whichever passes your evaluation set at the lowest cost. We often test Claude, OpenAI and Gemini models side by side on your real inputs before choosing."
+    },
+    {
+      "q": "How do you stop the model inventing facts?",
+      "a": "We ground drafts in retrieved sources, require citations, validate outputs against a schema and keep a person in the review step. We test against an evaluation set before launch and monitor after."
+    },
+    {
+      "q": "Can you add generative features to our existing app?",
+      "a": "Yes. Most of our work is inside existing products. We work in your repository and follow your conventions."
+    },
+    {
+      "q": "Will our data be used to train the model?",
+      "a": "We use API terms and settings that exclude your data from provider training where the provider offers that, and we document it. For stricter needs, private deployment of an open model is an option."
+    },
+    {
+      "q": "How do we know if the feature is working?",
+      "a": "We track how often users accept, edit or discard generated drafts, plus failure and cost metrics. Those numbers guide the next round of prompt changes."
+    }
+  ],
+  "relatedSlugs": [
+    "enterprise-rag-development",
+    "llm-development-company",
+    "ai-integration",
+    "private-ai-deployment"
+  ],
+  "finalCta": {
+    "title": "Start with one feature users will feel",
+    "text": "Tell us what your users write, read or summarize by hand. We will scope a generative feature around it with a fixed estimate.",
+    "bullets": [
+      "Review screens built in, not bolted on",
+      "Evaluation set and cost tracking per feature",
+      "Code, prompts and model accounts in your name"
+    ]
+  }
+}

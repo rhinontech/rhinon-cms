@@ -1,0 +1,104 @@
+{
+  "n": 117,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "vibe-code-cleanup-services",
+  "nav": "Vibe Code Cleanup Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Vibe Code Cleanup Services | Rhinon Labs",
+    "metaDesc": "Turn a Cursor, Lovable, Bolt or v0 prototype into an app you can sell: security fixes, real auth, database rules, tests and CI, without starting over."
+  },
+  "hero": {
+    "title": "AI Generated Code Cleanup for Apps That Got Real Users",
+    "intro": "You built it fast with Cursor, Lovable, Bolt or Replit, and people are signing up. Now the Supabase keys are in the browser, row-level security is off and every fix breaks something else. Our vibe coding cleanup keeps what works and repairs what will hurt you.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Security first", "text": "Exposed secrets, open database tables and missing auth checks are fixed in the first days." },
+      { "title": "Keep, fix or rewrite", "text": "Each module is triaged, so you only rebuild the parts that cannot be saved." },
+      { "title": "Tests before refactors", "text": "We pin current behaviour with tests so cleanup does not break paying users." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A written audit, a vibe coded app security audit with ranked fixes, the fixes themselves, tests on critical flows, CI/CD and a codebase a hired developer can work in." },
+    { "title": "Who it is for", "text": "Founders and small teams whose AI-built prototype has paying users, an investor demo or an enterprise trial coming up." },
+    { "title": "Timeline", "text": "The audit takes days; urgent security fixes follow immediately, and broader cleanup runs over a few weekly cycles." },
+    { "title": "Team", "text": "A senior full-stack engineer who reads the whole codebase, with a second engineer for tests and infrastructure." },
+    { "title": "Ownership", "text": "All work lands in your repository through pull requests you can review, in your hosting accounts." },
+    { "title": "Stack", "text": "Next.js, React, Vite, Supabase, Firebase, Node.js, Python, Prisma, Stripe and Vercel or AWS." }
+  ],
+  "overview": {
+    "title": "How We Fix Vibe Coded App Problems Without Starting Over",
+    "paragraphs": [
+      "AI coding tools produce working screens quickly and leave predictable problems behind. API keys bundled into client code. Supabase tables without row-level security, so any signed-in user can read everyone's data. The same fetch logic copied into twelve components. Stripe webhooks that trust the request body. No tests, so nobody knows what a change breaks.",
+      "We read the code, run it, and rank issues by what could leak data or lose money first. Then we add a thin layer of tests around sign-up, payment and core actions, and refactor behind them. A rewrite is only suggested for modules where fixing would cost more than rebuilding."
+    ]
+  },
+  "workflow": {
+    "title": "From Audit to Stable Codebase",
+    "steps": [
+      { "title": "Read and run", "text": "We clone the repo, run it locally and map routes, data access and third-party calls." },
+      { "title": "Ranked findings", "text": "Issues are sorted into fix now, fix soon and live with, each with effort estimates." },
+      { "title": "Security patch round", "text": "Secrets rotated, database policies added, server-side auth checks written." },
+      { "title": "Structural cleanup", "text": "Shared logic extracted, types added, tests and CI put in place." }
+    ],
+    "banner": { "text": "Share read access to your repo. We will tell you what is dangerous and what can wait.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Taking Vibe Coding to Production",
+    "items": [
+      { "title": "AI Code Review Services for Generated Repos", "text": "A line-by-line read focused on auth, data access, input validation and secrets. You get a ranked list with file paths and suggested patches, not generic advice." },
+      { "title": "Production Ready AI Generated Code", "text": "Environment configs, error handling, logging with Sentry, rate limits on public endpoints, and a deploy pipeline with staging and production." },
+      { "title": "Technical Debt Cleanup for AI Code", "text": "Duplicated components merged, dead code removed, TypeScript types tightened and data fetching moved to one layer so features stop breaking each other." },
+      { "title": "Database and Supabase Hardening", "text": "Row-level security policies, migrations under version control, indexes on slow queries and backups you have actually restored." },
+      { "title": "Payments and Webhook Repair", "text": "Stripe webhooks verified by signature, idempotent handlers and subscription state stored server-side instead of in local storage." },
+      { "title": "Handover to Your Team", "text": "A README, architecture notes and a short guide on using AI tools safely in this codebase going forward." }
+    ]
+  },
+  "edge": {
+    "title": "Why Founders Bring Us Their Prototypes",
+    "items": [
+      { "title": "No judgement, no forced rewrite", "text": "The prototype got you users. We fix it rather than lecture about it." },
+      { "title": "Small reviewable pull requests", "text": "Every change is a PR you can read, so you keep learning your own codebase." },
+      { "title": "Behaviour preserved", "text": "Tests capture what users rely on before we touch structure." },
+      { "title": "We still use AI tools", "text": "We use Claude and Cursor too, with review and tests around every generated change." }
+    ]
+  },
+  "process": [
+    { "title": "Audit", "text": "Read the code, run it and test the security basics.", "deliverable": "Ranked findings report" },
+    { "title": "Patch", "text": "Fix secrets, database access and auth gaps.", "deliverable": "Security fix pull requests" },
+    { "title": "Stabilize", "text": "Add tests on critical flows and set up CI.", "deliverable": "Green test suite in CI" },
+    { "title": "Refactor", "text": "Clean up structure module by module.", "deliverable": "Refactored modules with tests" },
+    { "title": "Handover", "text": "Document and walk your team through the codebase.", "deliverable": "Architecture notes and README" }
+  ],
+  "tech": [
+    { "name": "Next.js" }, { "name": "React" }, { "name": "TypeScript" }, { "name": "Supabase" }, { "name": "Firebase" }, { "name": "Prisma" }, { "name": "Stripe" }, { "name": "Playwright" }, { "name": "Sentry" }, { "name": "GitHub Actions" }
+  ],
+  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction"],
+  "pricing": {
+    "title": "What Cleanup Costs Depend On",
+    "range": "",
+    "intro": "The audit gives you a fixed quote for the fixes, ranked so you can stop after the urgent ones.",
+    "paragraphs": ["Many teams do the security round and tests first, then continue cleanup with a dedicated developer by the hour."],
+    "factors": [
+      { "title": "Codebase size", "text": "Number of routes, tables and integrations sets audit and refactor effort." },
+      { "title": "Data exposure", "text": "If data has already leaked, key rotation and user notices add work." },
+      { "title": "Test coverage", "text": "Starting from zero tests takes longer to stabilize." },
+      { "title": "Stack fit", "text": "Unusual frameworks or several backends mixed together raise effort." }
+    ]
+  },
+  "faqs": [
+    { "q": "Do we have to rewrite everything?", "a": "Rarely. Most AI-built apps need targeted fixes and structure, not a rebuild. We say clearly where a rewrite is cheaper." },
+    { "q": "Can we keep using Cursor or Lovable afterward?", "a": "Yes. We set up tests, linting and review rules so generated changes are caught before they ship." },
+    { "q": "How fast can you fix a security hole?", "a": "Exposed keys and open tables are usually patched within days of the audit starting." },
+    { "q": "Will our app go down during cleanup?", "a": "No. Changes go through staging and small pull requests, deployed when you approve." },
+    { "q": "Do you sign an NDA?", "a": "Yes, before we look at your code." }
+  ],
+  "relatedSlugs": ["ai-consulting-services", "legacy-ai-modernization", "ai-integration"],
+  "finalCta": {
+    "title": "Make Your Prototype Safe to Sell",
+    "text": "Give us read access to the repo. We will return a ranked list of what to fix first.",
+    "bullets": ["Security issues fixed first", "Tests before refactors", "Small PRs you can review"]
+  }
+}

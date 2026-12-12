@@ -1,0 +1,276 @@
+{
+  "n": 110,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "enterprise-rag-development",
+  "nav": "Enterprise RAG Development",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Enterprise RAG Development Company | Rhinon Labs",
+    "metaDesc": "Permission-aware RAG over SharePoint, Confluence, Drive and your databases: hybrid search, reranking, citations and retrieval tests, in your cloud."
+  },
+  "hero": {
+    "title": "Enterprise RAG Development Services for Answers Your Teams Can Verify",
+    "intro": "Retrieval is the hard half of RAG. Your answers are only as good as the passages the system finds, and only as safe as the permissions it respects. We build retrieval over your real document estate, mirror who can see what, cite every answer and measure retrieval quality before anyone asks a question in production.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Permissions mirrored",
+        "text": "Users only retrieve passages they could open in the source system."
+      },
+      {
+        "title": "Hybrid search",
+        "text": "Keyword and vector search combined, then reranked, so part numbers and jargon still match."
+      },
+      {
+        "title": "Measured retrieval",
+        "text": "A question set with known answers tests recall on every index change."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Connectors to your sources, a parsing and indexing pipeline, a retrieval API with permission filters, an answer interface with citations and a retrieval test suite."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Companies with knowledge spread across SharePoint, Confluence, Google Drive and databases, and SaaS vendors adding search-and-answer over their customers' content."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first set of sources with a working answer interface usually ships in 4 to 10 weeks. More sources follow one connector at a time."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a data engineer for connectors and parsing, and an AI engineer who owns chunking, ranking and the test suite."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the index, the embeddings and the cloud account they run in."
+    },
+    {
+      "title": "Sources",
+      "text": "SharePoint, OneDrive, Confluence, Google Drive, Notion, Jira, S3 buckets, PostgreSQL and custom APIs."
+    }
+  ],
+  "overview": {
+    "title": "When Custom Enterprise RAG Development Is Worth It",
+    "paragraphs": [
+      "Off-the-shelf chat-with-your-docs tools work well for a few hundred clean PDFs. They struggle with scanned drawings, tables that span pages, ten versions of the same policy and folders where half the team has no access. Custom enterprise RAG development pays off when those are your daily reality, or when the answers must live inside your own product.",
+      "Most of our effort goes before the model. We parse documents so tables stay tables, split them on headings rather than fixed token counts, attach metadata such as version, owner and project, and sync permissions from the source. Then we combine keyword search with vector search and rerank the results, so exact terms like spec numbers still win.",
+      "Teams considering enterprise RAG development outsourcing often worry about handing over a black box. We do the opposite: retrieval tests, ranking settings and prompts live in your repository, and your engineers can rerun every test we ran."
+    ]
+  },
+  "workflow": {
+    "title": "How a question gets answered",
+    "steps": [
+      {
+        "title": "Filter by access",
+        "text": "The user's identity narrows the index to documents they are allowed to open."
+      },
+      {
+        "title": "Search and rerank",
+        "text": "Keyword and vector results are merged, then a reranker picks the strongest passages."
+      },
+      {
+        "title": "Answer with citations",
+        "text": "The model answers only from those passages and links each claim to its source."
+      },
+      {
+        "title": "Log and learn",
+        "text": "Questions, passages and feedback are stored so weak spots show up in reports."
+      }
+    ],
+    "banner": {
+      "text": "Bring your messiest folder. We will show you what retrieval finds in it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Enterprise RAG Development for Startups and Growing Software Teams",
+    "items": [
+      {
+        "title": "Our Enterprise RAG Development Process, Source by Source",
+        "text": "We add one source at a time: connect, parse, index, test retrieval, then move on. Each source has its own sync schedule and its own tests, so a broken connector never poisons the whole index."
+      },
+      {
+        "title": "Enterprise RAG Development Cost: Indexing, Queries and Upkeep",
+        "text": "We break cost into one-off parsing and embedding, per-query model spend and ongoing sync. You see the numbers per source before you decide what to index."
+      },
+      {
+        "title": "An Enterprise RAG Development Agency in India Working Your Hours",
+        "text": "Our engineers overlap with US and UK business hours, demo on staging weekly and run CI/CD from week one. You get senior attention without a long-distance handoff gap."
+      },
+      {
+        "title": "Permission-Aware Retrieval",
+        "text": "We sync access lists from SharePoint, Google Drive and Confluence and apply them as filters at query time. A user asking about salaries will not see the HR folder they cannot open."
+      },
+      {
+        "title": "Document Parsing for Tables, Scans and Drawings",
+        "text": "OCR for scanned files, table extraction that keeps rows and headers together, and metadata for version and project. This is where most enterprise RAG development solutions quietly fail."
+      },
+      {
+        "title": "Retrieval Testing and Monitoring",
+        "text": "A question set with known answers measures whether the right passage comes back. We rerun it on every chunking or ranking change and watch answer feedback after launch."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why our RAG systems give usable answers",
+    "items": [
+      {
+        "title": "Retrieval tested separately",
+        "text": "We measure whether the right passage is found before judging the model's answer."
+      },
+      {
+        "title": "Hybrid by default",
+        "text": "Pure vector search misses exact codes and names. We combine it with keyword search."
+      },
+      {
+        "title": "Freshness handled",
+        "text": "Incremental sync updates changed documents and removes deleted ones from the index."
+      },
+      {
+        "title": "In your cloud",
+        "text": "Index and embeddings sit in your AWS account, with data residency set by you."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Source audit",
+      "text": "List the sources, their size, formats, permission models and how often they change.",
+      "deliverable": "Source inventory and priority order"
+    },
+    {
+      "title": "Question set",
+      "text": "Collect real questions from users with the documents that answer them.",
+      "deliverable": "Retrieval test set"
+    },
+    {
+      "title": "Pipeline build",
+      "text": "Connectors, parsing, chunking, embeddings, hybrid search and permission filters.",
+      "deliverable": "Indexed sources on staging"
+    },
+    {
+      "title": "Answer layer",
+      "text": "Answer generation with citations, a user interface or API, and feedback capture.",
+      "deliverable": "Working answer interface"
+    },
+    {
+      "title": "Launch and sync",
+      "text": "Roll out to a pilot group, schedule syncs and monitor retrieval and feedback.",
+      "deliverable": "Production system and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "OpenSearch"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "Unstructured"
+    },
+    {
+      "name": "Cohere Rerank"
+    },
+    {
+      "name": "Ragas"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "B2B SaaS",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What enterprise RAG costs",
+    "range": "",
+    "intro": "Cost follows the number and messiness of sources more than the number of users.",
+    "paragraphs": [
+      "A single clean source, such as a Confluence space, is a modest build. Scanned archives, drawing sets and sources with complex permissions take more parsing and testing.",
+      "Running costs include embeddings on first index, model tokens per answer and storage. We estimate each during discovery."
+    ],
+    "factors": [
+      {
+        "title": "Number of sources",
+        "text": "Each connector needs its own sync, parsing and tests."
+      },
+      {
+        "title": "Document formats",
+        "text": "Scans, tables and drawings need OCR and layout-aware parsing."
+      },
+      {
+        "title": "Permission model",
+        "text": "Mirroring fine-grained access lists adds build and test time."
+      },
+      {
+        "title": "Corpus size",
+        "text": "Larger corpora raise one-off embedding cost and index storage."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is enterprise RAG?",
+      "a": "It is retrieval-augmented generation run over a company's own documents and data, with access control, citations and monitoring. The model answers from passages it retrieves rather than from memory."
+    },
+    {
+      "q": "How do you handle permissions?",
+      "a": "We sync access lists from each source and filter results by the user's identity at query time. Users only see passages from documents they could open in the source."
+    },
+    {
+      "q": "Which vector database do you use?",
+      "a": "Often PostgreSQL with pgvector, because it keeps vectors next to your relational data. For very large corpora or heavy keyword search we use OpenSearch."
+    },
+    {
+      "q": "Can it answer from scanned PDFs and drawings?",
+      "a": "Yes, with OCR and layout-aware parsing. Quality depends on scan quality, so we test a sample during discovery and tell you what to expect."
+    },
+    {
+      "q": "How do you know retrieval is good enough?",
+      "a": "We build a question set with known source documents and measure how often the right passage comes back. We agree a pass bar with you before launch."
+    },
+    {
+      "q": "Where does the data live?",
+      "a": "In your cloud account, in the region you choose. Model calls go to the provider you approve, or to a privately hosted model."
+    }
+  ],
+  "relatedSlugs": [
+    "generative-ai-development",
+    "private-ai-deployment",
+    "ai-chatbot-development",
+    "llm-development-company"
+  ],
+  "finalCta": {
+    "title": "Test retrieval on your own documents",
+    "text": "Point us at one source and a list of real questions. We will scope the pipeline and give you a fixed estimate.",
+    "bullets": [
+      "Permissions mirrored from your sources",
+      "Retrieval measured against your questions",
+      "Index and code in your cloud account"
+    ]
+  }
+}

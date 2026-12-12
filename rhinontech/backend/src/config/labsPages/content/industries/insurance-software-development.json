@@ -1,0 +1,125 @@
+{
+  "n": 69,
+  "type": "industry",
+  "category": null,
+  "slug": "insurance-software-development",
+  "nav": "Insurance Software Development",
+  "menuGroup": "FINANCE & CONSUMER",
+  "seo": {
+    "metaTitle": "Insurance Software Development Company | Rhinon Labs",
+    "metaDesc": "Quote-and-bind portals, claims intake, policyholder apps and document AI for MGAs, brokers, carriers and insurtechs. Human review on every claim decision."
+  },
+  "hero": {
+    "title": "Insurance Software Development Services for MGAs, Brokers and Insurtechs",
+    "intro": "Insurance work is mostly documents and decisions: a submission comes in, someone reads it, rates it, and issues a policy or asks for more. We build custom insurance software that moves those documents through a clear set of steps, with rating, approvals and policyholder communication in one place instead of five inboxes.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Submissions in order", "text": "Emails, ACORD forms and broker uploads land in one queue with the key fields already extracted." },
+      { "title": "Rules you can read", "text": "Rating and underwriting rules live in versioned tables your team can review, not buried in code." },
+      { "title": "People decide claims", "text": "Automation gathers evidence and drafts. Adjusters and underwriters approve." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "Broker and policyholder portals, an underwriting or claims workbench, rating and document services, and integrations with your policy admin system." },
+    { "title": "Who it is for", "text": "MGAs, brokers, insurtech startups and specialty carriers who want to move faster than their core policy system allows." },
+    { "title": "Timeline", "text": "A quote-and-bind portal for one product line, or a claims intake app, typically ships in 6 to 10 weeks. Policy admin integrations can extend that." },
+    { "title": "Team", "text": "A tech lead who learns your product rules, full-stack and mobile engineers, an AI engineer for document work, and QA." },
+    { "title": "Ownership", "text": "You own the code, the rating tables, the models' prompts and evaluation sets, and every cloud account." },
+    { "title": "Integrations", "text": "Guidewire and Duck Creek APIs where available, ACORD forms and XML, payment gateways, DocuSign, and your CRM or broker management system." }
+  ],
+  "overview": {
+    "title": "AI Insurance Tools With a Person on Every Decision",
+    "paragraphs": [
+      "AI insurance projects go wrong when the model is allowed to decide. Ours read and sort. A submission email with a loss run and a schedule of locations gets split into documents, each document gets the right fields extracted, and the underwriter sees a pre-filled form with the source page highlighted beside each value. They correct, accept or decline. The model never binds a policy or denies a claim.",
+      "The same pattern works for claims. First notice of loss comes in through an app, a web form or a phone call transcript. Insurance process automation then checks the policy is active, pulls coverage details, flags missing photos or documents, and routes the claim to the right adjuster queue. Each step is logged, and anything outside the rules lands with a person.",
+      "Before launch, extraction and routing are tested against an evaluation set built from your own past submissions and claims, with personal details masked. After launch, we monitor how often people correct the extracted fields, which tells you where the model needs work."
+    ]
+  },
+  "workflow": {
+    "title": "A Claim From First Notice to Payment",
+    "steps": [
+      { "title": "First notice", "text": "The policyholder reports a loss with photos and details in the app or portal." },
+      { "title": "Triage", "text": "Coverage is checked, documents are extracted, and the claim is routed by type and severity." },
+      { "title": "Adjust", "text": "The adjuster reviews the file, requests anything missing and records a decision." },
+      { "title": "Pay and close", "text": "Approved payments go out through your payment rails and the policyholder is notified." }
+    ],
+    "banner": { "text": "Send us a sample submission or claim file with personal data removed. We will show you which steps can be automated safely.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "What Insurance Software Development Companies Should Build First",
+    "items": [
+      { "title": "Quote-and-Bind Portals", "text": "Broker and direct portals that collect risk details, call your rating engine, show quotes, take payment and issue documents. Referrals outside appetite go to an underwriter queue." },
+      { "title": "Mobile App Developer: Insurance Policyholder Apps", "text": "React Native apps for policy documents, ID cards, payments, renewals and claims with photo capture. Policyholders see claim status without calling." },
+      { "title": "Insurance IT Solutions for Policy Admin Integration", "text": "APIs and sync jobs between your portals and policy admin, billing and CRM systems, so a policy issued online appears correctly everywhere." },
+      { "title": "IT Solutions for Insurance Industry Reporting", "text": "Bordereaux generation for MGAs, loss ratio and premium dashboards, and exports for carriers and reinsurers from the same tables your portals write to." },
+      { "title": "Submission and Document AI", "text": "Extraction from ACORD forms, loss runs, schedules and medical or repair reports, with a review screen that shows the source of each field." },
+      { "title": "Claims Workbenches", "text": "Adjuster queues, file notes, reserves, payments and correspondence on one screen, with audit history on every change." }
+    ]
+  },
+  "edge": {
+    "title": "Why Insurance Teams Work With Us",
+    "items": [
+      { "title": "Rules as data", "text": "Rating and referral rules live in versioned tables with effective dates, so changes are reviewable." },
+      { "title": "Evidence beside every field", "text": "Extracted values link back to the page and line they came from." },
+      { "title": "No automated denials", "text": "Automation can approve low-risk routine steps you define, but declines and denials always go to a person." },
+      { "title": "Weekly demos on staging", "text": "Underwriters and adjusters test with masked real files every week." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We map the submission or claims flow, product rules and systems in a 2 or 4 week workshop.", "deliverable": "Process map, architecture and fixed estimate" },
+    { "title": "Rules and data", "text": "We model products, rating tables and documents, and build the evaluation set from masked files.", "deliverable": "Data model and evaluation set" },
+    { "title": "Build", "text": "We build portals, workbenches and integrations in two-week cycles with weekly demos.", "deliverable": "Staging environment" },
+    { "title": "Parallel run", "text": "The new flow runs beside the old one on live business so results can be compared.", "deliverable": "Parallel run report" },
+    { "title": "Launch and monitor", "text": "We switch over, monitor extraction corrections and routing, and keep improving.", "deliverable": "Monitoring dashboard and runbook" }
+  ],
+  "tech": [
+    { "name": "Next.js" },
+    { "name": "React Native" },
+    { "name": "Python" },
+    { "name": "Node.js" },
+    { "name": "PostgreSQL" },
+    { "name": "Claude" },
+    { "name": "LlamaIndex" },
+    { "name": "AWS Textract" },
+    { "name": "DocuSign" },
+    { "name": "Stripe" }
+  ],
+  "industries": ["MGAs and program administrators", "Insurance brokers", "Specialty and commercial lines", "Insurtech startups"],
+  "pricing": {
+    "title": "What Insurance Software Costs",
+    "range": "",
+    "intro": "We price per product line and workflow, after we have seen your rules and documents.",
+    "paragraphs": [
+      "A single-product quote-and-bind portal with a simple rating table is the smaller build. Multiple products, complex referral rules, document AI over varied submissions and integration with a legacy policy admin system increase scope. The discovery workshop produces a fixed estimate, and the fee is credited to the build."
+    ],
+    "factors": [
+      { "title": "Product complexity", "text": "More coverages, endorsements and rating factors mean more rules and tests." },
+      { "title": "Document variety", "text": "Standard ACORD forms are simpler than free-form broker emails and scanned reports." },
+      { "title": "Core integration", "text": "Modern policy admin APIs are quicker than file-based or screen-based integrations." },
+      { "title": "Reporting obligations", "text": "Carrier bordereaux and regulator reports each need their own format and checks." }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules Insurance Software Has to Support",
+    "intro": "Obligations depend on your license, lines and markets. We agree the scope in writing and build the safeguards to match.",
+    "rows": [
+      { "rule": "NAIC Insurance Data Security Model Law (US states that adopt it)", "requirement": "Licensees need an information security program and must investigate and notify regulators of cybersecurity events.", "whatWeBuild": "Access controls, encryption, audit logs and incident alerting that support your security program." },
+      { "rule": "GDPR and UK GDPR", "requirement": "Lawful basis for processing, data minimization and rights for individuals, including around solely automated decisions.", "whatWeBuild": "Consent and notice screens, retention rules, data export and delete tools, and human review on decisions." },
+      { "rule": "ACORD standards", "requirement": "Industry forms and data standards commonly used to exchange insurance data between brokers and carriers.", "whatWeBuild": "Parsing and generation of ACORD forms and XML mapped into your data model." }
+    ]
+  },
+  "faqs": [
+    { "q": "Can AI handle claims without an adjuster?", "a": "We do not build it that way. AI triages, extracts and drafts. Adjusters make coverage and payment decisions, and every step is logged." },
+    { "q": "Do you work with Guidewire or Duck Creek?", "a": "We integrate with them through their APIs and integration frameworks. We build portals, workbenches and AI services around the core rather than customizing the core itself." },
+    { "q": "We are an MGA. Can you generate bordereaux?", "a": "Yes. Bordereaux are generated from the same policy and claims tables your portal uses, in the format each carrier requires." },
+    { "q": "How accurate is document extraction?", "a": "It depends on your documents, so we measure it on an evaluation set from your own masked files before launch. We do not promise a figure in advance." },
+    { "q": "Can you build a policyholder app on top of our existing systems?", "a": "Yes. The app talks to an API layer we build over your policy admin and claims systems." }
+  ],
+  "relatedSlugs": ["fintech-software-development", "banking-software-development", "wearable-app-development"],
+  "finalCta": {
+    "title": "Move Submissions and Claims Out of the Inbox",
+    "text": "Show us one product line's submission or claims flow. We will tell you what to automate and what to leave with your people.",
+    "bullets": ["Evidence linked to every extracted field", "Rules stored as reviewable data", "Code, prompts and accounts in your name"]
+  }
+}

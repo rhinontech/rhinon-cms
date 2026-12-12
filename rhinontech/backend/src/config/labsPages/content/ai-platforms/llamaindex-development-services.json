@@ -1,0 +1,117 @@
+{
+  "n": 139,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "llamaindex-development-services",
+  "nav": "LlamaIndex Development",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "seo": {
+    "metaTitle": "LlamaIndex Development Services | Rhinon Labs",
+    "metaDesc": "LlamaIndex engineering for document-heavy products: parsing, chunking, retrieval tuning, Workflows-based agents and evaluation before launch."
+  },
+  "hero": {
+    "title": "LlamaIndex Development Company for Retrieval That Holds Up",
+    "intro": "Your documents are messy: scanned PDFs, tables split across pages, spreadsheets with merged cells. LlamaIndex gives you the parsers, indexes and query engines to deal with that. We build LlamaIndex solutions where every answer cites its source and retrieval quality is measured, not guessed.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Parsing done properly", "text": "Tables, headers and page numbers survive ingestion instead of turning into soup." },
+      { "title": "Retrieval you can tune", "text": "Chunk sizes, hybrid search and rerankers are adjusted against a test set." },
+      { "title": "Answers with citations", "text": "Every response links back to the document and page it came from." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "An ingestion pipeline, a tuned retrieval setup, a query or agent API your app calls, and an evaluation set with scores." },
+    { "title": "Who it is for", "text": "Teams whose product or support depends on answering questions over contracts, specifications, manuals, policies or knowledge bases." },
+    { "title": "Timeline", "text": "A first retrieval feature over one document collection usually ships in 4 to 10 weeks, including evaluation." },
+    { "title": "Team", "text": "An AI engineer who knows LlamaIndex internals, and a backend engineer for ingestion jobs, permissions and the API." },
+    { "title": "Ownership", "text": "Pipelines, indexes, prompts and evaluation data live in your repositories and cloud accounts." },
+    { "title": "Language", "text": "We build in Python by default and use the TypeScript version of LlamaIndex when your backend is Node.js." }
+  ],
+  "overview": {
+    "title": "LlamaIndex Consulting for Teams With a Shaky RAG Prototype",
+    "paragraphs": [
+      "Most retrieval prototypes break the same way. They split documents into fixed 500-token chunks, lose table structure, embed everything with one model and send the top five chunks to the LLM. It looks fine on the demo questions and fails on the ones users actually ask. We fix it in order: better parsing, chunking that respects headings, metadata for filtering, hybrid search, a reranker, then prompt changes. Each step is scored on the same questions so you can see what helped.",
+      "LlamaIndex for startups is often the fastest path from a folder of documents to a feature customers pay for. Its connectors, node parsers and query engines save weeks of custom code. We keep the parts that fit, replace the parts that do not, and avoid locking your product to abstractions you will outgrow."
+    ]
+  },
+  "workflow": {
+    "title": "How We Build Retrieval With LlamaIndex",
+    "steps": [
+      { "title": "Collect real questions", "text": "We gather questions from support logs or users and write the expected answer and source for each." },
+      { "title": "Ingest and index", "text": "Documents are parsed, chunked, tagged with metadata and stored in pgvector or your vector store." },
+      { "title": "Tune retrieval", "text": "We test chunking, hybrid search and reranking against the questions and keep what scores better." },
+      { "title": "Ship and monitor", "text": "The query API goes live with traces, feedback buttons and weekly quality reviews." }
+    ],
+    "banner": { "text": "Have a RAG demo that falls apart on real questions? Send us ten of the questions it gets wrong.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "LlamaIndex for Business Document Workflows",
+    "items": [
+      { "title": "LlamaIndex Use Cases Worth Building", "text": "Contract and specification Q&A, support answers drafted from manuals and past tickets, compliance checks of documents against a policy list, and search across a customer's own uploaded files inside your SaaS." },
+      { "title": "Ingestion Pipelines for Hard Documents", "text": "LlamaParse or open-source parsers for PDFs with tables, ingestion pipelines with caching so only changed files are reprocessed, and metadata such as customer ID, document type and date for filtering." },
+      { "title": "LlamaIndex Architecture for Multi-Tenant Products", "text": "Per-tenant metadata filters or separate indexes, permission checks before retrieval, and a query service your app calls with the user's context. No customer can retrieve another's documents." },
+      { "title": "Agents Built With LlamaIndex Workflows", "text": "Event-driven Workflows that route questions, call tools, run sub-queries over several indexes and pause for human approval before actions such as sending an email or updating a record." },
+      { "title": "LlamaIndex Development Cost Factors", "text": "Cost depends on document volume and complexity, parsing service fees, embedding and LLM tokens, and how many tenants or collections you index. We estimate both build and monthly running costs." },
+      { "title": "Retrieval Evaluation and Tracing", "text": "Faithfulness and relevancy checks on a fixed question set, plus tracing with Langfuse or Arize Phoenix so you can see which chunks led to each answer." }
+    ]
+  },
+  "edge": {
+    "title": "What You Get From Working With Us",
+    "items": [
+      { "title": "Scores, not vibes", "text": "Every change to parsing, chunking or prompts is measured on the same question set." },
+      { "title": "Permission-aware from the start", "text": "Access filters are part of retrieval, not a check bolted on after the answer." },
+      { "title": "Framework where it helps", "text": "We use LlamaIndex components where they save time and plain code where they add weight." },
+      { "title": "Model flexibility", "text": "Claude, GPT, Gemini or an open model can sit behind the same pipeline and be compared directly." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We review your documents, users, permissions and the questions that matter most.", "deliverable": "Scope, architecture and fixed estimate" },
+    { "title": "Evaluation set", "text": "We write questions, expected answers and sources with your team.", "deliverable": "Versioned evaluation dataset" },
+    { "title": "Build", "text": "Ingestion, retrieval and the query API are built with weekly demos on staging.", "deliverable": "Working retrieval service on staging" },
+    { "title": "Tuning", "text": "Retrieval and prompts are tuned against the evaluation set until scores stop improving.", "deliverable": "Evaluation report with before and after scores" },
+    { "title": "Launch and support", "text": "We release, monitor answer quality and re-index as documents change.", "deliverable": "Runbook, traces and support plan" }
+  ],
+  "tech": [
+    { "name": "LlamaIndex" },
+    { "name": "LlamaParse" },
+    { "name": "Python" },
+    { "name": "TypeScript" },
+    { "name": "PostgreSQL with pgvector" },
+    { "name": "Qdrant" },
+    { "name": "Cohere Rerank" },
+    { "name": "Langfuse" },
+    { "name": "Arize Phoenix" },
+    { "name": "Claude" },
+    { "name": "OpenAI" },
+    { "name": "FastAPI" }
+  ],
+  "industries": ["Construction", "HealthTech SaaS", "B2B SaaS", "Legal Tech"],
+  "pricing": {
+    "title": "What a LlamaIndex Build Costs",
+    "range": "",
+    "intro": "The bulk of the effort goes into ingestion and evaluation, which is where retrieval quality is won.",
+    "paragraphs": [
+      "After discovery you get a fixed estimate, with the discovery fee credited to the build. We also estimate monthly costs for parsing, embeddings, vector storage and model calls."
+    ],
+    "factors": [
+      { "title": "Document complexity", "text": "Clean text is quick. Scanned PDFs, tables and drawings need heavier parsing and more testing." },
+      { "title": "Volume and churn", "text": "Large or frequently changing collections need incremental ingestion and more storage." },
+      { "title": "Permissions", "text": "Per-user or per-tenant access rules add design and test work to retrieval." },
+      { "title": "Agent actions", "text": "Read-only Q&A is simpler than agents that call tools and need approval gates." }
+    ]
+  },
+  "faqs": [
+    { "q": "LlamaIndex or LangChain?", "a": "Use LlamaIndex when the hard part is getting data in and retrieving the right pieces. LangChain and LangGraph are often better for complex agent control flow, and we sometimes use both in one system." },
+    { "q": "Do we need LlamaCloud?", "a": "No. LlamaParse and LlamaCloud help with difficult documents, but open-source parsers and your own vector store work for many cases. We compare quality and cost on your files." },
+    { "q": "Which vector database do you use?", "a": "PostgreSQL with pgvector by default, since it keeps vectors next to your app data. We use Qdrant, Pinecone or others when scale or features call for it." },
+    { "q": "How do you stop wrong answers?", "a": "We require citations, tell the model to say when it cannot find an answer, and score faithfulness on the evaluation set. No system is perfect, so we also add feedback buttons and review flagged answers." },
+    { "q": "Can you improve our existing RAG system?", "a": "Yes. We start by building an evaluation set from questions it gets wrong, then fix parsing, chunking and retrieval in order of impact." }
+  ],
+  "relatedSlugs": ["langchain-development-services", "langgraph-development-services", "mcp-server-development-services", "crewai-development-services"],
+  "finalCta": {
+    "title": "Make Your Documents Answer Questions Correctly",
+    "text": "Share a sample of your documents and the questions users ask. We will show you where retrieval fails today and quote a fixed build.",
+    "bullets": ["Parsing that keeps tables and structure", "Retrieval scored on real questions", "Every answer linked to its source"]
+  }
+}

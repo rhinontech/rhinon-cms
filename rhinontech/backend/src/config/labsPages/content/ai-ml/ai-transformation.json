@@ -1,0 +1,272 @@
+{
+  "n": 120,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "ai-transformation",
+  "nav": "AI Transformation",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Digital Transformation Consulting Firm for AI | Rhinon Labs",
+    "metaDesc": "An engineering-led AI transformation partner for startups and SMBs: we find the workflows worth automating, build them, and measure them in production."
+  },
+  "hero": {
+    "title": "AI Transformation Company That Ships Working Systems, Not Decks",
+    "intro": "Most AI programs stall between the strategy slide and the first production workflow. We start from the work your team does every week, pick the two or three tasks where AI clearly pays, and build them into your existing tools with approval steps, logs and measurements you can check.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Workflow first",
+        "text": "We map real tasks, owners and systems before anyone picks a model."
+      },
+      {
+        "title": "Built, not advised",
+        "text": "The same team that scores your use cases writes the code that runs them."
+      },
+      {
+        "title": "Measured in production",
+        "text": "Each workflow ships with a baseline and a dashboard showing time and error rates after launch."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A ranked backlog of AI use cases tied to specific workflows, a data readiness check, and the first one or two automations running in production. You also get the measurement dashboard and a rollout plan for the rest."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders and COOs at startups and SMBs who know AI should change how work gets done but have no in-house AI team. It also fits software companies adding AI to their own product."
+    },
+    {
+      "title": "Timeline",
+      "text": "The assessment takes 2 or 4 weeks through our discovery workshop. The first production workflow typically follows in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A delivery lead who runs the workflow interviews, an AI engineer and a full-stack developer. Your process owners join short weekly reviews."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation sets, repositories, cloud accounts and the use-case backlog. Nothing is locked into a platform we control."
+    },
+    {
+      "title": "Change management",
+      "text": "We train the people who use each workflow, write short runbooks and keep a human approval step on any action that writes to a customer record or sends money."
+    }
+  ],
+  "overview": {
+    "title": "AI Transformation Services Grounded in Your Operations",
+    "paragraphs": [
+      "Transformation sounds large, but in a 40-person company it usually means a handful of changes: support tickets triaged and drafted before a person opens them, sales calls summarized into the CRM, invoices matched against purchase orders, weekly reports assembled from three systems. Each of those is a workflow with an owner, inputs, a system of record and a measurable cost. We treat AI transformation as a sequence of those changes, ranked by value and risk, rather than a single program with a launch date.",
+      "Our AI transformation process runs in three passes. First we interview process owners, pull sample data and score each candidate task on volume, error cost, data availability and integration effort. Then we build the top candidate end to end, with approval gates, logging and an evaluation set. Finally we review the numbers with you and decide what to build next. As an AI transformation firm in India working with teams in the US, UK and UAE, we keep overlap hours for those reviews."
+    ]
+  },
+  "workflow": {
+    "title": "From Task Inventory to a Running Workflow",
+    "steps": [
+      {
+        "title": "Inventory the work",
+        "text": "We list recurring tasks by team, with volume, time spent and the systems each one touches."
+      },
+      {
+        "title": "Score and rank",
+        "text": "Each task gets a score for value, risk and data readiness, and the top few become the backlog."
+      },
+      {
+        "title": "Build the first workflow",
+        "text": "We build one automation into your tools, with approval gates and logging, demoed weekly on staging."
+      },
+      {
+        "title": "Measure and expand",
+        "text": "We compare live numbers to the baseline and use them to pick the next build."
+      }
+    ],
+    "banner": {
+      "text": "Bring a list of the tasks your team complains about most. We will tell you which ones AI can actually take on.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "AI Transformation for Startups and Growing Companies",
+    "items": [
+      {
+        "title": "AI Transformation for Business Operations",
+        "text": "Support, finance, sales operations and reporting are where most SMB gains sit. We automate the repetitive middle of those workflows and leave decisions and approvals with your staff."
+      },
+      {
+        "title": "AI Transformation Strategy and Use-Case Scoring",
+        "text": "A written backlog of candidate use cases, each scored on volume, error cost, data quality and build effort. It tells you what to build first, what to buy off the shelf and what to leave alone."
+      },
+      {
+        "title": "AI Transformation Cost and Return Modeling",
+        "text": "For each use case we estimate build cost, monthly model and hosting spend, and the staff hours it replaces. You see the payback assumptions before approving a build."
+      },
+      {
+        "title": "Data Readiness Review",
+        "text": "We check whether the data each workflow needs exists, is accessible by API and is clean enough. Gaps become small integration tasks instead of surprises mid-build."
+      },
+      {
+        "title": "AI Features in Your Product",
+        "text": "For software companies, we add AI features such as search over customer data, drafted replies or document extraction to your existing product, following your code standards."
+      },
+      {
+        "title": "Governance and Usage Policy",
+        "text": "A short, practical policy covering which tools staff may use, what data may go into them, who approves new automations and how outputs are reviewed."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Pick an Engineering-Led Partner",
+    "items": [
+      {
+        "title": "One team from scoring to shipping",
+        "text": "No handoff between strategists and a separate build vendor, so the backlog reflects what is buildable."
+      },
+      {
+        "title": "Approval gates by default",
+        "text": "Agents act, then pause where a person must confirm an important write, such as a refund or a CRM update."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "Every workflow is tested against real samples before it touches production, and monitored after."
+      },
+      {
+        "title": "Model choice stays open",
+        "text": "We build on Claude, OpenAI or Gemini based on the task, and keep the code able to switch."
+      },
+      {
+        "title": "Overlap with your hours",
+        "text": "Our India-based team works overlap hours with US and UK time zones for reviews and demos."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery workshop",
+      "text": "Interviews with process owners, sample data pulls and a systems map over 2 or 4 weeks.",
+      "deliverable": "Scored use-case backlog and fixed estimate for the first build"
+    },
+    {
+      "title": "Baseline",
+      "text": "We record current time, volume and error rates for the first workflow.",
+      "deliverable": "Baseline metrics sheet agreed with you"
+    },
+    {
+      "title": "Build",
+      "text": "We build the first automation with approval gates, logging and integrations to your systems.",
+      "deliverable": "Working workflow on staging, demoed weekly"
+    },
+    {
+      "title": "Launch",
+      "text": "We run an evaluation set, train users and release to production behind a feature flag.",
+      "deliverable": "Production release and user runbook"
+    },
+    {
+      "title": "Review and next build",
+      "text": "We compare live metrics to the baseline and re-rank the backlog.",
+      "deliverable": "Results review and updated backlog"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "How the Engagement Is Priced",
+    "range": "",
+    "intro": "The assessment is a fixed-fee discovery workshop. Each workflow after that is scoped and priced as its own fixed-scope build.",
+    "paragraphs": [
+      "The discovery fee is credited to the first build. After that, cost depends on how many systems a workflow touches and how much review it needs. We give you per-workflow estimates in the backlog so you can fund the program in steps instead of committing to a large budget upfront."
+    ],
+    "factors": [
+      {
+        "title": "Number of integrations",
+        "text": "A workflow inside one system is cheaper than one reading from a CRM, an ERP and email."
+      },
+      {
+        "title": "Data cleanup",
+        "text": "Scattered or inconsistent data adds integration and cleanup work before any AI runs."
+      },
+      {
+        "title": "Risk of the action",
+        "text": "Workflows that write to financial or customer records need more approval logic and testing."
+      },
+      {
+        "title": "Running costs",
+        "text": "Model tokens and hosting are ongoing and scale with volume, so we estimate them per workflow."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What does an AI transformation company actually deliver?",
+      "a": "It should deliver working workflows, not only a strategy document. With us you get a ranked backlog and the first automations running in your tools, with measurements. Strategy is the first two to four weeks, not the whole engagement."
+    },
+    {
+      "q": "Do we need a data team before starting?",
+      "a": "No. Most first workflows run on data you already have in your CRM, help desk or accounting system. The data readiness review tells you which use cases need more groundwork."
+    },
+    {
+      "q": "How do you decide which use case goes first?",
+      "a": "We pick the task with high volume, low risk and data that is already accessible. That usually gives a measurable result within one build cycle and builds trust for riskier workflows later."
+    },
+    {
+      "q": "Will AI replace our staff?",
+      "a": "In practice it removes repetitive steps, not roles. Staff move from typing and copying to reviewing and approving. We design approval gates so people stay accountable for important decisions."
+    },
+    {
+      "q": "Can we stop after the assessment?",
+      "a": "Yes. The backlog, scoring and estimates are yours to use with any team. If you build with us, the discovery fee is credited to the build."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-agents",
+    "ai-integration",
+    "legacy-ai-modernization",
+    "ai-consulting-services"
+  ],
+  "finalCta": {
+    "title": "Find the First Workflow Worth Changing",
+    "text": "A 2 or 4 week discovery workshop ends with a ranked backlog and a fixed estimate for the first build.",
+    "bullets": [
+      "Scored backlog of AI use cases from your real workflows",
+      "Fixed estimate, with the discovery fee credited to the build",
+      "NDA signed before we look at your data"
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "n": 184,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "shopify-developers",
+  "nav": "Shopify Developers",
+  "menuGroup": "MOBILE & ECOMMERCE",
+  "seo": {
+    "metaTitle": "Hire Shopify Developers for Themes and Apps | Rhinon Labs",
+    "metaDesc": "Shopify developers for Liquid themes, custom apps, Functions, checkout extensions and Hydrogen. US and UK overlap, from $23 an hour, no minimum commitment."
+  },
+  "hero": {
+    "title": "Shopify Developers for Hire, From Theme Fixes to Custom Apps",
+    "intro": "Your store needs a section the theme does not have, a discount rule Shopify cannot express, or an app that syncs orders to your ERP. Rhinon Labs places Shopify developers who work in Liquid, the Admin GraphQL API and Shopify Functions, and who test changes on a duplicate theme before anything goes live. Rates start at $23 an hour.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "No edits on the live theme",
+        "text": "Work happens on a development theme through Shopify CLI and GitHub, then gets published."
+      },
+      {
+        "title": "Apps, not hacks",
+        "text": "Custom logic lives in Functions, checkout extensions or a custom app, not in fragile script tags."
+      },
+      {
+        "title": "Speed checked",
+        "text": "Theme changes are checked with Lighthouse and Shopify's theme check before release."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Shopify developer who handles your theme backlog, builds custom sections and blocks, and writes private or public apps against the Shopify APIs."
+    },
+    {
+      "title": "Who it is for",
+      "text": "DTC brands, Shopify Plus merchants, agencies with overflow work, and software companies building a Shopify app."
+    },
+    {
+      "title": "Timeline",
+      "text": "Small theme tasks start in the first week. A custom app or Hydrogen storefront is planned in sprints with a demo store you can click through."
+    },
+    {
+      "title": "Team",
+      "text": "One Shopify developer to start. Add a designer for new templates, or a backend engineer when the app needs heavy ERP or warehouse integration."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the theme code, app code, Partner app listing and any cloud accounts. Code lives in your GitHub."
+    },
+    {
+      "title": "Integrations",
+      "text": "We connect Shopify to ERPs, 3PLs, Klaviyo, review apps and accounting tools through webhooks, the Admin GraphQL API and, where it fits, n8n or Make."
+    }
+  ],
+  "overview": {
+    "title": "Dedicated Shopify Developers Who Know Your Store",
+    "paragraphs": [
+      "A store builds up a lot of quiet complexity: metafields, theme app extensions, a dozen installed apps fighting over the cart, and discount combinations nobody wrote down. A dedicated developer learns all of it once, then handles the weekly flow of requests without breaking the product page during a sale.",
+      "On Shopify developers vs freelancers: a freelancer can be fine for a single section or a quick fix. For a store with a steady backlog, peak-season deadlines and custom apps in production, you want fixed hours, a second engineer who can review the code, and a replacement if someone leaves. That is how a dedicated developer from Rhinon Labs works, with no minimum term.",
+      "The work ranges from Online Store 2.0 sections and metaobject-driven pages, to Shopify Functions for discounts and delivery rules, to custom apps built on Shopify's Remix app template with Polaris screens inside the admin. Every app gets webhook handlers with retries, a log of what was synced, and an admin screen your team can use to resend a failed order to the ERP."
+    ]
+  },
+  "workflow": {
+    "title": "How a Shopify Developer Handles Your Requests",
+    "steps": [
+      {
+        "title": "Duplicate and connect",
+        "text": "We pull your live theme into GitHub, set up a development theme and connect Shopify CLI."
+      },
+      {
+        "title": "Build and preview",
+        "text": "Each change gets a preview link you can check on mobile and desktop before approving."
+      },
+      {
+        "title": "Publish with a rollback",
+        "text": "Approved changes go live with the previous theme version kept, so you can roll back in one click."
+      }
+    ],
+    "banner": {
+      "text": "Send us your store URL and the three things you want changed. We will tell you how long each takes.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Shopify Developers in India for Stores and App Builders",
+    "items": [
+      {
+        "title": "Shopify Developers for Startups Launching a Store or an App",
+        "text": "For a new brand we set up a theme, product templates, metafields and the core app stack. For a new Shopify app we scaffold it with Shopify CLI, set up OAuth, billing and webhooks, and get it running on a development store."
+      },
+      {
+        "title": "Shopify Developers Hourly Rate and Typical Tasks",
+        "text": "Dedicated Shopify developers start at $23 an hour. Theme and Liquid work sits at the lower end. Custom apps, Hydrogen storefronts and Plus checkout work need senior developers, priced before you start."
+      },
+      {
+        "title": "Shopify Developers Hiring Process for Merchants and Agencies",
+        "text": "You share the store and backlog, we shortlist developers tested on Liquid, the GraphQL Admin API and app development, you interview, and they start on a real ticket."
+      },
+      {
+        "title": "Custom Theme Sections and Templates",
+        "text": "Sections and blocks your team can edit in the theme editor, metaobject-driven landing pages, and fixes to slow or broken parts of the theme."
+      },
+      {
+        "title": "Shopify Functions and Checkout Extensions",
+        "text": "Discount, payment and delivery customizations written as Functions, plus checkout UI extensions on Shopify Plus, to replace logic that used to live in checkout.liquid or Scripts."
+      },
+      {
+        "title": "Headless Storefronts With Hydrogen",
+        "text": "When a theme is not enough, we build a Hydrogen storefront on the Storefront API and deploy it to Oxygen or your own hosting. Merchants comparing the best Shopify developers solutions should ask whether headless is really needed, and we will give you a straight answer."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Merchants Hire Shopify Developers From Rhinon Labs",
+    "items": [
+      {
+        "title": "Version control on themes",
+        "text": "Your theme lives in GitHub, so every change is reviewable and reversible."
+      },
+      {
+        "title": "App and theme skills in one place",
+        "text": "The same team can fix a Liquid template and build the custom app that feeds it."
+      },
+      {
+        "title": "Peak-season planning",
+        "text": "We agree a code freeze and on-call hours around your big sales."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not right, we swap them at no cost with a handover."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "Your store, plan level, installed apps and the backlog.",
+      "deliverable": "Role brief and skills checklist"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Developers matched on theme work, app development or Hydrogen.",
+      "deliverable": "One to three developer profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You meet the developer and walk them through your store.",
+      "deliverable": "Hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Collaborator access, theme in GitHub and a first task on a development theme.",
+      "deliverable": "First change previewed and approved"
+    },
+    {
+      "title": "Ongoing review",
+      "text": "Monthly check-ins on output, store speed and upcoming campaigns.",
+      "deliverable": "Check-in notes and next-month plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Shopify"
+    },
+    {
+      "name": "Liquid"
+    },
+    {
+      "name": "Shopify CLI"
+    },
+    {
+      "name": "Shopify Functions"
+    },
+    {
+      "name": "Hydrogen"
+    },
+    {
+      "name": "Storefront API"
+    },
+    {
+      "name": "Admin GraphQL API"
+    },
+    {
+      "name": "Polaris"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    }
+  ],
+  "industries": [
+    "Retail and DTC",
+    "B2B wholesale",
+    "Construction supplies",
+    "SaaS"
+  ],
+  "pricing": {
+    "title": "What a Shopify Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated developer, with no placement fee and no minimum commitment.",
+    "paragraphs": [
+      "Theme maintenance and new sections usually fit the starting rate. Custom apps, Shopify Functions, Plus checkout work and Hydrogen builds need more senior developers, and we price those before the interview."
+    ],
+    "factors": [
+      {
+        "title": "Type of work",
+        "text": "Theme and Liquid tasks versus custom apps and headless storefronts."
+      },
+      {
+        "title": "Store plan",
+        "text": "Checkout extensibility in the main checkout steps needs Shopify Plus, which adds scope."
+      },
+      {
+        "title": "Integrations",
+        "text": "ERP, 3PL and accounting syncs add backend work and testing."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time or part-time, and how much overlap with US hours you need."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Shopify developer",
+      "text": "Full-time on your store or app, handling theme work, apps and integrations.",
+      "bestFor": "Growing brands and Plus merchants",
+      "featured": true
+    },
+    {
+      "title": "Part-time store support",
+      "text": "Fixed weekly hours for theme updates, app conflicts and campaign pages.",
+      "bestFor": "Stores with a steady but small backlog",
+      "featured": false
+    },
+    {
+      "title": "App build team",
+      "text": "A Shopify app developer, a frontend engineer and a tech lead for a new public or custom app.",
+      "bestFor": "Software companies building on Shopify",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need Shopify Plus for custom checkout work?",
+      "a": "For checkout UI extensions in the main checkout steps, yes. Shopify Functions for discounts and some other extension points are available on more plans, and we check what yours allows before scoping."
+    },
+    {
+      "q": "Can you build a public app for the Shopify App Store?",
+      "a": "Yes. We build it on Shopify's app template, handle OAuth, billing and webhooks, and prepare it for Shopify's app review."
+    },
+    {
+      "q": "Will you work on my live theme?",
+      "a": "No. We work on a development theme from GitHub and publish only after you approve the preview."
+    },
+    {
+      "q": "Can you migrate us from WooCommerce or Magento?",
+      "a": "Yes. We map products, customers and orders, set up redirects for old URLs, and run test imports before the switch."
+    },
+    {
+      "q": "Is a Hydrogen headless store right for us?",
+      "a": "Only if a theme cannot do what you need, such as heavy custom content or a shared frontend with other systems. For most stores a well-built Online Store 2.0 theme is cheaper to run."
+    }
+  ],
+  "relatedSlugs": [
+    "swift-developers",
+    "ios-developers",
+    "android-developers"
+  ],
+  "finalCta": {
+    "title": "Get a Shopify Developer on Your Store",
+    "text": "Share your store and backlog. We will shortlist a developer who has done that kind of work.",
+    "bullets": [
+      "From $23 an hour, no minimum term",
+      "All changes previewed on a development theme",
+      "Swap the developer at no cost, any time"
+    ]
+  }
+}

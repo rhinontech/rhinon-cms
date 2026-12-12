@@ -1,0 +1,126 @@
+{
+  "n": 171,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "hire-software-development-team",
+  "nav": "Hire Software Development Team",
+  "menuGroup": "TEAMS & AI",
+  "seo": {
+    "metaTitle": "Hire Software Development Team: Pods From India | Rhinon Labs",
+    "metaDesc": "A dedicated software development team of lead, engineers and QA, run from India on your roadmap and your hours. Developers from $23 per hour, no lock-in."
+  },
+  "hero": {
+    "title": "Dedicated Software Development Team That Runs Your Roadmap",
+    "intro": "A tech lead, two or more engineers and a QA engineer, assembled around your product and working from your backlog. The team plans sprints with you, demos on staging every week and owns delivery, not just hours. It is a remote software team for hire that behaves like the in-house team you have not had time to build.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "A lead who owns delivery", "text": "The tech lead turns your priorities into sprint plans and answers for what ships each week." },
+      { "title": "Shaped to the product", "text": "Backend, front-end, mobile and AI skills mixed to match the roadmap, and changed as it changes." },
+      { "title": "Your accounts throughout", "text": "Repos, cloud, CI and tickets live in your organisation from the first day." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A cross-functional team with a named tech lead, sprint plans, weekly staging demos, CI/CD from week one and a written record of decisions." },
+    { "title": "Who it is for", "text": "Funded startups that need a product team before they can hire one, and SaaS companies adding a second team for a new product line or a rebuild." },
+    { "title": "Timeline", "text": "The lead starts first and the rest of the team joins over the following weeks; a focused MVP typically ships in 4 to 10 weeks from build start." },
+    { "title": "Team", "text": "Usually a tech lead, two to four engineers and QA, with design, DevOps or AI engineering added part-time when needed." },
+    { "title": "Ownership", "text": "You own all code, repositories, cloud accounts and IP, and the NDA is signed before we see anything." },
+    { "title": "Reporting", "text": "Weekly demo, a short written sprint report, a shared board you can see at any time, and a monthly time and cost summary." }
+  ],
+  "overview": {
+    "title": "Build a Software Development Team in India Without Opening an Office",
+    "paragraphs": [
+      "Setting up your own engineering presence in India means an entity, payroll, recruiting, a lead you trust and months before the first commit. A dedicated team from Rhinon skips that. You get engineers who already work together, a lead who has run delivery before, and the tooling and review habits in place on day one. If you later open your own office, the team's work is already in your repos and documented.",
+      "The question of how to hire a software development team comes down to three checks. First, who leads it and what they are accountable for each week. Second, whether you can see the work directly, in the board, the pull requests and staging, rather than through status decks. Third, what happens when someone leaves. Our answer: a named lead, full visibility in your tools, and a free replacement with a handover note.",
+      "Teams work Indian hours with a planned overlap window. For UK clients that covers most of the day. For US clients it is usually the morning, when standups, planning and reviews happen, and the team works through the rest of the backlog while you sleep. The lead posts a short end-of-day note in your Slack or Teams channel, so you start each morning knowing what moved and what needs your answer."
+    ]
+  },
+  "workflow": {
+    "title": "How a Dedicated Team Gets Going",
+    "steps": [
+      { "title": "Discovery", "text": "A 2 or 4 week workshop, or a shorter call if you already have a clear backlog, to agree scope, architecture and team shape." },
+      { "title": "Lead first", "text": "The tech lead joins, gets access, reads the codebase and drafts the first two sprint plans with you." },
+      { "title": "Team ramps", "text": "Engineers join in the order the work needs them, each with an onboarding ticket and a first merged change." },
+      { "title": "Steady sprints", "text": "Planning, weekly staging demos and retros, with the lead reporting what shipped and what slipped." }
+    ],
+    "banner": { "text": "Tell us the roadmap for the next two quarters and we will propose a team shape.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Offshore Software Development Team You Can Actually See",
+    "items": [
+      { "title": "Remote Development Team for Startups Building Version One", "text": "A lead, two full-stack engineers and QA taking a product from discovery to launch. They set up the repo, CI/CD, staging and monitoring, then ship the MVP in weekly increments you can click through." },
+      { "title": "Second Team for a SaaS Product Line", "text": "A separate team that owns a new module, integration platform or mobile app, working to your standards and code review so your core team keeps its focus." },
+      { "title": "Dedicated Team Cost, Explained Up Front", "text": "Cost is the sum of each team member's hourly rate, starting at $23 per hour per developer, times logged hours. You see the team composition and the expected monthly total before anyone starts." },
+      { "title": "Dedicated Team vs Outsourcing a Fixed Project", "text": "Outsourcing a fixed project suits work with a stable spec and an end date. A dedicated team suits a product that keeps changing, because you reprioritise each sprint without renegotiating a contract. We offer both and will tell you which fits." },
+      { "title": "AI Engineering Inside the Team", "text": "Add an AI engineer for retrieval, agents or automations, built with approval gates, logs and evaluation sets so the features can be trusted in production." },
+      { "title": "Rebuild and Modernisation Teams", "text": "A team that runs an old system and its replacement side by side, migrating data and users module by module rather than in one risky cut-over." }
+    ]
+  },
+  "edge": {
+    "title": "What Makes a Rhinon Team Different From a Staffing Agency",
+    "items": [
+      { "title": "Delivery, not headcount", "text": "The lead answers for what ships each week, not just for hours logged." },
+      { "title": "Engineering habits included", "text": "Code review, CI/CD, staging, tests and written decisions are standard from the first sprint." },
+      { "title": "Flexible shape", "text": "Add a mobile engineer for a quarter or drop to a smaller team after launch, with no minimum commitment." },
+      { "title": "Free replacement", "text": "If a team member is not the right fit, we replace them at no cost with a handover." },
+      { "title": "No lock-in", "text": "Everything lives in your accounts, so you can bring the work in-house whenever you choose." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Roadmap, architecture and constraints reviewed with your founders or product lead.", "deliverable": "Scope, architecture and team proposal" },
+    { "title": "Team proposal", "text": "Named lead and engineer profiles, with the monthly cost at expected hours.", "deliverable": "Team composition and cost sheet" },
+    { "title": "Onboarding", "text": "Access, environment setup, codebase review and the first two sprint plans.", "deliverable": "Sprint plans and codebase notes" },
+    { "title": "Delivery", "text": "Sprints with weekly staging demos, written sprint reports and monthly cost summaries.", "deliverable": "Weekly demo and sprint report" },
+    { "title": "Review and reshape", "text": "Quarterly review of team shape against the roadmap, scaling up or down as needed.", "deliverable": "Updated team plan" }
+  ],
+  "tech": [
+    { "name": "Next.js" },
+    { "name": "React" },
+    { "name": "TypeScript" },
+    { "name": "Node.js" },
+    { "name": "Python" },
+    { "name": "PostgreSQL" },
+    { "name": "AWS" },
+    { "name": "React Native" },
+    { "name": "Flutter" },
+    { "name": "LangGraph" },
+    { "name": "GitHub Actions" },
+    { "name": "Jira" }
+  ],
+  "industries": ["Construction and ConTech", "HealthTech SaaS", "B2B SaaS", "Fintech", "Marketplaces"],
+  "pricing": {
+    "title": "What a Dedicated Team Costs",
+    "range": "From $23 per hour",
+    "intro": "You pay each team member's hourly rate for logged hours, invoiced monthly. Developer rates start at $23 per hour.",
+    "paragraphs": [
+      "A tech lead costs more per hour than an engineer, and QA or design added part-time is billed only for the hours used. The team proposal shows every role, its rate and the expected monthly total.",
+      "If you start with a Product and AI Discovery Workshop, the fee is credited to the build."
+    ],
+    "factors": [
+      { "title": "Team size and mix", "text": "Each engineer adds to the monthly total; part-time specialists add less." },
+      { "title": "Seniority of the lead", "text": "A lead who can own architecture and stakeholder calls costs more than a senior engineer." },
+      { "title": "Specialist skills", "text": "AI engineering, mobile or DevOps roles sit above general full-stack rates." },
+      { "title": "Overlap needs", "text": "Long overlap with US Pacific time is harder to staff than UK or US Eastern overlap." }
+    ]
+  },
+  "models": [
+    { "title": "Core product team", "text": "Tech lead, two engineers and QA working full-time on your roadmap.", "bestFor": "Startups building and iterating on a product", "featured": true },
+    { "title": "Extended team", "text": "Engineers joining your existing team under your lead, with Rhinon handling review and replacement.", "bestFor": "Companies with an engineering manager who needs more hands", "featured": false },
+    { "title": "Fixed-scope project team", "text": "A team delivering a defined scope against milestones and a fixed estimate.", "bestFor": "Work with a stable spec and an end date", "featured": false }
+  ],
+  "faqs": [
+    { "q": "How is a dedicated team different from hiring freelancers?", "a": "A dedicated team works together under one lead who is accountable for delivery. Freelancers each manage their own work, and you become the lead, reviewer and integrator." },
+    { "q": "How many people do we need?", "a": "Most early products start with a tech lead, two engineers and QA. We size the team from your roadmap in the proposal and adjust it each quarter." },
+    { "q": "Can we interview the team members?", "a": "Yes. You interview the lead and every engineer before they join, and you can decline anyone." },
+    { "q": "Can we scale the team down after launch?", "a": "Yes. There is no minimum commitment. Many teams drop to a smaller maintenance crew after launch and scale up again for the next major release." },
+    { "q": "Who manages the team day to day?", "a": "The Rhinon tech lead runs sprints, reviews code and handles people issues. You set priorities and accept the work at each demo." },
+    { "q": "Can we hire the team in-house later?", "a": "Talk to us about it. Because all code, docs and accounts are already yours, moving the work in-house is a planned handover, not a rescue." }
+  ],
+  "relatedSlugs": ["ai-developers", "backend-developers", "frontend-developers"],
+  "finalCta": {
+    "title": "Propose a Team for Your Roadmap",
+    "text": "Share where the product is and what needs to ship in the next two quarters. We will send a team shape, named profiles and a monthly cost.",
+    "bullets": ["Named tech lead accountable for delivery", "Weekly staging demos and sprint reports", "No minimum commitment, free replacement"]
+  }
+}

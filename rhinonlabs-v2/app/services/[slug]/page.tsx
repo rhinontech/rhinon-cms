@@ -12,6 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: data.service.seo?.metaTitle || data.service.hero.title,
     description: data.service.seo?.metaDesc || data.service.hero.intro,
+    alternates: { canonical: `/services/${slug}` },
   };
 }
 

@@ -1,0 +1,277 @@
+{
+  "n": 39,
+  "type": "service",
+  "category": "services",
+  "slug": "ai-integration",
+  "nav": "AI Integration Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "AI Integration Services for Existing Products | Rhinon Labs",
+    "metaDesc": "Add AI features to the software you already run: search, summaries, drafting and triage on Claude, OpenAI or Gemini, with approval gates, logs and evaluation."
+  },
+  "hero": {
+    "title": "Integrate AI Into Existing Software Without a Rewrite",
+    "intro": "You do not need a new platform to get value from language models. We add AI features inside the product or internal tools you already have: search over your records, summaries on long threads, drafted replies, document extraction. Each feature ships behind a flag, is tested against an evaluation set first, and logs every call so you can see what it did.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Inside your codebase",
+        "text": "A thin AI service layer added to your existing backend, not a parallel system to maintain."
+      },
+      {
+        "title": "Measured before launch",
+        "text": "Evaluation sets built from your own data decide whether a feature is ready."
+      },
+      {
+        "title": "People confirm writes",
+        "text": "Anything that changes records or sends messages pauses for a person to approve."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "One or more AI features running in production inside your app, with prompts in version control, evaluation sets, usage dashboards and cost alerts."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies adding AI to an existing product, and operations teams who want AI inside the CRM, helpdesk or admin tools they already use."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first feature behind a flag typically reaches production in 4 to 8 weeks, including the evaluation work."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who reads your codebase first, an AI engineer for retrieval and prompts, and a full-stack engineer for the UI changes."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation sets and model provider accounts. API keys sit in your cloud secrets manager, not ours."
+    },
+    {
+      "title": "Data handling",
+      "text": "We choose provider settings that do not train on your data, redact fields you flag as sensitive, and keep a log of every request and response in your own storage."
+    }
+  ],
+  "overview": {
+    "title": "AI API Integration: What Actually Changes in Your Codebase",
+    "paragraphs": [
+      "Calling a model is one line of code. Making it dependable inside a product takes more: a service layer that handles retries, timeouts and provider fallbacks; retrieval that pulls the right records under the user's permissions; structured outputs validated against a schema; and a log of every prompt, response and cost. We add that layer once, so each new AI feature reuses it.",
+      "The first decision is what to build. We look for tasks where your users already read, summarise or retype text, and where a wrong answer can be caught before it does harm. Ticket triage, call note summaries and drafted follow-ups are common first features. An ai crm integration that drafts the next email from deal history, then waits for the rep to approve it, is a good example of both.",
+      "Your ai integration cost depends on the number of features, the data you need to retrieve from, and how strict the review flow must be. Model usage is billed by the provider to your own account, and we set spend alerts before it surprises anyone. Caching repeat requests and routing simple tasks to smaller models usually keeps that running cost modest."
+    ]
+  },
+  "workflow": {
+    "title": "How One AI Feature Moves From Idea to Production",
+    "steps": [
+      {
+        "title": "Pick the task",
+        "text": "We choose a task with clear inputs, a checkable output and a person who can review it."
+      },
+      {
+        "title": "Build the eval set",
+        "text": "Fifty to a few hundred real examples from your data, with the answer you would accept for each."
+      },
+      {
+        "title": "Integrate behind a flag",
+        "text": "The feature ships to internal users first, with logging and approval steps in place."
+      },
+      {
+        "title": "Roll out and monitor",
+        "text": "We widen access, watch quality and cost dashboards, and adjust prompts or models as needed."
+      }
+    ],
+    "banner": {
+      "text": "Show us the screen where your users spend the most time reading or typing. We will suggest the first AI feature.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "OpenAI API Integration Services and Other Model Providers",
+    "items": [
+      {
+        "title": "What Is AI API Integration in Practice: Model Choice and Routing",
+        "text": "An AI API is a hosted model you call over HTTPS, billed per token. We pick between Claude, OpenAI and Gemini per feature on quality, latency and cost, and route to a fallback provider if one is down."
+      },
+      {
+        "title": "Add AI Features to an Existing App: Search, Summaries and Drafts",
+        "text": "Semantic search over your records with pgvector, summaries on long threads, and drafted replies in your own UI. Users see where each answer came from, with links back to the source records."
+      },
+      {
+        "title": "AI Integration for Business Systems: CRM, Helpdesk and ERP",
+        "text": "Features that read from and write to Salesforce, HubSpot, Zendesk or your ERP through their APIs. Writes pause at an approval gate, and every action is logged against the user who confirmed it."
+      },
+      {
+        "title": "Document Extraction Into Your Data Model",
+        "text": "Invoices, contracts, forms and site reports parsed into structured fields that match your database schema, with low-confidence fields sent to a review queue."
+      },
+      {
+        "title": "Evaluation and Monitoring Setup",
+        "text": "Evaluation sets run in CI before every prompt or model change, and production outputs are sampled and scored after launch."
+      },
+      {
+        "title": "Cost and Usage Controls",
+        "text": "Per-tenant and per-user token budgets, caching of repeat requests, and dashboards that show spend by feature."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Trust Us Inside Their Codebase",
+    "items": [
+      {
+        "title": "We read before we write",
+        "text": "A short codebase review comes first, so the AI layer follows your existing patterns, auth and deployment."
+      },
+      {
+        "title": "Permissions respected",
+        "text": "Retrieval runs under the user's own access rights, so AI never shows a record the user could not open."
+      },
+      {
+        "title": "Provider independent",
+        "text": "Features are written against a common interface, so switching models is a config change, not a rewrite."
+      },
+      {
+        "title": "Everything logged",
+        "text": "Each request, response, approval and cost is stored, which makes support questions and audits answerable."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Codebase review, user interviews and a shortlist of candidate AI features ranked by value and risk.",
+      "deliverable": "Feature shortlist, architecture and a fixed estimate"
+    },
+    {
+      "title": "Evaluation design",
+      "text": "Collect real examples and define what a good answer looks like for each feature.",
+      "deliverable": "Evaluation set and scoring method"
+    },
+    {
+      "title": "Build",
+      "text": "AI service layer, retrieval, prompts and UI changes, delivered in weekly demos on staging.",
+      "deliverable": "Feature behind a flag on staging"
+    },
+    {
+      "title": "Internal rollout",
+      "text": "Your team uses the feature for real work while we review logs and scores.",
+      "deliverable": "Go or no-go report with evaluation results"
+    },
+    {
+      "title": "Launch and monitor",
+      "text": "Gradual rollout to customers with quality and cost monitoring in place.",
+      "deliverable": "Production feature, dashboards and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Professional Services",
+    "Ecommerce"
+  ],
+  "pricing": {
+    "title": "What Shapes the Cost of an AI Integration",
+    "range": "",
+    "intro": "The build is priced as a fixed scope after discovery. Model usage is a separate running cost billed to your provider account.",
+    "paragraphs": [
+      "When a feature is a self-contained automation, such as triaging inbound tickets or extracting invoice fields, our indicative pricing is $4,000 to $39,000 per automation, scoped to the use case. Features woven through several screens of an existing product are scoped individually after the codebase review."
+    ],
+    "factors": [
+      {
+        "title": "State of the codebase",
+        "text": "A clean, typed backend with tests takes AI features faster than one that needs refactoring first."
+      },
+      {
+        "title": "Data for retrieval",
+        "text": "Clean records in one database are quicker to index than files scattered across drives and inboxes."
+      },
+      {
+        "title": "Review requirements",
+        "text": "Features that write to customer records need approval queues and audit trails."
+      },
+      {
+        "title": "Volume and latency",
+        "text": "High request volume or real-time responses influence model choice, caching and running cost."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we have to move to a new platform to add AI?",
+      "a": "No. We add a service layer to your existing backend and change only the screens where the feature appears. Your hosting, auth and database stay as they are."
+    },
+    {
+      "q": "Which model should we use?",
+      "a": "It depends on the task. Claude, OpenAI and Gemini models each lead on different tasks and price points, so we test the shortlist against your evaluation set and choose per feature."
+    },
+    {
+      "q": "Will the provider train on our data?",
+      "a": "Not with the API settings we use. Major providers do not train on API data by default for business accounts, and we confirm the current terms for your provider and region during discovery."
+    },
+    {
+      "q": "How do you stop the AI from making things up?",
+      "a": "We ground answers in retrieved records, show the sources to the user, and test against an evaluation set before launch. For anything that changes data, a person approves the action first."
+    },
+    {
+      "q": "Can you add AI to a product built by another team?",
+      "a": "Yes. We start with a codebase review, and if something needs fixing before AI can be added safely, we tell you and price it separately."
+    },
+    {
+      "q": "What happens if a model provider has an outage?",
+      "a": "Requests fall back to a second provider or degrade gracefully, so the rest of your app keeps working without the AI feature."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-agents",
+    "enterprise-rag-development",
+    "ai-consulting-services",
+    "vibe-code-cleanup-services"
+  ],
+  "finalCta": {
+    "title": "Pick Your First AI Feature",
+    "text": "Give us read access to a staging environment and a description of your users' day. We will come back with a ranked shortlist and a fixed estimate.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Evaluation sets built from your own data before launch",
+      "You own the code, prompts and provider accounts"
+    ]
+  }
+}

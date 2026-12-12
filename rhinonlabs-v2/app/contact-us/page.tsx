@@ -1,3 +1,5 @@
+import keywordPages from "@/data/keywordPages.json";
+import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
 import { FaqSchema } from "@/components/Common/SEO/PageSchemas";
 import ContactUs from "@/components/Pages/ContactUs/ContactUs";
 import { Metadata } from "next";
@@ -6,7 +8,7 @@ import { SCHEMA_IDS } from "@/lib/site";
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
 
 export const metadata: Metadata = {
-  title: "Contact Us",
+  ...keywordMetadata("/contact-us"),
   description:
     "Request a discovery call to discuss your internal tools, AI automation, and MVP development challenges. 24-hour response time.",
   alternates: {
@@ -54,7 +56,8 @@ export default function page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageSchema) }}
       />
       <FaqSchema />
-      <ContactUs />
+      <ContactUs heading={keywordPages["/contact-us"].heading} />
+      <KeywordGuide path="/contact-us" />
     </>
   );
 }

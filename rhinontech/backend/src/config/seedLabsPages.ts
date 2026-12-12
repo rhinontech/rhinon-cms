@@ -1,0 +1,177 @@
+/**
+ * Seeds the Rhinon Labs CMS pages written in src/config/labsPages/content/**.json
+ * (one file per page, keywords from Rhinon_Labs_Final_Keyword_Map_All_Pages.xlsx,
+ * see labsPages/BRIEF.md).
+ *
+ * Routing by file:
+ *   type "service"  → service_pages  (services or ai-ml)
+ *   type "solution" → solution_pages (category from the file: solutions, healthcare,
+ *                     ai-ml, ai-platforms, hire-developers, technologies, regional)
+ *   type "industry" → industry_pages
+ *
+ * Safe to re-run. A page that already exists is only overwritten when it still
+ * holds the generic copy from the old placeholder seeders, or with LABS_FORCE=1,
+ * so edits made in the admin editor survive. A menuGroup set in admin is kept.
+ *
+ *   LABS_DRY_RUN=1  → report what would change, write nothing
+ *   LABS_FORCE=1    → overwrite existing pages even if edited
+ *   LABS_STATUS=draft → create new pages as drafts (default: published)
+ */
+import fs from "fs";
+import path from "path";
+import { QueryTypes } from "sequelize";
+import { sequelize } from "./database";
+import { IndustryPage, ServicePage, SolutionPage } from "../models";
+import type { ServiceCategory } from "../models/ServicePage";
+
+const CONTENT_DIR = path.resolve(__dirname, "../../src/config/labsPages/content");
+const NEW_SOLUTION_CATEGORIES = ["ai-platforms", "hire-developers", "technologies", "regional"];
+
+/** Intros written by seedServiceDrafts / seedSolutionDrafts / seedIndustryDrafts. */
+const PLACEHOLDER_INTROS = [
+  /^We design, engineer, and scale custom /,
+  /^Production-grade .+ designed, built, and deployed for your workflows\.$/,
+];
+
+type PageFile = {
+  n: number;
+  type: "service" | "solution" | "industry";
+  category: string;
+  slug: string;
+  nav: string;
+  menuGroup: string;
+  seo: Record<string, unknown>;
+  hero: Record<string, unknown>;
+  [section: string]: unknown;
+};
+
+/** Top-level keys that are not template sections. */
+const META_KEYS = new Set(["n", "type", "category", "slug", "nav", "menuGroup", "seo", "hero"]);
+
+const SERVICE_COLUMNS = [
+  "answers", "overview", "workflow", "offerings", "edge", "pilot", "how", "process", "tech",
+  "afterLaunch", "industries", "matrix", "pricing", "models", "faqs", "relatedSlugs",
+] as const;
+
+function readPages(): PageFile[] {
+  const files: string[] = [];
+  for (const dir of fs.readdirSync(CONTENT_DIR)) {
+    const full = path.join(CONTENT_DIR, dir);
+    if (!fs.statSync(full).isDirectory()) continue;
+    for (const f of fs.readdirSync(full)) if (f.endsWith(".json")) files.push(path.join(full, f));
+  }
+  return files.sort().map((f) => JSON.parse(fs.readFileSync(f, "utf8")) as PageFile);
+}
+
+/** Everything that is not metadata goes into `sections` for solution/industry pages. */
+function toSections(page: PageFile): Record<string, unknown> {
+  const sections: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(page)) if (!META_KEYS.has(k)) sections[k] = v;
+  // The solution template renders `capabilities` where the service template renders `offerings`.
+  const offerings = page.offerings as { title: string; items: unknown[] } | undefined;
+  if (offerings && !sections.capabilities) sections.capabilities = { title: offerings.title, items: offerings.items };
+  if (page.type === "solution" && Array.isArray(page.process) && !sections.delivery) {
+    sections.delivery = { title: "Delivery milestones", stages: page.process };
+  }
+  return sections;
+}
+
+function isPlaceholder(hero: unknown): boolean {
+  const intro = (hero as { intro?: string } | null)?.intro ?? "";
+  return !intro || PLACEHOLDER_INTROS.some((re) => re.test(intro));
+}
+
+async function ensureCategories(enumName: string, additions: string[], dryRun: boolean): Promise<Set<string>> {
+  const rows = await sequelize.query<{ v: string }>(
+    `SELECT e.enumlabel AS v FROM pg_type t JOIN pg_enum e ON e.enumtypid = t.oid WHERE t.typname = :enumName`,
+    { type: QueryTypes.SELECT, replacements: { enumName } }
+  );
+  const have = new Set(rows.map((r) => r.v));
+  for (const value of additions) {
+    if (have.has(value)) continue;
+    console.log(`${dryRun ? "[dry-run] would add" : "Adding"} category '${value}' on ${enumName}`);
+    // Additive only; ADD VALUE cannot run inside a transaction block.
+    if (!dryRun) {
+      await sequelize.query(`ALTER TYPE "${enumName}" ADD VALUE IF NOT EXISTS '${value}'`);
+      have.add(value);
+    }
+  }
+  return have;
+}
+
+export async function seedLabsPages(opts: { dryRun?: boolean; force?: boolean; status?: "draft" | "published" } = {}) {
+  const dryRun = Boolean(opts.dryRun);
+  const force = Boolean(opts.force);
+  const status = opts.status ?? "published";
+  const pages = readPages();
+  const categories = await ensureCategories("enum_solution_pages_category", NEW_SOLUTION_CATEGORIES, dryRun);
+  const serviceCategories = await ensureCategories("enum_service_pages_category", ["ai-ml"], dryRun);
+
+  const tally = { created: 0, updated: 0, skipped: [] as string[] };
+
+  await sequelize.transaction(async (transaction) => {
+    for (const page of pages) {
+      const label = `${page.type}:${page.category}/${page.slug}`;
+      const base = { slug: page.slug, nav: page.nav, seo: page.seo, hero: page.hero };
+
+      let existing: ServicePage | SolutionPage | IndustryPage | null;
+      if (page.type === "service") {
+        existing = serviceCategories.has(page.category)
+          ? await ServicePage.findOne({ where: { category: page.category as ServiceCategory, slug: page.slug }, transaction })
+          : null;
+      } else if (page.type === "solution" && !categories.has(page.category)) {
+        existing = null; // dry run before the category exists: nothing to look up
+      } else if (page.type === "solution") {
+        existing = await SolutionPage.findOne({ where: { category: page.category as never, slug: page.slug }, transaction });
+      } else {
+        existing = await IndustryPage.findOne({ where: { slug: page.slug }, transaction });
+      }
+
+      if (existing && !force && !isPlaceholder(existing.hero)) {
+        tally.skipped.push(label);
+        continue;
+      }
+      const menuGroup = existing?.menuGroup || page.menuGroup;
+      const content =
+        page.type === "service"
+          ? Object.fromEntries(SERVICE_COLUMNS.filter((c) => page[c] !== undefined).map((c) => [c, page[c]]))
+          : { sections: toSections(page) };
+
+      if (dryRun) {
+        console.log(`[dry-run] ${existing ? "update" : "create"} ${label}`);
+      } else if (existing) {
+        await (existing as SolutionPage).update({ ...base, menuGroup, ...content } as never, { transaction });
+      } else if (page.type === "service") {
+        await ServicePage.create({ ...base, category: page.category, status, menuGroup, ...content } as never, { transaction });
+      } else if (page.type === "solution") {
+        await SolutionPage.create({ ...base, category: page.category, status, menuGroup, ...content } as never, { transaction });
+      } else {
+        await IndustryPage.create({ ...base, status, menuGroup, ...content } as never, { transaction });
+      }
+      if (existing) tally.updated++;
+      else tally.created++;
+    }
+  });
+
+  console.log(
+    `${dryRun ? "[dry-run] " : ""}Labs pages: ${pages.length} files · ${tally.created} created · ` +
+      `${tally.updated} updated · ${tally.skipped.length} kept (edited in admin)`
+  );
+  if (tally.skipped.length) console.log("Kept:", tally.skipped.join(", "));
+  return tally;
+}
+
+if (require.main === module) {
+  (async () => {
+    await sequelize.authenticate();
+    await seedLabsPages({
+      dryRun: process.env.LABS_DRY_RUN === "1",
+      force: process.env.LABS_FORCE === "1",
+      status: process.env.LABS_STATUS === "draft" ? "draft" : "published",
+    });
+    process.exit(0);
+  })().catch((err) => {
+    console.error("Labs page seed failed:", err);
+    process.exit(1);
+  });
+}

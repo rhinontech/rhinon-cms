@@ -42,7 +42,7 @@ router.get("/admin/:id", authenticate, requirePlatformOrg, authorize("content:re
 router.post("/", authenticate, requirePlatformOrg, authorize("content:write"), async (req: AuthRequest, res: Response) => {
   try {
     const created = await SolutionPage.create(pickAllowed(req.body || {}) as never);
-    void revalidateSite([solutionPath(created.category, created.slug)]);
+    void revalidateSite([solutionPath(created.category, created.slug), `/${created.category}`, "/sitemap.xml"]);
     res.status(201).json({ solution: created });
   } catch (err: unknown) {
     sendError(res, 400, "Failed to create solution", err);
@@ -56,11 +56,15 @@ router.put("/:id", authenticate, requirePlatformOrg, authorize("content:write"),
       res.status(404).json({ error: "Solution not found" });
       return;
     }
-    const oldSlug = solution.slug;
+    const old = { category: solution.category, slug: solution.slug };
     await solution.update(pickAllowed(req.body || {}) as never);
     void revalidateSite([
       solutionPath(solution.category, solution.slug),
-      ...(oldSlug && oldSlug !== solution.slug ? [solutionPath(solution.category, oldSlug)] : []),
+      `/${solution.category}`,
+      "/sitemap.xml",
+      ...(old.slug !== solution.slug || old.category !== solution.category
+        ? [solutionPath(old.category, old.slug), `/${old.category}`]
+        : []),
     ]);
     res.json({ solution });
   } catch (err: unknown) {
@@ -77,7 +81,7 @@ router.delete("/:id", authenticate, requirePlatformOrg, authorize("content:write
     }
     const { category, slug } = solution;
     await solution.destroy();
-    void revalidateSite([solutionPath(category, slug)]);
+    void revalidateSite([solutionPath(category, slug), `/${category}`, "/sitemap.xml"]);
     res.json({ deleted: true });
   } catch (err: unknown) {
     sendError(res, 500, "Failed to delete solution", err);

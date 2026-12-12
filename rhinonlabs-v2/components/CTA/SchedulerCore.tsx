@@ -24,7 +24,7 @@ const slotLabel = (iso: string, timezone: string, is24h: boolean) =>
     timeZone: timezone,
   });
 
-export default function SchedulerCore({ onClose, headingLevel = "h3" }: SchedulerCoreProps & { headingLevel?: "h1" | "h3" }) {
+export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }: SchedulerCoreProps & { heading?: string; headingLevel?: "h1" | "h3" }) {
   // The standalone /schedule-call page needs this as its <h1>; inside the modal it stays an h3
   const Heading = headingLevel;
   const [step, setStep] = useState(1); // 1: Date & Time, 2: Form, 3: Success
@@ -276,7 +276,7 @@ export default function SchedulerCore({ onClose, headingLevel = "h3" }: Schedule
           </div>
 
           <Heading className="text-xl md:text-2xl font-bold tracking-tight text-[#0B0F19] mb-4">
-            {step === 3 ? "Call Scheduled!" : "Pick Your Time. See Rhinon Labs in Action"}
+            {step === 3 ? "Call Scheduled!" : heading ?? "Pick Your Time. See Rhinon Labs in Action"}
           </Heading>
           <p className="text-[#4A5670] text-sm leading-relaxed mb-6">
             See our purpose-built, high-performance dashboards, AI integrations, and MVP build workflows in action, customized exactly for your business needs.

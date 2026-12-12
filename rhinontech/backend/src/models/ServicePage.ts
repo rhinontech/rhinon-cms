@@ -1,7 +1,7 @@
 import { DataTypes, Model, Optional } from "sequelize";
 import { sequelize } from "../config/database";
 
-export type ServiceCategory = "services";
+export type ServiceCategory = "services" | "ai-ml";
 
 export type ServicePageStatus = "draft" | "published";
 
@@ -88,7 +88,7 @@ ServicePage.init(
       allowNull: false,
     },
     category: {
-      type: DataTypes.ENUM("services"),
+      type: DataTypes.ENUM("services", "ai-ml"),
       allowNull: false,
     },
     status: {

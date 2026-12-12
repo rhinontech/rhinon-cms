@@ -1,24 +1,22 @@
 import { sequelize } from "./database";
 import { IndustryPage, ServicePage, SolutionPage } from "../models";
 import { seedServiceDrafts } from "./seedServiceDrafts";
-import { seedSolutionDrafts } from "./seedSolutionDrafts";
-import { seedIndustryDrafts } from "./seedIndustryDrafts";
+import { seedLabsPages } from "./seedLabsPages";
 
-// SEED_CONTENT_LIMIT=2 → only the first N pages of each type.
-// SEED_SAMPLE_PROOF=0 → skip the placeholder project/testimonial.
-const limitEnv = Number(process.env.SEED_CONTENT_LIMIT);
-const limit = Number.isInteger(limitEnv) && limitEnv > 0 ? limitEnv : Infinity;
-const sampleProof = process.env.SEED_SAMPLE_PROOF !== "0";
+// SEED_SAMPLE_PROOF=1 → create the development-only placeholder project/testimonial.
+const sampleProof = process.env.SEED_SAMPLE_PROOF === "1";
 
 async function run() {
   await sequelize.authenticate();
   await ServicePage.sync();
   await SolutionPage.sync();
   await IndustryPage.sync();
-  await seedServiceDrafts(limit, sampleProof);
-  await seedSolutionDrafts(limit);
-  await seedIndustryDrafts(limit);
-  console.log(`Services, Solutions & Industries seeded (limit=${limit}, sampleProof=${sampleProof})`);
+  // The generic placeholder pages in seed*Drafts are retired: they overwrote real
+  // copy on re-run. Pages now come from labsPages/content (seedLabsPages), which
+  // never overwrites a page edited in admin. limit=0 → shared settings only.
+  await seedServiceDrafts(0, sampleProof);
+  await seedLabsPages();
+  console.log(`Labs pages + shared settings seeded (sampleProof=${sampleProof})`);
   process.exit(0);
 }
 

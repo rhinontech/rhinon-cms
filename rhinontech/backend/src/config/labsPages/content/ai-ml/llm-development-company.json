@@ -1,0 +1,272 @@
+{
+  "n": 111,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "llm-development-company",
+  "nav": "LLM Development Company",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "LLM Development Company for Custom Model Work | Rhinon Labs",
+    "metaDesc": "Model selection, prompt baselines, fine-tuning, distillation and LLM serving, measured on evaluation sets built from your own tasks and data."
+  },
+  "hero": {
+    "title": "LLM Development Services: Pick, Tune and Ship the Right Model for Your Task",
+    "intro": "Most teams do not need to train a model. They need to know which model handles their task, at what cost, and whether fine-tuning would help. We benchmark hosted and open models on your real inputs, set a prompt baseline, fine-tune only when the numbers justify it, and serve the result where your data rules allow.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Benchmark on your tasks",
+        "text": "Public leaderboards do not grade your invoices or tickets. Your evaluation set does."
+      },
+      {
+        "title": "Tune when it pays",
+        "text": "Fine-tuning comes after prompting and retrieval have hit their limit, not before."
+      },
+      {
+        "title": "Cost per call tracked",
+        "text": "Every option is compared on quality, latency and cost per thousand requests."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "An evaluation set for your task, a model comparison, a prompt or fine-tuned model that passes it, a serving setup and a regression test in CI."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Product teams whose AI feature is too slow, too expensive or not accurate enough, and companies that need a model running inside their own cloud."
+    },
+    {
+      "title": "Timeline",
+      "text": "A model comparison and baseline usually take a few weeks. A fine-tune and serving setup fit inside a 4 to 10 week build, depending on data readiness."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, an ML engineer who owns training and evaluation, and a backend engineer for serving, monitoring and integration."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the training data, the evaluation set, the model weights from any fine-tune and the serving infrastructure."
+    },
+    {
+      "title": "Model options",
+      "text": "Hosted models from Anthropic, OpenAI and Google, and open-weight models such as Llama, Mistral and Qwen."
+    }
+  ],
+  "overview": {
+    "title": "What Custom LLM Development Actually Involves",
+    "paragraphs": [
+      "Custom LLM development rarely means pretraining a model from scratch. For most products it means four steps: write down what a correct output looks like, measure several models against it, improve the best candidate with prompts, retrieval or fine-tuning, and serve it reliably. Skipping the first step is the most common reason a model looks good in a demo and fails in production.",
+      "Fine-tuning helps when the task has a stable format and lots of labeled examples: classifying support tickets into your categories, extracting fields from a document type you see every day, or writing in a fixed house style. It does not teach a model new facts well; retrieval does that better.",
+      "Teams weighing LLM development outsourcing usually want two things: a result their engineers can maintain, and no dependence on us. So the evaluation set, training scripts and serving config are written into your repository and run in your CI."
+    ]
+  },
+  "workflow": {
+    "title": "How we get from task to deployed model",
+    "steps": [
+      {
+        "title": "Define correct",
+        "text": "Collect real inputs and expected outputs, and agree the scoring method with you."
+      },
+      {
+        "title": "Benchmark",
+        "text": "Run hosted and open models on the set and compare quality, latency and cost."
+      },
+      {
+        "title": "Improve",
+        "text": "Prompt engineering, retrieval, then fine-tuning or distillation if the gap remains."
+      },
+      {
+        "title": "Serve and watch",
+        "text": "Deploy behind an API, monitor outputs and rerun the set before every model change."
+      }
+    ],
+    "banner": {
+      "text": "Send us 50 real inputs and the outputs you expect. We will tell you which models pass.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "LLM Development for Startups and SaaS Teams",
+    "items": [
+      {
+        "title": "Our LLM Development Process, From Baseline to Fine-Tune",
+        "text": "We always start with a prompt baseline on a strong hosted model, because it tells you the ceiling cheaply. Fine-tuning or distillation follows only if the baseline misses your quality, speed or cost target."
+      },
+      {
+        "title": "LLM Development Cost: Training, Inference and Evaluation",
+        "text": "Training is a one-off cost driven by data size and model size. Inference is the ongoing bill, and it is usually where a smaller fine-tuned model saves money at volume."
+      },
+      {
+        "title": "An LLM Development Agency in India With US and UK Overlap",
+        "text": "Our ML engineers work in your timezone overlap, share results in weekly demos and keep every experiment logged so your team can follow the reasoning."
+      },
+      {
+        "title": "Fine-Tuning and Distillation",
+        "text": "LoRA fine-tunes on open-weight models, or provider fine-tuning APIs where they fit. Distillation trains a small model on a larger model's outputs to cut cost and latency."
+      },
+      {
+        "title": "Structured Extraction and Classification",
+        "text": "Models that return typed fields and labels your systems can use directly, validated against a schema. These are the LLM development solutions that save the most manual work per dollar."
+      },
+      {
+        "title": "Model Serving and Monitoring",
+        "text": "vLLM or managed endpoints, autoscaling, request logging, latency tracking and drift alerts. Every new model version is gated by the evaluation set in CI."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How we keep model work honest",
+    "items": [
+      {
+        "title": "Evaluation first",
+        "text": "No model work starts until we agree how outputs will be scored."
+      },
+      {
+        "title": "Experiments logged",
+        "text": "Every run records data version, settings and scores, so results are reproducible."
+      },
+      {
+        "title": "No vendor bias",
+        "text": "We do not resell a model, so the comparison follows your numbers."
+      },
+      {
+        "title": "Weights you hold",
+        "text": "Fine-tuned open models are stored in your account and run on your infrastructure."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Task definition",
+      "text": "Agree inputs, outputs, scoring and the quality, latency and cost targets.",
+      "deliverable": "Task spec and scoring rubric"
+    },
+    {
+      "title": "Evaluation set",
+      "text": "Gather and label real examples, including the hard cases.",
+      "deliverable": "Versioned evaluation set"
+    },
+    {
+      "title": "Model comparison",
+      "text": "Benchmark hosted and open models with a prompt baseline.",
+      "deliverable": "Comparison report with cost per request"
+    },
+    {
+      "title": "Tune and serve",
+      "text": "Fine-tune or distill if needed, then deploy behind an API in your cloud.",
+      "deliverable": "Model endpoint on staging"
+    },
+    {
+      "title": "Release and monitor",
+      "text": "Ship behind a flag, compare live outputs to the baseline and watch drift.",
+      "deliverable": "Production endpoint and monitoring dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PyTorch"
+    },
+    {
+      "name": "Hugging Face Transformers"
+    },
+    {
+      "name": "PEFT and LoRA"
+    },
+    {
+      "name": "vLLM"
+    },
+    {
+      "name": "Llama"
+    },
+    {
+      "name": "Mistral"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Langfuse"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "What LLM work costs",
+    "range": "",
+    "intro": "Cost depends on how much labeled data exists, whether fine-tuning is needed and where the model must run.",
+    "paragraphs": [
+      "A model comparison with a prompt baseline is the smallest piece of work and often the only one needed. Fine-tuning adds data preparation, training runs and evaluation rounds.",
+      "Ongoing cost is inference: tokens on a hosted model, or GPU hours on a self-hosted one. We model both against your expected request volume."
+    ],
+    "factors": [
+      {
+        "title": "Labeled data",
+        "text": "If examples need labeling first, that work comes before any training."
+      },
+      {
+        "title": "Model size",
+        "text": "Larger open models need more GPU memory to train and serve."
+      },
+      {
+        "title": "Hosting",
+        "text": "Hosted APIs cost per token; self-hosting costs per GPU hour whether busy or idle."
+      },
+      {
+        "title": "Quality bar",
+        "text": "Tighter targets need larger evaluation sets and more iterations."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need to train our own LLM?",
+      "a": "Almost certainly not from scratch. Most needs are met by a hosted model with good prompts and retrieval, or a fine-tuned open model when cost, latency or data location demand it."
+    },
+    {
+      "q": "When is fine-tuning worth it?",
+      "a": "When the task has a stable format, you have hundreds or more good examples, and prompting has hit a ceiling on quality or cost. It is not the right tool for teaching new facts."
+    },
+    {
+      "q": "Can you run the model inside our cloud?",
+      "a": "Yes. We deploy open-weight models on your AWS account with vLLM or a managed endpoint, so prompts and outputs stay in your environment."
+    },
+    {
+      "q": "How do you measure model quality?",
+      "a": "With an evaluation set built from your real inputs and a scoring rubric agreed upfront. We do not promise an accuracy figure before we have measured it."
+    },
+    {
+      "q": "Who owns the fine-tuned model?",
+      "a": "You do. The weights, training data, scripts and evaluation set are stored in your accounts and repository."
+    }
+  ],
+  "relatedSlugs": [
+    "private-ai-deployment",
+    "machine-learning-development",
+    "generative-ai-development",
+    "enterprise-rag-development"
+  ],
+  "finalCta": {
+    "title": "Find out which model your task needs",
+    "text": "Share a sample of inputs and expected outputs. We will benchmark models on them and recommend the cheapest one that passes.",
+    "bullets": [
+      "Models compared on your own data",
+      "Fine-tuning only when the numbers say so",
+      "Weights, data and scripts in your accounts"
+    ]
+  }
+}

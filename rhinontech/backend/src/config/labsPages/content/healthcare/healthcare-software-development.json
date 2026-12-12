@@ -1,0 +1,124 @@
+{
+  "n": 89,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-software-development",
+  "nav": "Healthcare Software Development",
+  "menuGroup": "HEALTHCARE",
+  "seo": {
+    "metaTitle": "Healthcare Software Development Company | Rhinon Labs",
+    "metaDesc": "Patient portals, scheduling, FHIR integrations and wellness platforms for HealthTech SaaS vendors and wellness brands, built with encryption, roles and audit logs."
+  },
+  "hero": {
+    "title": "Healthcare IT Companies Need Engineers Who Read the FHIR Spec",
+    "intro": "HealthTech products succeed when they fit into clinical and wellness workflows and pass a buyer's security review. We build patient portals, booking, intake and care coordination software for HealthTech SaaS vendors, with FHIR R4 interfaces, encryption and audit trails designed in. Compliance scope is agreed in writing for each project.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Standards-based data", "text": "Patient, Appointment, Practitioner and Observation modelled on FHIR R4 resources." },
+      { "title": "Safeguards built in", "text": "Encryption at rest and in transit, role-based access and audit logs of every record view." },
+      { "title": "Real workflows", "text": "Intake, booking, reminders and follow-ups designed with the staff who run them." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A working product such as a patient or member portal, booking engine, intake forms, provider dashboard and integration layer." },
+    { "title": "Who it is for", "text": "HealthTech SaaS vendors, digital health startups and wellness brands building software, not hospitals running their own IT." },
+    { "title": "Timeline", "text": "A focused first release typically ships in 4 to 10 weeks, with EHR integrations planned as separate milestones." },
+    { "title": "Team", "text": "A tech lead familiar with FHIR and HL7 v2, full-stack engineers and QA who test role permissions explicitly." },
+    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and IP." },
+    { "title": "Compliance", "text": "We build the safeguards your market expects and agree the compliance scope in writing per project, rather than claiming a label." }
+  ],
+  "overview": {
+    "title": "Healthcare Software Development Services Built on FHIR and HL7",
+    "paragraphs": [
+      "Health software rarely stands alone. Your product will read patients and appointments from an EHR, receive HL7 v2 ADT or SIU messages from a scheduling system, or expose a FHIR API that a partner calls. We model your data on FHIR R4 resources from the start, test against public sandboxes such as HAPI FHIR and the SMART on FHIR launcher, and keep mapping code in one place so new integrations do not leak through the app.",
+      "Security reviews from health buyers ask the same questions: who can see a record, how access is logged, where data is stored and how it is encrypted. We answer those in the architecture with per-role permissions, field-level access for sensitive notes, immutable audit logs and region choices for hosting on AWS."
+    ]
+  },
+  "workflow": {
+    "title": "A typical patient-facing flow",
+    "steps": [
+      { "title": "Find and book", "text": "The patient or member picks a provider, service and slot from live availability." },
+      { "title": "Complete intake", "text": "Forms, consents and insurance or membership details are collected before the visit." },
+      { "title": "Visit and record", "text": "Staff see the booking, notes and history in one view, and updates are written back to the EHR where integrated." },
+      { "title": "Follow up", "text": "Reminders, care plans and rebooking prompts go out on schedule." }
+    ],
+    "banner": { "text": "Tell us which EHR or practice system you need to connect to, and we will outline the integration path.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Wellness App Development Company Services Alongside Clinical Software",
+    "items": [
+      { "title": "Wellness Software Development for Clinics and Studios", "text": "Physiotherapy, nutrition, mental wellbeing and spa operators need practitioner calendars, packages and client notes. We build these with the same access controls as clinical tools." },
+      { "title": "Wellness Client Portal", "text": "Clients see upcoming sessions, programmes, invoices and secure messages in one login. Practitioners share plans and track progress from their side of the portal." },
+      { "title": "Appointment Booking App for Wellness Practices", "text": "Multi-location scheduling with rooms, equipment and practitioner rules, waitlists, deposits and SMS or WhatsApp reminders." },
+      { "title": "Wellness Membership App", "text": "Recurring plans, credit packs, family accounts and member perks, with Stripe or Razorpay billing. The wellness membership app connects to booking so credits are spent automatically." },
+      { "title": "Fitness Booking Software for Studios and Gyms", "text": "Class timetables, capacity limits, check-in and instructor payouts. Our fitness booking software shares one member record with the wellness portal." },
+      { "title": "EHR and FHIR Integration Layers", "text": "Connectors that read and write FHIR R4 resources and parse HL7 v2 feeds, with retry queues and message logs for support teams." }
+    ]
+  },
+  "edge": {
+    "title": "Why HealthTech vendors work with us",
+    "items": [
+      { "title": "HealthTech SaaS focus", "text": "We build for software vendors selling into health, which is one of our core markets." },
+      { "title": "Integration realism", "text": "We test against public FHIR sandboxes before you have production EHR access." },
+      { "title": "Honest compliance language", "text": "We describe safeguards built and agree scope in writing, without overclaiming." },
+      { "title": "Weekly demos", "text": "Working software on staging every week, with CI/CD from week one." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Users, workflows, integrations and data sensitivity mapped.", "deliverable": "Scope, data model and fixed estimate" },
+    { "title": "Architecture", "text": "FHIR resource mapping, access model and hosting choices agreed.", "deliverable": "Architecture and security notes" },
+    { "title": "Build", "text": "Product and integration layer built in weekly increments.", "deliverable": "Weekly staging builds" },
+    { "title": "Validation", "text": "Role tests, sandbox integration tests and user acceptance.", "deliverable": "Test report" },
+    { "title": "Launch and support", "text": "Production release, monitoring and maintenance.", "deliverable": "Live product and support plan" }
+  ],
+  "tech": [
+    { "name": "Next.js" },
+    { "name": "React Native" },
+    { "name": "Node.js" },
+    { "name": "PostgreSQL" },
+    { "name": "HAPI FHIR" },
+    { "name": "SMART on FHIR" },
+    { "name": "Mirth Connect" },
+    { "name": "AWS" },
+    { "name": "Twilio" },
+    { "name": "Stripe" }
+  ],
+  "industries": ["HealthTech SaaS", "Digital Health", "Wellness"],
+  "pricing": {
+    "title": "What healthcare software costs to build",
+    "range": "",
+    "intro": "Integrations and access rules usually drive the estimate more than screens.",
+    "paragraphs": [
+      "A wellness booking product without EHR links is a moderate build. A clinical portal that reads and writes to an EHR and supports several roles takes longer. Discovery ends with a fixed estimate."
+    ],
+    "factors": [
+      { "title": "EHR integrations", "text": "Each EHR or practice system has its own API access process and data quirks." },
+      { "title": "Roles and data sensitivity", "text": "More roles and sensitive note types mean finer access rules and more tests." },
+      { "title": "Hosting and residency", "text": "Region-specific hosting and backups add setup work." },
+      { "title": "Patient channels", "text": "Web, mobile, SMS and WhatsApp each add build effort." }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Standards we build against",
+    "intro": "These standards shape data models and integrations. The compliance scope for your product is agreed in writing for each project.",
+    "rows": [
+      { "rule": "HL7 FHIR R4", "requirement": "Exchange health data as standard resources over a REST API.", "whatWeBuild": "Patient, Appointment, Practitioner and Observation mappings with sandbox tests." },
+      { "rule": "HL7 v2", "requirement": "Many scheduling and ADT systems still send pipe-delimited messages.", "whatWeBuild": "Parsers, acknowledgements and retry queues for ADT and SIU messages." },
+      { "rule": "SMART on FHIR", "requirement": "Apps launch from an EHR using OAuth 2.0 scopes.", "whatWeBuild": "Launch flows and scoped token handling for EHR-embedded apps." }
+    ]
+  },
+  "faqs": [
+    { "q": "How do you handle HIPAA requirements?", "a": "We build the technical safeguards, such as encryption, access control and audit logs. Whether your product meets a given regulation depends on your policies too, so we agree the compliance scope in writing per project." },
+    { "q": "Which EHRs can you integrate with?", "a": "Any that offer FHIR or HL7 v2 interfaces, subject to the vendor's access programme. We start development against public sandboxes." },
+    { "q": "Do you work with hospitals directly?", "a": "Our focus is software vendors and startups building health products, not internal hospital IT." },
+    { "q": "Can you build wellness and fitness products too?", "a": "Yes. Booking, membership and client portals for wellness businesses share much of the same foundation." },
+    { "q": "Where is patient data hosted?", "a": "In your own cloud account, in the region you choose." }
+  ],
+  "relatedSlugs": ["hl7-fhir-integration-services", "emr-and-ehr-software-development", "telemedicine-app-development", "healthtech-app-development"],
+  "finalCta": {
+    "title": "Build health software buyers can approve",
+    "text": "Tell us your users and the systems you must connect to, and we will scope the first release.",
+    "bullets": ["FHIR R4 data model", "Safeguards built in, scope agreed in writing", "You own code and cloud"]
+  }
+}

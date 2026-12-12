@@ -1,0 +1,282 @@
+{
+  "n": 164,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "ai-developers",
+  "nav": "AI Developers",
+  "menuGroup": "TEAMS & AI",
+  "seo": {
+    "metaTitle": "Platform for AI Talent: Hire AI Engineers | Rhinon Labs",
+    "metaDesc": "Hire AI engineers who build RAG, agents and LLM features with Claude, OpenAI and Gemini. Vetted on evals and production code, from $23 per hour, no minimums."
+  },
+  "hero": {
+    "title": "AI Development Company With Engineers You Can Hire by the Hour",
+    "intro": "Our AI engineers build retrieval pipelines, agents and LLM features into real products, not notebooks. They write evaluation sets before shipping, put approval gates on actions that change data, and log every model call. You can add one to your team from $23 per hour.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Production LLM work",
+        "text": "RAG over your documents, tool-calling agents and structured extraction, shipped behind your API."
+      },
+      {
+        "title": "Evals, not vibes",
+        "text": "Every feature gets a test set and a scoring script before it reaches users."
+      },
+      {
+        "title": "US and UK overlap",
+        "text": "Daily overlap with your working hours for standups and pairing."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "An AI engineer working in your repository and tools, shipping LLM features with tests, logging and cost tracking."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups and software companies adding AI to an existing product without hiring a full in-house ML team."
+    },
+    {
+      "title": "Timeline",
+      "text": "Our ai developers hiring process usually puts candidate profiles in front of you within days, and the engineer starts contributing in the first week."
+    },
+    {
+      "title": "Team",
+      "text": "One dedicated engineer, a part-time specialist, or a small pod with a lead, depending on scope."
+    },
+    {
+      "title": "Ownership",
+      "text": "All code, prompts, evaluation sets and model accounts belong to you."
+    },
+    {
+      "title": "Stack",
+      "text": "Python and TypeScript, Claude, OpenAI and Gemini APIs, LangChain, LangGraph, LlamaIndex and pgvector. The ai developers hourly rate starts at $23 and rises with seniority."
+    }
+  ],
+  "overview": {
+    "title": "Hire AI Developers Who Ship to Production",
+    "paragraphs": [
+      "Calling an LLM API takes an afternoon. Making that feature reliable takes engineering: chunking and embedding documents so retrieval finds the right passage, writing prompts that return valid JSON every time, handling rate limits and timeouts, caching responses to control token spend, and measuring whether a prompt change made answers better or worse. That is the work our engineers are hired for.",
+      "In week one, an engineer typically reads your codebase, sets up a small evaluation set from real examples you provide, and ships a first thin version of the feature behind a flag. From there they iterate against the eval scores, not against impressions from a demo."
+    ]
+  },
+  "workflow": {
+    "title": "How Hiring Works",
+    "steps": [
+      {
+        "title": "Tell us the work",
+        "text": "A short call on the feature, stack and the kind of AI experience you need."
+      },
+      {
+        "title": "Meet candidates",
+        "text": "You interview shortlisted engineers and review their past code samples."
+      },
+      {
+        "title": "Start with a first task",
+        "text": "The engineer joins your Slack and repository and picks up a scoped first ticket."
+      },
+      {
+        "title": "Scale or swap",
+        "text": "Add engineers or request a replacement at no extra cost."
+      }
+    ],
+    "banner": {
+      "text": "Describe the AI feature on your roadmap. We will match you with an engineer who has built something close.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "AI Developers for Hire: What They Build",
+    "items": [
+      {
+        "title": "Dedicated AI Developers for RAG and Search",
+        "text": "Ingestion pipelines, chunking, embeddings in pgvector or a vector store, hybrid search and answer citations that point to the source document."
+      },
+      {
+        "title": "Agents and Tool Calling",
+        "text": "LangGraph or custom agents that call your APIs, pause at approval gates for important writes, and log every step."
+      },
+      {
+        "title": "AI Developers in India With Your Hours",
+        "text": "Our India-based engineers keep a daily overlap with US or UK time zones, so reviews and decisions do not wait a day."
+      },
+      {
+        "title": "AI Developers for Startups Proving a Feature",
+        "text": "Fast prototypes on real data, with an evaluation set that tells you whether the idea works before you invest in scaling it."
+      },
+      {
+        "title": "Document and Data Extraction",
+        "text": "Turning PDFs, emails and forms into structured records with schema validation and review queues for low-confidence fields."
+      },
+      {
+        "title": "LLM Ops and Cost Control",
+        "text": "Prompt versioning, tracing with LangSmith or Langfuse, token budgets per tenant and model fallback rules."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How We Vet AI Engineers",
+    "items": [
+      {
+        "title": "Hands-on build test",
+        "text": "Candidates build a small RAG or extraction task and must write an eval for it."
+      },
+      {
+        "title": "Code review round",
+        "text": "A senior engineer reviews structure, error handling and tests in their submission."
+      },
+      {
+        "title": "Product judgment",
+        "text": "We check they can explain when not to use an LLM."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the fit is wrong, we replace the engineer at no extra cost."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Requirements call",
+      "text": "Stack, feature, seniority and working hours.",
+      "deliverable": "Role profile"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Matched engineers with relevant AI work.",
+      "deliverable": "Candidate profiles"
+    },
+    {
+      "title": "Interviews",
+      "text": "You interview and pick.",
+      "deliverable": "Selected engineer"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access to repository, tools and first ticket.",
+      "deliverable": "First pull request"
+    },
+    {
+      "title": "Ongoing",
+      "text": "Weekly check-ins on progress and fit.",
+      "deliverable": "Weekly progress notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Langfuse"
+    }
+  ],
+  "industries": [
+    "SaaS",
+    "HealthTech SaaS",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "AI Developers Hourly Rate and What Changes It",
+    "range": "From $23 per hour",
+    "intro": "Rates start at $23 per hour with no minimum commitment.",
+    "paragraphs": [
+      "Rates depend on seniority and the depth of experience needed. Model API costs are billed to your own accounts."
+    ],
+    "factors": [
+      {
+        "title": "Seniority",
+        "text": "Engineers who have designed agent systems cost more than those implementing within an existing design."
+      },
+      {
+        "title": "Specialism",
+        "text": "Fine-tuning, speech or vision work needs narrower skills."
+      },
+      {
+        "title": "Hours",
+        "text": "Full-time dedicated or part-time engagement."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated AI Engineer",
+      "text": "One engineer full time on your product, in your standups and tools.",
+      "bestFor": "Teams with an ongoing AI roadmap",
+      "featured": true
+    },
+    {
+      "title": "Part-Time Specialist",
+      "text": "An experienced engineer for a set number of hours each week for reviews, evals or a single feature.",
+      "bestFor": "Teams that need guidance more than headcount",
+      "featured": false
+    },
+    {
+      "title": "AI Pod",
+      "text": "A lead plus one or two engineers who own an AI feature end to end.",
+      "bestFor": "A defined feature with a deadline",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does hiring an AI engineer work?",
+      "a": "You share the role, we shortlist engineers who passed our build test and code review, you interview them, and the one you pick starts with a scoped first task. There is no minimum commitment."
+    },
+    {
+      "q": "Can they work with our existing ML or data team?",
+      "a": "Yes. They join your channels and follow your code review and deployment rules."
+    },
+    {
+      "q": "Do they train models from scratch?",
+      "a": "Rarely. Most product work uses hosted models with retrieval, prompting and occasional fine-tuning. We tell you when a custom model is justified."
+    },
+    {
+      "q": "Who pays for model API usage?",
+      "a": "You do, through your own Claude, OpenAI or Gemini accounts. Our engineers help you track and reduce it."
+    },
+    {
+      "q": "What if the engineer is not a good fit?",
+      "a": "We replace them at no extra cost, and the new engineer gets a handover from the previous one."
+    }
+  ],
+  "relatedSlugs": [
+    "python-developers",
+    "enterprise-rag-development",
+    "hire-software-development-team"
+  ],
+  "finalCta": {
+    "title": "Add an AI Engineer to Your Team",
+    "text": "Tell us what you want to build and the stack you run. We will send matching profiles.",
+    "bullets": [
+      "From $23 per hour",
+      "No minimum commitment",
+      "Free replacement if the fit is wrong"
+    ]
+  }
+}

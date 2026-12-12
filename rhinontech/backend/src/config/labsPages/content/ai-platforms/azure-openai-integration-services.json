@@ -1,0 +1,120 @@
+{
+  "n": 133,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "azure-openai-integration-services",
+  "nav": "Azure OpenAI Integration",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "Azure OpenAI Integration Services | Rhinon Labs",
+    "metaDesc": "Azure OpenAI integration for teams already on Microsoft Azure: private endpoints, Entra ID access, AI Search retrieval and agents with approval gates."
+  },
+  "hero": {
+    "title": "Azure OpenAI Development Company for Teams Already on Azure",
+    "intro": "Your data, identity and billing already live in Azure, so your GPT features should too. We build Azure OpenAI solutions that run inside your subscription, sit behind private endpoints, authenticate through Entra ID and show up on the same invoice your finance team already reviews.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Inside your tenant", "text": "Model deployments, keys and logs stay in your Azure subscription, not ours." },
+      { "title": "Private by default", "text": "Private endpoints and managed identities replace API keys pasted into config files." },
+      { "title": "Quota planned up front", "text": "We size tokens per minute and choose Standard or provisioned throughput before launch, not after the first 429." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A working Azure OpenAI feature in your product or back office, with infrastructure as code, evaluation sets and a runbook. Deployments, networking and monitoring are all defined in Bicep or Terraform." },
+    { "title": "Who it is for", "text": "SaaS companies and SMBs with an Azure enterprise agreement, Microsoft 365 data, or customers who ask where their prompts are processed." },
+    { "title": "Timeline", "text": "A focused first feature, such as document Q&A over SharePoint, typically ships in 4 to 10 weeks. A 2 or 4 week discovery workshop comes first if the scope is unclear." },
+    { "title": "Team", "text": "A lead engineer who knows Azure networking and identity, plus a full-stack or Python developer. Weekly demos happen on a staging resource group." },
+    { "title": "Ownership", "text": "You own the code, the repositories, the Azure resources and the prompts. We work through role assignments you grant and can remove at any time." },
+    { "title": "Region and models", "text": "Model availability differs by Azure region and deployment type, so we confirm the exact model versions in your target region before committing to a design." }
+  ],
+  "overview": {
+    "title": "Azure OpenAI Consulting That Starts With Your Subscription",
+    "paragraphs": [
+      "Most Azure OpenAI projects stall on plumbing, not prompts. Someone has to request quota, pick a region that has the model you want, wire a private endpoint into the right virtual network, and decide whether the app calls the model with a managed identity or a key from Key Vault. We do that work first, then build the feature on top of it, so security review sees a familiar Azure diagram instead of a mystery service.",
+      "Common Azure OpenAI use cases we scope: answering questions over SharePoint and policy documents with Azure AI Search, drafting replies inside a support or CRM tool, extracting fields from contracts and invoices, and summarising long meeting or call transcripts. Each one gets a small evaluation set of real questions and expected answers, so you can see quality before your users do.",
+      "If you are deciding between Azure OpenAI and calling OpenAI directly, the trade is usually this: Azure gives you network isolation, Entra ID and consolidated billing, while new model versions can arrive later and quota is set per region. We lay that out for your case in writing, including what each option means for latency and cost."
+    ]
+  },
+  "workflow": {
+    "title": "How an Azure OpenAI Build Runs",
+    "steps": [
+      { "title": "Landing zone check", "text": "We review your subscription, virtual networks, policies and quota, and note which models are available in your regions." },
+      { "title": "Thin slice", "text": "One end-to-end path ships to staging: user question, retrieval from AI Search, model call, logged answer." },
+      { "title": "Evaluate and gate", "text": "We run the evaluation set, tune prompts and retrieval, and add approval steps wherever the model writes to a system of record." },
+      { "title": "Production cut-over", "text": "Private endpoints, alerts in Azure Monitor and a token budget dashboard go live with the feature." }
+    ],
+    "banner": { "text": "Already have an Azure OpenAI resource and a prototype that only works on a laptop? We can take it from there.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Azure OpenAI Integration for Business Systems",
+    "items": [
+      { "title": "Retrieval Over Your Microsoft Data", "text": "We index SharePoint, Blob Storage and SQL data into Azure AI Search with vector and keyword fields, then answer with citations back to the source file. Document-level permissions are filtered at query time so people only see what they could already open." },
+      { "title": "Azure OpenAI AI Agents With Approval Gates", "text": "Agents call your APIs through defined tools, for example creating a ticket or updating an order. Any write to a system of record pauses for a person to confirm, and every tool call is logged with its inputs and outputs." },
+      { "title": "Embedding GPT Features Into Your SaaS", "text": "We add drafting, summarising or classification endpoints to your existing Node.js or Python backend. Tenant IDs travel with every request so usage and logs can be split per customer." },
+      { "title": "Azure OpenAI Integration Cost Planning", "text": "We estimate tokens per request, requests per day and peak load, then compare Standard, Global Standard and provisioned throughput options. You get a monthly cost model and alerts before the bill surprises anyone." },
+      { "title": "Azure OpenAI Data Privacy Setup", "text": "Private endpoints, disabled public network access, managed identities, Key Vault for any remaining secrets and diagnostic logs to your own Log Analytics workspace. We document how content filtering and abuse monitoring apply to your deployment, and the compliance scope is agreed in writing for each project." },
+      { "title": "Migration From OpenAI or a Prototype", "text": "We move code written against the OpenAI API onto Azure deployments, swap keys for Entra ID auth, and rerun the evaluation set to confirm answers did not drift after the switch." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Bring Us Their Azure OpenAI Work",
+    "items": [
+      { "title": "Infrastructure as code from week one", "text": "Every resource is in Bicep or Terraform, so staging and production match and nothing depends on portal clicks." },
+      { "title": "Evaluation before launch", "text": "A fixed set of real questions is scored on every prompt or retrieval change, and outputs are monitored after release." },
+      { "title": "Logged actions", "text": "Prompts, retrieved chunks, tool calls and approvals are written to logs you control, which helps when someone asks why the model said something." },
+      { "title": "Honest about limits", "text": "If a model you need is not in your region, or the use case does not need GPT at all, we say so before you spend on it." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We map the use case, the data sources, who may see what, and the Azure constraints already in place.", "deliverable": "Scope, architecture diagram and fixed estimate" },
+    { "title": "Environment", "text": "Resource groups, networking, identities and model deployments are created through code in your subscription.", "deliverable": "Bicep or Terraform repository and staging environment" },
+    { "title": "Build", "text": "We ship the feature in weekly increments with demos on staging and CI/CD running from the first week.", "deliverable": "Working feature on staging" },
+    { "title": "Evaluation", "text": "The evaluation set is scored, prompts and retrieval are tuned, and approval gates are tested with real users.", "deliverable": "Evaluation report and sign-off checklist" },
+    { "title": "Launch and support", "text": "We release to production, watch token usage and answer quality, and stay on for support and maintenance.", "deliverable": "Runbook, dashboards and support plan" }
+  ],
+  "tech": [
+    { "name": "Azure OpenAI" },
+    { "name": "Azure AI Search" },
+    { "name": "Microsoft Entra ID" },
+    { "name": "Azure Key Vault" },
+    { "name": "Azure Monitor" },
+    { "name": "Azure Functions" },
+    { "name": "Bicep" },
+    { "name": "Terraform" },
+    { "name": "Semantic Kernel" },
+    { "name": "LangChain" },
+    { "name": "Python" },
+    { "name": "TypeScript" }
+  ],
+  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction", "Professional Services"],
+  "pricing": {
+    "title": "What an Azure OpenAI Project Costs",
+    "range": "",
+    "intro": "There are two bills: our build fee and your Azure consumption. We estimate both before you commit.",
+    "paragraphs": [
+      "Build cost depends on how many systems the feature touches and how much retrieval work your documents need. A fixed estimate comes out of discovery, and the discovery fee is credited to the build.",
+      "Azure consumption is driven by tokens, the deployment type you choose and the AI Search tier. We give you a monthly model with low, expected and peak scenarios."
+    ],
+    "factors": [
+      { "title": "Data sources", "text": "One SharePoint site is simpler than SharePoint plus SQL plus a ticketing system with its own permissions." },
+      { "title": "Network posture", "text": "Fully private networking with no public endpoints takes more setup and testing than a public endpoint with key auth." },
+      { "title": "Write actions", "text": "Read-only Q&A is cheaper to build than agents that update records and need approval flows." },
+      { "title": "Throughput", "text": "High, steady traffic may justify provisioned throughput, which changes both architecture and monthly cost." }
+    ]
+  },
+  "faqs": [
+    { "q": "Is Azure OpenAI the same models as OpenAI?", "a": "It runs OpenAI models hosted by Microsoft, but versions and release timing can differ. Not every model reaches every region at once, so we check availability for your region before design." },
+    { "q": "Will Microsoft use our prompts to train models?", "a": "Microsoft states that prompts and completions sent to Azure OpenAI are not used to train OpenAI models. We still show you the current Microsoft data, privacy and abuse monitoring terms so your team can review them directly." },
+    { "q": "Can you work in our existing Azure subscription?", "a": "Yes, and we prefer it. You grant role assignments scoped to a resource group, and you can revoke them when the work ends." },
+    { "q": "Do we need Azure AI Search for retrieval?", "a": "Not always. It fits well when your data is already in Azure, but PostgreSQL with pgvector or another vector store can be cheaper for smaller corpora, and we compare both." },
+    { "q": "What happens when we hit quota limits?", "a": "We design for it with retries, backoff, queueing and, where needed, deployments in a second region. Quota requests to Microsoft are part of the launch checklist." },
+    { "q": "Can you add agents later to a Q&A feature?", "a": "Yes. We build Q&A with a tool layer in mind, so adding actions later means defining tools and approval steps, not rewriting the app." }
+  ],
+  "relatedSlugs": ["openai-consulting-services", "anthropic-claude-integration-services", "amazon-bedrock-development-services", "open-source-llm-development-services"],
+  "finalCta": {
+    "title": "Put GPT to Work Inside Your Azure Tenant",
+    "text": "Tell us the use case and where your data lives. We will come back with an architecture, a cost model and a fixed estimate.",
+    "bullets": ["Private endpoints and Entra ID from day one", "Evaluation sets before launch, monitoring after", "You own every resource, repo and prompt"]
+  }
+}

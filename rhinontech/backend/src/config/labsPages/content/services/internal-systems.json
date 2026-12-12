@@ -1,0 +1,117 @@
+{
+  "n": 10,
+  "type": "service",
+  "category": "services",
+  "slug": "internal-systems",
+  "nav": "Internal Systems",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "seo": {
+    "metaTitle": "Internal Systems Development for Ops Teams | Rhinon Labs",
+    "metaDesc": "Custom internal tools for ops, finance and field teams: back office apps, admin panels, approvals and dashboards that replace spreadsheets. You own the code."
+  },
+  "hero": {
+    "title": "Custom Internal Business Systems That Replace the Spreadsheet Everyone Fears",
+    "intro": "Every growing company has a spreadsheet that runs the business and breaks when one person is on leave. We replace it with a proper internal app: role-based screens, approval steps, an audit trail and a database underneath. Your team keeps working the way they do, minus the copy-paste and version conflicts.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Built around your process", "text": "We model the steps your team actually follows, not a generic template." },
+      { "title": "Roles and approvals", "text": "Each person sees the screens and actions their job needs, and sign-offs are recorded." },
+      { "title": "Connected to your tools", "text": "The system reads from and writes to your CRM, accounting and messaging apps." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A web-based internal app with login, roles, data entry screens, approval flows, reports and an admin area, deployed in your cloud account." },
+    { "title": "Who it is for", "text": "Ops, finance and field-service leads at SMBs who have outgrown spreadsheets, and SaaS companies that need back-office tooling for their own staff." },
+    { "title": "Timeline", "text": "A first internal app covering one core process usually goes live in 4 to 10 weeks, then extends process by process." },
+    { "title": "Team", "text": "A full-stack engineer and a product lead who runs the process interviews, with a designer for the screens that get the most daily use." },
+    { "title": "Ownership", "text": "You own the code, database and cloud account. We hand over admin access and documentation at every milestone." },
+    { "title": "Integrations", "text": "We handle internal system integration with your CRM, accounting package, email, Slack or Teams, and file storage, so data is entered once." }
+  ],
+  "overview": {
+    "title": "Internal Business Software Development Starts With the Spreadsheet",
+    "paragraphs": [
+      "The best spec for an internal system is usually the spreadsheet or shared inbox your team already uses. Its columns are your data model. Its colour coding is your status workflow. The comments and side notes are your exceptions. We start by reading it with the people who maintain it, then turn it into tables, statuses, roles and rules that a database can enforce.",
+      "That is also why off-the-shelf operations management systems often disappoint. They model a generic company, so your team works around them, and the spreadsheet comes back. A custom system costs more up front but fits the way you approve a quote, schedule a crew or close a month. We keep it small at first: one process, done properly, before adding the next."
+    ]
+  },
+  "workflow": {
+    "title": "From Shared Spreadsheet to Internal App",
+    "steps": [
+      { "title": "Read the current tools", "text": "We go through the sheets, forms and inboxes your team uses, with the people who use them." },
+      { "title": "Model the process", "text": "Data, statuses, roles and approval rules are written down and agreed." },
+      { "title": "Build the first process", "text": "One end-to-end workflow is built and demoed weekly until your team signs it off." },
+      { "title": "Migrate and switch", "text": "Existing data is imported, checked and the old sheet is retired on an agreed date." }
+    ],
+    "banner": { "text": "Send us a redacted copy of the spreadsheet that runs your operation. We will tell you what the app version looks like.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Internal Operations Software We Build",
+    "items": [
+      { "title": "Back Office Systems Development", "text": "Quote and order tracking, purchase approvals, stock and asset registers, and month-end checklists, with each step assigned to a role and logged when it is done." },
+      { "title": "Internal Software for Operations Teams in the Field", "text": "Job sheets, site checklists, photo capture and timesheets on a mobile-friendly web app or a React Native app, synced to the office view when signal returns." },
+      { "title": "Custom Business Management Software", "text": "A single system for clients, projects, staff and billing when no off-the-shelf tool fits how you sell and deliver. Built in modules, so you start with the one that hurts most." },
+      { "title": "Admin Panels for SaaS Teams", "text": "Staff-only screens to look up accounts, change plans, issue refunds and impersonate users safely, with every action recorded in an audit log." },
+      { "title": "Approval and Sign-Off Flows", "text": "Multi-step approvals for spend, discounts, timesheets or documents, with reminders, delegation when someone is away and a full history of who approved what." },
+      { "title": "Reporting and Exports", "text": "Operational reports, scheduled exports to finance and a dashboard view for managers, built from the same database so the numbers match." }
+    ]
+  },
+  "edge": {
+    "title": "Why Ops Teams Trust Us With Their Daily Tools",
+    "items": [
+      { "title": "We interview the users", "text": "The coordinator who updates the sheet every morning shapes the screens more than the org chart does." },
+      { "title": "Small first release", "text": "One process live early beats a complete system that arrives after the team has given up." },
+      { "title": "Audit trail built in", "text": "Who changed what and when is recorded from day one, not bolted on later." },
+      { "title": "Easy to extend", "text": "A clean data model and admin screens mean new fields and statuses do not need a rebuild." }
+    ]
+  },
+  "process": [
+    { "title": "Process discovery", "text": "Sessions with the people who run the process today, plus a review of their sheets, forms and emails.", "deliverable": "Process map with roles, statuses and exceptions" },
+    { "title": "Data model", "text": "Tables, relationships and permissions are designed from the process map.", "deliverable": "Schema diagram and role-permission matrix" },
+    { "title": "Screen design", "text": "Wireframes for the daily screens, tested with the users who will live in them.", "deliverable": "Approved wireframes for the first process" },
+    { "title": "Build and migrate", "text": "Weekly demos on staging, then import and reconciliation of existing data.", "deliverable": "Working app on staging with migrated data" },
+    { "title": "Rollout", "text": "Training, go-live and a short period of close support while habits change.", "deliverable": "Live system, user guide and admin runbook" }
+  ],
+  "tech": [
+    { "name": "Next.js" },
+    { "name": "React" },
+    { "name": "TypeScript" },
+    { "name": "Node.js" },
+    { "name": "PostgreSQL" },
+    { "name": "AWS" },
+    { "name": "React Native" },
+    { "name": "Expo" },
+    { "name": "shadcn/ui" },
+    { "name": "Slack API" },
+    { "name": "Microsoft Graph API" }
+  ],
+  "industries": ["Construction and ConTech", "Professional services", "B2B SaaS", "Logistics", "Field services"],
+  "pricing": {
+    "title": "What an Internal System Costs",
+    "range": "",
+    "intro": "The cost of an internal system depends on how many processes, roles and integrations it covers in the first release.",
+    "paragraphs": [
+      "We usually start with one process and give a fixed price for it after discovery. Each later module is scoped and priced the same way, so you can stop or pause between them.",
+      "Compare it with what the current process costs you in hours, errors and the risk of one person holding the knowledge. That is usually the right baseline."
+    ],
+    "factors": [
+      { "title": "Processes in scope", "text": "Quote tracking alone is a smaller build than quotes, jobs, timesheets and invoicing together." },
+      { "title": "Roles and approval levels", "text": "Each extra role or approval step adds screens, rules and tests." },
+      { "title": "Mobile and offline needs", "text": "Field teams working without signal need offline storage and sync logic." },
+      { "title": "Data migration", "text": "Cleaning and importing years of spreadsheet data takes real time." }
+    ]
+  },
+  "faqs": [
+    { "q": "Why not use an off-the-shelf tool?", "a": "Use one if it fits your process with light configuration. Build custom when your team keeps working around the tool, or when the process is part of how you compete." },
+    { "q": "Can we start small?", "a": "Yes, and we recommend it. The first release covers one process end to end, and later modules are added once it is in daily use." },
+    { "q": "What happens to our existing spreadsheet data?", "a": "We import it, flag rows that do not fit the new rules, and reconcile totals with your team before the old sheet is retired." },
+    { "q": "Can field staff use it on their phones?", "a": "Yes. We build mobile-friendly web screens or a React Native app, with offline support when crews work without signal." },
+    { "q": "Who maintains it after launch?", "a": "We offer monthly support and maintenance. Because you own the code and accounts, you can also hand it to your own developers at any point." }
+  ],
+  "relatedSlugs": ["automation-integration", "ai-automation", "web-mobile"],
+  "finalCta": {
+    "title": "Retire the Spreadsheet That Runs Your Operation",
+    "text": "Show us the process and the tools behind it. We will tell you what the first release would cover.",
+    "bullets": ["NDA signed before we look at anything", "One process live first, then extend", "You own the code, data and cloud account"]
+  }
+}

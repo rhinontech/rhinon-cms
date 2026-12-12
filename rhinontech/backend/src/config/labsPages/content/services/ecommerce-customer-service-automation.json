@@ -1,0 +1,119 @@
+{
+  "n": 29,
+  "type": "service",
+  "category": "services",
+  "slug": "ecommerce-customer-service-automation",
+  "nav": "Ecommerce Customer Service Automation",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Ecommerce Customer Service Automation Software | Rhinon Labs",
+    "metaDesc": "Automate order status, returns, address changes and refund requests across Shopify, Gorgias and Zendesk, with agents approving refunds. Priced per automation."
+  },
+  "hero": {
+    "title": "Ecommerce Customer Service Automation Services for Order and Return Tickets",
+    "intro": "A large share of an online store's tickets ask the same few things: where is my order, can I return this, can I change my address. We connect your helpdesk to your store, carrier and returns data so those tickets get answered with real order details, and anything involving money waits for an agent to approve.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Answers from real data", "text": "Replies pull live order, tracking and return status instead of guessing from a FAQ page." },
+      { "title": "Refunds need approval", "text": "Refunds, cancellations and store credit pause for an agent to confirm before anything is written." },
+      { "title": "Inside your helpdesk", "text": "Agents keep working in Gorgias, Zendesk or Freshdesk, with drafts and actions added to the tools they know." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "Automations for your most common ticket types, connected to your store, carriers and helpdesk, with a dashboard showing what was handled and what was escalated." },
+    { "title": "Who it is for", "text": "Shopify, WooCommerce and BigCommerce brands whose support team spends most of its day on order status, returns and simple account changes." },
+    { "title": "Timeline", "text": "Each automation has a fixed timeline in its spec; we usually start with order status because it is the highest-volume ticket type." },
+    { "title": "Team", "text": "An engineer who studies your ticket history, a backend engineer for store and helpdesk integrations, and an AI engineer who builds the evaluation set." },
+    { "title": "Ownership", "text": "You own the code, prompts, evaluation sets and accounts. Customer data stays in your systems and your cloud account." },
+    { "title": "Integrations", "text": "Shopify, WooCommerce, BigCommerce, Gorgias, Zendesk, Freshdesk, Intercom, AfterShip, Loop Returns, ShipStation and Stripe." }
+  ],
+  "overview": {
+    "title": "Ecommerce Customer Service Automation for Small Business Support Teams",
+    "paragraphs": [
+      "A small support team at a growing brand can be buried by peak season. We start by exporting your last few months of tickets and grouping them by intent. Usually a handful of intents, such as order status, return eligibility, exchanges, address changes and discount code problems, account for most of the volume. Those are the ones worth automating first.",
+      "Ecommerce customer service automation with AI works when the model is the last step, not the first. The automation looks up the order, checks the carrier status and your return policy rules in code, and only then asks a model like Claude or GPT to write a reply in your brand voice. Policy decisions are made by your rules, not by the model.",
+      "The best ecommerce customer service automation solutions also know when to stop. Angry customers, damaged goods, chargebacks and anything outside policy go straight to a person with the order context already attached. We test each automation against an evaluation set of your real past tickets before it touches a live customer."
+    ]
+  },
+  "workflow": {
+    "title": "How a Ticket Moves Through the Automation",
+    "steps": [
+      { "title": "Classify", "text": "The incoming email or chat is tagged with an intent and matched to an order by email, order number or phone." },
+      { "title": "Look up", "text": "Order, fulfillment, tracking and return data are fetched from your store and carrier APIs." },
+      { "title": "Draft or act", "text": "Low-risk replies are sent or drafted; refunds and cancellations are prepared and held for approval." },
+      { "title": "Log and learn", "text": "Every ticket, action and agent edit is logged, and edits feed the next round of evaluation." }
+    ],
+    "banner": { "text": "Send us a sample of your ticket tags and volumes. We will show you which ones are worth automating.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Ecommerce Customer Service Automation Tools We Build",
+    "items": [
+      { "title": "Ecommerce Customer Service Automation Workflow for Order Status Tickets", "text": "Where-is-my-order tickets answered with the real carrier status, expected delivery date and a tracking link. Delayed or stuck shipments are flagged for an agent instead of getting a generic reply." },
+      { "title": "Ecommerce Customer Service Automation Examples: Returns, Exchanges and Address Changes", "text": "Return eligibility checked against your policy window and product rules, return labels created through your returns app, and address changes made only if the order hasn't been fulfilled yet." },
+      { "title": "Ecommerce Customer Service Automation Cost Tracking per Ticket", "text": "A dashboard showing tickets handled, escalated and edited by agents, plus AI model spend per ticket type. You can see which automations are paying off and which need work." },
+      { "title": "Agent Assist Drafts in Your Helpdesk", "text": "For tickets that need a person, the agent sees a drafted reply with the order details and policy excerpt already pulled in, and edits or sends it." },
+      { "title": "Refund and Cancellation Approval Queue", "text": "Refunds, partial refunds, store credit and cancellations are prepared with the amount and reason, then wait in a queue for an agent or lead to approve." },
+      { "title": "Product and Policy Answers From Your Content", "text": "Sizing, materials, shipping times and care questions answered from your product data and help pages, with retrieval over a pgvector index that we update when your catalog changes." }
+    ]
+  },
+  "edge": {
+    "title": "Why Brands Trust Our Automations With Customers",
+    "items": [
+      { "title": "Rules before models", "text": "Eligibility, refunds and policy checks are written in code you can read, not left to a model's judgment." },
+      { "title": "Approval gates on money", "text": "No refund, credit or cancellation is executed without a person confirming it." },
+      { "title": "Tested on your tickets", "text": "Evaluation sets come from your own past tickets, and outputs are monitored after launch." },
+      { "title": "Brand voice control", "text": "Tone examples and banned phrases are set by your team and checked in every evaluation run." }
+    ]
+  },
+  "process": [
+    { "title": "Ticket analysis", "text": "We group your historical tickets by intent and measure volume and handling time.", "deliverable": "Intent breakdown and automation shortlist" },
+    { "title": "Design", "text": "Rules, approval points, escalation paths and reply templates agreed per intent.", "deliverable": "Automation spec and fixed price" },
+    { "title": "Build", "text": "Store, carrier and helpdesk integrations plus the reply and action logic.", "deliverable": "Working automation on a test helpdesk" },
+    { "title": "Evaluate", "text": "Run against past tickets, review failures with your team, then shadow live tickets as drafts.", "deliverable": "Evaluation report" },
+    { "title": "Launch and monitor", "text": "Turn on automatic replies for approved intents and review results monthly.", "deliverable": "Live dashboard and monthly review" }
+  ],
+  "tech": [
+    { "name": "Shopify Admin API" },
+    { "name": "Gorgias" },
+    { "name": "Zendesk" },
+    { "name": "AfterShip" },
+    { "name": "Claude" },
+    { "name": "OpenAI" },
+    { "name": "LangGraph" },
+    { "name": "n8n" },
+    { "name": "Node.js" },
+    { "name": "PostgreSQL with pgvector" },
+    { "name": "AWS" }
+  ],
+  "industries": ["Retail and ecommerce", "D2C brands", "Subscription commerce", "Marketplaces"],
+  "pricing": {
+    "title": "What Support Automation Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each ticket type is scoped as its own automation, so you can start with the highest-volume one and add others once it proves itself.",
+    "paragraphs": [
+      "An order status automation on Shopify with one carrier aggregator sits near the low end. A returns and refunds flow across several warehouses, a returns app, a helpdesk and multi-currency refunds with approval screens sits near the high end.",
+      "Running costs cover hosting and AI model usage per ticket, which we estimate from your ticket volume before you commit."
+    ],
+    "factors": [
+      { "title": "Ticket types", "text": "Each intent needs its own rules, lookups and evaluation set." },
+      { "title": "Systems involved", "text": "Store, helpdesk, carrier, returns and payment tools each add integration work." },
+      { "title": "Actions vs replies", "text": "Taking actions like refunds needs approval screens and audit logs, which cost more than drafting replies." },
+      { "title": "Languages and markets", "text": "Multiple languages, currencies and regional return policies widen testing." }
+    ]
+  },
+  "faqs": [
+    { "q": "Will customers know they are talking to automation?", "a": "That is your call, and we recommend being open about it. Many brands sign automated replies as their support team and make it easy to reach a person." },
+    { "q": "Can the automation issue refunds on its own?", "a": "Not by default. Refunds, credits and cancellations are prepared automatically and wait for an agent to approve them, with the amount and reason shown." },
+    { "q": "Do we have to change helpdesks?", "a": "No. We work with Gorgias, Zendesk, Freshdesk, Intercom and similar tools through their APIs, so your agents keep their current workflow." },
+    { "q": "What happens with a ticket the automation can't handle?", "a": "It goes to a person with the order details and intent already attached. Low-confidence classifications always escalate." },
+    { "q": "How do you stop the AI from making up policy?", "a": "Policy rules live in code and your help content, and the model only writes the wording. Evaluation sets test for wrong promises before launch, and replies are monitored after." },
+    { "q": "Where is customer data stored?", "a": "In your existing store and helpdesk, plus logs in your own cloud account. Encryption at rest and in transit and role-based access are standard, and the data handling scope is agreed in writing." }
+  ],
+  "relatedSlugs": ["operations-automation", "ai-email-assistant", "crm-tool-integration", "ai-knowledge-assistant"],
+  "finalCta": {
+    "title": "Find Your Highest-Volume Ticket Type",
+    "text": "Share a few months of ticket tags or an export. We will show you which intents to automate first and what each will cost.",
+    "bullets": ["Answers built from live order data", "Refunds and cancellations wait for approval", "Tested on your own past tickets"]
+  }
+}

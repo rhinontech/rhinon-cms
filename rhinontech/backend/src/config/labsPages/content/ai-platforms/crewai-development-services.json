@@ -1,0 +1,121 @@
+{
+  "n": 128,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "crewai-development-services",
+  "nav": "CrewAI Development",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "seo": {
+    "metaTitle": "CrewAI Development Services | Rhinon Labs",
+    "metaDesc": "CrewAI agent teams for research, RFP drafting and lead enrichment, wrapped in Flows for predictable control, with human review and per-run cost tracking."
+  },
+  "hero": {
+    "title": "CrewAI Development Company for Role-Based Agent Teams",
+    "intro": "CrewAI lets you describe work the way a manager would: a researcher, an analyst and an editor, each with a goal, tools and an expected output. We build crews for research, drafting and enrichment jobs, then wrap them in CrewAI Flows so the overall process stays predictable, reviewable and affordable to run.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Roles you can read", "text": "Agents and tasks live in plain YAML that your operations lead can review." },
+      { "title": "Flows for control", "text": "Event-driven Flows decide what runs when, so agents do not wander." },
+      { "title": "Human review on output", "text": "Drafts and enriched records wait for a person before they reach customers or your CRM." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A CrewAI project in production: agent and task definitions, tools connected to your systems, a Flow that orchestrates the crews, a review screen, logs and an evaluation set." },
+    { "title": "Who it is for", "text": "Teams with research-heavy or drafting-heavy work, such as sales operations, bid teams and analysts, and CrewAI for startups that want to prototype an agent product quickly and harden it later." },
+    { "title": "Timeline", "text": "A single crew inside a Flow typically ships in 4 to 8 weeks. A working prototype on your data is usually ready to review in the second week." },
+    { "title": "Team", "text": "An AI engineer who designs agents, tasks and evaluation, and a Python backend developer for tools, the Flow and integrations." },
+    { "title": "Ownership", "text": "You own the code, YAML definitions, prompts, evaluation sets, repositories and cloud accounts. The open-source framework runs in your environment." },
+    { "title": "Integrations", "text": "Crews use tools that call your CRM, search APIs, document stores and databases, with read and write permissions set per tool." }
+  ],
+  "overview": {
+    "title": "CrewAI Consulting: Where Agent Teams Make Sense",
+    "paragraphs": [
+      "Multi-agent setups earn their cost when a job has distinct stages that benefit from separate instructions. Preparing an RFP response is a good example: one agent extracts requirements from the tender, another finds matching answers in your past bids, a third drafts sections, and an editor agent checks tone and gaps. Each role has a narrow prompt and its own tools, which tends to produce better drafts than one long prompt trying to do everything.",
+      "The risk is that agents talk too much. A hierarchical crew with a manager agent can burn tokens deciding who does what, and results can vary run to run. So we keep crews small, prefer sequential processes, and use CrewAI Flows to hold the deterministic parts: fetch inputs, run the crew, validate output, wait for review, write back. When a process needs complex branching and long pauses, we tell you that LangGraph may be the better fit."
+    ]
+  },
+  "workflow": {
+    "title": "How a Crew Produces a Reviewed Draft",
+    "steps": [
+      { "title": "Flow starts", "text": "A trigger, such as a new tender or a lead list upload, starts the Flow with structured inputs." },
+      { "title": "Crew runs", "text": "Agents work through their tasks in order, each passing its output as context to the next." },
+      { "title": "Output is checked", "text": "The Flow validates the result against a schema and flags missing sections or unsupported claims." },
+      { "title": "Person reviews", "text": "A reviewer edits and approves the draft or record before it is sent or saved." }
+    ],
+    "banner": { "text": "Describe a job your team splits across several people today. We will sketch the crew that could draft it.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "CrewAI for Business Teams",
+    "items": [
+      { "title": "CrewAI Use Cases That Fit the Framework", "text": "RFP and tender response drafting, account research briefs before sales calls, lead enrichment from public sources, competitor monitoring summaries and first drafts of long reports that an editor finishes." },
+      { "title": "CrewAI Development Cost and Token Budgets", "text": "We estimate build effort per crew and measure tokens per run on real inputs. Multi-agent runs cost more than single calls, so we set per-run budgets and alert when a run goes over." },
+      { "title": "CrewAI Architecture With Flows", "text": "Crews kept small and focused, Flows handling routing, state and retries, structured outputs between steps and memory switched on only where it improves results." },
+      { "title": "Custom Tools for Your Systems", "text": "Python tools that let agents search your document store, query your CRM, read spreadsheets or call internal APIs, with input validation and permission checks." },
+      { "title": "Review and Approval Screens", "text": "A simple interface where reviewers see each draft with the sources agents used, edit it and approve it, with every decision logged." },
+      { "title": "Prototype to Production", "text": "CrewAI solutions moved from a notebook to a service: pinned versions, queued runs, timeouts, tracing, evaluation sets and deployment on your cloud." }
+    ]
+  },
+  "edge": {
+    "title": "How We Keep Crews Predictable",
+    "items": [
+      { "title": "Small crews", "text": "Two to four agents with clear roles, rather than large teams that negotiate with each other." },
+      { "title": "Deterministic outer layer", "text": "Flows control order, validation and approvals, so the model only decides inside each task." },
+      { "title": "Source-backed drafts", "text": "Research agents return links or document references with every claim for reviewers to check." },
+      { "title": "Everything is logged", "text": "Each agent's inputs, tool calls, outputs and token use are traced per run." },
+      { "title": "Honest framework choice", "text": "If your process fits LangGraph or a single model call better, we say so before building." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We break the job into roles, inputs, outputs and review points with your team.", "deliverable": "Crew design and fixed estimate" },
+    { "title": "Prototype crew", "text": "We define agents and tasks in YAML and run them on your real inputs.", "deliverable": "Sample outputs for your review" },
+    { "title": "Tools and Flow", "text": "We build custom tools, the Flow, validation and the review screen.", "deliverable": "Working system on staging, demoed weekly" },
+    { "title": "Evaluation", "text": "We score outputs against reference examples and tune roles and prompts.", "deliverable": "Evaluation and cost-per-run report" },
+    { "title": "Launch and support", "text": "We deploy, monitor quality and token use and adjust crews as needs change.", "deliverable": "Production release and runbook" }
+  ],
+  "tech": [
+    { "name": "CrewAI" },
+    { "name": "CrewAI Flows" },
+    { "name": "Python" },
+    { "name": "FastAPI" },
+    { "name": "PostgreSQL" },
+    { "name": "pgvector" },
+    { "name": "Claude" },
+    { "name": "OpenAI" },
+    { "name": "Gemini" },
+    { "name": "Langfuse" },
+    { "name": "AWS" }
+  ],
+  "industries": ["B2B SaaS", "Construction", "Professional Services", "Consulting"],
+  "pricing": {
+    "title": "What CrewAI Projects Cost",
+    "range": "",
+    "intro": "The build is fixed scope. Running cost depends mostly on how many agents run, how many steps they take and which models they use.",
+    "paragraphs": [
+      "A crew of three agents can use several times the tokens of a single prompt for the same job. That is often worth it for quality, but it should be a measured choice. We report tokens and cost per run during the prototype so you can decide before the full build."
+    ],
+    "factors": [
+      { "title": "Agents per crew", "text": "More agents mean more calls and more context passed between them." },
+      { "title": "Process type", "text": "Sequential crews are cheaper and more predictable than hierarchical ones with a manager agent." },
+      { "title": "Tools and sources", "text": "Each integration with your systems or external data adds build effort." },
+      { "title": "Model mix", "text": "Using smaller models for research steps and a stronger model only for final drafting cuts cost." }
+    ]
+  },
+  "faqs": [
+    { "q": "When should we use CrewAI over LangGraph?", "a": "Use CrewAI when the job maps naturally to roles handing work to each other, such as research then draft then edit. Use LangGraph when you need complex branching, long pauses and fine control over every step. Some projects use both." },
+    { "q": "Is CrewAI production ready?", "a": "It can be, with the right engineering around it. We add Flows for control, schema validation, tracing, evaluation sets and human review, which is what makes a crew reliable." },
+    { "q": "Do CrewAI agents act on their own?", "a": "Only within the tools we give them. Read tools run freely, while writes such as sending emails or updating CRM records wait for human approval." },
+    { "q": "Which models work with CrewAI?", "a": "CrewAI works with Claude, OpenAI, Gemini and open-weight models. Different agents in one crew can use different models." },
+    { "q": "Can you take over our CrewAI prototype?", "a": "Yes. We usually start by tracing a few runs to see where tokens and errors go, then simplify the crew and add Flows and evaluation." }
+  ],
+  "relatedSlugs": ["langgraph-development-services", "langchain-development-services", "mcp-server-development-services"],
+  "finalCta": {
+    "title": "Design Your First Crew",
+    "text": "Start with one job your team splits across several people. We will design the crew and show sample output.",
+    "bullets": [
+      "Role and task design for one real job",
+      "Measured cost per run before the full build",
+      "NDA signed before we look at anything"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "n": 93,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-ai-solutions",
+  "nav": "Healthcare AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "seo": {
+    "metaTitle": "Healthcare AI Software | Rhinon Labs",
+    "metaDesc": "Healthcare AI software for HealthTech vendors: document extraction, message triage and patient assistants with approval gates, logs and evaluation sets."
+  },
+  "hero": {
+    "title": "Healthcare AI Services That Stop for a Human Sign-Off",
+    "intro": "Healthcare AI earns trust when it drafts and a person decides. We build AI features into HealthTech products and back offices: referral and fax extraction, care team inbox triage, patient question assistants. Each one acts, then pauses at an approval gate before anything is written to a chart, sent to a patient or billed.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Approval gates", "text": "Important writes wait for a clinician or staff member to confirm them." },
+      { "title": "Measured before launch", "text": "Every feature is tested on an evaluation set built from your own de-identified cases." },
+      { "title": "Logged end to end", "text": "Inputs, model outputs, prompts and human edits are logged for review." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A working AI feature in your product or operations, with its prompts, retrieval pipeline, evaluation set, review screen and monitoring dashboard. All of it runs in your cloud account." },
+    { "title": "Who it is for", "text": "HealthTech SaaS vendors adding AI to an existing product, and digital health operators with document-heavy back offices. You need a workflow with enough volume to justify automation." },
+    { "title": "Timeline", "text": "A single automation usually goes from discovery to a supervised pilot in a few weeks. Wider rollout follows once the evaluation numbers and reviewer feedback hold up." },
+    { "title": "Team", "text": "An AI engineer, a backend engineer and a QA engineer who builds the evaluation set with your clinical or ops lead. A product lead runs the weekly demo." },
+    { "title": "Ownership", "text": "You own the code, prompts, evaluation sets and cloud accounts. Model provider accounts are opened in your name." },
+    { "title": "Model choice", "text": "We work with Claude, OpenAI and Gemini, often through AWS Bedrock, Azure OpenAI or Vertex AI so data stays in your cloud agreement. The model is picked per task on evaluation results, not brand." }
+  ],
+  "overview": {
+    "title": "Healthcare AI for Small Business Teams: Start With One Workflow",
+    "paragraphs": [
+      "Small HealthTech teams do not need an AI strategy deck. They need one workflow that eats staff hours, such as reading inbound referral faxes, sorting patient portal messages or pulling data out of prior records. We pick that workflow with you, measure how it runs today and build the AI step that removes the typing, not the judgment.",
+      "Good healthcare AI implementation is mostly plumbing and review design. The model call is a small part. The rest is getting documents in cleanly, retrieving the right context, showing the draft next to its source so a reviewer can check it in seconds, and logging what the reviewer changed. Those edits become the next round of evaluation data.",
+      "When you compare the best healthcare AI solutions, look past the demo. Ask how the vendor measures errors before launch, what a reviewer sees when the model is unsure, and where the data goes. We answer those in writing during discovery, before any build starts, and we show you the review screen before we show you the model."
+    ]
+  },
+  "workflow": {
+    "title": "How an AI step fits into a clinical or admin workflow",
+    "steps": [
+      { "title": "Ingest", "text": "Faxes, PDFs, portal messages or EHR data come in through a queue, are de-duplicated and OCR'd where needed." },
+      { "title": "Draft", "text": "The model extracts fields, classifies urgency or drafts a reply, with citations back to the source text." },
+      { "title": "Review", "text": "A staff member sees the draft beside the source, edits or approves it, and the approval is logged." },
+      { "title": "Write", "text": "Only approved output is written to the EHR, sent to the patient or passed to billing." }
+    ],
+    "banner": { "text": "Pick the workflow that costs your team the most hours. We will scope the AI step around it.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Healthcare AI Tools We Build Into Your Product",
+    "items": [
+      { "title": "Healthcare AI Workflow With Approval Gates", "text": "We design the queue, the review screen and the rules for what can auto-complete and what must wait for a person. Low-risk steps like filing a document can run alone; anything clinical waits." },
+      { "title": "Healthcare AI Cost and What Moves It", "text": "Indicative pricing is $4,000 to $39,000 per automation. The spread comes from document variety, the number of systems to write into and how much review tooling the workflow needs." },
+      { "title": "Healthcare AI Examples Worth Building First", "text": "Referral fax extraction into structured fields, portal message triage by urgency and topic, prior-records summarisation for intake, and patient FAQ assistants grounded in your own policies. Each has clear volume and a human already checking the work." },
+      { "title": "Document Extraction for Faxes and PDFs", "text": "OCR plus a model that pulls patient demographics, reason for referral, medications and attachments into a structured form. Low-confidence fields are highlighted for the reviewer." },
+      { "title": "Patient Assistants Grounded in Your Content", "text": "Retrieval over your help articles, clinic policies and visit instructions using PostgreSQL with pgvector. The assistant answers from that content, cites it and hands off to staff on clinical questions." },
+      { "title": "Evaluation and Monitoring", "text": "An evaluation set of de-identified real cases, run before every prompt or model change. After launch, a dashboard tracks reviewer edits, rejections and drift." }
+    ]
+  },
+  "edge": {
+    "title": "How we keep healthcare AI safe to ship",
+    "items": [
+      { "title": "People confirm important writes", "text": "Nothing reaches a chart, a patient or a claim without an approval step unless you choose to automate it." },
+      { "title": "Evidence beside every draft", "text": "Reviewers see the source sentence for each extracted field, so checking takes seconds." },
+      { "title": "Minimum necessary data", "text": "Prompts carry only the fields the task needs, and PHI never goes to logs or tools outside your agreement." },
+      { "title": "Measured, not promised", "text": "We report evaluation results to you as they are. We do not promise accuracy figures before testing on your data." },
+      { "title": "Swappable models", "text": "The model sits behind an interface, so you can move between Claude, OpenAI and Gemini as prices and quality change." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Pick the workflow, measure today's volume and review effort, agree what the AI may and may not do.", "deliverable": "Workflow map, risk notes and fixed estimate" },
+    { "title": "Evaluation set", "text": "Build a labelled set of de-identified cases with your clinical or ops lead.", "deliverable": "Evaluation set and scoring script" },
+    { "title": "Build", "text": "Ingestion, prompts, retrieval, review screen and audit logging, demoed weekly on staging.", "deliverable": "Working feature on staging" },
+    { "title": "Supervised pilot", "text": "Real cases with every output reviewed, edits logged and compared against the evaluation set.", "deliverable": "Pilot results report" },
+    { "title": "Rollout and monitoring", "text": "Wider release with dashboards on edits, rejections and cost per case.", "deliverable": "Monitoring dashboard and runbook" }
+  ],
+  "tech": [
+    { "name": "Claude" },
+    { "name": "OpenAI" },
+    { "name": "Gemini" },
+    { "name": "AWS Bedrock" },
+    { "name": "LangGraph" },
+    { "name": "LlamaIndex" },
+    { "name": "PostgreSQL with pgvector" },
+    { "name": "Python" },
+    { "name": "Amazon Textract" },
+    { "name": "n8n" },
+    { "name": "Next.js" }
+  ],
+  "industries": ["HealthTech SaaS", "Digital health operators", "Care coordination platforms", "B2B SaaS"],
+  "pricing": {
+    "title": "What a healthcare AI automation costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each automation is scoped to one use case and priced after discovery.",
+    "paragraphs": [
+      "A single-format extraction that writes to one system sits near the low end. A workflow that handles many document types, writes into an EHR and needs a custom review screen sits near the top. Running costs are separate: model tokens, OCR pages and hosting, which we estimate per case during discovery."
+    ],
+    "factors": [
+      { "title": "Input variety", "text": "Twenty fax layouts take more prompt and evaluation work than one structured form." },
+      { "title": "Write targets", "text": "Each system the output lands in, such as an EHR, CRM or billing tool, adds integration and testing." },
+      { "title": "Review tooling", "text": "A custom side-by-side review screen costs more than approving drafts in an existing inbox." },
+      { "title": "Token and OCR volume", "text": "Long records and high page counts raise running cost, which we measure in the pilot." }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules that shape healthcare AI features",
+    "intro": "Whether a rule applies depends on what your AI feature does and where you sell. The compliance scope is agreed in writing for each project.",
+    "rows": [
+      { "rule": "HIPAA minimum necessary standard (US)", "requirement": "Use and disclose only the PHI needed for the purpose.", "whatWeBuild": "Prompts that carry only required fields, and redaction before logging." },
+      { "rule": "FDA clinical decision support guidance (US)", "requirement": "Some software that supports clinical decisions is regulated as a medical device.", "whatWeBuild": "Features that show their basis to the clinician, with intended use agreed with your regulatory lead." },
+      { "rule": "EU AI Act", "requirement": "AI that is, or is a safety component of, a regulated medical device is treated as high-risk.", "whatWeBuild": "Logging, human oversight steps and technical documentation of the model pipeline." }
+    ]
+  },
+  "faqs": [
+    { "q": "Will the AI write directly into patient records?", "a": "Only if you decide it should. By default, the AI drafts and a person approves before anything is written to an EHR or sent to a patient. Every approval and edit is logged." },
+    { "q": "Which model do you use?", "a": "We pick per task after testing on your evaluation set. Claude, OpenAI and Gemini models are all options, usually through AWS Bedrock, Azure OpenAI or Vertex AI so data stays under your cloud agreement." },
+    { "q": "How do you know the AI is accurate enough?", "a": "We measure it on an evaluation set of your own de-identified cases before launch and report the results as they are. After launch, reviewer edits and rejections are tracked on a dashboard." },
+    { "q": "Is patient data used to train models?", "a": "No. We use provider settings and enterprise endpoints that do not train on your data. Your evaluation sets stay in your cloud account." },
+    { "q": "How much does a healthcare AI automation cost?", "a": "Indicative pricing is $4,000 to $39,000 per automation, scoped to the use case. Model tokens, OCR and hosting are running costs we estimate during discovery." },
+    { "q": "Can you add AI to our existing product?", "a": "Yes, that is most of our healthcare AI work. We add the AI step behind your existing auth, roles and audit logs rather than building a separate tool." }
+  ],
+  "relatedSlugs": ["ai-scribe-clinical-documentation", "ai-revenue-cycle-management", "prior-authorization-automation", "healthcare-data-analytics"],
+  "finalCta": {
+    "title": "Pick one workflow and make it faster",
+    "text": "Tell us where your team spends hours reading and retyping. We will scope an AI step with a human approval gate around it.",
+    "bullets": ["$4,000 to $39,000 per automation", "Evaluation sets before launch", "Approval gates on important writes"]
+  }
+}

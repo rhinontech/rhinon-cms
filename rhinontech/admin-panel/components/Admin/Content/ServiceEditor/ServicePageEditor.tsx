@@ -45,9 +45,9 @@ const CONFIG: StructuredPageConfig = {
   resource: "services",
   label: "Service",
   apiKey: "service",
-  categories: [{ value: "services", label: "Services" }],
+  categories: [{ value: "services", label: "Services" }, { value: "ai-ml", label: "AI / ML" }],
   storage: "root",
-  menuGroups: ["AI Development", "Product Engineering", "AI, Internal Systems & Support"],
+  menuGroups: ["Category Landing Pages", "AI Development", "Product Engineering", "AI, Internal Systems & Support"],
   heroText: [
     { key: "title", label: "Hero title", rows: 1, required: true },
     { key: "intro", label: "Hero intro", rows: 4, required: true },

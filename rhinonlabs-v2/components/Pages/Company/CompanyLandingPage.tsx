@@ -63,7 +63,7 @@ const flow = [
   { label:'Protect', text:'Plan for ownership, security and handover.', icon:ShieldCheck, color:'#17845D' },
 ];
 
-export default function CompanyLandingPage({ pageKey }: { pageKey: keyof typeof pages }) {
+export default function CompanyLandingPage({ pageKey, heading }: { pageKey: keyof typeof pages; heading?: string }) {
   const content = pages[pageKey];
   const [activeStep, setActiveStep] = useState(0);
   const reduceMotion = useReducedMotion();
@@ -77,7 +77,7 @@ export default function CompanyLandingPage({ pageKey }: { pageKey: keyof typeof 
         <div className="grid items-center gap-12 lg:grid-cols-[1.02fr_.98fr] lg:gap-16">
           <motion.div initial={reduceMotion?false:{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{duration:.7,ease:[.2,.7,.2,1]}}>
             <div className="inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[.045] px-3.5 py-2 font-label text-[10px] uppercase tracking-[.13em] text-[#B6C0D5] sm:text-[11px]"><span className="company-live-dot"/><Sparkles size={13} className="text-[#9BAAFF]"/>{content.label}</div>
-            <h1 className="mt-7 max-w-3xl font-display text-[2.65rem] font-extrabold leading-[1.02] tracking-[-.055em] text-white sm:text-6xl xl:text-[4.65rem]">{content.title}<span className="company-serif block">{content.accent}</span></h1>
+            <h1 className="mt-7 max-w-3xl font-display text-[2.65rem] font-extrabold leading-[1.02] tracking-[-.055em] text-white sm:text-6xl xl:text-[4.65rem]">{heading ?? <>{content.title}<span className="company-serif block">{content.accent}</span></>}</h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#B5BED0] sm:text-lg">{content.intro}</p>
             <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center"><Link href="/contact-us" className="company-primary group inline-flex items-center gap-2 rounded-full px-6 py-3.5 font-semibold text-[#07100D]">{content.cta}<ArrowUpRight size={17} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"/></Link><span className="max-w-xs text-xs leading-5 text-[#8490A5]">{content.note}</span></div>
             <a href="#page-content" className="mt-9 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[.15em] text-[#8794AB] transition hover:text-white">See how we can help <ArrowDown size={14}/></a>

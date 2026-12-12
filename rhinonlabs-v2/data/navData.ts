@@ -33,6 +33,10 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
     viewAllHref: '/services',
     columns: [
       {
+        title: 'CATEGORY LANDING PAGES',
+        items: [],
+      },
+      {
         title: 'AI DEVELOPMENT',
         items: [
           { label: 'AI Agents', href: '/ai-agents' },
@@ -104,6 +108,10 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
           { label: 'AI Voice Agent', href: '/ai-voice-agent' },
           { label: 'AI Knowledge Assistant', href: '/ai-knowledge-assistant' },
         ],
+      },
+      {
+        title: 'PRODUCT TYPES',
+        items: [],
       },
       {
         title: 'HEALTHCARE & REGULATED',
@@ -195,11 +203,12 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
       {
         title: 'ABOUT',
         items: [
-          { label: 'About Us', href: '/about' },
+          { label: 'About Us', href: '/about-us' },
           { label: 'Build Your MVP', href: '/build' },
           { label: 'How We Work', href: '/how-we-work' },
           { label: 'Fixed-Scope Development', href: '/how-we-work/fixed-scope-development' },
-          { label: 'Discovery Workshop', href: '/discovery-workshop' },
+          { label: 'Discovery Workshop', href: '/services/discovery-workshop' },
+          { label: 'Team', href: '/company/team' },
           { label: 'Careers', href: '/company/careers' },
           { label: 'Contact Us', href: '/contact-us' },
         ],
@@ -220,6 +229,8 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
           { label: 'Case Studies', href: '/case-studies' },
           { label: 'Blogs', href: '/blogs' },
           { label: 'AI Platforms Hub', href: '/ai-platforms' },
+          { label: 'Hire Developers', href: '/hire-developers' },
+          { label: 'Resources', href: '/resources' },
           { label: 'Technologies Hub', href: '/technologies' },
           { label: 'AI Cost Calculator', href: '/ai-cost-calculator' },
           { label: 'Tools & Calculators', href: '/tools' },

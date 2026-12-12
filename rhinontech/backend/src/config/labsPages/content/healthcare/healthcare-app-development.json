@@ -1,0 +1,114 @@
+{
+  "n": 90,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-app-development",
+  "nav": "Healthcare App Development",
+  "menuGroup": "HEALTHCARE",
+  "seo": {
+    "metaTitle": "Healthcare App Development | Rhinon Labs",
+    "metaDesc": "Patient and clinician apps for HealthTech SaaS vendors: FHIR R4 data models, SMART on FHIR launch, encryption, audit logs and wearable data, with code you own."
+  },
+  "hero": {
+    "title": "Healthcare App for Startups Building Software Clinicians Will Use",
+    "intro": "We build patient apps, clinician tools and care-team dashboards for HealthTech software vendors. Data is modeled on FHIR R4 resources from the start, PHI is encrypted and access is logged, so your first hospital or payer pilot does not force a rewrite.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "FHIR-shaped data", "text": "Patient, Observation, Appointment and CarePlan resources map cleanly to EHR exchanges later." },
+      { "title": "Safeguards built in", "text": "Encryption at rest and in transit, role-based access and audit logs on every PHI read." },
+      { "title": "Tested against sandboxes", "text": "Integrations are proven on HAPI FHIR and SMART on FHIR sandboxes before any live connection." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A working patient or clinician app on web and mobile, a FHIR-aligned backend, admin tooling, audit logs and deployment in your cloud account." },
+    { "title": "Who it is for", "text": "HealthTech SaaS founders and product teams at software vendors, not hospitals or providers building in-house." },
+    { "title": "Timeline", "text": "A focused first version typically ships in 4 to 10 weeks; EHR integrations add time depending on the vendor's sandbox access." },
+    { "title": "Team", "text": "A tech lead with FHIR and HL7 experience, full-stack and mobile engineers, a designer who tests with clinicians, and QA." },
+    { "title": "Ownership", "text": "You own all code, repositories, cloud accounts and IP, with PHI stored only in infrastructure you control." },
+    { "title": "Compliance", "text": "We build the safeguards: encryption, access control, audit logging, data residency choices. The compliance scope is agreed in writing for each project." }
+  ],
+  "overview": {
+    "title": "Healthcare App Features That Matter in the First Release",
+    "paragraphs": [
+      "Patient apps need secure sign-in with MFA, onboarding with consent capture, appointment booking, secure messaging, symptom or outcome questionnaires and medication reminders. Clinician tools need task queues, patient lists filtered by care team, and clear flags when a reading crosses a threshold. Pick the few that support your core workflow and leave the rest for later.",
+      "As a healthcare app development company working with vendors, we spend most design time on roles. A nurse, a care coordinator and a patient's family member should see different slices of the same record. We encode those rules on the server and log each access, because UI hiding alone is not access control."
+    ]
+  },
+  "workflow": {
+    "title": "How a Healthcare App Build Runs",
+    "steps": [
+      { "title": "Clinical workflow mapping", "text": "We map who does what, from intake to follow-up, and which data each role touches." },
+      { "title": "Data model on FHIR R4", "text": "Core entities are mapped to FHIR resources and terminology such as LOINC and SNOMED CT where relevant." },
+      { "title": "Build with sandbox integrations", "text": "Features ship weekly to staging, with EHR flows tested on public FHIR sandboxes." },
+      { "title": "Pilot readiness", "text": "Security review pack, audit log reports and a runbook for your first customer pilot." }
+    ],
+    "banner": { "text": "Tell us which EHR or data source your first customer uses. We will outline the integration path.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "What Separates the Best Healthcare Solutions From Demos",
+    "items": [
+      { "title": "Healthcare App Development Services for Patients", "text": "React Native apps for onboarding, questionnaires, reminders and secure messaging, with push notifications that never put PHI on the lock screen." },
+      { "title": "Clinician Dashboards on a Shared Healthcare Platform", "text": "Web dashboards with care-team lists, alerts on thresholds and task assignment. Patients, staff and admin tools run on one backend so data stays consistent." },
+      { "title": "Healthcare Implementation for Your First Customers", "text": "Tenant setup, SSO with the customer's identity provider, data import and EHR connection steps written as a repeatable runbook for each new site." },
+      { "title": "EHR and HL7 Integration", "text": "SMART on FHIR app launch, FHIR R4 REST reads and writes, and HL7 v2 ADT or ORU feeds through an interface engine when the EHR does not offer FHIR." },
+      { "title": "Wearables and Remote Monitoring", "text": "Apple HealthKit, Google Health Connect and BLE devices feed Observation records, with thresholds that notify the care team." },
+      { "title": "Clinical AI Assist With Review Gates", "text": "In custom healthcare app development, AI is optional. Note summarization or triage suggestions with Claude or OpenAI, shown to clinicians for review and never written to the record without confirmation." }
+    ]
+  },
+  "edge": {
+    "title": "Engineering Choices That Hold Up in Health",
+    "items": [
+      { "title": "Standards-first data", "text": "FHIR R4 resources from day one make later EHR integration cheaper." },
+      { "title": "Server-side access rules", "text": "Role and relationship checks run on the API, with audit logs on every read." },
+      { "title": "PHI kept out of logs", "text": "Error tracking and analytics are scrubbed so identifiers do not leak into third-party tools." },
+      { "title": "Human review on AI output", "text": "Any AI suggestion waits at an approval gate for a clinician." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Map users, clinical workflow, data and integration targets.", "deliverable": "Scope, FHIR data map and fixed estimate" },
+    { "title": "Design", "text": "Prototype tested with clinicians and patients.", "deliverable": "Validated prototype" },
+    { "title": "Build", "text": "Weekly staging releases with CI/CD from week one.", "deliverable": "Working app on staging" },
+    { "title": "Integrate", "text": "Connect EHR and devices through sandboxes first.", "deliverable": "Tested integration flows" },
+    { "title": "Pilot", "text": "Deploy for the first customer with monitoring.", "deliverable": "Pilot runbook and security pack" }
+  ],
+  "tech": [
+    { "name": "React Native" }, { "name": "Next.js" }, { "name": "Node.js" }, { "name": "PostgreSQL" }, { "name": "HAPI FHIR" }, { "name": "SMART on FHIR" }, { "name": "Mirth Connect" }, { "name": "Apple HealthKit" }, { "name": "AWS KMS" }, { "name": "Sentry" }
+  ],
+  "industries": ["HealthTech SaaS", "Digital Health", "Remote Patient Monitoring"],
+  "pricing": {
+    "title": "What Drives Healthcare App Cost",
+    "range": "",
+    "intro": "Integrations and access rules drive cost more than screen count.",
+    "paragraphs": ["A 2 or 4 week discovery workshop produces scope, architecture and a fixed estimate. The fee is credited to the build."],
+    "factors": [
+      { "title": "EHR integrations", "text": "Each EHR vendor has its own sandbox access, app review and data quirks." },
+      { "title": "User roles", "text": "Patients, clinicians, coordinators and family members each need their own permission rules." },
+      { "title": "Device data", "text": "Wearables and BLE devices add pairing, syncing and threshold logic." },
+      { "title": "Security review depth", "text": "Customer questionnaires and penetration tests add time before go-live." }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Standards and Rules We Design For",
+    "intro": "These shape the architecture. Which ones apply to you, and the compliance scope, is agreed in writing per project.",
+    "rows": [
+      { "rule": "HL7 FHIR R4", "requirement": "Standard resources and REST API for exchanging health data.", "whatWeBuild": "FHIR-aligned data model and API, tested on HAPI FHIR." },
+      { "rule": "SMART on FHIR", "requirement": "OAuth 2.0 based app launch and scopes inside EHRs.", "whatWeBuild": "EHR launch flow and scoped token handling." },
+      { "rule": "HIPAA Security Rule (US)", "requirement": "Administrative, physical and technical safeguards for ePHI.", "whatWeBuild": "Encryption, access control and audit logs that support your program." },
+      { "rule": "UK GDPR", "requirement": "Lawful basis, data minimisation and rights over health data as special category data.", "whatWeBuild": "Consent capture, export and deletion tools, and UK or EU data residency options." }
+    ]
+  },
+  "faqs": [
+    { "q": "Do you build for hospitals directly?", "a": "No. We work with HealthTech software companies whose products are used by providers, payers or patients." },
+    { "q": "Can you connect to Epic or Cerner?", "a": "Yes, through their FHIR APIs and app programs, after you have sandbox access. We prove flows on public sandboxes first." },
+    { "q": "Is the app compliant out of the box?", "a": "No app is compliant on its own. We build the technical safeguards and agree the compliance scope in writing; your policies and agreements complete the picture." },
+    { "q": "Where is patient data stored?", "a": "In your cloud account, in the region you choose, encrypted at rest and in transit." },
+    { "q": "Can we add AI features safely?", "a": "Yes, with outputs shown to clinicians for approval, logs of every suggestion, and evaluation sets run before launch." }
+  ],
+  "relatedSlugs": ["hl7-fhir-integration-services", "telemedicine-app-development", "healthtech-app-development"],
+  "finalCta": {
+    "title": "Build Your Health Product on Solid Data",
+    "text": "Tell us your users and first customer. We will map the FHIR model and the safeguards you need.",
+    "bullets": ["FHIR R4 data model from day one", "Encryption and audit logs built in", "Compliance scope agreed in writing"]
+  }
+}

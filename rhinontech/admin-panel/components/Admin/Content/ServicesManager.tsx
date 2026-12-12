@@ -12,7 +12,8 @@ export function ServicesManager() {
       newLabel="New Service"
       empty="No service pages yet. Create your first one."
       icon={TbBriefcase}
-      listUrl="/content/services/admin/list?category=services"
+      listUrl="/content/services/admin/list"
+      showCategory
     />
   );
 }

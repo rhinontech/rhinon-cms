@@ -1,7 +1,14 @@
 import { DataTypes, Model, Optional } from "sequelize";
 import { sequelize } from "../config/database";
 
-export type SolutionCategory = "solutions" | "healthcare" | "ai-ml";
+export type SolutionCategory =
+  | "solutions"
+  | "healthcare"
+  | "ai-ml"
+  | "ai-platforms"
+  | "hire-developers"
+  | "technologies"
+  | "regional";
 export type SolutionStatus = "draft" | "published";
 
 export interface SolutionPageAttributes {
@@ -58,7 +65,7 @@ SolutionPage.init(
       allowNull: false,
     },
     category: {
-      type: DataTypes.ENUM("solutions", "healthcare", "ai-ml"),
+      type: DataTypes.ENUM("solutions", "healthcare", "ai-ml", "ai-platforms", "hire-developers", "technologies", "regional"),
       allowNull: false,
     },
     status: {

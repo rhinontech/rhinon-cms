@@ -1,0 +1,117 @@
+{
+  "n": 17,
+  "type": "service",
+  "category": "services",
+  "slug": "web-development",
+  "nav": "Web Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Top Web Development Agencies: What to Check | Rhinon Labs",
+    "metaDesc": "Web development for small businesses and startups: marketing sites, ecommerce stores and web apps that load fast, rank cleanly and stay easy for you to update."
+  },
+  "hero": {
+    "title": "Small Companies Web Design and Development That Stays Easy to Update",
+    "intro": "A small company's website has to do three jobs: explain what you sell, win the enquiry and not cost a developer every time you change a price. We design and build sites and web apps that load fast, are set up for search, and come with an editor your team can use without calling us.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Fast by default", "text": "Optimised images, static pages where possible and a performance budget checked before launch." },
+      { "title": "You can edit it", "text": "Pages, prices and posts are editable through a CMS your team learns in an afternoon." },
+      { "title": "Built to convert", "text": "Clear calls to action, working forms and tracking that tells you where enquiries come from." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A designed and built website or web app, a CMS, analytics and conversion tracking, hosting set up in your account, and a short training session." },
+    { "title": "Who it is for", "text": "Small businesses replacing an outdated site, startups launching a product, and online stores outgrowing a template." },
+    { "title": "Timeline", "text": "A marketing site usually takes a few weeks. Ecommerce stores and web apps take longer, depending on integrations." },
+    { "title": "Team", "text": "A designer and one or two developers from our India-based team, with a lead who is your single point of contact." },
+    { "title": "Ownership", "text": "You own the domain, hosting account, code and content. No lock-in to our tools or servers." },
+    { "title": "Cost", "text": "Web development cost depends on the number of page templates, integrations and whether you need ecommerce or logged-in features." }
+  ],
+  "overview": {
+    "title": "Ecommerce Website Development Services for Stores Outgrowing a Template",
+    "paragraphs": [
+      "Many small stores start on a theme and hit its limits within a year: product options the theme cannot show, slow category pages, a checkout that cannot handle trade pricing. We build ecommerce on Shopify when its checkout and apps cover your needs, and as a custom Next.js storefront on top of Shopify or another commerce backend when they do not. Either way, product data, orders and customers stay in a system your team already knows.",
+      "Our website development process is the same for stores and service businesses. We start with the pages that make money, not the About page. For a store that is product and category pages and checkout. For a service company it is the service pages and the enquiry form. We design those first, build them to a performance budget, and connect the analytics before launch."
+    ]
+  },
+  "workflow": {
+    "title": "How a Small Business Site Gets Built",
+    "steps": [
+      { "title": "Content first", "text": "We agree the pages, the message on each and who writes what before design starts." },
+      { "title": "Design the money pages", "text": "Home, service or product pages and the enquiry or checkout flow are designed first." },
+      { "title": "Build on a CMS", "text": "Pages are built as reusable blocks your team can rearrange and edit." },
+      { "title": "Launch with tracking", "text": "Redirects, analytics, search console and form tracking are set up before go-live." }
+    ],
+    "banner": { "text": "Send us your current site and the one thing you want it to do better. We will reply with what we would change first.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "What a Web Development Company for Startups and Small Firms Should Cover",
+    "items": [
+      { "title": "Website and Web App Development", "text": "From a five-page marketing site to a logged-in customer area or booking tool. We build the public site and the app side on the same stack so they share design and login." },
+      { "title": "Web Development Services for Small Business", "text": "Service pages, location pages, enquiry and quote forms, booking links and Google Business Profile alignment, built so a small team can keep it current." },
+      { "title": "Web Development Agency, India Team With US and UK Overlap", "text": "Our engineers are based in India and keep hours that overlap with US and UK working days, so reviews and launch calls happen live, not by overnight email." },
+      { "title": "Ecommerce Builds and Shopify Storefronts", "text": "Shopify stores, custom themes and headless Next.js storefronts with trade pricing, bundles, subscriptions and integrations to your stock and accounting tools." },
+      { "title": "Site Rebuilds and Migrations", "text": "Moving from an old CMS or builder without losing search rankings: URL mapping, 301 redirects, metadata and content migration checked page by page." },
+      { "title": "Ongoing Updates and Care", "text": "A monthly plan for updates, small changes, uptime monitoring and security patches, so the site does not quietly decay after launch." }
+    ]
+  },
+  "edge": {
+    "title": "What to Check Before You Hire Any Web Team",
+    "items": [
+      { "title": "Who owns the accounts", "text": "Your domain, hosting and code should be in your name. With us, they are." },
+      { "title": "Can you edit it yourself", "text": "Ask for a CMS demo before signing. We show the editor in week one." },
+      { "title": "How fast it loads", "text": "We set a performance budget and test real pages against it before launch." },
+      { "title": "What happens after launch", "text": "We offer monthly care plans rather than disappearing when the invoice is paid." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Goals, audience, page list and integrations are agreed, along with who supplies content.", "deliverable": "Sitemap, content plan and fixed quote" },
+    { "title": "Design", "text": "Key page designs in Figma, reviewed on desktop and mobile.", "deliverable": "Approved designs for core templates" },
+    { "title": "Build", "text": "Templates and CMS blocks are built and demoed on a staging URL.", "deliverable": "Staging site with editable content" },
+    { "title": "Content and QA", "text": "Content goes in, then cross-browser, mobile, form and speed checks.", "deliverable": "QA checklist signed off" },
+    { "title": "Launch", "text": "DNS, redirects, analytics and search console set up, then go-live.", "deliverable": "Live site, CMS training and a care plan option" }
+  ],
+  "tech": [
+    { "name": "Next.js" },
+    { "name": "React" },
+    { "name": "TypeScript" },
+    { "name": "Tailwind CSS" },
+    { "name": "Shopify" },
+    { "name": "Sanity" },
+    { "name": "WordPress" },
+    { "name": "Vercel" },
+    { "name": "AWS" },
+    { "name": "Google Analytics 4" },
+    { "name": "Google Search Console" }
+  ],
+  "industries": ["Professional services", "Ecommerce", "Construction and ConTech", "B2B SaaS", "Hospitality"],
+  "pricing": {
+    "title": "What Shapes the Price of a Website",
+    "range": "",
+    "intro": "Page count matters less than people expect. Templates, integrations and logged-in features drive most of the cost.",
+    "paragraphs": [
+      "We give a fixed quote after discovery, once the sitemap and integrations are agreed. Ten pages built from three templates cost less than five pages that each need a unique layout.",
+      "Hosting, CMS and Shopify fees are paid directly by you to those providers, so you always see them."
+    ],
+    "factors": [
+      { "title": "Unique templates", "text": "Each distinct page layout needs its own design and build." },
+      { "title": "Ecommerce scope", "text": "Product options, trade pricing, subscriptions and stock sync add work." },
+      { "title": "Integrations", "text": "CRM, booking, payment and accounting connections each add setup and testing." },
+      { "title": "Content migration", "text": "Moving hundreds of old pages and posts takes mapping and checking." }
+    ]
+  },
+  "faqs": [
+    { "q": "How do I compare web development agencies?", "a": "Check who owns the accounts and code, ask to see the editor, ask how they measure page speed and what happens after launch. Price alone tells you little." },
+    { "q": "Can we update the site ourselves?", "a": "Yes. Every site comes with a CMS set up as editable blocks, and we train your team before launch." },
+    { "q": "Shopify or a custom store?", "a": "Shopify for most small and mid-sized stores, because its checkout and apps are hard to beat. Custom or headless when you need trade pricing, complex configurators or a storefront Shopify themes cannot deliver." },
+    { "q": "Will we lose search rankings when we rebuild?", "a": "Not if the migration is done carefully. We map every old URL to a new one, set 301 redirects and keep metadata, then watch Search Console after launch. We cannot promise rankings, but we avoid the usual causes of drops." },
+    { "q": "Do you offer support after launch?", "a": "Yes. Monthly care plans cover updates, security patches, uptime monitoring and small changes." }
+  ],
+  "relatedSlugs": ["website-design-and-development", "web-application-development", "shopify-app-development", "ui-ux-design"],
+  "finalCta": {
+    "title": "Get a Site Your Team Can Run Without Us",
+    "text": "Tell us what your current site does badly and what you want it to do. We will reply with a plan and a quote range.",
+    "bullets": ["NDA signed before we look at anything", "Your domain, hosting and code", "CMS training before launch"]
+  }
+}

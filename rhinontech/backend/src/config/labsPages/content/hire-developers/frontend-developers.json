@@ -1,0 +1,125 @@
+{
+  "n": 174,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "frontend-developers",
+  "nav": "Frontend Developers",
+  "menuGroup": "FRONTEND",
+  "seo": {
+    "metaTitle": "Frontend Development Website Builds and UI Work | Rhinon Labs",
+    "metaDesc": "Hire frontend developers who match Figma to the pixel, meet WCAG 2.2 and pass Core Web Vitals, for websites and web apps. From $23 per hour."
+  },
+  "hero": {
+    "title": "Hire Frontend Developers Who Close the Gap Between Figma and the Browser",
+    "intro": "A design file shows one screen at one width with perfect data. The browser has to handle every width, long names, empty lists, slow networks, keyboard users and screen readers. Our frontend engineers build for all of that, in plain HTML and CSS where it is enough and React, Vue or Angular where it is not.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Design fidelity", "text": "Spacing, type scale and motion matched to your Figma tokens, checked side by side in review." },
+      { "title": "Every state covered", "text": "Loading, empty, error, overflow and offline states built, not left for QA to discover." },
+      { "title": "Fast and accessible", "text": "Core Web Vitals and WCAG 2.2 checks run as part of the definition of done." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A frontend developer working from your designs and board, shipping responsive, accessible UI with preview links for every change." },
+    { "title": "Who it is for", "text": "Marketing teams rebuilding a website, and product teams whose designers ship faster than front-end capacity allows." },
+    { "title": "Timeline", "text": "Developers start within a week or two of the brief; a website build is scheduled by template count once designs are ready." },
+    { "title": "Team", "text": "One developer to start, with QA across browsers and devices, and design help if your Figma is incomplete." },
+    { "title": "Ownership", "text": "Code, design tokens, component libraries, CMS and hosting accounts all belong to you." },
+    { "title": "Frameworks", "text": "React, Next.js, Vue, Angular and Astro, with Tailwind CSS or CSS modules, chosen to fit your existing stack." }
+  ],
+  "overview": {
+    "title": "Frontend Developers for Hire Who Sweat the Last Ten Pixels",
+    "paragraphs": [
+      "Good front-end work is mostly invisible. The button does not jump when the font loads. The table scrolls sideways on a phone instead of breaking the layout. The modal traps focus and closes on Escape. The hero image is sized for the screen and loads first. We vet for this. Candidates get a Figma frame and an hour, and we review the result at three widths, with a keyboard and with a throttled connection.",
+      "The frontend developers hiring process takes four steps: your brief with design files and stack, our shortlist, your interview, and a first week where the developer builds one real component or page section from your backlog and ships it through your review.",
+      "Frontend developers vs freelancers often comes down to consistency. A freelancer rebuilding pages between other clients tends to add one-off styles. A dedicated developer learns your design system, extends it and keeps it tidy, with a Rhinon lead reviewing every pull request and a free replacement if the fit is wrong."
+    ]
+  },
+  "workflow": {
+    "title": "From Figma Frame to Merged Pull Request",
+    "steps": [
+      { "title": "Design check", "text": "The developer flags missing states, breakpoints and edge cases before writing code." },
+      { "title": "Component build", "text": "Reusable pieces built and reviewed in Storybook or a preview page." },
+      { "title": "Browser and device QA", "text": "Checked in Chrome, Safari and Firefox, on real phones, with keyboard and screen reader." },
+      { "title": "Preview and merge", "text": "A preview link goes to design and marketing, then the change merges through your review." }
+    ],
+    "banner": { "text": "Send us a Figma file. We will point out the states and breakpoints it is missing before we quote.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Dedicated Frontend Developers for Websites and Apps",
+    "items": [
+      { "title": "Frontend Developers in India With US and UK Overlap", "text": "India-based developers with a planned daily overlap for design reviews and standups. Design feedback given in your afternoon is often built by your next morning." },
+      { "title": "Frontend Developers for Startups Polishing a Product", "text": "Turning an early product with inconsistent screens into one design system: tokens, components, page layouts and the states that were skipped the first time round." },
+      { "title": "Frontend Developers Hourly Rate From $23", "text": "Rates start at $23 per hour and rise with seniority and specialism, such as complex animation, data visualisation or accessibility remediation. Monthly invoices, no minimum term." },
+      { "title": "Marketing Website Builds", "text": "Sites in Next.js or Astro with a headless CMS, built from your Figma templates, with redirects, metadata, structured data and fast image loading included." },
+      { "title": "Accessibility Remediation", "text": "Auditing pages against WCAG 2.2 success criteria with axe and manual screen reader passes, then fixing focus order, labels, contrast and keyboard traps." },
+      { "title": "Performance Fixes for Slow Pages", "text": "Diagnosing poor LCP, INP and CLS from field data, then fixing image sizing, font loading, render-blocking scripts and oversized JavaScript bundles." }
+    ]
+  },
+  "edge": {
+    "title": "Why Our Frontend Work Looks Right Everywhere",
+    "items": [
+      { "title": "Vetted on a real frame", "text": "Candidates build from Figma and are reviewed across widths, keyboard and slow networks." },
+      { "title": "Framework-flexible", "text": "We match developers to React, Vue, Angular or plain HTML and CSS, whichever you run." },
+      { "title": "Lead review", "text": "A Rhinon tech lead checks every pull request for structure, accessibility and bundle size." },
+      { "title": "Free replacement", "text": "If a developer is not right, we replace them at no cost with a handover." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Designs, current site or app, framework and the screens planned next.", "deliverable": "Role brief or template list" },
+    { "title": "Shortlist", "text": "Frontend developers matched on framework, styling approach and product type.", "deliverable": "Two or three profiles" },
+    { "title": "Onboarding", "text": "Local setup, design system review and one component shipped.", "deliverable": "First merged PR" },
+    { "title": "Delivery", "text": "Sprints with preview links on every change and weekly demos on staging.", "deliverable": "Weekly demo and previews" },
+    { "title": "Launch and upkeep", "text": "Cross-browser checks, accessibility pass and ongoing fixes after release.", "deliverable": "Launch checklist and support log" }
+  ],
+  "tech": [
+    { "name": "HTML" },
+    { "name": "CSS" },
+    { "name": "TypeScript" },
+    { "name": "React" },
+    { "name": "Next.js" },
+    { "name": "Vue" },
+    { "name": "Astro" },
+    { "name": "Tailwind CSS" },
+    { "name": "Figma" },
+    { "name": "Storybook" },
+    { "name": "axe DevTools" },
+    { "name": "Lighthouse" }
+  ],
+  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction and ConTech", "Professional services", "Ecommerce"],
+  "pricing": {
+    "title": "What Frontend Work Costs",
+    "range": "From $23 per hour",
+    "intro": "Frontend developers are billed hourly from $23 per hour, invoiced monthly against logged hours.",
+    "paragraphs": [
+      "Website builds can also be quoted as a fixed scope once templates and content are clear. Ongoing UI work is usually best on an hourly basis.",
+      "Hosting, CMS and font licences are paid from your own accounts and are not part of our rate."
+    ],
+    "factors": [
+      { "title": "Template count", "text": "Unique layouts drive effort more than total page count." },
+      { "title": "Interaction depth", "text": "Animation, drag and drop, charts and editors take longer than static layouts." },
+      { "title": "Design completeness", "text": "Missing breakpoints and states mean the developer makes design decisions too." },
+      { "title": "Accessibility target", "text": "Remediating an existing site to WCAG 2.2 takes more time than building it in from the start." }
+    ]
+  },
+  "models": [
+    { "title": "Dedicated frontend developer", "text": "Full-time on your UI, in your sprint and design reviews.", "bestFor": "Products with a steady design backlog", "featured": true },
+    { "title": "Part-time frontend developer", "text": "Weekly hours for site updates, landing pages and fixes.", "bestFor": "Marketing teams after a site launch", "featured": false },
+    { "title": "Website build team", "text": "Frontend developer, QA and optional design support on a fixed scope.", "bestFor": "Full website rebuilds", "featured": false }
+  ],
+  "faqs": [
+    { "q": "Do your frontend developers work without a framework?", "a": "Yes, when a framework is not needed. Plain HTML, CSS and a little JavaScript is often the right choice for simple marketing pages. For apps with complex state we use React, Vue or Angular." },
+    { "q": "Can you make our site accessible?", "a": "Yes. We audit against WCAG 2.2, fix what we find and test with keyboard and screen readers. Whether a site meets a legal accessibility requirement depends on more than code, so the target is agreed in writing." },
+    { "q": "What if our Figma designs are incomplete?", "a": "The developer lists the missing states and breakpoints up front. You can fill the gaps, or we add part-time design support to finish them." },
+    { "q": "Can you improve our Core Web Vitals?", "a": "Yes, in most cases. We start from field data in Search Console or your analytics, find the cause of each failing metric and fix it. Scores depend partly on third-party scripts you control, which we flag." },
+    { "q": "How quickly can a developer start?", "a": "Usually within one to two weeks of the brief, including your interview." },
+    { "q": "Who owns the design system code?", "a": "You do. Components, tokens and repositories all live in your accounts." }
+  ],
+  "relatedSlugs": ["reactjs-developers", "nextjs-developers", "angular-developers", "vuejs-developers"],
+  "finalCta": {
+    "title": "Get Your Designs Built Properly",
+    "text": "Send a Figma file and tell us where it needs to run. We will reply with the gaps we see and developers who fit.",
+    "bullets": ["Every state and breakpoint built", "WCAG 2.2 and Core Web Vitals checked", "From $23 per hour, free replacement"]
+  }
+}

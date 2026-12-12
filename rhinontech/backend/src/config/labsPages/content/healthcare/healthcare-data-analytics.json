@@ -1,0 +1,126 @@
+{
+  "n": 94,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-data-analytics",
+  "nav": "Healthcare Data Analytics",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "seo": {
+    "metaTitle": "Healthcare Data Analytics Software | Rhinon Labs",
+    "metaDesc": "Healthcare data analytics software for HealthTech vendors: FHIR and HL7 pipelines, de-identified warehouses and per-clinic dashboards inside your product."
+  },
+  "hero": {
+    "title": "Healthcare Data Analytics Services for HealthTech Product Teams",
+    "intro": "Your product already collects visits, messages, results and claims. Turning that into numbers a clinic manager trusts takes pipelines, a clean model and dashboards scoped per customer. We build the warehouse, the transformation layer and the embedded reports, with de-identification and row-level access designed in from the first table.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Clean sources", "text": "FHIR Bulk Data exports, HL7 v2 feeds, X12 remittances and app events land in one warehouse." },
+      { "title": "Metrics you can audit", "text": "Every dashboard number traces back to a tested SQL model in version control." },
+      { "title": "Scoped per customer", "text": "Each clinic or payer sees only its own rows, enforced in the database." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "Ingestion pipelines, a warehouse, dbt models with tests, a metrics layer and dashboards, either internal or embedded in your product. Documentation explains every metric definition." },
+    { "title": "Who it is for", "text": "HealthTech SaaS vendors who want to sell reporting to their customers, and digital health operators who need one view of patients, care activity and revenue." },
+    { "title": "Timeline", "text": "A first warehouse with two or three trusted dashboards usually takes a few weeks. Embedded, multi-tenant analytics inside your product takes longer and is phased by customer need." },
+    { "title": "Team", "text": "A data engineer, an analytics engineer who owns the dbt models and a full-stack engineer for embedded dashboards. Your product lead signs off metric definitions." },
+    { "title": "Ownership", "text": "The warehouse, pipelines, models and dashboards live in your cloud and your repositories. You own all of it." },
+    { "title": "Data protection", "text": "Identified and de-identified zones are separated, with role-based access and audit logs on queries. The compliance scope is agreed in writing for each project." }
+  ],
+  "overview": {
+    "title": "Healthcare Data Analytics for Small Business: One Warehouse, Clear Metrics",
+    "paragraphs": [
+      "Small HealthTech companies usually run analytics off the production database, with a few saved queries and a spreadsheet someone updates on Mondays. It works until a customer asks why their no-show rate differs from last month's report. We move reporting to a warehouse, write each metric once as a tested model, and give every dashboard the same definition.",
+      "Healthcare data is messy in specific ways. The same patient has three identifiers. Encounters arrive late and get amended. Lab units differ between sites. Remittances explain payments with adjustment codes nobody on the team can read. Our pipelines handle these explicitly: identity matching rules, late-arriving data, unit normalisation and code lookups, each with tests.",
+      "Healthcare data analytics with AI comes after the foundation is clean. Once metrics are defined, a model can answer a clinic manager's plain-English question by generating SQL against the metrics layer, showing the query, and returning a chart. Without that foundation, an AI answer is a guess. When you compare the best healthcare data analytics solutions, check that they start the same way: boring, tested tables first."
+    ]
+  },
+  "workflow": {
+    "title": "Where the numbers come from",
+    "steps": [
+      { "title": "Extract", "text": "FHIR Bulk Data $export jobs, HL7 v2 feeds through an interface engine, X12 835 files and product events, loaded on a schedule." },
+      { "title": "Model", "text": "dbt turns raw tables into patients, encounters, appointments, results and payments, with tests on keys and freshness." },
+      { "title": "Protect", "text": "A de-identified zone removes direct identifiers for analysis, while identified data stays behind stricter roles." },
+      { "title": "Serve", "text": "Dashboards for your team and embedded reports for each customer, filtered by tenant in the database." }
+    ],
+    "banner": { "text": "List the five questions your customers keep asking. We will design the warehouse around them.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Healthcare Data Analytics Tools We Set Up and Build",
+    "items": [
+      { "title": "Healthcare Data Analytics Workflow From Source to Dashboard", "text": "We build the full chain: extraction jobs, staging tables, dbt models, a metrics layer and dashboards. Each step is scheduled, monitored and alerting when data goes stale." },
+      { "title": "Healthcare Data Analytics Cost Drivers", "text": "Cost follows the number of sources, the data volume and whether dashboards are internal or embedded for customers. A single EHR feed into internal dashboards is a small project; multi-tenant analytics in your product is a larger one." },
+      { "title": "Healthcare Data Analytics Examples by Team", "text": "Clinic operations: no-show rates, slot utilisation and time to third available appointment. Care teams: open care gaps and overdue follow-ups. Finance: days in accounts receivable and denial reasons by payer." },
+      { "title": "Embedded Analytics for Your Customers", "text": "Per-tenant dashboards inside your product, with row-level security in PostgreSQL or the warehouse. Customers can filter, export and schedule reports without you building each one." },
+      { "title": "De-Identified Research Datasets", "text": "Extracts with direct identifiers removed, dates shifted and small cells suppressed, for research partners or model training. The method is documented so your privacy lead can review it." },
+      { "title": "Data Quality Monitoring", "text": "Tests on row counts, null rates, duplicate patients and late data, with alerts to Slack. You hear about a broken feed before a customer does." }
+    ]
+  },
+  "edge": {
+    "title": "What makes healthcare reporting trustworthy",
+    "items": [
+      { "title": "One definition per metric", "text": "No-show rate means the same thing on every dashboard because it is defined once in code." },
+      { "title": "Clinical codes handled", "text": "ICD-10, CPT, LOINC and SNOMED CT codes are mapped to readable groups through lookup tables you can edit." },
+      { "title": "Tenant isolation in the database", "text": "Row-level security means a filter bug in the UI cannot leak another clinic's data." },
+      { "title": "Lineage you can show", "text": "Any number on a dashboard can be traced back to its source tables and transformation steps." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "List the questions, the sources and who may see what.", "deliverable": "Metric catalogue and source inventory" },
+    { "title": "Foundation", "text": "Warehouse, ingestion jobs and access roles set up in your cloud.", "deliverable": "Running pipelines with monitoring" },
+    { "title": "Modelling", "text": "dbt models for core entities and metrics, with tests and documentation.", "deliverable": "Tested dbt project in your repo" },
+    { "title": "Dashboards", "text": "Internal dashboards first, then embedded reports for customers.", "deliverable": "Live dashboards with metric definitions" },
+    { "title": "Handover", "text": "Training for your team on adding metrics and fixing broken loads.", "deliverable": "Runbook and data dictionary" }
+  ],
+  "tech": [
+    { "name": "PostgreSQL" },
+    { "name": "BigQuery" },
+    { "name": "Snowflake" },
+    { "name": "dbt" },
+    { "name": "Apache Airflow" },
+    { "name": "Python" },
+    { "name": "Metabase" },
+    { "name": "Apache Superset" },
+    { "name": "FHIR Bulk Data API" },
+    { "name": "Mirth Connect" },
+    { "name": "AWS" }
+  ],
+  "industries": ["HealthTech SaaS", "Digital health operators", "Care management platforms", "B2B SaaS"],
+  "pricing": {
+    "title": "What healthcare analytics work costs",
+    "range": "",
+    "intro": "We price after discovery, once sources, volume and audience are known.",
+    "paragraphs": [
+      "The biggest cost lever is how many systems you pull from and how clean they are. A single FHIR source is quick to model. Three EHR vendors with different code sets, plus claims files, take longer to reconcile. Warehouse running cost is usually modest at HealthTech volumes, and we estimate it up front."
+    ],
+    "factors": [
+      { "title": "Number of sources", "text": "Each EHR, claims feed or product database adds extraction, mapping and tests." },
+      { "title": "Audience", "text": "Internal dashboards are cheaper than embedded, multi-tenant reports your customers use." },
+      { "title": "De-identification needs", "text": "Research extracts and model training datasets need extra transformation and review." },
+      { "title": "Freshness", "text": "Daily loads are simpler than near-real-time feeds for operational dashboards." }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules that apply to health data in analytics",
+    "intro": "The rules depend on where the data comes from and who sees it. We agree the compliance scope in writing for each project.",
+    "rows": [
+      { "rule": "HIPAA de-identification (45 CFR 164.514)", "requirement": "Data is de-identified by Safe Harbor removal of listed identifiers or by Expert Determination.", "whatWeBuild": "De-identified zones with documented identifier removal and date handling." },
+      { "rule": "HIPAA Security Rule audit controls", "requirement": "Record and examine activity in systems that contain electronic PHI.", "whatWeBuild": "Query logging and access reviews on identified warehouse zones." },
+      { "rule": "UK GDPR and EU GDPR", "requirement": "Pseudonymised data is still personal data and keeps its protections.", "whatWeBuild": "Purpose-limited datasets, regional hosting and retention rules." }
+    ]
+  },
+  "faqs": [
+    { "q": "Do we need a data warehouse, or can we report from production?", "a": "You need a warehouse once customers rely on your reports. Reporting from production slows the app and lets metric definitions drift. A small PostgreSQL or BigQuery warehouse is enough for most HealthTech vendors." },
+    { "q": "Can you pull data from our customers' EHRs?", "a": "Yes, where the EHR offers FHIR Bulk Data export, a FHIR API or an HL7 v2 feed. We build extraction against vendor sandboxes first, then production with your customer's approval." },
+    { "q": "How do you keep one clinic from seeing another's data?", "a": "We enforce tenant filters with row-level security in the database. The dashboard tool cannot return rows the logged-in tenant does not own." },
+    { "q": "Can we use AI to ask questions of our data?", "a": "Yes, once metrics are defined and tested. The AI writes SQL against the metrics layer, shows the query and returns the result, so people can check how a number was produced." },
+    { "q": "Which BI tool do you recommend?", "a": "It depends on audience. Metabase and Apache Superset suit internal teams and simple embedding. For customer-facing analytics in your product, we often build dashboards in your own front end." }
+  ],
+  "relatedSlugs": ["healthcare-ai-solutions", "ai-revenue-cycle-management", "ai-scribe-clinical-documentation"],
+  "finalCta": {
+    "title": "Give your customers numbers they trust",
+    "text": "Bring the questions your customers ask and the systems your data lives in. We will design the warehouse and dashboards around them.",
+    "bullets": ["FHIR, HL7 v2 and claims pipelines", "Tested metric definitions in dbt", "Per-tenant dashboards with row-level security"]
+  }
+}

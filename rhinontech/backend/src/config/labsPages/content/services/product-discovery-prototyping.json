@@ -1,0 +1,266 @@
+{
+  "n": 38,
+  "type": "service",
+  "category": "services",
+  "slug": "product-discovery-prototyping",
+  "nav": "Product Discovery and Prototyping",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Proof of Concept Design and Clickable Prototypes | Rhinon Labs",
+    "metaDesc": "Wireframes, clickable prototypes and technical proofs of concept that test your riskiest assumptions before you fund a build. For founders and product teams."
+  },
+  "hero": {
+    "title": "Wireframe and Prototype Your Product Before You Fund the Build",
+    "intro": "Most expensive mistakes in software are decided before a line of code: a screen nobody understands, an integration that cannot return the data you need, an AI feature that is not accurate enough. We find those early. Our product design services turn an idea into wireframes, a clickable prototype and, where the risk is technical, a working proof of concept.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Test the risk first",
+        "text": "We list what could sink the product and prototype those parts before anything else."
+      },
+      {
+        "title": "Put it in front of users",
+        "text": "Clickable flows are tested with real users from your market, not just your team."
+      },
+      {
+        "title": "Ready to build",
+        "text": "You leave with screens, requirements and an estimate a build team can start from."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Wireframes, a high-fidelity clickable prototype in Figma, written requirements and user stories, and a technical proof of concept where the main risk is in the code."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders preparing to raise or to fund a build, product teams testing a new module, and companies who need to show stakeholders something real before approving budget."
+    },
+    {
+      "title": "Timeline",
+      "text": "A clickable prototype of the core flows usually takes 2 to 4 weeks. A technical proof of concept runs alongside it when needed."
+    },
+    {
+      "title": "Team",
+      "text": "A product designer, a tech lead who checks every screen is buildable, and an engineer for any proof of concept code."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the Figma files, research notes, requirements and any prototype code outright."
+    },
+    {
+      "title": "Handover",
+      "text": "Prototypes come with annotated specs and a component inventory, so a build team, ours or yours, can estimate and start without re-doing the design."
+    }
+  ],
+  "overview": {
+    "title": "User Interface Prototyping That Answers Real Questions",
+    "paragraphs": [
+      "A prototype is a tool for answering a specific question cheaply. Can a site manager log a defect with one hand while holding a phone? Will a clinic admin understand the onboarding screens without training? Will buyers pay before they see a dashboard? We write the questions down first and design only enough to answer them.",
+      "Some risks cannot be tested with pictures. If the product depends on extracting fields from messy PDFs, on a third-party API that may not expose the data, or on a language model giving usable answers on your documents, we build a small technical proof alongside the design. Our proof of concept development services produce code that runs on your real data and a short written verdict on what worked and what did not."
+    ]
+  },
+  "workflow": {
+    "title": "From Assumption to Evidence in a Few Weeks",
+    "steps": [
+      {
+        "title": "List assumptions",
+        "text": "We write down what must be true for the product to work and rank each by risk."
+      },
+      {
+        "title": "Sketch and wireframe",
+        "text": "Low-fidelity flows for the riskiest journeys, reviewed with you in short sessions."
+      },
+      {
+        "title": "Prototype and prove",
+        "text": "A clickable prototype for user-facing risks and a code spike for technical ones."
+      },
+      {
+        "title": "Test and decide",
+        "text": "Sessions with real users and a results review, ending in a build, change or stop recommendation."
+      }
+    ],
+    "banner": {
+      "text": "Bring the idea and the biggest doubt you have about it. We will design the test that answers it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Prototype Development Company Services, From Sketch to Working Proof",
+    "items": [
+      {
+        "title": "POC vs Pilot: Choosing the Right Test for Your Stage",
+        "text": "A proof of concept shows something can work technically; a pilot shows it works for real users in real conditions. We help you pick the right one, so you do not run a pilot on an idea that has not passed its technical test."
+      },
+      {
+        "title": "Clickable Prototype Development in Figma",
+        "text": "High-fidelity screens linked into realistic flows, with sample data that looks like your domain. Investors and users can tap through it on a phone or laptop as if it were the product."
+      },
+      {
+        "title": "Software Requirements Analysis and User Stories",
+        "text": "Each screen and rule is written up as user stories with acceptance criteria, edge cases and data fields. This is what turns a prototype into a scope an engineering team can price."
+      },
+      {
+        "title": "Wireframes for Complex Workflows",
+        "text": "Approval chains, multi-step forms and role-based views mapped in grey boxes first, so logic problems surface before visual design starts."
+      },
+      {
+        "title": "Technical Proof of Concept for AI Features",
+        "text": "A small evaluation set built from your documents or tickets, run against candidate models, with outputs scored so you can judge if the feature is good enough to build."
+      },
+      {
+        "title": "Usability Testing With Your Target Users",
+        "text": "Moderated sessions with people who match your buyer, recorded and summarized into a ranked list of fixes."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Our Prototypes Survive Contact With Engineering",
+    "items": [
+      {
+        "title": "Engineers in the design room",
+        "text": "A tech lead reviews every flow, so nothing in the prototype is impossible or wildly expensive to build."
+      },
+      {
+        "title": "Real data, not lorem ipsum",
+        "text": "Prototypes use realistic records from your domain, which exposes layout and logic problems early."
+      },
+      {
+        "title": "Clear verdicts",
+        "text": "Every test ends with a written recommendation: build, change or stop."
+      },
+      {
+        "title": "Credited forward",
+        "text": "When the work runs as our discovery workshop, the fee is credited to the build if you continue with us."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Framing",
+      "text": "Goals, users, constraints and the assumptions that carry the most risk.",
+      "deliverable": "Ranked assumption list and test plan"
+    },
+    {
+      "title": "Wireframes",
+      "text": "Low-fidelity flows for the core journeys, reviewed in short sessions.",
+      "deliverable": "Approved wireframes"
+    },
+    {
+      "title": "Prototype and proof",
+      "text": "High-fidelity clickable prototype and any technical spike in parallel.",
+      "deliverable": "Figma prototype and proof of concept code"
+    },
+    {
+      "title": "User testing",
+      "text": "Moderated sessions with target users, then a findings review.",
+      "deliverable": "Findings report with ranked fixes"
+    },
+    {
+      "title": "Build plan",
+      "text": "Requirements, architecture and estimate for the first release.",
+      "deliverable": "Scope document and fixed estimate"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Figma"
+    },
+    {
+      "name": "FigJam"
+    },
+    {
+      "name": "Maze"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Fintech",
+    "EdTech"
+  ],
+  "pricing": {
+    "title": "What a Prototype Costs and Why",
+    "range": "",
+    "intro": "Prototyping is priced as a fixed piece of work, sized by how many flows and risks need testing.",
+    "paragraphs": [
+      "Most prototype work runs as our Product and AI Discovery Workshop, 2 or 4 weeks long, ending with scope, architecture and a fixed estimate for the build. The fee is credited to the build if you go ahead with us."
+    ],
+    "factors": [
+      {
+        "title": "Number of core flows",
+        "text": "Three key journeys take far less time than a full product walkthrough."
+      },
+      {
+        "title": "Fidelity needed",
+        "text": "Wireframes for an internal decision cost less than investor-ready high-fidelity screens."
+      },
+      {
+        "title": "Technical spikes",
+        "text": "AI accuracy tests or third-party API checks add engineering time."
+      },
+      {
+        "title": "User recruitment",
+        "text": "Reaching niche users, such as site supervisors or clinic managers, takes more effort than general consumers."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between a wireframe and a prototype?",
+      "a": "A wireframe is a static layout showing structure and content; a prototype links screens together so people can click through a flow. We usually wireframe first, then turn the approved wireframes into a clickable prototype."
+    },
+    {
+      "q": "Should we build a proof of concept or an MVP?",
+      "a": "Build a proof of concept when you are unsure something can work technically, and an MVP when you know it can and need to learn if people will use and pay for it. Many products need a short proof of concept before the MVP."
+    },
+    {
+      "q": "Can investors use the prototype in a pitch?",
+      "a": "Yes. High-fidelity Figma prototypes run on a phone or laptop and look like the product. We are clear with you about which parts are real and which are simulated."
+    },
+    {
+      "q": "Is the prototype code reused in the build?",
+      "a": "Design files and requirements carry straight into the build. Proof of concept code is written to answer a question quickly, so we reuse the parts that hold up and rewrite the rest properly."
+    },
+    {
+      "q": "Do we need to find the test users?",
+      "a": "It helps if you have customers or prospects willing to join. If not, we recruit participants who match your target user and agree the cost up front."
+    }
+  ],
+  "relatedSlugs": [
+    "discovery-workshop",
+    "ui-ux-design",
+    "mvp-development",
+    "custom-software-development"
+  ],
+  "finalCta": {
+    "title": "Test the Idea Before You Fund It",
+    "text": "Tell us what you want to build and what worries you most about it. We will design the prototype and tests that settle it.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Clickable prototype of your core flows in weeks",
+      "Discovery fee credited to the build if you continue"
+    ]
+  }
+}

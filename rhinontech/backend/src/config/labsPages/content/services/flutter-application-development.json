@@ -1,0 +1,276 @@
+{
+  "n": 23,
+  "type": "service",
+  "category": "services",
+  "slug": "flutter-application-development",
+  "nav": "Flutter Application Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Flutter App Development Services | Rhinon Labs",
+    "metaDesc": "One Dart codebase for iOS and Android, with platform channels where native code is needed. Flutter builds for startups and SaaS teams, code owned by you."
+  },
+  "hero": {
+    "title": "Flutter App Development Companies: One Codebase, Two App Stores",
+    "intro": "Flutter lets one team ship the same app to iPhone and Android from a single Dart codebase, with pixel-level control over the UI. It is a strong choice when both platforms need the same features at the same time. We will also tell you when it is the wrong choice, before you pay for anything.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One Dart codebase",
+        "text": "Features land on iOS and Android in the same release, tested once with shared widget tests."
+      },
+      {
+        "title": "Native where it counts",
+        "text": "Platform channels and existing plugins reach camera, Bluetooth and background services when Dart alone cannot."
+      },
+      {
+        "title": "Clear state structure",
+        "text": "Riverpod or Bloc, picked at the start and used consistently, so the app stays readable at 80 screens."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Flutter app published to both the App Store and Google Play under your accounts, the Dart source in your repository and a CI pipeline that builds both platforms."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups that need iOS and Android on day one with one budget, and SaaS companies that want a branded mobile client matching their web design."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release on both stores typically ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "Flutter engineers, a product designer, QA on iOS and Android devices, and a native iOS or Android engineer on call for platform-channel work."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, both store accounts, signing keys and all IP."
+    },
+    {
+      "title": "When not to use Flutter",
+      "text": "Apps built mainly around one platform's newest features, such as Apple widgets or watch apps, are often better built natively."
+    }
+  ],
+  "overview": {
+    "title": "What Our Flutter App Development Service Covers",
+    "paragraphs": [
+      "Our flutter app development service starts with a decision: is Flutter right for this product? It usually is when both platforms need the same feature set, the UI is custom rather than stock iOS or Material, and the team wants one codebase to maintain. It is less suited to apps that are mostly thin wrappers around platform features, or that must adopt each new iOS API on release day.",
+      "The flutter app development process we follow is built around shared tests. Widget tests cover screens, integration tests run critical flows on both an iPhone simulator and an Android emulator in CI, and golden image tests catch UI regressions when someone changes a theme value. Builds go to TestFlight and the Play internal track together every week.",
+      "For flutter app development for startups, the appeal is cost: one team, one backlog, two stores. We keep that advantage by avoiding platform-specific forks in the Dart code unless they are needed, and by checking every plugin's maintenance status, open issues and last release date before it goes into the pubspec file. A plugin abandoned by its author is a future rewrite."
+    ]
+  },
+  "workflow": {
+    "title": "How a Flutter Project Moves",
+    "steps": [
+      {
+        "title": "Plugin audit",
+        "text": "We list every device feature you need and check that a maintained plugin exists, or plan a platform channel."
+      },
+      {
+        "title": "Theme and components",
+        "text": "Your design system becomes a Flutter theme and widget library before screen work starts."
+      },
+      {
+        "title": "Weekly dual builds",
+        "text": "Each week's slice ships to TestFlight and the Play internal track at the same time."
+      },
+      {
+        "title": "Store launch",
+        "text": "Listings, privacy forms and review for both stores are handled in one release window."
+      }
+    ],
+    "banner": {
+      "text": "Not sure whether Flutter or native suits your app? We will give you a straight answer on a call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Working With a Flutter Mobile App Development Company",
+    "items": [
+      {
+        "title": "What the Best Flutter App Development Company Checks First",
+        "text": "Before writing screens, we confirm every hardware and SDK dependency has a stable Flutter plugin or a clear native bridge. That one check prevents the most common late surprise in Flutter projects."
+      },
+      {
+        "title": "Flutter Mobile Application Development Company Builds for iOS and Android",
+        "text": "Shared business logic and UI in Dart, with adaptive touches where users expect platform behavior, such as back gestures on Android and Cupertino-style pickers on iOS."
+      },
+      {
+        "title": "Custom Flutter App Development With Platform Channels",
+        "text": "When a feature needs native code, such as a vendor's Bluetooth SDK or a background location service, we write the Swift and Kotlin side and expose a small, typed API to Dart using Pigeon."
+      },
+      {
+        "title": "Offline Storage and Sync",
+        "text": "Drift or Isar for local data, with a sync queue that survives app restarts. Field and inspection apps keep working without signal and upload when the connection returns."
+      },
+      {
+        "title": "Flutter Web and Desktop Where It Fits",
+        "text": "Some admin or kiosk screens can reuse the same Flutter code on web or desktop. We will say plainly when a separate Next.js admin panel is the better tool."
+      },
+      {
+        "title": "Rescue and Upgrade of Existing Flutter Apps",
+        "text": "Apps stuck on old Flutter versions or null-unsafe code get migrated, their plugins updated and their state management cleaned up so new features stop breaking old ones."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Choose Us for Flutter",
+    "items": [
+      {
+        "title": "Honest platform advice",
+        "text": "We recommend native or React Native when they fit better, even if it means a smaller Flutter project."
+      },
+      {
+        "title": "Native engineers on hand",
+        "text": "Swift and Kotlin skills sit in the same team, so platform channels don't become a bottleneck."
+      },
+      {
+        "title": "Tests on both platforms",
+        "text": "CI runs integration tests on iOS and Android for every merge, not just on one emulator."
+      },
+      {
+        "title": "Backend included",
+        "text": "The same team can build the Node.js or Python API and PostgreSQL schema the app depends on."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We confirm Flutter is the right fit, audit plugins and fix the first-release scope.",
+      "deliverable": "Platform decision, plugin list and fixed estimate"
+    },
+    {
+      "title": "Design system",
+      "text": "Figma designs converted into a Flutter theme and reusable widgets.",
+      "deliverable": "Theme, widget library and prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly slices in Dart with widget and integration tests.",
+      "deliverable": "Weekly builds on both stores' test tracks"
+    },
+    {
+      "title": "Launch",
+      "text": "Store listings, privacy declarations and review on iOS and Android.",
+      "deliverable": "Live apps in your store accounts"
+    },
+    {
+      "title": "Support",
+      "text": "Flutter SDK upgrades, plugin updates, crash fixes and new features.",
+      "deliverable": "Upgrade log and monthly health report"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Dart"
+    },
+    {
+      "name": "Riverpod"
+    },
+    {
+      "name": "Bloc"
+    },
+    {
+      "name": "Drift"
+    },
+    {
+      "name": "Pigeon"
+    },
+    {
+      "name": "Firebase"
+    },
+    {
+      "name": "Codemagic"
+    },
+    {
+      "name": "Fastlane"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "SaaS",
+    "HealthTech SaaS",
+    "Field services"
+  ],
+  "pricing": {
+    "title": "What Drives the Cost of a Flutter App",
+    "range": "",
+    "intro": "Flutter can save money compared with two native builds, but only if the app suits it. After discovery we give you a fixed price for both platforms.",
+    "paragraphs": [
+      "Cost follows the number of flows, the amount of native code behind platform channels, and whether we are also building the backend. A shared UI with standard plugins is the efficient case. Heavy native integrations narrow the savings.",
+      "Dedicated Flutter developers are also available from $23 per hour with no minimum commitment, if you want to extend your own team."
+    ],
+    "factors": [
+      {
+        "title": "Native bridges",
+        "text": "Each platform channel means Swift and Kotlin code to write and test."
+      },
+      {
+        "title": "Custom UI",
+        "text": "Complex animations and custom charts take longer than standard components."
+      },
+      {
+        "title": "Offline needs",
+        "text": "Local storage and conflict handling add work across both platforms."
+      },
+      {
+        "title": "Backend scope",
+        "text": "A new API, admin panel or integrations often match the app in effort."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is Flutter good enough for a production app?",
+      "a": "Yes, for most business and consumer apps with custom UI. It compiles to native code and renders its own widgets, so performance is close to native for typical screens. We check your specific features before recommending it."
+    },
+    {
+      "q": "Flutter or React Native?",
+      "a": "Pick Flutter when you want full control of the UI and one look across platforms; pick React Native when your team already writes React and TypeScript or you want to share code with a web app. Both can reach native code when needed."
+    },
+    {
+      "q": "Can Flutter access Bluetooth, camera and GPS?",
+      "a": "Yes, through plugins for common features and platform channels for anything custom. We list each device feature in discovery and confirm how it will be reached."
+    },
+    {
+      "q": "Will the app look like an iPhone app on iOS?",
+      "a": "It will look like your brand on both platforms, with platform-appropriate behavior for navigation, gestures and pickers. If you want a fully stock iOS look, a native build may suit better."
+    },
+    {
+      "q": "Can you take over our existing Flutter code?",
+      "a": "Yes. We start with a review of the Flutter version, plugins and state management, then fix the build and plan upgrades before adding features."
+    }
+  ],
+  "relatedSlugs": [
+    "native-application-development",
+    "android-application-development",
+    "iphone-application-development",
+    "mvp-development"
+  ],
+  "finalCta": {
+    "title": "Find Out If Flutter Fits Your App",
+    "text": "Send us your feature list. We will check it against Flutter's plugin ecosystem and come back with a recommendation and a fixed estimate.",
+    "bullets": [
+      "One codebase, both app stores",
+      "Native code where Flutter needs help",
+      "Source, store accounts and IP owned by you"
+    ]
+  }
+}

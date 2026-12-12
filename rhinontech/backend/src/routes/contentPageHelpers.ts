@@ -46,7 +46,7 @@ export const DEFAULT_SHARED_SETTINGS = {
     linkedin: "https://www.linkedin.com/in/prabhatpatra/",
     bio: "Founder & Product Builder at Rhinon Labs and Rhinon Tech.",
   },
-  trustBadges: ["HIPAA Ready", "GDPR Compliant", "NDA First", "100% IP Ownership"],
+  trustBadges: ["NDA First", "Client-Owned Code", "Weekly Staging Demos"],
   defaultHow: [
     { title: "Discovery & Scope", text: "We map your workflows, architecture, and fixed timeline in 48 hours." },
     { title: "Design & Prototype", text: "Interactive Figma flows and system architecture signed off before coding." },
@@ -54,7 +54,7 @@ export const DEFAULT_SHARED_SETTINGS = {
     { title: "Launch & Scale", text: "Zero-downtime deployment, monitoring, and dedicated post-launch support." },
   ],
   defaultAfterLaunch: {
-    watch: ["99.9% uptime SLA monitoring", "Real-time error & latency alerts", "Security & dependency patching"],
+    watch: ["Uptime monitoring", "Real-time error & latency alerts", "Security & dependency patching"],
     ship: ["Bi-weekly feature iterations", "Performance & query optimization", "New AI workflow integrations"],
   },
   offices: [

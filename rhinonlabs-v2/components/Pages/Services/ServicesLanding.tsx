@@ -45,7 +45,7 @@ const faqs = [
   ['Do you build for regulated industries?', 'We design for the security and privacy requirements of your product, including healthcare and financial workflows. We agree on controls and responsibilities during scoping.'],
 ];
 
-export default function ServicesLanding({ caseStudies }: { caseStudies: CaseStudy[] }) {
+export default function ServicesLanding({ heading, caseStudies }: { heading: string; caseStudies: CaseStudy[] }) {
   return (
     <div className="overflow-hidden bg-white text-[#0B0F19]">
       <section className="relative isolate px-5 pb-14 pt-16 sm:pb-20 sm:pt-24">
@@ -53,7 +53,7 @@ export default function ServicesLanding({ caseStudies }: { caseStudies: CaseStud
         <div className="mx-auto max-w-7xl">
           <div className="max-w-4xl">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#DDE4FF] bg-white/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]"><Sparkles size={14}/> Product engineering services</div>
-            <h1 className="max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.045em] sm:text-6xl lg:text-7xl">AI and software development services, <span className="text-[#1C2BFF]">built around your goals.</span></h1>
+            <h1 className="max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.045em] sm:text-6xl lg:text-7xl">{heading}</h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[#4A5670]">One senior team for AI, mobile, web, cloud and QA. Clear scope, a fixed price before the build, and ownership of the work we create together.</p>
             <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center"><Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#1C2BFF] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#1522D9]">Get a fixed-price estimate <ArrowUpRight size={17}/></Link><span className="text-sm text-[#6B7891]">A senior engineer will follow up about your project.</span></div>
           </div>

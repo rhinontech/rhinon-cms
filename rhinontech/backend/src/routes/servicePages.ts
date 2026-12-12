@@ -24,7 +24,7 @@ const asString = (v: unknown): string | undefined => (typeof v === "string" && v
 
 /** Site paths that render a service page: /services/:slug, the top-level /:slug, and the index. */
 function servicePaths(category: string, slug: string): string[] {
-  return [`/${slug}`, `/${category}/${slug}`, "/services"];
+  return [`/${slug}`, `/${category}/${slug}`, "/services", "/sitemap.xml"];
 }
 
 /** Shared settings/projects/testimonials feed every service page, so refresh them all. */
@@ -62,7 +62,7 @@ async function buildSharedForSlug(slug: string, relatedSlugs: string[] = []) {
 
   const related = relatedRows.map((r) => {
     const json = r.toJSON();
-    const href = `/${json.slug}`;
+    const href = json.category === "ai-ml" ? `/${json.slug}` : `/services/${json.slug}`;
     return {
       slug: json.slug,
       href,

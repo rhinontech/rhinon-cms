@@ -1,3 +1,5 @@
+import keywordPages from "@/data/keywordPages.json";
+import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
 import { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Calculator, ListChecks } from "lucide-react";
@@ -8,7 +10,7 @@ import { ToolFaqAccordion } from "@/components/Tools/ToolFaqAccordion";
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
 
 export const metadata: Metadata = {
-  title: "Free Tools for Founders & Small Teams",
+  ...keywordMetadata("/tools"),
   description:
     "Free calculators and generators to help you automate onboarding, measure CRM ROI, and scale your operations without adding headcount.",
   alternates: { canonical: `${SITE_URL}/tools` },
@@ -69,6 +71,7 @@ export default function ToolsPage() {
   };
 
   return (
+    <>
     <div className="landing-polish relative flex flex-col text-[#0B0F19] selection:bg-[#1c2bff]/20 overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
@@ -80,10 +83,7 @@ export default function ToolsPage() {
             <span className="w-2 h-2 rounded-full bg-[#1C2BFF]" />
             <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tools</span>
           </div>
-          <h1 className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-[#0B0F19] mb-6">
-            Tools for founders &amp; <br className="hidden sm:block" />
-            <span className="serif-accent font-normal text-[1.08em]">small teams</span>
-          </h1>
+          <h1 className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-[#0B0F19] mb-6">{keywordPages["/tools"].heading}</h1>
           <p className="text-[#4A5670] text-center sm:text-lg max-w-2xl bg-white/65 backdrop-blur-[2px] rounded-xl px-4 py-1">
             Free calculators and generators to help you automate operations, measure ROI, and make faster decisions — no login required.
           </p>
@@ -202,5 +202,7 @@ export default function ToolsPage() {
         </div>
       </section>
     </div>
+      <KeywordGuide path="/tools" />
+    </>
   );
 }

@@ -1,0 +1,270 @@
+{
+  "n": 41,
+  "type": "service",
+  "category": "services",
+  "slug": "internal-tools-development",
+  "nav": "Internal Tools Development",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Enterprise App Development Services for Ops Teams | Rhinon Labs",
+    "metaDesc": "Internal tools that replace spreadsheets and copy-paste: ops consoles, employee portals, approval flows and custom admin tools. For growing SMBs and SaaS teams."
+  },
+  "hero": {
+    "title": "Enterprise Application Development Services for the Tools Your Team Runs On",
+    "intro": "Every growing company runs on a hidden layer of spreadsheets, shared inboxes and copy-paste between tabs. That layer works until it does not: a formula breaks, a status is missed, nobody knows which version is current. We replace it with internal tools built around how your team actually works, with proper permissions, history and integrations.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Start from the spreadsheet",
+        "text": "We study the sheets and inboxes you use today and turn them into screens with rules."
+      },
+      {
+        "title": "One source of truth",
+        "text": "Data entered once, linked to your other systems, with a full change history."
+      },
+      {
+        "title": "Built for staff speed",
+        "text": "Keyboard shortcuts, bulk actions and saved views for people who use the tool all day."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A web-based internal tool with role-based access, audit history, integrations to your existing systems and dashboards for managers, deployed to your own cloud account."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Operations, finance, HR and support teams at SMBs and SaaS companies whose daily work runs through spreadsheets, email threads or a low-code app that has hit its limits."
+    },
+    {
+      "title": "Timeline",
+      "text": "The first tool covering one workflow usually ships in 4 to 8 weeks, then grows one workflow at a time."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a full-stack engineer and a designer who sits with your staff to watch how the work happens today."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, database and cloud account. There are no per-seat licences, so adding staff costs nothing extra."
+    },
+    {
+      "title": "Sign-in and access",
+      "text": "Single sign-on with Google Workspace or Microsoft Entra ID, roles mapped to your teams, and an audit log of who changed what."
+    }
+  ],
+  "overview": {
+    "title": "Internal Tools Development for Work That Lives in Spreadsheets",
+    "paragraphs": [
+      "A good internal tool is boring in the best way. Staff open it, see the queue of work assigned to them, act on it in a few clicks, and move on. Behind that are the parts spreadsheets cannot give you: validation that stops bad data at entry, permissions so a contractor sees only their jobs, a history of every change, and automatic hand-offs to the next person.",
+      "We start by sitting with the people who do the work. The real process is usually different from the documented one, with side sheets, sticky notes and messages to a colleague who knows the exception. Those exceptions become rules in the tool, and the colleague stops being a single point of failure.",
+      "Typical builds include employee portal development for leave, expenses and documents, custom admin tools for support and finance teams, and operations consoles that pull data from your CRM, accounting and project systems into one screen. Each one starts small, usually a single queue or approval flow, and earns the next workflow by being used every day."
+    ]
+  },
+  "workflow": {
+    "title": "What a Day Looks Like After the Tool Goes Live",
+    "steps": [
+      {
+        "title": "Work arrives",
+        "text": "New requests come in from a form, an email parser or another system, and land in the right queue."
+      },
+      {
+        "title": "Someone owns it",
+        "text": "Each item is assigned by rule, with a due date and the context needed to act."
+      },
+      {
+        "title": "Approvals happen in place",
+        "text": "Managers approve from the tool or a notification, and the decision is logged."
+      },
+      {
+        "title": "Managers see the picture",
+        "text": "Dashboards show backlog, ageing and throughput without anyone building a report."
+      }
+    ],
+    "banner": {
+      "text": "Share the spreadsheet your team cannot live without. We will show you what it looks like as a tool.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Back Office Software Development We Take On",
+    "items": [
+      {
+        "title": "Internal Tools for Startups Outgrowing Spreadsheets",
+        "text": "Onboarding trackers, customer success consoles and billing adjustments for teams of a few people. Simple enough to build in weeks, structured enough to survive your next hires."
+      },
+      {
+        "title": "Operations Management Software Development for Office and Field",
+        "text": "Job scheduling, dispatch, inspections, inventory and purchase requests with mobile-friendly screens for staff away from a desk. Status changes in the field update the office view at once."
+      },
+      {
+        "title": "Internal Tool Builder Alternatives: When Retool or Airtable Stops Fitting",
+        "text": "Low-code builders are great for a first version. When per-seat pricing, performance on large tables or complex permissions start to hurt, we rebuild the tool as owned code and migrate your data."
+      },
+      {
+        "title": "Employee Portals",
+        "text": "Leave, expenses, payslips, policies and document requests in one place, linked to your HR and payroll systems through their APIs."
+      },
+      {
+        "title": "Finance and Approval Tools",
+        "text": "Purchase orders, vendor onboarding and spend approvals with thresholds by amount and department, synced to your accounting system."
+      },
+      {
+        "title": "AI Assistants Inside Internal Tools",
+        "text": "Drafted replies, document extraction and search over internal records, with staff confirming each change before it is saved."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Ops Teams Like Working With Us",
+    "items": [
+      {
+        "title": "We watch the work",
+        "text": "Designers shadow your staff before designing screens, so the tool matches the real process."
+      },
+      {
+        "title": "No per-seat cost",
+        "text": "Owned code means growing headcount does not grow a licence bill."
+      },
+      {
+        "title": "Data migration included",
+        "text": "We clean and import your existing spreadsheets so day one starts with real data."
+      },
+      {
+        "title": "Small, frequent releases",
+        "text": "Weekly demos on staging let staff try changes early and tell us what is wrong."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Shadowing sessions, a review of spreadsheets and inboxes, and a list of systems to connect.",
+      "deliverable": "Process map, scope and a fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Wireframes of queues, forms and dashboards tested with the people who will use them.",
+      "deliverable": "Approved screens and data model"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly increments on staging with SSO, roles and audit history from the start.",
+      "deliverable": "Working tool on staging"
+    },
+    {
+      "title": "Migration and training",
+      "text": "Existing data imported, short training sessions recorded for new staff.",
+      "deliverable": "Migrated data and training videos"
+    },
+    {
+      "title": "Launch and iterate",
+      "text": "Go live with one team first, then roll out wider and keep improving from feedback.",
+      "deliverable": "Live tool and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Prisma"
+    },
+    {
+      "name": "shadcn/ui"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Microsoft Entra ID"
+    },
+    {
+      "name": "n8n"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Professional Services",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "What Determines the Cost of an Internal Tool",
+    "range": "",
+    "intro": "Internal tools are priced as fixed-scope builds, one workflow at a time.",
+    "paragraphs": [
+      "A single queue with a form and a dashboard is a small project. A tool that covers several departments, syncs with four systems and needs offline field use is a larger one. Discovery settles which workflows come first and gives you a fixed estimate for them."
+    ],
+    "factors": [
+      {
+        "title": "Number of workflows",
+        "text": "Each workflow adds forms, rules, queues and tests."
+      },
+      {
+        "title": "Integrations",
+        "text": "Pulling data from CRM, accounting or HR systems adds connector work."
+      },
+      {
+        "title": "Permission complexity",
+        "text": "Department, location and record-level access take more design than simple admin and user roles."
+      },
+      {
+        "title": "Data migration",
+        "text": "Messy spreadsheets with years of history need cleaning before import."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we build an internal tool or use Retool?",
+      "a": "Use Retool or a similar builder for a quick first version with a handful of users. Build owned code when seat costs, performance, complex permissions or the need for a polished experience outweigh the speed of low-code."
+    },
+    {
+      "q": "Can you move us off Airtable without losing data?",
+      "a": "Yes. We export bases, map them to a proper relational schema, clean duplicates and import them, then run both systems briefly so your team can check the numbers."
+    },
+    {
+      "q": "Will the tool work on phones?",
+      "a": "Yes. Screens are responsive, and for field staff we can add offline support or a companion mobile app when the work needs it."
+    },
+    {
+      "q": "How do you handle permissions?",
+      "a": "Users sign in through your Google or Microsoft account, roles map to your teams, and access can be limited by department, location or individual record."
+    },
+    {
+      "q": "Can we change the tool ourselves later?",
+      "a": "Yes. The code is yours, written in mainstream TypeScript and documented for a developer to pick up, and we can keep making changes under a support plan if you prefer."
+    }
+  ],
+  "relatedSlugs": [
+    "admin-panel-development",
+    "workflow-automation",
+    "internal-dashboards",
+    "api-integration"
+  ],
+  "finalCta": {
+    "title": "Turn Your Busiest Spreadsheet Into a Tool",
+    "text": "Send us the sheet or process that causes the most errors. We will map it and quote the first version.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "No per-seat licence fees, ever",
+      "You own the code, data and cloud account"
+    ]
+  }
+}

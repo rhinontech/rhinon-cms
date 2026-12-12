@@ -1,0 +1,117 @@
+{
+  "n": 138,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "hugging-face-development-services",
+  "nav": "Hugging Face Development",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "Hugging Face Development Services | Rhinon Labs",
+    "metaDesc": "Hugging Face engineering for product teams: small task models, embeddings, LoRA fine-tuning and Inference Endpoints or self-hosted TGI in your cloud."
+  },
+  "hero": {
+    "title": "Hugging Face Development Company for Task-Sized Models",
+    "intro": "Not every AI feature needs a frontier model. A 300MB classifier or embedding model from the Hub can be faster, cheaper and easier to control than a general chat API. We build Hugging Face solutions that pick the right model, fine-tune it on your examples and serve it from your own cloud.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Right-sized models", "text": "Classifiers, embedders and rerankers sized to the job instead of a large model for everything." },
+      { "title": "Trained on your labels", "text": "LoRA and full fine-tunes on your examples, measured against a held-out test set." },
+      { "title": "Served where you choose", "text": "Inference Endpoints, TGI or TEI containers, or CPU inference with ONNX." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A chosen or fine-tuned model in your private Hub repository, a serving endpoint, an evaluation report and code that calls it from your product." },
+    { "title": "Who it is for", "text": "Product teams with high-volume, narrow tasks such as tagging, routing, extraction or search, where per-call API costs add up quickly." },
+    { "title": "Timeline", "text": "Picking and deploying an existing model can take a few weeks. A fine-tuned model with labelling and evaluation typically fits in 4 to 10 weeks." },
+    { "title": "Team", "text": "An ML engineer who trains and evaluates models, and a backend engineer who wires the endpoint into your app." },
+    { "title": "Ownership", "text": "Model weights, datasets, training code and Hub organisation accounts all belong to you." },
+    { "title": "Licensing", "text": "We check each model's license on the Hub, such as Apache 2.0, MIT or a custom community license, before it goes near production." }
+  ],
+  "overview": {
+    "title": "Hugging Face Consulting for Picking the Right Model",
+    "paragraphs": [
+      "The Hub has hundreds of thousands of models, and most of them are not what you need. We shortlist candidates by task, size, license and language, then test three or four on a sample of your real data. For a support team that means routing tickets. For a construction app it might be tagging site photos or pulling fields from delivery notes. The output is a table of accuracy, latency and cost per thousand calls, so the choice is obvious.",
+      "Hugging Face for startups often means moving one expensive API call to a small hosted model. If you are paying a large model to classify every incoming email or embed every document, a fine-tuned DistilBERT or a sentence-transformers model can do the same job on a single GPU or even CPU. You keep the large model for the tasks that need reasoning."
+    ]
+  },
+  "workflow": {
+    "title": "From Hub Model to Production Endpoint",
+    "steps": [
+      { "title": "Task and data", "text": "We define the task, collect a few hundred labelled examples and set the metric that matters." },
+      { "title": "Shortlist and test", "text": "Candidate models run against your examples, with results in a shared notebook." },
+      { "title": "Fine-tune if needed", "text": "PEFT or full fine-tuning with Transformers and TRL, tracked so every run is reproducible." },
+      { "title": "Serve and monitor", "text": "The model goes behind an endpoint with logging, drift checks and a rollback path." }
+    ],
+    "banner": { "text": "Paying a chat model to do classification at scale? Let us price the alternative.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Hugging Face for Business Products and Internal Tools",
+    "items": [
+      { "title": "Hugging Face Use Cases We Build", "text": "Text classification and routing, named entity extraction from documents, embeddings for semantic search, reranking for retrieval pipelines, Whisper transcription and image classification. Each one is measured against your labelled data." },
+      { "title": "Fine-Tuning With Transformers and PEFT", "text": "LoRA adapters or full fine-tunes on your labelled examples, with training runs logged and a frozen test set that never leaks into training." },
+      { "title": "Hugging Face Development Cost Breakdown", "text": "Cost is mostly labelling time, training compute and serving. We show GPU hours for training, the hourly price of the endpoint you choose, and how that compares with your current API spend." },
+      { "title": "Hugging Face Architecture for Serving", "text": "Dedicated Inference Endpoints in your chosen cloud and region, Text Generation Inference or Text Embeddings Inference containers on your own infrastructure, or ONNX models on CPU behind a simple API. Autoscaling and scale-to-zero are set to match your traffic." },
+      { "title": "Private Hub and Dataset Management", "text": "A private organisation on the Hub with access tokens per environment, versioned datasets and model cards that record training data, metrics and known limits." },
+      { "title": "Demos and Internal Review Apps", "text": "Gradio apps or private Spaces where your team can try the model on their own inputs and flag bad outputs before launch." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Choose Us for Hugging Face Work",
+    "items": [
+      { "title": "Measurement first", "text": "Every model choice comes with numbers on your data, not just a leaderboard rank." },
+      { "title": "Small when it works", "text": "We will push back if a large model is being used for a job a small one handles well." },
+      { "title": "Reproducible training", "text": "Data versions, hyperparameters and code are tracked, so any model can be rebuilt." },
+      { "title": "Production habits", "text": "CI/CD, monitoring and a rollback path ship with the model, not after it." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We define tasks, inspect your data and decide whether an existing model may be enough.", "deliverable": "Task spec, data plan and fixed estimate" },
+    { "title": "Labelling and baseline", "text": "We set up labelling, build a test set and measure off-the-shelf models.", "deliverable": "Baseline evaluation report" },
+    { "title": "Training", "text": "Fine-tuning runs are tracked and compared, with weekly demos of results.", "deliverable": "Trained model in your private repository" },
+    { "title": "Deployment", "text": "We deploy to the serving option you chose and integrate it with your app.", "deliverable": "Production endpoint and client code" },
+    { "title": "Monitoring and support", "text": "We watch accuracy and drift, retrain when needed and handle maintenance.", "deliverable": "Monitoring dashboard and runbook" }
+  ],
+  "tech": [
+    { "name": "Hugging Face Hub" },
+    { "name": "Transformers" },
+    { "name": "PEFT" },
+    { "name": "TRL" },
+    { "name": "sentence-transformers" },
+    { "name": "Text Generation Inference" },
+    { "name": "Text Embeddings Inference" },
+    { "name": "Inference Endpoints" },
+    { "name": "ONNX Runtime" },
+    { "name": "Gradio" },
+    { "name": "PyTorch" },
+    { "name": "AWS" }
+  ],
+  "industries": ["B2B SaaS", "Construction", "HealthTech SaaS", "Ecommerce"],
+  "pricing": {
+    "title": "What a Hugging Face Project Costs",
+    "range": "",
+    "intro": "Most of the cost sits in data preparation and serving, not in the model download.",
+    "paragraphs": [
+      "You get a fixed estimate after discovery, with the discovery fee credited to the build. We also estimate monthly serving costs for the endpoint option you choose."
+    ],
+    "factors": [
+      { "title": "Labelled data", "text": "If you already have labelled examples, the project moves faster. If not, labelling becomes a real line item." },
+      { "title": "Model size", "text": "Smaller models train faster and serve on cheaper hardware, sometimes CPU only." },
+      { "title": "Serving option", "text": "Managed Inference Endpoints bill per hour of compute, while self-hosting moves that cost to your own instances and operations." },
+      { "title": "Retraining cadence", "text": "Tasks where categories change often need scheduled retraining and more monitoring." }
+    ]
+  },
+  "faqs": [
+    { "q": "Do we need a GPU to run Hugging Face models?", "a": "Not always. Many classifiers and embedding models run well on CPU, especially after ONNX conversion. Generative models usually need a GPU." },
+    { "q": "Can we keep our models private?", "a": "Yes. Models and datasets live in a private Hub organisation or only in your own storage, with access tokens scoped per environment." },
+    { "q": "How much labelled data do we need?", "a": "For many classification tasks, a few hundred to a few thousand good examples per class is a workable start. We test early to see whether more data actually helps." },
+    { "q": "Can a Hugging Face model replace our OpenAI calls?", "a": "For narrow, repetitive tasks it often can. For open-ended reasoning or writing, a large model usually still wins, so we split the work between them." },
+    { "q": "Who owns a model we fine-tune together?", "a": "You do. The weights, training code and data stay in your accounts, subject to the base model's license terms." }
+  ],
+  "relatedSlugs": ["open-source-llm-development-services", "deepseek-integration-services", "amazon-bedrock-development-services", "openai-consulting-services"],
+  "finalCta": {
+    "title": "Find the Smallest Model That Does the Job",
+    "text": "Send us the task and a sample of your data. We will test a shortlist of models and come back with numbers and a fixed estimate.",
+    "bullets": ["Models measured on your own examples", "Serving in your cloud and region", "Weights, data and code owned by you"]
+  }
+}

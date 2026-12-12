@@ -23,12 +23,11 @@ interface HeroShowcaseProps {
 }
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
-const HERO_LINES = ['AI-native engineering.', 'Ship in weeks.'];
 /** Line set in rhinonlabs' italic serif accent (blue gradient). */
 const ACCENT_LINE = 1;
 const SHOWCASE_INTERVAL_MS = 6000;
 
-export function HeroShowcase({ onNavigateContact, onOpenScheduler }: HeroShowcaseProps) {
+export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: HeroShowcaseProps & { heading: string }) {
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroProgress } = useScroll({
     target: heroRef,
@@ -76,7 +75,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler }: HeroShowcas
             </motion.p>
 
             <h1 className="font-display text-5xl sm:text-6xl xl:text-[4rem] font-extrabold tracking-[-0.04em] leading-[1.02] text-[#0B0F19]">
-              {HERO_LINES.map((line, lineIdx) => (
+              {[heading, "Ship in weeks."].map((line, lineIdx) => (
                 <span key={line} className="block">
                   {line.split(' ').map((word, i) => {
                     const delay = 0.08 + wordIdx++ * 0.07;

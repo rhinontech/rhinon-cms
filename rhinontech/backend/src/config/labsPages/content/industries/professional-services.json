@@ -1,0 +1,268 @@
+{
+  "n": 87,
+  "type": "industry",
+  "category": null,
+  "slug": "professional-services",
+  "nav": "Professional Services",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Consulting Firms IT and AI Automation | Rhinon Labs",
+    "metaDesc": "Client portals, onboarding automation and AI assistants for consulting firms, agencies and accounting practices, built around time, scope and billing."
+  },
+  "hero": {
+    "title": "Artificial Intelligence Consulting Service for Firms That Bill by the Hour",
+    "intro": "Consultancies, agencies, law and accounting practices lose margin in the gaps: intake forms retyped into the PSA, status emails written by hand, timesheets chased on Friday. We build portals, automations and AI assistants that close those gaps without changing how your partners sell.",
+    "pillars": [
+      {
+        "title": "Utilization first",
+        "text": "Automations target the non-billable hours your team logs today."
+      },
+      {
+        "title": "Client-facing polish",
+        "text": "Portals and status pages your clients actually open."
+      },
+      {
+        "title": "Partner approval",
+        "text": "AI drafts proposals and updates; a person sends them."
+      }
+    ],
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Working software for one or two firm workflows, such as intake to engagement letter, or timesheet to invoice, plus the screens your staff and clients use."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Consulting firms, marketing and creative agencies, accounting and bookkeeping practices, legal and recruitment firms with 10 to a few hundred staff."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused workflow typically ships in 4 to 10 weeks, after a short discovery to map your current tools."
+    },
+    {
+      "title": "Team",
+      "text": "A full-stack engineer, an automation or AI engineer, and a designer for the client portal."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the automations, the prompts and every account they run in."
+    },
+    {
+      "title": "Integrations",
+      "text": "HubSpot, Pipedrive, Harvest, Toggl, ClickUp, Asana, Xero, QuickBooks, DocuSign, Google Workspace and Microsoft 365."
+    }
+  ],
+  "overview": {
+    "title": "Software for Professional Services Firms That Sell Time and Expertise",
+    "paragraphs": [
+      "Your work starts as a proposal, turns into an engagement, gets delivered as tasks and hours, and ends as an invoice. Software for professional services firms has to follow that thread: the scope in the signed SOW should match the project plan, which should match the hours logged, which should match what the client is billed. When those live in four disconnected tools, partners spend evenings reconciling them.",
+      "A professional services client portal is often the fastest win. Clients upload documents, sign engagement letters, see project status and pay invoices in one place, so your team stops chasing email threads. Behind it, service business automation moves data between CRM, project tools and accounting so nobody retypes a client name twice."
+    ]
+  },
+  "workflow": {
+    "title": "From Signed Proposal to Paid Invoice",
+    "steps": [
+      {
+        "title": "Intake",
+        "text": "A web form or CRM deal creates the client, conflicts check and engagement letter draft."
+      },
+      {
+        "title": "Kickoff",
+        "text": "Signing triggers project setup, folders, channels and the client portal invite."
+      },
+      {
+        "title": "Delivery",
+        "text": "Time and task updates roll up into a weekly status note drafted for the account lead."
+      },
+      {
+        "title": "Billing",
+        "text": "Approved hours become a draft invoice in Xero or QuickBooks for finance to review."
+      }
+    ],
+    "banner": {
+      "text": "Show us how a client moves through your firm today. We will mark where the hours leak.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Professional Services Automation",
+    "items": [
+      {
+        "title": "Client Onboarding Automation",
+        "text": "New clients complete one intake form; the system creates CRM records, runs a conflicts or KYC check, generates the engagement letter and sends it for e-signature."
+      },
+      {
+        "title": "Consulting Firm Workflow Automation",
+        "text": "Status reports, resourcing requests and change orders move through defined steps, with AI drafting the text and a manager approving it."
+      },
+      {
+        "title": "Agency Project Management Software",
+        "text": "Custom views over ClickUp, Asana or your own database that show retainers, burn against budget and overdue approvals per client."
+      },
+      {
+        "title": "Proposal and SOW Drafting",
+        "text": "An AI assistant drafts proposals from your past SOWs and rate cards, and a partner edits and approves before anything goes out."
+      },
+      {
+        "title": "Timesheet and Billing Sync",
+        "text": "Hours from Harvest or Toggl are checked against the engagement budget and pushed to invoicing, with exceptions flagged for review."
+      },
+      {
+        "title": "Knowledge Search for Consultants",
+        "text": "Search across past deliverables and methods with access controlled by client and team, so confidential work stays walled off."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Firms Choose Us",
+    "items": [
+      {
+        "title": "We know billable logic",
+        "text": "Rates, retainers, write-offs and WIP are modelled properly, not bolted on."
+      },
+      {
+        "title": "Client confidentiality",
+        "text": "Data is partitioned per client with role-based access and audit logs."
+      },
+      {
+        "title": "Approval before send",
+        "text": "Nothing reaches a client without a person approving it."
+      },
+      {
+        "title": "Use what you have",
+        "text": "We extend your current PSA and accounting tools before suggesting new ones."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Shadow the intake, delivery and billing steps and list the tools involved.",
+      "deliverable": "Workflow map and priorities"
+    },
+    {
+      "title": "Design",
+      "text": "Portal screens and automation flows are drafted with partners.",
+      "deliverable": "Prototype and flow diagrams"
+    },
+    {
+      "title": "Build",
+      "text": "Automations, integrations and portal are built with weekly demos.",
+      "deliverable": "Staging release"
+    },
+    {
+      "title": "Pilot",
+      "text": "One practice group or client segment runs on the new flow.",
+      "deliverable": "Pilot feedback log"
+    },
+    {
+      "title": "Rollout",
+      "text": "Firm-wide launch, training notes and support.",
+      "deliverable": "Live system and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "Xero API"
+    },
+    {
+      "name": "DocuSign"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    }
+  ],
+  "industries": [
+    "Consulting",
+    "Marketing Agencies",
+    "Accounting",
+    "Legal",
+    "Recruitment"
+  ],
+  "pricing": {
+    "title": "What Firm Automation Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each automation is priced by the systems it touches and the approvals it needs.",
+    "paragraphs": [
+      "A single intake-to-engagement-letter flow sits at the lower end. A full client portal with billing sync and AI drafting is priced as a product build after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Number of tools",
+        "text": "Each CRM, PSA or accounting connection adds mapping and testing."
+      },
+      {
+        "title": "Client portal scope",
+        "text": "Document exchange, payments and status pages each add screens."
+      },
+      {
+        "title": "AI drafting",
+        "text": "Proposal and status drafting need evaluation against your past documents."
+      },
+      {
+        "title": "Data separation",
+        "text": "Strict per-client walls add access control work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need to replace our PSA or CRM?",
+      "a": "Usually not. We connect and extend what you have and only suggest a replacement when a tool blocks the workflow."
+    },
+    {
+      "q": "Can AI write client deliverables?",
+      "a": "It drafts proposals, status notes and summaries from your material, and a person edits and approves them."
+    },
+    {
+      "q": "How is client confidentiality handled?",
+      "a": "Data is separated per client with role-based access, encryption and audit logs; the scope is agreed in writing."
+    },
+    {
+      "q": "Can clients pay through the portal?",
+      "a": "Yes, via Stripe or your accounting tool's payment links, with status synced back to the invoice."
+    },
+    {
+      "q": "How long before staff see time savings?",
+      "a": "The first workflow usually goes live within 4 to 10 weeks, so the team uses it within the quarter."
+    }
+  ],
+  "relatedSlugs": [
+    "startups-saas",
+    "marketplace-app-development",
+    "construction-software-development"
+  ],
+  "finalCta": {
+    "title": "Win Back the Non-Billable Hours",
+    "text": "Tell us which workflow eats the most partner time. We will map it and price the fix.",
+    "bullets": [
+      "Intake, delivery and billing in one thread",
+      "AI drafts, people approve",
+      "Works with your current tools"
+    ]
+  }
+}

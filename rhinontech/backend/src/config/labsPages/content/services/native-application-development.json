@@ -1,0 +1,104 @@
+{
+  "n": 31,
+  "type": "service",
+  "category": "services",
+  "slug": "native-application-development",
+  "nav": "Native Application Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Native App Development Company | Rhinon Labs",
+    "metaDesc": "Swift, Kotlin and React Native apps that use the camera, Bluetooth, background sync and push properly. Built for startups and SaaS teams, with code you own."
+  },
+  "hero": {
+    "title": "Native Mobile Development for Apps That Use the Phone Properly",
+    "intro": "Some apps need more than a wrapped website: offline sync, BLE pairing, background location, HealthKit or camera pipelines. We do custom native app development in Swift and Kotlin, or React Native with native modules where one codebase is enough. You get App Store and Play Store builds, crash reporting and a release pipeline.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Platform APIs first", "text": "We list the device features your app needs before choosing between Swift, Kotlin and React Native." },
+      { "title": "Offline by design", "text": "Local storage with SQLite or Realm and a sync queue keep the app usable in a basement or a site trailer." },
+      { "title": "Store-ready releases", "text": "Fastlane or EAS builds, TestFlight and internal tracks, and review notes that avoid common rejection reasons." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "Signed iOS and Android builds, the source in your repository, a CI pipeline that ships to TestFlight and Play internal testing, and Sentry or Crashlytics wired in." },
+    { "title": "Who it is for", "text": "Founders and product teams who need native app development for startups where hardware access, performance or offline work rules out a web app." },
+    { "title": "Timeline", "text": "A focused first version typically ships in 4 to 10 weeks, depending on how many native integrations and screens it needs." },
+    { "title": "Team", "text": "A mobile lead, one or two iOS, Android or React Native engineers, a designer for platform-specific patterns and a tester on real devices." },
+    { "title": "Ownership", "text": "You own the code, the Apple and Google developer accounts, signing keys and every cloud resource." },
+    { "title": "Device features", "text": "Camera and barcode scanning, BLE peripherals, background location, push notifications, biometrics, HealthKit and Health Connect." }
+  ],
+  "overview": {
+    "title": "React Native App Development Service or Fully Native: How We Decide",
+    "paragraphs": [
+      "React Native with Expo covers most business apps: forms, lists, maps, payments and push. It gives one TypeScript codebase and over-the-air updates for JavaScript fixes. It struggles with heavy custom rendering, long-running background work and very new OS features that have no library yet. In those cases we write a Swift or Kotlin module and expose it to React Native, or build the app natively end to end.",
+      "We make the call during discovery by listing every device API and performance need, then prototyping the riskiest one. If BLE pairing with your sensor is flaky in a React Native library, you find out in week one rather than after launch."
+    ]
+  },
+  "workflow": {
+    "title": "From Spec to Store Listing",
+    "steps": [
+      { "title": "Device capability audit", "text": "We list each hardware and OS feature, check library support and prototype the weakest link." },
+      { "title": "Architecture and offline model", "text": "We define the local database, sync conflicts and what the app shows with no signal." },
+      { "title": "Build in weekly drops", "text": "Each week you install a new build from TestFlight or the Play internal track and review it on your own phone." },
+      { "title": "Store submission", "text": "Privacy labels, screenshots, review notes and phased rollout are handled with you." }
+    ],
+    "banner": { "text": "Send us the one device feature you are unsure about. We will prototype it before you commit to a full build.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "What You Should Expect From React Native Development Companies",
+    "items": [
+      { "title": "Native App Development Services in Swift and Kotlin", "text": "SwiftUI and Jetpack Compose apps for products where frame rate, battery or OS integration matter most. Widgets, App Clips, Live Activities and Android foreground services fit here." },
+      { "title": "Working With a React-Native Development Company on Native Modules", "text": "When a library is missing or unreliable, we write the native bridge in Swift or Kotlin with TurboModules. Your JavaScript team keeps one codebase and the hard part runs natively." },
+      { "title": "Lessons From Top AI Native Companies Applied to Mobile", "text": "Products built around AI from the start run small models on device with Core ML or TensorFlow Lite and call Claude or OpenAI for heavier tasks. We design for latency, offline fallback and clear consent screens." },
+      { "title": "Offline Sync and Conflict Handling", "text": "WatermelonDB, Realm or SQLite stores with a queued sync, so field users can log work without signal and resolve conflicts when they reconnect." },
+      { "title": "Hardware and Sensor Integrations", "text": "BLE pairing with meters, scanners and wearables, NFC tags and camera pipelines for document capture. We test on the actual devices your users carry." },
+      { "title": "Migration From Web Wrappers", "text": "If your Cordova or WebView app keeps getting store rejections or feels slow, we move screens to native or React Native one module at a time." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Pick Us for Mobile",
+    "items": [
+      { "title": "Risky features proven early", "text": "We prototype the hardest device integration before building screens around it." },
+      { "title": "Real device testing", "text": "Builds are checked on older iPhones and low-end Android phones, not only simulators." },
+      { "title": "Release pipeline from week one", "text": "Fastlane or EAS Build ships every merged change to testers automatically." },
+      { "title": "Crash data you can read", "text": "Symbolicated stack traces in Sentry or Crashlytics point to the exact line." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "List users, device features, offline needs and target OS versions.", "deliverable": "Capability matrix and stack choice" },
+    { "title": "Prototype", "text": "Build the riskiest native integration in isolation.", "deliverable": "Working spike on real devices" },
+    { "title": "Design", "text": "Screens that follow iOS and Material conventions where users expect them.", "deliverable": "Clickable Figma flows" },
+    { "title": "Build", "text": "Weekly builds to TestFlight and Play internal testing.", "deliverable": "Installable build every week" },
+    { "title": "Launch", "text": "Store listings, phased rollout and crash monitoring.", "deliverable": "Live apps and release runbook" }
+  ],
+  "tech": [
+    { "name": "Swift" }, { "name": "SwiftUI" }, { "name": "Kotlin" }, { "name": "Jetpack Compose" }, { "name": "React Native" }, { "name": "Expo" }, { "name": "Fastlane" }, { "name": "Sentry" }, { "name": "Firebase Cloud Messaging" }, { "name": "Realm" }
+  ],
+  "industries": ["Construction", "HealthTech SaaS", "B2B SaaS"],
+  "pricing": {
+    "title": "What Sets the Cost of a Native App",
+    "range": "",
+    "intro": "Cost follows the number of platforms, device integrations and screens, more than the idea itself.",
+    "paragraphs": ["We give a fixed estimate after a 2 or 4 week discovery workshop, and the workshop fee is credited to the build. You can also hire a dedicated mobile developer by the hour."],
+    "factors": [
+      { "title": "One codebase or two", "text": "React Native shares most code; separate Swift and Kotlin apps roughly double the client work." },
+      { "title": "Hardware access", "text": "BLE, NFC and background location need device testing time and more native code." },
+      { "title": "Offline sync", "text": "Conflict rules and local storage add backend and client work." },
+      { "title": "Backend scope", "text": "An existing API is cheaper to build on than a new one." }
+    ]
+  },
+  "faqs": [
+    { "q": "Should we build native or React Native?", "a": "Choose React Native unless a specific device feature, rendering need or background task requires native code. We test that feature first so the choice is based on evidence." },
+    { "q": "Can you take over an existing app?", "a": "Yes. We start with a code and dependency audit, get the build running in CI, then fix crashes before adding features." },
+    { "q": "Who submits to the App Store?", "a": "We prepare and submit from your developer account, and we handle reviewer questions with you." },
+    { "q": "Do you support older devices?", "a": "Yes, we agree minimum OS versions up front and test on older phones your users actually carry." },
+    { "q": "What happens after launch?", "a": "We offer support and maintenance covering OS updates, crash fixes and new features." }
+  ],
+  "relatedSlugs": ["mobile-app-development", "iphone-application-development", "android-application-development", "flutter-application-development"],
+  "finalCta": {
+    "title": "Find Out Which Mobile Stack Fits",
+    "text": "Tell us what the app must do on the device. We will tell you whether React Native is enough and what needs native code.",
+    "bullets": ["Riskiest device feature prototyped first", "Weekly installable builds", "You own accounts, keys and code"]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "n": 114,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "machine-learning-development",
+  "nav": "Machine Learning Development",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Machine Learning Consulting Firms: How We Work | Rhinon Labs",
+    "metaDesc": "Forecasting, scoring, churn and anomaly models on your tabular data, compared to a simple baseline, deployed behind an API and monitored for drift."
+  },
+  "hero": {
+    "title": "For Teams Vetting Machine Learning Consulting Companies: Models Built to Run in Production",
+    "intro": "A model in a notebook does not change a single decision. We build forecasting, scoring and detection models on your own data, prove they beat a simple rule, and ship them behind an API with retraining and drift alerts. As a machine learning development firm we also build the screen where people act on the prediction.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Baseline first",
+        "text": "Every model is compared to a simple rule or average, so you know what it adds."
+      },
+      {
+        "title": "Production, not notebooks",
+        "text": "Models ship as versioned services with tests, logging and rollback."
+      },
+      {
+        "title": "Watched after launch",
+        "text": "Drift and performance alerts tell you when the world has changed."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A cleaned training dataset, a model that beats an agreed baseline, a prediction API, a retraining pipeline, a monitoring dashboard and a model card explaining its limits."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS products, construction firms and operations teams with a few years of structured data and a decision they make repeatedly, such as which leads to call or which jobs will run late."
+    },
+    {
+      "title": "Timeline",
+      "text": "A data audit and baseline take a few weeks. A production model with an API and monitoring usually fits inside a 4 to 10 week build."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a data scientist for features and modeling, and an ML engineer for pipelines, serving and monitoring."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the data pipelines, feature code, trained models, experiment history and the infrastructure they run on."
+    },
+    {
+      "title": "Data",
+      "text": "We work from your warehouse or database: PostgreSQL, Snowflake, BigQuery, Redshift or exports from your ERP and CRM."
+    }
+  ],
+  "overview": {
+    "title": "A Machine Learning Consulting Service That Starts With a Baseline",
+    "paragraphs": [
+      "Before training anything, we ask what you do today. If the sales team calls leads in order of deal size, that is the baseline. If project managers flag late jobs by gut feel, we write that rule down and score it. A model has to beat that baseline on held-out data by a margin that matters to you, or it does not ship.",
+      "Most of the work is in the data. We trace each field to its source, find where it is filled in after the fact and would leak the answer, and build features that will exist at prediction time. For tabular problems, gradient-boosted trees are usually the right tool, and we explain why when they are not.",
+      "As a machine learning service provider we also own what happens after training: a prediction API, a scheduled retrain, monitoring for drift, and a screen or CRM field where the prediction actually reaches the person making the call."
+    ]
+  },
+  "workflow": {
+    "title": "How a prediction reaches a decision",
+    "steps": [
+      {
+        "title": "Fresh data",
+        "text": "New records arrive in your database and features are computed on schedule or on demand."
+      },
+      {
+        "title": "Score",
+        "text": "The deployed model returns a prediction with the main factors behind it."
+      },
+      {
+        "title": "Surface",
+        "text": "The score appears where people work: a CRM field, a dashboard column or an alert."
+      },
+      {
+        "title": "Learn",
+        "text": "Outcomes are recorded, compared to predictions and used in the next retrain."
+      }
+    ],
+    "banner": {
+      "text": "Name the decision you make every week. We will check if your data can predict it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What the Best Machine Learning Company for Your Problem Should Build",
+    "items": [
+      {
+        "title": "Second Opinions on Proposals From Machine Learning Solution Providers",
+        "text": "Already holding a proposal? We review the data assumptions, the baseline, the evaluation method and the deployment plan, and tell you what is missing before you sign."
+      },
+      {
+        "title": "Taking Over Models Left by Other Machine Learning Agencies",
+        "text": "We pick up models that live in a notebook or a former contractor's laptop, rebuild the training pipeline in your repository, and put the model behind a tested, monitored API."
+      },
+      {
+        "title": "A Machine Learning Solutions Company That Also Builds the App",
+        "text": "Predictions are only useful inside a workflow. We build the dashboard, the CRM integration or the alert that gets the score to the right person."
+      },
+      {
+        "title": "Forecasting",
+        "text": "Demand, cash flow, material usage or ticket volume forecasts with uncertainty ranges, retrained as new data arrives. We report forecast error against a seasonal baseline."
+      },
+      {
+        "title": "Scoring and Ranking",
+        "text": "Lead scoring, churn risk, job delay risk and payment risk models that rank records so your team works the right ones first. Each score comes with its top contributing factors."
+      },
+      {
+        "title": "Anomaly Detection",
+        "text": "Flag unusual invoices, sensor readings, usage spikes or cost overruns for review. Alerts are tuned with your team so they stay worth reading."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why our models stay useful",
+    "items": [
+      {
+        "title": "Leakage checks",
+        "text": "We check every feature for information that would not exist at prediction time."
+      },
+      {
+        "title": "Honest evaluation",
+        "text": "Time-based splits and held-out data, reported against your baseline."
+      },
+      {
+        "title": "Model cards",
+        "text": "Each model ships with a short document on its data, limits and known failure cases."
+      },
+      {
+        "title": "Retraining built in",
+        "text": "Scheduled retrains with automatic comparison, so a worse model never replaces a better one."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Decision framing",
+      "text": "Define the decision, the prediction that would help it and the baseline to beat.",
+      "deliverable": "Problem statement and success metric"
+    },
+    {
+      "title": "Data audit",
+      "text": "Profile the data, trace fields to sources and check for leakage and gaps.",
+      "deliverable": "Data audit report"
+    },
+    {
+      "title": "Modeling",
+      "text": "Feature engineering, model training and evaluation against the baseline.",
+      "deliverable": "Model comparison and model card"
+    },
+    {
+      "title": "Deployment",
+      "text": "Prediction API, feature pipeline, retraining job and the user-facing integration.",
+      "deliverable": "Model service on staging"
+    },
+    {
+      "title": "Monitoring",
+      "text": "Track live performance and drift, and review results with your team.",
+      "deliverable": "Monitoring dashboard and retrain schedule"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Python"
+    },
+    {
+      "name": "pandas"
+    },
+    {
+      "name": "scikit-learn"
+    },
+    {
+      "name": "XGBoost"
+    },
+    {
+      "name": "LightGBM"
+    },
+    {
+      "name": "PyTorch"
+    },
+    {
+      "name": "MLflow"
+    },
+    {
+      "name": "Amazon SageMaker"
+    },
+    {
+      "name": "FastAPI"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "B2B SaaS",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What a machine learning project costs",
+    "range": "",
+    "intro": "Cost is driven mostly by the state of your data and how the prediction must be delivered.",
+    "paragraphs": [
+      "Clean, well-documented data with a clear outcome field makes for a short project. Scattered data that needs joining across systems, or outcomes that were never recorded, add a data engineering phase first.",
+      "Running costs are usually modest for tabular models: a scheduled job, a small API and storage for predictions and logs."
+    ],
+    "factors": [
+      {
+        "title": "Data readiness",
+        "text": "Missing outcomes, duplicate records and undocumented fields add cleanup time."
+      },
+      {
+        "title": "Delivery",
+        "text": "Batch scores in a table are simpler than real-time predictions in an app."
+      },
+      {
+        "title": "Integration",
+        "text": "Writing scores into a CRM, ERP or product screen adds build and testing."
+      },
+      {
+        "title": "Explainability",
+        "text": "Per-prediction explanations for users add work beyond a single score."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How much data do we need?",
+      "a": "Enough past examples of the outcome you want to predict, usually hundreds to thousands, with the inputs recorded at the time. We check this in the data audit before any modeling."
+    },
+    {
+      "q": "Should we use an LLM instead?",
+      "a": "For predictions on structured data, usually not. Gradient-boosted trees and similar models are cheaper, faster and easier to explain for tabular problems."
+    },
+    {
+      "q": "How do you know the model works?",
+      "a": "We test it on data it has not seen, split by time, and compare it to your current rule or a simple baseline. You agree the success metric before we start."
+    },
+    {
+      "q": "What happens when the data changes?",
+      "a": "Monitoring tracks drift in inputs and performance. Scheduled retrains produce a new model that only replaces the current one if it scores better."
+    },
+    {
+      "q": "Can you work with our existing data team?",
+      "a": "Yes. We often build alongside in-house analysts, working in your repository and warehouse, and hand over pipelines they can run."
+    }
+  ],
+  "relatedSlugs": [
+    "computer-vision-software-development",
+    "artificial-intelligence-development",
+    "llm-development-company",
+    "ai-consulting-services"
+  ],
+  "finalCta": {
+    "title": "Check whether your data can predict it",
+    "text": "Tell us the decision and where the data lives. We will run a data audit and tell you if a model is worth building.",
+    "bullets": [
+      "Baseline agreed before any modeling",
+      "Models shipped behind a monitored API",
+      "Data, models and pipelines in your accounts"
+    ]
+  }
+}

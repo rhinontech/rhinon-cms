@@ -1,0 +1,119 @@
+{
+  "n": 78,
+  "type": "industry",
+  "category": null,
+  "slug": "entertainment-app-development",
+  "nav": "Entertainment App Development",
+  "menuGroup": "FINANCE & CONSUMER",
+  "seo": {
+    "metaTitle": "Entertainment App Development for Media Startups | Rhinon Labs",
+    "metaDesc": "Streaming, live event and fan apps for media startups and studios: video pipelines, subscriptions, rights by territory and players tested on real devices."
+  },
+  "hero": {
+    "title": "Media and Entertainment Software Development",
+    "intro": "We build the software behind streaming catalogs, live event apps, fan communities and creator tools. That means encoding pipelines, subscription billing, rights windows by territory and players that recover when the network drops. You keep the code, the cloud account and the content metadata.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Video that plays everywhere", "text": "HLS and DASH output with adaptive bitrate, and players tested on phones, browsers and TV apps." },
+      { "title": "Rights in the data model", "text": "Territory, release date and licence end date decide what each viewer can see." },
+      { "title": "Revenue built in", "text": "Subscriptions, rentals, tips and ads wired to Stripe, Apple and Google billing." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A web, mobile or TV app plus the admin console your content team uses to upload, schedule and publish, with source code and infrastructure handed over." },
+    { "title": "Who it is for", "text": "Media startups, independent studios, event promoters and creator businesses launching an entertainment platform or replacing a white-label app they have outgrown." },
+    { "title": "Timeline", "text": "A focused MVP, such as a subscription video app with a catalog, player and paywall, typically ships in 4 to 10 weeks. Smart TV apps and live streaming extend that and are scoped separately." },
+    { "title": "Team", "text": "Mobile, web and backend engineers with QA who test on real devices, led by a product lead who runs the weekly demos." },
+    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and IP. Your content files and viewer data stay in your accounts." },
+    { "title": "Streaming stack", "text": "AWS Elemental MediaConvert or Mux for encoding, CloudFront for delivery, and Widevine and FairPlay DRM through a multi-DRM provider when your licences require it." }
+  ],
+  "overview": {
+    "title": "Working Alongside Entertainment Design Companies and Creative Teams",
+    "paragraphs": [
+      "Many entertainment products arrive with the creative side already done. Entertainment design companies and in-house art teams produce the brand, the motion and the screens. What is often missing is the engineering underneath: how a title gets from a master file to an adaptive stream, how a subscription opens it in one country and not another, and what happens when a crowd of fans opens the app the minute a show starts.",
+      "We take the designs as they are and build the entertainment platform behind them: content model, encoding pipeline, entitlements, analytics events and the admin tools your programming team needs. Where a design would fight the platform, such as custom controls that break tvOS focus rules, we say so early and suggest the closest option that works.",
+      "Entertainment implementation is where most of the risk sits. We load-test the moment of peak traffic, test playback on throttled networks and real devices, and put monitoring on start-up time and rebuffering before launch, so you see problems before your reviewers do."
+    ]
+  },
+  "workflow": {
+    "title": "From Master File to Viewer",
+    "steps": [
+      { "title": "Ingest", "text": "Your team uploads a master file and artwork. The system checks format, duration and caption files before accepting it." },
+      { "title": "Encode and protect", "text": "The file is encoded into adaptive bitrate renditions, packaged for HLS and DASH and encrypted if your licence requires DRM." },
+      { "title": "Schedule and entitle", "text": "Editors set the release date, territories and which plans include the title. The app reads those rules, so nobody hides titles by hand." },
+      { "title": "Watch and measure", "text": "Play, pause, completion and error events flow to your analytics, so you know what gets watched and where playback fails." }
+    ],
+    "banner": { "text": "Have designs but no engineering team yet? Send them over and we will tell you what the build involves.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Building an Entertainment App for Startups and Studios",
+    "items": [
+      { "title": "Entertainment Software Examples We Build", "text": "Subscription video apps, pay-per-view live events, podcast and audio apps, fan clubs with exclusive drops and ticketing companions for venues. Each one starts from your business model, not from a template." },
+      { "title": "Entertainment App Features Viewers Expect", "text": "Continue watching across devices, offline downloads with expiry, household profiles, parental PINs, captions and alternate audio, and search that handles typos in cast names." },
+      { "title": "Live Streaming and Watch Parties", "text": "Low-latency live streams with chat, polls and synced watch parties, built on services such as Amazon IVS or Mux. Your community team gets moderation tools for chat from the first event." },
+      { "title": "Subscriptions, Rentals and In-App Purchases", "text": "Stripe on the web, Apple and Google billing in the apps and one entitlement service that reconciles them. Support staff can see exactly why a viewer can or cannot watch a title." },
+      { "title": "Content Admin and Scheduling Console", "text": "A web console where your programming team uploads, tags, schedules, sets territories and features titles on the home screen without asking an engineer." },
+      { "title": "Choosing the Best Entertainment Solutions to Buy or Build", "text": "Not everything should be custom. We compare white-label OTT platforms, video APIs and a custom build against your roadmap, then tell you which parts to rent and which to own." }
+    ]
+  },
+  "edge": {
+    "title": "How We Approach Media Products",
+    "items": [
+      { "title": "Playback tested on real devices", "text": "We test on older Android phones, iPhones, browsers and TV platforms on slow networks, not only on a developer laptop." },
+      { "title": "Rights live in data, not code", "text": "Territories and windows are fields your team edits, so a licence change does not need an app release." },
+      { "title": "Peak traffic is planned", "text": "Premieres and live events get load tests and CDN caching rules before the date, not after the outage." },
+      { "title": "Fit checked first", "text": "Entertainment is not one of our core focus markets, so we start with a paid discovery workshop to confirm the build is right for you before you commit." },
+      { "title": "Your audience data stays yours", "text": "Viewer events go to your own warehouse and analytics, not a vendor dashboard you cannot export from." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We map your catalog, rights rules, platforms and revenue model, and decide what to build versus license.", "deliverable": "Content model, platform list and fixed estimate" },
+    { "title": "Design review", "text": "We review your designs against app store, tvOS and Android TV rules and note what needs to change.", "deliverable": "Annotated design review" },
+    { "title": "Build", "text": "Weekly staging demos with real test content and CI/CD from week one.", "deliverable": "Staging app with a test catalog" },
+    { "title": "Launch readiness", "text": "Load tests, device testing, store submissions and monitoring dashboards for playback health.", "deliverable": "Launch checklist and store approvals" },
+    { "title": "Support", "text": "Post-launch maintenance, OS and player updates and new features on a planned cadence.", "deliverable": "Support plan and runbook" }
+  ],
+  "tech": [
+    { "name": "React Native" },
+    { "name": "Next.js" },
+    { "name": "TypeScript" },
+    { "name": "Node.js" },
+    { "name": "AWS Elemental MediaConvert" },
+    { "name": "Amazon CloudFront" },
+    { "name": "Amazon IVS" },
+    { "name": "Mux" },
+    { "name": "Shaka Player" },
+    { "name": "AndroidX Media3" },
+    { "name": "Stripe" },
+    { "name": "PostgreSQL" }
+  ],
+  "industries": ["Media and Streaming", "Live Events", "Creator Economy", "Music and Audio"],
+  "pricing": {
+    "title": "What Drives the Cost of an Entertainment App",
+    "range": "",
+    "intro": "The platforms you ship on and whether you stream live matter more than the number of screens.",
+    "paragraphs": [
+      "We give a fixed estimate after a 2 or 4 week discovery workshop, and the fee is credited to the build. Running costs such as encoding, CDN bandwidth and DRM licences are usage-based, so we model them with you before launch because they grow with your audience."
+    ],
+    "factors": [
+      { "title": "Platforms", "text": "Each of iOS, Android, web and every TV platform adds build, testing and store review time." },
+      { "title": "Live or on-demand", "text": "Live streaming adds real-time infrastructure, chat moderation and event-day monitoring." },
+      { "title": "Rights and DRM", "text": "Territory windows and multi-DRM packaging add backend logic and licence costs." },
+      { "title": "Monetisation mix", "text": "Combining subscriptions, rentals, ads and tips means more entitlement rules to build and reconcile." }
+    ]
+  },
+  "faqs": [
+    { "q": "Can you build for smart TVs?", "a": "Yes, for platforms with a supported SDK, such as Apple TV, Android TV and Google TV, and web-based platforms like Samsung Tizen and LG webOS. Each one adds testing and review time, so most clients launch on mobile and web first." },
+    { "q": "Do we need DRM?", "a": "Only if your content licences require it. Studio and premium sports licences usually do, while your own original content may only need signed URLs and tokenised playback." },
+    { "q": "Can you work with designs from our agency?", "a": "Yes. We review them for platform rules first and then build to them, flagging anything that would hurt playback, accessibility or store approval." },
+    { "q": "Should we use a white-label OTT platform instead?", "a": "Sometimes, yes. If your catalog is small and your model is a standard subscription, white-label can be faster. Custom pays off when your rights rules, revenue mix or community features do not fit one." },
+    { "q": "Who owns the viewer data?", "a": "You do. Analytics events go into your own accounts, and the code, repositories and cloud accounts are yours." }
+  ],
+  "relatedSlugs": ["news-magazine-app-development", "social-media-app-development", "esport-app-development", "elearning-app-development"],
+  "finalCta": {
+    "title": "Tell Us What You Want People to Watch",
+    "text": "Share your catalog, your designs or just the idea. We will come back with what to build, what to license and what it will take.",
+    "bullets": ["NDA signed before we look at anything", "Build versus license advice before you spend", "Code, content and audience data stay yours"]
+  }
+}

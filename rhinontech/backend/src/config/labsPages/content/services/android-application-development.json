@@ -1,0 +1,130 @@
+{
+  "n": 21,
+  "type": "service",
+  "category": "services",
+  "slug": "android-application-development",
+  "nav": "Android Application Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Android App Development Company: Kotlin Apps | Rhinon Labs",
+    "metaDesc": "Kotlin and Jetpack Compose Android apps for startups and SaaS teams: offline sync, device testing, Play Console releases. You own the code and the listing."
+  },
+  "hero": {
+    "title": "Android Development Company in India for Kotlin-First Apps",
+    "intro": "Android runs on thousands of device models, from flagship phones to rugged tablets on a job site. Our android application developers build in Kotlin and Jetpack Compose, test on the low-end hardware your users actually carry, and ship through staged rollouts in Play Console so a bad build reaches 5 users, not all of them.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Kotlin and Compose", "text": "Modern Android code with a clear module structure, not a web view wrapped in an APK." },
+      { "title": "Built for real devices", "text": "We test on budget phones, older Android versions and patchy networks before every release." },
+      { "title": "Your Play Console", "text": "The app is published under your developer account, with your signing keys and your listing." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A signed Android app in your Play Console, the Kotlin source in your repository, a CI pipeline that builds every commit, and release notes for each version." },
+    { "title": "Who it is for", "text": "Startups launching on Android first, SaaS companies adding a native Android client, and construction teams that need field apps that work offline." },
+    { "title": "Timeline", "text": "A focused first version typically ships in 4 to 10 weeks, depending on how many screens, roles and integrations it needs." },
+    { "title": "Team", "text": "Android engineers, a backend engineer when the app needs new APIs, a designer for the Compose UI and QA testing on physical devices." },
+    { "title": "Ownership", "text": "You own the code, the repository, the signing keys, the Play Console account and all IP from day one." },
+    { "title": "Play Store", "text": "We handle the Data safety form, target API level updates, store listing assets and staged rollouts, so review delays don't surprise you." }
+  ],
+  "overview": {
+    "title": "What to Expect From an Android App Development Firm",
+    "paragraphs": [
+      "A good Android app development firm should talk about devices before it talks about features. Your users might be on a five-year-old phone with 3 GB of RAM, an aggressive battery saver from the manufacturer and a connection that drops in a basement. Those constraints decide how we structure background sync with WorkManager, how we cache data in Room, and how heavy each screen can be.",
+      "Plenty of teams call themselves the best android development company. The useful test is simpler: can they show you a working build on a real device every week? We do. You get a staging build through Firebase App Distribution or an internal testing track every Friday, and you can open it on your own phone and tell us what feels wrong.",
+      "We also plan for the parts after launch. Google raises the target API level requirement each year, Play policies change, and crash reports arrive from devices nobody tested on. The app ships with Crashlytics, a release checklist and a written upgrade path, so the next version is routine rather than a rescue."
+    ]
+  },
+  "workflow": {
+    "title": "How an Android Build Runs Week to Week",
+    "steps": [
+      { "title": "Device matrix", "text": "We agree which Android versions, screen sizes and manufacturers you must support, based on your user data or market." },
+      { "title": "Vertical slices", "text": "Each week we finish whole features, from Compose screen to API call to local cache, rather than half-building everything." },
+      { "title": "Internal track builds", "text": "Every merged change lands on an internal testing track, so you install real builds instead of watching screen recordings." },
+      { "title": "Staged rollout", "text": "Production releases go out to a small percentage of users first, and we watch crash-free sessions before widening." }
+    ],
+    "banner": { "text": "Want to see how your app would behave on the phones your users own? Bring your device list to a call.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Where We Fit Among Android App Development Companies",
+    "items": [
+      { "title": "Device and OS Coverage, Where Android Development Companies Differ", "text": "We test on a spread of devices, including budget Samsung, Xiaomi and Motorola models, because manufacturer battery rules break background tasks in ways emulators never show. You get a written device matrix and the results for each release." },
+      { "title": "Android Software Development Company for Field and Offline Apps", "text": "Site inspections, punch lists and delivery checks often happen with no signal. We build offline-first apps that store work in Room, queue uploads and resolve conflicts when the device reconnects, with photos compressed before they leave the phone." },
+      { "title": "Android Development Company India Model: Overlap Hours and Weekly Demos", "text": "Our team works with a daily overlap window with US or UK hours, so questions get answered the same day. You see a demo on staging every week and keep a direct line to the engineers writing the code." },
+      { "title": "Jetpack Compose UI and Design Systems", "text": "We build screens in Compose with Material 3, a shared component library and dark mode from the start. Accessibility basics such as touch target size, TalkBack labels and font scaling are part of the definition of done." },
+      { "title": "Kotlin Modernization of Older Java Apps", "text": "If you have a Java codebase with XML layouts, we migrate it screen by screen to Kotlin and Compose while the app keeps shipping. No big-bang rewrite and no feature freeze longer than a sprint." },
+      { "title": "Hardware, Maps and Payments Integrations", "text": "Camera and barcode scanning with CameraX and ML Kit, Bluetooth devices, Google Maps, push notifications through Firebase Cloud Messaging, and Google Play Billing for subscriptions. Each integration comes with a test plan for the edge cases." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Pick Us for Android",
+    "items": [
+      { "title": "Low-end devices are first-class", "text": "We set performance budgets for startup time and memory and check them on cheap hardware, not just a Pixel." },
+      { "title": "CI/CD from week one", "text": "GitHub Actions builds, tests and signs every commit, and uploads to Play Console without anyone touching a laptop." },
+      { "title": "Shared backend thinking", "text": "The same team can build the Node.js or Python API behind the app, so contract changes don't stall for days." },
+      { "title": "AI features with approval gates", "text": "If the app drafts reports or reads documents with AI, a person confirms important writes and every action is logged." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We map your users, the devices they carry and the jobs the app must do, then cut scope to a first release.", "deliverable": "Feature list, device matrix and fixed estimate" },
+    { "title": "Design", "text": "Clickable Figma flows for each role, reviewed on a phone rather than a desktop monitor.", "deliverable": "Figma prototype and component library" },
+    { "title": "Build", "text": "Weekly slices in Kotlin and Compose, each one installed from the internal testing track.", "deliverable": "Weekly builds and demo notes" },
+    { "title": "Test and release", "text": "Device testing, Play pre-launch reports, Data safety form and a staged rollout to production.", "deliverable": "Signed release in your Play Console" },
+    { "title": "Support", "text": "Crash triage, Android version updates and new features on a schedule you control.", "deliverable": "Monthly release and health report" }
+  ],
+  "tech": [
+    { "name": "Kotlin" },
+    { "name": "Jetpack Compose" },
+    { "name": "Android Studio" },
+    { "name": "Room" },
+    { "name": "WorkManager" },
+    { "name": "Hilt" },
+    { "name": "Retrofit" },
+    { "name": "Firebase Crashlytics" },
+    { "name": "Firebase Cloud Messaging" },
+    { "name": "GitHub Actions" },
+    { "name": "Node.js" },
+    { "name": "PostgreSQL" }
+  ],
+  "industries": ["Construction", "HealthTech SaaS", "SaaS", "Logistics"],
+  "pricing": {
+    "title": "What an Android App Costs to Build",
+    "range": "",
+    "intro": "We quote a fixed price for a defined scope after discovery. The number depends on what the app does, not on how many hours we can bill.",
+    "paragraphs": [
+      "A single-role app that reads from an existing API costs far less than a multi-role field app with offline sync, photo uploads and hardware integrations. If the API does not exist yet, backend work is part of the estimate.",
+      "If you would rather extend your own team, dedicated developers start from $23 per hour with no minimum commitment."
+    ],
+    "factors": [
+      { "title": "Offline and sync", "text": "Conflict handling and queued uploads add design and testing time, and they are usually worth it for field users." },
+      { "title": "Device range", "text": "Supporting older Android versions and tablets widens the test matrix." },
+      { "title": "Integrations", "text": "Payments, Bluetooth hardware, maps and third-party APIs each carry their own edge cases." },
+      { "title": "Backend scope", "text": "Building a new API and admin panel alongside the app changes the estimate more than any single screen." }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Google Play Rules We Build For",
+    "intro": "Play Store requirements change, and an app that ignores them gets blocked from updating. These are the ones that shape every build.",
+    "rows": [
+      { "rule": "Target API level requirement", "requirement": "New apps and updates must target a recent Android API level, which Google raises each year.", "whatWeBuild": "A yearly upgrade task in the roadmap and code that handles new permission and background limits." },
+      { "rule": "Data safety section", "requirement": "Every app must declare what user data it collects, shares and how it is protected.", "whatWeBuild": "An inventory of data flows, including SDKs, used to fill the form accurately." },
+      { "rule": "Account deletion", "requirement": "Apps that let users create accounts must let them request deletion in the app and from a web link.", "whatWeBuild": "An in-app deletion flow and a web page tied to a backend deletion job." },
+      { "rule": "Google Play Billing", "requirement": "Digital goods and subscriptions sold in the app generally go through Play Billing.", "whatWeBuild": "Billing Library integration with server-side purchase verification." }
+    ]
+  },
+  "faqs": [
+    { "q": "Should we build native Android or go cross-platform?", "a": "Go native when the app depends on background work, hardware or heavy offline use, because Kotlin gives you full control there. If you need iOS at the same time with a shared feature set, a cross-platform build may cost less. We will tell you which fits during discovery." },
+    { "q": "Which Android versions will you support?", "a": "We pick a minimum version from your user data or target market, usually covering the large majority of active devices. Supporting very old versions is possible but adds testing time, and we will show you the trade-off before you decide." },
+    { "q": "Who publishes the app to Google Play?", "a": "You do, through your own Play Console account, and we do the work inside it. Your company is the developer of record, and you keep the app signing key." },
+    { "q": "Can you take over an existing Android app?", "a": "Yes. We start with a code and build review, get it compiling in CI, fix crash hotspots and then plan feature work. If the code is in Java, we can migrate it to Kotlin in stages." },
+    { "q": "How do we test builds during development?", "a": "You install each week's build from a Play internal testing track or Firebase App Distribution on your own phone. Feedback goes into the backlog for the next slice." },
+    { "q": "Do you build the backend too?", "a": "Yes, usually in Node.js or Python with PostgreSQL on AWS. One team owning both sides keeps API changes from blocking the app." }
+  ],
+  "relatedSlugs": ["iphone-application-development", "flutter-application-development", "native-application-development", "mvp-development"],
+  "finalCta": {
+    "title": "Plan Your Android Release",
+    "text": "Tell us who will use the app and on what devices. We will come back with a scope, a device matrix and a fixed estimate.",
+    "bullets": ["Kotlin and Compose code you own", "Weekly builds on your own phone", "Staged Play Store releases from your account"]
+  }
+}

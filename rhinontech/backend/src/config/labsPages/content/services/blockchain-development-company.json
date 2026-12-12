@@ -1,0 +1,273 @@
+{
+  "n": 33,
+  "type": "service",
+  "category": "services",
+  "slug": "blockchain-development-company",
+  "nav": "Blockchain Development Company",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Blockchain Development Company | Rhinon Labs",
+    "metaDesc": "Smart contracts, wallets and on-chain integrations for startups and SaaS teams, with audit-ready Solidity tests and a plain answer on whether you need a chain."
+  },
+  "hero": {
+    "title": "Blockchain Development Services That Start With Whether You Need a Chain",
+    "intro": "We write Solidity and Rust smart contracts, wallet flows and the off-chain services that index and serve on-chain data. Before any of that, we check whether a shared ledger solves your problem better than a normal database. Many projects do not need one.",
+    "pillars": [
+      {
+        "title": "Contracts with tests",
+        "text": "Foundry or Hardhat suites cover every state change before deployment."
+      },
+      {
+        "title": "Off-chain where it belongs",
+        "text": "Indexers, APIs and admin tools sit in Postgres, not on-chain."
+      },
+      {
+        "title": "Prepared for audit",
+        "text": "Code, specs and threat notes are ready for an external security auditor."
+      }
+    ],
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Deployed smart contracts, a web or mobile app with wallet connection, an indexer and API, admin tools and the test suite."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups building token-gated products, on-chain payments, asset registries or proof records, and SaaS teams adding a wallet or settlement feature."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused contract plus app MVP typically ships in 4 to 10 weeks; external audit time is added on top."
+    },
+    {
+      "title": "Team",
+      "text": "A smart contract engineer, a full-stack engineer for the app and indexer, and a designer for the wallet flows."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the contracts, deployer keys, repositories and cloud accounts. We never hold your admin keys after handover."
+    },
+    {
+      "title": "Chains",
+      "text": "Ethereum and EVM L2s such as Base, Arbitrum and Polygon, plus Solana where its throughput and fees fit the product."
+    }
+  ],
+  "overview": {
+    "title": "A Blockchain App Development Company That Writes the Boring Parts Too",
+    "paragraphs": [
+      "The contract is often the smallest part of the system. Users still need sign-in, a wallet that does not scare them, gas sponsorship or a relayer, a way to see their transaction history, and support staff who can answer questions. As a blockchain app development company we build the whole thing: the contract, the indexer that turns events into queryable tables, the API, and the screens.",
+      "We are a blockchain development agency in India working with founders in the US, UK and UAE. Blockchain development outsourcing works when the spec is written down: contract invariants, roles, upgrade policy and what happens if a key is lost. We write that spec in discovery so the code, the tests and the auditor all check against the same document."
+    ]
+  },
+  "workflow": {
+    "title": "From Idea to Mainnet",
+    "steps": [
+      {
+        "title": "Ledger check",
+        "text": "We test the idea against a plain database design and keep the chain only where shared trust is needed."
+      },
+      {
+        "title": "Contract spec",
+        "text": "Roles, invariants, upgrade path and failure cases are written before code."
+      },
+      {
+        "title": "Testnet build",
+        "text": "Contracts, indexer and app run on Sepolia or a Solana devnet with weekly demos."
+      },
+      {
+        "title": "Audit and mainnet",
+        "text": "Fixes from the external audit go in, then a staged mainnet deploy with monitoring."
+      }
+    ],
+    "banner": {
+      "text": "Not sure a blockchain is the right tool? A discovery workshop answers that first.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Custom Blockchain Development",
+    "items": [
+      {
+        "title": "Blockchain Development for Startups",
+        "text": "We scope the smallest on-chain footprint that proves your idea, often one contract and a web app, so you are not paying audit fees on features nobody uses yet."
+      },
+      {
+        "title": "Blockchain Development Process",
+        "text": "Spec, test-first contract code, fuzz and invariant tests in Foundry, a testnet beta, an external audit, then mainnet. Each stage has a written exit check."
+      },
+      {
+        "title": "Smart Contract Engineering",
+        "text": "ERC-20, ERC-721 and ERC-1155 tokens, escrow, vesting, staking and access-controlled registries, built on OpenZeppelin libraries where they fit."
+      },
+      {
+        "title": "Wallets and Onboarding",
+        "text": "WalletConnect, embedded wallets, account abstraction and gas sponsorship so users who have never held crypto can still sign in."
+      },
+      {
+        "title": "Indexers and APIs",
+        "text": "Event listeners or The Graph subgraphs feed Postgres tables that your app, analytics and support team can query quickly."
+      },
+      {
+        "title": "Blockchain Development Cost Estimates",
+        "text": "We price contracts, app, indexer and audit separately so you can see where the money goes and cut scope sensibly."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How We Keep Contract Risk Down",
+    "items": [
+      {
+        "title": "Invariant tests",
+        "text": "Properties like total supply or escrow balance are fuzzed across thousands of random calls."
+      },
+      {
+        "title": "Minimal admin powers",
+        "text": "Owner roles are limited, time-locked or held in a multisig such as Safe."
+      },
+      {
+        "title": "Upgrade policy decided early",
+        "text": "Proxy patterns are used only when the spec says upgrades are needed."
+      },
+      {
+        "title": "Runbooks for incidents",
+        "text": "Pause functions, monitoring alerts and a written response plan ship with the contracts."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We decide whether a chain is needed, which one, and what goes on and off chain.",
+      "deliverable": "Architecture and contract spec"
+    },
+    {
+      "title": "Design",
+      "text": "Wallet, transaction and admin screens are designed with clear signing prompts.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Contracts, indexer, API and app are built on testnet with weekly demos.",
+      "deliverable": "Testnet release"
+    },
+    {
+      "title": "Audit",
+      "text": "An external auditor reviews the contracts; we fix and document every finding.",
+      "deliverable": "Audit fix report"
+    },
+    {
+      "title": "Launch",
+      "text": "Staged mainnet deploy, verification on the block explorer and monitoring setup.",
+      "deliverable": "Mainnet deployment and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Solidity"
+    },
+    {
+      "name": "Foundry"
+    },
+    {
+      "name": "Hardhat"
+    },
+    {
+      "name": "OpenZeppelin"
+    },
+    {
+      "name": "Ethers.js"
+    },
+    {
+      "name": "Viem"
+    },
+    {
+      "name": "WalletConnect"
+    },
+    {
+      "name": "The Graph"
+    },
+    {
+      "name": "Rust"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "industries": [
+    "Fintech",
+    "B2B SaaS",
+    "Construction",
+    "Gaming"
+  ],
+  "pricing": {
+    "title": "What Drives a Blockchain Build's Cost",
+    "range": "",
+    "intro": "Contract complexity and audit scope drive cost more than the app does.",
+    "paragraphs": [
+      "A single token or registry contract with a simple app is the cheapest shape. Custom DeFi logic, cross-chain bridges or upgradeable systems need more tests and a longer audit. We give a fixed estimate after the contract spec is written."
+    ],
+    "factors": [
+      {
+        "title": "Contract complexity",
+        "text": "Each function that moves value needs invariant tests and audit attention."
+      },
+      {
+        "title": "Number of chains",
+        "text": "Every extra chain means separate deployment, indexing and testing."
+      },
+      {
+        "title": "Audit scope",
+        "text": "External auditors price by lines of contract code and complexity."
+      },
+      {
+        "title": "User onboarding",
+        "text": "Embedded wallets and gas sponsorship add infrastructure and running cost."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we actually need a blockchain?",
+      "a": "Only if several parties who do not trust each other need to share and verify the same records, or users must hold assets themselves. Otherwise a database is cheaper and faster, and we will say so."
+    },
+    {
+      "q": "Which chain should we build on?",
+      "a": "Usually an EVM L2 such as Base or Arbitrum for low fees and wide wallet support. Solana fits high-frequency, low-value transactions."
+    },
+    {
+      "q": "Do you audit the contracts yourselves?",
+      "a": "No. We test heavily and prepare the code for audit, but an independent firm should do the audit. We fix and document every finding."
+    },
+    {
+      "q": "Who holds the admin keys?",
+      "a": "You do, ideally in a multisig. We hand over and rotate any deployer keys at the end of the project."
+    },
+    {
+      "q": "Can contracts be changed after launch?",
+      "a": "Only if the design includes an upgrade pattern, which adds its own risk. We decide this in the spec, not after deployment."
+    }
+  ],
+  "relatedSlugs": [
+    "mvp-development",
+    "web-application-development",
+    "discovery-workshop"
+  ],
+  "finalCta": {
+    "title": "Get a Straight Answer on Your Blockchain Idea",
+    "text": "Send us the idea. We will tell you what belongs on-chain, what does not, and what it takes to build.",
+    "bullets": [
+      "Ledger-versus-database check first",
+      "Test-first contracts ready for audit",
+      "Keys and code handed over to you"
+    ]
+  }
+}

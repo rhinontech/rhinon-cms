@@ -1,0 +1,124 @@
+{
+  "n": 181,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "laravel-developers",
+  "nav": "Laravel Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Hire Laravel Developers, From $23 an Hour | Rhinon Labs",
+    "metaDesc": "Laravel engineers from India with US and UK overlap, from $23 an hour. Queues, Livewire, Filament and version upgrades. You own the code. No minimum term."
+  },
+  "hero": {
+    "title": "Laravel Developers for Hire Who Work Inside Your Repo",
+    "intro": "Rhinon Labs places Laravel engineers into your codebase, your sprint board and your pull request rules. They write Eloquent models, queued jobs, Filament admin screens and the tests that keep upgrades safe, with hours that overlap US and UK working days. Rates start at $23 an hour, with no minimum commitment.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Modern Laravel", "text": "Current releases, typed code, Pest or PHPUnit tests and Larastan on every pull request." },
+      { "title": "Your workflow", "text": "The developer works in your GitHub or GitLab, your Jira or Linear, and your Slack." },
+      { "title": "Free replacement", "text": "If the fit is wrong, we swap the developer at no cost and hand over the context." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A Laravel developer who joins your standups, takes tickets from your backlog and ships reviewed pull requests to your staging server from the first week." },
+    { "title": "Who it is for", "text": "SaaS teams with a Laravel monolith to extend, founders who need a PHP backend and admin panel fast, and agencies with more Laravel work than people." },
+    { "title": "Timeline", "text": "You meet a shortlisted developer, agree on a start date, and the first merged pull request usually lands in week one." },
+    { "title": "Team", "text": "One developer to start, with a Rhinon tech lead available for code review. Add a second backend engineer, a frontend developer or QA when the backlog grows." },
+    { "title": "Ownership", "text": "You own all code, repositories, cloud accounts and IP. Work is committed to your repos, never ours." },
+    { "title": "Vetting", "text": "We test Eloquent relationships and query plans, queue and job design, Sanctum or Passport auth, migrations on live tables and how the candidate writes Pest or PHPUnit tests." }
+  ],
+  "overview": {
+    "title": "Dedicated Laravel Developers Who Stay With Your Codebase",
+    "paragraphs": [
+      "A dedicated developer works only on your product. They learn your domain models, your service classes and the parts of the app nobody wants to touch, then they keep that knowledge. That matters in Laravel, where a lot of behaviour hides in observers, event listeners, scheduled commands and config files. A developer who has read them once does not break them on the next release.",
+      "Teams often weigh Laravel developers vs freelancers. A freelancer can be right for a one-off theme or a small fix. For ongoing product work you want someone with fixed hours, a tech lead reviewing their code, and a replacement if they leave. That is what a dedicated engagement with Rhinon Labs gives you, with no minimum term.",
+      "Most of our Laravel work sits in B2B SaaS, construction software and HealthTech SaaS products: customer portals, billing with Cashier and Stripe, multi-tenant admin panels and integrations with accounting or CRM APIs. The developer works to your standards, and if you do not have written standards yet, we help you set them up in the first sprint."
+    ]
+  },
+  "workflow": {
+    "title": "How a Laravel Developer Gets Productive in Your App",
+    "steps": [
+      { "title": "Local setup in a day", "text": "Clone, Sail or Herd environment, seeded database and a passing test suite. Gaps in your README get fixed as part of the work." },
+      { "title": "A scoped first ticket", "text": "A real bug or small feature that touches a controller, a model and a test, so you see code style and review habits early." },
+      { "title": "Ownership of an area", "text": "By week two or three the developer owns a module, such as billing, notifications or the admin panel, and proposes changes there." }
+    ],
+    "banner": { "text": "Tell us your Laravel version and what is in the backlog. We will shortlist a developer who has worked on that kind of app.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Laravel Developers in India, Matched to Your Backlog",
+    "items": [
+      { "title": "Laravel Developers for Startups Shipping a First Version", "text": "For a new product we set up Laravel with Breeze or Jetstream auth, Inertia or Livewire screens, and a Filament admin from day one. You get CI on GitHub Actions and a staging server before the first feature lands." },
+      { "title": "Laravel Developers Hourly Rate and What It Covers", "text": "Dedicated developers start at $23 an hour. The rate covers the engineer's time, tech lead review on request, and replacement if the fit is wrong. Senior developers who lead architecture or large upgrades cost more, and we quote that before you start." },
+      { "title": "The Laravel Developers Hiring Process in Four Steps", "text": "You send the stack and the backlog, we shortlist from engineers we have already tested, you interview them, and they start. No minimum term, so you can stop if the work dries up." },
+      { "title": "Version Upgrades Without a Freeze", "text": "Moving from Laravel 8 or 9 to a current release means PHP version bumps, dependency swaps and changed defaults. We upgrade in small pull requests behind your test suite, with Rector doing the mechanical changes." },
+      { "title": "Queues, Horizon and Scheduled Jobs", "text": "Slow requests usually belong on a queue. We move email, PDF generation and third-party API calls to Redis queues, watch them in Horizon, and add retries and failure alerts." },
+      { "title": "Filament Admin Panels and Internal Tools", "text": "Your ops team needs screens to search, edit and approve records. We build them in Filament with role-based access and audit logs, which is often the best Laravel developers solutions buyers ask for when they just need the back office working." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Hire Laravel Developers Through Rhinon Labs",
+    "items": [
+      { "title": "Code review by a tech lead", "text": "Your developer is not alone. A Rhinon tech lead can review pull requests, especially migrations and anything touching money." },
+      { "title": "Hours that overlap yours", "text": "Our India-based developers overlap US mornings or the full UK day, so questions get answered the same day." },
+      { "title": "Tests before refactors", "text": "Before touching risky code, the developer adds feature tests around it, so the refactor can be checked." },
+      { "title": "No lock-in", "text": "No minimum commitment, your repos, your cloud. You can move the developer in-house or end the engagement with notice." },
+      { "title": "Wider team on tap", "text": "When you need Vue or React on the frontend, DevOps for AWS, or QA, we add people who already know how we work." }
+    ]
+  },
+  "process": [
+    { "title": "Brief", "text": "A short call on your Laravel and PHP versions, hosting, the backlog and working hours.", "deliverable": "Written role brief and skills checklist" },
+    { "title": "Shortlist", "text": "We match engineers who have done similar work, such as multi-tenant SaaS or a large upgrade.", "deliverable": "One to three developer profiles" },
+    { "title": "Interview", "text": "You talk to the developer and can run your own technical exercise if you want.", "deliverable": "Your go or no-go decision" },
+    { "title": "Onboarding", "text": "Access, local environment, a first ticket and a review of your coding standards.", "deliverable": "First merged pull request" },
+    { "title": "Monthly check-in", "text": "We review velocity, code quality and fit with you, and adjust hours or team size.", "deliverable": "Check-in notes and any staffing changes" }
+  ],
+  "tech": [
+    { "name": "Laravel" },
+    { "name": "PHP 8" },
+    { "name": "Livewire" },
+    { "name": "Inertia.js" },
+    { "name": "Filament" },
+    { "name": "Laravel Horizon" },
+    { "name": "Redis" },
+    { "name": "PostgreSQL" },
+    { "name": "MySQL" },
+    { "name": "Pest" },
+    { "name": "Larastan" },
+    { "name": "AWS" }
+  ],
+  "industries": ["B2B SaaS", "Construction", "HealthTech SaaS", "eCommerce"],
+  "pricing": {
+    "title": "What a Laravel Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "You pay for hours worked by a dedicated developer. There is no placement fee and no minimum commitment.",
+    "paragraphs": [
+      "The starting rate fits a mid-level Laravel developer working on features, bug fixes and admin screens. Senior engineers who lead an upgrade, design a multi-tenant schema or own your queue architecture are priced higher, and you see the rate before you interview them."
+    ],
+    "factors": [
+      { "title": "Seniority", "text": "Feature work versus architecture, upgrades and performance tuning on large tables." },
+      { "title": "Hours per week", "text": "Full-time dedicated or part-time hours for a smaller backlog." },
+      { "title": "Overlap window", "text": "Longer overlap with US Pacific hours takes more scheduling than UK overlap." },
+      { "title": "Extra roles", "text": "Adding frontend, QA or DevOps support to the same engagement." }
+    ]
+  },
+  "models": [
+    { "title": "Dedicated Laravel developer", "text": "One engineer, full-time on your product, in your tools and standups.", "bestFor": "Ongoing SaaS feature work and maintenance", "featured": true },
+    { "title": "Part-time developer", "text": "A set number of hours each week for fixes, small features and dependency updates.", "bestFor": "Stable apps with a light backlog", "featured": false },
+    { "title": "Small Laravel team", "text": "Two or three engineers plus a tech lead, for a rebuild, a big upgrade or a new product.", "bestFor": "Version upgrades and new builds with a deadline", "featured": false }
+  ],
+  "faqs": [
+    { "q": "Which Laravel versions do your developers work with?", "a": "Current releases and older ones back to Laravel 6 or so. Older apps usually need a PHP upgrade first, and we plan that with you before touching features." },
+    { "q": "Can the developer work with Vue or React on the frontend?", "a": "Yes. Many of our Laravel developers work with Inertia and Vue or React. If your frontend is large, we suggest a separate frontend developer." },
+    { "q": "Do you handle hosting on Forge or Vapor?", "a": "Yes. We work with Laravel Forge, Vapor on AWS Lambda, plain EC2 or containers. The cloud account stays in your name." },
+    { "q": "What happens if the developer is not a good fit?", "a": "We replace them at no cost. The outgoing developer writes handover notes so the new one does not start from zero." },
+    { "q": "Can I start with a short trial period?", "a": "There is no minimum commitment, so you can start small and stop with notice. Most clients judge fit after the first two or three weeks of pull requests." },
+    { "q": "Will you sign an NDA first?", "a": "Yes. We sign an NDA before we look at your code or your product plans." }
+  ],
+  "relatedSlugs": ["backend-developers", "nodejs-developers", "python-developers", "ruby-on-rails-developers"],
+  "finalCta": {
+    "title": "Get a Laravel Developer Into Your Repo",
+    "text": "Send your Laravel version, hosting setup and the top of your backlog. We come back with a shortlist.",
+    "bullets": ["From $23 an hour, no minimum commitment", "Overlap with US and UK working hours", "Free replacement if the fit is wrong"]
+  }
+}

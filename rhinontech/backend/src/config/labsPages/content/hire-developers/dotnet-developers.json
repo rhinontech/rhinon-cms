@@ -1,0 +1,287 @@
+{
+  "n": 176,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "dotnet-developers",
+  "nav": ".NET Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Hire .NET Developers | Rhinon Labs",
+    "metaDesc": "Hire .NET developers vetted on C#, ASP.NET Core, EF Core and Azure, from $23 per hour with US and UK overlap, no minimum commitment and free replacement."
+  },
+  "hero": {
+    "title": ".NET Developers for Hire: C#, ASP.NET Core and Azure",
+    "intro": "Our .NET engineers work in C# 12, ASP.NET Core, Entity Framework Core and Azure every day. They join your repo, your stand-ups and your pull request reviews, and they can move a legacy .NET Framework app forward or build a new minimal API service.",
+    "pillars": [
+      {
+        "title": "Modern .NET",
+        "text": "Comfortable on .NET 8 and later, with legacy .NET Framework experience for migrations."
+      },
+      {
+        "title": "Your hours",
+        "text": "Overlap with US and UK working hours for stand-ups and reviews."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the fit is wrong, we replace the developer at no cost."
+      }
+    ],
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A .NET developer working in your codebase, tools and sprint process, billed hourly with no minimum commitment."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS teams with a C# backend, companies migrating off .NET Framework or WCF, and startups building on Azure."
+    },
+    {
+      "title": "Timeline",
+      "text": "Profiles usually arrive within days, and the developer can start once you approve after an interview."
+    },
+    {
+      "title": "Team",
+      "text": "One developer, a part-time engineer, or a small team with a lead, depending on your backlog."
+    },
+    {
+      "title": "Ownership",
+      "text": "All code, repositories and cloud resources belong to you, with an NDA signed before access."
+    },
+    {
+      "title": "Skills vetted",
+      "text": "C#, ASP.NET Core Web API, EF Core and LINQ, async and dependency injection, SQL Server or PostgreSQL, Azure App Service and Functions, xUnit testing."
+    }
+  ],
+  "overview": {
+    "title": "Dedicated .NET Developers Who Ship in Your Codebase",
+    "paragraphs": [
+      "In week one a dedicated .NET developer clones your solution, gets the build and tests running locally, reads the EF Core migrations to learn your data model, and picks up a small ticket so the first pull request lands early. By week two they are working on real backlog items: an API endpoint, a background job in a hosted service, or a query that needs fixing in a slow LINQ chain.",
+      "Teams compare .NET developers vs freelancers mostly on continuity. A freelancer may juggle clients and disappear mid-migration. Our developers work full days on your product, sit in your Slack or Teams, and are covered by a replacement guarantee. You also get a contract that assigns all IP to you from the first commit. Buyers searching for the best .NET developers solutions usually want exactly that: one engineer, accountable, in their repo."
+    ]
+  },
+  "workflow": {
+    "title": "How Hiring Works",
+    "steps": [
+      {
+        "title": "Share the role",
+        "text": "Tell us the stack, the work and the hours you need covered."
+      },
+      {
+        "title": "Review profiles",
+        "text": "You get vetted profiles with C# code samples and project notes."
+      },
+      {
+        "title": "Interview",
+        "text": "Run your own technical interview or pair on a task in your repo."
+      },
+      {
+        "title": "Start",
+        "text": "The developer joins your tools and ships a first pull request in week one."
+      }
+    ],
+    "banner": {
+      "text": "Need a C# engineer on your team next sprint? Tell us about the role.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": ".NET Developers in India Working Your Hours",
+    "items": [
+      {
+        "title": ".NET Developers for Startups",
+        "text": "Startups get engineers who can stand up an ASP.NET Core API, Postgres via EF Core and CI on GitHub Actions without a senior architect holding their hand."
+      },
+      {
+        "title": ".NET Developers Hourly Rate",
+        "text": "Rates start from $23 per hour and depend on seniority and Azure or migration depth. There is no minimum commitment, so you can scale hours up or down."
+      },
+      {
+        "title": ".NET Developers Hiring Process",
+        "text": "Candidates pass a C# coding exercise, a code review of a real ASP.NET Core pull request, and a system design talk covering caching, queues and EF Core performance."
+      },
+      {
+        "title": "Legacy Migration Engineers",
+        "text": "Developers who have moved Web Forms, WCF and .NET Framework 4.x apps to ASP.NET Core, including the awkward parts like session state and config transforms."
+      },
+      {
+        "title": "Azure and DevOps Engineers",
+        "text": "Engineers who work with Azure App Service, Functions, Service Bus, Key Vault and Bicep or Terraform pipelines."
+      },
+      {
+        "title": "Blazor and Full-Stack C#",
+        "text": "Developers who build Blazor Server or WebAssembly front ends, or pair a C# API with React and TypeScript."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What You Can Expect",
+    "items": [
+      {
+        "title": "Vetted on real code",
+        "text": "Every developer reviews and writes production-style C#, not puzzle questions."
+      },
+      {
+        "title": "No lock-in",
+        "text": "Stop or scale down any month without penalty."
+      },
+      {
+        "title": "Replacement guarantee",
+        "text": "A free swap if the developer is not the right fit."
+      },
+      {
+        "title": "Clear IP terms",
+        "text": "Code, repos and cloud accounts are yours from day one."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "We take the role, stack, seniority and overlap hours you need.",
+      "deliverable": "Role brief"
+    },
+    {
+      "title": "Shortlist",
+      "text": "We match developers and share profiles with code samples.",
+      "deliverable": "Vetted shortlist"
+    },
+    {
+      "title": "Interview",
+      "text": "You interview and choose; trial tasks are welcome.",
+      "deliverable": "Selected developer"
+    },
+    {
+      "title": "Onboard",
+      "text": "Access, environment setup and a first small ticket in week one.",
+      "deliverable": "First merged pull request"
+    },
+    {
+      "title": "Review",
+      "text": "Monthly check-ins on output and fit, with replacement if needed.",
+      "deliverable": "Monthly review notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "C#"
+    },
+    {
+      "name": ".NET 8"
+    },
+    {
+      "name": "ASP.NET Core"
+    },
+    {
+      "name": "Entity Framework Core"
+    },
+    {
+      "name": "Blazor"
+    },
+    {
+      "name": "SQL Server"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Azure"
+    },
+    {
+      "name": "xUnit"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "GitHub Actions"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Fintech"
+  ],
+  "models": [
+    {
+      "title": "Dedicated developer",
+      "text": "One full-time .NET developer working only on your product in your sprint.",
+      "bestFor": "Ongoing product work and migrations",
+      "featured": true
+    },
+    {
+      "title": "Part-time developer",
+      "text": "A .NET engineer for a fixed number of hours per week.",
+      "bestFor": "Maintenance and smaller backlogs",
+      "featured": false
+    },
+    {
+      "title": "Small team",
+      "text": "Two or three engineers with a lead, covering backend, front end and QA.",
+      "bestFor": "New products or large rewrites",
+      "featured": false
+    }
+  ],
+  "pricing": {
+    "title": "What Hiring a .NET Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "You pay an hourly rate for the developer's time, with no setup fee or minimum term.",
+    "paragraphs": [
+      "The rate depends on seniority and on specialist skills such as Azure architecture or large migrations. You can change hours or stop with notice."
+    ],
+    "factors": [
+      {
+        "title": "Seniority",
+        "text": "Senior engineers who can own architecture cost more per hour."
+      },
+      {
+        "title": "Specialism",
+        "text": "Azure, migration or Blazor depth adds to the rate."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time dedicated work and longer overlap windows affect the monthly total."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How fast can a .NET developer start?",
+      "a": "Usually within days of you approving a profile, once access and the NDA are sorted."
+    },
+    {
+      "q": "Can they work on .NET Framework, not just .NET 8?",
+      "a": "Yes. Several developers have maintained and migrated .NET Framework 4.x, Web Forms and WCF code."
+    },
+    {
+      "q": "What hours do they work?",
+      "a": "They overlap with US or UK hours for stand-ups, reviews and pairing, agreed when you hire."
+    },
+    {
+      "q": "What if the developer is not a good fit?",
+      "a": "We replace them free of charge, and the handover is managed so work does not stall."
+    },
+    {
+      "q": "Is there a minimum contract?",
+      "a": "No. You can scale hours or end the engagement without a minimum term."
+    }
+  ],
+  "relatedSlugs": [
+    "backend-developers",
+    "java-developers",
+    "python-developers",
+    "nodejs-developers"
+  ],
+  "finalCta": {
+    "title": "Add a C# Engineer to Your Team",
+    "text": "Tell us what you are building. We will send vetted .NET profiles to interview.",
+    "bullets": [
+      "From $23 per hour, no minimum",
+      "US and UK hours overlap",
+      "Free replacement guarantee"
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "n": 168,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "nextjs-developers",
+  "nav": "Next.js Developers",
+  "menuGroup": "FRONTEND",
+  "seo": {
+    "metaTitle": "Next.js Development Company for App Router Builds | Rhinon Labs",
+    "metaDesc": "Next.js development services for SaaS apps and marketing sites: App Router, server components, caching and Core Web Vitals. Developers from $23 per hour."
+  },
+  "hero": {
+    "title": "Next.js Development Services for SaaS Apps and Marketing Sites",
+    "intro": "We build Next.js apps on the App Router: server components that fetch close to the data, caching rules you can explain, and pages that pass Core Web Vitals on a mid-range phone. Hire a developer into your team, or give us a site or app to deliver as a fixed-scope build.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "App Router fluency", "text": "Server and client components split on purpose, with server actions for forms and route handlers for webhooks." },
+      { "title": "Caching you can reason about", "text": "Every route has a written rule: static, revalidated on a timer, revalidated on tag, or dynamic." },
+      { "title": "Search-ready pages", "text": "Metadata API, sitemaps, structured data and image handling set up as part of the build, not after launch." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A Next.js developer in your team, or a delivered site or app with source, CI/CD and hosting set up in your own Vercel or AWS account." },
+    { "title": "Who it is for", "text": "SaaS teams on Next.js who need more hands, and companies moving a marketing site off WordPress or a page builder." },
+    { "title": "Timeline", "text": "Developers start within a week or two. A focused product MVP typically ships in 4 to 10 weeks; a marketing site depends on page count and content readiness." },
+    { "title": "Team", "text": "Single developers report to your lead. Fixed builds get a tech lead, developers, QA and design support if you need it." },
+    { "title": "Ownership", "text": "You own the code, the Vercel or AWS project, the CMS workspace and the domain configuration." },
+    { "title": "Hosting", "text": "Vercel for the simplest path, or AWS with OpenNext or a container on ECS when you need to keep hosting in your own cloud." }
+  ],
+  "overview": {
+    "title": "A Next.js Development Agency That Explains Its Caching",
+    "paragraphs": [
+      "Next.js gives you a lot of rendering choices, and most production problems come from picking them by accident. A page that should be static calls cookies() and goes dynamic. A fetch caches a user's data for everyone. A client component imports a 300 KB charting library into every route. We vet developers on these exact issues and ask them to explain, in plain words, why each route renders the way it does.",
+      "For Next.js developers for startups, the first build usually combines a marketing site and the logged-in app in one repo: public pages statically generated from a headless CMS such as Sanity or Payload, and an authenticated dashboard behind middleware. One codebase, one deploy pipeline, one design system. When the product grows, the app can move to its own repo without rewriting the shared components.",
+      "The Next.js developers hourly rate starts at $23. That covers the developer's time plus code review from a Rhinon lead, who checks rendering choices and client bundle size on every pull request. There is no minimum term, and if the developer is not the right fit we replace them at no cost, with a handover note on open branches and pending cache changes."
+    ]
+  },
+  "workflow": {
+    "title": "How a Next.js Build Runs Week to Week",
+    "steps": [
+      { "title": "Route plan", "text": "Every route listed with its rendering mode, data source and cache rule before code is written." },
+      { "title": "Preview on every PR", "text": "Each pull request gets a preview URL your designer and marketing team can check." },
+      { "title": "Weekly staging demo", "text": "Working pages on staging each week, with Lighthouse and Web Vitals numbers alongside." }
+    ],
+    "banner": { "text": "Moving to the App Router or off WordPress? Send us your current site and we will map the routes.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Hire Next.js Developers by the Hour or by the Project",
+    "items": [
+      { "title": "Next.js Developers for Hire Inside Your Team", "text": "A developer who joins your sprint, takes tickets from your board and ships through your review. They start by documenting your route tree and cache rules if nobody has." },
+      { "title": "Dedicated Next.js Developers for SaaS Products", "text": "Full-time on your app: authenticated dashboards, settings and billing pages with Stripe, multi-tenant routing by subdomain, and server actions with proper validation." },
+      { "title": "Next.js Developers in India With US and UK Overlap", "text": "India-based engineers with a planned daily overlap. UK teams get most of their day; US teams get their morning for standups and reviews." },
+      { "title": "Pages Router to App Router Migration", "text": "Route-by-route moves with both routers running side by side, so you ship features during the migration instead of freezing for a quarter." },
+      { "title": "Marketing Sites on a Headless CMS", "text": "Sites built on Sanity, Contentful or Payload with editor previews, scheduled publishing, redirects carried over from the old site and structured data on key templates." },
+      { "title": "Core Web Vitals and Bundle Work", "text": "Finding the cause of poor LCP, INP or CLS with real measurements, then fixing image loading, font loading, third-party scripts and oversized client bundles." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Pick Us for Next.js Work",
+    "items": [
+      { "title": "Rendering decisions in writing", "text": "A route table that says how each page renders and caches, so the next developer does not guess." },
+      { "title": "Front end and back end", "text": "Our developers also write the Node.js or Python APIs behind the app, so there is no handoff gap." },
+      { "title": "Your hosting, your choice", "text": "We are comfortable on Vercel and on AWS, and we will tell you what each costs at your traffic." },
+      { "title": "CI/CD from week one", "text": "Type checks, lint, tests and preview deploys on every pull request from the first week." },
+      { "title": "No lock-in", "text": "No minimum term, free replacement, and everything lives in your accounts." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Review of your current app or site, analytics, CMS needs and hosting constraints.", "deliverable": "Route plan and role brief or scope" },
+    { "title": "Match or plan", "text": "Developer profiles for staff augmentation, or a milestone plan for a fixed build.", "deliverable": "Profiles or milestone plan" },
+    { "title": "Foundations", "text": "Repo, design tokens, CMS schema, auth and CI/CD with preview deploys.", "deliverable": "Working skeleton on staging" },
+    { "title": "Build", "text": "Pages and features in weekly increments with demos on staging.", "deliverable": "Weekly staging demo" },
+    { "title": "Launch and support", "text": "Redirect checks, Search Console setup, monitoring, then ongoing fixes and upgrades.", "deliverable": "Launch checklist and support log" }
+  ],
+  "tech": [
+    { "name": "Next.js" },
+    { "name": "React" },
+    { "name": "TypeScript" },
+    { "name": "Tailwind CSS" },
+    { "name": "Vercel" },
+    { "name": "AWS" },
+    { "name": "Sanity" },
+    { "name": "Payload CMS" },
+    { "name": "Auth.js" },
+    { "name": "Stripe" },
+    { "name": "PostgreSQL" },
+    { "name": "Playwright" }
+  ],
+  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction and ConTech", "Professional services", "Ecommerce"],
+  "pricing": {
+    "title": "Next.js Pricing for Developers and Builds",
+    "range": "From $23 per hour",
+    "intro": "Dedicated developers are billed hourly. Sites and apps can also be delivered as fixed-scope builds after discovery.",
+    "paragraphs": [
+      "Hourly work starts at $23 per hour, invoiced monthly against logged time, with no minimum term.",
+      "For a fixed build, a 2 or 4 week Product and AI Discovery Workshop produces the scope, architecture and a fixed estimate, and the workshop fee is credited to the build."
+    ],
+    "factors": [
+      { "title": "Page and template count", "text": "A marketing site is priced mostly by unique templates, not total pages." },
+      { "title": "Logged-in features", "text": "Auth, billing, roles and dashboards add backend and testing work." },
+      { "title": "Migration scope", "text": "Moving from WordPress or the Pages Router means redirects, content import and parallel running." },
+      { "title": "Hosting setup", "text": "Vercel is quick to set up; self-hosting on AWS takes more infrastructure work up front." }
+    ]
+  },
+  "models": [
+    { "title": "Dedicated Next.js developer", "text": "Full-time in your team, owning features end to end.", "bestFor": "SaaS products with ongoing front-end work", "featured": true },
+    { "title": "Part-time developer", "text": "Set weekly hours for site updates, CMS changes and performance fixes.", "bestFor": "Marketing sites after launch", "featured": false },
+    { "title": "Fixed-scope build", "text": "A Rhinon team delivers a site or app against agreed milestones.", "bestFor": "Rebuilds, migrations and new MVPs", "featured": false }
+  ],
+  "faqs": [
+    { "q": "Should we use the App Router or the Pages Router?", "a": "Use the App Router for new work. For an existing Pages Router app, migrate route by route when you are already touching a section, since both routers can run in one project." },
+    { "q": "Do we have to host on Vercel?", "a": "No. Vercel is the simplest option, but we also deploy Next.js to AWS using OpenNext or containers. We compare the monthly cost at your traffic before you decide." },
+    { "q": "Can you rebuild our WordPress site in Next.js without losing search traffic?", "a": "We can protect it as far as engineering allows: every old URL mapped to a 301 redirect, metadata and structured data carried over, and Search Console monitored after launch. Rankings depend on more than the migration, so we do not promise them." },
+    { "q": "Which headless CMS do you recommend?", "a": "Sanity suits teams that want flexible content modelling and a hosted editor. Payload suits teams that want the CMS inside their own codebase and database. Contentful suits larger content teams with established workflows." },
+    { "q": "Can the same developer build our API?", "a": "Often, yes. Many of our Next.js developers also write Node.js or Python backends. If your API needs a specialist, we add one." },
+    { "q": "Who owns the site after launch?", "a": "You do. Code, CMS workspace, hosting account and domain settings are all in your name." }
+  ],
+  "relatedSlugs": ["reactjs-developers", "frontend-developers", "javascript-developers"],
+  "finalCta": {
+    "title": "Plan Your Next.js Build",
+    "text": "Send your current site or repo and what you want it to do in six months. We will reply with a route plan and the right engagement.",
+    "bullets": ["Developers from $23 per hour", "Fixed builds after a credited discovery", "Hosting in your own Vercel or AWS account"]
+  }
+}

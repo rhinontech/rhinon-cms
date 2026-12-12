@@ -18,7 +18,7 @@ const filled = (x: unknown): boolean =>
   x && typeof x === "object" ? Object.values(x).some(filled) : false;
 const items = <T,>(a?: T[] | null): T[] => (a ?? []).filter(filled);
 const ini = (n: string) => n.split(" ").map((w) => w[0]).slice(0, 2).join("");
-const CAT: Record<string, string> = { solutions: "Solutions", healthcare: "Healthcare", "ai-ml": "AI Solutions" };
+const CAT: Record<string, string> = { solutions: "Solutions", healthcare: "Healthcare", "ai-ml": "AI Solutions", "ai-platforms": "AI Platforms", "hire-developers": "Hire Developers", technologies: "Technologies", regional: "Rhinon Labs" };
 
 const pal = (d: boolean) => ({
   h: d ? "text-white" : "text-[#0B0F19]",

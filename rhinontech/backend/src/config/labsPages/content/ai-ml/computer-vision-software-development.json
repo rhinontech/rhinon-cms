@@ -1,0 +1,274 @@
+{
+  "n": 121,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "computer-vision-software-development",
+  "nav": "Computer Vision Software Development",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Computer Vision Companies: Custom Vision Builds | Rhinon Labs",
+    "metaDesc": "Custom computer vision software for retail shelves, footfall, construction sites and document capture. Models, edge deployment and dashboards you own."
+  },
+  "hero": {
+    "title": "Computer Vision Retail Analytics and Custom Vision Software",
+    "intro": "Cameras already watch your shelves, entrances and job sites. We build the software that turns that footage into counts, alerts and dashboards: out-of-stock gaps, queue lengths, missing safety gear, progress against plan. Models run on edge devices or in your cloud, and you own the trained weights.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Your footage, labeled",
+        "text": "Models are fine-tuned on images from your own cameras, lighting and layouts."
+      },
+      {
+        "title": "Edge or cloud",
+        "text": "Inference runs on in-store or on-site devices when bandwidth or privacy demands it."
+      },
+      {
+        "title": "Privacy by design",
+        "text": "We count and classify objects and people without identifying anyone, and blur faces before storage."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A trained detection or classification model, the inference service that runs it on your cameras, an event pipeline and a dashboard with alerts. You also get the labeled dataset and the evaluation results."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Retail operators, ConTech companies and software vendors who want to add vision features to their product. It fits teams that already have cameras or photo uploads but no way to analyze them at scale."
+    },
+    {
+      "title": "Timeline",
+      "text": "A proof of concept on your footage takes 3 to 5 weeks. A production pilot on a few locations typically follows in 6 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A computer vision engineer, a backend engineer for the event pipeline and a frontend developer for the dashboard. Labeling is done by our team under your review."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, model weights, labeled datasets, repositories and cloud accounts. You can retrain without us."
+    },
+    {
+      "title": "Hardware",
+      "text": "We work with your existing IP cameras over RTSP where possible, and recommend edge hardware such as NVIDIA Jetson devices only when cloud inference will not fit."
+    }
+  ],
+  "overview": {
+    "title": "What a Computer Vision Software Development Company Should Build First",
+    "paragraphs": [
+      "Vision projects fail on data, not on model choice. A shelf model trained on stock photos breaks under your store lighting, and a hard-hat detector trained on clean images misses workers half hidden behind scaffolding. So we start by pulling a few days of footage from your cameras, labeling a few thousand frames in CVAT or Label Studio, and measuring a baseline model before promising anything. You see precision and recall on your own images in the first weeks.",
+      "Then the work becomes ordinary software engineering. Frames are sampled from RTSP streams, run through a YOLO-family or similar detector exported to ONNX or TensorRT, and turned into events: shelf gap at aisle 4, queue over six people at till 2, worker without vest in zone B. Events go to a Postgres store, rules decide what becomes an alert, and a dashboard shows trends by location. As a computer vision software development agency in India, we keep the stack standard so your own team can maintain it."
+    ]
+  },
+  "workflow": {
+    "title": "From Camera Feed to Alert",
+    "steps": [
+      {
+        "title": "Capture",
+        "text": "Frames are sampled from existing cameras at a rate that matches the event, such as one per second for queues."
+      },
+      {
+        "title": "Detect",
+        "text": "The model finds and classifies objects, such as products, gaps, people or safety gear, on the edge device or in the cloud."
+      },
+      {
+        "title": "Decide",
+        "text": "Rules turn detections into events with thresholds and dwell times, so a passing shopper does not trigger a queue alert."
+      },
+      {
+        "title": "Act",
+        "text": "Events reach a dashboard, a Slack or Teams alert, or your store or project management system through its API."
+      }
+    ],
+    "banner": {
+      "text": "Send us an hour of footage from one camera. We will tell you what a model can reliably see in it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Computer Vision Software Development Services",
+    "items": [
+      {
+        "title": "Custom Computer Vision Software Development for Retail Shelves and Stores",
+        "text": "Out-of-stock and planogram gap detection from shelf cameras or staff phone photos, footfall counts at entrances, queue length at tills and zone heatmaps. Results feed your replenishment or store ops tools."
+      },
+      {
+        "title": "Computer Vision Software Development for Startups",
+        "text": "If vision is part of your product, we build the model pipeline, the inference API and the retraining loop behind it. You get a feature your customers can use, plus the labeling tools to improve it after launch."
+      },
+      {
+        "title": "Computer Vision Software Development Process and MLOps",
+        "text": "Versioned datasets, repeatable training runs, an evaluation set that gates each model release, and monitoring for drift when cameras move or lighting changes. Model updates go out like any other deploy."
+      },
+      {
+        "title": "Construction Site Monitoring",
+        "text": "PPE detection for hard hats and vests, restricted zone alerts and progress tracking from fixed cameras or drone and phone photos compared against the schedule."
+      },
+      {
+        "title": "Document and Image Capture",
+        "text": "Reading labels, meters, receipts and delivery notes from photos, combining OCR with a vision-language model where layouts vary."
+      },
+      {
+        "title": "Edge Deployment",
+        "text": "Models optimized with TensorRT or ONNX Runtime for edge devices, with remote updates and health checks, so stores and sites keep working when the connection drops. Edge versus cloud is often the biggest swing in computer vision software development cost, so we decide it early."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How We Keep Vision Projects Honest",
+    "items": [
+      {
+        "title": "Baseline before budget",
+        "text": "We measure a model on your footage before you commit to a full build, so you know what accuracy looks like on your data."
+      },
+      {
+        "title": "No identification",
+        "text": "We do not build face recognition. People are counted and tracked anonymously within a scene, and faces are blurred before footage is stored."
+      },
+      {
+        "title": "Errors you can review",
+        "text": "Every alert keeps its frame, so staff can mark false positives and those frames feed the next training round."
+      },
+      {
+        "title": "Standard tooling",
+        "text": "PyTorch, OpenCV and ONNX instead of a proprietary platform, so you are not locked to one vendor."
+      },
+      {
+        "title": "Weekly demos",
+        "text": "You watch the model on fresh footage from your sites every week on staging."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review camera positions, sample footage and the decisions you want the system to drive.",
+      "deliverable": "Feasibility note and fixed estimate"
+    },
+    {
+      "title": "Data and labeling",
+      "text": "We collect frames across times of day and label them with your review.",
+      "deliverable": "Versioned labeled dataset"
+    },
+    {
+      "title": "Model training",
+      "text": "We fine-tune and evaluate candidate models on held-out footage from your locations.",
+      "deliverable": "Evaluation report with precision and recall per class"
+    },
+    {
+      "title": "Pipeline and dashboard",
+      "text": "We build the inference service, event rules, alerts and dashboard.",
+      "deliverable": "Working system on pilot locations"
+    },
+    {
+      "title": "Rollout and retraining",
+      "text": "We roll out to more locations and set up the feedback loop for retraining.",
+      "deliverable": "Production deployment and retraining runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PyTorch"
+    },
+    {
+      "name": "OpenCV"
+    },
+    {
+      "name": "Ultralytics YOLO"
+    },
+    {
+      "name": "ONNX Runtime"
+    },
+    {
+      "name": "NVIDIA TensorRT"
+    },
+    {
+      "name": "NVIDIA Jetson"
+    },
+    {
+      "name": "CVAT"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Retail",
+    "Construction",
+    "Logistics",
+    "B2B SaaS"
+  ],
+  "pricing": {
+    "title": "What Drives Computer Vision Cost",
+    "range": "",
+    "intro": "The total depends far more on data and deployment than on the model itself.",
+    "paragraphs": [
+      "A proof of concept on footage you already have is a small fixed-scope build. A multi-site rollout with edge devices, alerts and integrations costs more, mainly because of labeling, hardware variation and monitoring. We fix the estimate after a short feasibility check on your footage."
+    ],
+    "factors": [
+      {
+        "title": "Labeling volume",
+        "text": "Rare or subtle classes, such as a specific product facing, need more labeled frames than common ones."
+      },
+      {
+        "title": "Camera variety",
+        "text": "Different angles, resolutions and lighting across locations add training and testing work."
+      },
+      {
+        "title": "Edge versus cloud",
+        "text": "Edge deployment adds device setup and remote updates. Cloud inference adds bandwidth and GPU hosting costs."
+      },
+      {
+        "title": "Integrations",
+        "text": "Pushing events into inventory, project or ticketing systems adds API work per system."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How do computer vision companies differ?",
+      "a": "Some sell a fixed product for one use case, others build custom systems. A product is faster if your use case matches it exactly. A custom build fits when your cameras, layouts or decisions are specific, and you keep the model and data."
+    },
+    {
+      "q": "Can you use our existing cameras?",
+      "a": "Usually yes, if they provide an RTSP stream at a reasonable resolution and angle. We check sample footage in discovery and only recommend new cameras where the view cannot support the task."
+    },
+    {
+      "q": "How accurate will the model be?",
+      "a": "We cannot promise a number before seeing your footage, and you should be wary of anyone who does. We measure a baseline on your data early and report precision and recall per class at every milestone."
+    },
+    {
+      "q": "Do you store video of customers or workers?",
+      "a": "Only what you decide to keep. Most systems store events and a few blurred evidence frames rather than continuous video, and retention periods are configurable."
+    },
+    {
+      "q": "Who labels the training data?",
+      "a": "Our team labels the first dataset with your review of edge cases. After launch, your staff correct alerts in the dashboard and those corrections become new training data."
+    }
+  ],
+  "relatedSlugs": [
+    "machine-learning-development",
+    "ai-integration",
+    "artificial-intelligence-development"
+  ],
+  "finalCta": {
+    "title": "Test a Model on Your Own Footage",
+    "text": "Start with a short feasibility check on one camera or a folder of site photos.",
+    "bullets": [
+      "Baseline accuracy measured on your images",
+      "Fixed estimate for a pilot on real locations",
+      "NDA signed before we see any footage"
+    ]
+  }
+}

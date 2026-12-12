@@ -1,0 +1,277 @@
+{
+  "n": 27,
+  "type": "service",
+  "category": "services",
+  "slug": "business-process-automation",
+  "nav": "Business Process Automation",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Business Process Automation Company | Rhinon Labs",
+    "metaDesc": "We map a manual process, automate the repeatable steps with code or n8n, and keep people at the approval points. For SMBs and SaaS teams, priced per automation."
+  },
+  "hero": {
+    "title": "Business Process Automation Services With People at the Approval Points",
+    "intro": "Most manual work in a company is copying data between systems, chasing approvals and checking that something happened. Our business process automation services take one process at a time, automate the steps that follow rules, and stop at an approval gate wherever a person should confirm an important write. Every run is logged so you can see what happened.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One process at a time",
+        "text": "We automate a single, measurable process end to end before touching the next one."
+      },
+      {
+        "title": "Approval gates",
+        "text": "Payments, customer messages and record changes pause for a person to confirm when the risk warrants it."
+      },
+      {
+        "title": "Every run logged",
+        "text": "Each execution records inputs, decisions and outputs, so failures are visible and auditable."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A working automation in production, a process map showing what is automated and what stays manual, a run log and an exceptions queue for your team."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Operations, finance and customer teams at SMBs and SaaS companies where people spend hours a week moving data between tools."
+    },
+    {
+      "title": "Timeline",
+      "text": "Each automation gets a fixed timeline in its spec, set mainly by how many systems it touches and how clean their APIs are."
+    },
+    {
+      "title": "Team",
+      "text": "An engineer who maps the process with your team, a backend engineer for integrations and, for AI steps, an engineer who builds evaluation sets."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, workflows, credentials and cloud accounts. Automations run in your environment, not ours."
+    },
+    {
+      "title": "Tools",
+      "text": "n8n, Make or Zapier where they fit, and custom Node.js or Python services when the logic, volume or data sensitivity calls for code."
+    }
+  ],
+  "overview": {
+    "title": "Business Process Automation for Startups and Lean Ops Teams",
+    "paragraphs": [
+      "Our business process automation process starts with watching the work, not with picking a tool. We sit with the people who do the task, record each step, where the data comes from, which decisions follow a rule and which need judgment. Then we time it. A process that takes 20 minutes and happens 300 times a month is worth automating. One that happens twice a quarter usually is not.",
+      "For a startup or a small operations team, the right automation is often a few hundred lines of code and a queue, not a platform. We use n8n, Make or Zapier when the steps are simple and the volume is modest. We write custom services when you need retries, idempotency, complex branching or data that should never leave your cloud account.",
+      "AI fits where a step needs reading or judgment: pulling fields from a PDF, classifying an email, drafting a reply. Those steps are tested against an evaluation set of your real examples before launch, and a person approves anything that changes money, customer records or external communication. That is the difference between business process automation solutions you can trust and a demo."
+    ]
+  },
+  "workflow": {
+    "title": "From Manual Process to Running Automation",
+    "steps": [
+      {
+        "title": "Map and time",
+        "text": "We document each step, its inputs, its owner and how long it takes today."
+      },
+      {
+        "title": "Design the gates",
+        "text": "We agree which steps run on their own and which pause for a person to confirm."
+      },
+      {
+        "title": "Build and shadow",
+        "text": "The automation runs next to the manual process for a period, and we compare results."
+      },
+      {
+        "title": "Go live with monitoring",
+        "text": "Exceptions go to a queue your team works, and failures alert a named owner."
+      }
+    ],
+    "banner": {
+      "text": "Pick the process that costs your team the most hours. We will map it with you.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Business Process Automation for Business Teams: What We Automate",
+    "items": [
+      {
+        "title": "Business Process Automation Strategy and Process Mapping",
+        "text": "We rank your manual processes by hours spent, error cost and how rule-based they are, then pick the first one. You get a written map of the current and future process, including what stays manual."
+      },
+      {
+        "title": "Business Process Automation Cost Modeling Before You Build",
+        "text": "Before building, we estimate build cost, monthly running cost for hosting, tool seats and AI tokens, and the hours saved. If the numbers don't work, we say so."
+      },
+      {
+        "title": "Business Process Automation Firm in India, Working in Your Time Zone",
+        "text": "Our India-based engineers keep a daily overlap with US, UK or UAE hours for process interviews, reviews and go-live support, with a demo on staging every week."
+      },
+      {
+        "title": "Finance and Back-Office Flows",
+        "text": "Invoice intake and matching, expense approvals, payment reminders and month-end data pulls into your accounting system, with a person approving every posting above a threshold you set."
+      },
+      {
+        "title": "Sales and Customer Operations",
+        "text": "Lead routing from forms to your CRM, onboarding checklists triggered by a signed contract, renewal reminders and handoffs between sales and delivery."
+      },
+      {
+        "title": "Construction and Field Paperwork",
+        "text": "Daily reports, RFIs, submittal logs and subcontractor document checks pulled from forms and email into your project system, with missing items flagged before they hold up a payment."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How Our Automations Differ",
+    "items": [
+      {
+        "title": "Built to fail visibly",
+        "text": "Retries, dead-letter queues and alerts mean a broken step shows up in a queue instead of silently dropping work."
+      },
+      {
+        "title": "Tested on your data",
+        "text": "AI steps are checked against an evaluation set of your real documents and messages before launch, and monitored after."
+      },
+      {
+        "title": "No platform lock-in",
+        "text": "We choose between n8n, Make, Zapier and code per process, and document why."
+      },
+      {
+        "title": "Credentials protected",
+        "text": "API keys and OAuth tokens are encrypted at rest and scoped to the minimum access each step needs."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interviews and timing of the current process with the people who do it.",
+      "deliverable": "Process map and automation shortlist"
+    },
+    {
+      "title": "Design",
+      "text": "Future-state flow, approval gates, exception handling and tool choice.",
+      "deliverable": "Automation spec and fixed price"
+    },
+    {
+      "title": "Build",
+      "text": "Integrations, logic and AI steps built and demoed on staging weekly.",
+      "deliverable": "Working automation on staging"
+    },
+    {
+      "title": "Shadow run",
+      "text": "Automation runs in parallel with the manual process and results are compared.",
+      "deliverable": "Shadow run report"
+    },
+    {
+      "title": "Launch and monitor",
+      "text": "Go live, exceptions queue, alerts and monthly review.",
+      "deliverable": "Run log dashboard and handover notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS Lambda"
+    },
+    {
+      "name": "Amazon SQS"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "LangGraph"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "SaaS",
+    "HealthTech SaaS",
+    "Professional services"
+  ],
+  "pricing": {
+    "title": "What an Automation Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each automation is scoped and priced on its own, so you can start with one and judge the result before funding the next.",
+    "paragraphs": [
+      "The low end covers a single process with two or three well-documented APIs and rule-based steps. The high end covers processes with several systems, AI document reading, approval gates for multiple roles and custom dashboards.",
+      "Running costs are separate and usually small: hosting, any automation platform seats and AI model usage. We estimate them before you commit."
+    ],
+    "factors": [
+      {
+        "title": "Number of systems",
+        "text": "Each system adds authentication, rate limits and failure handling."
+      },
+      {
+        "title": "API quality",
+        "text": "Systems without APIs may need email parsing, file drops or browser automation."
+      },
+      {
+        "title": "AI steps",
+        "text": "Reading documents or drafting messages needs evaluation sets and review screens."
+      },
+      {
+        "title": "Approval design",
+        "text": "Multi-role approvals and audit requirements add screens and logic."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which process should we automate first?",
+      "a": "Start with the one that is high-volume, rule-based and painful when it goes wrong. We rank your candidates by hours saved and risk during discovery."
+    },
+    {
+      "q": "Will automation replace our ops staff?",
+      "a": "No, it removes the copying and chasing so they can handle exceptions and customers. Approval gates keep people in charge of important decisions."
+    },
+    {
+      "q": "Why not just use Zapier ourselves?",
+      "a": "For simple, low-volume flows you should, and we will tell you when that is enough. Custom code makes sense when you need retries, complex branching, high volume or data that must stay in your own cloud."
+    },
+    {
+      "q": "What happens when an automation fails?",
+      "a": "It retries, then sends the item to an exceptions queue and alerts a named owner. Nothing is silently dropped, and the run log shows exactly where it stopped."
+    },
+    {
+      "q": "How do you make AI steps reliable?",
+      "a": "We test them against an evaluation set of your real examples before launch, route low-confidence results to a person, and monitor outputs after go-live. We don't promise a fixed accuracy number."
+    },
+    {
+      "q": "Can it connect to our older systems?",
+      "a": "Usually, through APIs, database reads, scheduled file exports or email parsing. We check access during discovery before quoting."
+    }
+  ],
+  "relatedSlugs": [
+    "workflow-automation",
+    "api-integration",
+    "internal-dashboards",
+    "internal-tools-development"
+  ],
+  "finalCta": {
+    "title": "Automate Your Most Expensive Process First",
+    "text": "Tell us which task eats the most hours. We will map it, price the automation and show you the approval points before you commit.",
+    "bullets": [
+      "Priced per automation, $4,000 to $39,000",
+      "Approval gates on important writes",
+      "Every run logged and visible"
+    ]
+  }
+}

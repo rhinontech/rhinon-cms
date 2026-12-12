@@ -1,0 +1,116 @@
+{
+  "n": 52,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "operations-automation",
+  "nav": "Operations Automation",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Business Operations Automation for SMBs | Rhinon Labs",
+    "metaDesc": "Automate handoffs, status updates, vendor paperwork and ops reports across the tools you already use. Built for SMB and SaaS operations teams."
+  },
+  "hero": {
+    "title": "Operations Workflow Automation for the Work Between Your Tools",
+    "intro": "The slow part of operations is rarely inside one app. It is the copying between them: a signed quote that has to become a project, a job that has to become an invoice, a spreadsheet that has to become Monday's update. We automate those gaps, with a person approving the steps that matter.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Start from a process map", "text": "We document how work moves today before writing a single workflow." },
+      { "title": "Approval where it counts", "text": "Purchases, customer messages and record deletions wait for a named person to confirm." },
+      { "title": "One place to see failures", "text": "Every run is logged, and failed runs alert the owner instead of failing silently." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A mapped process, the automations that replace manual handoffs, an approval inbox, run logs and alerts, plus a runbook your team can maintain." },
+    { "title": "Who it is for", "text": "Operations managers and COOs at SMBs, construction firms and SaaS companies who spend hours each week moving data between systems." },
+    { "title": "Timeline", "text": "One end-to-end workflow is usually live in 2 to 5 weeks. A program covering several departments runs as phases over a few months." },
+    { "title": "Team", "text": "An automation engineer, a backend engineer for custom connectors and a lead who runs the process mapping sessions with your staff." },
+    { "title": "Ownership", "text": "Workflows, code and credentials sit in your accounts. If we use n8n, it runs on your server, not ours." },
+    { "title": "Tools", "text": "We work with Google Workspace, Microsoft 365, Airtable, Monday, Asana, Jira, QuickBooks, Xero, Procore and most tools with an API." }
+  ],
+  "overview": {
+    "title": "Automate Repetitive Operational Tasks Without Losing Oversight",
+    "paragraphs": [
+      "Before automating anything we sit with the people doing the work and write down each step: who triggers it, which fields they copy, where they check something, and what happens when it goes wrong. This usually turns up a few handoffs that eat most of the time, and a few steps that only look manual because nobody has checked for an API.",
+      "We then build the automations in the simplest tool that will hold up. Some fit in n8n or Make. Some need a small Node.js or Python service with its own database, retries and tests. Operations reporting automation is often the quickest win: the weekly numbers your team assembles by hand can be pulled, checked and posted automatically, with anomalies called out.",
+      "We give you an honest estimate of operations automation cost per workflow, including the ongoing cost of the tools and hosting, so you can compare it with the hours it saves."
+    ]
+  },
+  "workflow": {
+    "title": "Example: from signed quote to running job",
+    "steps": [
+      { "title": "Quote signed", "text": "An e-signature webhook fires when the client signs." },
+      { "title": "Records created", "text": "The automation creates the project, client record and folder structure, and copies line items into the job plan." },
+      { "title": "Team assigned", "text": "The ops lead gets an approval card with the proposed crew and start date and confirms or changes it." },
+      { "title": "Everyone informed", "text": "The client gets a kickoff email, the crew gets tasks, and finance gets the deposit invoice to review." }
+    ],
+    "banner": { "text": "Walk us through one process that eats your team's week. We will map it with you in the first call.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Operations Automation for Small Business Teams",
+    "items": [
+      { "title": "Operations Process Automation From Intake to Close", "text": "We automate a full process end to end, such as order to delivery or request to resolution. Each stage has a trigger, an owner, a target time and an alert when it stalls." },
+      { "title": "Automated Task Handoffs Between Departments", "text": "When sales closes, delivery gets the scope. When delivery finishes, finance gets the billing details. Nobody has to remember to send the email or re-type the record." },
+      { "title": "Operations Automation Tools Selection and Setup", "text": "We compare n8n, Make, Zapier and custom code for your volume, data sensitivity and budget. Then we set up the chosen tool properly with environments, secrets and version control." },
+      { "title": "Vendor and Subcontractor Paperwork", "text": "Insurance certificates, W-9s and lien waivers are requested, collected, checked for expiry and filed. Missing documents trigger a reminder to the vendor and a flag to your ops lead." },
+      { "title": "Scheduled Ops Reports", "text": "Open jobs, overdue tasks, utilization and cash collected are pulled from your systems and posted to Slack or email at a set time. A short written summary highlights what changed." },
+      { "title": "Exception Queues", "text": "Records that fail validation land in a queue with the reason attached. Your team fixes them in one screen instead of hunting through spreadsheets." }
+    ]
+  },
+  "edge": {
+    "title": "Why our ops automations keep running",
+    "items": [
+      { "title": "Retries and idempotency", "text": "A failed API call retries safely without creating duplicate records." },
+      { "title": "Alerts to a named owner", "text": "Failures go to a person, not a shared channel nobody reads." },
+      { "title": "Version-controlled workflows", "text": "Workflow definitions live in Git, so changes are reviewed and reversible." },
+      { "title": "Documented for your team", "text": "Each automation has a one-page runbook: trigger, steps, owner and how to pause it." }
+    ]
+  },
+  "process": [
+    { "title": "Process mapping", "text": "Working sessions with the people who do the work, step by step.", "deliverable": "Current-state process map" },
+    { "title": "Prioritize", "text": "Rank handoffs by hours spent, error rate and ease of automation.", "deliverable": "Ranked automation backlog with estimates" },
+    { "title": "Build", "text": "Automations built in a test workspace and demoed weekly.", "deliverable": "Working workflows in staging" },
+    { "title": "Parallel run", "text": "The automation runs alongside the manual process for a short period so results can be compared.", "deliverable": "Comparison log and sign-off" },
+    { "title": "Handover", "text": "Switch-over, monitoring, runbooks and training for the owners.", "deliverable": "Live workflows, alerts and runbooks" }
+  ],
+  "tech": [
+    { "name": "n8n" },
+    { "name": "Make" },
+    { "name": "Zapier" },
+    { "name": "Node.js" },
+    { "name": "Python" },
+    { "name": "PostgreSQL" },
+    { "name": "AWS Lambda" },
+    { "name": "Google Workspace APIs" },
+    { "name": "Microsoft Graph API" },
+    { "name": "Airtable API" }
+  ],
+  "industries": ["Construction and ConTech", "B2B SaaS", "Professional services", "Logistics"],
+  "pricing": {
+    "title": "How operations automation is priced",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "We price per workflow after mapping it, so you know the cost before the build starts.",
+    "paragraphs": [
+      "A workflow that connects two well-documented tools sits at the lower end. One that spans several systems, needs a custom connector, an approval inbox and an exception queue sits higher. Tool subscriptions and hosting are separate and billed to you directly."
+    ],
+    "factors": [
+      { "title": "Systems involved", "text": "Each additional system adds mapping, authentication and failure handling." },
+      { "title": "API availability", "text": "Tools without an API may need email parsing or file drops, which take more work to make reliable." },
+      { "title": "Exception handling", "text": "Processes with many edge cases need queues and review screens, not just a happy path." },
+      { "title": "Volume", "text": "High run counts can make hosted tools expensive and favor a custom service." }
+    ]
+  },
+  "faqs": [
+    { "q": "Should we use Zapier or have you write code?", "a": "Use Zapier or Make when the workflow is simple and low volume. We move to n8n or custom code when you need branching, retries, data privacy or lower running costs at volume." },
+    { "q": "What if one of our tools has no API?", "a": "We look for exports, email notifications or file drops we can work from. If none are reliable, we tell you, and that step stays manual." },
+    { "q": "Who maintains the automations after launch?", "a": "Either your team, using the runbooks we provide, or us under a support plan. The workflows live in your accounts either way." },
+    { "q": "Can automations make changes without approval?", "a": "Only where you agree it is safe, such as creating a folder. Purchases, customer messages and deletions go through an approval step by default." },
+    { "q": "Do you work with construction software?", "a": "Yes. Construction and ConTech is one of our focus markets, and we work with Procore, QuickBooks and common scheduling and document tools." }
+  ],
+  "relatedSlugs": ["business-kpi-dashboard", "document-intelligence", "field-operations-app", "crm-tool-integration"],
+  "finalCta": {
+    "title": "Stop copying data between tabs",
+    "text": "Pick one process that wastes the most hours. We will map it with you and price the automation before any build starts.",
+    "bullets": ["Process mapped with your team", "Approval steps on important actions", "Runs in your accounts, documented for your staff"]
+  }
+}

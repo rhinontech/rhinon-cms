@@ -1,0 +1,269 @@
+{
+  "n": 113,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "private-ai-deployment",
+  "nav": "Private AI Deployment",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Private AI Deployment Company | Rhinon Labs",
+    "metaDesc": "Run language models inside your own cloud or servers: Bedrock, Azure OpenAI or self-hosted open models on vLLM, with region choice, audit logs and access control."
+  },
+  "hero": {
+    "title": "Private AI Deployment Services: Models That Run Inside Your Own Cloud",
+    "intro": "When a customer's security review asks where prompts go, \"a third-party API\" can stall the deal. We deploy language models where your data rules require: private endpoints in your cloud account, or open-weight models on GPUs you control. Prompts, documents and outputs stay in the region you pick, and every call is logged.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Your account, your region",
+        "text": "Models run in your AWS, Azure or GCP account, in the region your contracts name."
+      },
+      {
+        "title": "No public egress needed",
+        "text": "Self-hosted setups can run with no calls leaving your network."
+      },
+      {
+        "title": "Logged and access-controlled",
+        "text": "Every request is tied to a user or service, with role-based access to models and data."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Private AI deployment solutions built in your infrastructure: model serving, a gateway with auth and logging, infrastructure as code, monitoring and a runbook your team can operate."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS vendors whose customers restrict data sharing, companies with data residency obligations, and teams that want predictable cost at high volume."
+    },
+    {
+      "title": "Timeline",
+      "text": "A private endpoint on a managed service can be running in weeks. A self-hosted GPU setup with monitoring usually fits inside a 4 to 10 week build."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a platform engineer for infrastructure and networking, and an ML engineer for model selection, serving and evaluation."
+    },
+    {
+      "title": "Ownership",
+      "text": "Everything runs in your cloud accounts or servers. You hold the model weights, the Terraform and the logs."
+    },
+    {
+      "title": "Data residency",
+      "text": "Region choice is yours, for example London, Frankfurt, Mumbai or the UAE, subject to which models and GPUs each region offers."
+    }
+  ],
+  "overview": {
+    "title": "Private AI Deployment for Startups Selling to Cautious Buyers",
+    "paragraphs": [
+      "Private AI deployment for startups is often a sales problem before it is a technical one. Your product works, but a hospital software buyer, a bank or a government contractor will not allow customer data to leave a named region or a named cloud. A private model setup lets you answer the security questionnaire with an architecture diagram instead of a promise.",
+      "There are three levels, and most teams need the first or second. A managed private endpoint such as AWS Bedrock or Azure OpenAI keeps traffic inside your cloud provider and region. A self-hosted open-weight model on vLLM gives full control and no third-party model provider at all. An on-premises or air-gapped install suits the strictest buyers and costs the most to run.",
+      "Our private AI deployment process starts by writing down what your contracts actually require, then picks the lightest setup that meets it. Overbuilding here is expensive, because idle GPUs still cost money."
+    ]
+  },
+  "workflow": {
+    "title": "How a request flows in a private setup",
+    "steps": [
+      {
+        "title": "Authenticate",
+        "text": "Requests pass through a gateway that checks the user or service identity and role."
+      },
+      {
+        "title": "Route",
+        "text": "The gateway sends the request to the approved model endpoint inside your network."
+      },
+      {
+        "title": "Serve",
+        "text": "The model runs on your managed endpoint or your GPUs, in your chosen region."
+      },
+      {
+        "title": "Log",
+        "text": "Request metadata, token counts and latency are logged to your own storage for audit."
+      }
+    ],
+    "banner": {
+      "text": "Bring the clause from your customer contract. We will design the setup that satisfies it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Private AI Deployment for Business Teams and SaaS Vendors",
+    "items": [
+      {
+        "title": "Private AI Deployment Strategy: Hosted API, Private Endpoint or Self-Hosted",
+        "text": "We map your data obligations to the three options and recommend the lightest one that meets them. You get a one-page decision record your security team can sign off."
+      },
+      {
+        "title": "Private AI Deployment Cost: GPUs, Utilization and Operations",
+        "text": "Self-hosting costs per GPU hour whether or not requests are coming in. We model your request volume against managed endpoint pricing and GPU costs so you can see where the lines cross."
+      },
+      {
+        "title": "Working With a Private AI Deployment Firm in India",
+        "text": "Our platform engineers work in your US or UK overlap hours, deploy into your accounts with your access controls, and hand over Terraform and runbooks. We never need data copied out to us."
+      },
+      {
+        "title": "Self-Hosted Open Models on vLLM",
+        "text": "Llama, Mistral or Qwen models served with vLLM on EC2 GPU instances or Kubernetes, with autoscaling and health checks. We benchmark them on your tasks before choosing."
+      },
+      {
+        "title": "Private Retrieval and Vector Search",
+        "text": "Embeddings and vector search running in your database, so documents never leave your environment. Pairs with a private model for a fully contained RAG setup."
+      },
+      {
+        "title": "AI Gateway With Audit Logs",
+        "text": "One internal endpoint for every model your teams use, with per-user keys, rate limits, logging and redaction rules. It gives security a single place to review usage."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What we get right in private deployments",
+    "items": [
+      {
+        "title": "Requirements before hardware",
+        "text": "We start from what your contracts and regulators require, not from a GPU order."
+      },
+      {
+        "title": "Infrastructure as code",
+        "text": "Every resource is defined in Terraform, so environments are reproducible and reviewable."
+      },
+      {
+        "title": "Evaluated before cutover",
+        "text": "Open models are tested against your evaluation set before they replace a hosted one."
+      },
+      {
+        "title": "Safeguards documented",
+        "text": "Encryption at rest and in transit, role-based access and audit logs are written up for your security review. Compliance scope is agreed in writing."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Requirements",
+      "text": "Read the contract clauses, data flows and regulator expectations that drive the setup.",
+      "deliverable": "Data handling requirements list"
+    },
+    {
+      "title": "Option design",
+      "text": "Compare managed endpoints and self-hosting on cost, control and region availability.",
+      "deliverable": "Architecture decision record"
+    },
+    {
+      "title": "Infrastructure build",
+      "text": "Network, compute, serving, gateway and logging, all defined in code.",
+      "deliverable": "Private environment on staging"
+    },
+    {
+      "title": "Evaluation and load test",
+      "text": "Run your evaluation set and simulated traffic against the private setup.",
+      "deliverable": "Quality and load test report"
+    },
+    {
+      "title": "Cutover and handover",
+      "text": "Switch traffic over, monitor, and train your team on operations.",
+      "deliverable": "Production setup and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "AWS Bedrock"
+    },
+    {
+      "name": "Azure OpenAI"
+    },
+    {
+      "name": "vLLM"
+    },
+    {
+      "name": "Ollama"
+    },
+    {
+      "name": "Llama"
+    },
+    {
+      "name": "Mistral"
+    },
+    {
+      "name": "Kubernetes"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Financial software"
+  ],
+  "pricing": {
+    "title": "What a private setup costs",
+    "range": "",
+    "intro": "Build cost depends on the level of isolation. Running cost depends on whether you pay per token or per GPU hour.",
+    "paragraphs": [
+      "Setups range from a managed endpoint wired into your app to a self-hosted cluster with autoscaling and a gateway. The second takes more build time and more operations work.",
+      "At low or uneven volume, managed endpoints are usually cheaper. At steady high volume, self-hosting can win. We model both on your numbers before you commit."
+    ],
+    "factors": [
+      {
+        "title": "Isolation level",
+        "text": "Managed private endpoints, self-hosted cloud and on-premises each cost more than the last."
+      },
+      {
+        "title": "Model size",
+        "text": "Larger models need bigger or more GPUs to serve."
+      },
+      {
+        "title": "Traffic pattern",
+        "text": "Steady load uses GPUs well; spiky load leaves them idle."
+      },
+      {
+        "title": "Region",
+        "text": "GPU and model availability and pricing differ between regions."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is a private endpoint on Bedrock or Azure OpenAI private enough?",
+      "a": "For many buyers, yes. Traffic stays within your cloud provider and region, and the providers state that customer prompts are not used to train their models. If a contract forbids any third-party model provider, self-hosting is the answer."
+    },
+    {
+      "q": "Are open models good enough to replace hosted ones?",
+      "a": "For many focused tasks they are, especially after fine-tuning. We test them on your evaluation set and show you the gap before you switch."
+    },
+    {
+      "q": "Can it run fully on-premises?",
+      "a": "Yes, on your own GPU servers with no outbound calls. It costs more to operate, so we only recommend it when contracts or regulators require it."
+    },
+    {
+      "q": "Does private deployment make us compliant?",
+      "a": "No setup makes you compliant on its own. We build the safeguards, document them for your security review and agree the compliance scope in writing with you."
+    },
+    {
+      "q": "Who runs it after launch?",
+      "a": "Your team can, using the Terraform and runbook we hand over. We also offer post-launch support for upgrades, scaling and model changes."
+    }
+  ],
+  "relatedSlugs": [
+    "llm-development-company",
+    "enterprise-rag-development",
+    "ai-consulting-services",
+    "generative-ai-development"
+  ],
+  "finalCta": {
+    "title": "Answer the security questionnaire with a diagram",
+    "text": "Tell us what your customers or regulators require. We will design the lightest private setup that meets it and price it.",
+    "bullets": [
+      "Setup matched to your contract terms",
+      "Per-token vs per-GPU cost modeled upfront",
+      "Runs in accounts and regions you control"
+    ]
+  }
+}

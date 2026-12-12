@@ -1,0 +1,122 @@
+{
+  "n": 186,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "vuejs-developers",
+  "nav": "Vue.js Developers",
+  "menuGroup": "FRONTEND",
+  "seo": {
+    "metaTitle": "Hire Vue.js Developers for Vue 3 and Nuxt | Rhinon Labs",
+    "metaDesc": "Vue.js developers for Vue 3, Nuxt, Pinia and Vue 2 migrations. India-based with US and UK overlap, from $23 an hour, no minimum commitment, you own the code."
+  },
+  "hero": {
+    "title": "Vue.js Developers for Hire, Fluent in Vue 3 and Nuxt",
+    "intro": "Rhinon Labs places Vue developers who write typed Composition API components, manage state in Pinia, and ship Nuxt apps that render fast on the server. Many teams bring us a Vue 2 codebase that has been past end of life since the end of 2023. We migrate it without stopping feature work. Rates start at $23 an hour.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Composition API and TypeScript", "text": "script setup components with typed props and emits, checked by vue-tsc in CI." },
+      { "title": "Tested components", "text": "Vitest and Vue Test Utils for components, Playwright for the flows that make money." },
+      { "title": "Design system aware", "text": "Work inside Vuetify, PrimeVue, Quasar or your own component library." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A Vue developer who builds screens from your Figma files, wires them to your API, and ships reviewed pull requests to staging every week." },
+    { "title": "Who it is for", "text": "SaaS teams with a Vue or Nuxt frontend, Laravel shops using Inertia with Vue, and companies still running Vue 2 in production." },
+    { "title": "Timeline", "text": "After a few days of interviews, the developer starts with a real UI ticket and usually merges it in week one." },
+    { "title": "Team", "text": "One frontend developer to start. Add a backend engineer, a designer or QA from the same team as the work grows." },
+    { "title": "Ownership", "text": "You own all code, repositories, design files we produce, cloud accounts and IP." },
+    { "title": "Stack", "text": "Vue 3, Nuxt, Pinia, Vue Router, Vite, TypeScript and Vitest, plus the component library you already use." }
+  ],
+  "overview": {
+    "title": "Dedicated Vue.js Developers for Product Frontends",
+    "paragraphs": [
+      "A frontend developer who stays with your product learns your components, your form patterns and the edge cases in your tables and filters. Over a few months that is what keeps the UI consistent. We place Vue developers full-time or on fixed weekly hours, working in your repo, your design files and your sprint board.",
+      "When you compare Vue.js developers vs freelancers, think about who fixes things at release time. A freelancer may be on another contract the week your checkout breaks. A dedicated developer from Rhinon Labs works agreed hours with overlap into US and UK days, has a tech lead available for review, and is replaced at no cost if the fit is wrong.",
+      "Common work includes dashboards with large data tables and charts, multi-step forms with validation, Nuxt marketing and app pages that need server rendering for SEO, and admin screens on top of Laravel, Django or Node.js APIs. Each of those comes with loading, empty and error states designed in, because the screens users complain about are usually the ones that only handled the happy path."
+    ]
+  },
+  "workflow": {
+    "title": "From Figma Frame to Merged Component",
+    "steps": [
+      { "title": "Component audit", "text": "The developer maps your existing components and spots duplicates before building new ones." },
+      { "title": "Build in isolation", "text": "New components are built and reviewed in Storybook or a test page, with props and states documented." },
+      { "title": "Wire and test", "text": "Components connect to the API through typed composables, with Vitest tests and a staging preview." }
+    ],
+    "banner": { "text": "Still on Vue 2? Send us your package.json and we will outline a migration path.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Vue.js Developers in India for Your Frontend Backlog",
+    "items": [
+      { "title": "Vue.js Developers for Startups Building a First App", "text": "We set up Vue 3 or Nuxt with Vite, TypeScript, Pinia, ESLint and a component library, plus auth screens and a deploy pipeline, so feature work starts in sprint one." },
+      { "title": "Vue.js Developers Hourly Rate by Role", "text": "Dedicated Vue developers start at $23 an hour. Senior developers who lead a Vue 2 migration, design a component library or tune Nuxt rendering cost more, and you see the rate up front." },
+      { "title": "Vue.js Developers Hiring Process and Skills Screen", "text": "We screen for reactivity pitfalls, Composition API patterns, Pinia store design and accessible markup. You interview the shortlist and can set your own exercise." },
+      { "title": "Vue 2 to Vue 3 Migration", "text": "We use the migration build to run Vue 2 code on Vue 3, replace Vuex with Pinia and swap unsupported plugins, one area at a time, while your team keeps shipping." },
+      { "title": "Nuxt Apps With Server Rendering", "text": "Nuxt pages with server rendering or static generation, data fetching with useFetch, and caching rules, for pages that need to load fast and be indexed." },
+      { "title": "Dashboards and Data-Heavy Screens", "text": "Virtualized tables, filters that sync to the URL, charts and exports. For teams searching for the best Vue.js developers solutions, this is often the work that needs the most care, because users live on these screens all day." }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Hire Vue Developers From Rhinon Labs",
+    "items": [
+      { "title": "Migration experience", "text": "Developers who have moved Vue 2 and Vuex apps to Vue 3 and Pinia." },
+      { "title": "Backend on the same team", "text": "Laravel, Node.js and Python engineers are available when the API needs changing too." },
+      { "title": "Accessibility checked", "text": "Keyboard navigation, labels and focus states are part of review, not an afterthought." },
+      { "title": "Hours that overlap", "text": "Overlap with US mornings or the UK day for design reviews and standups." },
+      { "title": "No minimum term", "text": "Scale hours up or down month to month." }
+    ]
+  },
+  "process": [
+    { "title": "Brief", "text": "Your Vue version, build setup, component library and backlog.", "deliverable": "Role brief and skills checklist" },
+    { "title": "Shortlist", "text": "Developers matched on Nuxt, migrations, dashboards or design systems.", "deliverable": "One to three developer profiles" },
+    { "title": "Interview", "text": "You meet the developer and can review code they have written.", "deliverable": "Hiring decision" },
+    { "title": "Onboarding", "text": "Repo and Figma access, local setup and a first UI ticket.", "deliverable": "First merged pull request" },
+    { "title": "Ongoing review", "text": "Monthly check-ins on output, UI quality and fit.", "deliverable": "Check-in notes" }
+  ],
+  "tech": [
+    { "name": "Vue 3" },
+    { "name": "Nuxt" },
+    { "name": "Pinia" },
+    { "name": "Vue Router" },
+    { "name": "Vite" },
+    { "name": "TypeScript" },
+    { "name": "Vitest" },
+    { "name": "Playwright" },
+    { "name": "Vuetify" },
+    { "name": "Storybook" },
+    { "name": "Figma" }
+  ],
+  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction", "eCommerce"],
+  "pricing": {
+    "title": "What a Vue.js Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated developer. No placement fee and no minimum commitment.",
+    "paragraphs": [
+      "Building screens and components from finished designs fits the starting rate. Migrations, component library design and Nuxt performance work need senior developers, and we price that before you interview."
+    ],
+    "factors": [
+      { "title": "Vue version", "text": "Vue 2 codebases need migration work before or alongside features." },
+      { "title": "Design maturity", "text": "Finished Figma files versus screens that need UX decisions." },
+      { "title": "Rendering mode", "text": "A client-side app is simpler than Nuxt with server rendering and caching." },
+      { "title": "Hours and overlap", "text": "Full-time or part-time, and how much US overlap you need." }
+    ]
+  },
+  "models": [
+    { "title": "Dedicated Vue developer", "text": "Full-time on your frontend, in your standups and design reviews.", "bestFor": "Products with a steady UI backlog", "featured": true },
+    { "title": "Part-time frontend help", "text": "Fixed weekly hours for UI fixes, small features and dependency updates.", "bestFor": "Stable apps with occasional UI work", "featured": false },
+    { "title": "Migration team", "text": "Two Vue developers and a tech lead to move a Vue 2 app to Vue 3.", "bestFor": "Apps still on Vue 2 or Vuex", "featured": false }
+  ],
+  "faqs": [
+    { "q": "Is it worth migrating from Vue 2 to Vue 3?", "a": "Yes, for any app you plan to keep. Vue 2 reached end of life at the end of 2023, so it no longer gets security fixes, and many libraries have dropped support." },
+    { "q": "Do your developers work with Nuxt?", "a": "Yes. We build and maintain Nuxt apps, including server rendering, static generation and API routes." },
+    { "q": "Can the developer work with our Laravel backend?", "a": "Yes. Many of our Vue developers have worked with Laravel and Inertia, and a Laravel developer can join if the backend needs work." },
+    { "q": "Do you use Options API or Composition API?", "a": "Composition API for new code. In existing Options API code we follow what is there unless you want to move over." },
+    { "q": "What if the developer is not the right fit?", "a": "We replace them at no cost, with handover notes so the new developer starts quickly." }
+  ],
+  "relatedSlugs": ["javascript-developers", "frontend-developers", "reactjs-developers", "nextjs-developers"],
+  "finalCta": {
+    "title": "Add a Vue Developer to Your Team",
+    "text": "Tell us your Vue version, component library and what is on the board. We will send a shortlist.",
+    "bullets": ["From $23 an hour, no minimum term", "Vue 3, Nuxt and Pinia, with tests", "Free replacement if the fit is wrong"]
+  }
+}

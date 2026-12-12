@@ -1,0 +1,309 @@
+{
+  "n": 95,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "telemedicine-app-development",
+  "nav": "Telemedicine App Development",
+  "menuGroup": "HEALTHCARE",
+  "seo": {
+    "metaTitle": "Telemedicine App Development Company | Rhinon Labs",
+    "metaDesc": "Telemedicine app development company building intake, virtual waiting rooms, WebRTC video, visit notes and async care for HealthTech vendors and startups."
+  },
+  "hero": {
+    "title": "Telemedicine Software Built Around the Visit, Not Just the Video",
+    "intro": "Video is the easy part of a virtual visit. The hard parts are matching a patient to a clinician licensed where they are sitting, keeping the waiting room moving, recovering when a connection drops and getting a signed note out the other side. We build the whole visit, from intake form to follow-up message.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "The whole visit",
+        "text": "Intake, eligibility, waiting room, video, notes, prescriptions handoff and follow-up in one flow."
+      },
+      {
+        "title": "Calls that recover",
+        "text": "WebRTC video with audio fallback, reconnect and a phone dial-in when bandwidth fails."
+      },
+      {
+        "title": "Sync and async",
+        "text": "Live video visits and store-and-forward visits where patients submit photos and answers."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Patient web and mobile apps, a clinician console with queue and notes, an operations dashboard and the backend behind them. Video runs on a managed WebRTC provider or your own media servers."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Virtual care startups, HealthTech vendors adding telehealth to an existing product, and multi-state care networks that sell software to their partners."
+    },
+    {
+      "title": "Timeline",
+      "text": "The telemedicine app development timeline for a focused first service line is typically 4 to 10 weeks. Adding e-prescribing, insurance eligibility or several specialties extends it."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, web and mobile engineers, a backend engineer who owns scheduling and video, and QA testing calls on real devices and weak networks."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and video provider accounts. Nothing is licensed back to you."
+    },
+    {
+      "title": "Video stack",
+      "text": "We use LiveKit, Daily or Amazon Chime SDK depending on scale, recording needs and where your data must be hosted. Recording stays off unless your care model needs it."
+    }
+  ],
+  "overview": {
+    "title": "Telemedicine App Development Services From Waiting Room to Visit Note",
+    "paragraphs": [
+      "A virtual visit has more steps than an in-person one, because the clinic's front desk is now software. The patient picks a reason, fills in history, uploads an insurance card or pays, tests their camera and waits. The clinician sees a queue filtered by licence and specialty, joins, documents and signs. If any step breaks, the visit is lost. We design each step and its failure path.",
+      "Telemedicine app development in India works for teams in the US, UK and UAE because the hard testing happens on real phones and real networks, which our QA team runs every week. Engineers keep several hours of overlap with your day and demo on staging each Friday. You also get a call quality report from each test round, so weak spots show up before patients find them.",
+      "Discovery settles the decisions that change the build: which video provider, whether visits are recorded, which states or countries you serve, how payment works and what system receives the note. You get a fixed estimate once those are written down. If a decision changes mid-build, such as adding a second state, we re-estimate that piece in writing before work starts."
+    ]
+  },
+  "workflow": {
+    "title": "What happens between booking and follow-up",
+    "steps": [
+      {
+        "title": "Intake",
+        "text": "Reason for visit, symptom questions, history, consent, location capture and payment or insurance card upload."
+      },
+      {
+        "title": "Waiting room",
+        "text": "Device and network check, queue position, and routing to a clinician licensed for the patient's location."
+      },
+      {
+        "title": "Visit",
+        "text": "Video with chat, screen share, interpreter or caregiver join, and fallback to audio or phone dial-in."
+      },
+      {
+        "title": "Wrap-up",
+        "text": "Visit note, after-visit summary, prescription handoff, follow-up booking and a satisfaction check."
+      }
+    ],
+    "banner": {
+      "text": "Describe your first service line. We will map every step of the visit and price the build.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Custom Telemedicine App Development for Your Care Model",
+    "items": [
+      {
+        "title": "Telemedicine App for Startups Launching a First Service Line",
+        "text": "Start with one condition or specialty, one state or country and one payment method. We build that flow properly and keep the data model ready for the next service line."
+      },
+      {
+        "title": "Telemedicine App Features Patients and Clinicians Use",
+        "text": "Patients get intake, a camera test, a waiting room with an honest wait time and visit summaries. Clinicians get a queue, patient context on one screen, note templates and one-click follow-up."
+      },
+      {
+        "title": "Telemedicine App Development Cost",
+        "text": "Cost depends on platforms, video scale, and integrations like e-prescribing, eligibility checks and EHR note delivery. Video minutes are a running cost we estimate from your visit volume."
+      },
+      {
+        "title": "Async Store-and-Forward Visits",
+        "text": "Patients answer structured questions and upload photos, and clinicians review in a queue on their own schedule. This suits dermatology, refills and follow-ups that do not need live video."
+      },
+      {
+        "title": "Clinician Console and Scheduling",
+        "text": "Availability by licence and specialty, on-demand and booked queues, panel views and handoffs between clinicians. Supervisors see wait times and staffing gaps live."
+      },
+      {
+        "title": "EHR and Pharmacy Handoff",
+        "text": "Visit notes delivered to partner EHRs as FHIR DocumentReference or HL7 v2 messages, and prescriptions passed to an e-prescribing partner. Each handoff is logged."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Details that keep virtual visits from failing",
+    "items": [
+      {
+        "title": "Network testing on real devices",
+        "text": "QA runs calls on older Android phones, throttled connections and switching between Wi-Fi and mobile data."
+      },
+      {
+        "title": "Location-aware routing",
+        "text": "The queue only offers clinicians licensed where the patient says they are, captured at intake."
+      },
+      {
+        "title": "No PHI in video metadata",
+        "text": "Room names and provider dashboards carry random IDs, not patient names."
+      },
+      {
+        "title": "Fallbacks built in",
+        "text": "If video fails, the visit drops to audio, then to a dial-in number, without losing the visit record."
+      },
+      {
+        "title": "Recording off by default",
+        "text": "Recording, if you need it, has explicit consent capture and a retention rule."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Service lines, locations, payment, video choice and integrations agreed in writing.",
+      "deliverable": "Visit flow map and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Patient, clinician and ops screens tested with a few real users.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints with calls tested on real devices every week.",
+      "deliverable": "Working visits on staging"
+    },
+    {
+      "title": "Pilot",
+      "text": "A small group of clinicians and patients use it in production.",
+      "deliverable": "Pilot feedback and fix list"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Wider release, call quality monitoring and post-launch support.",
+      "deliverable": "Call quality dashboard and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "LiveKit"
+    },
+    {
+      "name": "Daily"
+    },
+    {
+      "name": "Amazon Chime SDK"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "HAPI FHIR"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Virtual care startups",
+    "HealthTech SaaS",
+    "Behavioral health platforms",
+    "Employer health platforms"
+  ],
+  "pricing": {
+    "title": "What a telemedicine build costs",
+    "range": "",
+    "intro": "We give a fixed estimate after discovery, once your service lines, platforms and integrations are clear.",
+    "paragraphs": [
+      "A web-only async service in one market is a modest build. A native app with live video, insurance eligibility, e-prescribing and multi-state routing is several times larger. Running costs include video minutes, SMS and hosting, and we model them from your expected visit volume."
+    ],
+    "factors": [
+      {
+        "title": "Visit types",
+        "text": "Async, scheduled and on-demand visits each need their own queue logic and screens."
+      },
+      {
+        "title": "Platforms",
+        "text": "Web, cross-platform mobile or separate native apps change build size."
+      },
+      {
+        "title": "Integrations",
+        "text": "E-prescribing, eligibility, payments and EHR note delivery each add work and testing."
+      },
+      {
+        "title": "Video scale",
+        "text": "Group visits, recording and interpreter joins add media server work and cost."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules telemedicine products are built around",
+    "intro": "Which rules apply depends on where your patients and clinicians are. The compliance scope is agreed in writing for each project.",
+    "rows": [
+      {
+        "rule": "HIPAA Security Rule (US)",
+        "requirement": "Transmission security, access controls and audit controls for electronic PHI.",
+        "whatWeBuild": "Encrypted media and signalling, role-based access and logged visit events."
+      },
+      {
+        "rule": "US state medical licensure",
+        "requirement": "Clinicians generally need a licence in the state where the patient is located during the visit.",
+        "whatWeBuild": "Location capture at intake and licence-aware queue routing."
+      },
+      {
+        "rule": "Ryan Haight Act (US)",
+        "requirement": "Restricts prescribing controlled substances over telemedicine, subject to DEA rules in force.",
+        "whatWeBuild": "Prescription rules per medication class, configurable as DEA policy changes."
+      },
+      {
+        "rule": "Telemedicine Practice Guidelines 2020 (India)",
+        "requirement": "Rules on patient identification, consent and which medicines may be prescribed by teleconsultation.",
+        "whatWeBuild": "Identity and consent steps, and prescription templates restricted by medicine list."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which video provider should we use?",
+      "a": "It depends on scale, recording and hosting needs. LiveKit suits teams wanting control or self-hosting, Daily is quick to integrate, and Amazon Chime SDK fits teams already on AWS. We compare cost per visit minute during discovery."
+    },
+    {
+      "q": "How long does it take to build a telemedicine app?",
+      "a": "A focused first service line typically takes 4 to 10 weeks after discovery. E-prescribing, insurance checks and multi-state routing add time, and the estimate says how much."
+    },
+    {
+      "q": "What if a patient's connection is poor?",
+      "a": "The call drops to audio-only, then offers a phone dial-in, and the visit record stays intact. We test these paths on throttled networks before launch."
+    },
+    {
+      "q": "Can visit notes go to the patient's own doctor?",
+      "a": "Yes, if the receiving system accepts FHIR or HL7 v2, or by secure document delivery. We build and test the handoff against the partner's sandbox."
+    },
+    {
+      "q": "Do you support async visits?",
+      "a": "Yes. Patients answer structured questions and upload photos, and clinicians review in a queue. Many services start async and add live video later."
+    },
+    {
+      "q": "Who owns the platform?",
+      "a": "You do. All code, repositories, cloud accounts and video provider accounts are in your name from day one."
+    }
+  ],
+  "relatedSlugs": [
+    "doctor-appointment-app-development",
+    "mental-health-app-development",
+    "healthtech-app-development",
+    "hl7-fhir-integration-services"
+  ],
+  "finalCta": {
+    "title": "Map your first virtual service line",
+    "text": "Tell us the condition, the market and how patients pay. We will map the visit end to end and give you a fixed estimate.",
+    "bullets": [
+      "Intake to follow-up in one flow",
+      "Video with audio and dial-in fallback",
+      "You own the code and the accounts"
+    ]
+  }
+}

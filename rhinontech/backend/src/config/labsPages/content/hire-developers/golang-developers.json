@@ -1,0 +1,111 @@
+{
+  "n": 177,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "golang-developers",
+  "nav": "Golang Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Hire Golang Developers for Services and APIs | Rhinon Labs",
+    "metaDesc": "Hire Go engineers vetted on goroutines, channels, context cancellation, gRPC and profiling with pprof. From $23 per hour, no minimums, free replacement."
+  },
+  "hero": {
+    "title": "Golang Developers for Hire to Build Fast, Simple Services",
+    "intro": "Go is chosen for services that handle many concurrent requests with little memory: APIs, workers, proxies and CLIs. Our Go engineers write idiomatic code with goroutines, channels and context cancellation, and they profile before they optimise. Rates start at $23 per hour.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Concurrency that shuts down cleanly", "text": "Goroutines tied to context, errgroup for fan-out, and no leaked workers on deploy." },
+      { "title": "Small binaries, small images", "text": "Static builds in distroless containers that start in milliseconds." },
+      { "title": "Measured performance", "text": "pprof and benchmarks guide changes, not hunches." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A Go engineer in your repository and standups, shipping services with tests, metrics and clear error handling." },
+    { "title": "Who it is for", "text": "Teams building APIs, event consumers, infrastructure tooling or rewriting a hot path from Python or Node.js." },
+    { "title": "Timeline", "text": "We usually share profiles within days, and the engineer lands a first pull request in week one." },
+    { "title": "Team", "text": "A dedicated Go developer, a part-time engineer or a small backend team." },
+    { "title": "Ownership", "text": "All code and IP belong to you." },
+    { "title": "Stack", "text": "Go, gRPC, chi or Gin, sqlc or pgx, PostgreSQL, Kafka or NATS, Docker and Kubernetes." }
+  ],
+  "overview": {
+    "title": "Dedicated Golang Developers for Backend Services",
+    "paragraphs": [
+      "Go rewards discipline. The language is small, so code quality comes from conventions: explicit error wrapping, interfaces defined where they are consumed, context passed through every call that does I/O, and table-driven tests. Weak Go code shows up as goroutine leaks, swallowed errors and packages that import each other in circles. We vet engineers on reading and fixing exactly that kind of code.",
+      "In week one, a developer runs your services locally, reads the main request path and picks up a scoped ticket. They often add a benchmark or a pprof capture on a slow endpoint early, because it teaches them where the system spends its time.",
+      "Comparing golang developers vs freelancers mostly comes down to continuity and review. A dedicated engineer through us works your hours, gets senior code review, and can be replaced at no extra cost if the fit is wrong."
+    ]
+  },
+  "workflow": {
+    "title": "Hiring a Go Engineer, Step by Step",
+    "steps": [
+      { "title": "Describe the services", "text": "What they do, traffic patterns, Go version and libraries in use." },
+      { "title": "See matched profiles", "text": "Engineers with relevant concurrency, API or infrastructure work." },
+      { "title": "Run your interview", "text": "Your team tests them on your own problems." },
+      { "title": "Onboard", "text": "Access, local setup and a first scoped ticket." }
+    ],
+    "banner": { "text": "Tell us which service needs Go expertise. We will match an engineer who has built something similar.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Golang Developers in India With US and UK Overlap",
+    "items": [
+      { "title": "Golang Developers for Startups", "text": "A lean API or worker service with a single binary, a PostgreSQL connection pool and structured logs. Go suits startups that want low hosting costs and simple deploys." },
+      { "title": "Golang Developers Hourly Rate", "text": "Rates begin at $23 per hour and depend on seniority and specialism, such as distributed systems or Kubernetes operators. There is no minimum commitment." },
+      { "title": "Golang Developers Hiring Process", "text": "A take-home task with concurrent processing, a code review discussion on error handling and cancellation, and a live debugging session on a race condition." },
+      { "title": "gRPC and Microservices", "text": "Protobuf contracts, gRPC services with interceptors for auth and tracing, and gateways that expose REST where clients need it." },
+      { "title": "Event Processing and Workers", "text": "Kafka, NATS or SQS consumers with backpressure, idempotent handlers and graceful shutdown." },
+      { "title": "Hot Path Rewrites", "text": "Moving a slow Python or Node.js endpoint to Go behind the same API, with benchmarks to confirm the gain. We help pick the best golang developers solutions for where Go fits in your architecture, and where it does not." }
+    ]
+  },
+  "edge": {
+    "title": "How We Vet Go Engineers",
+    "items": [
+      { "title": "Race detector habits", "text": "Candidates run tests with -race and explain how they avoid shared state." },
+      { "title": "Error handling review", "text": "We check wrapping with %w, sentinel errors and how failures reach logs." },
+      { "title": "Profiling skill", "text": "They read a pprof flame graph and propose a fix." },
+      { "title": "Replacement at no cost", "text": "If the fit is wrong, we swap the engineer without extra charge." }
+    ]
+  },
+  "process": [
+    { "title": "Role definition", "text": "Services, scale and skills needed.", "deliverable": "Role profile" },
+    { "title": "Matching", "text": "Shortlist of vetted Go engineers.", "deliverable": "Candidate profiles" },
+    { "title": "Interviews", "text": "Your technical interview and selection.", "deliverable": "Selected engineer" },
+    { "title": "Onboarding", "text": "Setup and first ticket.", "deliverable": "First merged change" },
+    { "title": "Reviews", "text": "Regular checks on delivery and fit.", "deliverable": "Progress notes" }
+  ],
+  "tech": [
+    { "name": "Go" }, { "name": "gRPC" }, { "name": "Protocol Buffers" }, { "name": "pgx" }, { "name": "sqlc" }, { "name": "PostgreSQL" }, { "name": "Kafka" }, { "name": "NATS" }, { "name": "Docker" }, { "name": "Kubernetes" }, { "name": "Prometheus" }
+  ],
+  "industries": ["SaaS", "Logistics", "FinTech"],
+  "pricing": {
+    "title": "What a Go Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "Pricing starts at $23 per hour, with no minimum commitment.",
+    "paragraphs": [
+      "Rates vary by seniority and by how specialised the work is. Writing CRUD endpoints in Go is priced differently from designing a distributed event pipeline."
+    ],
+    "factors": [
+      { "title": "Seniority", "text": "Mid-level for feature work, senior for system design and performance." },
+      { "title": "Specialism", "text": "Kubernetes operators, networking or high-throughput streaming." },
+      { "title": "Engagement", "text": "Full-time or part-time hours per week." }
+    ]
+  },
+  "models": [
+    { "title": "Dedicated Go Developer", "text": "Full time on your services, in your sprints.", "bestFor": "Ongoing backend roadmap in Go", "featured": true },
+    { "title": "Part-Time Go Engineer", "text": "Fixed weekly hours for reviews, performance work or maintenance.", "bestFor": "Teams with a few Go services", "featured": false },
+    { "title": "Go Services Team", "text": "A lead plus developers who own a set of services or a migration.", "bestFor": "Rewrites and new platforms", "featured": false }
+  ],
+  "faqs": [
+    { "q": "When should we use Go instead of Node.js or Python?", "a": "Use Go for services with heavy concurrency, tight memory limits or a need for single-binary deploys. For quick CRUD apps or AI work, Node.js or Python is often faster to build." },
+    { "q": "Can a Go developer work on our Kubernetes setup?", "a": "Many of our Go engineers work with Kubernetes, Helm and Prometheus. Tell us if that is part of the role." },
+    { "q": "Do you handle Go generics and newer features?", "a": "Yes. Engineers use generics where they simplify code, not by default." },
+    { "q": "How much time zone overlap do we get?", "a": "Engineers keep a daily overlap with US or UK hours for standups and reviews." },
+    { "q": "Can we start part time?", "a": "Yes. There is no minimum commitment, so you can start with part-time hours and increase later." }
+  ],
+  "relatedSlugs": ["backend-developers", "nodejs-developers", "rust-developers"],
+  "finalCta": {
+    "title": "Bring a Go Engineer Onto Your Team",
+    "text": "Describe your services and traffic. We will send matched Go developer profiles.",
+    "bullets": ["Rates from $23 per hour", "No minimums", "Free replacement guarantee"]
+  }
+}

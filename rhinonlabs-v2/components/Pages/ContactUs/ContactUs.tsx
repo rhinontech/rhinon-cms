@@ -20,7 +20,7 @@ import { trackGenerateLead, getUtmParams } from "@/lib/analytics-events";
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
-const ContactUs = () => {
+const ContactUs = ({ heading }: { heading?: string } = {}) => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -106,8 +106,7 @@ const ContactUs = () => {
           transition={{ duration: 0.6, delay: 0.08, ease: EASE_OUT }}
           className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[#0B0F19] max-w-3xl mx-auto leading-[1.1]"
         >
-          Let&apos;s build something{" "}
-          <span className="text-[#1C2BFF]">extraordinary</span> together.
+          {heading ?? <>Let&apos;s build something <span className="text-[#1C2BFF]">extraordinary</span> together.</>}
         </motion.h1>
 
         <motion.p

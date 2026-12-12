@@ -1,0 +1,270 @@
+{
+  "n": 42,
+  "type": "service",
+  "category": "services",
+  "slug": "client-portal-development",
+  "nav": "Client Portal Development",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Ecommerce Portal Development Services for B2B | Rhinon Labs",
+    "metaDesc": "Client, customer, vendor and B2B ordering portals with secure logins, documents, approvals and payments, linked to your CRM and ERP. For service and B2B firms."
+  },
+  "hero": {
+    "title": "Vendor Portal, Client Portal or B2B Ordering Portal: Built Around How You Work",
+    "intro": "Your clients email for status updates, your vendors send invoices as attachments, and your trade customers phone in orders your team retypes. A portal gives each of them a login, the information they are allowed to see, and a way to act on it without waiting for you. We build portals that read from and write to the systems you already run.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Self-service that sticks",
+        "text": "Status, documents, invoices and requests in one place, so fewer emails reach your team."
+      },
+      {
+        "title": "Each account sees its own",
+        "text": "Data is scoped by company and user role, checked on every request."
+      },
+      {
+        "title": "Connected behind the scenes",
+        "text": "Orders, tickets and payments flow into your CRM, ERP or accounting system."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A branded web portal with logins for your clients, vendors or trade customers, an admin side for your staff, and integrations to your back-office systems."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Service businesses sharing project updates and files, B2B suppliers taking repeat orders online, and SaaS or HealthTech vendors giving customers a support and billing area."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first portal covering login, documents and one core workflow typically ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a full-stack engineer, a designer focused on the external user experience, and QA covering permissions."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the domain, the cloud account and all customer data. No per-user portal licence fees."
+    },
+    {
+      "title": "Security",
+      "text": "Encryption at rest and in transit, multi-factor sign-in, per-account data isolation, signed download links and an audit log of every view and change. Any compliance scope is agreed in writing for the project."
+    }
+  ],
+  "overview": {
+    "title": "What a Client Portal Development Company Should Build First",
+    "paragraphs": [
+      "The best first version answers the question your clients ask most. For a construction firm that is usually 'where is my project and what do you need from me'. For a B2B supplier it is 'can I reorder what I bought last month'. For a SaaS vendor it is 'where are my invoices and what is the status of my ticket'. We build that answer first, then add the rest.",
+      "The choice of custom client portal vs off the shelf comes down to fit and integration. Packaged portal products work well when your process matches theirs and you only need files and messages. A custom build makes sense when the portal must show live data from your own systems, follow your approval rules, or carry your brand without the vendor's.",
+      "On client portal development cost, the main drivers are the number of user types, the systems the portal reads from, and whether clients can pay or sign inside it. A B2B ordering portal with customer-specific pricing sits at the larger end, because it is effectively an ecommerce store wired into your ERP. Discovery fixes the scope and the price before any build begins."
+    ]
+  },
+  "workflow": {
+    "title": "How a Client Request Moves Through the Portal",
+    "steps": [
+      {
+        "title": "Client logs in",
+        "text": "They see only their company's projects, orders or tickets, with the latest status at the top."
+      },
+      {
+        "title": "They act",
+        "text": "Upload a document, approve a change order, place an order or raise a request through a guided form."
+      },
+      {
+        "title": "Your team is notified",
+        "text": "The request lands in the right internal queue and the matching record updates in your CRM or ERP."
+      },
+      {
+        "title": "Everyone sees the outcome",
+        "text": "Status changes, comments and invoices appear in the portal, and the client gets an email summary."
+      }
+    ],
+    "banner": {
+      "text": "Tell us the three questions your clients ask most. We will design the portal home screen around them.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Customer Portal Development for Clients, Vendors and Trade Buyers",
+    "items": [
+      {
+        "title": "Secure Client Portal Software for Sensitive Documents",
+        "text": "Contracts, drawings, reports and statements stored encrypted, shared through expiring signed links, with every download logged. Multi-factor sign-in and per-account isolation are on by default."
+      },
+      {
+        "title": "Client Portal for Service Businesses: Projects, Files and Approvals",
+        "text": "Project timelines, milestone sign-offs, change orders and progress photos for contractors, agencies and consultancies. Clients approve in the portal instead of replying to an email chain."
+      },
+      {
+        "title": "Client Portal Features Your Customers Will Actually Use",
+        "text": "Dashboards, document libraries, invoice history with online payment, support tickets and e-signatures. We pick features by what removes calls and emails, not by a checklist."
+      },
+      {
+        "title": "Vendor and Supplier Portals",
+        "text": "Vendor onboarding with document collection, purchase order acknowledgement, invoice submission and payment status, synced to your accounting system."
+      },
+      {
+        "title": "B2B Ordering Portals",
+        "text": "Customer-specific catalogs and price lists, quick reorder, credit limits and order tracking, with orders written straight into your ERP."
+      },
+      {
+        "title": "Portal Assistants With Human Review",
+        "text": "An AI assistant that answers questions from the client's own documents and order history, and hands off to your team when it is unsure."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Our Portals Get Used",
+    "items": [
+      {
+        "title": "Designed for outsiders",
+        "text": "Your clients are not trained users, so we test flows with people who have never seen the portal."
+      },
+      {
+        "title": "Live data, not uploads",
+        "text": "Status and invoices come from your systems through integrations, so staff do not maintain a second copy."
+      },
+      {
+        "title": "Permissions tested hard",
+        "text": "Automated tests try to read other accounts' data on every release."
+      },
+      {
+        "title": "Your brand only",
+        "text": "Your domain, logo and email sender, with no third-party branding."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interviews with your staff and a few clients, plus a map of the systems the portal must touch.",
+      "deliverable": "Portal scope, architecture and a fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Portal home, key flows and the staff admin side, tested with real clients.",
+      "deliverable": "Clickable prototype and approved designs"
+    },
+    {
+      "title": "Build",
+      "text": "Authentication, roles, core workflows and integrations delivered in weekly demos.",
+      "deliverable": "Working portal on staging"
+    },
+    {
+      "title": "Pilot",
+      "text": "A handful of friendly clients use the portal for real before wider rollout.",
+      "deliverable": "Pilot feedback with fixes shipped"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Invitations sent, onboarding emails live, and support for questions and fixes.",
+      "deliverable": "Live portal, admin guide and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Amazon S3"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Auth0"
+    },
+    {
+      "name": "DocuSign API"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Wholesale and Distribution",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "What Drives Portal Pricing",
+    "range": "",
+    "intro": "Portals are priced as fixed-scope builds once user types and integrations are settled.",
+    "paragraphs": [
+      "A document and status portal for one type of client is a contained build. A portal serving clients, vendors and trade buyers, each with their own workflows and payments, is several products sharing a login. We scope the first release around the user group that sends your team the most email."
+    ],
+    "factors": [
+      {
+        "title": "User types",
+        "text": "Clients, vendors and partners each need their own screens, permissions and onboarding."
+      },
+      {
+        "title": "Integrations",
+        "text": "Live data from CRM, ERP or project tools means connector work and sync monitoring."
+      },
+      {
+        "title": "Payments and signatures",
+        "text": "Online payment and e-signature add provider setup, webhooks and testing."
+      },
+      {
+        "title": "Branding per client",
+        "text": "White-labelled portals for each of your customers need theming and custom domains."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we buy a portal product or build our own?",
+      "a": "Buy if your needs are files, messages and invoices and the product's workflow matches yours. Build when the portal must show live data from your own systems, follow your approval rules, or feel like part of your product."
+    },
+    {
+      "q": "How do you keep one client from seeing another's data?",
+      "a": "Every record is tied to an account, and the backend checks that link on every request, not just in the interface. Automated tests try cross-account access on each release."
+    },
+    {
+      "q": "Can clients pay invoices in the portal?",
+      "a": "Yes. We connect Stripe or your payment provider, show open invoices from your accounting system, and mark them paid automatically when the payment clears."
+    },
+    {
+      "q": "Can the portal work on phones?",
+      "a": "Yes. It is responsive by default, and we can add it as an installable web app so clients can open it from their home screen."
+    },
+    {
+      "q": "How do we get clients to use it?",
+      "a": "Make it the only place certain things happen, such as approvals or invoice downloads, and send email notifications that link straight to the right screen. We design onboarding emails as part of the build."
+    }
+  ],
+  "relatedSlugs": [
+    "api-integration",
+    "admin-panel-development",
+    "workflow-automation",
+    "cloud-application-development"
+  ],
+  "finalCta": {
+    "title": "Give Your Clients Their Own Login",
+    "text": "Tell us who you want in the portal and what they ask you for today. We will scope the first release and quote it.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "No per-user licence fees on the portal",
+      "You own the code, domain and customer data"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "n": 135,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "databricks-consulting-services",
+  "nav": "Databricks Consulting",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "seo": {
+    "metaTitle": "Databricks Consulting Services | Rhinon Labs",
+    "metaDesc": "Databricks engineering for SaaS and data-heavy SMBs: Delta Lake pipelines, Unity Catalog governance, Mosaic AI agents and DBU cost control."
+  },
+  "hero": {
+    "title": "Databricks Development Company for Lakehouse and AI Builds",
+    "intro": "You bought Databricks for Spark, notebooks and one place for data and models. Then the workspace filled with orphaned clusters, ad hoc notebooks and a DBU bill nobody can explain. We design Databricks solutions with Delta tables, Unity Catalog permissions and jobs that run on a schedule, then build AI on top.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Medallion layers", "text": "Bronze, silver and gold Delta tables with clear owners and tests between each layer." },
+      { "title": "Governed in Unity Catalog", "text": "Catalogs, schemas, grants, row filters and column masks defined as code." },
+      { "title": "Compute that shuts off", "text": "Job clusters, auto-termination and cluster policies keep DBUs tied to real work." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "Production pipelines in Delta Lake, a Unity Catalog setup with access rules, scheduled jobs, and AI features served from the same workspace." },
+    { "title": "Who it is for", "text": "Teams with large event, sensor or document volumes, or a data science group that needs Python and Spark alongside SQL." },
+    { "title": "Timeline", "text": "A first governed pipeline and one AI use case typically take 4 to 10 weeks. Workspace clean-ups can be scoped separately." },
+    { "title": "Team", "text": "A data engineer fluent in PySpark and Delta, with an AI engineer for model serving, vector search and agents." },
+    { "title": "Ownership", "text": "Notebooks, Databricks Asset Bundles, jobs and the cloud account all stay yours, versioned in your Git repository." },
+    { "title": "Cloud", "text": "We work with Databricks on AWS, Azure or Google Cloud, inside the cloud account and region you already use." }
+  ],
+  "overview": {
+    "title": "Databricks Integration for Business Data That Outgrew a Database",
+    "paragraphs": [
+      "Databricks fits when your data is large, varied or arriving constantly: IoT readings from job sites, clickstream from a SaaS product, scanned PDFs, or logs. Auto Loader picks up new files from cloud storage, Delta Lake gives those files transactions and time travel, and Spark processes them in Python or SQL. We wire your sources into that flow and keep the code in Git, deployed with Databricks Asset Bundles rather than copied between notebooks.",
+      "We also give you a straight answer on Databricks vs alternatives. If most of your work is SQL reporting on structured tables, Snowflake or BigQuery may be simpler to run. If your volume is small, PostgreSQL may be enough. Databricks earns its keep when you need Spark-scale processing, notebooks for data science, and model training or serving next to the data. We write that trade-off down for your case before any migration starts."
+    ]
+  },
+  "workflow": {
+    "title": "How We Take a Databricks Workspace to Production",
+    "steps": [
+      { "title": "Workspace review", "text": "We read cluster configs, job history, catalog grants and the last few months of DBU usage." },
+      { "title": "Pipeline rebuild", "text": "Key flows move into declarative pipelines or jobs with expectations that stop bad rows at each layer." },
+      { "title": "AI on governed data", "text": "Vector Search indexes and model endpoints read from gold tables that already have permissions." },
+      { "title": "Run and watch", "text": "System tables feed a cost and job health dashboard your team checks weekly." }
+    ],
+    "banner": { "text": "Paying for clusters nobody remembers starting? We will find them in week one.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Databricks AI Agents and the Platform Work Behind Them",
+    "items": [
+      { "title": "Databricks Use Cases We Build First", "text": "Document extraction over contracts and drawings, usage analytics for a SaaS product, sensor and equipment data from construction sites, and support ticket classification. We pick the one with clean data and a clear owner to go first." },
+      { "title": "Agents Built With Mosaic AI", "text": "Agents use Unity Catalog functions as tools, query gold tables and Vector Search, and are traced and evaluated with MLflow. Writes back to business systems wait for a person to approve them." },
+      { "title": "Delta Lake Pipelines and Expectations", "text": "Ingestion with Auto Loader or Lakeflow Connect, transformations in declarative pipelines, and data quality expectations that quarantine or drop failing records." },
+      { "title": "Databricks Consulting Cost Review", "text": "We break your bill down by job, cluster and SQL warehouse using system tables, then apply cluster policies, job clusters, serverless where it is cheaper, and auto-termination. You get a before and after view of DBU spend." },
+      { "title": "Databricks Data Privacy Controls", "text": "Unity Catalog grants by group, row filters and column masks on sensitive fields, audit logs, private connectivity and customer-managed keys where your cloud plan supports them. The compliance scope is agreed in writing for each project." },
+      { "title": "Model Serving and MLOps", "text": "Models registered in Unity Catalog, served through Model Serving endpoints, and tracked with MLflow so you can compare versions and roll back." }
+    ]
+  },
+  "edge": {
+    "title": "Why Our Databricks Work Holds Up",
+    "items": [
+      { "title": "Code, not clicks", "text": "Jobs, pipelines and permissions live in Asset Bundles and Terraform, reviewed and deployed through CI." },
+      { "title": "Cost visible from day one", "text": "Tagging and system table dashboards show which team and job spends what." },
+      { "title": "Evaluation for AI features", "text": "Agents and retrieval are scored on a fixed evaluation set before launch and monitored after." },
+      { "title": "Willing to say no", "text": "If Databricks is more platform than you need, we recommend the smaller option." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "We review the workspace, sources, users and spend, and choose the first use case.", "deliverable": "Assessment, target architecture and fixed estimate" },
+    { "title": "Foundation", "text": "Unity Catalog structure, groups, cluster policies, Git integration and CI are set up.", "deliverable": "Governed workspace defined in code" },
+    { "title": "Pipelines", "text": "Bronze to gold pipelines ship with expectations and scheduled jobs, demoed weekly.", "deliverable": "Production Delta tables" },
+    { "title": "AI layer", "text": "Vector Search, model endpoints or agents are built on gold tables and evaluated.", "deliverable": "AI feature with evaluation report" },
+    { "title": "Operate", "text": "We hand over dashboards and runbooks and stay on for support and maintenance.", "deliverable": "Runbook, cost dashboard and support plan" }
+  ],
+  "tech": [
+    { "name": "Databricks" },
+    { "name": "Apache Spark" },
+    { "name": "Delta Lake" },
+    { "name": "Unity Catalog" },
+    { "name": "MLflow" },
+    { "name": "Mosaic AI Vector Search" },
+    { "name": "Databricks Asset Bundles" },
+    { "name": "Terraform" },
+    { "name": "Python" },
+    { "name": "AWS" },
+    { "name": "dbt" }
+  ],
+  "industries": ["Construction", "B2B SaaS", "HealthTech SaaS", "Manufacturing"],
+  "pricing": {
+    "title": "What Shapes the Cost of a Databricks Engagement",
+    "range": "",
+    "intro": "You pay for our build work and for Databricks compute, which is billed in DBUs on top of your cloud costs.",
+    "paragraphs": [
+      "Discovery ends with a fixed estimate for the build, and the discovery fee is credited to it. Running cost depends on cluster sizes, how often jobs run and whether you use serverless or classic compute, so we model that separately."
+    ],
+    "factors": [
+      { "title": "Starting point", "text": "A clean new workspace is faster to set up than untangling years of notebooks and shared clusters." },
+      { "title": "Data volume and frequency", "text": "Streaming or hourly jobs over large tables cost more to build and run than nightly batches." },
+      { "title": "Governance depth", "text": "Row filters, column masks and many user groups add design and testing time." },
+      { "title": "AI scope", "text": "A retrieval feature is lighter than agents that call multiple tools and write to other systems." }
+    ]
+  },
+  "faqs": [
+    { "q": "Should we choose Databricks or Snowflake?", "a": "Choose Databricks if you need Spark processing, Python-heavy data science or model training close to the data. Choose Snowflake if your work is mainly SQL analytics on structured data and you want less to operate." },
+    { "q": "Can you clean up an existing workspace?", "a": "Yes. We start with a review of clusters, jobs, grants and spend, then move critical notebooks into versioned jobs and retire the rest with your sign-off." },
+    { "q": "Do you migrate from Hive metastore to Unity Catalog?", "a": "Yes. We plan the table and permission mapping, upgrade in stages and test downstream jobs before switching each one over." },
+    { "q": "Can agents on Databricks use external models like Claude or GPT?", "a": "Yes. Model Serving can route to external model providers as well as models hosted in the workspace, so you can compare them on the same evaluation set." },
+    { "q": "How do you keep DBU costs under control?", "a": "Cluster policies, job clusters instead of all-purpose clusters, auto-termination, right-sized SQL warehouses and tagging for chargeback. A dashboard on system tables shows the effect each week." }
+  ],
+  "relatedSlugs": ["snowflake-consulting-services", "data-integration-services", "llmops-services", "vector-database-services"],
+  "finalCta": {
+    "title": "Make Your Databricks Workspace Earn Its Bill",
+    "text": "Share what runs in the workspace today and what you want AI to do with it. We will reply with an assessment plan and a fixed estimate.",
+    "bullets": ["Governed Delta tables in Unity Catalog", "Agents evaluated before launch", "Cost dashboards built from system tables"]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "n": 92,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthtech-app-development",
+  "nav": "HealthTech App Development",
+  "menuGroup": "HEALTHCARE",
+  "seo": {
+    "metaTitle": "Healthcare Application Development Services | Rhinon Labs",
+    "metaDesc": "Healthcare application development services for HealthTech vendors: patient apps, clinic portals and FHIR integrations built to pass buyer security reviews."
+  },
+  "hero": {
+    "title": "HealthTech App Development Company for Products Clinics Will Buy",
+    "intro": "Your app has two audiences: the patients or clinicians who use it, and the hospital IT team that decides whether it gets bought. We build for both. That means a patient app people finish onboarding in, a clinic portal with roles and SSO, and the audit logs and encryption a security questionnaire asks about.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Built for procurement",
+        "text": "SSO, role-based access, audit logs and tenant isolation are in the first release, not bolted on after a deal stalls."
+      },
+      {
+        "title": "Focused MVPs",
+        "text": "A first version that a pilot clinic can use typically ships in 4 to 10 weeks."
+      },
+      {
+        "title": "Yours from day one",
+        "text": "Code, repositories, cloud accounts and IP sit in your name from the first commit."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A working product: patient mobile app, clinician or admin web portal, API and database, deployed to your cloud with CI/CD. You also get the architecture notes and security answers your sales team needs for buyer reviews."
+    },
+    {
+      "title": "Who it is for",
+      "text": "HealthTech SaaS vendors and funded digital health founders selling to clinics, hospital groups, employers or payers. We are not a fit for hospitals building internal tools."
+    },
+    {
+      "title": "Timeline",
+      "text": "The healthtech app development timeline for a focused MVP is typically 4 to 10 weeks after discovery. Products with several EHR integrations or a native device link run longer, and we say so in the estimate."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, two to four engineers across web, mobile and backend, a QA engineer and a part-time designer. You meet the people who will write the code."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP. We work inside your GitHub organisation and your AWS account from the start."
+    },
+    {
+      "title": "Security review",
+      "text": "We build the controls hospital questionnaires ask about: encryption at rest and in transit, SSO, role-based access and audit logs. The compliance scope is agreed in writing for each project."
+    }
+  ],
+  "overview": {
+    "title": "HealthTech App Development Services, Scoped Before You Pay for a Build",
+    "paragraphs": [
+      "Most HealthTech products stall in one of two places. Either the pilot clinic tries the app and nobody finishes signup, or a hospital buyer sends a long security questionnaire and the answers are not there. We plan for both from the start. Discovery maps the patient flow, the clinician flow and the controls the buyer will ask about, then turns them into a fixed estimate.",
+      "The Product and AI Discovery Workshop runs for 2 or 4 weeks. You leave with screens, an architecture diagram, a data model in FHIR terms where it helps, and a fixed price for the build. The discovery fee is credited to the build if you go ahead, so you are not paying twice for planning.",
+      "Healthtech app development in India makes sense when the team still overlaps your day. Our engineers keep several hours of overlap with US and UK teams, demo every week on staging, and push to CI/CD from week one. You see working software every Friday, not a status deck. If a feature slips, you hear about it in that demo."
+    ]
+  },
+  "workflow": {
+    "title": "How a HealthTech build runs week to week",
+    "steps": [
+      {
+        "title": "Discovery",
+        "text": "Two or four weeks on users, data, integrations and security requirements, ending in a fixed estimate."
+      },
+      {
+        "title": "Foundations",
+        "text": "Auth, tenants, roles, audit logging and CI/CD go in first, so every later feature inherits them."
+      },
+      {
+        "title": "Feature sprints",
+        "text": "Weekly demos on staging of real screens: intake, scheduling, care plans, messaging, whatever your product needs."
+      },
+      {
+        "title": "Pilot launch",
+        "text": "Production deploy, monitoring, a pilot clinic onboarded and support for the first weeks of real use."
+      }
+    ],
+    "banner": {
+      "text": "Bring the product idea and the buyer you are selling to. We will scope the first release around both.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Custom HealthTech App Development, Screen by Screen",
+    "items": [
+      {
+        "title": "HealthTech App for Startups: A Pilot-Ready MVP",
+        "text": "One patient flow, one clinician view and one admin screen, built properly. We cut scope to what a pilot clinic needs to say yes, and keep the data model ready for what comes next."
+      },
+      {
+        "title": "HealthTech App Features Buyers Check First",
+        "text": "SSO with SAML or OIDC, role-based access per clinic, audit logs a compliance officer can export, session timeouts and MFA. These sit in the first release because buyers ask for them before they look at anything else."
+      },
+      {
+        "title": "HealthTech App Development Cost Drivers",
+        "text": "Cost tracks the number of user roles, the number of integrations and whether you need native mobile. A web-only product for one role is far cheaper than a patient app, a clinician app and three EHR connections."
+      },
+      {
+        "title": "Multi-Tenant Clinic Portals",
+        "text": "Each clinic customer gets its own tenant, users, branding and settings, with data isolated at the query level. Your support team gets an internal console to manage them."
+      },
+      {
+        "title": "Patient Mobile Apps",
+        "text": "React Native or Flutter apps with secure storage, biometric login, push reminders and accessible forms. We test onboarding with real people before launch, because drop-off there kills pilots."
+      },
+      {
+        "title": "EHR and Data Integrations",
+        "text": "FHIR R4 APIs, SMART on FHIR launches inside the EHR, and HL7 v2 feeds where older systems still rule. Every mapping has a test against a sandbox."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What changes when the team has built for healthcare buyers",
+    "items": [
+      {
+        "title": "Security answers ready for sales",
+        "text": "We write up the controls as we build them, so your team can answer a hospital questionnaire with facts."
+      },
+      {
+        "title": "PHI kept out of the wrong places",
+        "text": "No patient data in logs, analytics events, error trackers or support tickets. We check this in code review."
+      },
+      {
+        "title": "Fixed estimates after discovery",
+        "text": "You know the price of the build before you commit to it, with milestones tied to working features."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "Every Friday you click through what was built that week, with synthetic patients and real flows."
+      },
+      {
+        "title": "Support after launch",
+        "text": "Post-launch support and maintenance covers bug fixes, OS updates and dependency patches."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Users, flows, integrations and security requirements mapped with your team.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Clickable screens for each role, tested with a few target users.",
+      "deliverable": "Figma prototype and design system"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints on staging with CI/CD from week one.",
+      "deliverable": "Working features demoed every week"
+    },
+    {
+      "title": "Hardening",
+      "text": "Load tests, access reviews, audit log checks and a penetration test by a third party if you want one.",
+      "deliverable": "Security notes for buyer questionnaires"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Production release, monitoring and a support window for the pilot.",
+      "deliverable": "Live product and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "HAPI FHIR"
+    },
+    {
+      "name": "Auth0"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "Digital health startups",
+    "Employer health platforms",
+    "B2B SaaS"
+  ],
+  "pricing": {
+    "title": "What drives the cost of a HealthTech app",
+    "range": "",
+    "intro": "We give a fixed estimate after discovery, once roles, integrations and platforms are known.",
+    "paragraphs": [
+      "Two products that both say patient app can differ by several times in cost. One is a web portal for a single clinic role. The other has a native app, a clinician dashboard, an admin console and two EHR integrations. Discovery pins down which one you are building and prices it.",
+      "The discovery fee is credited to the build, so the estimate does not cost you extra if you go ahead."
+    ],
+    "factors": [
+      {
+        "title": "User roles",
+        "text": "Each role, such as patient, clinician, care coordinator or admin, adds screens, permissions and tests."
+      },
+      {
+        "title": "Integrations",
+        "text": "Every EHR, lab, payment or messaging integration adds mapping work and sandbox testing."
+      },
+      {
+        "title": "Platforms",
+        "text": "Web only, cross-platform mobile or separate native apps change the build size."
+      },
+      {
+        "title": "Security depth",
+        "text": "SSO, tenant isolation, audit exports and data residency choices add work that buyers expect."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules HealthTech apps are usually built around",
+    "intro": "Which rules apply depends on your market and your customers. We agree the compliance scope in writing for each project and build the safeguards to match.",
+    "rows": [
+      {
+        "rule": "HIPAA Security Rule (US)",
+        "requirement": "Administrative, physical and technical safeguards for electronic PHI.",
+        "whatWeBuild": "Encryption, role-based access, unique user IDs, automatic logoff and audit logs."
+      },
+      {
+        "rule": "FTC Health Breach Notification Rule (US)",
+        "requirement": "Health apps outside HIPAA must notify users and the FTC after a breach of identifiable health data.",
+        "whatWeBuild": "Data maps, event logging and no health data in third-party analytics tags."
+      },
+      {
+        "rule": "UK GDPR and EU GDPR",
+        "requirement": "Health data is special category data needing a lawful basis and added safeguards.",
+        "whatWeBuild": "Consent records, data minimisation and UK or EU hosting regions."
+      },
+      {
+        "rule": "DPDP Act 2023 (India)",
+        "requirement": "Consent-based processing of personal data with notice and rights to correction and erasure.",
+        "whatWeBuild": "Consent capture, notice screens and data deletion workflows."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long does a HealthTech MVP take?",
+      "a": "A focused MVP typically ships in 4 to 10 weeks after discovery. The range depends on roles, integrations and whether you need native mobile. We commit to a date in the fixed estimate."
+    },
+    {
+      "q": "Can you help us pass a hospital security review?",
+      "a": "We build the controls those reviews check and write them up as we go. That includes encryption, SSO, role-based access and audit logs. Your team answers the questionnaire, and we supply the technical facts."
+    },
+    {
+      "q": "Do you build for clinics directly?",
+      "a": "Our focus is HealthTech software vendors who sell to clinics, not clinics building internal tools. If you are a provider, we can still talk, but our process is shaped around product companies."
+    },
+    {
+      "q": "Who owns the app after launch?",
+      "a": "You do. All code, repositories, cloud accounts and IP are in your name from day one. If you hire an in-house team later, they take over the same repos."
+    },
+    {
+      "q": "Do you use real patient data during development?",
+      "a": "No. We build and test with synthetic patients from tools like Synthea. Production data stays in production, behind your access controls."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We offer post-launch support and maintenance: bug fixes, dependency and OS updates, monitoring and small features. Many clients move to a dedicated developer for ongoing work."
+    }
+  ],
+  "relatedSlugs": [
+    "healthcare-app-development",
+    "telemedicine-app-development",
+    "hl7-fhir-integration-services",
+    "healthcare-software-developers"
+  ],
+  "finalCta": {
+    "title": "Plan a HealthTech app your buyers can approve",
+    "text": "Start with a 2 or 4 week discovery workshop. You get scope, architecture and a fixed price, and the fee is credited to the build.",
+    "bullets": [
+      "Pilot-ready MVPs in 4 to 10 weeks",
+      "SSO, roles and audit logs in release one",
+      "Your code, your cloud, your IP"
+    ]
+  }
+}

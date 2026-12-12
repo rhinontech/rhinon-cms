@@ -1,0 +1,118 @@
+{
+  "n": 56,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "ai-knowledge-assistant",
+  "nav": "AI Knowledge Assistant",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Artificial Intelligence Virtual Assistants | Rhinon Labs",
+    "metaDesc": "Private AI assistants that answer staff questions from your wikis, drives and tickets, respect document permissions and cite sources. Built in your cloud."
+  },
+  "hero": {
+    "title": "Virtual AI Assistants That Answer From Your Company's Own Knowledge",
+    "intro": "Your answers already exist, spread across Confluence, Google Drive, SharePoint, Notion and old Slack threads. We build a private AI assistant that searches all of them, answers in plain language with links to the source, and only shows each person documents they are allowed to open.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Permission-aware", "text": "The assistant checks each user's access before a document can appear in an answer." },
+      { "title": "Cited answers", "text": "Every answer lists the pages it used, so staff can verify in one click." },
+      { "title": "Runs in your cloud", "text": "Index, logs and model calls stay in accounts you control." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "Connectors to your knowledge sources, a permission-aware search index, a chat interface in Slack, Teams or the browser, an admin panel and usage analytics." },
+    { "title": "Who it is for", "text": "Companies of 30 to a few thousand people where staff lose time hunting for policies, specs, procedures or past decisions." },
+    { "title": "Timeline", "text": "A first version over two or three sources usually takes 4 to 8 weeks, including evaluation with real staff questions." },
+    { "title": "Team", "text": "An AI engineer for retrieval and evaluation, a backend engineer for connectors and permissions, and a front-end engineer for the chat interface." },
+    { "title": "Ownership", "text": "You own the code, index, prompts and evaluation sets. You choose the model provider, and we can switch it later." },
+    { "title": "Sources", "text": "Confluence, Notion, Google Drive, SharePoint, OneDrive, Jira, Zendesk, GitHub, Slack and PDFs in S3 are the common ones." }
+  ],
+  "overview": {
+    "title": "What an AI Knowledge Assistant Does for Your Team",
+    "paragraphs": [
+      "A new project manager asks how change orders are approved. A support lead asks what the refund policy was before March. An engineer asks why a service uses a particular queue. Each answer exists somewhere, and each one takes twenty minutes to find or a senior colleague's interruption. An assistant cuts that to a question and a cited answer.",
+      "Under the hood it is a RAG knowledge assistant: documents are split, embedded and stored in pgvector or a vector database, and the most relevant passages are retrieved for each question before the model writes an answer. The hard parts are not the model. They are syncing sources when documents change, respecting permissions, handling tables and diagrams, and knowing when to say \"I could not find this\".",
+      "We test on a set of real questions from your staff before launch, and we keep logging questions that fail so the index and prompts improve."
+    ]
+  },
+  "workflow": {
+    "title": "How a question gets answered",
+    "steps": [
+      { "title": "Ask", "text": "A staff member asks in Slack, Teams or the web app." },
+      { "title": "Filter by access", "text": "The system looks up what that person can see in each source." },
+      { "title": "Retrieve", "text": "It finds the most relevant passages across all allowed sources, ranked by relevance and freshness." },
+      { "title": "Answer with sources", "text": "The model writes a short answer with links, or says it could not find one and suggests who to ask." }
+    ],
+    "banner": { "text": "List the ten questions your team asks most often. We will show you how an assistant would answer them.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Internal Knowledge Search AI Built on Your Documents",
+    "items": [
+      { "title": "Company Knowledge Base Chatbot", "text": "A chat interface over your wikis, drives and help docs that answers with citations. Admins can pin authoritative pages and exclude outdated folders." },
+      { "title": "AI Assistant for Employees in Slack and Teams", "text": "Staff ask in the tools they already use. Answers come back in thread, with sources and a button to flag a wrong answer." },
+      { "title": "What Is AI Copilot in Practice? A Role-Specific Helper", "text": "A copilot is an assistant scoped to one job, such as sales, support or estimating, with its own sources and actions. We build these per team, so each one stays focused and testable." },
+      { "title": "Permission Sync Across Sources", "text": "Document access from Google Drive, SharePoint and Confluence is mirrored into the index and refreshed regularly. A person who loses access to a folder stops seeing it in answers." },
+      { "title": "Private Deployment Options", "text": "Run with Claude, OpenAI or Gemini through your own enterprise accounts, or an open-weight model in your cloud when data cannot leave it. We explain the trade-offs in quality and cost." },
+      { "title": "Admin Panel and Analytics", "text": "See top questions, unanswered questions and flagged answers. Content owners get a list of gaps to fix in the source documents." }
+    ]
+  },
+  "edge": {
+    "title": "What makes an internal assistant worth using",
+    "items": [
+      { "title": "Answers you can check", "text": "Citations on every answer, linking to the exact page or section." },
+      { "title": "Access rules respected", "text": "Permissions are enforced at retrieval time, not hidden in the interface." },
+      { "title": "Fresh index", "text": "Sources re-sync on change, so last week's policy update shows up." },
+      { "title": "Evaluated on your questions", "text": "We score answers on real staff questions before launch and track failures after." },
+      { "title": "Everything logged", "text": "Questions, retrieved passages and answers are logged with access controls for review." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Collect frequent questions, list sources and map who can see what.", "deliverable": "Question set and source map" },
+    { "title": "Prototype", "text": "Index one source and answer the question set to test quality early.", "deliverable": "Prototype with first results" },
+    { "title": "Build", "text": "Connectors, permission sync, chat interfaces and admin panel, demoed weekly.", "deliverable": "Working assistant in staging" },
+    { "title": "Evaluate", "text": "Score answers with a pilot group and fix retrieval and content gaps.", "deliverable": "Evaluation report and launch sign-off" },
+    { "title": "Rollout", "text": "Team by team release with monitoring and a monthly quality review.", "deliverable": "Live assistant and runbook" }
+  ],
+  "tech": [
+    { "name": "Claude" },
+    { "name": "OpenAI" },
+    { "name": "Gemini" },
+    { "name": "LlamaIndex" },
+    { "name": "LangGraph" },
+    { "name": "PostgreSQL with pgvector" },
+    { "name": "Python" },
+    { "name": "Next.js" },
+    { "name": "Slack API" },
+    { "name": "Microsoft Graph API" },
+    { "name": "AWS" }
+  ],
+  "industries": ["B2B SaaS", "Construction and ConTech", "HealthTech SaaS", "Professional services"],
+  "pricing": {
+    "title": "What a knowledge assistant costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Price depends mostly on the number of sources and how strict access control has to be.",
+    "paragraphs": [
+      "A browser chat over one well-organized wiki sits at the lower end. Several sources with permission sync, Slack and Teams interfaces and a private model deployment sit higher. Model usage, embeddings and hosting are billed to your own accounts, and we estimate them from your headcount and document volume."
+    ],
+    "factors": [
+      { "title": "Sources", "text": "Each source needs a connector, sync schedule and permission mapping." },
+      { "title": "Permissions", "text": "Fine-grained, per-document access is more work than one shared space." },
+      { "title": "Content quality", "text": "Duplicated and outdated documents need cleanup or exclusion rules." },
+      { "title": "Model hosting", "text": "Self-hosted open-weight models add infrastructure cost compared with API models." }
+    ]
+  },
+  "faqs": [
+    { "q": "Will our documents be used to train a public model?", "a": "No. We use enterprise API terms that exclude training on your data, or a model hosted in your own cloud. You choose which during discovery." },
+    { "q": "Can staff see documents they should not?", "a": "No. Access is checked against each source's permissions at retrieval time, so restricted documents never reach the model for that user." },
+    { "q": "What if the assistant does not know the answer?", "a": "It says so and suggests a person or channel to ask. Unanswered questions are logged so content owners can fill the gap." },
+    { "q": "Which model do you use?", "a": "We test Claude, OpenAI and Gemini models on your question set and pick on answer quality, speed and cost. The design lets you switch later." },
+    { "q": "How is this different from Microsoft Copilot or Glean?", "a": "Those are good products when your content sits in their supported sources and their pricing fits. We build when you need custom sources, private hosting, specific actions or full ownership of the system." }
+  ],
+  "relatedSlugs": ["document-intelligence", "ai-email-assistant", "operations-automation"],
+  "finalCta": {
+    "title": "Give your team answers in seconds, with sources",
+    "text": "Send us your most frequent internal questions and the sources that hold the answers. We will show you what an assistant would return.",
+    "bullets": ["Respects document permissions", "Cited answers staff can verify", "Runs in your own cloud account"]
+  }
+}

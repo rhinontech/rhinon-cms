@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-export type SolutionCategory = "solutions" | "healthcare" | "ai-ml";
+export type SolutionCategory = "solutions" | "healthcare" | "ai-ml" | "ai-platforms" | "hire-developers" | "technologies" | "regional";
 
 export type SolutionPageData = {
   slug: string;

@@ -1,0 +1,119 @@
+{
+  "n": 15,
+  "type": "service",
+  "category": "services",
+  "slug": "internal-dashboards",
+  "nav": "Internal Dashboards",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Business Analytics Service With Custom Dashboards | Rhinon Labs",
+    "metaDesc": "Custom KPI and operations dashboards built on your own data, with agreed metric definitions and AI summaries. For SMB and SaaS leaders who want one number."
+  },
+  "hero": {
+    "title": "AI for Business Intelligence Your Managers Will Actually Open",
+    "intro": "Most companies already have the data. What they lack is one screen where the numbers agree with each other. We pull data from your CRM, accounting, product database and spreadsheets into one place, agree what each metric means, and build an operations dashboard your managers check every morning. AI then explains what moved and why.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "One definition per metric", "text": "Revenue, active customer and utilisation are written down once and used everywhere." },
+      { "title": "Fresh data", "text": "Pipelines refresh on a schedule or in near real time, depending on how fast decisions are made." },
+      { "title": "Plain-language summaries", "text": "AI writes a short note on what changed, citing the numbers it used." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A data pipeline from your source systems, a clean reporting database, a metric glossary and dashboards for each audience, from the founder to the shift lead." },
+    { "title": "Who it is for", "text": "Founders, COOs and ops managers at SMBs and SaaS companies who spend Monday mornings reconciling spreadsheets before they can make a decision." },
+    { "title": "Timeline", "text": "A first dashboard on two or three data sources usually goes live in a few weeks. More sources and views are added in releases." },
+    { "title": "Team", "text": "A data engineer for pipelines and modelling, a full-stack engineer for custom views, and a product lead who runs the metric definitions." },
+    { "title": "Ownership", "text": "Pipelines, the reporting database, dashboards and credentials sit in your cloud account. Nothing runs through a tool we own." },
+    { "title": "Cost", "text": "Dashboard development cost depends mostly on the number of data sources and how messy they are, not on the number of charts." }
+  ],
+  "overview": {
+    "title": "Why Not Just Hire One of the Business Intelligence Companies?",
+    "paragraphs": [
+      "Large business intelligence companies sell you a licence and a set of connectors. That works when your data is tidy and your team has an analyst to build the reports. Most SMBs have neither. The CRM says one thing, the accounting package another, and the real numbers live in a spreadsheet maintained by one person. A BI licence does not fix that. Agreeing definitions, cleaning the joins and building the pipeline does.",
+      "That is the work we do. We start with the decisions: what does the ops manager need to know at 9am, and what would make the founder change a plan? Then we trace each number back to its source, write down how it is calculated, and build the pipeline. The dashboard tool comes last. Sometimes it is Metabase or Power BI. Sometimes it is a custom screen inside your own app."
+    ]
+  },
+  "workflow": {
+    "title": "From Scattered Sources to One Screen",
+    "steps": [
+      { "title": "Extract", "text": "Scheduled jobs and webhooks pull data from your CRM, accounting, product database and sheets." },
+      { "title": "Model", "text": "Data is cleaned, joined and shaped into metric tables in PostgreSQL or your warehouse." },
+      { "title": "Show", "text": "Dashboards display each metric with its definition one click away." },
+      { "title": "Explain", "text": "An AI summary flags what changed since last week and links to the rows behind it." }
+    ],
+    "banner": { "text": "Bring the three numbers you check every week and where they come from. We will show you what a single dashboard would take.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "AI Powered Business Intelligence and Dashboard Builds",
+    "items": [
+      { "title": "Custom Dashboard Development", "text": "Dashboards built in React inside your product or internal app, for when a BI tool's look, permissions or embedding limits get in the way. Your customers or staff see only the data their role allows." },
+      { "title": "KPI Dashboard Development for Leadership", "text": "A short list of agreed metrics such as revenue, margin, pipeline, utilisation and churn, each with a written definition, a target and a trend, refreshed on a schedule leadership can rely on." },
+      { "title": "Real Time Dashboard Development for Operations", "text": "Live views for dispatch, support queues, site progress or order status, fed by event streams or frequent syncs, with alerts when a number crosses a threshold." },
+      { "title": "Data Pipelines and Reporting Database", "text": "Connectors from HubSpot, Salesforce, QuickBooks, Xero, Stripe, Google Sheets and your own database into PostgreSQL or Snowflake, with dbt models that can be tested and reviewed." },
+      { "title": "Natural-Language Questions on Your Data", "text": "Managers ask a question in plain English and get an answer with the query and the rows it used shown, so they can check it. Queries run read-only against approved tables." },
+      { "title": "Weekly AI Briefings", "text": "An automated summary sent to Slack or email that explains the biggest movements of the week, with links back to the dashboard for each claim." }
+    ]
+  },
+  "edge": {
+    "title": "What Makes a Dashboard Trusted",
+    "items": [
+      { "title": "Metric glossary", "text": "Every number has a written definition, an owner and a source." },
+      { "title": "Reconciled to source", "text": "We check dashboard totals against your accounting and CRM before launch." },
+      { "title": "AI that shows its work", "text": "Summaries and answers link to the query and rows they came from." },
+      { "title": "Read-only access", "text": "AI features query approved tables with read-only credentials and every query is logged." },
+      { "title": "Tool-agnostic", "text": "We pick the dashboard tool that fits your team, or build custom when none does." }
+    ]
+  },
+  "process": [
+    { "title": "Decision interviews", "text": "We ask each audience which decisions the dashboard should support and what they check today.", "deliverable": "List of decisions, audiences and candidate metrics" },
+    { "title": "Metric definitions", "text": "Each metric is defined, traced to its source fields and agreed with its owner.", "deliverable": "Metric glossary and data source map" },
+    { "title": "Pipeline build", "text": "Connectors and transformations are built and tested against source totals.", "deliverable": "Reporting database with reconciled tables" },
+    { "title": "Dashboard build", "text": "Views are built for each audience and reviewed weekly with real data.", "deliverable": "Dashboards on staging with definitions attached" },
+    { "title": "Rollout", "text": "Access is set up by role, alerts and briefings are switched on, and owners are trained.", "deliverable": "Live dashboards, alert rules and a runbook" }
+  ],
+  "tech": [
+    { "name": "PostgreSQL" },
+    { "name": "Snowflake" },
+    { "name": "dbt" },
+    { "name": "Python" },
+    { "name": "Metabase" },
+    { "name": "Power BI" },
+    { "name": "React" },
+    { "name": "Next.js" },
+    { "name": "Apache ECharts" },
+    { "name": "AWS" },
+    { "name": "Claude" },
+    { "name": "OpenAI" }
+  ],
+  "industries": ["B2B SaaS", "Construction and ConTech", "Professional services", "Ecommerce", "Logistics"],
+  "pricing": {
+    "title": "What Drives the Cost of a Dashboard",
+    "range": "",
+    "intro": "The charts are the cheap part. Cost sits in connecting sources, cleaning the data and agreeing what each number means.",
+    "paragraphs": [
+      "We give a fixed price after the decision interviews and source review, when we know how many systems are involved and how clean they are.",
+      "Running costs include hosting for the pipeline and database, any BI tool licences, and model usage if you add AI summaries or questions."
+    ],
+    "factors": [
+      { "title": "Number of sources", "text": "Each system needs a connector, a schedule and reconciliation checks." },
+      { "title": "Data quality", "text": "Duplicate customers, free-text fields and manual sheets need cleaning rules." },
+      { "title": "Freshness", "text": "Daily refreshes are simpler than near-real-time streams." },
+      { "title": "Custom versus BI tool", "text": "Embedded custom dashboards cost more to build but avoid per-seat licence fees." }
+    ]
+  },
+  "faqs": [
+    { "q": "Do we need a data warehouse?", "a": "Not always. Many SMBs do fine with a PostgreSQL reporting database. A warehouse such as Snowflake makes sense when data volume or the number of sources grows." },
+    { "q": "Should we use Power BI or Metabase, or a custom dashboard?", "a": "Use a BI tool for internal reporting when its features fit. Build custom when the dashboard sits inside your product, needs per-customer permissions or must look like your app." },
+    { "q": "How does the AI part work?", "a": "A model reads the metric tables, writes a short summary of what changed, and links each statement to the data behind it. For questions, it writes a read-only query you can inspect." },
+    { "q": "Can the AI give a wrong answer?", "a": "Yes, which is why answers show the query and rows used, run only against approved tables, and are logged for review. We test it against known questions before launch." },
+    { "q": "How fresh will the data be?", "a": "As fresh as the decisions need. Most leadership dashboards refresh daily or hourly. Operational views can update every few minutes." }
+  ],
+  "relatedSlugs": ["workflow-automation", "api-integration", "admin-panel-development", "internal-tools-development"],
+  "finalCta": {
+    "title": "Get One Set of Numbers Everyone Agrees On",
+    "text": "Tell us which numbers you chase every week and where they live. We will sketch the dashboard and the pipeline behind it.",
+    "bullets": ["NDA signed before we look at anything", "Metric definitions agreed before build", "Pipelines and dashboards in your own cloud"]
+  }
+}

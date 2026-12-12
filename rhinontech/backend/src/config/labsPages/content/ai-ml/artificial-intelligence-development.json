@@ -1,0 +1,116 @@
+{
+  "n": 115,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "artificial-intelligence-development",
+  "nav": "Artificial Intelligence Development",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Artificial Intelligence Developers for Products | Rhinon Labs",
+    "metaDesc": "AI engineers who build agents, retrieval systems, document extraction and ML features into your product, with evaluation sets, approval gates and logging."
+  },
+  "hero": {
+    "title": "Artificial Intelligence Development Services That Reach Production",
+    "intro": "A prompt in a notebook is not a product. We take AI features from prototype to production: retrieval over your data, agents that call your APIs, extraction from documents, and classic ML where a model trained on your data beats an LLM. Custom AI development starts with an evaluation set, not a demo.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      { "title": "Evaluated before launch", "text": "Each feature is tested against a labelled set of real cases before users see it." },
+      { "title": "Humans approve key writes", "text": "Agents act, then pause at approval gates before changing records or sending messages." },
+      { "title": "Everything logged", "text": "Inputs, outputs, tool calls and approvals are stored for review and debugging." }
+    ]
+  },
+  "answers": [
+    { "title": "What you get", "text": "A production AI feature or system, its evaluation set, monitoring dashboard and the code in your repository." },
+    { "title": "Who it is for", "text": "Software companies adding AI to their product and operations teams that want AI software development for business processes such as support, documents or sales ops." },
+    { "title": "Timeline", "text": "A scoped AI feature usually reaches a supervised pilot in 4 to 10 weeks." },
+    { "title": "Team", "text": "An AI engineer, a backend engineer for integrations and data pipelines, and a product engineer for the review interface." },
+    { "title": "Ownership", "text": "You own the code, prompts, evaluation data, fine-tuned weights and cloud accounts." },
+    { "title": "Models and tools", "text": "Claude, OpenAI and Gemini, with LangChain, LangGraph or LlamaIndex where they help, plus scikit-learn or PyTorch for trained models." }
+  ],
+  "overview": {
+    "title": "AI ML Development Company Choices: LLM, Trained Model or Rules",
+    "paragraphs": [
+      "Not every problem needs a large language model. Forecasting demand or scoring churn usually works better with gradient boosting on your historical tables. Reading invoices, answering policy questions or triaging tickets suits an LLM with retrieval. Some steps are best as plain rules. We pick per step, and many systems mix all three.",
+      "The engineering that matters sits around the model: chunking and indexing documents in pgvector, tool definitions that call your APIs safely, retries and timeouts, cost controls on tokens, and fallbacks when a provider is down. We also build the screen where your team reviews outputs, because adoption depends on trust in what the AI did.",
+      "Each project starts by agreeing what good output looks like, collecting examples, and measuring a baseline. That gives you a number to judge the feature by, instead of a demo impression."
+    ]
+  },
+  "workflow": {
+    "title": "How an AI feature gets built",
+    "steps": [
+      { "title": "Define the task", "text": "Inputs, outputs, success criteria and where a human must approve." },
+      { "title": "Build the evaluation set", "text": "Collect and label real examples, then measure a baseline." },
+      { "title": "Iterate the system", "text": "Prompts, retrieval, tools or training tuned against the evaluation set." },
+      { "title": "Ship and monitor", "text": "Release behind approval gates, log everything and watch quality over time." }
+    ],
+    "banner": { "text": "Bring one process you want AI to handle and a handful of examples, and we will assess it in the first call.", "cta": "Book a Discovery Call" }
+  },
+  "offerings": {
+    "title": "Working With an Artificial Intelligence Development Company",
+    "items": [
+      { "title": "Artificial Intelligence in Software Development Products", "text": "AI features inside your SaaS: copilots, smart search, summaries and drafting, metered per tenant and governed by your existing permissions." },
+      { "title": "Agents and Workflow Automation", "text": "Agents built in LangGraph that read, decide and call tools across CRM, ticketing or ERP systems, with approval steps before important writes." },
+      { "title": "Retrieval Over Your Documents", "text": "RAG systems over contracts, manuals or knowledge bases, with citations back to source passages and access rules per user." },
+      { "title": "Machine Learning Models", "text": "Classification, forecasting and recommendation models trained on your data, served through an API and retrained on a schedule." },
+      { "title": "What the Best AI Development Company Should Show You", "text": "Ask any vendor for their evaluation method, logging design and approval gates. We show ours in the first call rather than a polished demo." },
+      { "title": "How Top Companies in Artificial Intelligence Shape Our Choices", "text": "We track what Anthropic, OpenAI and Google ship and test new models against your evaluation set, so switching providers is a measured decision." }
+    ]
+  },
+  "edge": {
+    "title": "How we work differently",
+    "items": [
+      { "title": "Measurement over demos", "text": "Every feature has an evaluation set and a baseline." },
+      { "title": "Provider-agnostic", "text": "We abstract model calls so you can switch providers on cost or quality." },
+      { "title": "Cost visibility", "text": "Token use and hosting cost tracked per feature and per tenant." },
+      { "title": "Production engineering", "text": "CI/CD, monitoring and on-call support, not just notebooks." }
+    ]
+  },
+  "process": [
+    { "title": "Discovery", "text": "Use cases ranked by value and feasibility, data reviewed.", "deliverable": "Scope, architecture and fixed estimate" },
+    { "title": "Evaluation design", "text": "Examples gathered and labelled, baseline measured.", "deliverable": "Evaluation set and baseline" },
+    { "title": "Build", "text": "System built and tuned with weekly demos.", "deliverable": "Staging release" },
+    { "title": "Pilot", "text": "Supervised use with real users and full logging.", "deliverable": "Pilot quality report" },
+    { "title": "Production", "text": "Rollout, monitoring and support.", "deliverable": "Live feature and dashboard" }
+  ],
+  "tech": [
+    { "name": "Python" },
+    { "name": "Claude" },
+    { "name": "OpenAI" },
+    { "name": "Gemini" },
+    { "name": "LangGraph" },
+    { "name": "LlamaIndex" },
+    { "name": "pgvector" },
+    { "name": "PyTorch" },
+    { "name": "scikit-learn" },
+    { "name": "AWS" }
+  ],
+  "industries": ["B2B SaaS", "HealthTech SaaS", "ConTech"],
+  "pricing": {
+    "title": "What AI development costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Automations are priced per use case. Larger product features are estimated after discovery.",
+    "paragraphs": [
+      "A single automation sits in the indicative range above. AI features embedded across a SaaS product are scoped through a 2 or 4 week Discovery Workshop that ends with a fixed estimate."
+    ],
+    "factors": [
+      { "title": "Data readiness", "text": "Clean, labelled data shortens the build. Scattered documents need ingestion work." },
+      { "title": "Integrations", "text": "Each system the agent reads or writes adds build and test effort." },
+      { "title": "Model and token cost", "text": "Volume and model choice drive running cost after launch." },
+      { "title": "Evaluation depth", "text": "Higher-stakes tasks need larger evaluation sets and more review." }
+    ]
+  },
+  "faqs": [
+    { "q": "Should we fine-tune a model?", "a": "Usually not at first. Retrieval and good prompts solve most tasks, and fine-tuning makes sense once you have many labelled examples and a clear gap." },
+    { "q": "Can our data stay private?", "a": "Yes. We use provider settings that exclude training on your data, or deploy open models in your own cloud when required." },
+    { "q": "How do you stop the AI from making mistakes?", "a": "We cannot promise zero errors. We reduce risk with evaluation sets, approval gates on important writes, logging and monitoring after launch." },
+    { "q": "Which model is best?", "a": "It depends on the task, so we test candidates on your evaluation set and compare quality, speed and cost." },
+    { "q": "Can you improve an AI prototype we already have?", "a": "Yes. We review it, build an evaluation set and harden it for production." }
+  ],
+  "relatedSlugs": ["ai-agents", "enterprise-rag-development", "machine-learning-development", "ai-integration"],
+  "finalCta": {
+    "title": "Put one AI feature into production",
+    "text": "Choose a task, share some examples, and we will scope a build you can measure.",
+    "bullets": ["Evaluation set before launch", "Approval gates and full logs", "You own the code and data"]
+  }
+}

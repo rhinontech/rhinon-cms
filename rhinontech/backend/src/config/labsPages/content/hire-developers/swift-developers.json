@@ -1,0 +1,291 @@
+{
+  "n": 185,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "swift-developers",
+  "nav": "Swift Developers",
+  "menuGroup": "MOBILE & ECOMMERCE",
+  "seo": {
+    "metaTitle": "Swift App Development Companies: Native iOS Teams | Rhinon Labs",
+    "metaDesc": "Swift and SwiftUI developers for native iOS, iPadOS and watchOS apps, from new builds to Objective-C cleanup. US and UK overlap, from $23 an hour."
+  },
+  "hero": {
+    "title": "A Swift Application Development Company for Native iOS Apps",
+    "intro": "Some apps need to be native: camera and scanning flows, Bluetooth devices, HealthKit data, widgets and Live Activities. Rhinon Labs places Swift developers who build in SwiftUI, drop to UIKit where SwiftUI falls short, and take builds through TestFlight and App Store review. Dedicated developers start at $23 an hour.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "SwiftUI first, UIKit when needed",
+        "text": "Modern screens in SwiftUI, with UIKit wrapped in where it still does the job better."
+      },
+      {
+        "title": "Swift concurrency",
+        "text": "async/await, actors and MainActor rules applied, so the UI does not freeze or race."
+      },
+      {
+        "title": "Release ready",
+        "text": "Signing, TestFlight groups, phased releases and App Store review notes handled."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Swift developer who builds and maintains your iOS app, writes XCTest and UI tests, and ships builds through TestFlight on a schedule you agree."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Product teams that need native iOS features, companies with an older Objective-C or UIKit app, and startups whose users are mostly on iPhone."
+    },
+    {
+      "title": "Timeline",
+      "text": "Interviews take a few days. A first fix or small feature usually reaches TestFlight in week one or two."
+    },
+    {
+      "title": "Team",
+      "text": "One Swift developer to start. Add an Android or Kotlin developer, a designer or QA from the same team."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, the Apple Developer account, certificates, App Store listing and IP."
+    },
+    {
+      "title": "Device features",
+      "text": "We work with Core Bluetooth, AVFoundation camera capture, Core Location, HealthKit, StoreKit 2, push notifications, WidgetKit and watchOS extensions."
+    }
+  ],
+  "overview": {
+    "title": "Hire Swift Developers Who Know the Apple Platform Rules",
+    "paragraphs": [
+      "Native iOS work is half code and half platform rules. Background modes, permission prompts, privacy manifests, in-app purchase rules and App Review guidelines all shape what you can ship. A Swift developer who knows them saves you rejected builds and rework. We screen for that as well as for Swift itself.",
+      "The swift developers hiring process is short. You tell us the app and the backlog, we shortlist engineers who have shipped apps like yours, you interview them, and they start on a real ticket. Our vetting covers SwiftUI state management, concurrency, memory issues found with Instruments, and how the candidate structures a feature for testing.",
+      "Work we often see includes field and inspection apps for construction teams with offline storage and photo capture, patient-facing apps for HealthTech SaaS vendors that read HealthKit data with user consent, and B2B SaaS companion apps with push notifications, widgets and sign in with Apple. Each one stores sensitive data in the Keychain, encrypts local files, and talks only to your API over TLS."
+    ]
+  },
+  "workflow": {
+    "title": "How a Swift Developer Ships Their First Build",
+    "steps": [
+      {
+        "title": "Build and sign",
+        "text": "Clone, resolve Swift packages, set up signing through your Apple team and run the test suite in Xcode."
+      },
+      {
+        "title": "Fix and test",
+        "text": "A real bug or small feature, with an XCTest case that proves the fix."
+      },
+      {
+        "title": "TestFlight",
+        "text": "The build goes to your internal testers through Xcode Cloud, Fastlane or your CI, with release notes."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which iOS versions you support and what is in the backlog. We will shortlist a Swift developer.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Swift Developers for Hire for New Apps and Existing Ones",
+    "items": [
+      {
+        "title": "Dedicated Swift Developers for Your iOS App",
+        "text": "A developer who owns the app day to day: features, crash fixes from Crashlytics or Xcode Organizer, OS-version updates each September, and release management."
+      },
+      {
+        "title": "Swift Developers in India With US and UK Overlap",
+        "text": "Our India-based engineers overlap US mornings or most of the UK day for standups and design reviews. The swift developers hourly rate starts at $23 for a dedicated engineer, with senior rates quoted up front."
+      },
+      {
+        "title": "Swift Developers for Startups Shipping a First iOS App",
+        "text": "A SwiftUI app with sign in, onboarding, core screens, push and analytics, built in weekly increments on TestFlight. Focused first versions typically ship in 4 to 10 weeks."
+      },
+      {
+        "title": "Objective-C and UIKit Modernization",
+        "text": "We move Objective-C code to Swift class by class through the bridging header, and bring UIKit screens into SwiftUI with hosting controllers, without a full rewrite."
+      },
+      {
+        "title": "Hardware and Device Integrations",
+        "text": "Bluetooth Low Energy peripherals, barcode and document scanning with VisionKit, camera capture and background location, with battery use checked in Instruments."
+      },
+      {
+        "title": "In-App Purchases and Subscriptions",
+        "text": "StoreKit 2 subscriptions with server-side receipt checks through the App Store Server API, plus paywalls and restore flows that pass review."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What You Get With Rhinon Labs Swift Developers",
+    "items": [
+      {
+        "title": "App Review experience",
+        "text": "Developers who know the guidelines that commonly trip apps, and how to write review notes."
+      },
+      {
+        "title": "Native when it matters",
+        "text": "We will tell you if React Native or Flutter would serve you better for the app you describe."
+      },
+      {
+        "title": "Backend on the same team",
+        "text": "Node.js and Python engineers are available when the app needs API work."
+      },
+      {
+        "title": "Accounts stay yours",
+        "text": "Your Apple Developer account, certificates and listing are never moved to us."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not the right fit, we replace them at no cost with a handover."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "Your app, iOS version support, device features and backlog.",
+      "deliverable": "Role brief and skills checklist"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Developers matched on SwiftUI, UIKit, device features or subscriptions.",
+      "deliverable": "One to three developer profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You meet the developer and can review apps they have worked on.",
+      "deliverable": "Hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Apple team access, signing, local build and a first ticket.",
+      "deliverable": "First TestFlight build"
+    },
+    {
+      "title": "Ongoing review",
+      "text": "Monthly check-ins on output, crash rates and upcoming releases.",
+      "deliverable": "Check-in notes and release plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Swift"
+    },
+    {
+      "name": "SwiftUI"
+    },
+    {
+      "name": "UIKit"
+    },
+    {
+      "name": "Xcode"
+    },
+    {
+      "name": "SwiftData"
+    },
+    {
+      "name": "Core Data"
+    },
+    {
+      "name": "StoreKit 2"
+    },
+    {
+      "name": "XCTest"
+    },
+    {
+      "name": "TestFlight"
+    },
+    {
+      "name": "Fastlane"
+    },
+    {
+      "name": "Firebase Crashlytics"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Retail and eCommerce"
+  ],
+  "pricing": {
+    "title": "What a Swift Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated developer, with no placement fee and no minimum commitment.",
+    "paragraphs": [
+      "Feature work on an existing SwiftUI or UIKit app fits the starting rate. Hardware integrations, Objective-C migrations, complex subscriptions and watchOS or widget work need senior time, priced before you interview."
+    ],
+    "factors": [
+      {
+        "title": "Device features",
+        "text": "Bluetooth, camera pipelines and background modes take more testing on real devices."
+      },
+      {
+        "title": "Code age",
+        "text": "Objective-C and older UIKit code need modernization alongside features."
+      },
+      {
+        "title": "Platforms",
+        "text": "iPhone only versus iPad, watchOS or widgets as well."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time or part-time, and how much US overlap you need."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Swift developer",
+      "text": "One engineer full-time on your iOS app, from backlog to App Store.",
+      "bestFor": "Apps with a steady roadmap",
+      "featured": true
+    },
+    {
+      "title": "Part-time iOS support",
+      "text": "Fixed weekly hours for OS updates, crash fixes and small features.",
+      "bestFor": "Stable apps between big releases",
+      "featured": false
+    },
+    {
+      "title": "Mobile pod",
+      "text": "A Swift developer, a Kotlin developer and a tech lead building iOS and Android together.",
+      "bestFor": "Native apps on both platforms",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we build native in Swift or use React Native or Flutter?",
+      "a": "Go native if the app depends on device hardware, heavy animation or Apple-only features such as widgets and watchOS. If it is mostly forms and lists on both platforms, a cross-platform app is often cheaper."
+    },
+    {
+      "q": "Do you use SwiftUI or UIKit?",
+      "a": "SwiftUI for new screens, UIKit where an existing app uses it or where SwiftUI still lacks a control. Both can live in the same app."
+    },
+    {
+      "q": "Who handles App Store submission?",
+      "a": "The developer prepares the build, metadata and review notes under your account. You stay the account holder."
+    },
+    {
+      "q": "Can you take over an app another team built?",
+      "a": "Yes. We start with a code review and a list of risks, then fix the build and crash issues first."
+    },
+    {
+      "q": "Do your developers work with HealthKit?",
+      "a": "Yes, with user consent prompts and only the data types the app needs. The compliance scope for health data is agreed in writing for each project."
+    }
+  ],
+  "relatedSlugs": [
+    "ios-developers",
+    "android-developers",
+    "shopify-developers"
+  ],
+  "finalCta": {
+    "title": "Put a Swift Developer on Your iOS App",
+    "text": "Send us the app, the iOS versions you support and the backlog. We will reply with a shortlist.",
+    "bullets": [
+      "From $23 an hour, no minimum term",
+      "SwiftUI, UIKit and App Store releases",
+      "No-cost replacement with handover notes"
+    ]
+  }
+}

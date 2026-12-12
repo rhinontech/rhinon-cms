@@ -1,0 +1,281 @@
+{
+  "n": 40,
+  "type": "service",
+  "category": "services",
+  "slug": "api-integration",
+  "nav": "API and Systems Integration",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "API Development Company for Business Systems | Rhinon Labs",
+    "metaDesc": "ERP, CRM, accounting and payment integrations with retries, reconciliation and logs, plus custom APIs for your own product. For ops-heavy SMBs and SaaS teams."
+  },
+  "hero": {
+    "title": "ERP Integration Consultant and API Engineers in One Team",
+    "intro": "When orders are retyped from the CRM into the ERP and invoices are matched by hand, the problem is not your staff. It is that your systems do not talk. We connect them with integrations that retry on failure, reconcile every night and tell someone when a record will not sync, and we handle custom api development when the system you need does not expose one.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Mapped before built",
+        "text": "Every field, owner system and conflict rule is written down before the first connector."
+      },
+      {
+        "title": "Failures are visible",
+        "text": "Errors land in a queue with the payload attached, not in a log nobody reads."
+      },
+      {
+        "title": "Books that balance",
+        "text": "Nightly reconciliation reports compare record counts and totals across systems."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Production integrations between your business systems, a sync monitor showing every job and error, reconciliation reports, and documented APIs for anything we build."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Operations-heavy SMBs running separate CRM, ERP, accounting and ecommerce tools, and SaaS companies that need integrations their customers keep asking for."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single two-system integration usually takes 3 to 6 weeks. Multi-system programs ship one flow at a time, starting with the one that costs the most manual work."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who acts as your integration consultant, backend engineers, and QA who test with real sandbox accounts from each vendor."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the integration code, the hosting account and the credentials. Secrets are encrypted and stored in your cloud, never in our tools."
+    },
+    {
+      "title": "Systems we connect",
+      "text": "NetSuite, Microsoft Dynamics 365 Business Central, SAP Business One, Odoo, QuickBooks, Xero, Salesforce, HubSpot, Shopify, Stripe, Procore and most systems with a REST, SOAP or file-based interface."
+    }
+  ],
+  "overview": {
+    "title": "API Integration Services That Fail Loudly, Not Silently",
+    "paragraphs": [
+      "Most integrations work on day one. The trouble starts months later, when a vendor changes a field, a token expires over a weekend, or two systems update the same customer at once. Silent failures are the expensive kind, because nobody notices until the month-end close does not match. We design for those days: idempotent writes, retries with backoff, dead-letter queues, and an alert to a named person.",
+      "Before writing a connector, we decide which system owns each piece of data. The CRM might own the customer, the ERP owns the item master and prices, and the accounting system owns payments. That ownership map settles most conflicts before they happen and makes the rest easy to explain to your finance team.",
+      "Your api integration cost depends mainly on how many systems are involved, the quality of their APIs, and how much historical data needs to be backfilled. A modern REST API with webhooks is quicker to connect than an on-premise ERP that only exports CSV files at night. We quote each flow separately, so you can fund the most painful one first."
+    ]
+  },
+  "workflow": {
+    "title": "How an Order Moves Once Systems Are Connected",
+    "steps": [
+      {
+        "title": "Captured once",
+        "text": "A deal closes in the CRM or an order lands in your store. A webhook fires the integration."
+      },
+      {
+        "title": "Validated and mapped",
+        "text": "Fields are checked, customer and item codes matched, and the order is written to the ERP with an idempotency key."
+      },
+      {
+        "title": "Invoiced and paid",
+        "text": "The invoice syncs to accounting, payment status flows back from Stripe or the bank feed."
+      },
+      {
+        "title": "Reconciled",
+        "text": "A nightly job compares totals across systems and flags any record that did not make it."
+      }
+    ],
+    "banner": {
+      "text": "List the systems you use and where your team retypes data. We will map the integrations worth building first.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "API Integration for Business Systems You Already Run",
+    "items": [
+      {
+        "title": "Third Party API Integration With Vendors and Platforms",
+        "text": "Connections to SaaS tools, logistics carriers, KYC providers, mapping and messaging APIs. We handle OAuth, rate limits and vendor quirks, and pin to API versions so upgrades are planned."
+      },
+      {
+        "title": "Payment Gateway Integration Services",
+        "text": "Stripe, Razorpay, PayPal and Adyen integrations with hosted fields, so raw card numbers never touch your servers and your PCI DSS scope stays narrow. Webhooks update orders and refunds in your own database."
+      },
+      {
+        "title": "Data Integration Between Business Tools",
+        "text": "Two-way syncs between CRM, ERP, accounting, project and support tools, with a field map you approve and a monitor that shows each sync job and its errors."
+      },
+      {
+        "title": "ERP Integration and Migration",
+        "text": "Orders, inventory, pricing and invoices synced with NetSuite, Business Central, SAP Business One or Odoo, plus one-time migrations when you move from one ERP to another."
+      },
+      {
+        "title": "Custom APIs for Your Product",
+        "text": "REST or GraphQL APIs with OpenAPI documentation, API keys or OAuth for your customers, rate limits and versioning, so partners can integrate with you."
+      },
+      {
+        "title": "Integration Monitoring and Support",
+        "text": "A dashboard of sync jobs, error queues with one-click retry, and maintenance when vendors change their APIs."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Our Integrations Keep Working",
+    "items": [
+      {
+        "title": "Code, not only connectors",
+        "text": "We use n8n, Make or Zapier where they fit, and write code where volume, logic or security require it."
+      },
+      {
+        "title": "Idempotent by design",
+        "text": "Repeated webhooks or retries never create duplicate orders or invoices."
+      },
+      {
+        "title": "Sandbox testing",
+        "text": "Every flow is tested against vendor sandboxes with realistic data before it touches production."
+      },
+      {
+        "title": "Finance-friendly reports",
+        "text": "Reconciliation reports are written for the people who close the books, not just for engineers."
+      },
+      {
+        "title": "Encrypted credentials",
+        "text": "Tokens and API keys are encrypted at rest and rotated on a schedule you control."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "System inventory, data ownership map, volumes and the manual work each flow replaces.",
+      "deliverable": "Integration map, architecture and a fixed estimate"
+    },
+    {
+      "title": "Field mapping",
+      "text": "Field-by-field mapping, conflict rules and error handling agreed with your team.",
+      "deliverable": "Approved mapping document"
+    },
+    {
+      "title": "Build",
+      "text": "Connectors, queues and the sync monitor, demoed weekly against sandbox accounts.",
+      "deliverable": "Working flows on staging"
+    },
+    {
+      "title": "Backfill and parallel run",
+      "text": "Historical data is loaded, then old and new processes run side by side until totals match.",
+      "deliverable": "Reconciliation sign-off"
+    },
+    {
+      "title": "Cutover and support",
+      "text": "Manual steps are retired, alerts go live and support begins.",
+      "deliverable": "Live integrations, runbook and monitoring"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS Lambda"
+    },
+    {
+      "name": "Amazon SQS"
+    },
+    {
+      "name": "OpenAPI"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "NetSuite SuiteTalk"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "Distribution and Wholesale",
+    "B2B SaaS",
+    "Ecommerce",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "What Drives Integration Pricing",
+    "range": "",
+    "intro": "Integrations are priced per flow as a fixed scope once the system map is clear.",
+    "paragraphs": [
+      "Discovery tells us how many flows you need, how good each vendor's API is, and how much data must be moved. We then quote each flow with milestones, so you can start with the one that saves the most staff time and add others later."
+    ],
+    "factors": [
+      {
+        "title": "API quality",
+        "text": "Modern REST APIs with webhooks are faster to connect than SOAP services or nightly file drops."
+      },
+      {
+        "title": "Sync direction",
+        "text": "One-way pushes are simpler than two-way syncs that must resolve conflicts."
+      },
+      {
+        "title": "Volume and timing",
+        "text": "Real-time flows at high volume need queues and rate-limit handling that batch jobs do not."
+      },
+      {
+        "title": "Historical backfill",
+        "text": "Loading years of records means cleaning, matching and verifying data first."
+      },
+      {
+        "title": "On-premise systems",
+        "text": "Systems inside your network need a secure connector or VPN set up with your IT team."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use Zapier or custom code for integrations?",
+      "a": "Use Zapier, Make or n8n for low-volume flows with simple logic, and custom code when volume, conditional logic or data sensitivity grows. Many setups mix both, and we will tell you which flows belong where."
+    },
+    {
+      "q": "Can you integrate with an old on-premise ERP?",
+      "a": "Usually yes. If it has no API, we work with database views, scheduled exports or the vendor's integration toolkit, and run a small secure agent inside your network."
+    },
+    {
+      "q": "What happens when a vendor changes their API?",
+      "a": "Our monitors catch failures within minutes, and failed records wait in a queue rather than disappearing. Under a support plan we update the connector and replay the queued records."
+    },
+    {
+      "q": "Can you build a public API for our SaaS product?",
+      "a": "Yes. We design versioned REST or GraphQL endpoints, publish OpenAPI docs, add API key or OAuth access for your customers, and set rate limits per plan."
+    },
+    {
+      "q": "How do you keep payment integrations secure?",
+      "a": "We use the gateway's hosted fields or checkout so card data goes straight to the provider, verify every webhook signature, and keep secrets encrypted in your cloud account."
+    }
+  ],
+  "relatedSlugs": [
+    "workflow-automation",
+    "business-process-automation",
+    "internal-tools-development",
+    "internal-dashboards"
+  ],
+  "finalCta": {
+    "title": "Stop Retyping Data Between Systems",
+    "text": "Send us your system list and the manual steps your team repeats. We will map the integrations and quote the first flow.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Reconciliation reports so finance can trust the sync",
+      "You own the code, hosting and credentials"
+    ]
+  }
+}

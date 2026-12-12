@@ -1,0 +1,273 @@
+{
+  "n": 132,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "amazon-bedrock-development-services",
+  "nav": "Amazon Bedrock Development",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "Amazon Bedrock Development Services | Rhinon Labs",
+    "metaDesc": "We build on Amazon Bedrock: Knowledge Bases, Agents, Guardrails and model choice inside your AWS account, for SaaS teams that want generative AI near their data."
+  },
+  "hero": {
+    "title": "Amazon Bedrock Development Company for AWS-Native Teams",
+    "intro": "If your data, IAM policies and VPCs already live in AWS, Bedrock lets you call Claude, Llama, Mistral, Cohere and Amazon Nova without sending traffic to another vendor. We design and ship Bedrock features inside your account, with IAM-scoped access, CloudWatch logging and a cost model per request.",
+    "pillars": [
+      {
+        "title": "Stays in your account",
+        "text": "Model calls run through your AWS account, region and IAM roles."
+      },
+      {
+        "title": "Model choice per task",
+        "text": "Different steps can use different foundation models behind one API."
+      },
+      {
+        "title": "AWS-native plumbing",
+        "text": "Lambda, Step Functions, S3 and OpenSearch connect without custom glue."
+      }
+    ],
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Bedrock-backed feature in production: prompt flows or agents, retrieval over your documents, Guardrails, evaluation runs and a CloudWatch dashboard."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies and AWS-heavy teams that need generative AI to stay under their existing AWS contracts, regions and security reviews. Amazon Bedrock for startups also makes sense when AWS credits cover the model spend."
+    },
+    {
+      "title": "Timeline",
+      "text": "A scoped Bedrock feature typically ships in 4 to 10 weeks, after a 2 or 4 week discovery if the architecture is still open."
+    },
+    {
+      "title": "Team",
+      "text": "An AWS-fluent backend engineer, an AI engineer for prompts and evaluation, and a front-end engineer if there is a user-facing screen."
+    },
+    {
+      "title": "Ownership",
+      "text": "Everything runs in your AWS account, and you own the code, CDK or Terraform stacks, prompts and evaluation data."
+    },
+    {
+      "title": "Stack",
+      "text": "Bedrock runtime and Agents APIs, Knowledge Bases, OpenSearch Serverless or Aurora pgvector, Lambda, Step Functions, CDK and Python or TypeScript SDKs."
+    }
+  ],
+  "overview": {
+    "title": "Amazon Bedrock Consulting: When It Is the Right Platform",
+    "paragraphs": [
+      "Bedrock is a good fit when procurement, data residency or an existing AWS Enterprise agreement makes a direct OpenAI or Anthropic contract slow. You get several model families behind one SDK, regional endpoints, and IAM instead of loose API keys. Our Amazon Bedrock consulting starts by checking which models are enabled in your regions, what quotas you have, and whether provisioned throughput is worth it.",
+      "The limits are real. New model versions sometimes reach Bedrock after the vendor's own API, some features differ from the native API, and on-demand quotas can throttle a busy launch. Knowledge Bases are quick to stand up but give you less control over chunking than a custom pipeline. We tell you which parts to use as managed services and which to build yourself, and we document those Amazon Bedrock solutions as an architecture decision record."
+    ]
+  },
+  "workflow": {
+    "title": "How a Bedrock Request Flows",
+    "steps": [
+      {
+        "title": "API Gateway or app server",
+        "text": "Your app calls a Lambda or service with the user's context and permissions."
+      },
+      {
+        "title": "Retrieval",
+        "text": "Relevant chunks are pulled from a Knowledge Base or your own pgvector index, filtered by tenant."
+      },
+      {
+        "title": "Model invocation",
+        "text": "Bedrock runs the chosen model with Guardrails applied to input and output."
+      },
+      {
+        "title": "Action and logging",
+        "text": "Agent actions that write data pause for approval, and every call is logged to CloudWatch and S3."
+      }
+    ],
+    "banner": {
+      "text": "Already on AWS? We can review your Bedrock plan against your quotas and regions.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Amazon Bedrock for Business Applications",
+    "items": [
+      {
+        "title": "Amazon Bedrock Use Cases We Ship",
+        "text": "Support answer drafting over help-centre content, contract and document extraction, internal search over Confluence or S3, and agents that file tickets or update CRM records after approval."
+      },
+      {
+        "title": "Amazon Bedrock Architecture Design",
+        "text": "We pick between Knowledge Bases and a custom retrieval layer, Bedrock Agents and LangGraph on Lambda, and on-demand versus provisioned throughput. Each choice is written down with its trade-off."
+      },
+      {
+        "title": "Knowledge Bases and Retrieval",
+        "text": "We ingest PDFs, HTML and database rows from S3, set chunking and metadata filters, and test retrieval quality against real questions before wiring the model in."
+      },
+      {
+        "title": "Guardrails and Safety Filters",
+        "text": "Bedrock Guardrails handle denied topics, PII redaction and grounding checks. We test them against prompts your users will actually send, including attempts to break them."
+      },
+      {
+        "title": "Amazon Bedrock Development Cost Modelling",
+        "text": "We estimate tokens per request, retrieval calls and storage for each feature, compare models on price and quality, and set CloudWatch alarms on spend."
+      },
+      {
+        "title": "Evaluation and Model Switching",
+        "text": "Bedrock model evaluation jobs and our own test sets let you compare Claude, Llama and Nova on your data, then swap models without rewriting the app."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Teams Build Bedrock With Us",
+    "items": [
+      {
+        "title": "Infrastructure as code",
+        "text": "Every Bedrock resource, IAM role and alarm is in CDK or Terraform in your repo."
+      },
+      {
+        "title": "Approval gates on agents",
+        "text": "Agent actions that change data wait for a person to confirm."
+      },
+      {
+        "title": "Honest platform advice",
+        "text": "If the native Anthropic or OpenAI API suits you better, we say so."
+      },
+      {
+        "title": "Cost visible from day one",
+        "text": "Per-feature token spend is tagged and graphed before launch."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review your AWS accounts, regions, quotas, data sources and the feature's users.",
+      "deliverable": "Architecture decision record"
+    },
+    {
+      "title": "Prototype",
+      "text": "A thin Bedrock flow runs against real documents in a sandbox account.",
+      "deliverable": "Working prototype and cost estimate"
+    },
+    {
+      "title": "Build",
+      "text": "Retrieval, model calls, Guardrails and UI are built with weekly staging demos.",
+      "deliverable": "Feature on staging"
+    },
+    {
+      "title": "Evaluate",
+      "text": "Test sets score answer quality, grounding and refusal behavior across candidate models.",
+      "deliverable": "Evaluation results"
+    },
+    {
+      "title": "Launch",
+      "text": "Production rollout with CloudWatch dashboards, spend alarms and a runbook.",
+      "deliverable": "Production feature and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Amazon Bedrock"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Amazon Nova"
+    },
+    {
+      "name": "Llama"
+    },
+    {
+      "name": "AWS Lambda"
+    },
+    {
+      "name": "Step Functions"
+    },
+    {
+      "name": "OpenSearch Serverless"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "AWS CDK"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "CloudWatch"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Fintech"
+  ],
+  "pricing": {
+    "title": "What a Bedrock Build Costs",
+    "range": "",
+    "intro": "Two costs matter: the build, and the AWS bill for running it.",
+    "paragraphs": [
+      "Build cost depends on how many features, data sources and agent actions are in scope. Running cost depends on model choice, tokens per request and request volume. We give a fixed build estimate after discovery and a monthly AWS projection at expected traffic."
+    ],
+    "factors": [
+      {
+        "title": "Model choice",
+        "text": "Larger models cost more per token and may not be needed for every step."
+      },
+      {
+        "title": "Throughput mode",
+        "text": "Provisioned throughput is a fixed hourly commitment; on-demand bills per token."
+      },
+      {
+        "title": "Retrieval store",
+        "text": "OpenSearch Serverless has a baseline cost that pgvector on an existing database may avoid."
+      },
+      {
+        "title": "Agent actions",
+        "text": "Each tool an agent can call needs its own permissions, tests and approval screens."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use Bedrock or call the model vendor directly?",
+      "a": "Use Bedrock when keeping traffic in your AWS account, IAM and billing matters more than getting a new model version on release day. If not, the vendor's own API is often simpler."
+    },
+    {
+      "q": "Can Bedrock use our private documents?",
+      "a": "Yes. Knowledge Bases or a custom retrieval layer index documents from S3 or your database, and access is controlled by IAM and metadata filters."
+    },
+    {
+      "q": "Is our data used to train the models?",
+      "a": "AWS states that Bedrock does not use your prompts and outputs to train the base models. We still review data flows and agree the compliance scope in writing."
+    },
+    {
+      "q": "Which region should we use?",
+      "a": "The region where your data already lives and where the models you need are available. We check model availability per region during discovery."
+    },
+    {
+      "q": "Can we switch models later?",
+      "a": "Yes. We keep model calls behind one interface and keep evaluation sets, so switching is a config change plus a test run."
+    }
+  ],
+  "relatedSlugs": [
+    "anthropic-claude-integration-services",
+    "azure-openai-integration-services",
+    "open-source-llm-development-services"
+  ],
+  "finalCta": {
+    "title": "Plan Your Bedrock Feature Inside Your Own AWS Account",
+    "text": "Share the use case and your AWS setup. We will come back with an architecture and a cost estimate.",
+    "bullets": [
+      "Model and region check against your quotas",
+      "Infrastructure as code in your repo",
+      "Monthly running cost projected before build"
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "n": 103,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "ai-scribe-clinical-documentation",
+  "nav": "AI Scribe Clinical Documentation",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "seo": {
+    "metaTitle": "AI Scribe Development for HealthTech Vendors | Rhinon Labs",
+    "metaDesc": "We build ambient AI scribe features for HealthTech software: audio capture, transcription, structured SOAP notes, clinician review and EHR write-back."
+  },
+  "hero": {
+    "title": "AI Scribe Software Built Into Your Clinical Product",
+    "intro": "An AI scribe listens to a consultation, transcribes it and drafts a structured note for the clinician to review and sign. We build that pipeline for HealthTech vendors: capture, speech-to-text, note generation with an LLM, a review screen and write-back to the EHR.",
+    "ctaLabel": "Book a Discovery Call",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Clinician signs every note",
+        "text": "Drafts stay drafts until a clinician edits and approves them."
+      },
+      {
+        "title": "Notes in your template",
+        "text": "SOAP, H&P or specialty templates, with sections mapped to structured fields."
+      },
+      {
+        "title": "Every step logged",
+        "text": "Audio, transcript, prompt version and edits recorded for review."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "An ambient documentation feature inside your product, with recording, transcription, note drafting, a review UI and EHR export."
+    },
+    {
+      "title": "Who it is for",
+      "text": "HealthTech software vendors adding documentation to telehealth, practice management or EHR products."
+    },
+    {
+      "title": "Timeline",
+      "text": "A pilot for one specialty and note template typically ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer, backend and front-end developers and QA with a clinical reviewer you provide."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation sets and cloud accounts."
+    },
+    {
+      "title": "Safeguards",
+      "text": "Encryption in transit and at rest, role-based access, audit logs and data residency choices, with compliance scope agreed in writing for each project."
+    }
+  ],
+  "overview": {
+    "title": "AI Scribe Services: What the Pipeline Actually Does",
+    "paragraphs": [
+      "A scribe pipeline has five stages. Audio is captured in the browser or a mobile app. Speech-to-text produces a transcript with speaker labels for clinician and patient. An LLM turns that transcript into a draft note in your template, pulling out problems, medications and plan. A review screen shows the draft beside the transcript so the clinician can check each sentence against what was said. Finally the signed note is written to the EHR.",
+      "Useful ai scribe examples include primary care visits drafted as SOAP notes, therapy sessions summarised as progress notes, and telehealth calls where the note is ready before the next patient joins. Each specialty needs its own template and its own evaluation set, because a dermatology note and a psychiatry note emphasise very different details. When vendors ask us to compare the best ai scribe solutions for their product, we run candidate models on their own recorded visits rather than relying on vendor demos."
+    ]
+  },
+  "workflow": {
+    "title": "From Consultation to Signed Note",
+    "steps": [
+      {
+        "title": "Capture with consent",
+        "text": "A consent prompt, then audio recorded and streamed or uploaded securely."
+      },
+      {
+        "title": "Transcribe",
+        "text": "Speech-to-text with speaker separation and medical vocabulary."
+      },
+      {
+        "title": "Draft the note",
+        "text": "An LLM fills your template with links back to the transcript lines it used."
+      },
+      {
+        "title": "Review and sign",
+        "text": "The clinician edits and approves, and the note goes to the EHR."
+      }
+    ],
+    "banner": {
+      "text": "Send us a de-identified note template. We will outline how a draft would be produced and reviewed.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "AI Scribe for Small Business Practices and Software Vendors",
+    "items": [
+      {
+        "title": "AI Scribe Tools We Build With",
+        "text": "Speech-to-text from Deepgram, AWS Transcribe Medical or Whisper, and note drafting with Claude, OpenAI or Gemini. We compare them on your own sample audio before choosing."
+      },
+      {
+        "title": "AI Scribe Workflow Design",
+        "text": "Where recording starts, how consent is captured, when the draft appears and who can edit it. The workflow is designed with clinicians, not only engineers."
+      },
+      {
+        "title": "AI Scribe Cost Planning",
+        "text": "Running cost per visit depends on audio length, transcription pricing and LLM tokens. We estimate it from your visit volumes and show which choices move it."
+      },
+      {
+        "title": "Templates and Specialty Prompts",
+        "text": "Prompt sets per specialty, versioned in the repository and tested against an evaluation set before each change ships."
+      },
+      {
+        "title": "Review and Edit Interface",
+        "text": "A side-by-side view of draft and transcript with click-to-source, so clinicians can verify any sentence quickly."
+      },
+      {
+        "title": "EHR Write-Back",
+        "text": "Signed notes sent as FHIR DocumentReference or through vendor APIs, mapped to the patient and encounter."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How We Build Scribes Clinicians Can Trust",
+    "items": [
+      {
+        "title": "Approval gate on every note",
+        "text": "Nothing reaches the chart without a clinician's sign-off."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "Drafts are scored against reference notes by clinical reviewers before release."
+      },
+      {
+        "title": "Monitoring after launch",
+        "text": "Edit distance between draft and signed note is tracked to spot weak sections."
+      },
+      {
+        "title": "Model choice stays open",
+        "text": "The pipeline can swap speech or LLM providers without rewriting the product."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Specialties, templates, devices, EHR targets and data handling rules.",
+      "deliverable": "Scope and data flow diagram"
+    },
+    {
+      "title": "Evaluation set",
+      "text": "De-identified or synthetic sample visits with reference notes.",
+      "deliverable": "Evaluation dataset and scoring rubric"
+    },
+    {
+      "title": "Build",
+      "text": "Capture, transcription, drafting and review UI in weekly releases.",
+      "deliverable": "Working pilot on staging"
+    },
+    {
+      "title": "Clinical pilot",
+      "text": "A small group of clinicians uses it while we tune prompts and UI.",
+      "deliverable": "Pilot findings and prompt revisions"
+    },
+    {
+      "title": "Rollout",
+      "text": "Production release, monitoring dashboards and support.",
+      "deliverable": "Monitoring dashboard and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Deepgram"
+    },
+    {
+      "name": "AWS Transcribe Medical"
+    },
+    {
+      "name": "Whisper"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "HAPI FHIR"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "Telehealth",
+    "Behavioral Health"
+  ],
+  "pricing": {
+    "title": "What an AI Scribe Feature Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Build cost depends on specialties, templates and integrations. Running cost depends on visit volume.",
+    "paragraphs": [
+      "The range covers a scribe workflow scoped to a use case. Additional specialties, EHR write-back and native mobile capture move it toward the upper end. Per-visit running costs for transcription and tokens are separate and paid to the providers directly."
+    ],
+    "factors": [
+      {
+        "title": "Number of templates",
+        "text": "Each specialty template needs prompts and its own evaluation set."
+      },
+      {
+        "title": "Capture devices",
+        "text": "Browser recording is simpler than native mobile apps with background audio."
+      },
+      {
+        "title": "EHR integration",
+        "text": "Copy-paste export is quick, while structured write-back needs interface work."
+      },
+      {
+        "title": "Hosting needs",
+        "text": "Region-specific or private model hosting adds infrastructure."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which is the best AI scribe model to use?",
+      "a": "There is no single answer. We test a few speech and LLM combinations on your own sample visits, then choose on note quality, cost per visit and data handling terms."
+    },
+    {
+      "q": "Does the AI write directly into the medical record?",
+      "a": "No. The draft is shown to the clinician, who edits and signs it before anything is written to the EHR."
+    },
+    {
+      "q": "How do you measure quality?",
+      "a": "With an evaluation set of sample visits and reference notes scored by clinical reviewers, plus tracking how much clinicians edit drafts after launch. We do not promise accuracy figures."
+    },
+    {
+      "q": "Can it handle multiple languages?",
+      "a": "Many speech models support several languages. We test with your patients' languages before committing."
+    },
+    {
+      "q": "Where is the audio stored?",
+      "a": "In your cloud account, encrypted, with retention rules you set. Many teams delete audio once the note is signed."
+    }
+  ],
+  "relatedSlugs": [
+    "healthcare-ai-solutions",
+    "prior-authorization-automation",
+    "ai-revenue-cycle-management"
+  ],
+  "finalCta": {
+    "title": "Add Ambient Documentation to Your Product",
+    "text": "Tell us the specialty, the note template and where notes need to land. We will reply with a pilot plan and an estimate of running cost per visit.",
+    "bullets": [
+      "Clinician approval on every note",
+      "Evaluation set before launch",
+      "You own the prompts and code"
+    ]
+  }
+}

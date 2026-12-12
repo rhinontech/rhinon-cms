@@ -1,30 +1,30 @@
 import type { MetadataRoute } from "next";
-import { fetchAllPublishedServices, fetchAllPublishedSolutions } from "@/lib/servicePages";
+import keywordPages from "@/data/keywordPages.json";
+import { contentPagePath } from "@/lib/contentPaths";
+import { fetchAllPublishedIndustries, fetchAllPublishedServices, fetchAllPublishedSolutions } from "@/lib/servicePages";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [services, solutions] = await Promise.all([
+  const [services, solutions, industries] = await Promise.all([
     fetchAllPublishedServices(),
     fetchAllPublishedSolutions(),
+    fetchAllPublishedIndustries(),
   ]);
-
-  const staticRoutes = ["", "/about", "/blogs", "/build", "/case-studies", "/contact-us", "/services", "/solutions", "/industries", "/healthcare", "/tools", "/privacy-terms", "/company/careers", "/how-we-work", "/how-we-work/fixed-scope-development", "/security-and-compliance", "/hipaa-compliance", "/gdpr-compliance", "/ip-protection"].map(
-    (path) => ({
-      url: `${SITE_URL}${path}`,
-      lastModified: new Date(),
-    })
-  );
-
-  const serviceRoutes = services.map((s) => ({
-    url: `${SITE_URL}${s.category === "ai-ml" ? `/${s.slug}` : `/${s.category}/${s.slug}`}`,
-    lastModified: s.updatedAt ? new Date(s.updatedAt) : new Date(),
-  }));
-
-  const solutionRoutes = solutions.map((s) => ({
-    url: `${SITE_URL}${s.category === "ai-ml" ? `/${s.slug}` : `/${s.category}/${s.slug}`}`,
-    lastModified: s.updatedAt ? new Date(s.updatedAt) : new Date(),
-  }));
-
-  return [...staticRoutes, ...serviceRoutes, ...solutionRoutes];
+  const staticPaths = [
+    ...Object.keys(keywordPages),
+    "/blogs", "/case-studies", "/healthcare", "/privacy-terms",
+    "/tools/crm-roi-calculator", "/tools/employee-onboarding-checklist",
+  ];
+  const entries = new Map<string, MetadataRoute.Sitemap[number]>();
+  for (const path of staticPaths) {
+    entries.set(path, { url: `${SITE_URL}${path}` });
+  }
+  for (const item of [...services, ...solutions, ...industries.map((item) => ({ ...item, category: "industries" }))]) {
+    const path = contentPagePath(item.category, item.slug);
+    if (!entries.has(path)) {
+      entries.set(path, { url: `${SITE_URL}${path}`, lastModified: item.updatedAt });
+    }
+  }
+  return [...entries.values()];
 }
