@@ -1,6 +1,7 @@
 // Rhinon Tech backend — the same Postgres-backed API the admin-panel writes to.
 // Content (blogs, case studies) and lead capture all flow through here.
 export const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
+const CONTENT_ORG_SLUG = process.env.NEXT_PUBLIC_CONTENT_ORG_SLUG || "rhinontech";
 
 export type BlogBlock =
   | { id: string; type: "paragraph"; html: string }
@@ -162,11 +163,13 @@ export async function getBlog(slug: string): Promise<Blog | null> {
 
 export async function getCaseStudies(): Promise<CaseStudy[]> {
   const caseStudies = (await getJSON<CaseStudy[]>("/public/case-studies", 60)) ?? [];
-  return caseStudies.map((cs) => normalizeBlog(cs) as CaseStudy);
+  //const caseStudies = (await getJSON<CaseStudy[]>(`/public/${encodeURIComponent(CONTENT_ORG_SLUG)}/case-studies?domain=rhinonlabs`, 60)) ?? [];
+    return caseStudies.map((cs) => normalizeBlog(cs) as CaseStudy);
 }
 
 export async function getCaseStudy(slug: string): Promise<CaseStudy | null> {
   return normalizeBlog(await getJSON<CaseStudy>(`/public/case-studies/${encodeURIComponent(slug)}`));
+  //return normalizeBlog(await getJSON<CaseStudy>(`/public/${encodeURIComponent(CONTENT_ORG_SLUG)}/case-studies/${encodeURIComponent(slug)}?domain=rhinonlabs`));
 }
 
 export interface PlatformLeadPayload {

@@ -1,4 +1,5 @@
 import { IndustryPage } from "../models/IndustryPage";
+import { buildIndustrySections } from "./seedReusablePageContent";
 
 const INDUSTRY_ITEMS: { slug: string; nav: string }[] = [
   { slug: "retail-ecommerce-app-development", nav: "Retail and Ecommerce App Development" },
@@ -26,11 +27,45 @@ const INDUSTRY_ITEMS: { slug: string; nav: string }[] = [
   { slug: "interior-design-fitout", nav: "Interior Design and Fit-Out" },
   { slug: "professional-services", nav: "Professional Services" },
   { slug: "pet-tech", nav: "Pet Care and Pet Tech" },
+  { slug: "healthcare-software-development", nav: "Healthcare Software Development" },
+  { slug: "healthcare-app-development", nav: "Healthcare App Development" },
+  { slug: "healthcare-software-developers", nav: "Healthcare Software Developers" },
+  { slug: "healthtech-app-development", nav: "HealthTech App Development" },
+  { slug: "healthcare-ai-solutions", nav: "Healthcare AI Solutions" },
+  { slug: "healthcare-data-analytics", nav: "Healthcare Data Analytics" },
+  { slug: "telemedicine-app-development", nav: "Telemedicine App Development" },
+  { slug: "doctor-appointment-app-development", nav: "Doctor Appointment App Development" },
+  { slug: "online-pharmacy-app-development", nav: "Online Pharmacy App Development" },
+  { slug: "mental-health-app-development", nav: "Mental Health App Development" },
+  { slug: "emr-and-ehr-software-development", nav: "EMR and EHR Software Development" },
+  { slug: "health-insurance-software-development", nav: "Health Insurance Software Development" },
+  { slug: "hl7-fhir-integration-services", nav: "HL7 FHIR Integration Services" },
+  { slug: "medical-device-software-development", nav: "Medical Device Software Development" },
+  { slug: "ai-scribe-clinical-documentation", nav: "AI Scribe Clinical Documentation" },
+  { slug: "ai-revenue-cycle-management", nav: "AI Revenue Cycle Management" },
+  { slug: "prior-authorization-automation", nav: "Prior Authorization Automation" },
+  { slug: "ai-chatbot-development", nav: "AI Chatbot Development" },
+  { slug: "ai-consulting-services", nav: "AI Consulting Services" },
+  { slug: "ai-voice-agent", nav: "AI Voice Agent" },
+  { slug: "generative-ai-development", nav: "Generative AI Development" },
+  { slug: "enterprise-rag-development", nav: "Enterprise RAG Development" },
+  { slug: "llm-development-company", nav: "LLM Development Company" },
+  { slug: "intelligent-document-processing", nav: "Intelligent Document Processing" },
+  { slug: "private-ai-deployment", nav: "Private AI Deployment" },
+  { slug: "machine-learning-development", nav: "Machine Learning Development" },
+  { slug: "artificial-intelligence-development", nav: "Artificial Intelligence Development" },
+  { slug: "ai-recruitment-automation", nav: "AI Recruitment Automation" },
+  { slug: "vibe-code-cleanup-services", nav: "Vibe Code Cleanup Services" },
+  { slug: "ai-interview-automation", nav: "AI Interview Automation" },
+  { slug: "ai-regulatory-document-generation", nav: "AI Regulatory Document Generation" },
+  { slug: "ai-transformation", nav: "AI Transformation" },
+  { slug: "computer-vision-software-development", nav: "Computer Vision Software Development" },
+  { slug: "legacy-ai-modernization", nav: "Legacy AI Modernization" },
 ];
 
 export async function seedIndustryDrafts() {
   for (const item of INDUSTRY_ITEMS) {
-    await IndustryPage.findOrCreate({
+    const [page] = await IndustryPage.findOrCreate({
       where: { slug: item.slug },
       defaults: {
         slug: item.slug,
@@ -81,6 +116,30 @@ export async function seedIndustryDrafts() {
           ],
         },
       },
+    });
+    const hero = { ...page.hero };
+    delete hero.image;
+    await page.update({
+      status: "published",
+      seo: {
+        metaTitle: `${item.nav} | Rhinon Labs`,
+        metaDesc: `Plan and build ${item.nav.toLowerCase()} around your users, operations and systems.`,
+        ogImage: "/og-image.jpg",
+      },
+      hero: {
+        ...hero,
+        title: item.nav,
+        intro: `We help teams scope and build ${item.nav.toLowerCase()} around the users, workflows and systems they already rely on. Start with a clear need, then agree a practical first release.`,
+        ctaLabel: "Discuss your product",
+        badges: [{ value: "Scoped", label: "before implementation" }, { value: "Reviewed", label: "with your team" }],
+        auditNote: "Start with high-level requirements. An NDA can be arranged before confidential materials are exchanged.",
+        pillars: [
+          { title: "Start with users", text: `Map the roles and everyday tasks involved in ${item.nav.toLowerCase()}.` },
+          { title: "Fit current systems", text: "Plan integrations, data ownership and failure handling with the relevant system owners." },
+          { title: "Review the safeguards", text: "Translate requirements from your operational and compliance owners into product decisions." },
+        ],
+      },
+      sections: buildIndustrySections(item.nav),
     });
   }
 }

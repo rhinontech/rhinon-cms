@@ -1,5 +1,5 @@
 import { sequelize } from "./database";
-import { IndustryPage, ServicePage, SolutionPage } from "../models";
+import { IndustryPage, ServicePage, SolutionPage, ServiceSettings, ServiceProject, ServiceTestimonial } from "../models";
 import { seedServiceDrafts } from "./seedServiceDrafts";
 import { seedSolutionDrafts } from "./seedSolutionDrafts";
 import { seedIndustryDrafts } from "./seedIndustryDrafts";
@@ -9,6 +9,9 @@ async function run() {
   await ServicePage.sync();
   await SolutionPage.sync();
   await IndustryPage.sync();
+  await ServiceSettings.sync();
+  await ServiceProject.sync();
+  await ServiceTestimonial.sync();
   await seedServiceDrafts();
   await seedSolutionDrafts();
   await seedIndustryDrafts();

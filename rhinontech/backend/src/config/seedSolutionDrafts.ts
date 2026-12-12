@@ -1,4 +1,5 @@
 import { SolutionPage, type SolutionCategory } from "../models/SolutionPage";
+import { buildSolutionSections } from "./seedReusablePageContent";
 
 const SOLUTION_ITEMS: { category: SolutionCategory; slug: string; nav: string }[] = [
   // Solutions (20)
@@ -42,12 +43,29 @@ const SOLUTION_ITEMS: { category: SolutionCategory; slug: string; nav: string }[
   { category: "solutions", slug: "ai-revenue-cycle-management", nav: "AI Revenue Cycle Management" },
   { category: "solutions", slug: "prior-authorization-automation", nav: "Prior Authorization Automation" },
 
-  // AI / ML (17)
+  // AI / ML solutions
+  { category: "ai-ml", slug: "ai-chatbot-development", nav: "AI Chatbot Development" },
+  { category: "ai-ml", slug: "ai-consulting-services", nav: "AI Consulting Services" },
+  { category: "ai-ml", slug: "ai-voice-agent", nav: "AI Voice Agent" },
+  { category: "ai-ml", slug: "generative-ai-development", nav: "Generative AI Development" },
+  { category: "ai-ml", slug: "enterprise-rag-development", nav: "Enterprise RAG Development" },
+  { category: "ai-ml", slug: "llm-development-company", nav: "LLM Development Company" },
+  { category: "ai-ml", slug: "intelligent-document-processing", nav: "Intelligent Document Processing" },
+  { category: "ai-ml", slug: "private-ai-deployment", nav: "Private AI Deployment" },
+  { category: "ai-ml", slug: "machine-learning-development", nav: "Machine Learning Development" },
+  { category: "ai-ml", slug: "artificial-intelligence-development", nav: "Artificial Intelligence Development" },
+  { category: "ai-ml", slug: "ai-recruitment-automation", nav: "AI Recruitment Automation" },
+  { category: "ai-ml", slug: "vibe-code-cleanup-services", nav: "Vibe Code Cleanup Services" },
+  { category: "ai-ml", slug: "ai-interview-automation", nav: "AI Interview Automation" },
+  { category: "ai-ml", slug: "ai-regulatory-document-generation", nav: "AI Regulatory Document Generation" },
+  { category: "ai-ml", slug: "ai-transformation", nav: "AI Transformation" },
+  { category: "ai-ml", slug: "computer-vision-software-development", nav: "Computer Vision Software Development" },
+  { category: "ai-ml", slug: "legacy-ai-modernization", nav: "Legacy AI Modernization" },
 ];
 
 export async function seedSolutionDrafts() {
   for (const item of SOLUTION_ITEMS) {
-    await SolutionPage.findOrCreate({
+    const [page] = await SolutionPage.findOrCreate({
       where: { category: item.category, slug: item.slug },
       defaults: {
         category: item.category,
@@ -78,6 +96,29 @@ export async function seedSolutionDrafts() {
           },
         },
       },
+    });
+    await page.update({
+      category: item.category,
+      status: "published",
+      nav: item.nav,
+      seo: {
+        metaTitle: `${item.nav} | Rhinon Labs`,
+        metaDesc: `Plan and build ${item.nav.toLowerCase()} around your users, systems, data needs and workflow goals.`,
+        ogImage: "/og-image.jpg",
+      },
+      hero: {
+        title: `${item.nav} built around your workflow`,
+        intro: `Scope, design and deliver ${item.nav.toLowerCase()} that fits how people work today. Start with the outcome, map the systems and review a clear delivery plan before development begins.`,
+        ctaLabel: "Discuss your solution",
+        auditNote: "Start with high-level requirements. An NDA can be arranged before confidential materials are exchanged.",
+        badges: [{ value: "Scoped", label: "before implementation" }, { value: "Human-led", label: "review at key decisions" }],
+        pillars: [
+          { title: "Start with the workflow", text: `Map the users, handoffs and exceptions around ${item.nav.toLowerCase()} before choosing a technical approach.` },
+          { title: "Connect the right systems", text: "Plan data ownership, integrations, access controls and failure handling as part of the design." },
+          { title: "Keep people in control", text: "Make review and escalation steps clear wherever outputs affect customers, staff or regulated work." },
+        ],
+      },
+      sections: buildSolutionSections(item.nav),
     });
   }
 }
