@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Business Integration and Automation Between the Tools You Already Pay For",
-    "intro": "Your CRM, accounting package, project tool and spreadsheets each hold part of the truth, and someone copies data between them by hand. We connect business systems and automate the hand-offs: a deal closes, the invoice is drafted, the project is created, the client is emailed. Every sync is logged and every failure raises an alert.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your CRM, accounting package, project tool and spreadsheets each hold part of the truth. Someone copies data between them by hand. We connect business systems and automate the hand-offs. A deal closes, the invoice is drafted, the project is created and the client gets an email. Every sync is logged and every failure raises an alert.",
+    "ctaLabel": "Connect My Business Systems",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Working integrations between your systems, a field-level data map, monitoring with alerts, and a runbook for fixing common failures."
+      "text": "You get working links between your systems, a field-by-field data map and monitoring with alerts. You also get a runbook for fixing common failures."
     },
     {
       "title": "Who it is for",
-      "text": "SMBs and SaaS companies whose teams re-type data between tools, and product teams that need their app to talk to customers' CRMs or ERPs."
+      "text": "SMBs and SaaS companies whose teams re-type data between tools. Also product teams that need their app to talk to customers' CRMs or ERPs."
     },
     {
       "title": "Timeline",
-      "text": "A two-system sync usually takes a few weeks. Multi-system flows with approvals are planned as milestones."
+      "text": "A two-system sync usually takes a few weeks. We plan multi-system flows with approvals as milestones."
     },
     {
       "title": "Team",
-      "text": "A backend engineer who owns the integration code and a product lead who owns the data map and acceptance tests."
+      "text": "You get a backend engineer who owns the integration code and a product lead who owns the data map and acceptance tests."
     },
     {
       "title": "Ownership",
-      "text": "Integration code, credentials and hosting live in your accounts. Secrets are stored encrypted and never in the repository."
+      "text": "Integration code, credentials and hosting live in your accounts. We store secrets encrypted, never in the repository."
     },
     {
       "title": "Integrations",
-      "text": "Common targets include HubSpot, Salesforce, QuickBooks, Xero, Stripe, Slack, Google Workspace and Microsoft 365, plus any system with a documented API."
+      "text": "Common targets include HubSpot, Salesforce, QuickBooks, Xero, Stripe, Slack, Google Workspace and Microsoft 365. We also connect any system with a documented API."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What We Do Differently on Integration Work",
+    "title": "What Happens When a Sync Fails at 2 a.m.",
     "items": [
       {
         "title": "Data map first",

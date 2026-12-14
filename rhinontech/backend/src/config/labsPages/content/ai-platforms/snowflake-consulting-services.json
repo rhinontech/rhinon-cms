@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Snowflake Development Company for SQL-First Teams",
-    "intro": "Your analysts live in SQL and want answers, not cluster tuning. We build Snowflake solutions where data lands through Snowpipe or managed connectors, gets modelled in dbt, is protected by masking and row access policies, and feeds Cortex AI features without leaving the account.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your analysts live in SQL and want answers, not cluster tuning. We build Snowflake solutions that load data with Snowpipe or managed connectors. We shape it in dbt and protect it with masking and row access rules. It also feeds Cortex AI features without leaving your account.",
+    "ctaLabel": "Plan My Snowflake Setup",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Ingestion into Snowflake, a dbt project with tests, role-based access with masking policies, and at least one working AI or reporting use case."
+      "text": "You get data loading into Snowflake, a dbt project with tests, and role-based access with masking rules. You also get at least one working AI or reporting use case."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS and SMB teams whose reporting has outgrown spreadsheets or a read replica, and who want AI over data already in Snowflake."
+      "text": "SaaS and SMB teams whose reporting has outgrown spreadsheets or a read replica. Also teams that want AI over data already in Snowflake."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "An analytics engineer for dbt and SQL modelling, plus a Python or AI engineer for Snowpark and Cortex work."
+      "text": "An analytics engineer handles dbt and SQL models. A Python or AI engineer handles Snowpark and Cortex work."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Sharing",
-      "text": "We set up Secure Data Sharing when you need to give customers or partners live access to their own slice of data."
+      "text": "When customers or partners need live access to their own slice of data, we set up Secure Data Sharing."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Bring Us In on Snowflake",
+    "title": "What Your Analysts Wish Snowflake Setups Included",
     "items": [
       {
         "title": "dbt with tests",

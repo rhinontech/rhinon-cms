@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.rhinonlabs.com"),
   title: "RhinonLabs — AI-Native Product Engineering Company",
   description:
-    "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and enterprises across 22+ countries.",
+    "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and growing businesses in the US, UK, UAE and India.",
   openGraph: {
     title: "RhinonLabs — AI-Native Product Engineering Company",
     description:
-      "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and enterprises across 22+ countries.",
+      "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and growing businesses in the US, UK, UAE and India.",
     type: "website",
     siteName: "Rhinon Labs",
     images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Rhinon Labs" }],

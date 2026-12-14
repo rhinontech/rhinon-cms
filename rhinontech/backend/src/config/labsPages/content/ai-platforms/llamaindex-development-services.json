@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "LlamaIndex Development Company for Retrieval That Holds Up",
-    "intro": "Your documents are messy: scanned PDFs, tables split across pages, spreadsheets with merged cells. LlamaIndex gives you the parsers, indexes and query engines to deal with that. We build LlamaIndex solutions where every answer cites its source and retrieval quality is measured, not guessed.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your documents are messy. Think scanned PDFs, tables split across pages and spreadsheets with merged cells. LlamaIndex gives you tools to read, index and search them. We build LlamaIndex solutions where every answer cites its source. Search quality is measured, not guessed.",
+    "ctaLabel": "Talk Through My Documents",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An ingestion pipeline, a tuned retrieval setup, a query or agent API your app calls, and an evaluation set with scores."
+      "text": "A pipeline that reads your files, a tuned search setup and an API your app calls. You also get a test set with scores."
     },
     {
       "title": "Who it is for",
-      "text": "Teams whose product or support depends on answering questions over contracts, specifications, manuals, policies or knowledge bases."
+      "text": "Teams whose product or support depends on answering questions over contracts, specs, manuals, policies or knowledge bases."
     },
     {
       "title": "Timeline",
-      "text": "A first retrieval feature over one document collection usually ships in 4 to 10 weeks, including evaluation."
+      "text": "A first search feature over one document set usually ships in 4 to 10 weeks, including testing."
     },
     {
       "title": "Team",
-      "text": "An AI engineer who knows LlamaIndex internals, and a backend engineer for ingestion jobs, permissions and the API."
+      "text": "An AI engineer who knows LlamaIndex well, and a backend engineer for file jobs, permissions and the API."
     },
     {
       "title": "Ownership",
-      "text": "Pipelines, indexes, prompts and evaluation data live in your repositories and cloud accounts."
+      "text": "Pipelines, indexes, prompts and test data live in your repositories and cloud accounts."
     },
     {
       "title": "Language",
-      "text": "We build in Python by default and use the TypeScript version of LlamaIndex when your backend is Node.js."
+      "text": "We build in Python by default. We use the TypeScript version of LlamaIndex when your backend is Node.js."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What You Get From Working With Us",
+    "title": "Why Messy Documents Break Most AI Search",
     "items": [
       {
         "title": "Scores, not vibes",

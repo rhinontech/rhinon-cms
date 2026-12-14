@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Shopify Developers for Hire, From Theme Fixes to Custom Apps",
-    "intro": "Your store needs a section the theme does not have, a discount rule Shopify cannot express, or an app that syncs orders to your ERP. Rhinon Labs places Shopify developers who work in Liquid, the Admin GraphQL API and Shopify Functions, and who test changes on a duplicate theme before anything goes live. Rates start at $23 an hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Maybe your store needs a section the theme lacks. Maybe you need a discount rule Shopify cannot do, or an app that sends orders to your ERP. Rhinon Labs places Shopify developers who work in Liquid, the Admin GraphQL API and Shopify Functions. They test changes on a copy of your theme before anything goes live. Rates start at $23 an hour.",
+    "ctaLabel": "Meet a Shopify Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Shopify developer who handles your theme backlog, builds custom sections and blocks, and writes private or public apps against the Shopify APIs."
+      "text": "A Shopify developer who clears your theme backlog and builds custom sections and blocks. They also write private or public apps on the Shopify APIs."
     },
     {
       "title": "Who it is for",
-      "text": "DTC brands, Shopify Plus merchants, agencies with overflow work, and software companies building a Shopify app."
+      "text": "DTC brands, Shopify Plus merchants and agencies with overflow work. Also software companies building a Shopify app."
     },
     {
       "title": "Timeline",
-      "text": "Small theme tasks start in the first week. A custom app or Hydrogen storefront is planned in sprints with a demo store you can click through."
+      "text": "Small theme tasks start in the first week. A custom app or Hydrogen storefront is planned in sprints. You get a demo store to click through."
     },
     {
       "title": "Team",
-      "text": "One Shopify developer to start. Add a designer for new templates, or a backend engineer when the app needs heavy ERP or warehouse integration."
+      "text": "One Shopify developer to start. Add a designer for new templates. Add a backend engineer when the app needs heavy ERP or warehouse work."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "We connect Shopify to ERPs, 3PLs, Klaviyo, review apps and accounting tools through webhooks, the Admin GraphQL API and, where it fits, n8n or Make."
+      "text": "We connect Shopify to ERPs, 3PLs, Klaviyo, review apps and accounting tools. We use webhooks and the Admin GraphQL API. Where it fits, we use n8n or Make."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Merchants Hire Shopify Developers From Rhinon Labs",
+    "title": "What a Shopify Developer Fixes Before Launch Day",
     "items": [
       {
         "title": "Version control on themes",

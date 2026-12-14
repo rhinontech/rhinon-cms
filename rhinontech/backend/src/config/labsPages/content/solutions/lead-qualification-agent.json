@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Lead Qualification Agent That Researches and Scores Every Inbound Lead",
-    "intro": "A form fill arrives with a name, an email and a one-line message. Before a rep sees it, the agent looks up the company, checks it against your ideal customer profile, writes a short brief and proposes a score and next step. Reps spend their time on the leads that fit.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A form fill arrives with a name, an email and one line of text. Before a rep sees it, the agent looks up the company. It checks the fit against your ideal customer profile. It writes a short brief and suggests a score and next step. Your reps spend their time on leads that fit.",
+    "ctaLabel": "Plan My Lead Agent",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An agent that enriches, researches, scores and routes inbound leads, writes a brief into the CRM and drafts the first reply, with a log of every step."
+      "text": "An agent that looks up, researches, scores and routes inbound leads. It writes a brief into your CRM and drafts the first reply. Every step is logged."
     },
     {
       "title": "Who it is for",
-      "text": "B2B companies and service firms with more inbound leads than reps can research properly, or with too many poor-fit leads clogging the pipeline."
+      "text": "B2B companies and service firms with more inbound leads than reps can research. Also teams whose pipeline is clogged with poor-fit leads."
     },
     {
       "title": "Timeline",
-      "text": "A first version covering enrichment, scoring and routing usually takes 3 to 6 weeks, including testing on your historical leads."
+      "text": "A first version with lookup, scoring and routing usually takes 3 to 6 weeks. That includes testing on your past leads."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for the agent and evaluation, a backend engineer for CRM and enrichment integrations, and a lead who works with your head of sales."
+      "text": "An AI engineer for the agent and testing, and a backend engineer for CRM links. A lead works with your head of sales."
     },
     {
       "title": "Ownership",
-      "text": "You own the agent code, scoring rules, prompts and evaluation data. Enrichment and model accounts are in your name."
+      "text": "You own the agent code, scoring rules, prompts and test data. Lookup and model accounts are in your name."
     },
     {
       "title": "Data sources",
-      "text": "Your CRM, company websites, LinkedIn data through approved providers, Apollo, Clearbit or Clay, and your own product sign-up data."
+      "text": "Your CRM and company websites. LinkedIn data through approved providers. Apollo, Clearbit or Clay. Your own product sign-up data."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why reps trust the scores",
+    "title": "What Makes a Lead Score Worth Trusting",
     "items": [
       {
         "title": "Evidence on every score",

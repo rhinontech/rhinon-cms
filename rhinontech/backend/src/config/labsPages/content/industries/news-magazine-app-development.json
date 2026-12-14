@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "News and Magazine App Development Services for Publishers",
-    "intro": "We build apps and sites for publishers who need readers to come back daily: fast article pages fed from your CMS, a metered paywall, breaking-news push alerts and offline issues for commuters. Your editors keep working in the CMS they already know.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build apps and sites for publishers who need readers to come back daily. You get fast article pages fed from your CMS, a metered paywall, breaking-news alerts and offline issues for commuters. Your editors keep working in the CMS they already know.",
+    "ctaLabel": "Plan My Publishing App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A reader app for iOS and Android, a fast web front end or both, plus a push console and paywall settings for your audience team."
+      "text": "A reader app for iOS and Android, a fast website, or both. Plus a console for push alerts and paywall settings for your audience team."
     },
     {
       "title": "Who it is for",
-      "text": "Newspapers, magazines, trade titles, newsletter businesses and independent newsrooms that want a direct relationship with readers."
+      "text": "Newspapers, magazines, trade titles, newsletter businesses and independent newsrooms that want a direct bond with readers."
     },
     {
       "title": "Timeline",
-      "text": "The news and magazine app development timeline for a focused MVP, with articles from your CMS, sections, push alerts and a paywall, is typically 4 to 10 weeks."
+      "text": "The news and magazine app development timeline for a focused MVP is typically 4 to 10 weeks. That covers articles from your CMS, sections, push alerts and a paywall."
     },
     {
       "title": "Team",
-      "text": "Web and mobile engineers with QA from our India-based team, overlapping your newsroom's hours so a fix before a big news day does not wait overnight."
+      "text": "Web and mobile engineers with QA from our India-based team. We overlap your newsroom's hours, so a fix before a big news day does not wait overnight."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, repositories, cloud accounts and IP, plus every subscriber and reader record."
+      "text": "You own the code, repositories, cloud accounts and IP. You also own every subscriber and reader record."
     },
     {
       "title": "CMS and ad stack",
-      "text": "WordPress REST API or WPGraphQL, Ghost, Sanity and Contentful, with Google Ad Manager and analytics such as GA4 or Chartbeat."
+      "text": "WordPress REST API or WPGraphQL, Ghost, Sanity and Contentful. Google Ad Manager. Analytics such as GA4 or Chartbeat."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Built for How Newsrooms Work",
+    "title": "What Brings Readers Back Every Day",
     "items": [
       {
         "title": "We do not replace your CMS",

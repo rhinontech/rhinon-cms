@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "An Angular Company for Long-Lived Enterprise Front Ends",
-    "intro": "Angular apps tend to live for a decade: internal portals, admin consoles, claims screens and scheduling tools with hundreds of forms. We build new ones with standalone components and signals, upgrade old ones version by version, and move AngularJS apps off a framework that stopped getting updates years ago.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Angular apps tend to live for a decade. Think portals, admin consoles, claims screens and scheduling tools with hundreds of forms. We build new ones with standalone components and signals. We upgrade old ones one version at a time. We also move AngularJS apps off a framework that lost support years ago.",
+    "ctaLabel": "Talk Through My Angular App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Angular engineers who add to your team or deliver a scoped project, with code reviewed by a Rhinon lead and CI running lint, unit and end-to-end tests."
+      "text": "Angular engineers who join your team or deliver a scoped project. A Rhinon lead reviews the code. Automated checks run lint, unit tests and end-to-end tests."
     },
     {
       "title": "Who it is for",
-      "text": "Software companies and enterprise teams with large Angular codebases, and anyone still running AngularJS in production."
+      "text": "Software companies and enterprise teams with large Angular codebases. Also anyone still running AngularJS in production."
     },
     {
       "title": "Timeline",
-      "text": "Developers can start within a week or two; upgrade and migration timelines are set after we audit the codebase."
+      "text": "Developers can start within a week or two. We set upgrade timelines after we audit your code."
     },
     {
       "title": "Team",
-      "text": "Individual developers, or an Angular team with a lead and QA for migrations and larger builds."
+      "text": "Individual developers. Or an Angular team with a lead and QA for migrations and bigger builds."
     },
     {
       "title": "Ownership",
-      "text": "All code, libraries, repositories and build pipelines stay in your accounts and belong to you."
+      "text": "All code, libraries, repositories and build pipelines stay in your accounts. They belong to you."
     },
     {
       "title": "Upgrade path",
-      "text": "We audit the current Angular version, third-party libraries and test coverage before proposing any upgrade plan."
+      "text": "Before we suggest an upgrade, we check your Angular version, add-on libraries and test coverage."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Choose Us for Angular",
+    "title": "What Keeps a Ten-Year-Old Angular App Alive",
     "items": [
       {
         "title": "Upgrade experience",

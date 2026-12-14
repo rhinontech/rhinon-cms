@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "SaaS Application Engineering: Tenants, Billing and Onboarding Done Right",
-    "intro": "A SaaS application has to serve many customers from one codebase without leaking data between them, charge them correctly and let them start without a sales call. We design those foundations first, then build the features your buyers pay for.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A SaaS app has to serve many customers from one codebase without leaking data between them. It has to charge them correctly. It has to let them start without a sales call. We design those foundations first. Then we build the features your buyers pay for.",
+    "ctaLabel": "Plan My SaaS Product",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A production SaaS platform development package: multi-tenant backend, subscription billing, customer admin, an internal super-admin console and usage analytics."
+      "text": "You get a production SaaS platform development package. It has a multi-tenant backend, subscription billing and a customer admin. It also has an internal super-admin console and usage analytics."
     },
     {
       "title": "Who it is for",
-      "text": "Founders turning a service or internal tool into a product, and software companies adding a new SaaS line next to an existing one."
+      "text": "Founders turning a service or internal tool into a product. Also software companies adding a new SaaS line next to an existing one."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version that a paying pilot customer can use typically ships in 4 to 10 weeks."
+      "text": "A focused first version that a paying pilot customer can use usually ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A tech lead who owns the tenancy and billing design, full-stack developers, a product designer and QA."
+      "text": "A tech lead owns the design for separate customer data and billing. Full-stack developers, a product designer and QA join."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Architecture",
-      "text": "Shared database with row-level tenant scoping by default, with schema-per-tenant or dedicated databases for customers who need it."
+      "text": "By default, customers share one database and every row is tagged by customer. Customers who need more get their own schema or database."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What You Get From Us That Templates Do Not Give You",
+    "title": "What a SaaS Template Leaves Out",
     "items": [
       {
         "title": "Tenancy tested, not assumed",

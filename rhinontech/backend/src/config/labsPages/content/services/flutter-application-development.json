@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Flutter App Development Companies: One Codebase, Two App Stores",
-    "intro": "Flutter lets one team ship the same app to iPhone and Android from a single Dart codebase, with pixel-level control over the UI. It is a strong choice when both platforms need the same features at the same time. We will also tell you when it is the wrong choice, before you pay for anything.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Flutter lets one team ship the same app to iPhone and Android from a single Dart codebase. You get fine control over how the UI looks. It is a strong choice when both platforms need the same features at the same time. We will also tell you when it is the wrong choice, before you pay for anything.",
+    "ctaLabel": "Check If Flutter Fits",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Flutter app published to both the App Store and Google Play under your accounts, the Dart source in your repository and a CI pipeline that builds both platforms."
+      "text": "A Flutter app published to the App Store and Google Play under your accounts. The Dart source in your repository. A build pipeline for both platforms."
     },
     {
       "title": "Who it is for",
-      "text": "Startups that need iOS and Android on day one with one budget, and SaaS companies that want a branded mobile client matching their web design."
+      "text": "Startups that need iOS and Android on day one with one budget. Also SaaS companies that want a branded mobile app matching their web design."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "Flutter engineers, a product designer, QA on iOS and Android devices, and a native iOS or Android engineer on call for platform-channel work."
+      "text": "Flutter engineers, a product designer, QA on iOS and Android devices, and a native engineer on call for platform-specific work."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "When not to use Flutter",
-      "text": "Apps built mainly around one platform's newest features, such as Apple widgets or watch apps, are often better built natively."
+      "text": "Apps built around one platform's newest features, such as Apple widgets or watch apps, are often better built natively."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Choose Us for Flutter",
+    "title": "When Flutter Is the Wrong Choice",
     "items": [
       {
         "title": "Honest platform advice",

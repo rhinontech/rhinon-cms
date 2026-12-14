@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Social Media App Developers for Niche Communities",
-    "intro": "We build community and social apps where the hard parts are the feed, the notifications and the moderation queue. Profiles, follows, posts, comments, DMs and reporting tools ship together, because a social app without moderation is a liability on day one.",
+    "intro": "Three parts of a social app are hard. These are the feed, the alerts and the queue for moderators. We build community apps for niche groups. Profiles, follows, posts, comments, DMs and reporting tools ship together. An app with no moderation is a risk on day one.",
     "pillars": [
       {
         "title": "Feed that holds up",
@@ -26,21 +26,21 @@
         "text": "One React Native or Flutter codebase for iOS and Android."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Plan My Community App",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "iOS and Android apps, an admin console, a feed and messaging backend, push notifications and moderation tools."
+      "text": "iOS and Android apps with an admin console. You also get the backend for the feed and messages, push alerts and moderation tools."
     },
     {
       "title": "Who it is for",
-      "text": "Founders building niche networks, creator platforms, alumni or professional communities, and brands adding a social layer to an existing app."
+      "text": "Founders building niche networks or creator platforms. Also alumni and professional communities, and brands adding a social layer to an app."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP typically ships in 4 to 10 weeks; the social media app development timeline grows with realtime chat, video and recommendation features."
+      "text": "A focused MVP typically ships in 4 to 10 weeks. The social media app development timeline grows with live chat, video and recommendations."
     },
     {
       "title": "Team",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Moderation",
-      "text": "AI flags likely spam, nudity or abuse, and a moderator confirms removals and bans from a review queue."
+      "text": "AI flags likely spam, nudity or abuse. A moderator confirms removals and bans from a review queue."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What We Get Right Early",
+    "title": "What a Social App Needs Before Launch",
     "items": [
       {
         "title": "Store review readiness",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Healthcare Revenue Cycle Management With AI Agents and Human Review",
-    "intro": "Billers spend their days on eligibility lookups, claim edits, payer portals and denial appeals. We build AI automations for RCM software vendors and billing companies that read 835 remittances, draft appeals and flag claims before submission, then stop for a person to approve. Every action is logged.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Billers spend their days on eligibility lookups, claim edits, payer portals and denial appeals. We build AI automations for billing software vendors and billing companies. They read 835 remittances, which are payer payment files. They draft appeals and flag claims before submission. Then they stop for a person to approve. Every action is logged.",
+    "ctaLabel": "Plan My RCM Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "One or more RCM automations wired into your billing system, with a review queue, logs and a dashboard of what the agent did."
+      "text": "You get one or more billing automations wired into your system. A review queue lets staff approve the work. Logs and a dashboard show what the agent did."
     },
     {
       "title": "Who it is for",
-      "text": "RCM software vendors, medical billing companies and practice management platforms adding automation for their users."
+      "text": "Billing software vendors, medical billing companies and practice management platforms that want to add automation for their users."
     },
     {
       "title": "Timeline",
-      "text": "A single automation, such as denial triage, typically goes from discovery to a supervised pilot in 4 to 10 weeks."
+      "text": "A single automation, such as denial triage, usually goes from discovery to a supervised pilot in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer, a backend engineer who knows X12 EDI and clearinghouse APIs, and QA who builds the evaluation set."
+      "text": "An AI engineer builds the automation. A backend engineer who knows X12 EDI and clearinghouse APIs builds the links. QA builds the test set."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets and cloud accounts."
+      "text": "You own the code, prompts, test sets and cloud accounts."
     },
     {
       "title": "Compliance",
-      "text": "We build encryption, access control, data minimisation in prompts and full audit logs, and agree the compliance scope in writing for each project."
+      "text": "We build encryption, access control, less patient data in prompts and full audit logs. The compliance scope is agreed in writing for each project."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why RCM teams build with us",
+    "title": "What an AI Billing Agent Should Never Do Alone",
     "items": [
       {
         "title": "Approval gates",

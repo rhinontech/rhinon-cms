@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Construction Software Development for Contractors and ConTech Teams",
-    "intro": "We build construction software that works where the job does: on a phone in a basement with one bar of signal. Field apps, daily site diaries, snag lists, survey data imports and client portals, connected to the systems your office already runs. You own the code, the repositories and the cloud account.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build construction software that works where the job does: on a phone in a basement with one bar of signal. That means field apps, daily site diaries, snag lists, survey data imports and client portals. We connect them to the systems your office already runs. You own the code, the repositories and the cloud account.",
+    "ctaLabel": "Plan My Construction App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working field app, back-office web app or client portal, with source code, CI/CD pipelines, infrastructure scripts and admin notes handed over at each milestone."
+      "text": "You get a working field app, back-office web app or client portal. You also get source code, release pipelines, setup scripts and admin notes at each milestone."
     },
     {
       "title": "Who it is for",
-      "text": "General contractors, specialist subcontractors, surveying firms and ConTech startups that have outgrown spreadsheets, WhatsApp photo threads or a generic tool that does not fit their process."
+      "text": "General contractors, specialist subcontractors, surveying firms and ConTech startups. It suits teams that have outgrown spreadsheets, WhatsApp photo threads or a generic tool."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP, such as a daily site report app with a manager dashboard, typically ships in 4 to 10 weeks. ERP or accounting integrations add time and are scoped in discovery."
+      "text": "A focused MVP, like a daily site report app with a manager dashboard, typically ships in 4 to 10 weeks. ERP or accounting links add time, and we scope them in discovery."
     },
     {
       "title": "Team",
-      "text": "A product lead, mobile and web engineers and QA from our India-based team, with working hours that overlap US and UK site offices."
+      "text": "You get a product lead, mobile and web engineers and QA from our India-based team. Their hours overlap with US and UK site offices."
     },
     {
       "title": "Ownership",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why ConTech Teams Work With Us",
+    "title": "What Breaks When Site Software Meets Bad Signal",
     "items": [
       {
         "title": "Construction is a focus market",

@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Blockchain Development Services That Start With Whether You Need a Chain",
-    "intro": "We write Solidity and Rust smart contracts, wallet flows and the off-chain services that index and serve on-chain data. Before any of that, we check whether a shared ledger solves your problem better than a normal database. Many projects do not need one.",
+    "intro": "We write Solidity and Rust smart contracts and wallet flows. We also build the off-chain services that index and serve on-chain data. First, we check whether a shared ledger solves your problem better than a normal database. Many projects do not need one.",
     "pillars": [
       {
         "title": "Contracts with tests",
@@ -26,21 +26,21 @@
         "text": "Code, specs and threat notes are ready for an external security auditor."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Check If I Need Blockchain",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "Deployed smart contracts, a web or mobile app with wallet connection, an indexer and API, admin tools and the test suite."
+      "text": "Smart contracts live on the chain. A web or mobile app with wallet connection. An indexer and API. Admin tools and the test suite."
     },
     {
       "title": "Who it is for",
-      "text": "Startups building token-gated products, on-chain payments, asset registries or proof records, and SaaS teams adding a wallet or settlement feature."
+      "text": "Startups building token-gated products, on-chain payments, asset registries or proof records. Also SaaS teams adding a wallet or settlement feature."
     },
     {
       "title": "Timeline",
-      "text": "A focused contract plus app MVP typically ships in 4 to 10 weeks; external audit time is added on top."
+      "text": "A focused contract plus app MVP typically ships in 4 to 10 weeks. External audit time is added on top."
     },
     {
       "title": "Team",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Chains",
-      "text": "Ethereum and EVM L2s such as Base, Arbitrum and Polygon, plus Solana where its throughput and fees fit the product."
+      "text": "Ethereum and EVM L2s such as Base, Arbitrum and Polygon. Also Solana where its speed and fees suit the product."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep Contract Risk Down",
+    "title": "Where Smart Contracts Get Expensive to Fix",
     "items": [
       {
         "title": "Invariant tests",

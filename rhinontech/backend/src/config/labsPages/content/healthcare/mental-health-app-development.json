@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Mental Health App Development Services With Crisis Paths Designed First",
-    "intro": "People open a mental health app at their worst moments, often late at night. The app has to know what to do when someone types that they want to hurt themselves, and it has to keep journal entries more private than anything else on their phone. We design those paths first, then build the therapy, coaching or self-care product around them.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "People open a mental health app at their lowest moments, often late at night. The app must know what to do when someone says they want to hurt themselves. It must keep journal entries very private. We design those paths first. Then we build the therapy, coaching or self-care product around them.",
+    "ctaLabel": "Plan My Mental Health App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A client app, a therapist or coach console, an admin and clinical supervision dashboard, and the backend for sessions, messaging, assessments and content."
+      "text": "A client app and a console for therapists or coaches. You also get an admin dashboard for clinical oversight. The backend handles sessions, messaging, assessments and content."
     },
     {
       "title": "Who it is for",
-      "text": "Digital mental health startups, therapy and coaching platforms, employee wellbeing vendors and HealthTech companies adding behavioral health to a wider product."
+      "text": "Digital mental health startups and therapy or coaching platforms. Also wellbeing vendors and HealthTech companies adding behavioral health to a bigger product."
     },
     {
       "title": "Timeline",
-      "text": "The mental health app development timeline for a focused first release is typically 4 to 10 weeks. Video sessions, insurance billing or a clinical AI feature add time."
+      "text": "The mental health app development timeline is 4 to 10 weeks for a first release. Video, billing or clinical AI add time."
     },
     {
       "title": "Team",
-      "text": "A tech lead, mobile and backend engineers, a product designer for sensitive flows and a QA engineer who tests crisis and consent paths in every release."
+      "text": "A tech lead, mobile and backend engineers, and a designer. The designer handles sensitive flows. QA tests crisis and consent paths in every release."
     },
     {
       "title": "Ownership",
-      "text": "You own all code, repositories, content libraries you commission and cloud accounts."
+      "text": "You own all code, repositories, content you commission and cloud accounts."
     },
     {
       "title": "Clinical input",
-      "text": "Your clinical lead signs off on assessments, crisis wording and escalation rules. We build what they approve and log every escalation."
+      "text": "Your clinical lead signs off on assessments, crisis wording and escalation rules. We build what they approve. We log every escalation."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What we will not cut corners on",
+    "title": "What We Refuse to Cut in a Mental Health App",
     "items": [
       {
         "title": "Crisis paths tested every release",

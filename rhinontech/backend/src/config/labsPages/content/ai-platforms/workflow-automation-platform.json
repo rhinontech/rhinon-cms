@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Legal Workflow Automation Software and Process Platforms Built to Be Audited",
-    "intro": "Matter intake, conflict checks, document assembly, approvals and deadline tracking are all workflows with rules and sign-offs. We build them on n8n, Temporal or a custom engine, add AI steps where they save real time, and keep a person at every gate that changes a record or sends a document.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Matter intake, conflict checks, document assembly, approvals and deadlines all follow rules and sign-offs. We build them on n8n, Temporal or a custom engine. We add AI only where it saves real time. A person approves each step that changes a record or sends a document.",
+    "ctaLabel": "Map My First Workflow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Running workflows, an admin to edit rules and templates, approval inboxes, run logs and alerts on failures."
+      "text": "Running workflows and an admin screen to edit rules and templates. Plus approval inboxes, run logs and alerts when something fails."
     },
     {
       "title": "Who it is for",
-      "text": "Law firms and legal ops teams, operations-heavy SMBs, and SaaS companies adding workflow features to their product, including a workflow automation platform for small business teams with no in-house developers."
+      "text": "Law firms, legal ops teams and operations-heavy SMBs. Also SaaS companies adding workflow features. That includes a workflow automation platform for small business teams with no in-house developers."
     },
     {
       "title": "Timeline",
-      "text": "A first production workflow usually goes live within a few weeks; a platform with a builder UI is a larger fixed-scope project."
+      "text": "A first live workflow usually takes a few weeks. A platform with a visual builder is a bigger, fixed-scope project."
     },
     {
       "title": "Team",
-      "text": "An automation engineer, a backend engineer for integrations and an AI engineer when model steps are involved."
+      "text": "An automation engineer and a backend engineer for integrations. An AI engineer joins if you need model steps."
     },
     {
       "title": "Ownership",
-      "text": "Workflows, code, credentials and hosting live in your accounts; self-hosted n8n runs on your servers."
+      "text": "Workflows, code, credentials and hosting live in your accounts. Self-hosted n8n runs on your servers."
     },
     {
       "title": "Platforms",
-      "text": "n8n, Make, Zapier, Temporal, AWS Step Functions and custom Node.js or Python workers."
+      "text": "n8n, Make, Zapier, Temporal, AWS Step Functions, and custom Node.js or Python workers."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep Automations Trustworthy",
+    "title": "Where Workflow Automations Break Trust",
     "items": [
       {
         "title": "Approval gates",

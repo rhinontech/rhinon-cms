@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Indian Software Development Companies Without the Usual Surprises",
-    "intro": "Most worries about outsourcing are the same: vague estimates, silent weeks, code you cannot get back. Rhinon Labs is an India-based engineering team that works for startups, SMBs and software companies in the US, UK, UAE and India. You get weekly demos on staging, a fixed estimate before any build, and all code in your own repositories.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most worries about outsourcing are the same. Vague estimates. Silent weeks. Code you cannot get back. Rhinon Labs is an India-based engineering team. We work for startups, SMBs and software companies in the US, UK, UAE and India. You get weekly demos on staging, a fixed estimate before any build, and all code in your own repositories.",
+    "ctaLabel": "Get My Fixed Estimate",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Web apps, mobile apps, internal tools and AI automations, built by an India-based team with weekly demos on staging and CI/CD from week one."
+      "text": "Web apps, mobile apps, internal tools and AI automations. An India-based team builds them. You get weekly demos on staging and CI/CD from week one."
     },
     {
       "title": "Who it is for",
-      "text": "Startups, SMBs and software companies, with most of our work in construction and ConTech, HealthTech SaaS vendors and B2B SaaS."
+      "text": "Startups, SMBs and software companies. Most of our work is in construction and ConTech, HealthTech SaaS vendors and B2B SaaS."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "A tech lead plus the engineers your scope needs: backend, frontend, mobile, AI, design and QA. Dedicated developers can also join your own team."
+      "text": "A tech lead plus the engineers your scope needs. That can mean backend, frontend, mobile, AI, design and QA. Dedicated developers can also join your own team."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Time zones",
-      "text": "We overlap US Eastern mornings, the UK working day and the UAE working day, and agree a fixed standup slot at kickoff."
+      "text": "We overlap US Eastern mornings, the UK working day and the UAE working day. We agree a fixed standup slot at kickoff."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Overseas Teams Choose Rhinon Labs",
+    "title": "What Outsourcing Gets Wrong, and What We Change",
     "items": [
       {
         "title": "Focus markets",

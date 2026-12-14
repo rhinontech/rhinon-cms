@@ -58,7 +58,7 @@ export default function ServicesLanding({ heading, caseStudies }: { heading: str
             <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center"><Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#1C2BFF] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#1522D9]">Get a fixed-price estimate <ArrowUpRight size={17}/></Link><span className="text-sm text-[#6B7891]">A senior engineer will follow up about your project.</span></div>
           </div>
           <div className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-[#E3E8F2] bg-[#E3E8F2] sm:grid-cols-4">
-            {[['320+', 'products launched'], ['80+', 'senior engineers'], ['22+', 'countries served'], ['96%', 'client retention']].map(([n, label]) => <div key={label} className="bg-white px-5 py-6 sm:px-6"><p className="font-display text-3xl font-extrabold tracking-tight">{n}</p><p className="mt-1 text-sm text-[#6B7891]">{label}</p></div>)}
+            {[['4 to 10 wks', 'typical MVP build'], ['$23/hr', 'dedicated developers from'], ['100%', 'code and IP you own'], ['Weekly', 'demos on staging']].map(([n, label]) => <div key={label} className="bg-white px-5 py-6 sm:px-6"><p className="font-display text-3xl font-extrabold tracking-tight">{n}</p><p className="mt-1 text-sm text-[#6B7891]">{label}</p></div>)}
           </div>
         </div>
       </section>

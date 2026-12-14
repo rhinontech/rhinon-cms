@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Amazon Bedrock Development Company for AWS-Native Teams",
-    "intro": "If your data, IAM policies and VPCs already live in AWS, Bedrock lets you call Claude, Llama, Mistral, Cohere and Amazon Nova without sending traffic to another vendor. We design and ship Bedrock features inside your account, with IAM-scoped access, CloudWatch logging and a cost model per request.",
+    "intro": "If your data and security rules already live in AWS, Bedrock lets you use Claude, Llama, Mistral, Cohere and Amazon Nova. Your traffic stays inside AWS. We build Bedrock features in your own account. Access is limited by IAM, calls are logged in CloudWatch, and you see the cost of each request.",
     "pillars": [
       {
         "title": "Stays in your account",
@@ -26,33 +26,33 @@
         "text": "Lambda, Step Functions, S3 and OpenSearch connect without custom glue."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Plan My Bedrock Feature",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "A Bedrock-backed feature in production: prompt flows or agents, retrieval over your documents, Guardrails, evaluation runs and a CloudWatch dashboard."
+      "text": "You get a working Bedrock feature in production. It includes prompt flows or agents, search over your documents, safety filters called Guardrails, test runs and a CloudWatch dashboard."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies and AWS-heavy teams that need generative AI to stay under their existing AWS contracts, regions and security reviews. Amazon Bedrock for startups also makes sense when AWS credits cover the model spend."
+      "text": "SaaS companies and AWS-heavy teams that want generative AI under their current AWS contracts, regions and security reviews. Amazon Bedrock for startups also fits when AWS credits cover the model costs."
     },
     {
       "title": "Timeline",
-      "text": "A scoped Bedrock feature typically ships in 4 to 10 weeks, after a 2 or 4 week discovery if the architecture is still open."
+      "text": "A scoped Bedrock feature usually ships in 4 to 10 weeks. If the design is still open, we start with a 2 or 4 week discovery."
     },
     {
       "title": "Team",
-      "text": "An AWS-fluent backend engineer, an AI engineer for prompts and evaluation, and a front-end engineer if there is a user-facing screen."
+      "text": "An AWS-fluent backend engineer builds it. An AI engineer handles prompts and testing. A front-end engineer joins if users see a screen."
     },
     {
       "title": "Ownership",
-      "text": "Everything runs in your AWS account, and you own the code, CDK or Terraform stacks, prompts and evaluation data."
+      "text": "Everything runs in your AWS account. You own the code, the CDK or Terraform setup, the prompts and the test data."
     },
     {
       "title": "Stack",
-      "text": "Bedrock runtime and Agents APIs, Knowledge Bases, OpenSearch Serverless or Aurora pgvector, Lambda, Step Functions, CDK and Python or TypeScript SDKs."
+      "text": "We use the Bedrock runtime and Agents APIs, Knowledge Bases, OpenSearch Serverless or Aurora pgvector, Lambda, Step Functions and CDK. Code is in Python or TypeScript."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Build Bedrock With Us",
+    "title": "What Goes Wrong When Bedrock Is Added Too Quickly",
     "items": [
       {
         "title": "Infrastructure as code",

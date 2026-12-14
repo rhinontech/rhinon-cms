@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Golang Developers for Hire to Build Fast, Simple Services",
-    "intro": "Go is chosen for services that handle many concurrent requests with little memory: APIs, workers, proxies and CLIs. Our Go engineers write idiomatic code with goroutines, channels and context cancellation, and they profile before they optimise. Rates start at $23 per hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Go is chosen for services that handle many requests at once with little memory. Think APIs, background workers, proxies and command-line tools. Our Go engineers write clean, standard Go. They measure before they tune. Rates start at $23 per hour.",
+    "ctaLabel": "Talk Through My Go Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Go engineer in your repository and standups, shipping services with tests, metrics and clear error handling."
+      "text": "You get a Go engineer who joins your repo and standups. They ship services with tests, metrics and clear error handling."
     },
     {
       "title": "Who it is for",
-      "text": "Teams building APIs, event consumers, infrastructure tooling or rewriting a hot path from Python or Node.js."
+      "text": "Teams building APIs, event consumers or infrastructure tools. Also teams rewriting a slow path from Python or Node.js."
     },
     {
       "title": "Timeline",
-      "text": "We usually share profiles within days, and the engineer lands a first pull request in week one."
+      "text": "We usually share profiles within days. The engineer lands a first pull request in week one."
     },
     {
       "title": "Team",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How We Vet Go Engineers",
+    "title": "What We Test Before a Go Engineer Joins You",
     "items": [
       {
         "title": "Race detector habits",

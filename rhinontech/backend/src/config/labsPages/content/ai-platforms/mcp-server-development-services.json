@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "MCP Server Development Company: Connect AI Assistants to Your Systems",
-    "intro": "The Model Context Protocol is becoming the standard way AI assistants reach outside data and actions. An MCP server for your SaaS product lets customers use it from Claude, ChatGPT or Cursor. An internal one gives your own agents controlled access to your CRM, database or docs. We design, secure and ship both.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "MCP, the Model Context Protocol, is a shared standard for letting AI assistants reach your data and actions. An MCP server for your SaaS product lets customers use it from Claude, ChatGPT or Cursor. An internal one gives your own agents safe access to your CRM, database or docs. We design, secure and ship both.",
+    "ctaLabel": "Plan My MCP Server",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A production MCP server with tools, resources and prompts mapped to your API, OAuth authorization, rate limits, audit logs, tests in MCP Inspector and setup docs for each client you support."
+      "text": "A production MCP server mapped to your API, with login through OAuth, rate limits and audit logs. You also get tests in MCP Inspector and setup docs for each client."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies that want their product usable from AI assistants, and businesses that want internal agents to reach their systems safely. An MCP server for startups is often the fastest way to show up where users already work with AI."
+      "text": "SaaS companies that want their product usable from AI assistants. Also businesses that want internal agents to reach their systems safely. An MCP server for startups is often the quickest way to show up where users already work with AI."
     },
     {
       "title": "Timeline",
-      "text": "A local stdio server over an existing API can be ready in 2 to 4 weeks. A remote, multi-tenant server with OAuth and audit logging typically takes 4 to 8 weeks."
+      "text": "A local server over an existing API can be ready in 2 to 4 weeks. A remote, multi-tenant server with OAuth and audit logs typically takes 4 to 8 weeks."
     },
     {
       "title": "Team",
-      "text": "A backend engineer who knows your API and auth model, and an AI engineer who designs tools and tests them against real assistants."
+      "text": "A backend engineer who knows your API and login model. Also an AI engineer who designs the tools and tests them against real assistants."
     },
     {
       "title": "Ownership",
-      "text": "You own the server code, tool definitions, tests, repositories and hosting. It can be published under your name in MCP directories."
+      "text": "You own the server code, tool definitions, tests, repositories and hosting. You can publish it under your name in MCP directories."
     },
     {
       "title": "Clients supported",
-      "text": "We test against the assistants your users actually run, typically Claude Desktop, Claude Code, ChatGPT, Cursor and VS Code, plus your own agents built on the MCP SDKs."
+      "text": "We test against the assistants your users run. That is typically Claude Desktop, Claude Code, ChatGPT, Cursor and VS Code, plus your own agents."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep MCP Servers Safe",
+    "title": "What Keeps an MCP Server Safe to Expose",
     "items": [
       {
         "title": "User-scoped access",

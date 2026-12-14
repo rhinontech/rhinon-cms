@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Business Process Automation Services With People at the Approval Points",
-    "intro": "Most manual work in a company is copying data between systems, chasing approvals and checking that something happened. Our business process automation services take one process at a time, automate the steps that follow rules, and stop at an approval gate wherever a person should confirm an important write. Every run is logged so you can see what happened.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most manual work in a company is copying data between systems, chasing approvals and checking that something happened. Our business process automation services take one process at a time. We automate the steps that follow rules. A person confirms any important write. Every run is logged, so you can see what happened.",
+    "ctaLabel": "Map My First Process",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working automation in production, a process map showing what is automated and what stays manual, a run log and an exceptions queue for your team."
+      "text": "You get a working automation in production. You also get a process map showing what is automated and what stays manual, a run log and a queue of exceptions for your team."
     },
     {
       "title": "Who it is for",
@@ -40,19 +40,19 @@
     },
     {
       "title": "Timeline",
-      "text": "Each automation gets a fixed timeline in its spec, set mainly by how many systems it touches and how clean their APIs are."
+      "text": "Each automation gets a fixed timeline in its spec. It depends on how many systems it touches and how clean their APIs are."
     },
     {
       "title": "Team",
-      "text": "An engineer who maps the process with your team, a backend engineer for integrations and, for AI steps, an engineer who builds evaluation sets."
+      "text": "An engineer maps the process with your team. A backend engineer handles integrations. For AI steps, another engineer builds the test sets."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, workflows, credentials and cloud accounts. Automations run in your environment, not ours."
+      "text": "You own the code, workflows, logins and cloud accounts. Automations run in your environment, not ours."
     },
     {
       "title": "Tools",
-      "text": "n8n, Make or Zapier where they fit, and custom Node.js or Python services when the logic, volume or data sensitivity calls for code."
+      "text": "We use n8n, Make or Zapier where they fit. When logic, volume or data sensitivity needs it, we write custom Node.js or Python services."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How Our Automations Differ",
+    "title": "What Should Stay Manual When You Automate",
     "items": [
       {
         "title": "Built to fail visibly",

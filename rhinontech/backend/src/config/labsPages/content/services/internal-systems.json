@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Custom Internal Business Systems That Replace the Spreadsheet Everyone Fears",
-    "intro": "Every growing company has a spreadsheet that runs the business and breaks when one person is on leave. We replace it with a proper internal app: role-based screens, approval steps, an audit trail and a database underneath. Your team keeps working the way they do, minus the copy-paste and version conflicts.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Every growing company has a spreadsheet that runs the business. It breaks when one person is on leave. We replace it with a proper internal app. It has screens for each role, approval steps, an audit trail and a real database. Your team works as before, without the copy-paste and version fights.",
+    "ctaLabel": "Replace My Spreadsheet",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A web-based internal app with login, roles, data entry screens, approval flows, reports and an admin area, deployed in your cloud account."
+      "text": "A web-based internal app with login, roles, data entry screens, approval flows, reports and an admin area. We deploy it in your cloud account."
     },
     {
       "title": "Who it is for",
-      "text": "Ops, finance and field-service leads at SMBs who have outgrown spreadsheets, and SaaS companies that need back-office tooling for their own staff."
+      "text": "Ops, finance and field-service leads at SMBs who have outgrown spreadsheets. Also SaaS companies that need back-office tools for their own staff."
     },
     {
       "title": "Timeline",
-      "text": "A first internal app covering one core process usually goes live in 4 to 10 weeks, then extends process by process."
+      "text": "A first internal app for one core process usually goes live in 4 to 10 weeks. Then we extend it process by process."
     },
     {
       "title": "Team",
-      "text": "A full-stack engineer and a product lead who runs the process interviews, with a designer for the screens that get the most daily use."
+      "text": "A full-stack engineer and a product lead who runs the process interviews. A designer shapes the screens your team uses most each day."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "We handle internal system integration with your CRM, accounting package, email, Slack or Teams, and file storage, so data is entered once."
+      "text": "We handle internal system integration with your CRM, accounting package, email, Slack or Teams and file storage. Your team enters data once."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Ops Teams Trust Us With Their Daily Tools",
+    "title": "What Happens When the Spreadsheet Owner Leaves",
     "items": [
       {
         "title": "We interview the users",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Mobile App Development Services From First Build to App Store Review",
-    "intro": "A mobile app lives or dies on details web teams often skip: cold-start time, offline behaviour, push permissions, store review rules. We build iOS and Android apps that handle those from the first sprint, and we publish them under your developer accounts. You install a test build on your own phone within the first few weeks.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A mobile app lives or dies on details that web teams often skip. These include start-up time, offline use, push permissions and store review rules. We build iOS and Android apps that handle those from the first sprint. We publish them under your developer accounts. You install a test build on your own phone within the first few weeks.",
+    "ctaLabel": "Plan My Mobile App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "iOS and Android apps, the backend API they call, an admin panel, push notifications, crash reporting and published store listings."
+      "text": "iOS and Android apps, plus the backend API they call. You also get an admin panel, push notifications, crash reports and published store listings."
     },
     {
       "title": "Who it is for",
-      "text": "Startups whose product is the app, and SaaS companies adding a mobile app for users who work away from a desk."
+      "text": "Startups whose product is the app. Also SaaS companies adding a mobile app for users who work away from a desk."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version typically ships in 4 to 10 weeks, plus store review, which we plan into the schedule."
+      "text": "A focused first version typically ships in 4 to 10 weeks. Store review comes on top, and we plan it into the schedule."
     },
     {
       "title": "Team",
-      "text": "As a mobile app development company india based team, we staff mobile and backend engineers with a designer, and a lead who owns releases, working hours that overlap with the US and UK."
+      "text": "As a mobile app development company india based team, we staff mobile and backend engineers. A designer joins them, and a lead owns releases. Working hours overlap with the US and UK."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Approach",
-      "text": "We usually recommend cross platform app development with React Native or Flutter, and go fully native when the app depends on platform-specific hardware or performance."
+      "text": "We usually recommend cross platform app development with React Native or Flutter. We go fully native when the app needs platform-specific hardware or speed."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Build Their App With Us",
+    "title": "The Mobile Details Web Teams Tend to Miss",
     "items": [
       {
         "title": "Real-device testing",

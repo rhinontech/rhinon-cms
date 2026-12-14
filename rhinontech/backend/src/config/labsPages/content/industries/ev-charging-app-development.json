@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "EV Charging App Development Services for CPOs and eMSPs",
-    "intro": "We build driver apps and the back office behind them: charger maps with live status, remote start and stop over OCPP, payments, roaming through OCPI and fleet billing. A driver app is only as good as the charge point management system it talks to, so we build both sides or integrate cleanly with the one you have.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build driver apps and the back office behind them. Drivers get charger maps with live status, remote start and stop over OCPP, the standard language chargers use, plus payments and roaming. Operators get fleet billing. A driver app is only as good as the charge point system it talks to. So we build both sides, or connect cleanly to the one you have.",
+    "ctaLabel": "Plan My EV Charging App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A driver app for iOS and Android, a web back office for your operations team and the services between them and your chargers, all in your repositories."
+      "text": "You get a driver app for iOS and Android, a web back office for your operations team and the services that link them to your chargers. All of it sits in your repositories."
     },
     {
       "title": "Who it is for",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "Mobile and backend engineers plus QA who script OCPP simulators before touching real chargers, led by a product lead who runs weekly demos."
+      "text": "You get mobile and backend engineers, led by a product lead who runs weekly demos. QA tests with simulated chargers before touching real ones."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, repositories, cloud accounts and IP, including session, tariff and driver data."
+      "text": "You own the code, repositories, cloud accounts and IP. That includes session, tariff and driver data."
     },
     {
       "title": "Protocols",
-      "text": "OCPP 1.6J and 2.0.1 for chargers, OCPI 2.2.1 for roaming, and Stripe or Adyen for payments."
+      "text": "We use OCPP 1.6J and 2.0.1 for chargers, OCPI 2.2.1 for roaming, and Stripe or Adyen for payments."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Builds Hold Up at the Charger",
+    "title": "What a Driver App Needs From the Charger Network",
     "items": [
       {
         "title": "Simulator first, hardware second",

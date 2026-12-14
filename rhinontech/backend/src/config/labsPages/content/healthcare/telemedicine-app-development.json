@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Telemedicine Software Built Around the Visit, Not Just the Video",
-    "intro": "Video is the easy part of a virtual visit. The hard parts are matching a patient to a clinician licensed where they are sitting, keeping the waiting room moving, recovering when a connection drops and getting a signed note out the other side. We build the whole visit, from intake form to follow-up message.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Video is the easy part of a virtual visit. The hard parts are matching a patient to a clinician licensed where they sit, and keeping the waiting room moving. Calls also drop, and a signed note must come out the other side. We build the whole visit, from intake form to follow-up message.",
+    "ctaLabel": "Plan My Telehealth App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Patient web and mobile apps, a clinician console with queue and notes, an operations dashboard and the backend behind them. Video runs on a managed WebRTC provider or your own media servers."
+      "text": "You get patient web and mobile apps, a clinician console with queue and notes, an operations dashboard and the backend. Video runs on a managed WebRTC provider or your own media servers."
     },
     {
       "title": "Who it is for",
-      "text": "Virtual care startups, HealthTech vendors adding telehealth to an existing product, and multi-state care networks that sell software to their partners."
+      "text": "Virtual care startups, HealthTech vendors adding telehealth to a product, and multi-state care networks that sell software to partners."
     },
     {
       "title": "Timeline",
-      "text": "The telemedicine app development timeline for a focused first service line is typically 4 to 10 weeks. Adding e-prescribing, insurance eligibility or several specialties extends it."
+      "text": "The telemedicine app development timeline for a focused first service line is usually 4 to 10 weeks. E-prescribing, insurance checks or several specialties add time."
     },
     {
       "title": "Team",
-      "text": "A tech lead, web and mobile engineers, a backend engineer who owns scheduling and video, and QA testing calls on real devices and weak networks."
+      "text": "A tech lead, web and mobile engineers, and a backend engineer who owns scheduling and video. QA tests calls on real devices and weak networks."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Video stack",
-      "text": "We use LiveKit, Daily or Amazon Chime SDK depending on scale, recording needs and where your data must be hosted. Recording stays off unless your care model needs it."
+      "text": "We use LiveKit, Daily or Amazon Chime SDK. The choice depends on scale, recording needs and where your data must live. Recording stays off unless your care model needs it."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Details that keep virtual visits from failing",
+    "title": "Why Virtual Visits Fail Before the Video Starts",
     "items": [
       {
         "title": "Network testing on real devices",

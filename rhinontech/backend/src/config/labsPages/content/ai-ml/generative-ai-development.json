@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Build a Generative AI App Your Users Trust With Real Work",
-    "intro": "Generating text is easy. Generating a site report, a proposal or a policy summary that a user will sign their name under is not. Our generative AI development services focus on the parts around the model: structured outputs, review and edit screens, source citations, prompt versioning and a per-feature cost meter.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Getting an AI to write text is easy. Getting it to write a site report or proposal that a user will sign is hard. Our generative AI development services focus on the parts around the model. These are structured outputs, review screens, source citations, prompt versions and a cost meter for each feature.",
+    "ctaLabel": "Plan My AI Feature",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "One or more generative features in your app, with a review interface, prompt and model versioning, evaluation sets and usage dashboards."
+      "text": "One or more AI writing features inside your app. Each has a review screen, prompt and model versioning, test sets and usage dashboards."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies adding AI to an existing product, and founders building a new product where generation is the core value."
+      "text": "SaaS companies adding AI to a product they already have. Also founders whose new product depends on AI generating content."
     },
     {
       "title": "Timeline",
-      "text": "A focused generative feature or MVP usually ships in 4 to 10 weeks. Unclear scope starts with a 2 or 4 week discovery."
+      "text": "A focused feature or MVP usually ships in 4 to 10 weeks. If scope is unclear, we start with a 2 or 4 week discovery."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a full-stack engineer for the review and editing UI, and an AI engineer who owns prompts, retrieval and evaluation."
+      "text": "A tech lead, a full-stack engineer for the review and editing screens, and an AI engineer. The AI engineer owns prompts, retrieval and testing."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets and model accounts. Nothing depends on a Rhinon-held key."
+      "text": "You own the code, prompts, test sets and model accounts. Nothing depends on a key that Rhinon holds."
     },
     {
       "title": "Models",
-      "text": "Claude, OpenAI and Gemini through a common adapter, with open models where data or cost calls for them."
+      "text": "Claude, OpenAI and Gemini through one shared adapter. We use open models when your data or budget calls for them."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What we do differently",
+    "title": "The Parts of a Generative App Most Teams Skip",
     "items": [
       {
         "title": "Evaluation sets from day one",

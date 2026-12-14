@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Enterprise Software Development Services Shaped Around Your Operations",
-    "intro": "Off-the-shelf software makes you change how you work to fit its screens. Custom software goes the other way: we study the process, the edge cases and the systems you already pay for, then build the tool that fits. You get bespoke software development with fixed milestones and a working demo every week.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Off-the-shelf software makes you change how you work to fit its screens. Custom software goes the other way. We study your process, your edge cases and the systems you already pay for. Then we build the tool that fits. You get bespoke software development with fixed milestones and a working demo every week.",
+    "ctaLabel": "Talk Through My Software Idea",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A production web or mobile application, its database and integrations, CI/CD pipelines, documentation, and support after launch."
+      "text": "A production web or mobile app, its database and integrations, automated deploys and documentation. Plus support after launch."
     },
     {
       "title": "Who it is for",
-      "text": "Companies whose process does not fit a SaaS product, teams outgrowing spreadsheets and low-code tools, and software companies that need extra engineering capacity on a defined scope."
+      "text": "Companies whose process does not fit a SaaS product. Teams outgrowing spreadsheets and low-code tools. Software companies that need extra engineers on a defined scope."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release typically ships in 4 to 10 weeks. Larger systems are split into releases so something useful goes live early."
+      "text": "A focused first release typically ships in 4 to 10 weeks. We split larger systems into releases, so something useful goes live early."
     },
     {
       "title": "Team",
-      "text": "A tech lead who stays on the project from discovery to launch, full-stack engineers, a designer when screens matter, and QA."
+      "text": "A tech lead who stays from discovery to launch, full-stack engineers, a designer when screens matter, and QA."
     },
     {
       "title": "Ownership",
-      "text": "You own all code, repositories, cloud accounts and IP from the first commit, and we sign an NDA before we look at anything."
+      "text": "You own all code, repositories, cloud accounts and IP from the first commit. We sign an NDA before we look at anything."
     },
     {
       "title": "Stack",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our Custom Builds Different",
+    "title": "What Off-the-Shelf Software Gets Wrong About Your Process",
     "items": [
       {
         "title": "Same lead from start to finish",

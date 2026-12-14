@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Dedicated Software Development Team That Runs Your Roadmap",
-    "intro": "A tech lead, two or more engineers and a QA engineer, assembled around your product and working from your backlog. The team plans sprints with you, demos on staging every week and owns delivery, not just hours. It is a remote software team for hire that behaves like the in-house team you have not had time to build.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You get a team that runs your roadmap. It has a tech lead, two or more engineers and a QA engineer. They work from your backlog and plan sprints with you. They demo on staging every week. This remote software team for hire acts like the in-house team you have not had time to build.",
+    "ctaLabel": "Build My Product Team",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A cross-functional team with a named tech lead, sprint plans, weekly staging demos, CI/CD from week one and a written record of decisions."
+      "text": "A team with a named tech lead. You get sprint plans, weekly staging demos and CI/CD from week one. You also get a written record of decisions."
     },
     {
       "title": "Who it is for",
-      "text": "Funded startups that need a product team before they can hire one, and SaaS companies adding a second team for a new product line or a rebuild."
+      "text": "Funded startups that need a product team before they can hire one. Also SaaS companies adding a second team for a new product line or a rebuild."
     },
     {
       "title": "Timeline",
-      "text": "The lead starts first and the rest of the team joins over the following weeks; a focused MVP typically ships in 4 to 10 weeks from build start."
+      "text": "The lead starts first. The rest of the team joins over the next weeks. A focused MVP typically ships in 4 to 10 weeks from build start."
     },
     {
       "title": "Team",
-      "text": "Usually a tech lead, two to four engineers and QA, with design, DevOps or AI engineering added part-time when needed."
+      "text": "Usually a tech lead, two to four engineers and QA. We add design, DevOps or AI engineering part-time when needed."
     },
     {
       "title": "Ownership",
-      "text": "You own all code, repositories, cloud accounts and IP, and the NDA is signed before we see anything."
+      "text": "You own all code, repositories, cloud accounts and IP. The NDA is signed before we see anything."
     },
     {
       "title": "Reporting",
-      "text": "Weekly demo, a short written sprint report, a shared board you can see at any time, and a monthly time and cost summary."
+      "text": "A weekly demo and a short written sprint report. A shared board you can check at any time. A monthly summary of time and cost."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes a Rhinon Team Different From a Staffing Agency",
+    "title": "What Separates a Real Team From Rented Hours",
     "items": [
       {
         "title": "Delivery, not headcount",

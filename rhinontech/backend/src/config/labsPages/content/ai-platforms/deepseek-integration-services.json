@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "DeepSeek Development Company: Open Weights, Your Hosting Choice",
-    "intro": "DeepSeek models are capable and cheap per token, and the weights are open. The real decision is where they run. We build DeepSeek solutions on your own GPUs, inside AWS Bedrock or Azure, or through a hosted API, and we tell you plainly what each choice means for data, latency and cost.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "DeepSeek models are capable and cheap per token, and the weights are open. The real choice is where they run. We build DeepSeek solutions on your own GPUs, inside AWS Bedrock or Azure, or through a hosted API. We tell you plainly what each choice means for data, speed and cost.",
+    "ctaLabel": "Choose Where DeepSeek Runs",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A DeepSeek-backed feature or agent, the hosting setup it runs on, an evaluation set and dashboards for latency, tokens and errors."
+      "text": "You get a feature or agent powered by DeepSeek, the hosting it runs on, a test set and dashboards for speed, tokens and errors."
     },
     {
       "title": "Who it is for",
-      "text": "Startups and SaaS teams that want lower inference cost, open weights they can host themselves, or a reasoning model they can inspect."
+      "text": "Startups and SaaS teams that want lower inference cost. Also teams that want open weights they can host, or a reasoning model they can inspect."
     },
     {
       "title": "Timeline",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "An AI engineer for prompts, retrieval and agents, plus an infrastructure engineer when we host the model on GPUs."
+      "text": "You get an AI engineer for prompts, search and agents. We add an infrastructure engineer when we host the model on GPUs."
     },
     {
       "title": "Ownership",
-      "text": "Code, prompts, fine-tuned adapters, inference configs and cloud accounts belong to you."
+      "text": "You own the code, prompts, fine-tuned adapters, settings and cloud accounts."
     },
     {
       "title": "Data location",
-      "text": "DeepSeek's own hosted API processes data on servers in China under its privacy policy, so for sensitive data we usually self-host or use a cloud provider in your region."
+      "text": "DeepSeek's own hosted API processes data on servers in China under its privacy policy. For sensitive data we usually self-host, or use a cloud provider in your region."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Work With Us on DeepSeek",
+    "title": "The Real DeepSeek Decision Is Where It Runs",
     "items": [
       {
         "title": "Clear about data flows",

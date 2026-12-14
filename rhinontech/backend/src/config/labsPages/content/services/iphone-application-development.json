@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "iPhone App Development Company for Swift and SwiftUI Apps",
-    "intro": "iPhone users expect an app to feel like it belongs on the device: fast launch, native gestures, Face ID, widgets and notifications that make sense. We build in Swift and SwiftUI, put a TestFlight build on your phone every week and prepare the privacy details Apple reviewers check, so submission day is not the first time anyone reads the guidelines.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "iPhone users expect an app to feel like it belongs on the device. It should launch fast and use native gestures, Face ID, widgets and sensible notifications. We build in Swift and SwiftUI. A TestFlight build lands on your phone every week. We also prepare the privacy details Apple reviewers check, so submission day is not the first time anyone reads the rules.",
+    "ctaLabel": "Plan My iPhone App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A published iPhone app under your Apple Developer account, the Swift source in your repository, Xcode Cloud or GitHub Actions builds and App Store listing assets."
+      "text": "You get a published iPhone app under your Apple Developer account. The Swift source sits in your repository. Builds run on Xcode Cloud or GitHub Actions, and you get App Store listing assets."
     },
     {
       "title": "Who it is for",
-      "text": "Founders whose early users are mostly on iPhone, and SaaS companies that need a native iOS client next to their web product."
+      "text": "Founders whose early users are mostly on iPhone. Also SaaS companies that need a native iOS app next to their web product."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release typically takes 4 to 10 weeks, plus a few days for App Store review."
+      "text": "A focused first release usually takes 4 to 10 weeks, plus a few days for App Store review."
     },
     {
       "title": "Team",
-      "text": "iOS engineers working in Swift, a product designer who knows Apple's Human Interface Guidelines, QA on physical iPhones and a backend engineer when needed."
+      "text": "iOS engineers working in Swift, a product designer who knows Apple's Human Interface Guidelines, and QA on real iPhones. A backend engineer joins when needed."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Apple frameworks",
-      "text": "We work with StoreKit 2, push notifications through APNs, WidgetKit, Sign in with Apple, HealthKit and Core Location where your product needs them."
+      "text": "We use StoreKit 2, push notifications through APNs, WidgetKit, Sign in with Apple, HealthKit and Core Location where your product needs them."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our iPhone Work Different",
+    "title": "What Apple Reviewers Look For Before You Submit",
     "items": [
       {
         "title": "TestFlight every week",

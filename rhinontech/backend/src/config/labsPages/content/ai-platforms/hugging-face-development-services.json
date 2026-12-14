@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Hugging Face Development Company for Task-Sized Models",
-    "intro": "Not every AI feature needs a frontier model. A 300MB classifier or embedding model from the Hub can be faster, cheaper and easier to control than a general chat API. We build Hugging Face solutions that pick the right model, fine-tune it on your examples and serve it from your own cloud.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Not every AI feature needs a giant model. A small classifier or embedding model from the Hub can be faster, cheaper and easier to control than a general chat API. We build Hugging Face solutions that pick the right model, tune it on your examples and run it in your own cloud.",
+    "ctaLabel": "Scope My Hugging Face Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A chosen or fine-tuned model in your private Hub repository, a serving endpoint, an evaluation report and code that calls it from your product."
+      "text": "You get a chosen or tuned model in your private Hub repository. You get a running endpoint, a test report and code that calls it from your product."
     },
     {
       "title": "Who it is for",
-      "text": "Product teams with high-volume, narrow tasks such as tagging, routing, extraction or search, where per-call API costs add up quickly."
+      "text": "Product teams with high-volume, narrow tasks such as tagging, routing, extraction or search. Per-call API costs add up fast on these."
     },
     {
       "title": "Timeline",
-      "text": "Picking and deploying an existing model can take a few weeks. A fine-tuned model with labelling and evaluation typically fits in 4 to 10 weeks."
+      "text": "Picking and deploying an existing model can take a few weeks. A tuned model with labeling and testing usually fits in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "An ML engineer who trains and evaluates models, and a backend engineer who wires the endpoint into your app."
+      "text": "An ML engineer trains and tests the models. A backend engineer connects the endpoint to your app."
     },
     {
       "title": "Ownership",
-      "text": "Model weights, datasets, training code and Hub organisation accounts all belong to you."
+      "text": "The model weights, datasets, training code and Hub organization accounts all belong to you."
     },
     {
       "title": "Licensing",
-      "text": "We check each model's license on the Hub, such as Apache 2.0, MIT or a custom community license, before it goes near production."
+      "text": "Before any model goes near production, we check its license. That could be Apache 2.0, MIT or a custom community license."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Choose Us for Hugging Face Work",
+    "title": "When a Small Model Beats a Big One",
     "items": [
       {
         "title": "Measurement first",

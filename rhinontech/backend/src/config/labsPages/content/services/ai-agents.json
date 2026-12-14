@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Multi Agent AI Platform Builds With Approval Gates and Full Logs",
-    "intro": "An agent is useful when it can finish a task, not just answer a question. We build agents that look up records, call your APIs, draft the result and stop for a person to approve the parts that matter. Each run is logged step by step, and quality is measured against a test set before anything goes live.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "An agent is useful when it can finish a task, not just answer a question. Our agents look up records, call your APIs and draft the result. Then they stop for a person to approve the parts that matter. Every run is logged step by step. We measure quality against a test set before anything goes live.",
+    "ctaLabel": "Map My First Agent",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working agent in your environment: its tools, prompts, orchestration graph, approval screen, run logs and evaluation suite."
+      "text": "A working agent in your environment. You get its tools, prompts, workflow design, approval screen, run logs and test suite."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies adding custom ai agents for business users inside their product, and SMB operations teams automating multi-step back-office tasks."
+      "text": "SaaS companies adding custom ai agents for business users inside their product. Also SMB ops teams automating back-office tasks with many steps."
     },
     {
       "title": "Timeline",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "An AI engineer for orchestration and evaluation, a backend engineer for tools and integrations, and a product lead who owns the test cases."
+      "text": "An AI engineer for design and testing, a backend engineer for tools and integrations, and a product lead who owns the test cases."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation data and logs, and model usage runs on your own API accounts."
+      "text": "You own the code, prompts, test data and logs. Model usage runs on your own API accounts."
     },
     {
       "title": "Models and frameworks",
-      "text": "Claude, OpenAI and Gemini models, orchestrated with LangGraph or plain code, with LlamaIndex or pgvector for retrieval."
+      "text": "Claude, OpenAI and Gemini models. We use LangGraph or plain code to run the steps, and LlamaIndex or pgvector for search."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep Agents Under Control",
+    "title": "What Happens When an Agent Gets It Wrong",
     "items": [
       {
         "title": "Least-privilege tools",

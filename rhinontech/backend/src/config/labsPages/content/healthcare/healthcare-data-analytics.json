@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Healthcare Data Analytics Services for HealthTech Product Teams",
-    "intro": "Your product already collects visits, messages, results and claims. Turning that into numbers a clinic manager trusts takes pipelines, a clean model and dashboards scoped per customer. We build the warehouse, the transformation layer and the embedded reports, with de-identification and row-level access designed in from the first table.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your product already collects visits, messages, results and claims. A clinic manager trusts the numbers only if the data is clean. That takes data pipelines, a clear model and a dashboard for each customer. We build the warehouse and the reports. Privacy and row-level access are designed in from the first table.",
+    "ctaLabel": "Plan My Reporting Layer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Ingestion pipelines, a warehouse, dbt models with tests, a metrics layer and dashboards, either internal or embedded in your product. Documentation explains every metric definition."
+      "text": "Data pipelines, a data warehouse, tested dbt models and dashboards. They can be internal or built into your product. Notes explain every metric."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS vendors who want to sell reporting to their customers, and digital health operators who need one view of patients, care activity and revenue."
+      "text": "HealthTech SaaS vendors who want to sell reports to their customers. Also digital health operators who need one view of patients, care and money."
     },
     {
       "title": "Timeline",
-      "text": "A first warehouse with two or three trusted dashboards usually takes a few weeks. Embedded, multi-tenant analytics inside your product takes longer and is phased by customer need."
+      "text": "A first warehouse with two or three trusted dashboards takes a few weeks. Reports inside your product, with separate data per customer, take longer. We phase them by need."
     },
     {
       "title": "Team",
-      "text": "A data engineer, an analytics engineer who owns the dbt models and a full-stack engineer for embedded dashboards. Your product lead signs off metric definitions."
+      "text": "A data engineer, an analytics engineer who owns the dbt models, and a full-stack engineer for dashboards. Your product lead signs off every metric."
     },
     {
       "title": "Ownership",
-      "text": "The warehouse, pipelines, models and dashboards live in your cloud and your repositories. You own all of it."
+      "text": "The warehouse, pipelines, models and dashboards live in your cloud and repositories. You own all of it."
     },
     {
       "title": "Data protection",
-      "text": "Identified and de-identified zones are separated, with role-based access and audit logs on queries. The compliance scope is agreed in writing for each project."
+      "text": "Named and anonymized data live in separate zones. Access is role-based and queries are logged. We agree the compliance scope in writing for each project."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What makes healthcare reporting trustworthy",
+    "title": "What Makes Healthcare Numbers Believable",
     "items": [
       {
         "title": "One definition per metric",

@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Website Development Company for SaaS and Service Businesses",
-    "intro": "We design and build marketing sites that load fast, rank, and let your marketing team publish without a developer. Next.js with a headless CMS when you need flexibility, Webflow or WordPress when your team wants visual editing.",
+    "intro": "Your marketing team should publish without waiting for a developer. We design and build sites that load fast and rank well. We use Next.js with a headless CMS when you need flexibility. We use Webflow or WordPress when your team wants to edit visually.",
     "pillars": [
       {
         "title": "Fast on mobile",
@@ -26,25 +26,25 @@
         "text": "Technical SEO handled in the build, not patched afterwards."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Plan My New Website",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "A designed and built website, CMS with reusable blocks, analytics and conversion events, redirects from the old site and handover training."
+      "text": "A designed and built website with a CMS and reusable blocks. You also get analytics, conversion tracking and redirects from the old site. We train your team at handover."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies, B2B service firms and startups replacing a slow template site or launching a new product."
+      "text": "SaaS companies, B2B service firms and startups. Best if you are replacing a slow template site or launching a new product."
     },
     {
       "title": "Timeline",
-      "text": "A focused marketing site typically ships in 4 to 10 weeks, depending on page count and content readiness."
+      "text": "A focused marketing site typically ships in 4 to 10 weeks. It depends on page count and how ready your content is."
     },
     {
       "title": "Team",
-      "text": "A designer, a front-end engineer and a content-minded SEO reviewer."
+      "text": "A designer, a front-end engineer and an SEO reviewer who thinks about content."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Platforms",
-      "text": "Next.js with Sanity, Contentful or Payload, Webflow, and WordPress and Webflow development for teams that prefer visual editors."
+      "text": "Next.js with Sanity, Contentful or Payload. Also Webflow, and WordPress and Webflow development for teams that prefer visual editors."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Pick Us for Their Site",
+    "title": "What a Marketing Site Needs Beyond Looking Good",
     "items": [
       {
         "title": "Engineers, not just designers",

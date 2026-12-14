@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Next.js Development Services for SaaS Apps and Marketing Sites",
-    "intro": "We build Next.js apps on the App Router: server components that fetch close to the data, caching rules you can explain, and pages that pass Core Web Vitals on a mid-range phone. Hire a developer into your team, or give us a site or app to deliver as a fixed-scope build.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build Next.js apps on the App Router. Pages load data close to its source. Caching rules are ones you can explain. Pages pass Core Web Vitals, Google's speed checks, on a mid-range phone. You can hire a developer into your team. Or you can hand us a site or app to deliver as a fixed-scope build.",
+    "ctaLabel": "Scope My Next.js Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Next.js developer in your team, or a delivered site or app with source, CI/CD and hosting set up in your own Vercel or AWS account."
+      "text": "A Next.js developer in your team, or a finished site or app. You get the source code, automated deploys and hosting set up in your own Vercel or AWS account."
     },
     {
       "title": "Who it is for",
@@ -40,19 +40,19 @@
     },
     {
       "title": "Timeline",
-      "text": "Developers start within a week or two. A focused product MVP typically ships in 4 to 10 weeks; a marketing site depends on page count and content readiness."
+      "text": "Developers start within a week or two. A focused product MVP typically ships in 4 to 10 weeks. A marketing site depends on page count and content readiness."
     },
     {
       "title": "Team",
-      "text": "Single developers report to your lead. Fixed builds get a tech lead, developers, QA and design support if you need it."
+      "text": "Single developers report to your lead. Fixed builds get a tech lead, developers and QA. Design support is there if you need it."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the Vercel or AWS project, the CMS workspace and the domain configuration."
+      "text": "You own the code, the Vercel or AWS project, the CMS workspace and the domain setup."
     },
     {
       "title": "Hosting",
-      "text": "Vercel for the simplest path, or AWS with OpenNext or a container on ECS when you need to keep hosting in your own cloud."
+      "text": "Vercel is the simplest path. When you want hosting in your own cloud, we use AWS with OpenNext or a container on ECS."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Pick Us for Next.js Work",
+    "title": "What Makes a Next.js Site Fast on a Cheap Phone",
     "items": [
       {
         "title": "Rendering decisions in writing",

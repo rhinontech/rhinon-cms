@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Healthcare App for Startups Building Software Clinicians Will Use",
-    "intro": "We build patient apps, clinician tools and care-team dashboards for HealthTech software vendors. Data is modeled on FHIR R4 resources from the start, PHI is encrypted and access is logged, so your first hospital or payer pilot does not force a rewrite.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build patient apps, clinician tools and care-team dashboards for HealthTech software vendors. We model data on FHIR R4 from the start. FHIR is the standard format hospitals use to share records. Patient health data is encrypted and every access is logged. Your first hospital or payer pilot then does not force a rewrite.",
+    "ctaLabel": "Plan My Healthcare App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working patient or clinician app on web and mobile, a FHIR-aligned backend, admin tooling, audit logs and deployment in your cloud account."
+      "text": "You get a working patient or clinician app on web and mobile. You also get a backend built on FHIR, admin tools, audit logs and deployment in your cloud account."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS founders and product teams at software vendors, not hospitals or providers building in-house."
+      "text": "HealthTech SaaS founders and product teams at software vendors. We do not build in-house tools for hospitals or providers."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version typically ships in 4 to 10 weeks; EHR integrations add time depending on the vendor's sandbox access."
+      "text": "A focused first version typically ships in 4 to 10 weeks. EHR integrations add time, depending on the vendor's sandbox access."
     },
     {
       "title": "Team",
-      "text": "A tech lead with FHIR and HL7 experience, full-stack and mobile engineers, a designer who tests with clinicians, and QA."
+      "text": "You get a tech lead with FHIR and HL7 experience, full-stack and mobile engineers, a designer who tests with clinicians, and QA."
     },
     {
       "title": "Ownership",
-      "text": "You own all code, repositories, cloud accounts and IP, with PHI stored only in infrastructure you control."
+      "text": "You own all code, repositories, cloud accounts and IP. Patient data is stored only in infrastructure you control."
     },
     {
       "title": "Compliance",
-      "text": "We build the safeguards: encryption, access control, audit logging, data residency choices. The compliance scope is agreed in writing for each project."
+      "text": "We build the safeguards: encryption, access control, audit logs and data residency choices. We agree the compliance scope in writing for each project."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Engineering Choices That Hold Up in Health",
+    "title": "What Breaks First When a Health App Meets a Hospital",
     "items": [
       {
         "title": "Standards-first data",

@@ -49,7 +49,7 @@ export function SecurityAndContact({
                 />
               </div>
               <ScrollRevealText
-                text="Security and compliance, built in from day one"
+                text="Your data stays safe, and your code stays yours"
                 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
               />
               <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">
@@ -57,15 +57,15 @@ export function SecurityAndContact({
                 product must satisfy, so you ship rapidly without security debt.
               </p>
               <div className="flex flex-wrap items-center gap-3 text-xs font-label text-[#0B0F19]">
-                <span>ISO 27001</span>
+                <span>NDA first</span>
                 <span aria-hidden="true" className="text-[#4A5670]">
                   ·
                 </span>
-                <span>HIPAA BAA</span>
+                <span>Encryption and audit logs</span>
                 <span aria-hidden="true" className="text-[#4A5670]">
                   ·
                 </span>
-                <span>PCI DSS</span>
+                <span>Scope agreed in writing</span>
                 <span aria-hidden="true" className="text-[#4A5670]">
                   ·
                 </span>
@@ -110,7 +110,7 @@ export function SecurityAndContact({
                   Awards and recognition
                 </span>
                 <h3 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0B0F19]">
-                  Recognized by the press and industry
+                  The promises we put in writing
                 </h3>
               </div>
               <button
@@ -118,7 +118,7 @@ export function SecurityAndContact({
                 onClick={onOpenSecurityModal}
                 className="self-start sm:self-auto text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] cursor-pointer whitespace-nowrap"
               >
-                All press coverage →
+                All commitments →
               </button>
             </div>
 

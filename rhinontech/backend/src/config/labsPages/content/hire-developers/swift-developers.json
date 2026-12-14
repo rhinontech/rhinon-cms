@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "A Swift Application Development Company for Native iOS Apps",
-    "intro": "Some apps need to be native: camera and scanning flows, Bluetooth devices, HealthKit data, widgets and Live Activities. Rhinon Labs places Swift developers who build in SwiftUI, drop to UIKit where SwiftUI falls short, and take builds through TestFlight and App Store review. Dedicated developers start at $23 an hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Some apps need to be native. Think camera and scanning flows, Bluetooth devices, HealthKit data, widgets and Live Activities. Rhinon Labs places Swift developers who build in SwiftUI. They drop to UIKit where SwiftUI falls short. They take builds through TestFlight and App Store review. Dedicated developers start at $23 an hour.",
+    "ctaLabel": "Find My Swift Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Swift developer who builds and maintains your iOS app, writes XCTest and UI tests, and ships builds through TestFlight on a schedule you agree."
+      "text": "You get a Swift developer who builds and maintains your iOS app. They write XCTest and UI tests. They ship builds through TestFlight on a schedule you agree."
     },
     {
       "title": "Who it is for",
-      "text": "Product teams that need native iOS features, companies with an older Objective-C or UIKit app, and startups whose users are mostly on iPhone."
+      "text": "Product teams that need native iOS features. Also companies with an older Objective-C or UIKit app, and startups whose users are mostly on iPhone."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "One Swift developer to start. Add an Android or Kotlin developer, a designer or QA from the same team."
+      "text": "You start with one Swift developer. You can add an Android or Kotlin developer, a designer or QA from the same team."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Device features",
-      "text": "We work with Core Bluetooth, AVFoundation camera capture, Core Location, HealthKit, StoreKit 2, push notifications, WidgetKit and watchOS extensions."
+      "text": "We work with Core Bluetooth, camera capture, Core Location, HealthKit, StoreKit 2, push notifications, WidgetKit and watchOS extensions."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "What You Get With Rhinon Labs Swift Developers",
+    "title": "When an iPhone App Has to Be Truly Native",
     "items": [
       {
         "title": "App Review experience",

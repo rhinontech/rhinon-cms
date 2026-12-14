@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Startup App Developers Who Cut Scope Before Writing Code",
-    "intro": "Most first versions fail from building too much, not too little. We find the one loop a user must complete to get value, build that with auth, payments and analytics, and put it in front of real users. Focused MVPs typically ship in 4 to 10 weeks.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most first versions fail from building too much, not too little. We find the one loop a user must complete to get value. We build that with sign-in, payments and analytics, and put it in front of real users. Focused MVPs typically ship in 4 to 10 weeks.",
+    "ctaLabel": "Scope My Startup App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A launched web app, mobile app or both, with sign-up, billing through Stripe, an admin screen for you, and analytics on the core loop."
+      "text": "You get a launched web app, mobile app or both. It has sign-up, billing through Stripe, an admin screen for you and analytics on the core loop."
     },
     {
       "title": "Who it is for",
-      "text": "Pre-seed and seed founders, and startup app development for small business owners who are turning an internal tool or service into a product."
+      "text": "Pre-seed and seed founders. Also startup app development for small business owners who are turning an internal tool or service into a product."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "A tech lead who talks to you directly, one or two full-stack engineers, a product designer and QA on staging."
+      "text": "You get a tech lead who talks to you directly, one or two full-stack engineers, a product designer and QA on staging."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Stack",
-      "text": "Next.js, React Native with Expo, Node.js or Python, PostgreSQL and AWS or Vercel, chosen so a future hire can pick it up."
+      "text": "We use Next.js, React Native with Expo, Node.js or Python, PostgreSQL and AWS or Vercel. We choose them so a future hire can pick them up."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Founders Work With Us",
+    "title": "Why Most First Versions Fail by Building Too Much",
     "items": [
       {
         "title": "Scope pushback",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Regulatory Document Generation Services That Cite Their Sources",
-    "intro": "Your regulatory team rewrites the same facts into technical files, SOPs and submission sections every release. We build drafting tools that pull from your design records, test reports and risk files, cite every claim back to its source, and stop for a qualified reviewer before anything is final.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your regulatory team retypes the same facts into technical files, SOPs and submission sections every release. We build a drafting tool that reads your design records, test reports and risk files. Each claim links back to its source. A qualified reviewer must approve every draft before it is final.",
+    "ctaLabel": "Map My Document Drafting",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A drafting application that ingests your controlled documents, generates section drafts against your templates, and exports Word or PDF files with a citation trail. You also get the evaluation set we used to test it."
+      "text": "An app that reads your controlled documents and drafts sections from your templates. It exports Word or PDF files with a trail of sources. You also get the test set we used to check it."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS vendors, MedTech startups and regulated software companies whose small regulatory team spends days assembling documents from engineering records. If you are comparing the best AI regulatory document generation solutions, this fits teams that already keep source records in a document system."
+      "text": "HealthTech SaaS vendors, MedTech startups and regulated software teams. Their small regulatory team spends days piecing documents together. If you are comparing the best AI regulatory document generation solutions, this suits teams that keep records in a document system."
     },
     {
       "title": "Timeline",
-      "text": "A first document type usually goes live in 6 to 10 weeks, including evaluation against documents you have already filed. Each extra document type after that is a shorter, separate milestone."
+      "text": "The first document type usually goes live in 6 to 10 weeks. We test it on documents you have already filed. Each extra document type is a shorter, separate step."
     },
     {
       "title": "Team",
-      "text": "A tech lead, an AI engineer who owns retrieval and evaluation, and a full-stack developer for the review screens. Your regulatory lead joins weekly demos to judge draft quality."
+      "text": "A tech lead, an AI engineer and a full-stack developer. The AI engineer owns search and testing. The developer builds the review screens. Your regulatory lead joins weekly demos."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets, repositories and cloud accounts. Your documents stay in infrastructure you control."
+      "text": "You own the code, prompts, test sets, repositories and cloud accounts. Your documents stay on infrastructure you control."
     },
     {
       "title": "Compliance",
-      "text": "We build encryption at rest and in transit, role-based access, electronic sign-off records and immutable audit logs. The regulatory scope the system must support is agreed in writing for each project."
+      "text": "We build encryption, role-based access, electronic sign-off records and logs that cannot be edited. The rules the system must support are agreed in writing for each project."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes This Safe to Use in a Regulated Process",
+    "title": "What Makes AI Drafting Safe in a Regulated Process",
     "items": [
       {
         "title": "No uncited statements",

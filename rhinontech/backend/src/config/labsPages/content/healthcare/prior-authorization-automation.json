@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Prior Authorization Automation Services for HealthTech Software Vendors",
-    "intro": "Prior auth still runs on payer portals, fax queues and sticky notes inside your customers' practices. We build prior authorization automation with AI into your product: it checks whether an order needs approval, pulls the supporting notes, drafts the request and tracks the payer's answer, while a coordinator approves every submission.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Prior auth still runs on payer portals, fax queues and sticky notes in your customers' practices. We add prior authorization automation with AI to your product. It checks whether an order needs approval and pulls the supporting notes. It drafts the request and tracks the payer's answer. A coordinator approves every submission.",
+    "ctaLabel": "Map My Prior Auth Flow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A prior auth module inside your product: requirement checks, a documentation checklist, AI-drafted submissions, a status queue and an audit trail for every request."
+      "text": "A prior auth module inside your product. It checks requirements, lists the paperwork needed and drafts submissions with AI. You also get a status queue and an audit trail for every request."
     },
     {
       "title": "Who it is for",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Timeline",
-      "text": "A 2 or 4 week discovery sets scope and a fixed estimate. A first payer-and-service-line slice usually fits inside a 4 to 10 week build."
+      "text": "A 2 or 4 week discovery sets scope and a fixed estimate. A first slice, one payer and one service line, usually fits inside a 4 to 10 week build."
     },
     {
       "title": "Team",
@@ -48,11 +48,11 @@
     },
     {
       "title": "Ownership",
-      "text": "You own the code, repositories, cloud accounts, prompts and evaluation sets. Nothing sits in a Rhinon-held account."
+      "text": "You own the code, repositories, cloud accounts, prompts and test sets. Nothing sits in an account that Rhinon holds."
     },
     {
       "title": "Safeguards",
-      "text": "PHI is encrypted at rest and in transit, access is role-based and every read and write is logged. Compliance scope is agreed in writing for each project."
+      "text": "Patient data is encrypted at rest and in transit. Access is role-based and every read and write is logged. The compliance scope is agreed in writing for each project."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why vendors bring this work to us",
+    "title": "Where Prior Authorization Time Really Goes",
     "items": [
       {
         "title": "We read the implementation guides",

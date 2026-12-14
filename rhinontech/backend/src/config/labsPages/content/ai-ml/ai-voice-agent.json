@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Comparing Voice AI Companies? Hire the Team That Builds Your Agent",
-    "intro": "A voice agent is a phone line, a speech pipeline, a language model and your booking system, all working inside a one-second pause. Our AI voice agent services cover the whole chain: telephony, turn-taking, tool calls into your calendar and CRM, warm transfer to a person, and the call logs you need to fix what went wrong.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A voice agent has to answer in about one second. It needs a phone line, speech software, a language model and your booking system working together. Our AI voice agent services cover all of it. That includes call handling, calendar and CRM lookups, handoff to a person and call logs so you can fix mistakes.",
+    "ctaLabel": "Map My Phone Agent",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working phone agent on your number, connected to your calendar, CRM or ticketing tool, with a call review dashboard and transfer rules."
+      "text": "A phone agent on your own number. It connects to your calendar, CRM or ticketing tool. You get a call review dashboard and rules for when it hands over to a person."
     },
     {
       "title": "Who it is for",
-      "text": "Service businesses, field service teams, SaaS companies and software vendors serving clinics that miss calls after hours or spend staff time on repeat booking and status calls."
+      "text": "Service businesses, field service teams, SaaS companies and software vendors serving clinics. It fits you if calls go unanswered after hours or staff spend time on repeat booking calls."
     },
     {
       "title": "Timeline",
-      "text": "A single-purpose agent, such as booking or after-hours intake, usually ships in 4 to 10 weeks including call testing."
+      "text": "A single-purpose agent, such as booking or after-hours intake, usually ships in 4 to 10 weeks. That includes time for test calls."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a backend engineer for telephony and integrations, and an AI engineer who owns prompts, turn-taking and the test call set."
+      "text": "A tech lead, a backend engineer for phone lines and integrations, and an AI engineer. The AI engineer owns prompts, turn-taking and the set of test calls."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Telephony",
-      "text": "Twilio, Telnyx or your existing SIP trunk, with call recording and transfer to your team's phones or queue."
+      "text": "Twilio, Telnyx or your existing SIP trunk. We add call recording and transfer to your team's phones or queue."
     }
   ],
   "overview": {

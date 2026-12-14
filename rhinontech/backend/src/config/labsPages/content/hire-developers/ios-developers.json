@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Hire iOS Developers Who Know Their Way Through App Store Review",
-    "intro": "Our iOS engineers write Swift every day: SwiftUI screens, UIKit code that still pays the bills, StoreKit 2 subscriptions and push notifications that arrive. They ship through TestFlight from the first sprint and handle the App Store Connect work that usually lands on a founder's desk at midnight.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Our iOS engineers write Swift every day. They build SwiftUI screens, work on older UIKit code, add StoreKit 2 subscriptions and make push notifications arrive. They ship through TestFlight from the first sprint. They also handle the App Store Connect work that usually lands on a founder's desk at midnight.",
+    "ctaLabel": "Hire My iOS Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An iOS developer in your team, or an app delivered to the App Store from your own Apple Developer account."
+      "text": "You get an iOS developer in your team. Or you get an app in the App Store from your own Apple Developer account."
     },
     {
       "title": "Who it is for",
-      "text": "Consumer and B2B products where most paying users are on iPhone, and teams whose single iOS developer has become a bottleneck."
+      "text": "Consumer and B2B products where most paying users are on iPhone. Also teams whose single iOS developer has become a bottleneck."
     },
     {
       "title": "Timeline",
-      "text": "A focused iOS MVP typically ships in 4 to 10 weeks, plus App Review time; a hired developer ships a TestFlight build in week one or two."
+      "text": "A focused iOS MVP typically ships in 4 to 10 weeks, plus App Review time. A hired developer ships a TestFlight build in week one or two."
     },
     {
       "title": "Team",
-      "text": "One iOS developer to start, with backend, design and QA on real devices added when the work needs them."
+      "text": "You start with one iOS developer. We add backend, design and QA on real devices when the work needs them."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Apple frameworks",
-      "text": "StoreKit 2, APNs, WidgetKit, Sign in with Apple, MapKit, AVFoundation and HealthKit where the product needs them."
+      "text": "We use StoreKit 2, APNs, WidgetKit, Sign in with Apple, MapKit, AVFoundation and HealthKit where the product needs them."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Hire iOS Engineers Through Rhinon",
+    "title": "The App Store Chores That Land on a Founder at Midnight",
     "items": [
       {
         "title": "Shipped-app vetting",

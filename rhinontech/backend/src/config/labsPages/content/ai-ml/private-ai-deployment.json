@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Private AI Deployment Services: Models That Run Inside Your Own Cloud",
-    "intro": "When a customer's security review asks where prompts go, \"a third-party API\" can stall the deal. We deploy language models where your data rules require: private endpoints in your cloud account, or open-weight models on GPUs you control. Prompts, documents and outputs stay in the region you pick, and every call is logged.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A customer's security review asks where prompts go. The answer \"a third-party API\" can stall the deal. We run language models where your data rules say they must run. That means private endpoints in your cloud account, or open models on GPUs you control. Prompts and outputs stay in the region you pick. Every call is logged.",
+    "ctaLabel": "Plan My Private AI Setup",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Private AI deployment solutions built in your infrastructure: model serving, a gateway with auth and logging, infrastructure as code, monitoring and a runbook your team can operate."
+      "text": "You get private AI deployment solutions inside your own infrastructure. That means model hosting, a gateway with sign-in and logging, monitoring, setup scripts and a runbook your team can use."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS vendors whose customers restrict data sharing, companies with data residency obligations, and teams that want predictable cost at high volume."
+      "text": "SaaS vendors whose customers limit data sharing. Also companies with data residency rules, and teams that want steady costs at high volume."
     },
     {
       "title": "Timeline",
-      "text": "A private endpoint on a managed service can be running in weeks. A self-hosted GPU setup with monitoring usually fits inside a 4 to 10 week build."
+      "text": "A private endpoint on a managed service can run in weeks. A self-hosted GPU setup with monitoring usually fits in a 4 to 10 week build."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a platform engineer for infrastructure and networking, and an ML engineer for model selection, serving and evaluation."
+      "text": "You get a tech lead, a platform engineer and an ML engineer. They handle networking, model choice, hosting and testing."
     },
     {
       "title": "Ownership",
-      "text": "Everything runs in your cloud accounts or servers. You hold the model weights, the Terraform and the logs."
+      "text": "Everything runs in your cloud accounts or servers. You hold the model weights, the Terraform setup scripts and the logs."
     },
     {
       "title": "Data residency",
-      "text": "Region choice is yours, for example London, Frankfurt, Mumbai or the UAE, subject to which models and GPUs each region offers."
+      "text": "You pick the region, such as London, Frankfurt, Mumbai or the UAE. Each region offers different models and GPUs, so we check first."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What we get right in private deployments",
+    "title": "What a Customer Security Review Asks About Your AI",
     "items": [
       {
         "title": "Requirements before hardware",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "An AI Consulting Company That Ends Every Engagement With a Build Plan",
-    "intro": "You do not need another slide deck about what AI could do. Our consulting is run by the engineers who would build the thing, and it ends with a ranked list of use cases, a check of whether your data supports them, an architecture and a fixed estimate. Sometimes the honest answer is that a SaaS tool already does it.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You do not need another slide deck about what AI could do. The engineers who would build it run our consulting. You get a ranked list of use cases and a check of whether your data supports them. You also get an architecture and a fixed estimate. Sometimes the honest answer is that a SaaS tool already does the job.",
+    "ctaLabel": "Find My First AI Project",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A ranked use-case list, a data readiness note, a target architecture, an evaluation plan for each AI feature and a fixed estimate for the first build."
+      "text": "You get a ranked list of AI ideas, a note on whether your data is ready, and a plan for how it would work. You also get a way to test each AI feature and a fixed price for the first build."
     },
     {
       "title": "Who it is for",
-      "text": "Founders, COOs and product leads at startups, SMBs and software companies who have an AI budget or board pressure, but no agreed first project."
+      "text": "Founders, COOs and product leads at startups, SMBs and software companies. You have an AI budget or board pressure, but no agreed first project."
     },
     {
       "title": "Timeline",
-      "text": "The Product and AI Discovery Workshop runs 2 or 4 weeks. The 4 week version suits several candidate use cases or messy, spread-out data."
+      "text": "The Product and AI Discovery Workshop runs 2 or 4 weeks. Pick 4 weeks if you have several ideas or messy, scattered data."
     },
     {
       "title": "Team",
-      "text": "A senior engineer who leads the workshops, an AI engineer who tests ideas against your data, and a product lead who writes scope."
+      "text": "A senior engineer leads the workshops. An AI engineer tests ideas against your data. A product lead writes the scope."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Stack",
-      "text": "We are model-agnostic: Claude, OpenAI, Gemini or open models, and n8n, Make or Zapier where a no-code flow is enough."
+      "text": "We are not tied to one model. We use Claude, OpenAI, Gemini or open models. Where a no-code flow is enough, we use n8n, Make or Zapier."
     }
   ],
   "overview": {

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Wireframe and Prototype Your Product Before You Fund the Build",
-    "intro": "Most expensive mistakes in software are decided before a line of code: a screen nobody understands, an integration that cannot return the data you need, an AI feature that is not accurate enough. We find those early. Our product design services turn an idea into wireframes, a clickable prototype and, where the risk is technical, a working proof of concept.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most costly software mistakes are made before anyone writes code. A screen nobody understands. An integration that cannot return the data you need. An AI feature that is not accurate enough. We find those early. Our product design services turn an idea into wireframes and a clickable prototype. If the risk is technical, we add a working proof of concept.",
+    "ctaLabel": "Test My Idea First",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Wireframes, a high-fidelity clickable prototype in Figma, written requirements and user stories, and a technical proof of concept where the main risk is in the code."
+      "text": "You get wireframes, a clickable prototype in Figma, written requirements and user stories. Where the main risk is in the code, you also get a technical proof of concept."
     },
     {
       "title": "Who it is for",
-      "text": "Founders preparing to raise or to fund a build, product teams testing a new module, and companies who need to show stakeholders something real before approving budget."
+      "text": "Founders preparing to raise money or fund a build. Also product teams testing a new module, and companies that must show stakeholders something real before they approve budget."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "A product designer, a tech lead who checks every screen is buildable, and an engineer for any proof of concept code."
+      "text": "You get a product designer, a tech lead who checks every screen can be built, and an engineer for any proof of concept code."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Handover",
-      "text": "Prototypes come with annotated specs and a component inventory, so a build team, ours or yours, can estimate and start without re-doing the design."
+      "text": "Prototypes come with marked-up specs and a list of parts. A build team, ours or yours, can then estimate and start without redoing the design."
     }
   ],
   "overview": {

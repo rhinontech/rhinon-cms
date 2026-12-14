@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "LangGraph Development Company for Agents That Pause, Resume and Explain",
-    "intro": "Real business agents do not finish in one call. They wait for a manager to approve a refund, retry a failed API, or hand a case to a person overnight. LangGraph models that as an explicit graph with saved state. We use it to build agents whose every step, pause and decision you can inspect and replay.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Real business agents do not finish in one call. They wait for a manager to approve a refund. They retry a failed API. They hand a case to a person overnight. LangGraph models this as a clear graph of steps with saved state. We use it to build agents whose every step and decision you can inspect and replay.",
+    "ctaLabel": "Map My LangGraph Agent",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A LangGraph agent in production with its graph, state schema, tools and approval screens in your repository, Postgres checkpointing, traces for every run and an evaluation set."
+      "text": "You get a LangGraph agent in production. Its steps, saved state, tools and approval screens sit in your repository. Every run has a trace, and there is a test set."
     },
     {
       "title": "Who it is for",
-      "text": "Teams automating multi-step processes such as claims triage, onboarding, procurement approvals or support escalations, where a single prompt is not reliable enough and people must sign off on key steps."
+      "text": "Teams automating multi-step work like claims triage, onboarding, procurement approvals or support escalations. It suits work where one prompt is not reliable enough and people must sign off."
     },
     {
       "title": "Timeline",
-      "text": "A focused agent with one or two approval points typically ships in 4 to 10 weeks. Multi-agent systems are split into milestones, one subgraph at a time."
+      "text": "A focused agent with one or two approval points typically ships in 4 to 10 weeks. We split multi-agent systems into milestones."
     },
     {
       "title": "Team",
-      "text": "An AI engineer who designs the graph and evaluation, a backend developer for tools and integrations, and a frontend developer for the approval inbox."
+      "text": "You get an AI engineer who designs the graph and tests, a backend developer for tools, and a frontend developer for the approval inbox."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, graph definitions, prompts, evaluation sets, repositories and cloud accounts. Deployment can be fully self-hosted."
+      "text": "You own the code, graph definitions, prompts, test sets, repositories and cloud accounts. You can self-host it fully."
     },
     {
       "title": "Approvals",
-      "text": "Approval requests appear in an inbox in your app, Slack or email, showing the proposed action, the evidence and the agent's reasoning, with approve, edit or reject options."
+      "text": "Approval requests land in an inbox in your app, Slack or email. Each shows the proposed action, the evidence and the agent's reasoning. You approve, edit or reject."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our LangGraph Agents Hold Up",
+    "title": "What Happens When an Agent Has to Wait for a Person",
     "items": [
       {
         "title": "Graph-level tests",

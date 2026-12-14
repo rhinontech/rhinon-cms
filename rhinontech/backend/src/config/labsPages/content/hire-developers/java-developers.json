@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Java Developers for Hire: Spring Boot, JVM and Legacy Modernisation",
-    "intro": "Java codebases tend to be large, long-lived and business-critical. Our engineers join your repo, read your Maven or Gradle build, and ship a reviewed pull request in the first week. Compare Java developers vs freelancers on continuity: if a developer is not working out, we replace them at no cost.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Java codebases tend to be large, long-lived and business-critical. Our engineers join your repo and read your Maven or Gradle build. They ship a reviewed pull request in the first week. Compare Java developers vs freelancers on continuity. If a developer is not working out, we replace them at no cost.",
+    "ctaLabel": "Talk Through My Java Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Java engineer working in your repositories, tools and sprint rituals, with a lead from our side for escalation."
+      "text": "A Java engineer who works in your repositories, tools and sprints. A lead from our side is there if you need to escalate."
     },
     {
       "title": "Who it is for",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Timeline",
-      "text": "We share matched profiles quickly after a call, and the developer can start once you approve after interviews."
+      "text": "We share matched profiles soon after a call. The developer can start once you approve them after interviews."
     },
     {
       "title": "Team",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why teams hire Java engineers through us",
+    "title": "What a Java Engineer Does in Week One",
     "items": [
       {
         "title": "Free replacement",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Interior Design Project Management Software for Studios and Fit-Out Firms",
-    "intro": "Design studios and fit-out contractors run on spreadsheets, WhatsApp groups and supplier emails. We build fit out company software that ties the BOQ, FF&E schedule, purchase orders, site progress and client approvals to one project record, so nothing is ordered from an old revision.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Design studios and fit-out contractors run on spreadsheets, WhatsApp groups and supplier emails. We build fit out company software that ties your BOQ, FF&E schedule, purchase orders, site progress and client approvals to one project record. So nothing gets ordered from an old revision.",
+    "ctaLabel": "Map My Studio Workflow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A project system covering leads, quotes, FF&E schedules, procurement, site snagging and a client portal, set up around how your studio works."
+      "text": "A project system for leads, quotes, FF&E schedules, buying, site snagging and a client portal. We set it up around how your studio works."
     },
     {
       "title": "Who it is for",
-      "text": "Residential and commercial interior design studios, office and retail fit-out contractors, and joinery workshops that supply them."
+      "text": "Residential and commercial interior design studios, office and retail fit-out contractors, and the joinery workshops that supply them."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "A product lead who learns your workflow, full-stack and mobile engineers, and QA who test on site-like conditions."
+      "text": "A product lead who learns your workflow, full-stack and mobile engineers, and QA who test in site-like conditions."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Xero, QuickBooks or Zoho Books, Google Drive or SharePoint, DocuSign, WhatsApp Business and supplier price lists in Excel."
+      "text": "Xero, QuickBooks or Zoho Books. Google Drive or SharePoint. DocuSign, WhatsApp Business, and supplier price lists in Excel."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why This Fits Design and Fit-Out Firms",
+    "title": "How Old Revisions End Up on Site",
     "items": [
       {
         "title": "Built around the item list",

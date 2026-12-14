@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Scribe Software Built Into Your Clinical Product",
-    "intro": "An AI scribe listens to a consultation, transcribes it and drafts a structured note for the clinician to review and sign. We build that pipeline for HealthTech vendors: capture, speech-to-text, note generation with an LLM, a review screen and write-back to the EHR.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your clinicians stop typing notes after every visit. An AI scribe listens to a consultation and writes a draft note. The clinician reviews and signs it. We build this for HealthTech vendors: recording, speech-to-text, note drafting with an LLM, a review screen and a save back to the EHR.",
+    "ctaLabel": "Plan My AI Scribe",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An ambient documentation feature inside your product, with recording, transcription, note drafting, a review UI and EHR export."
+      "text": "A note-taking feature inside your product. It records the visit, transcribes it and drafts a note. Clinicians get a review screen and an export to the EHR."
     },
     {
       "title": "Who it is for",
@@ -40,19 +40,19 @@
     },
     {
       "title": "Timeline",
-      "text": "A pilot for one specialty and note template typically ships in 4 to 10 weeks."
+      "text": "A pilot for one specialty and one note template typically ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer, backend and front-end developers and QA with a clinical reviewer you provide."
+      "text": "An AI engineer, backend and front-end developers, and a QA engineer. You provide a clinical reviewer."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets and cloud accounts."
+      "text": "You own the code, prompts, test sets and cloud accounts."
     },
     {
       "title": "Safeguards",
-      "text": "Encryption in transit and at rest, role-based access, audit logs and data residency choices, with compliance scope agreed in writing for each project."
+      "text": "Encryption in transit and at rest, role-based access, audit logs and data residency choices. We agree the compliance scope in writing for each project."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Build Scribes Clinicians Can Trust",
+    "title": "What Clinicians Need From an AI Scribe",
     "items": [
       {
         "title": "Approval gate on every note",

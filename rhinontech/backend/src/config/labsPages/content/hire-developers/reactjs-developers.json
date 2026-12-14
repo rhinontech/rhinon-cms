@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Hire React.js Developers for Product Screens That Stay Fast",
-    "intro": "Our React engineers build the screens your customers use every day: data tables with filters, multi-step forms, dashboards and settings pages. They work in TypeScript, test with React Testing Library and Playwright, and keep your component library consistent as it grows. The team is India-based and plans a daily overlap with US time zones.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Our React engineers build the screens your customers use every day. That means data tables with filters, multi-step forms, dashboards and settings pages. They work in TypeScript and test with React Testing Library and Playwright. They keep your component library consistent as it grows. The team is India-based and plans a daily overlap with US time zones.",
+    "ctaLabel": "Match Me With a React Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A React developer working your tickets in your repo, with pull requests reviewed by a Rhinon lead and visual changes shown in Storybook or a preview deploy."
+      "text": "You get a React developer who works your tickets in your repo. A Rhinon lead reviews each pull request. You see visual changes in Storybook or a preview deploy."
     },
     {
       "title": "Who it is for",
-      "text": "US and UK SaaS teams whose designers produce faster than their front-end team can build, and founders replacing a template UI with a real product."
+      "text": "US and UK SaaS teams whose designers produce faster than their front-end team can build. Also founders replacing a template UI with a real product."
     },
     {
       "title": "Timeline",
-      "text": "Matched profiles in days, and a first merged component or bug fix in the developer's first week."
+      "text": "You get matched profiles in days. The developer lands a first merged component or bug fix in week one."
     },
     {
       "title": "Team",
-      "text": "One React developer to start, with optional QA and a part-time designer for teams without one."
+      "text": "You start with one React developer. Add QA and a part-time designer if your team has none."
     },
     {
       "title": "Ownership",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Customer Support Automation That Answers, Routes and Knows When to Hand Off",
-    "intro": "We build a knowledge base support bot that answers from your help center and past tickets, cites its sources and passes the conversation to a person when it is unsure. Behind it, tickets get tagged, prioritized and routed before an agent opens the queue.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build a knowledge base support bot that answers from your help center and past tickets. It cites its sources. It passes the chat to a person when it is unsure. Behind it, tickets get tagged, ranked and routed before an agent opens the queue.",
+    "ctaLabel": "Plan My Support Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A support bot for your site or app, automated triage in your help desk, drafted replies for agents and a dashboard of what the bot resolved and what it escalated."
+      "text": "A support bot for your site or app. Automatic ticket sorting in your help desk. Drafted replies for agents. A dashboard of what the bot solved and what it passed on."
     },
     {
       "title": "Who it is for",
@@ -40,15 +40,15 @@
     },
     {
       "title": "Timeline",
-      "text": "A bot answering from your help center typically goes live in 3 to 6 weeks. Triage and drafting inside the help desk adds 2 to 4 weeks."
+      "text": "A bot answering from your help center typically goes live in 3 to 6 weeks. Sorting and drafting inside the help desk adds 2 to 4 weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for retrieval and evaluation, a full-stack engineer for the widget and help desk integration, and a lead who works with your support manager."
+      "text": "An AI engineer for search and testing, a full-stack engineer for the widget and help desk link, and a lead who works with your support manager."
     },
     {
       "title": "Ownership",
-      "text": "You own the bot code, the prompts, the evaluation sets and the vector index, all running in your cloud account."
+      "text": "You own the bot code, the prompts, the test sets and the search index, all running in your cloud account."
     },
     {
       "title": "Escalation rules",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What makes these bots safe to put in front of customers",
+    "title": "What Happens When the Bot Knows When to Stop",
     "items": [
       {
         "title": "Evaluation before launch",

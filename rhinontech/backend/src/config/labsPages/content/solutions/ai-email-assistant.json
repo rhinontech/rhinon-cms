@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Automated Email Services That Sort, Draft and Route Your Inbox",
-    "intro": "Inboxes like info@, orders@ and accounts@ collect quotes, complaints, invoices, spam and urgent client questions in one stream. We build an assistant that reads each message, labels it, sends it to the right person and drafts a reply from your records. Nothing goes out until someone approves it.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Inboxes like info@, orders@ and accounts@ collect quotes, complaints, invoices, spam and urgent client questions in one stream. We build an assistant that reads each message and labels it. It sends it to the right person and drafts a reply from your records. Nothing goes out until someone approves it.",
+    "ctaLabel": "Plan My Inbox Assistant",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An email assistant connected to your mailboxes that classifies, extracts key details, routes, drafts replies and logs every action, plus a small admin screen for rules."
+      "text": "An email assistant linked to your mailboxes. It sorts mail, pulls key details, routes it, drafts replies and logs every action. Plus a small admin screen for rules."
     },
     {
       "title": "Who it is for",
-      "text": "Operations, finance and account teams handling hundreds of emails a day across shared mailboxes, and founders whose own inbox has become a bottleneck."
+      "text": "Operations, finance and account teams handling hundreds of emails a day across shared mailboxes. Also founders whose own inbox has become a bottleneck."
     },
     {
       "title": "Timeline",
-      "text": "Classification and routing for one mailbox usually take 3 to 5 weeks. Reply drafting with lookups into your systems adds 2 to 4 weeks."
+      "text": "Sorting and routing for one mailbox usually take 3 to 5 weeks. Reply drafting with lookups into your systems adds 2 to 4 weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for classification and drafting, a backend engineer for mailbox and system integrations, and a lead who reviews rules with your team."
+      "text": "An AI engineer for sorting and drafting, a backend engineer for mailbox and system links, and a lead who reviews rules with your team."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts and rules. Mail stays in your Google Workspace or Microsoft 365 tenant, and logs live in your cloud account."
+      "text": "You own the code, prompts and rules. Mail stays in your Google Workspace or Microsoft 365 tenant. Logs live in your cloud account."
     },
     {
       "title": "Mail platforms",
-      "text": "Gmail and Google Workspace through the Gmail API, Outlook and Exchange Online through Microsoft Graph, and Front or Help Scout where teams use them."
+      "text": "Gmail and Google Workspace through the Gmail API. Outlook and Exchange Online through Microsoft Graph. Front or Help Scout where teams use them."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Safe to connect to a real business inbox",
+    "title": "What Keeps an Email Assistant From Sending the Wrong Thing",
     "items": [
       {
         "title": "Least-privilege access",

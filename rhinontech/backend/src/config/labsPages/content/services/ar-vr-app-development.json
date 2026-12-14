@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Augmented Reality Development Company for Practical Use Cases",
-    "intro": "We build AR and VR where it answers a real question: will this fit in the room, where does this duct run, how do I assemble this part. Custom AR VR app development starts with your 3D assets and the devices your users own, then a small pilot proves tracking and performance.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build AR and VR where it answers a real question. Will this fit in the room? Where does this duct run? How do I assemble this part? Custom AR VR app development starts with your 3D assets and the devices your users own. A small pilot then proves tracking and speed.",
+    "ctaLabel": "Scope My AR Pilot",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working AR or VR app, the 3D asset pipeline, a content admin for swapping models, and analytics on how sessions are used."
+      "text": "A working AR or VR app and the pipeline for your 3D assets. You also get an admin to swap models and analytics on how people use it."
     },
     {
       "title": "Who it is for",
-      "text": "Product, construction and training teams, and ar vr app development for startups that need a convincing pilot before a sales push."
+      "text": "Product, construction and training teams. Also ar vr app development for startups that need a convincing pilot before a sales push."
     },
     {
       "title": "Timeline",
-      "text": "A scoped pilot for one use case typically ships in 4 to 10 weeks, with asset preparation often the longest step."
+      "text": "A scoped pilot for one use case typically ships in 4 to 10 weeks. Preparing the assets is often the longest step."
     },
     {
       "title": "Team",
-      "text": "A Unity or native AR engineer, a 3D technical artist for asset optimization, a backend engineer and a tester with target devices."
+      "text": "A Unity or native AR engineer, a 3D artist who optimizes assets, a backend engineer and a tester with target devices."
     },
     {
       "title": "Ownership",
-      "text": "Source, Unity project, optimized assets and cloud accounts all belong to you."
+      "text": "The source, the Unity project, the optimized assets and the cloud accounts all belong to you."
     },
     {
       "title": "Devices",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our AR Work Holds Up Outside a Demo",
+    "title": "What Makes AR Work Outside the Demo Room",
     "items": [
       {
         "title": "Device budgets set early",

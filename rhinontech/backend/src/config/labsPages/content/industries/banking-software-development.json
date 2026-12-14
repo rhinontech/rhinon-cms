@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Mobile Banking App Development Services for Neobanks, Credit Unions and Banks",
-    "intro": "Your customers judge your bank by an app they open several times a week. Our mobile banking app developers build that app and the integration layer behind it, connecting to your core, card processor and BaaS partner without asking you to replace any of them.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your customers judge your bank by an app they open several times a week. Our mobile banking app developers build that app and the layer behind it. It connects to your core, card processor and BaaS partner. You do not have to replace any of them.",
+    "ctaLabel": "Plan My Banking App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "iOS and Android banking apps, a web banking portal if you need one, an integration layer over your core and partners, and an internal staff portal."
+      "text": "iOS and Android banking apps. You also get a web banking portal if you need one, a layer that links your core and partners, and a staff portal."
     },
     {
       "title": "Who it is for",
-      "text": "Neobanks building on banking-as-a-service, credit unions and community banks modernizing digital channels, and fintechs adding accounts or cards."
+      "text": "Neobanks built on banking-as-a-service, and credit unions and community banks updating digital channels. Also fintechs adding accounts or cards."
     },
     {
       "title": "Timeline",
-      "text": "A first release covering login, balances, transactions, transfers and card controls usually takes 8 to 10 weeks once core or partner sandbox access is in place."
+      "text": "A first release covers login, balances, transactions, transfers and card controls. It usually takes 8 to 10 weeks once core or partner sandbox access is ready."
     },
     {
       "title": "Team",
-      "text": "A tech lead for integration and security design, mobile engineers, a backend engineer and QA covering device and accessibility testing."
+      "text": "A tech lead for integration and security design, mobile engineers and a backend engineer. QA covers device and accessibility testing."
     },
     {
       "title": "Ownership",
-      "text": "Source code, app store accounts, cloud infrastructure and keys are in your name, and the code is documented for your internal IT team."
+      "text": "Source code, app store accounts, cloud infrastructure and keys are in your name. We document the code for your IT team."
     },
     {
       "title": "Core systems",
-      "text": "We integrate with cores and partners through their published APIs or middleware, including Temenos, Finacle, Unit, Treasury Prime, Marqeta and Plaid."
+      "text": "We connect to cores and partners through their published APIs or middleware. That includes Temenos, Finacle, Unit, Treasury Prime, Marqeta and Plaid."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Banks and Neobanks Work With Us",
+    "title": "What a Bank App Must Get Right on Day One",
     "items": [
       {
         "title": "No core replacement",

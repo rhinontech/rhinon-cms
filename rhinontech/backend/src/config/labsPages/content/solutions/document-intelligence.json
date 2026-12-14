@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "A Document Processing Company for Contracts, Forms and Scanned Paperwork",
-    "intro": "Documents arrive as PDFs, phone photos, faxes and email attachments, and someone retypes them into your system. We build pipelines that classify each file, extract the fields you need, summarize long ones and send uncertain values to a reviewer. Clean data lands in your database or app.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Documents arrive as PDFs, phone photos, faxes and email attachments. Then someone retypes them into your system. We build pipelines that sort each file and pull out the fields you need. They also summarize long files. Unsure values go to a reviewer. Clean data lands in your app.",
+    "ctaLabel": "Plan My Document Workflow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An ingestion pipeline, document classifier, field extractor, summarizer, review screen and an API or database feed into your systems."
+      "text": "You get a pipeline that takes in files, sorts them and pulls out fields. It also summarizes. You get a review screen and a feed into your systems."
     },
     {
       "title": "Who it is for",
-      "text": "Operations-heavy SMBs, construction firms buried in submittals and permits, HealthTech SaaS vendors handling referral forms, and SaaS products adding document features."
+      "text": "Busy SMBs, construction firms buried in permits, HealthTech SaaS vendors with referral forms, and SaaS products adding document features."
     },
     {
       "title": "Timeline",
-      "text": "A pipeline for one or two document types usually takes 4 to 8 weeks, including the evaluation on your files."
+      "text": "A pipeline for one or two document types takes 4 to 8 weeks. That includes testing on your own files."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for extraction and evaluation, a backend engineer for the pipeline and storage, and a front-end engineer for the review screen."
+      "text": "An AI engineer handles extraction and testing. A backend engineer builds the pipeline. A front-end engineer builds the review screen."
     },
     {
       "title": "Ownership",
-      "text": "You own the pipeline code, prompts, schemas, evaluation sets and the stored documents, all in your cloud account."
+      "text": "You own the pipeline code, prompts, schemas, test sets and stored documents. All sit in your cloud account."
     },
     {
       "title": "Document types",
-      "text": "Contracts, invoices, purchase orders, insurance certificates, permits, submittals, intake and referral forms, lab reports and ID documents."
+      "text": "Contracts, invoices, purchase orders, insurance certificates, permits, submittals, intake forms, referral forms, lab reports and ID documents."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How we keep extraction trustworthy",
+    "title": "What Happens When the Reader Is Not Sure",
     "items": [
       {
         "title": "Evaluation sets per document type",

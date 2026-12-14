@@ -137,10 +137,37 @@ def check(path: str) -> list:
         pat = r"\bbaa\b" if b == "baa" else re.escape(b)
         if re.search(pat, text):
             errs.append(f"banned phrase {b!r}")
+    # Plain-English pass (2026-12-14): see BRIEF.md
+    et = (g("edge", "title") or "").strip()
+    if re.search(r"^why\b.*\b(us|rhinon|choose)\b|what we do differently|why choose|^our (services|expertise|approach|solutions)", et, re.I):
+        errs.append(f"edge.title is a 'why choose us' heading: {et!r}")
+    cta = (g("hero", "ctaLabel") or "").strip()
+    if cta.lower() in ("book a discovery call", "book a call", "contact us", "get in touch") or not (2 <= len(cta.split()) <= 6):
+        errs.append(f"hero.ctaLabel must be page-specific, 2-6 words: {cta!r}")
+    lead = " ".join([g("hero", "intro") or ""] + [a.get("text", "") for a in d.get("answers") or []])
+    score = flesch(lead)
+    if score < 60:
+        errs.append(f"hero.intro + answers reading ease {score:.0f} < 60 (shorter sentences, plainer words)")
     for m in re.finditer(r"\b\d{2,3}(?:\.\d)?\s?%", text):
         errs.append(f"percentage claim {m.group(0)!r} (no invented stats)")
         break
     return errs
+
+
+def _syl(w):
+    w = w.lower()
+    n = len(re.findall(r"[aeiouy]+", w))
+    if w.endswith("e") and n > 1:
+        n -= 1
+    return max(1, n)
+
+
+def flesch(t):
+    sents = [x for x in re.split(r"(?<=[.!?])\s+", t) if x.strip()]
+    words = re.findall(r"[A-Za-z']+", t)
+    if not words:
+        return 100.0
+    return 206.835 - 1.015 * len(words) / max(1, len(sents)) - 84.6 * sum(map(_syl, words)) / len(words)
 
 
 def _get(d, ks):

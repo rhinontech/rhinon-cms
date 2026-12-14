@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Intelligent Document Processing Services for Invoices, Forms and Contracts",
-    "intro": "Your team opens a PDF, reads a number and types it into another system, hundreds of times a week. We build pipelines that pull documents from inboxes and uploads, classify them, extract the fields you need, check them against your own records and post them, with uncertain fields sent to a person first.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your team opens a PDF, reads a number and types it into another system. They do it hundreds of times a week. We build a pipeline that takes in documents, sorts them and pulls out the fields you need. It checks them against your records and posts them. Unsure fields go to a person first.",
+    "ctaLabel": "Plan My Document Pipeline",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Document intake from email and uploads, classification, field extraction, validation rules, a review queue and posting into your accounting, ERP or project system."
+      "text": "You get document intake from email and uploads, plus sorting and field extraction. You also get checks, a review queue and posting into your accounting, ERP or project system."
     },
     {
       "title": "Who it is for",
-      "text": "Finance, operations and project teams that key data from invoices, delivery tickets, intake forms or contracts, and SaaS vendors adding document upload to their product."
+      "text": "Finance, operations and project teams that key in data from invoices, delivery tickets, forms or contracts. Also SaaS vendors adding document upload to their product."
     },
     {
       "title": "Timeline",
-      "text": "One or two document types with a review queue and one posting target usually ship in 4 to 10 weeks."
+      "text": "One or two document types, a review queue and one posting target usually ship in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a backend engineer for intake and integrations, an AI engineer for extraction and evaluation, and a frontend engineer for the review screen."
+      "text": "You get a tech lead, a backend engineer, an AI engineer and a frontend engineer. They cover intake, extraction and the review screen."
     },
     {
       "title": "Ownership",
-      "text": "You own the pipeline code, extraction prompts, validation rules, test documents and the cloud storage holding your files."
+      "text": "You own the pipeline code, prompts, rules, test documents and the cloud storage that holds your files."
     },
     {
       "title": "Integrations",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our pipelines keep running",
+    "title": "What Keeps a Document Pipeline Running After Launch",
     "items": [
       {
         "title": "Validation beats confidence scores",

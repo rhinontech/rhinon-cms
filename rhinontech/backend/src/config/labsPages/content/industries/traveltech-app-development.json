@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Travel Tech App Development Company for Booking and Trip Products",
-    "intro": "Travel products live or die on supplier inventory. We build the search, booking and itinerary layers on top of flight, hotel and activity APIs, with the caching, price checks and cancellation handling that keep bookings honest when supplier data changes by the minute.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Travel products live or die on supplier stock. We build search, booking and trip plans on top of flight, hotel and activity APIs. We add caching, price checks and cancellation handling. Bookings stay honest even when supplier data changes by the minute.",
+    "ctaLabel": "Plan My Booking Platform",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A traveller app or web booking flow, an operations back office for your agents, and the supplier integration layer between them."
+      "text": "A traveler app or web booking flow, a back office for your agents, and the link to suppliers between them."
     },
     {
       "title": "Who it is for",
-      "text": "Travel startups, tour operators, corporate travel tools and agencies replacing manual booking by email and phone."
+      "text": "Travel startups, tour operators, corporate travel tools and agencies that still book by email and phone."
     },
     {
       "title": "Timeline",
-      "text": "Our travel tech app development timeline for a focused first release is typically 4 to 10 weeks, depending on how many suppliers go live at launch."
+      "text": "Our travel tech app development timeline for a focused first release is typically 4 to 10 weeks. It depends on how many suppliers go live at launch."
     },
     {
       "title": "Team",
-      "text": "A tech lead, mobile and backend developers, a designer and QA who tests booking edge cases across suppliers."
+      "text": "A tech lead, mobile and backend developers, a designer and QA. QA tests booking edge cases for each supplier."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Flight APIs such as Amadeus and Duffel, hotel bedbanks, activity marketplaces, Stripe or Razorpay, and maps."
+      "text": "Flight APIs such as Amadeus and Duffel. Hotel bedbanks. Activity marketplaces. Stripe or Razorpay, and maps."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Travel Teams Choose Us",
+    "title": "Why Travel Bookings Go Wrong at the Last Step",
     "items": [
       {
         "title": "Booking states modelled properly",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Esports App Development Services for Tournaments, Teams and Leagues",
-    "intro": "We build tournament platforms, team management apps and fan apps for esports. Brackets that update the moment a result is confirmed, check-in that stops no-shows from stalling a round, and stats pulled from official game APIs instead of screenshots. You own the code and the player data.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Brackets should update the moment a result is confirmed. Check-in should stop no-shows from stalling a round. Stats should come from official game APIs, not screenshots. We build tournament platforms, team management apps and fan apps for esports. You own the code and the player data.",
+    "ctaLabel": "Plan My Esports App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A web app and, if needed, iOS and Android apps for running tournaments or teams, plus a console for referees and organisers, with all source code handed over."
+      "text": "A web app and, if needed, iOS and Android apps for running tournaments or teams. Referees and organizers get their own console. We hand over all source code."
     },
     {
       "title": "Who it is for",
-      "text": "Tournament organisers, esports teams and academies, community league operators and startups building an esports product for a specific game or region."
+      "text": "Tournament organizers, esports teams and academies, and community league operators. Also startups building an esports product for one game or region."
     },
     {
       "title": "Timeline",
-      "text": "The esports app development timeline for a focused MVP, such as registration, brackets, check-in and results for one game, is typically 4 to 10 weeks. Each extra game integration is scoped on its own."
+      "text": "The esports app development timeline for a focused MVP is typically 4 to 10 weeks. That covers registration, brackets, check-in and results for one game. We scope each extra game on its own."
     },
     {
       "title": "Team",
-      "text": "Web, mobile and backend engineers plus QA, with a product lead who walks your referees through the bracket logic before it ships."
+      "text": "Web, mobile and backend engineers plus QA. A product lead walks your referees through the bracket logic before it ships."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, repositories, cloud accounts and IP, including all player, team and match data."
+      "text": "You own the code, repositories, cloud accounts and IP. That includes all player, team and match data."
     },
     {
       "title": "Game integrations",
-      "text": "Riot Games API, Steam Web API, start.gg and other publisher APIs, within each publisher's terms and rate limits, plus Discord and Twitch."
+      "text": "Riot Games API, Steam Web API, start.gg and other publisher APIs. We follow each publisher's terms and rate limits. We also add Discord and Twitch."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What We Bring to Esports Builds",
+    "title": "What Tournament Apps Get Wrong Under Pressure",
     "items": [
       {
         "title": "Bracket logic tested like payment logic",

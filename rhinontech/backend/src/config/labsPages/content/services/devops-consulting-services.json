@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Top DevOps Companies Fix Deploys First: Here Is How We Do It",
-    "intro": "If deploys mean SSH into a server and a held breath, you have a DevOps problem. We set up pipelines, infrastructure as code, monitoring and rollback so releases become routine. Our devops consulting strategy starts with your slowest, riskiest step and fixes that first.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "If a deploy means logging into a server and holding your breath, you have a DevOps problem. We set up automatic release steps, saved server setup, monitoring and rollback. Releases become routine. Our devops consulting strategy starts with your slowest, riskiest step.",
+    "ctaLabel": "Fix My Release Process",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Working CI/CD, infrastructure as code, monitoring and a runbook, committed to your repositories."
+      "text": "You get working CI/CD, which tests and ships code for you. You also get saved server setup, monitoring and a how-to guide. All of it lives in your repos."
     },
     {
       "title": "Who it is for",
-      "text": "Startups and SaaS teams without a dedicated platform engineer, and companies inheriting fragile cloud setups."
+      "text": "Startups and SaaS teams with no platform engineer. Also firms with a fragile cloud setup."
     },
     {
       "title": "Timeline",
-      "text": "A pipeline and monitoring baseline is a short fixed-scope project, and larger migrations are planned in phases."
+      "text": "A pipeline and monitoring baseline is a short, fixed project. Bigger moves come in phases."
     },
     {
       "title": "Team",
-      "text": "A DevOps engineer who knows AWS, containers and Terraform, paired with a backend developer for app changes."
+      "text": "A DevOps engineer who knows AWS, containers and Terraform. A backend developer helps with app changes."
     },
     {
       "title": "Ownership",
-      "text": "Cloud accounts, pipeline configuration, Terraform state and secrets stay under your control."
+      "text": "You keep control of cloud accounts, pipeline settings, Terraform state and secrets."
     },
     {
       "title": "Cloud and tooling",
-      "text": "Mostly AWS, with Docker, ECS or Kubernetes, Terraform, GitHub Actions, CloudWatch, Grafana and Sentry."
+      "text": "Mostly AWS. We use Docker, ECS or Kubernetes, Terraform, GitHub Actions, CloudWatch, Grafana and Sentry."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why teams bring us in",
+    "title": "What Deploys Look Like When Nobody Holds Their Breath",
     "items": [
       {
         "title": "We fix, not just advise",

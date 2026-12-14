@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "CRM Development Company for Sales Teams That Outgrew Manual Follow-Ups",
-    "intro": "Your reps should sell, not copy notes from email into HubSpot or chase a deal that went quiet two weeks ago. We build sales pipeline automation on top of your existing CRM, or a custom CRM when off-the-shelf tools no longer fit. Each automation drafts, routes and updates, and a rep approves anything a customer will see.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your reps should sell. They should not copy notes from email into HubSpot or chase a deal that went quiet two weeks ago. We build sales pipeline automation on top of your CRM. Or we build a custom CRM when off-the-shelf tools no longer fit. Each automation drafts, routes and updates. A rep approves anything a customer will see.",
+    "ctaLabel": "Map My Sales Follow-Ups",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Working automations for follow-ups, routing, deal hygiene and reporting, connected to your CRM, email and calendar, with logs of every action."
+      "text": "Working automations for follow-ups, routing, deal clean-up and reporting. They connect to your CRM, email and calendar. Every action is logged."
     },
     {
       "title": "Who it is for",
-      "text": "B2B sales teams of three to fifty reps, agencies and service firms, and founders still running sales automation for small business from a spreadsheet."
+      "text": "B2B sales teams with three to fifty reps, plus agencies and service firms. Also founders still running sales automation for small business from a spreadsheet."
     },
     {
       "title": "Timeline",
-      "text": "A single automation such as follow-up drafting usually goes live in 2 to 4 weeks. A full custom CRM build fits the 4 to 10 week MVP range."
+      "text": "One automation, such as follow-up drafting, usually goes live in 2 to 4 weeks. A full custom CRM build fits the 4 to 10 week MVP range."
     },
     {
       "title": "Team",
-      "text": "A backend engineer who knows CRM APIs, an AI engineer for drafting and classification, and a lead who sits in on your pipeline review."
+      "text": "A backend engineer who knows CRM APIs and an AI engineer for drafting and sorting. A lead sits in on your pipeline review."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "HubSpot, Salesforce, Pipedrive, Zoho CRM, Gmail, Outlook, Google Calendar, Calendly, Slack, Apollo and Stripe are the common ones."
+      "text": "The common ones are HubSpot, Salesforce, Pipedrive, Zoho CRM, Gmail, Outlook, Google Calendar, Calendly, Slack, Apollo and Stripe."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How our sales automations differ",
+    "title": "What Your Reps Should Never Do by Hand",
     "items": [
       {
         "title": "Approval gates on outbound",

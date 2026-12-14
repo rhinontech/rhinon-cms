@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Low Code Development Services on n8n, Make and Zapier",
-    "intro": "Most teams already run a few Zaps that nobody owns. We design, build and maintain workflows on n8n, Make and Zapier properly: versioned, monitored, with retries and alerts, and with custom code or an AI step only where a visual node cannot do the job.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most teams already run a few Zaps that nobody owns. We design, build and maintain workflows on n8n, Make and Zapier the proper way. They are versioned and monitored, with retries and alerts. We add custom code or an AI step only where a visual block cannot do the job.",
+    "ctaLabel": "Fix My Zapier Mess",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Production workflows on your automation platform, with documentation, error handling and a log of each run."
+      "text": "You get production workflows on your automation platform. They come with documentation, error handling and a log of each run."
     },
     {
       "title": "Who it is for",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "An automation engineer who knows the platforms and writes JavaScript or Python for custom nodes, with a lead reviewing design."
+      "text": "An automation engineer who knows the platforms and writes JavaScript or Python for custom steps. A lead reviews the design."
     },
     {
       "title": "Ownership",
-      "text": "Workflows live in your n8n instance or your Make and Zapier accounts, with exports in your repository."
+      "text": "Workflows live in your n8n instance or your Make and Zapier accounts. Exports are saved in your repository."
     },
     {
       "title": "Platforms",
-      "text": "n8n self-hosted or cloud, Make, Zapier, plus custom Node.js or Python services when a workflow outgrows them."
+      "text": "n8n self-hosted or cloud, Make and Zapier. When a workflow outgrows them, we add custom Node.js or Python services."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our Automations Last",
+    "title": "What Happens to Zaps Nobody Owns",
     "items": [
       {
         "title": "Every run logged",

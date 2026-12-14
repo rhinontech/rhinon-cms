@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "On Demand Food Delivery App Development Company: Customer, Rider and Restaurant Apps",
-    "intro": "Food delivery is a 40-minute promise with three parties and one hot bag. We build the customer app, the rider app, the restaurant tablet screen and the dispatch logic that ties them together, so orders reach the kitchen instantly and riders arrive when the food is ready, not ten minutes before.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Food delivery is a 40-minute promise with three parties and one hot bag. We build the customer app, the rider app, the restaurant tablet screen and the dispatch logic that ties them together. Orders reach the kitchen at once. Riders arrive when the food is ready, not ten minutes before.",
+    "ctaLabel": "Plan My Delivery App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "iOS and Android customer and rider apps, a restaurant order screen, an admin console for zones, fees and support, and the dispatch and payments backend."
+      "text": "iOS and Android apps for customers and riders. You also get a restaurant order screen, an admin console for zones, fees and support, and the dispatch and payments backend."
     },
     {
       "title": "Who it is for",
-      "text": "Delivery startups launching in a city or niche, restaurant groups and cloud kitchens that want their own ordering channel, and grocery or pharmacy delivery operators."
+      "text": "Delivery startups launching in a city or niche. Also restaurant groups and cloud kitchens that want their own ordering channel, and grocery or pharmacy delivery operators."
     },
     {
       "title": "Timeline",
-      "text": "A first release for one city zone usually ships in 8 to 10 weeks, with the rider app and restaurant screen built alongside the customer app."
+      "text": "A first release for one city zone usually ships in 8 to 10 weeks. We build the rider app and restaurant screen alongside the customer app."
     },
     {
       "title": "Team",
-      "text": "A tech lead who owns dispatch and real-time design, two mobile engineers, a backend engineer, and QA who test with devices in the field."
+      "text": "A tech lead who owns dispatch and real-time design, two mobile engineers and a backend engineer. QA tests with real devices in the field."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Real-time stack",
-      "text": "WebSockets for order state, background location for rider tracking, Google Maps Platform for routing and ETAs, and FCM and APNs for push."
+      "text": "WebSockets for order status and background location for rider tracking. Google Maps Platform for routes and arrival times. FCM and APNs for push alerts."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Delivery Operators Choose Us",
+    "title": "What Makes Delivery Apps Late or Cold",
     "items": [
       {
         "title": "Timing-first dispatch",

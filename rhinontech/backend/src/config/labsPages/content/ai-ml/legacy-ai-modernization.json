@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Legacy Application Modernization Services, One Module at a Time",
-    "intro": "Your core system works, but every change takes weeks, nobody wants to touch the billing module, and adding AI features looks impossible. We modernize it in slices: tests around current behavior, a new service beside the old one, traffic moved over gradually, and the old code removed only when the new path has proven itself.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your core system works, but every change takes weeks. Nobody wants to touch the billing module. Adding AI looks impossible. We upgrade it one slice at a time. We first add tests around today's behavior. Then we build the new piece beside the old one and move traffic over slowly. Old code goes only after the new path proves itself.",
+    "ctaLabel": "Plan My System Upgrade",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A code and architecture audit, a sequenced migration plan, and modernized modules running in production with CI/CD. Each slice ships with tests and documentation your team can maintain."
+      "text": "A review of your code and design, a step-by-step upgrade plan, and upgraded parts running live. Each slice ships with tests and notes your team can maintain."
     },
     {
       "title": "Who it is for",
-      "text": "Companies running business-critical apps on PHP 5, .NET Framework, older Java, Rails or AngularJS, and startups whose first codebase cannot keep up with the product. It fits teams that cannot afford downtime or a feature freeze."
+      "text": "Companies running key apps on PHP 5, .NET Framework, older Java, Rails or AngularJS. Also startups whose first codebase cannot keep up. It suits teams that cannot afford downtime or a feature freeze."
     },
     {
       "title": "Timeline",
-      "text": "The audit and plan take 2 or 4 weeks. The first module usually reaches production within 6 to 10 weeks, and the rest follow in planned slices."
+      "text": "The review and plan take 2 or 4 weeks. The first module usually goes live within 6 to 10 weeks. The rest follow in planned slices."
     },
     {
       "title": "Team",
-      "text": "A senior engineer who has read a lot of old code, one or two full-stack developers and a DevOps engineer for the pipeline and cloud move. Your developers pair with us so knowledge stays in-house."
+      "text": "A senior engineer who has read a lot of old code, one or two full-stack developers and a DevOps engineer. Your developers pair with us, so the knowledge stays with you."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Data migration",
-      "text": "Schema changes are additive and reversible, data is migrated with verification scripts, and old and new systems can read the same records during the transition."
+      "text": "Database changes are small and can be undone. We check migrated data with scripts. Old and new systems can read the same records during the switch."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Incremental Beats a Rewrite",
+    "title": "Why Rewrites Fail and Slices Work",
     "items": [
       {
         "title": "The business keeps running",

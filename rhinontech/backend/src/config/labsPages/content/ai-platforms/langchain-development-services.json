@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "LangChain Development Company for RAG and Tool-Calling Apps",
-    "intro": "LangChain gives you ready integrations for loaders, splitters, vector stores, retrievers and almost every model provider. We use it to build retrieval search, document pipelines and tool-calling features quickly, then make them production grade with tracing in LangSmith, evaluation sets and plain code where the abstraction gets in the way.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "LangChain gives you ready-made parts for search over documents and for most model providers. We use it to build document search and tool-using features fast. Then we make them solid with tracing in LangSmith and test sets. Where the library gets in the way, we write plain code.",
+    "ctaLabel": "Review My LangChain Plan",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A LangChain application in production: ingestion pipeline, retrieval, prompts and tools in your repository, LangSmith tracing, an evaluation set and an API or UI your users call."
+      "text": "A LangChain app running in production. Your repository holds the document intake, search, prompts and tools. You also get LangSmith tracing, a test set and an API or screen your users can use."
     },
     {
       "title": "Who it is for",
-      "text": "Product teams that need retrieval over their own documents or AI features that call tools, and LangChain for startups that built a prototype and now need it to hold up with real users."
+      "text": "Product teams that need AI search over their own documents, or features that call tools. Also LangChain for startups that built a prototype and now need it to hold up."
     },
     {
       "title": "Timeline",
-      "text": "A focused retrieval or tool-calling feature typically ships in 4 to 10 weeks. Rescuing an existing LangChain prototype often takes 3 to 6 weeks."
+      "text": "A focused search or tool feature typically ships in 4 to 10 weeks. Fixing an existing LangChain prototype often takes 3 to 6 weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer who owns chains, retrieval and evaluation, a backend developer for ingestion and APIs, and a frontend developer if there is a user interface."
+      "text": "An AI engineer, a backend developer for intake and APIs, and a frontend developer if you need a user interface."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets, LangSmith project, repositories and cloud accounts."
+      "text": "You own the code, prompts, test sets, LangSmith project, repositories and cloud accounts."
     },
     {
       "title": "Stack",
-      "text": "LangChain in Python or TypeScript, LangSmith for tracing and evals, pgvector or a managed vector store, and FastAPI or Node.js services on AWS."
+      "text": "LangChain in Python or TypeScript, with LangSmith for tracing and tests. We add pgvector or a managed vector store, and FastAPI or Node.js services on AWS."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Use LangChain Responsibly",
+    "title": "Where LangChain Prototypes Break in Production",
     "items": [
       {
         "title": "Pinned versions",

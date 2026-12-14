@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Anthropic Claude Development Company for Agents and Document Work",
-    "intro": "Claude is strong at reading long documents, following detailed instructions and calling tools in multi-step tasks. We build production features on it: agents that act inside your systems and pause for approval, contract and report analysis, and support drafting, served through the Anthropic API, Amazon Bedrock or Google Vertex AI.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Claude reads long documents well and follows detailed instructions. It can also use tools across many steps. We build production features on it. These include agents that act in your systems and pause for approval, contract and report review, and support drafting. We run them through the Anthropic API, Amazon Bedrock or Google Vertex AI.",
+    "ctaLabel": "Talk Through Claude Use Cases",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Claude-powered feature or agent in production, with prompts and tool definitions in version control, an evaluation set, logging of every call and a cost dashboard."
+      "text": "A Claude feature or agent running in production. Prompts and tool settings sit in version control. You also get a test set, a log of every call and a cost dashboard."
     },
     {
       "title": "Who it is for",
-      "text": "Software companies and SMBs that want to build on Claude for agents, document-heavy tasks or internal assistants. Typical Anthropic Claude use cases include contract review, support drafting, data extraction and code assistance."
+      "text": "Software companies and SMBs building on Claude. Typical Anthropic Claude use cases include contract review, support drafting, data extraction and code help."
     },
     {
       "title": "Timeline",
-      "text": "A focused Claude feature typically ships in 4 to 10 weeks. A prototype on your own data is usually ready for review in the first two weeks."
+      "text": "A focused Claude feature typically ships in 4 to 10 weeks. A prototype on your own data is usually ready for review in two weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer who owns prompts, tools and evaluation, plus a full-stack developer for the integration and screens. A tech lead reviews architecture and cost."
+      "text": "An AI engineer who owns prompts, tools and testing, and a full-stack developer for the integration and screens. A tech lead reviews design and cost."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets, repositories and the API or cloud accounts. We work with your keys, not ours."
+      "text": "You own the code, prompts, test sets, repositories and the API or cloud accounts. We use your keys, not ours."
     },
     {
       "title": "Model access",
-      "text": "We use the Anthropic API directly, or Claude through Amazon Bedrock or Google Vertex AI when you need it inside your existing cloud account, region and billing."
+      "text": "We use the Anthropic API directly. Or we use Claude through Amazon Bedrock or Google Vertex AI, so it stays in your cloud account, region and billing."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Build on Claude",
+    "title": "What Changes When You Build on Claude",
     "items": [
       {
         "title": "Evaluation before launch",

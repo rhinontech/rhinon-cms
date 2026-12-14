@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Generated Code Cleanup for Apps That Got Real Users",
-    "intro": "You built it fast with Cursor, Lovable, Bolt or Replit, and people are signing up. Now the Supabase keys are in the browser, row-level security is off and every fix breaks something else. Our vibe coding cleanup keeps what works and repairs what will hurt you.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You built it fast with Cursor, Lovable, Bolt or Replit, and people are signing up. Now your Supabase keys sit in the browser. Row-level security is off. Every fix breaks something else. Our vibe coding cleanup keeps what works and fixes what will hurt you.",
+    "ctaLabel": "Get My Prototype Checked",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A written audit, a vibe coded app security audit with ranked fixes, the fixes themselves, tests on critical flows, CI/CD and a codebase a hired developer can work in."
+      "text": "A written audit, a vibe coded app security audit with fixes ranked by risk, and the fixes themselves. You also get tests on key flows, automated deploys and code a hired developer can work in."
     },
     {
       "title": "Who it is for",
@@ -40,15 +40,15 @@
     },
     {
       "title": "Timeline",
-      "text": "The audit takes days; urgent security fixes follow immediately, and broader cleanup runs over a few weekly cycles."
+      "text": "The audit takes days. Urgent security fixes follow right away. Wider cleanup runs over a few weekly cycles."
     },
     {
       "title": "Team",
-      "text": "A senior full-stack engineer who reads the whole codebase, with a second engineer for tests and infrastructure."
+      "text": "A senior full-stack engineer who reads the whole codebase, plus a second engineer for tests and infrastructure."
     },
     {
       "title": "Ownership",
-      "text": "All work lands in your repository through pull requests you can review, in your hosting accounts."
+      "text": "All work lands in your repository as pull requests you can review. It runs in your hosting accounts."
     },
     {
       "title": "Stack",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Founders Bring Us Their Prototypes",
+    "title": "What AI Coding Tools Quietly Leave Behind",
     "items": [
       {
         "title": "No judgement, no forced rewrite",

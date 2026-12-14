@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "MVP in Software: Ship the Smallest Version That Tests Your Bet",
-    "intro": "An MVP is not a cheaper version of the full product. It is the smallest piece of software that tells you whether people will use, pay for or come back to your idea. We help you cut the scope to that piece, build it in 4 to 10 weeks, and put it in front of real users.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "An MVP is not a cheaper version of the full product. It is the smallest piece of software that shows whether people will use it, pay for it or come back. We help you cut the scope to that piece. We build it in 4 to 10 weeks and put it in front of real users.",
+    "ctaLabel": "Talk Through Your MVP",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A live web or mobile app covering one core workflow, with sign-up, the key screens, an admin view, analytics events and a production deploy."
+      "text": "You get a live web or mobile app that covers one core workflow. It has sign-up, the key screens, an admin view, analytics and a production deploy."
     },
     {
       "title": "Who it is for",
-      "text": "Founders before or just after a first funding round, and SaaS teams testing a new product line before committing a full squad."
+      "text": "Founders before or just after a first funding round. Also SaaS teams testing a new product line before they commit a full squad."
     },
     {
       "title": "Timeline",
-      "text": "Typically 4 to 10 weeks from signed scope to launch, depending on platforms and integrations."
+      "text": "Typically 4 to 10 weeks from signed scope to launch. It depends on platforms and integrations."
     },
     {
       "title": "Team",
-      "text": "A lead engineer, one or two developers and a designer for the first weeks, sized to the scope."
+      "text": "You get a lead engineer, one or two developers and a designer for the first weeks. We size the team to the scope."
     },
     {
       "title": "Ownership",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Founders Build Their MVP With Us",
+    "title": "The Parts of an MVP Most Teams Get Wrong",
     "items": [
       {
         "title": "We cut scope with you",

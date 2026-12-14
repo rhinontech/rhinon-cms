@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Django Developers for Hire Who Know the ORM and the Admin",
-    "intro": "Our Django engineers build APIs with Django REST Framework, design models and migrations that survive production data, and run background work on Celery. They join your repository and standups and pick up real tickets in week one, from $23 per hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your Django backlog starts moving in week one. Our engineers build APIs with Django REST Framework. They design models and migrations that survive real data. They run background work on Celery. They join your repository and standups from $23 per hour.",
+    "ctaLabel": "Meet a Django Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Django engineer working inside your codebase and process, shipping tested pull requests."
+      "text": "A Django engineer who works inside your codebase and process. They ship tested pull requests."
     },
     {
       "title": "Who it is for",
-      "text": "Startups and SaaS teams with Python backends, and companies maintaining older Django apps."
+      "text": "Startups and SaaS teams with Python backends. Also companies that maintain older Django apps."
     },
     {
       "title": "Timeline",
-      "text": "Candidates are usually proposed within days, and the engineer opens a first pull request in week one."
+      "text": "We usually propose candidates within days. The engineer opens a first pull request in week one."
     },
     {
       "title": "Team",

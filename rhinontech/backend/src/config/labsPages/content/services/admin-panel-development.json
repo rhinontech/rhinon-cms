@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Order Management System, CMS or Admin Panel: The Back Office Behind Your Product",
-    "intro": "Customers see your app. Your team lives in the admin panel: finding a user, fixing an order, issuing a refund, publishing content, approving a payout. When that panel is a pile of database queries and one engineer's scripts, support slows down and mistakes go unlogged. We build the back office as a real product, with roles, approvals and an audit trail.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Customers see your app. Your team lives in the admin panel. They find a user, fix an order, issue a refund, publish content and approve a payout. When that panel is a pile of database queries and one engineer's scripts, support slows down and mistakes go unlogged. We build the back office as a real product, with roles, approvals and an audit trail.",
+    "ctaLabel": "Plan My Admin Panel",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A secure admin panel connected to your product's database and APIs, covering users, orders, content, settings and reports, with roles and a full audit log."
+      "text": "You get a secure admin panel linked to your product's database and APIs. It covers users, orders, content, settings and reports. It has roles and a full audit log."
     },
     {
       "title": "Who it is for",
-      "text": "Founders whose engineers are still answering support requests with SQL, marketplaces and ecommerce teams managing orders and sellers, and SaaS companies that need a proper operator console."
+      "text": "Founders whose engineers still answer support requests with SQL. Also marketplaces and ecommerce teams managing orders and sellers, and SaaS firms that need a proper operator console."
     },
     {
       "title": "Timeline",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "A tech lead who reads your existing data model, a full-stack engineer and a designer who works with your support and ops staff."
+      "text": "You get a tech lead who reads your data model, a full-stack engineer and a designer who works with your support and ops staff."
     },
     {
       "title": "Ownership",
-      "text": "You own the code and it lives in your repositories and cloud account, next to the product it manages."
+      "text": "You own the code. It lives in your repositories and cloud account, next to the product it manages."
     },
     {
       "title": "Access control",
-      "text": "Role and permission sets per team, SSO for staff, IP or device restrictions for sensitive roles, and session timeouts."
+      "text": "Each team gets its own roles and permissions. Staff sign in with SSO. Sensitive roles can be limited by IP or device, and sessions time out."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Admin Panels Hold Up",
+    "title": "What Goes Wrong When the Back Office Is Just SQL Scripts",
     "items": [
       {
         "title": "Business rules respected",

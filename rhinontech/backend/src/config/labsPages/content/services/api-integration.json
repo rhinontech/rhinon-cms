@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "ERP Integration Consultant and API Engineers in One Team",
-    "intro": "When orders are retyped from the CRM into the ERP and invoices are matched by hand, the problem is not your staff. It is that your systems do not talk. We connect them with integrations that retry on failure, reconcile every night and tell someone when a record will not sync, and we handle custom api development when the system you need does not expose one.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Orders get retyped from the CRM into the ERP. Invoices are matched by hand. The problem is not your staff. Your systems do not talk to each other. We connect them with integrations that retry on failure and reconcile every night. They tell someone when a record will not sync. We also handle custom api development when the system you need has no API.",
+    "ctaLabel": "Map My System Connections",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Production integrations between your business systems, a sync monitor showing every job and error, reconciliation reports, and documented APIs for anything we build."
+      "text": "Working links between your business systems. A sync monitor that shows every job and error. Reconciliation reports. And documented APIs for anything we build."
     },
     {
       "title": "Who it is for",
-      "text": "Operations-heavy SMBs running separate CRM, ERP, accounting and ecommerce tools, and SaaS companies that need integrations their customers keep asking for."
+      "text": "Operations-heavy SMBs running separate CRM, ERP, accounting and ecommerce tools. Also SaaS companies whose customers keep asking for integrations."
     },
     {
       "title": "Timeline",
-      "text": "A single two-system integration usually takes 3 to 6 weeks. Multi-system programs ship one flow at a time, starting with the one that costs the most manual work."
+      "text": "One link between two systems usually takes 3 to 6 weeks. Bigger programs ship one flow at a time. We start with the one that costs the most manual work."
     },
     {
       "title": "Team",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Integrations Keep Working",
+    "title": "What Makes Integrations Quietly Fail",
     "items": [
       {
         "title": "Code, not only connectors",

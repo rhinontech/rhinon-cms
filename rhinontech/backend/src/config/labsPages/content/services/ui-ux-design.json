@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "UI Design for Mobile App Teams Who Need Screens Developers Can Build",
-    "intro": "Good-looking screens are not the hard part. The hard part is a design that covers the empty states, the errors, the slow network and the second-time user, and that engineers can build without guessing. Our designers sit next to our developers, so every screen we hand over has already been checked against how it will be built.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Good-looking screens are not the hard part. The hard part is a design that covers empty states, errors, slow networks and the second-time user. Engineers must be able to build it without guessing. Our designers sit next to our developers. So each screen we hand over has already been checked against how it will be built.",
+    "ctaLabel": "Review My App Screens",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "User flows, wireframes, high-fidelity screens, a clickable prototype, usability test notes and a component library in Figma."
+      "text": "User flows, wireframes and finished screens. You also get a clickable prototype, notes from usability tests and a component library in Figma."
     },
     {
       "title": "Who it is for",
-      "text": "Founders preparing to build or raise, and SaaS teams whose product works but confuses new users."
+      "text": "Founders preparing to build or raise. Also SaaS teams whose product works but confuses new users."
     },
     {
       "title": "Timeline",
-      "text": "Design for a focused first release usually runs a few weeks ahead of development, then continues sprint by sprint."
+      "text": "Design for a focused first release usually runs a few weeks ahead of development. Then it continues sprint by sprint."
     },
     {
       "title": "Team",
-      "text": "A product designer with a front-end engineer reviewing feasibility, and a product lead running user sessions."
+      "text": "A product designer, with a front-end engineer who checks what can be built. A product lead runs the user sessions."
     },
     {
       "title": "Ownership",
-      "text": "Figma files, design system and research notes are yours, kept in your workspace."
+      "text": "Figma files, the design system and research notes are yours. They stay in your workspace."
     },
     {
       "title": "Strategy",
-      "text": "Our ui ux design strategy ties each screen to a user task and a metric, such as sign-up completion or time to first report."
+      "text": "Our ui ux design strategy ties each screen to a user task and a goal. Examples are sign-up completion or time to first report."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Designs Survive Development",
+    "title": "What Gets Lost Between Design and Build",
     "items": [
       {
         "title": "Designers work with engineers",

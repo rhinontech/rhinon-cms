@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Ecommerce Mobile App Development Company for Retail and D2C Brands",
-    "intro": "Your storefront probably works. What hurts is everything behind it: stock that is wrong in one channel, returns handled in a spreadsheet, and a mobile app that is just the website in a wrapper. We build native shopping apps, custom Shopify app development, and the back-office tools that keep orders, stock and refunds in step.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your storefront probably works. What hurts is everything behind it. Stock is wrong in one channel. Returns live in a spreadsheet. The mobile app is just the website in a wrapper. We build native shopping apps and custom Shopify app development. We also build the back-office tools that keep orders, stock and refunds in step.",
+    "ctaLabel": "Plan My Shopping App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A shopping app on iOS and Android, the admin and integration work behind it, and an ecommerce operations dashboard for your ops team."
+      "text": "You get a shopping app on iOS and Android, the admin and integration work behind it, and an ecommerce operations dashboard for your ops team."
     },
     {
       "title": "Who it is for",
-      "text": "D2C brands, multi-store retailers and commerce startups that have outgrown themes and plugins but do not want to replatform."
+      "text": "D2C brands, multi-store retailers and commerce startups that have outgrown themes and plugins but do not want to change platforms."
     },
     {
       "title": "Timeline",
-      "text": "A focused shopping app or Shopify app ships in 4 to 10 weeks. Inventory and order integrations across several channels take longer and are scoped in discovery."
+      "text": "A focused shopping app or Shopify app ships in 4 to 10 weeks. Stock and order links across several channels take longer. We scope them in discovery."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a React Native engineer, a backend engineer for integrations, a designer for the first weeks, and QA on real devices."
+      "text": "A tech lead, a React Native engineer and a backend engineer for integrations. A designer joins for the first weeks, and QA tests on real phones."
     },
     {
       "title": "Ownership",
-      "text": "App store listings, Shopify Partner app, repositories and cloud accounts are created in your name from day one."
+      "text": "App store listings, the Shopify Partner app, repositories and cloud accounts are set up in your name from day one."
     },
     {
       "title": "Platforms",
-      "text": "Shopify, Shopify Plus, WooCommerce, BigCommerce and headless setups, plus Stripe, Razorpay, Klaviyo and common 3PL APIs."
+      "text": "Shopify, Shopify Plus, WooCommerce, BigCommerce and headless setups. Also Stripe, Razorpay, Klaviyo and common 3PL APIs."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Retail Teams Work With Us",
+    "title": "The Back-Office Gaps Behind a Working Storefront",
     "items": [
       {
         "title": "Inventory first",

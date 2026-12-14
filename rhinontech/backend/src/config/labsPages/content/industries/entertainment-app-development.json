@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Media and Entertainment Software Development",
-    "intro": "We build the software behind streaming catalogs, live event apps, fan communities and creator tools. That means encoding pipelines, subscription billing, rights windows by territory and players that recover when the network drops. You keep the code, the cloud account and the content metadata.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build the software behind streaming catalogs, live event apps, fan communities and creator tools. That means video processing, subscription billing and rights that differ by country. It also means players that recover when the network drops. You keep the code, the cloud account and the content data.",
+    "ctaLabel": "Plan My Streaming Product",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A web, mobile or TV app plus the admin console your content team uses to upload, schedule and publish, with source code and infrastructure handed over."
+      "text": "You get a web, mobile or TV app and the admin console your content team uses to upload, schedule and publish. Source code and infrastructure are handed over."
     },
     {
       "title": "Who it is for",
-      "text": "Media startups, independent studios, event promoters and creator businesses launching an entertainment platform or replacing a white-label app they have outgrown."
+      "text": "Media startups, independent studios, event promoters and creator businesses. Also teams replacing a white-label app they have outgrown."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP, such as a subscription video app with a catalog, player and paywall, typically ships in 4 to 10 weeks. Smart TV apps and live streaming extend that and are scoped separately."
+      "text": "A focused MVP usually ships in 4 to 10 weeks. One example is a subscription video app with a catalog, player and paywall. Smart TV apps and live streaming add time and are scoped apart."
     },
     {
       "title": "Team",
-      "text": "Mobile, web and backend engineers with QA who test on real devices, led by a product lead who runs the weekly demos."
+      "text": "Mobile, web and backend engineers, with QA who test on real devices. A product lead runs the weekly demos."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Streaming stack",
-      "text": "AWS Elemental MediaConvert or Mux for encoding, CloudFront for delivery, and Widevine and FairPlay DRM through a multi-DRM provider when your licences require it."
+      "text": "We use AWS Elemental MediaConvert or Mux to prepare video, and CloudFront to deliver it. When your licenses require it, we add Widevine and FairPlay copy protection."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How We Approach Media Products",
+    "title": "What Separates a Media App From a Video Player",
     "items": [
       {
         "title": "Playback tested on real devices",

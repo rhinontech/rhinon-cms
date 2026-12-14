@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Enterprise RAG Development Services for Answers Your Teams Can Verify",
-    "intro": "Retrieval is the hard half of RAG. Your answers are only as good as the passages the system finds, and only as safe as the permissions it respects. We build retrieval over your real document estate, mirror who can see what, cite every answer and measure retrieval quality before anyone asks a question in production.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Finding the right passage is the hard half of RAG, which is AI that answers from your own documents. Answers are only as good as what the system finds. They are only as safe as the access rules it follows. We build it over your real files, copy who can see what, and cite every answer. We test the search before anyone uses it.",
+    "ctaLabel": "Plan My Company Search Bot",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Connectors to your sources, a parsing and indexing pipeline, a retrieval API with permission filters, an answer interface with citations and a retrieval test suite."
+      "text": "You get connections to your document sources and a system that reads and indexes them. You get a search service that respects who can see what, and an answer screen with citations. You also get a test suite for search quality."
     },
     {
       "title": "Who it is for",
-      "text": "Companies with knowledge spread across SharePoint, Confluence, Google Drive and databases, and SaaS vendors adding search-and-answer over their customers' content."
+      "text": "Companies with knowledge spread across SharePoint, Confluence, Google Drive and databases. Also SaaS vendors who want search-and-answer over their customers' content."
     },
     {
       "title": "Timeline",
-      "text": "A first set of sources with a working answer interface usually ships in 4 to 10 weeks. More sources follow one connector at a time."
+      "text": "A first set of sources with a working answer screen usually ships in 4 to 10 weeks. More sources follow, one connector at a time."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a data engineer for connectors and parsing, and an AI engineer who owns chunking, ranking and the test suite."
+      "text": "A tech lead runs the build. A data engineer handles connectors and file reading. An AI engineer owns how documents are split and ranked, and the tests."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Sources",
-      "text": "SharePoint, OneDrive, Confluence, Google Drive, Notion, Jira, S3 buckets, PostgreSQL and custom APIs."
+      "text": "We connect to SharePoint, OneDrive, Confluence, Google Drive, Notion, Jira, S3 buckets, PostgreSQL and custom APIs."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our RAG systems give usable answers",
+    "title": "What Decides Whether a Company Answer Bot Gets Trusted",
     "items": [
       {
         "title": "Retrieval tested separately",

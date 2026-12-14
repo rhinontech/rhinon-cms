@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Logistics Software Development Services for Fleets, Warehouses and Dispatch",
-    "intro": "Logistics runs on exceptions: a truck stuck at a gate, a pallet scanned to the wrong bay, a driver who cannot find the dock. We build dispatch boards, driver apps and warehouse tools that surface those exceptions early, plus supply chain automation software that handles the routine paperwork so your planners can deal with the problems.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Logistics runs on exceptions. A truck is stuck at a gate. A pallet is scanned to the wrong bay. A driver cannot find the dock. We build dispatch boards, driver apps and warehouse tools that show those problems early. Our supply chain automation software handles routine paperwork, so planners can deal with what matters.",
+    "ctaLabel": "Plan My Dispatch Tools",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Web and mobile tools for dispatchers, drivers and warehouse staff, integrations with your telematics and carriers, and logistics dashboard development for managers."
+      "text": "You get web and mobile tools for dispatchers, drivers and warehouse staff. They link to your telematics and carriers. Managers get logistics dashboard development for a live view."
     },
     {
       "title": "Who it is for",
-      "text": "Regional carriers, 3PLs, last-mile delivery operators and shippers with their own fleets who are running operations on spreadsheets, WhatsApp and an aging TMS."
+      "text": "Regional carriers, 3PLs, last-mile operators and shippers with their own fleets. You may be running on spreadsheets, WhatsApp and an aging TMS."
     },
     {
       "title": "Timeline",
-      "text": "A driver app with proof of delivery, or a dispatch board on top of existing data, typically ships in 6 to 10 weeks. Warehouse systems take longer and are phased."
+      "text": "A driver app with proof of delivery, or a dispatch board on your existing data, usually ships in 6 to 10 weeks. Warehouse systems take longer and come in phases."
     },
     {
       "title": "Team",
-      "text": "A tech lead who maps your operational flows, a mobile engineer, a backend engineer for integrations, and QA who tests on rugged and budget Android devices."
+      "text": "A tech lead maps your operations. A mobile engineer, a backend engineer for integrations, and QA who tests on rugged and budget Android phones."
     },
     {
       "title": "Ownership",
-      "text": "All code, repositories, cloud accounts and integration credentials are yours, including the device management setup for your drivers' phones."
+      "text": "All code, repositories, cloud accounts and integration logins are yours. That includes the setup that manages your drivers' phones."
     },
     {
       "title": "Integrations",
-      "text": "Samsara and Geotab telematics, Google Maps Platform routing, EDI 204 and 214 messages, carrier and courier APIs, and ERPs such as NetSuite, SAP Business One or Tally."
+      "text": "We connect Samsara and Geotab, Google Maps routing, EDI 204 and 214 messages, and carrier and courier APIs. We also connect ERPs such as NetSuite, SAP Business One or Tally."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What We Do Differently",
+    "title": "The Exceptions That Break Most Logistics Software",
     "items": [
       {
         "title": "Offline by default",

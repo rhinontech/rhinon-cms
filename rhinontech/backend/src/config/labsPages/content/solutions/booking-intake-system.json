@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Appointment Booking Software Built Around Your Intake Rules",
-    "intro": "Off-the-shelf schedulers break when bookings depend on staff skills, rooms, travel time or answers to intake questions. We build service booking software that checks those rules, takes a deposit, collects the right documents and drops a clean record into your CRM.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Off-the-shelf schedulers break when a booking depends on staff skills, rooms, travel time or intake answers. We build service booking software that checks those rules. It takes a deposit, collects the right documents and puts a clean record into your CRM.",
+    "ctaLabel": "Plan My Booking System",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A branded booking flow, intake forms, a staff calendar, reminders by email and SMS, and an admin screen to manage services, hours and rules."
+      "text": "You get a branded booking flow, intake forms and a staff calendar. Reminders go out by email and SMS. An admin screen manages services, hours and rules."
     },
     {
       "title": "Who it is for",
-      "text": "Healthcare software vendors, consultancies, trades, studios and SaaS products that need scheduling built into their own app rather than an embedded widget."
+      "text": "Healthcare software vendors, consultancies, trades and studios. Also SaaS products that need scheduling built into their own app, not an embedded widget."
     },
     {
       "title": "Timeline",
-      "text": "A focused booking and intake build typically ships in 4 to 10 weeks, depending on integrations and rule complexity."
+      "text": "A focused booking and intake build typically ships in 4 to 10 weeks. It depends on integrations and how complex the rules are."
     },
     {
       "title": "Team",
-      "text": "A full-stack lead, a frontend engineer focused on the booking flow, and QA who tests time zones and edge cases."
+      "text": "You get a full-stack lead, a frontend engineer for the booking flow, and QA who tests time zones and edge cases."
     },
     {
       "title": "Ownership",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why a Custom Build Beats Another Plugin",
+    "title": "When Another Scheduling Plugin Stops Being Enough",
     "items": [
       {
         "title": "Rules in data, not code",

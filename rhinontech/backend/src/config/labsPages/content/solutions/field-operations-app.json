@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Field Operations App for Crews Who Work Where Signal Drops",
-    "intro": "Technicians and inspectors should not fill a paper form in a basement and retype it at the office. We build a field worker mobile app that shows the day's jobs, guides each inspection or checklist, captures photos and signatures offline, and syncs everything to the office the moment a connection returns.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Technicians and inspectors should not fill a paper form in a basement and retype it at the office. We build a field worker mobile app that shows the day's jobs and guides each inspection or checklist. It captures photos and signatures offline. It syncs to the office the moment a connection returns.",
+    "ctaLabel": "Plan My Field App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "iOS and Android apps for field staff, an office web dashboard for dispatch and review, offline sync, PDF reports and integrations with your back-office systems."
+      "text": "iOS and Android apps for field staff. A web dashboard for dispatch and review. Offline sync, PDF reports and links to your back-office systems."
     },
     {
       "title": "Who it is for",
-      "text": "HVAC, plumbing and electrical contractors, construction and ConTech firms, inspection companies and SaaS vendors adding a mobile app for their users' field teams."
+      "text": "HVAC, plumbing and electrical contractors, construction and ConTech firms, and inspection companies. Also SaaS vendors adding a mobile app for their users' field teams."
     },
     {
       "title": "Timeline",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why our field apps hold up on real job sites",
+    "title": "What Happens to Paperwork in a Basement",
     "items": [
       {
         "title": "Sync tested in bad conditions",

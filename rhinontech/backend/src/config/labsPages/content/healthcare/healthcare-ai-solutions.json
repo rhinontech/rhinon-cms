@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Healthcare AI Services That Stop for a Human Sign-Off",
-    "intro": "Healthcare AI earns trust when it drafts and a person decides. We build AI features into HealthTech products and back offices: referral and fax extraction, care team inbox triage, patient question assistants. Each one acts, then pauses at an approval gate before anything is written to a chart, sent to a patient or billed.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Healthcare AI earns trust when it drafts and a person decides. We build AI features for HealthTech products and back offices. Examples are referral and fax reading, care team inbox sorting and patient question assistants. Each one pauses for approval before it writes to a chart, messages a patient or bills anyone.",
+    "ctaLabel": "Map My Healthcare AI Use Case",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working AI feature in your product or operations, with its prompts, retrieval pipeline, evaluation set, review screen and monitoring dashboard. All of it runs in your cloud account."
+      "text": "A working AI feature in your product or operations. You get its prompts, document search, test set, review screen and monitoring dashboard. All of it runs in your cloud account."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS vendors adding AI to an existing product, and digital health operators with document-heavy back offices. You need a workflow with enough volume to justify automation."
+      "text": "HealthTech SaaS vendors adding AI to an existing product, and digital health operators with paper-heavy back offices. You need a workflow with enough volume to justify automation."
     },
     {
       "title": "Timeline",
-      "text": "A single automation usually goes from discovery to a supervised pilot in a few weeks. Wider rollout follows once the evaluation numbers and reviewer feedback hold up."
+      "text": "One automation usually goes from discovery to a supervised pilot in a few weeks. A wider rollout follows once test results and reviewer feedback hold up."
     },
     {
       "title": "Team",
-      "text": "An AI engineer, a backend engineer and a QA engineer who builds the evaluation set with your clinical or ops lead. A product lead runs the weekly demo."
+      "text": "An AI engineer, a backend engineer and a QA engineer. The QA engineer builds the test set with your clinical or operations lead. A product lead runs the weekly demo."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets and cloud accounts. Model provider accounts are opened in your name."
+      "text": "You own the code, prompts, test sets and cloud accounts. Model provider accounts are opened in your name."
     },
     {
       "title": "Model choice",
-      "text": "We work with Claude, OpenAI and Gemini, often through AWS Bedrock, Azure OpenAI or Vertex AI so data stays in your cloud agreement. The model is picked per task on evaluation results, not brand."
+      "text": "We work with Claude, OpenAI and Gemini, often through AWS Bedrock, Azure OpenAI or Vertex AI. That keeps data inside your cloud agreement. We pick the model for each task based on test results, not brand."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How we keep healthcare AI safe to ship",
+    "title": "What Changes When the AI Waits for a Human",
     "items": [
       {
         "title": "People confirm important writes",

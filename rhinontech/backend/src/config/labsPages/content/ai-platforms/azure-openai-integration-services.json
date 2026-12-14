@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Azure OpenAI Development Company for Teams Already on Azure",
-    "intro": "Your data, identity and billing already live in Azure, so your GPT features should too. We build Azure OpenAI solutions that run inside your subscription, sit behind private endpoints, authenticate through Entra ID and show up on the same invoice your finance team already reviews.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your data, sign-ins and billing already live in Azure. Your GPT features should live there too. We build Azure OpenAI solutions inside your own subscription. They sit behind private endpoints and use Entra ID to sign people in. The cost shows up on the invoice your finance team already reviews.",
+    "ctaLabel": "Plan My Azure OpenAI Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working Azure OpenAI feature in your product or back office, with infrastructure as code, evaluation sets and a runbook. Deployments, networking and monitoring are all defined in Bicep or Terraform."
+      "text": "You get a working Azure OpenAI feature in your product or back office. It comes with setup scripts, test sets and a runbook. Bicep or Terraform defines the deployments, networking and monitoring."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies and SMBs with an Azure enterprise agreement, Microsoft 365 data, or customers who ask where their prompts are processed."
+      "text": "SaaS companies and SMBs with an Azure agreement or Microsoft 365 data. Also teams whose customers ask where prompts are processed."
     },
     {
       "title": "Timeline",
-      "text": "A focused first feature, such as document Q&A over SharePoint, typically ships in 4 to 10 weeks. A 2 or 4 week discovery workshop comes first if the scope is unclear."
+      "text": "A focused first feature, like document Q&A over SharePoint, typically ships in 4 to 10 weeks. If the scope is unclear, a 2 or 4 week discovery workshop comes first."
     },
     {
       "title": "Team",
-      "text": "A lead engineer who knows Azure networking and identity, plus a full-stack or Python developer. Weekly demos happen on a staging resource group."
+      "text": "You get a lead engineer who knows Azure networking and sign-in, plus a full-stack or Python developer. Weekly demos run on a staging resource group."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the repositories, the Azure resources and the prompts. We work through role assignments you grant and can remove at any time."
+      "text": "You own the code, repositories, Azure resources and prompts. We work through role assignments you grant and can remove at any time."
     },
     {
       "title": "Region and models",
-      "text": "Model availability differs by Azure region and deployment type, so we confirm the exact model versions in your target region before committing to a design."
+      "text": "Models differ by Azure region and deployment type. We confirm the exact model versions in your region before we settle the design."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Bring Us Their Azure OpenAI Work",
+    "title": "Where Azure OpenAI Projects Get Stuck on Day Two",
     "items": [
       {
         "title": "Infrastructure as code from week one",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "On-Demand Application Development: Customer, Provider and Admin Apps",
-    "intro": "Every on-demand business runs three products at once: a customer app, a provider or rider app, and an operations console. We build all three around a dispatch engine, live location and split payments. Our on demand app development services start with the matching rules that decide who gets each job.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Every on-demand business runs three products at once. There is a customer app, a provider or rider app, and an operations console. We build all three around a dispatch engine, live location and split payments. Our on demand app development services start with the rules that decide who gets each job.",
+    "ctaLabel": "Plan My On-Demand App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Customer and provider mobile apps, an operations dashboard, a dispatch service and payment flows, deployed in your accounts."
+      "text": "You get customer and provider mobile apps, an operations dashboard, a dispatch service and payment flows. All of it runs in your accounts."
     },
     {
       "title": "Who it is for",
-      "text": "Founders launching delivery, home services, laundry, mobility or content-on-demand businesses, and operators replacing a white-label app."
+      "text": "Founders launching delivery, home services, laundry, rides or content-on-demand businesses. Also operators replacing a white-label app."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP for one city or service category typically ships in 4 to 10 weeks."
+      "text": "A focused MVP for one city or one service type typically ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A mobile lead in React Native or Flutter, a backend engineer for dispatch and payments, and a designer for three user types."
+      "text": "You get a mobile lead in React Native or Flutter and a backend engineer for dispatch and payments. A designer covers three kinds of users."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Google Maps or Mapbox, Stripe Connect or Razorpay, Twilio for masked calls and SMS, and Firebase for push notifications."
+      "text": "We use Google Maps or Mapbox, Stripe Connect or Razorpay, Twilio for masked calls and SMS, and Firebase for push alerts."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why on-demand founders build with us",
+    "title": "Who Gets the Job? The Rule Every On-Demand App Needs First",
     "items": [
       {
         "title": "Operations first",

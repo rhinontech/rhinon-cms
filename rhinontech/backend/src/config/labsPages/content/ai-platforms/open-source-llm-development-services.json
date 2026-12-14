@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Open Source LLM Development Company for Private Deployments",
-    "intro": "Some data cannot leave your network, and some products cannot depend on another company's pricing page. We build open source LLM solutions on models like Llama, Mistral, Qwen, Gemma and gpt-oss, running in your VPC or data centre, fine-tuned on your data and served behind an API your team controls.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Some data cannot leave your network. Some products cannot depend on another company's price list. We build open source LLM solutions on models like Llama, Mistral, Qwen, Gemma and gpt-oss. They run in your VPC or data centre, tuned on your data, behind an API your team controls.",
+    "ctaLabel": "Plan My Self-Hosted LLM",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A selected and, where useful, fine-tuned open model, a serving stack with autoscaling and monitoring, and an OpenAI-compatible API for your apps."
+      "text": "You get a chosen and, where useful, fine-tuned open model. You also get a serving setup with autoscaling and monitoring, and an OpenAI-compatible API for your apps."
     },
     {
       "title": "Who it is for",
-      "text": "Companies with strict data residency needs, high and steady request volumes, offline or on-premise requirements, or a product that ships a model to customers."
+      "text": "Companies with strict data residency needs or high, steady request volumes. Also teams with offline or on-premise needs, or a product that ships a model to customers."
     },
     {
       "title": "Timeline",
-      "text": "A private deployment of an existing model for one use case typically takes 4 to 10 weeks, including load testing. Fine-tuning adds data preparation time."
+      "text": "A private deployment of an existing model for one use case typically takes 4 to 10 weeks, including load testing. Fine-tuning adds time to prepare data."
     },
     {
       "title": "Team",
-      "text": "An ML engineer for model selection and fine-tuning and an infrastructure engineer for GPUs, serving and monitoring."
+      "text": "You get an ML engineer for model choice and fine-tuning, and an infrastructure engineer for GPUs, serving and monitoring."
     },
     {
       "title": "Ownership",
-      "text": "Fine-tuned weights, adapters, training data, serving configs and cloud accounts are yours, subject to each base model's license."
+      "text": "Fine-tuned weights, adapters, training data, settings and cloud accounts are yours. Each base model's license still applies."
     },
     {
       "title": "Hardware",
-      "text": "We size for AWS GPU instances, your own servers, or Apple silicon and CPUs for small models at the edge."
+      "text": "We size for AWS GPU instances or your own servers. For small models at the edge, we use Apple silicon and CPUs."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Self-Host With Us",
+    "title": "When Renting a Model Stops Making Sense",
     "items": [
       {
         "title": "Straight advice on build versus buy",

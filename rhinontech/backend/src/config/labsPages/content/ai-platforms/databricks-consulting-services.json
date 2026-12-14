@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Databricks Development Company for Lakehouse and AI Builds",
-    "intro": "You bought Databricks for Spark, notebooks and one place for data and models. Then the workspace filled with orphaned clusters, ad hoc notebooks and a DBU bill nobody can explain. We design Databricks solutions with Delta tables, Unity Catalog permissions and jobs that run on a schedule, then build AI on top.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You bought Databricks to keep data and models in one place. Now the workspace is full of unused clusters and loose notebooks. Nobody can explain the bill. We design Databricks solutions with Delta tables, Unity Catalog permissions and scheduled jobs. Then we build AI on top.",
+    "ctaLabel": "Tidy My Databricks Setup",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Production pipelines in Delta Lake, a Unity Catalog setup with access rules, scheduled jobs, and AI features served from the same workspace."
+      "text": "Production data pipelines in Delta Lake. You also get a Unity Catalog setup with access rules, scheduled jobs and AI features served from the same workspace."
     },
     {
       "title": "Who it is for",
-      "text": "Teams with large event, sensor or document volumes, or a data science group that needs Python and Spark alongside SQL."
+      "text": "Teams with large volumes of events, sensor data or documents. Also data science groups that need Python and Spark next to SQL."
     },
     {
       "title": "Timeline",
-      "text": "A first governed pipeline and one AI use case typically take 4 to 10 weeks. Workspace clean-ups can be scoped separately."
+      "text": "A first governed pipeline and one AI use case take 4 to 10 weeks. We scope workspace clean-ups on their own."
     },
     {
       "title": "Team",
-      "text": "A data engineer fluent in PySpark and Delta, with an AI engineer for model serving, vector search and agents."
+      "text": "A data engineer who knows PySpark and Delta, plus an AI engineer for model serving, vector search and agents."
     },
     {
       "title": "Ownership",
-      "text": "Notebooks, Databricks Asset Bundles, jobs and the cloud account all stay yours, versioned in your Git repository."
+      "text": "Notebooks, Databricks Asset Bundles, jobs and the cloud account all stay yours. Everything is versioned in your Git repository."
     },
     {
       "title": "Cloud",
-      "text": "We work with Databricks on AWS, Azure or Google Cloud, inside the cloud account and region you already use."
+      "text": "We work with Databricks on AWS, Azure or Google Cloud. We stay inside the cloud account and region you already use."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Databricks Work Holds Up",
+    "title": "Where Databricks Projects Quietly Go Wrong",
     "items": [
       {
         "title": "Code, not clicks",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Shopify Plus Development Firm for Apps, Functions and Checkout",
-    "intro": "When a theme setting or an off-the-shelf app can't do what your store needs, you need code that runs inside Shopify's rules. We build embedded admin apps, Shopify Functions for discounts and delivery logic, checkout UI extensions and the back-office syncs that connect your store to an ERP, 3PL or CRM.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Sometimes a theme setting or an off-the-shelf app cannot do what your store needs. Then you need code that runs inside Shopify's rules. We build embedded admin apps and Shopify Functions for discounts and delivery logic. We build checkout extensions too. We also build the syncs that connect your store to an ERP, 3PL or CRM.",
+    "ctaLabel": "Scope My Shopify App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Shopify app installed on your store or listed in the App Store, its source code in your repository, hosting in your cloud account and documentation for your team."
+      "text": "You get a Shopify app installed on your store or listed in the App Store. The source code is in your repository, hosting is in your cloud account, and your team gets documentation."
     },
     {
       "title": "Who it is for",
@@ -40,11 +40,11 @@
     },
     {
       "title": "Timeline",
-      "text": "A single-store custom app often ships in 4 to 6 weeks; a public App Store app with billing typically takes 6 to 10 weeks plus Shopify's review."
+      "text": "A single-store custom app often ships in 4 to 6 weeks. A public App Store app with billing usually takes 6 to 10 weeks, plus Shopify's review."
     },
     {
       "title": "Team",
-      "text": "Full-stack engineers who know Shopify's app framework, a designer familiar with Polaris, and QA on a development store."
+      "text": "Full-stack engineers who know Shopify's app framework, a designer who knows Polaris, and QA on a development store."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "ERPs, 3PLs and warehouse systems, Klaviyo, HubSpot, NetSuite, accounting tools and custom APIs through webhooks and scheduled jobs."
+      "text": "ERPs, 3PLs and warehouse systems, Klaviyo, HubSpot, NetSuite, accounting tools and custom APIs. We use webhooks and scheduled jobs."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Merchants and App Founders Work With Us",
+    "title": "When a Theme Setting or Off-the-Shelf App Falls Short",
     "items": [
       {
         "title": "Right tool per requirement",

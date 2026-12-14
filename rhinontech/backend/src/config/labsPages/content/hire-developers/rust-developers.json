@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Rust Developers for Hire When Speed and Memory Safety Matter",
-    "intro": "Rust earns its place when a service is too slow, too memory hungry or too crash prone in another language. Rhinon Labs places Rust engineers who write async services on Tokio, rewrite hot paths with benchmarks to prove the gain, and keep unsafe code to a reviewed minimum. Rates start at $23 an hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Rust earns its place when a service is too slow, uses too much memory or crashes too often. Rhinon Labs places Rust engineers who write async services on Tokio. They rewrite slow paths and prove the gain with benchmarks. They keep risky unsafe code to a small, reviewed minimum. Rates start at $23 an hour.",
+    "ctaLabel": "Talk Through My Rust Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Rust developer who builds or maintains crates in your repo, with benchmarks, tests and docs, shipping through your CI and review process."
+      "text": "You get a Rust developer who builds or maintains crates, which are Rust code packages, in your repo. They add benchmarks, tests and docs, and ship through your review process."
     },
     {
       "title": "Who it is for",
-      "text": "Teams with a slow Python or Node.js component, infrastructure and data tooling companies, and products that need a small, fast binary or a WebAssembly module."
+      "text": "Teams with a slow Python or Node.js part, and infrastructure and data tooling companies. Also products that need a small, fast program or a WebAssembly module."
     },
     {
       "title": "Timeline",
-      "text": "Interviews take a few days. In week one the developer profiles the target code and proposes a plan before writing much Rust."
+      "text": "Interviews take a few days. In week one the developer profiles the slow code and proposes a plan before writing much Rust."
     },
     {
       "title": "Team",
-      "text": "Usually one Rust engineer working with your existing backend team, with a Rhinon tech lead reviewing unsafe blocks and public APIs."
+      "text": "Usually one Rust engineer working with your backend team. A Rhinon tech lead reviews unsafe blocks and public APIs."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Interop",
-      "text": "We connect Rust to the rest of your system with Axum HTTP APIs, tonic gRPC, PyO3 Python bindings, napi-rs for Node.js, or wasm-bindgen for the browser."
+      "text": "We connect Rust to your system with Axum HTTP APIs, tonic gRPC, PyO3 for Python, napi-rs for Node.js, or wasm-bindgen for the browser."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Hire Rust Developers Through Rhinon Labs",
+    "title": "When Rust Is Worth the Rewrite, and When It Is Not",
     "items": [
       {
         "title": "Rust where it pays",

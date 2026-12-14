@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Chatbots Development That Answers From Your Own Docs and Knows When to Stop",
-    "intro": "Most support bots fail the same way: confident answers that are not in your docs, and no exit to a person. We build chatbots that retrieve from your help center and product data, cite their sources, hand the conversation to an agent when they should, and only take actions a user or staff member has confirmed.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most support bots fail the same way. They give confident answers that are not in your docs. And they give customers no way to reach a person. Our bots answer from your help center and product data, and they show their sources. They pass the chat to a human when needed. They only act after a user or staff member says yes.",
+    "ctaLabel": "Plan My Support Bot",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A chat widget or in-app assistant, a retrieval index over your content, an agent inbox for handoffs and a dashboard of unanswered questions."
+      "text": "Customers get a chat widget or in-app assistant. Your team gets an inbox for handoffs and a list of questions the bot could not answer."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies, service businesses and support teams that answer the same fifty questions every week and want a bot customers will not route around."
+      "text": "Teams that answer the same fifty questions every week. Customers use the bot instead of working around it."
     },
     {
       "title": "Timeline",
-      "text": "A focused bot on one channel and one knowledge base usually ships in 4 to 10 weeks, after a 2 or 4 week discovery if scope is unclear."
+      "text": "One channel and one knowledge base usually take 4 to 10 weeks. If scope is unclear, we start with a 2 or 4 week discovery."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a full-stack engineer for the widget and inbox, and an AI engineer who owns retrieval, prompts and the evaluation set."
+      "text": "A tech lead, a full-stack engineer for the widget and inbox, and an AI engineer. The AI engineer owns search, prompts and the test set."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the vector index, the prompts and the model API keys. The bot runs in your cloud account."
+      "text": "You own the code, the search index, the prompts and the model API keys. The bot runs in your cloud account."
     },
     {
       "title": "Channels",
-      "text": "Website widget, in-app chat, WhatsApp Business, Slack or Microsoft Teams, sharing one backend and one conversation history."
+      "text": "Your website, in-app chat, WhatsApp Business, Slack or Microsoft Teams. All share one backend and one chat history."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our bots stay in production",
+    "title": "What Keeps a Chatbot From Being Ignored",
     "items": [
       {
         "title": "Evaluation sets from your tickets",

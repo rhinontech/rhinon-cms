@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "OpenAI Development Company for Agents, Voice and Extraction",
-    "intro": "OpenAI gives you the widest single toolkit: text and reasoning models, embeddings, speech, images and a built-in agent runtime. We pick the parts your feature actually needs and build them into your product or operations, with structured outputs, approval steps, logs and a clear monthly cost per task.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "OpenAI offers the widest toolkit under one roof. It has text and reasoning models, embeddings, speech, images and a built-in agent runtime. We pick only the parts your feature needs. We build them into your product or operations with approval steps, logs and a clear monthly cost per task.",
+    "ctaLabel": "Talk Through My OpenAI Plan",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working OpenAI feature or agent in production, with prompts and tool schemas in your repository, an evaluation set, call logging and a usage dashboard. We also document model choices and fallbacks."
+      "text": "An OpenAI feature or agent running in production. Prompts and tool definitions sit in your repository. You also get a test set, call logs and a usage dashboard. We document model choices and fallbacks."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies adding AI to their product and SMBs automating support, sales or back-office work. It suits teams who already lean toward OpenAI and want it built properly rather than as a quick demo."
+      "text": "SaaS companies adding AI to their product, and SMBs automating support, sales or back-office work. It suits teams that already lean toward OpenAI and want it built properly, not as a quick demo."
     },
     {
       "title": "Timeline",
-      "text": "Focused features typically ship in 4 to 10 weeks. Voice agents take longer because latency and interruption handling need real-call testing."
+      "text": "Focused features usually ship in 4 to 10 weeks. Voice agents take longer, because delays and interruptions need real-call testing."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for prompts, tools and evaluation, a full-stack developer for integration and UI, and a tech lead reviewing architecture and spend."
+      "text": "An AI engineer for prompts, tools and testing, a full-stack developer for integration and screens, and a tech lead who reviews design and spend."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets, repositories and your OpenAI organization and API keys. We never run your traffic through our account."
+      "text": "You own the code, prompts, test sets, repositories, and your OpenAI organization and API keys. We never run your traffic through our account."
     },
     {
       "title": "Stack",
-      "text": "We build on the Responses API and the OpenAI Agents SDK, use text-embedding-3 models for search, and run Python or TypeScript services on AWS or your existing cloud."
+      "text": "We build on the Responses API and the OpenAI Agents SDK. We use text-embedding-3 models for search. Services run in Python or TypeScript on AWS or your existing cloud."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep OpenAI Builds Reliable",
+    "title": "What Decides Whether an OpenAI Build Holds Up",
     "items": [
       {
         "title": "Pinned model versions",

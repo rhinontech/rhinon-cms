@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Artificial Intelligence Consulting Service for Firms That Bill by the Hour",
-    "intro": "Consultancies, agencies, law and accounting practices lose margin in the gaps: intake forms retyped into the PSA, status emails written by hand, timesheets chased on Friday. We build portals, automations and AI assistants that close those gaps without changing how your partners sell.",
+    "intro": "Your firm loses margin in small gaps. Intake forms get retyped into the PSA. Status emails are written by hand. Timesheets get chased on Friday. We build portals, automations and AI assistants that close those gaps. Your partners keep selling the way they do now. This is artificial intelligence consulting service work built for firms that bill by the hour.",
     "pillars": [
       {
         "title": "Utilization first",
@@ -26,21 +26,21 @@
         "text": "AI drafts proposals and updates; a person sends them."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Find My Firm's Time Leaks",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "Working software for one or two firm workflows, such as intake to engagement letter, or timesheet to invoice, plus the screens your staff and clients use."
+      "text": "Working software for one or two firm workflows. Examples are intake to engagement letter, or timesheet to invoice. You also get the screens your staff and clients use."
     },
     {
       "title": "Who it is for",
-      "text": "Consulting firms, marketing and creative agencies, accounting and bookkeeping practices, legal and recruitment firms with 10 to a few hundred staff."
+      "text": "Consulting firms, marketing and creative agencies, accounting practices, and legal and recruitment firms. They usually have 10 to a few hundred staff."
     },
     {
       "title": "Timeline",
-      "text": "A focused workflow typically ships in 4 to 10 weeks, after a short discovery to map your current tools."
+      "text": "A focused workflow typically ships in 4 to 10 weeks. We start with a short discovery to map your current tools."
     },
     {
       "title": "Team",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Firms Choose Us",
+    "title": "Where Billable Hours Quietly Leak Out",
     "items": [
       {
         "title": "We know billable logic",

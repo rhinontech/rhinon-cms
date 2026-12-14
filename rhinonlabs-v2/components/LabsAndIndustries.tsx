@@ -39,7 +39,7 @@ export function LabsAndIndustries({
   onSelectTestimonial,
 }: LabsAndIndustriesProps) {
   const labTabs = useScrollTabs(LABS_PRODUCTS.length);
-  const [activeIndustryId, setActiveIndustryId] = useState('healthcare');
+  const [activeIndustryId, setActiveIndustryId] = useState('construction');
   const [showAllVoices, setShowAllVoices] = useState(false);
 
   const activeLab = LABS_PRODUCTS[labTabs.index] ?? LABS_PRODUCTS[0];
@@ -62,17 +62,16 @@ export function LabsAndIndustries({
       <ScrollPanel id="labs" tone="dark">
         <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-44 lg:min-h-[640px] flex flex-col items-start text-left`}>
           <span className="font-label text-xs uppercase tracking-[0.18em] text-[#5B7BFF]">
-            RhinonLabs Labs
+            Rhinon Labs products
           </span>
           <ScrollRevealText
-            text={'We ship our own\nAI products,\nnot just yours'}
+            text={'One product live,\nmore on the\ndrawing board'}
             dimOpacity={0.22}
             className="mt-5 max-w-2xl font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-[-0.04em] leading-[1.02]"
           />
           <p className="mt-6 max-w-xl text-[#A3B8CC] text-lg leading-relaxed">
-            Five production AI systems we built and operate ourselves—autonomous teammates you can
-            @mention, delegate work to, and govern with the same senior team we bring to client
-            builds.
+            FurrCircle is our own product, live on web, iOS and Android. The others are concepts we
+            are designing to show how we think about AI products. They are not in production yet.
           </p>
         </div>
 
@@ -261,7 +260,7 @@ export function LabsAndIndustries({
                 Industries
               </span>
               <ScrollRevealText
-                text="Proven in the sectors where precision matters"
+                text="Where our work goes deepest"
                 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
               />
               <p className="text-lg text-[#4A5670]">
@@ -383,7 +382,8 @@ export function LabsAndIndustries({
         </div>
       </section>
 
-      {/* Client Voices */}
+      {/* Client Voices: hidden until there are real, client-approved quotes. */}
+      {TESTIMONIALS.length > 0 && (
       <section id="voices" className="bg-[#F2F5FC] py-14 sm:py-20 border-y border-gray-200/70">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="max-w-3xl space-y-2">
@@ -452,6 +452,7 @@ export function LabsAndIndustries({
           </div>
         </div>
       </section>
+      )}
     </>
   );
 }

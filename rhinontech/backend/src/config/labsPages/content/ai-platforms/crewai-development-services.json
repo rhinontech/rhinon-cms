@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "CrewAI Development Company for Role-Based Agent Teams",
-    "intro": "CrewAI lets you describe work the way a manager would: a researcher, an analyst and an editor, each with a goal, tools and an expected output. We build crews for research, drafting and enrichment jobs, then wrap them in CrewAI Flows so the overall process stays predictable, reviewable and affordable to run.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "CrewAI lets you describe work the way a manager would. You name a researcher, an analyst and an editor. Each gets a goal, tools and an expected output. We build crews for research, drafting and data enrichment. Then we wrap them in CrewAI Flows, so the whole process stays predictable, reviewable and affordable.",
+    "ctaLabel": "Design My First Crew",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A CrewAI project in production: agent and task definitions, tools connected to your systems, a Flow that orchestrates the crews, a review screen, logs and an evaluation set."
+      "text": "A CrewAI project running in production. It has agent and task definitions, tools linked to your systems and a Flow that runs the crews. You also get a review screen, logs and a test set."
     },
     {
       "title": "Who it is for",
-      "text": "Teams with research-heavy or drafting-heavy work, such as sales operations, bid teams and analysts, and CrewAI for startups that want to prototype an agent product quickly and harden it later."
+      "text": "Teams with research-heavy or drafting-heavy work, like sales ops, bid teams and analysts. Also CrewAI for startups that want a quick agent prototype now and a hardened one later."
     },
     {
       "title": "Timeline",
-      "text": "A single crew inside a Flow typically ships in 4 to 8 weeks. A working prototype on your data is usually ready to review in the second week."
+      "text": "One crew inside a Flow usually ships in 4 to 8 weeks. A working prototype on your data is often ready to review in week two."
     },
     {
       "title": "Team",
-      "text": "An AI engineer who designs agents, tasks and evaluation, and a Python backend developer for tools, the Flow and integrations."
+      "text": "An AI engineer who designs agents, tasks and tests, and a Python backend developer for tools, the Flow and integrations."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, YAML definitions, prompts, evaluation sets, repositories and cloud accounts. The open-source framework runs in your environment."
+      "text": "You own the code, YAML files, prompts, test sets, repositories and cloud accounts. The open-source framework runs in your environment."
     },
     {
       "title": "Integrations",
-      "text": "Crews use tools that call your CRM, search APIs, document stores and databases, with read and write permissions set per tool."
+      "text": "Crews use tools that call your CRM, search APIs, document stores and databases. Each tool gets its own read and write permissions."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep Crews Predictable",
+    "title": "What Stops a Team of AI Agents From Drifting",
     "items": [
       {
         "title": "Small crews",

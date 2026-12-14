@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Operations Workflow Automation for the Work Between Your Tools",
-    "intro": "The slow part of operations is rarely inside one app. It is the copying between them: a signed quote that has to become a project, a job that has to become an invoice, a spreadsheet that has to become Monday's update. We automate those gaps, with a person approving the steps that matter.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "The slow part of operations is rarely inside one app. It is the copying between them. A signed quote has to become a project. A job has to become an invoice. A spreadsheet has to become Monday's update. We automate those gaps. A person approves the steps that matter.",
+    "ctaLabel": "Map My Busywork",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A mapped process, the automations that replace manual handoffs, an approval inbox, run logs and alerts, plus a runbook your team can maintain."
+      "text": "A mapped process and the automations that replace manual handoffs. An approval inbox, run logs and alerts. A runbook your team can maintain."
     },
     {
       "title": "Who it is for",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our ops automations keep running",
+    "title": "The Copy-Paste Gaps Between Your Apps",
     "items": [
       {
         "title": "Retries and idempotency",

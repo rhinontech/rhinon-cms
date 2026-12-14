@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Development Company With Engineers You Can Hire by the Hour",
-    "intro": "Our AI engineers build retrieval pipelines, agents and LLM features into real products, not notebooks. They write evaluation sets before shipping, put approval gates on actions that change data, and log every model call. You can add one to your team from $23 per hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Our AI engineers build document search, agents and LLM features into real products. They test before shipping. They add approval steps to anything that changes data, and they log every model call. You can add one to your team from $23 per hour.",
+    "ctaLabel": "Meet an AI Engineer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An AI engineer working in your repository and tools, shipping LLM features with tests, logging and cost tracking."
+      "text": "An AI engineer who works in your repository and tools. They ship LLM features with tests, logging and cost tracking."
     },
     {
       "title": "Who it is for",
-      "text": "Startups and software companies adding AI to an existing product without hiring a full in-house ML team."
+      "text": "Startups and software companies adding AI to a product they already have. You do not need a full in-house ML team."
     },
     {
       "title": "Timeline",
-      "text": "Our ai developers hiring process usually puts candidate profiles in front of you within days, and the engineer starts contributing in the first week."
+      "text": "Our ai developers hiring process usually puts candidate profiles in front of you within days. The engineer starts contributing in the first week."
     },
     {
       "title": "Team",
-      "text": "One dedicated engineer, a part-time specialist, or a small pod with a lead, depending on scope."
+      "text": "One dedicated engineer, a part-time specialist, or a small team with a lead. It depends on your scope."
     },
     {
       "title": "Ownership",
-      "text": "All code, prompts, evaluation sets and model accounts belong to you."
+      "text": "All code, prompts, test sets and model accounts belong to you."
     },
     {
       "title": "Stack",
-      "text": "Python and TypeScript, Claude, OpenAI and Gemini APIs, LangChain, LangGraph, LlamaIndex and pgvector. The ai developers hourly rate starts at $23 and rises with seniority."
+      "text": "Python and TypeScript, with Claude, OpenAI and Gemini APIs, LangChain, LangGraph, LlamaIndex and pgvector. The ai developers hourly rate starts at $23 and rises with seniority."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Vet AI Engineers",
+    "title": "What Our AI Engineers Do in Week One",
     "items": [
       {
         "title": "Hands-on build test",

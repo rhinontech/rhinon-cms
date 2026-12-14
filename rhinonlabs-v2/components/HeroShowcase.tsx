@@ -71,7 +71,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                 <span className="absolute inline-flex h-full w-full rounded-full bg-[#1C2BFF] opacity-60 animate-ping" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#1C2BFF]" />
               </span>
-              Trusted by startups &amp; enterprises across 22+ countries
+              Building for startups and growing businesses in the US, UK, UAE and India
             </motion.p>
 
             <h1 className="font-display text-5xl sm:text-6xl xl:text-[4rem] font-extrabold tracking-[-0.04em] leading-[1.02] text-[#0B0F19]">

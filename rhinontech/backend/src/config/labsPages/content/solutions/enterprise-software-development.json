@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Enterprise Mobile Development and Web Apps That Fit Your IT Rules",
-    "intro": "Enterprise software has to pass security review, sign in through Azure AD or Okta, and talk to SAP, Dynamics or Salesforce. We build enterprise application solutions for field crews, approvers and operations staff, with audit logs and MDM-friendly mobile builds.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Enterprise software has to pass a security review. It has to sign people in through Azure AD or Okta. It has to talk to SAP, Dynamics or Salesforce. We build enterprise application solutions for field crews, approvers and operations staff. They include audit logs. Their mobile builds work with your device management tools.",
+    "ctaLabel": "Plan My Enterprise App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A production app on web, mobile or both, integrated with your identity provider and core systems, with audit logs, admin consoles and runbooks."
+      "text": "You get a live app on web, mobile or both. It links to your sign-in tool and core systems. It has audit logs, admin screens and runbooks."
     },
     {
       "title": "Who it is for",
-      "text": "Mid-size companies replacing spreadsheets and email approvals, and SaaS vendors adding enterprise features for larger customers."
+      "text": "Mid-size companies replacing spreadsheets and email approvals. Also SaaS vendors adding features for big customers."
     },
     {
       "title": "Timeline",
-      "text": "A first module usually reaches production users within a quarter, with later modules added in planned releases."
+      "text": "A first module usually reaches real users within a quarter. Later modules follow in planned releases."
     },
     {
       "title": "Team",
-      "text": "A solution architect, backend and frontend engineers, a mobile engineer when needed, and QA with a release manager."
+      "text": "You get a solution architect, backend and frontend engineers, a mobile engineer if needed, and QA. A release manager runs launches."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, cloud tenancy and integration credentials, deployed in your AWS or Azure account."
+      "text": "You own the code, cloud tenancy and login keys for each link. It runs in your AWS or Azure account."
     },
     {
       "title": "Integrations",
-      "text": "Azure AD, Okta, SAP, Microsoft Dynamics, Salesforce, ServiceNow, SharePoint and data warehouses like Snowflake."
+      "text": "We connect Azure AD, Okta, SAP, Dynamics, Salesforce, ServiceNow, SharePoint and Snowflake."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why IT Teams Approve Our Builds",
+    "title": "What an Enterprise IT Review Looks For",
     "items": [
       {
         "title": "Documentation for review",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Veterinary Practice Management Systems and Pet Owner Apps",
-    "intro": "Pet care software serves two people at once: the clinic or groomer running the day, and the owner who wants to book, pay and see their pet's history. We build both sides on one data model, so a vaccine given at the clinic shows up as a reminder on the owner's phone.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Pet care software serves two people at once. One is the clinic or groomer running the day. The other is the owner who wants to book, pay and see their pet's history. We build both sides on one data model. A vaccine given at the clinic then shows up as a reminder on the owner's phone.",
+    "ctaLabel": "Plan My Pet Care App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Clinic software for scheduling, records and billing, a pet owner app, and the admin tools to run it."
+      "text": "You get clinic software for scheduling, records and billing. You also get a pet owner app and the admin tools to run it."
     },
     {
       "title": "Who it is for",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Timeline",
-      "text": "A focused first version, such as booking plus records, typically ships in 4 to 10 weeks."
+      "text": "A focused first version usually ships in 4 to 10 weeks. One example is booking plus records."
     },
     {
       "title": "Team",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Payments, SMS and WhatsApp reminders, lab result imports, and calendar sync."
+      "text": "We connect payments, SMS and WhatsApp reminders, lab result imports and calendar sync."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Pet Businesses Work With Us",
+    "title": "What Happens After the Vaccine Is Logged",
     "items": [
       {
         "title": "Pet-first data model",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Education App Development Company for EdTech Products and Training Teams",
-    "intro": "Learners quit when the course is hard to find, the video buffers, or nobody notices they stopped. We do edtech software development for course apps, learning platforms and training tools that track progress properly, deliver video on weak connections, and tell instructors who needs a nudge.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Learners quit when the course is hard to find, the video buffers, or nobody notices they stopped. We do edtech software development for course apps, learning platforms and training tools. They track progress properly and play video on weak connections. They also tell instructors who needs a nudge.",
+    "ctaLabel": "Plan My Learning App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Learner web and mobile apps, an admin and instructor console, content and video pipelines, and reporting for your learners, managers or parents."
+      "text": "Learner apps for web and mobile, and a console for admins and instructors. Plus pipelines for content and video, and reports for learners, managers or parents."
     },
     {
       "title": "Who it is for",
-      "text": "EdTech startups building a course, test-prep or tutoring product, and companies running employee or partner training that has outgrown their current LMS."
+      "text": "EdTech startups building a course, test-prep or tutoring product. Also companies whose staff or partner training has outgrown their current LMS."
     },
     {
       "title": "Timeline",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Standards",
-      "text": "SCORM 1.2 and 2004 packages, xAPI statements to a learning record store, and LTI 1.3 for embedding in Canvas, Moodle or Blackboard."
+      "text": "SCORM 1.2 and 2004 packages, xAPI statements sent to a learning record store, and LTI 1.3 for embedding in Canvas, Moodle or Blackboard."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Education Teams Work With Us",
+    "title": "Why Learners Quit Before the Course Ends",
     "items": [
       {
         "title": "Event-level progress",

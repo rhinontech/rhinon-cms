@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Workflow Automation Services for the Hand-Offs Your Team Chases",
-    "intro": "Most delays are not in the work itself. They are in the wait between steps: the form nobody routed, the approval stuck in someone's inbox, the CRM field never updated. We automate those hand-offs with plain rules where rules work and AI where the input is messy, and we log every run.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most delays are not in the work itself. They are in the wait between steps. A form nobody routed. An approval stuck in someone's inbox. A CRM field never updated. We automate those hand-offs. We use plain rules where rules work, and AI where the input is messy. We log every run.",
+    "ctaLabel": "Map My First Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Running automations for one or more processes, a process map, error alerts, a run log and documentation your team can edit from."
+      "text": "You get running automations for one or more processes. You also get a process map, error alerts, a run log and notes your team can edit from."
     },
     {
       "title": "Who it is for",
-      "text": "Ops, sales and finance leads at SMBs and SaaS companies whose teams spend hours a week moving information between people and tools."
+      "text": "Ops, sales and finance leads at SMBs and SaaS companies. It suits teams that spend hours each week moving information between people and tools."
     },
     {
       "title": "Timeline",
-      "text": "A single process is often automated in a couple of weeks, and workflow automation cost is fixed per flow before the build starts. Larger programmes are rolled out process by process."
+      "text": "A single process is often automated in a couple of weeks. Workflow automation cost is fixed per flow before the build starts. We roll out larger programmes one process at a time."
     },
     {
       "title": "Team",
-      "text": "An automation engineer who builds the flows and a product lead who maps the process with your staff."
+      "text": "You get an automation engineer who builds the flows and a product lead who maps the process with your staff."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Tooling",
-      "text": "On zapier vs custom automation, we decide per step: Zapier, Make or n8n for simple, low-volume links, and Node.js or Python services for complex rules or high volume."
+      "text": "On zapier vs custom automation, we decide per step. Zapier, Make or n8n suit simple, low-volume links. Node.js or Python services suit complex rules or high volume."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our Automations Last",
+    "title": "Where Work Really Gets Stuck Between Steps",
     "items": [
       {
         "title": "Owner per flow",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Fitness App Development Services for Coaches, Studios and Startups",
-    "intro": "A fitness app lives or dies on the second week, when the novelty wears off and the user has to log another workout. We build training plans, progress tracking, coach chat and subscriptions that keep that habit going. Your fitness app development timeline is set after we agree the first release scope.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A fitness app lives or dies in the second week. The novelty fades and the user has to log another workout. We build training plans, progress tracking, coach chat and subscriptions that keep that habit going. We set your fitness app development timeline once we agree the first release.",
+    "ctaLabel": "Plan My Fitness App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "iOS and Android apps, a coach or admin dashboard, an exercise library with video, and in-app subscriptions."
+      "text": "You get iOS and Android apps, a coach or admin dashboard, an exercise library with video and in-app subscriptions."
     },
     {
       "title": "Who it is for",
-      "text": "Online coaches, boutique studios, gym chains and fitness founders launching a training or nutrition product."
+      "text": "Online coaches, boutique studios, gym chains and founders launching a training or nutrition product."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP with workouts, logging and payments typically ships in 4 to 10 weeks."
+      "text": "A focused MVP with workouts, logging and payments usually ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A mobile lead in React Native or Flutter, a backend developer, and a designer focused on logging flows that take seconds."
+      "text": "A mobile lead in React Native or Flutter, a backend developer, and a designer focused on logging that takes seconds."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Health platforms",
-      "text": "We integrate Apple HealthKit, Android Health Connect, and where needed Garmin, Fitbit or Strava APIs."
+      "text": "We connect Apple HealthKit and Android Health Connect. Where needed, we also connect Garmin, Fitbit or Strava."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why fitness brands build with us",
+    "title": "What Keeps Users Logging Workouts in Week Two",
     "items": [
       {
         "title": "Store review experience",

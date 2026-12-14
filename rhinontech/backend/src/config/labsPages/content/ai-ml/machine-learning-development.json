@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "For Teams Vetting Machine Learning Consulting Companies: Models Built to Run in Production",
-    "intro": "A model in a notebook does not change a single decision. We build forecasting, scoring and detection models on your own data, prove they beat a simple rule, and ship them behind an API with retraining and drift alerts. As a machine learning development firm we also build the screen where people act on the prediction.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A model sitting in a notebook changes no decision. We build forecasting, scoring and detection models on your own data. We prove they beat a simple rule, then ship them behind an API with retraining and drift alerts. As a machine learning development firm, we also build the screen where people act on the prediction.",
+    "ctaLabel": "Scope My First Model",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A cleaned training dataset, a model that beats an agreed baseline, a prediction API, a retraining pipeline, a monitoring dashboard and a model card explaining its limits."
+      "text": "A cleaned training dataset and a model that beats an agreed baseline. You also get a prediction API, retraining pipeline, monitoring dashboard and a model card that explains its limits."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS products, construction firms and operations teams with a few years of structured data and a decision they make repeatedly, such as which leads to call or which jobs will run late."
+      "text": "SaaS products, construction firms and operations teams. You need a few years of tidy data and a choice you make again and again. Examples are which leads to call or which jobs will run late."
     },
     {
       "title": "Timeline",
-      "text": "A data audit and baseline take a few weeks. A production model with an API and monitoring usually fits inside a 4 to 10 week build."
+      "text": "A data audit and baseline take a few weeks. A production model with an API and monitoring usually fits in a 4 to 10 week build."
     },
     {
       "title": "Team",
@@ -48,11 +48,11 @@
     },
     {
       "title": "Ownership",
-      "text": "You own the data pipelines, feature code, trained models, experiment history and the infrastructure they run on."
+      "text": "You own the data pipelines, feature code, trained models and experiment history. You also own the infrastructure they run on."
     },
     {
       "title": "Data",
-      "text": "We work from your warehouse or database: PostgreSQL, Snowflake, BigQuery, Redshift or exports from your ERP and CRM."
+      "text": "We work from your warehouse or database. That means PostgreSQL, Snowflake, BigQuery, Redshift or exports from your ERP and CRM."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our models stay useful",
+    "title": "What Keeps a Model Useful After Launch",
     "items": [
       {
         "title": "Leakage checks",

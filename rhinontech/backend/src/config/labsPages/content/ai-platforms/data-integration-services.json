@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Data Integration Company for Teams Tired of CSV Exports",
-    "intro": "Your CRM, billing system, product database and spreadsheets each hold part of the truth. We build data integration solutions that move those records into one warehouse or Postgres database on a schedule you can see, with tests that fail loudly when a source changes shape.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your CRM, billing system, product database and spreadsheets each hold part of the truth. We build data integration solutions that bring them into one place. It might be a warehouse or a Postgres database. Data moves on a schedule you can see. Tests fail loudly when a source changes shape.",
+    "ctaLabel": "Map My Data Sources",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Ingestion jobs, a modelled schema, data quality tests, an orchestration schedule and a short data dictionary your analysts can read."
+      "text": "You get jobs that pull in your data, a clean table design, data quality tests and a schedule. You also get a short data dictionary your analysts can read."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies and SMBs whose finance, ops or product teams spend hours each week stitching exports together by hand."
+      "text": "SaaS companies and SMBs whose finance, ops or product teams spend hours each week joining exports by hand."
     },
     {
       "title": "Timeline",
-      "text": "A first set of three to five sources into a warehouse usually takes 4 to 10 weeks, depending on how clean the source APIs are."
+      "text": "A first set of three to five sources usually takes 4 to 10 weeks. It depends on how clean the source APIs are."
     },
     {
       "title": "Team",
-      "text": "A data engineer who writes the pipelines and dbt models, with a backend engineer when custom API connectors or webhooks are needed."
+      "text": "A data engineer writes the pipelines and dbt models. A backend engineer joins when you need custom API connectors or webhooks."
     },
     {
       "title": "Ownership",
-      "text": "Pipelines, dbt project, warehouse and connector accounts are all in your name. We document how to run them without us."
+      "text": "The pipelines, dbt project, warehouse and connector accounts are all in your name. We document how to run them without us."
     },
     {
       "title": "Sources",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our Pipelines Easier to Live With",
+    "title": "What Makes a Data Pipeline Easy to Live With",
     "items": [
       {
         "title": "Replayable by design",

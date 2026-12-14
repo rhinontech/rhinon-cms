@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Integrate AI Into Existing Software Without a Rewrite",
-    "intro": "You do not need a new platform to get value from language models. We add AI features inside the product or internal tools you already have: search over your records, summaries on long threads, drafted replies, document extraction. Each feature ships behind a flag, is tested against an evaluation set first, and logs every call so you can see what it did.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You do not need a new platform to get value from AI. We add AI features inside the product or internal tools you already have. Examples are search over your records, summaries of long threads, drafted replies and document extraction. Each feature ships behind a switch. We test it first and log every call, so you can see what it did.",
+    "ctaLabel": "Find My First AI Feature",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "One or more AI features running in production inside your app, with prompts in version control, evaluation sets, usage dashboards and cost alerts."
+      "text": "One or more AI features running in your app. Prompts sit in version control. You also get test sets, usage dashboards and cost alerts."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS companies adding AI to an existing product, and operations teams who want AI inside the CRM, helpdesk or admin tools they already use."
+      "text": "SaaS companies adding AI to an existing product. Also operations teams who want AI inside the CRM, helpdesk or admin tools they already use."
     },
     {
       "title": "Timeline",
-      "text": "A first feature behind a flag typically reaches production in 4 to 8 weeks, including the evaluation work."
+      "text": "A first feature behind a switch typically reaches production in 4 to 8 weeks. That includes the testing work."
     },
     {
       "title": "Team",
-      "text": "A tech lead who reads your codebase first, an AI engineer for retrieval and prompts, and a full-stack engineer for the UI changes."
+      "text": "A tech lead who reads your codebase first. An AI engineer for search and prompts. A full-stack engineer for the screen changes."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets and model provider accounts. API keys sit in your cloud secrets manager, not ours."
+      "text": "You own the code, prompts, test sets and model provider accounts. API keys sit in your cloud secrets manager, not ours."
     },
     {
       "title": "Data handling",
-      "text": "We choose provider settings that do not train on your data, redact fields you flag as sensitive, and keep a log of every request and response in your own storage."
+      "text": "We pick provider settings that do not train on your data. We hide fields you mark as sensitive. We keep a log of every request and reply in your own storage."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Trust Us Inside Their Codebase",
+    "title": "What Goes Wrong When AI Is Bolted On",
     "items": [
       {
         "title": "We read before we write",

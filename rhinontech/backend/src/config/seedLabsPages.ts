@@ -1,3 +1,4 @@
+import crypto from "crypto";
 /**
  * Seeds the Rhinon Labs CMS pages written in src/config/labsPages/content/**.json
  * (one file per page, keywords from Rhinon_Labs_Final_Keyword_Map_All_Pages.xlsx,
@@ -237,6 +238,83 @@ export async function applyLabsExtras(dryRun = false) {
   console.log(`${dryRun ? "[dry-run] " : ""}Labs extras: ${touched} pages updated`);
 }
 
+const sha1 = (t: string) => crypto.createHash("sha1").update(t, "utf8").digest("hex");
+const canonAnswers = (a: unknown) =>
+  JSON.stringify(((Array.isArray(a) ? a : []) as { title?: string; text?: string }[]).map((x) => [x.title ?? "", x.text ?? ""]));
+
+/**
+ * Copy revisions (labsPages/copyRevisions.json) for pages already in the DB: hero intro,
+ * hero button, the six answers and the edge heading. A field is replaced only while the DB
+ * still holds exactly the copy we seeded before (matched by hash), so admin edits are kept.
+ */
+export async function applyCopyRevisions(dryRun = false) {
+  const rev = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, "../copyRevisions.json"), "utf8")).pages as Record<
+    string,
+    Record<string, string>
+  >;
+  let touched = 0;
+  await sequelize.transaction(async (transaction) => {
+    for (const page of readPages()) {
+      const want = rev[`${page.type}:${page.category}:${page.slug}`];
+      if (!want) continue;
+      const row =
+        page.type === "service"
+          ? await ServicePage.findOne({ where: { slug: page.slug, category: page.category as ServiceCategory }, transaction })
+          : page.type === "solution"
+            ? await SolutionPage.findOne({ where: { slug: page.slug, category: page.category as never }, transaction })
+            : await IndustryPage.findOne({ where: { slug: page.slug }, transaction });
+      if (!row) continue;
+      const cur = (page.type === "service" ? row.toJSON() : ((row as SolutionPage).sections ?? {})) as Record<string, any>;
+      const file = page as unknown as Record<string, any>;
+      const patch: Record<string, unknown> = {};
+      // Service pages keep hero in its own column like everything else; solution and
+      // industry pages keep hero as a column and the rest inside `sections`.
+      const hero = { ...((page.type === "service" ? cur.hero : (row as SolutionPage).hero) ?? {}) } as Record<string, any>;
+      let heroChanged = false;
+      for (const k of ["intro", "ctaLabel"]) {
+        if (want[`hero.${k}`] && typeof hero[k] === "string" && sha1(hero[k]) === want[`hero.${k}`]) {
+          hero[k] = file.hero[k];
+          heroChanged = true;
+        }
+      }
+      if (heroChanged) patch.hero = hero;
+      if (want["edge.title"] && cur.edge && sha1(String(cur.edge.title ?? "")) === want["edge.title"]) {
+        patch.edge = { ...cur.edge, title: file.edge.title };
+      }
+      if (want.answers && sha1(canonAnswers(cur.answers)) === want.answers) patch.answers = file.answers;
+      if (!Object.keys(patch).length) continue;
+      touched++;
+      if (dryRun) continue;
+      if (page.type === "service") {
+        await (row as SolutionPage).update(patch as never, { transaction });
+      } else {
+        const { hero: heroPatch, ...rest } = patch;
+        await (row as SolutionPage).update(
+          { ...(heroPatch ? { hero: heroPatch } : {}), ...(Object.keys(rest).length ? { sections: { ...cur, ...rest } } : {}) } as never,
+          { transaction }
+        );
+      }
+    }
+  });
+  console.log(`${dryRun ? "[dry-run] " : ""}Labs copy revisions: ${touched} pages updated`);
+}
+
+const COMPLIANCE_BADGE = /hipaa|gdpr|soc ?2|iso ?\d|pci|compliant|certified/i;
+
+/** Drops compliance-claim trust badges ("HIPAA Ready", "GDPR Compliant") left from the old defaults. */
+export async function applyTrustBadgeFix(dryRun = false) {
+  const [rows] = await sequelize.query(`SELECT id, "trustBadges" FROM service_settings LIMIT 1`).catch(() => [[]]);
+  const row = (rows as { id: string; trustBadges: string[] | null }[])[0];
+  if (!row || !Array.isArray(row.trustBadges) || !row.trustBadges.some((b) => COMPLIANCE_BADGE.test(b))) return;
+  const next = row.trustBadges.filter((b) => !COMPLIANCE_BADGE.test(b));
+  for (const d of ["NDA First", "Client-Owned Code", "Weekly Staging Demos"]) if (next.length < 3 && !next.includes(d)) next.push(d);
+  if (dryRun) return console.log(`[dry-run] trust badges ${JSON.stringify(row.trustBadges)} -> ${JSON.stringify(next)}`);
+  await sequelize.query(`UPDATE service_settings SET "trustBadges" = :b::jsonb WHERE id = :id`, {
+    replacements: { id: row.id, b: JSON.stringify(next) },
+  });
+  console.log(`service_settings: trust badges -> ${next.join(" · ")}`);
+}
+
 /** Default hero concept cards, only while shared settings has none (admin edits win). */
 export async function applyHeroConceptDefaults(dryRun = false) {
   const concepts = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, "../heroConcepts.json"), "utf8"));
@@ -262,6 +340,8 @@ if (require.main === module) {
     await applyMenuDefaults(process.env.LABS_DRY_RUN === "1");
     await applyLabsExtras(process.env.LABS_DRY_RUN === "1");
     await applyHeroConceptDefaults(process.env.LABS_DRY_RUN === "1");
+    await applyCopyRevisions(process.env.LABS_DRY_RUN === "1");
+    await applyTrustBadgeFix(process.env.LABS_DRY_RUN === "1");
     process.exit(0);
   })().catch((err) => {
     console.error("Labs page seed failed:", err);

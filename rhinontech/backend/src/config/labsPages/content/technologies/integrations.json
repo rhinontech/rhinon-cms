@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "System Integration Firms Get Judged on Failure Handling. So Do We.",
-    "intro": "We connect the tools your business already pays for: CRM, billing, payments, accounting and messaging. Each integration has field mappings you sign off, webhooks with retries, a sync log you can search, and alerts when something stops matching.",
+    "intro": "We connect the tools your business already pays for. That means CRM, billing, payments, accounting and messaging. Each link has field mappings you sign off. Failed messages retry on their own. You get a search log of every sync and an alert when records stop matching.",
     "pillars": [
       {
         "title": "Mapped, not guessed",
@@ -26,29 +26,29 @@
         "text": "Integration code runs in your cloud account, not a black-box connector."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Map My Integrations",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "Working two-way or one-way syncs, a mapping document, a sync log screen, alerts and a runbook for each integration."
+      "text": "Working two-way or one-way syncs. You get a mapping document, a sync log screen, alerts and a runbook for each integration."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS products adding native integrations for customers, and SMBs whose CRM, billing and accounting tools disagree with each other."
+      "text": "SaaS products adding built-in integrations for customers. Also SMBs whose CRM, billing and accounting tools disagree with each other."
     },
     {
       "title": "Timeline",
-      "text": "A single integration usually takes days to a few weeks; a set of them fits in 4 to 10 weeks."
+      "text": "One integration usually takes days to a few weeks. A set of them fits in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A backend engineer who owns the API work, including QuickBooks integration services where accounting is involved, and a full-stack engineer for settings screens and the sync log."
+      "text": "A backend engineer owns the API work, including QuickBooks integration services where accounting is involved. A full-stack engineer builds the settings screens and sync log."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, credentials vault, logs and cloud account; OAuth tokens are encrypted at rest."
+      "text": "You own the code, credentials vault, logs and cloud account. OAuth tokens are encrypted at rest."
     },
     {
       "title": "Platforms",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our Integrations Hold Up",
+    "title": "What Happens When a Sync Quietly Fails",
     "items": [
       {
         "title": "Idempotent writes",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Virtual AI Assistants That Answer From Your Company's Own Knowledge",
-    "intro": "Your answers already exist, spread across Confluence, Google Drive, SharePoint, Notion and old Slack threads. We build a private AI assistant that searches all of them, answers in plain language with links to the source, and only shows each person documents they are allowed to open.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your answers already exist. They are spread across Confluence, Google Drive, SharePoint, Notion and old Slack threads. We build a private AI assistant that searches all of them. It answers in plain language with links to the source. Each person only sees documents they are allowed to open.",
+    "ctaLabel": "Plan My Company Assistant",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Connectors to your knowledge sources, a permission-aware search index, a chat interface in Slack, Teams or the browser, an admin panel and usage analytics."
+      "text": "You get connections to your knowledge sources and a search index that respects permissions. You get a chat screen in Slack, Teams or the browser, an admin panel and usage stats."
     },
     {
       "title": "Who it is for",
@@ -40,19 +40,19 @@
     },
     {
       "title": "Timeline",
-      "text": "A first version over two or three sources usually takes 4 to 8 weeks, including evaluation with real staff questions."
+      "text": "A first version over two or three sources usually takes 4 to 8 weeks. That includes testing with real staff questions."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for retrieval and evaluation, a backend engineer for connectors and permissions, and a front-end engineer for the chat interface."
+      "text": "An AI engineer handles search and testing. A backend engineer handles connectors and permissions. A front-end engineer builds the chat screen."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, index, prompts and evaluation sets. You choose the model provider, and we can switch it later."
+      "text": "You own the code, index, prompts and test sets. You choose the model provider, and we can switch it later."
     },
     {
       "title": "Sources",
-      "text": "Confluence, Notion, Google Drive, SharePoint, OneDrive, Jira, Zendesk, GitHub, Slack and PDFs in S3 are the common ones."
+      "text": "The common sources are Confluence, Notion, Google Drive, SharePoint, OneDrive, Jira, Zendesk, GitHub, Slack and PDFs in S3."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What makes an internal assistant worth using",
+    "title": "What Makes Staff Trust an Internal Assistant",
     "items": [
       {
         "title": "Answers you can check",

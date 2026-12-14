@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Wearable App Development Service for Watches, Rings and BLE Devices",
-    "intro": "Wearable software has three parts that must agree: firmware streaming sensor data, a phone app that pairs and buffers it, and a cloud that turns it into something a person can act on. We build the phone, watch and cloud layers and work with your firmware team on the Bluetooth contract.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Wearable software has three parts that must agree. Firmware sends sensor data. A phone app pairs and stores it. A cloud turns it into something a person can act on. We build the phone, watch and cloud parts. We work with your firmware team on the Bluetooth contract.",
+    "ctaLabel": "Plan My Wearable App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A companion phone app, a watch app where it makes sense, a device data pipeline and a web dashboard."
+      "text": "You get a companion phone app, a watch app where it makes sense, a device data pipeline and a web dashboard."
     },
     {
       "title": "Who it is for",
-      "text": "Hardware startups shipping a band, ring, patch or sensor, and fitness or wellness brands adding Apple Watch or Wear OS apps."
+      "text": "Hardware startups shipping a band, ring, patch or sensor. Also fitness or wellness brands adding Apple Watch or Wear OS apps."
     },
     {
       "title": "Timeline",
-      "text": "A companion app MVP that pairs, syncs and charts data typically ships in 4 to 10 weeks once firmware exposes a stable BLE profile."
+      "text": "A companion app MVP that pairs, syncs and charts data usually ships in 4 to 10 weeks, once firmware has a stable Bluetooth profile."
     },
     {
       "title": "Team",
-      "text": "A mobile engineer experienced with CoreBluetooth and Android BLE, a watchOS or Wear OS developer, and a backend engineer for time-series data, all doing wearable app development in India with overlap for US and UK firmware teams."
+      "text": "A mobile engineer who knows CoreBluetooth and Android BLE, a watchOS or Wear OS developer, and a backend engineer for time-series data. This is wearable app development in India, with overlap for US and UK firmware teams."
     },
     {
       "title": "Ownership",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why device makers work with us",
+    "title": "Where Wearable Data Gets Lost on the Way to the User",
     "items": [
       {
         "title": "Protocol-first planning",

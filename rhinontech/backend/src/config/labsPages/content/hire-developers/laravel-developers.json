@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Laravel Developers for Hire Who Work Inside Your Repo",
-    "intro": "Rhinon Labs places Laravel engineers into your codebase, your sprint board and your pull request rules. They write Eloquent models, queued jobs, Filament admin screens and the tests that keep upgrades safe, with hours that overlap US and UK working days. Rates start at $23 an hour, with no minimum commitment.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Rhinon Labs places Laravel engineers into your codebase, your sprint board and your pull request rules. They write Eloquent models, queued jobs, Filament admin screens and the tests that keep upgrades safe. Their hours overlap US and UK working days. Rates start at $23 an hour, with no minimum commitment.",
+    "ctaLabel": "Meet a Laravel Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Laravel developer who joins your standups, takes tickets from your backlog and ships reviewed pull requests to your staging server from the first week."
+      "text": "You get a Laravel developer who joins your standups and takes tickets from your backlog. They ship reviewed pull requests to your staging server from the first week."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS teams with a Laravel monolith to extend, founders who need a PHP backend and admin panel fast, and agencies with more Laravel work than people."
+      "text": "SaaS teams with a Laravel app to extend and founders who need a PHP backend and admin panel fast. Also agencies with more Laravel work than people."
     },
     {
       "title": "Timeline",
-      "text": "You meet a shortlisted developer, agree on a start date, and the first merged pull request usually lands in week one."
+      "text": "You meet a shortlisted developer and agree a start date. The first merged pull request usually lands in week one."
     },
     {
       "title": "Team",
-      "text": "One developer to start, with a Rhinon tech lead available for code review. Add a second backend engineer, a frontend developer or QA when the backlog grows."
+      "text": "You start with one developer, and a Rhinon tech lead is available for code review. Add a second backend engineer, a frontend developer or QA as the backlog grows."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Vetting",
-      "text": "We test Eloquent relationships and query plans, queue and job design, Sanctum or Passport auth, migrations on live tables and how the candidate writes Pest or PHPUnit tests."
+      "text": "We test Eloquent relationships and query plans, queue and job design, and Sanctum or Passport login. We also test migrations on live tables and how the candidate writes Pest or PHPUnit tests."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Hire Laravel Developers Through Rhinon Labs",
+    "title": "What a Laravel Developer Ships in Week One",
     "items": [
       {
         "title": "Code review by a tech lead",

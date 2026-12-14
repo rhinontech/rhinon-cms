@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Salesforce Implementation Services, Plus the Integrations Around It",
-    "intro": "Your CRM is only as good as the data that reaches it. We set up Salesforce, HubSpot or Zoho, then wire it to your billing, support and ops tools through CRM API integration that logs every sync. Your reps stop copying invoice numbers between tabs, and finance stops asking sales which deals actually closed.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your CRM is only as good as the data that reaches it. We set up Salesforce, HubSpot or Zoho. Then we link it to your billing, support and ops tools through CRM API integration that logs every sync. Your reps stop copying invoice numbers between tabs. Finance stops asking sales which deals actually closed.",
+    "ctaLabel": "Fix My CRM Data Flow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A configured CRM, a field map you can read, working syncs to the tools you name, and an admin screen showing sync health and failed records."
+      "text": "You get a set-up CRM, a field map you can read and working syncs to the tools you name. An admin screen shows sync health and failed records."
     },
     {
       "title": "Who it is for",
-      "text": "Sales-led SMBs and SaaS companies whose CRM, accounting and support tools have drifted apart, and whose ops person spends Fridays reconciling spreadsheets."
+      "text": "Sales-led SMBs and SaaS companies whose CRM, accounting and support tools have drifted apart. Also teams whose ops person spends Fridays reconciling spreadsheets."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "A lead engineer who owns the field map, one or two integration engineers, and a QA engineer who tests with copies of your real records."
+      "text": "You get a lead engineer who owns the field map, one or two integration engineers, and a QA engineer who tests with copies of your real records."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Salesforce, HubSpot, Zoho CRM and Pipedrive on the CRM side; QuickBooks, Xero, Tally, Stripe, Zendesk, Intercom, Slack and Google Workspace on the other."
+      "text": "We work with Salesforce, HubSpot, Zoho CRM and Pipedrive on the CRM side. On the other side we link QuickBooks, Xero, Tally, Stripe, Zendesk, Intercom, Slack and Google Workspace."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Bring Us Their CRM Mess",
+    "title": "Why Your CRM Numbers Never Match Finance",
     "items": [
       {
         "title": "Field map first",

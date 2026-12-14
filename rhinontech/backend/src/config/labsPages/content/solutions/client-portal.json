@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Customer Self Service Portal Your Clients Will Actually Log Into",
-    "intro": "Clients email to ask where their project stands, resend files you already have and wait for invoices as attachments. A portal gives them one login to see status, upload documents, approve work and pay. We build it around how you deliver, and connect it to the CRM and tools behind it.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Clients email to ask where their project stands. They resend files you already have. They wait for invoices as attachments. A portal gives them one login to see status, upload documents, approve work and pay. We build it around how you deliver. We connect it to the CRM and tools behind it.",
+    "ctaLabel": "Plan My Client Portal",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A web portal with client login, project status, file sharing, intake forms, approvals, messages and invoices, plus an admin side for your staff."
+      "text": "You get a web portal with client login, project status, file sharing, intake forms, approvals, messages and invoices. Your staff get an admin side."
     },
     {
       "title": "Who it is for",
-      "text": "Agencies, consultancies, construction firms, accountants and SaaS companies with onboarding-heavy customers who want fewer status emails."
+      "text": "Agencies, consultancies, construction firms, accountants and SaaS companies with heavy onboarding. It suits anyone who wants fewer status emails."
     },
     {
       "title": "Timeline",
-      "text": "A focused portal MVP typically ships in 4 to 10 weeks, depending on the number of integrations and roles."
+      "text": "A focused portal MVP usually ships in 4 to 10 weeks. It depends on the number of integrations and roles."
     },
     {
       "title": "Team",
-      "text": "A full-stack engineer, a designer for the client-facing screens and an integration engineer when the CRM or accounting sync is complex."
+      "text": "A full-stack engineer and a designer for the client screens. An integration engineer joins when the CRM or accounting sync is complex."
     },
     {
       "title": "Ownership",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What we get right in client portals",
+    "title": "The Status Emails a Portal Makes Disappear",
     "items": [
       {
         "title": "Tenant isolation",

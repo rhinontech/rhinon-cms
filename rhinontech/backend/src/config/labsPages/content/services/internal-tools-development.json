@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Enterprise Application Development Services for the Tools Your Team Runs On",
-    "intro": "Every growing company runs on a hidden layer of spreadsheets, shared inboxes and copy-paste between tabs. That layer works until it does not: a formula breaks, a status is missed, nobody knows which version is current. We replace it with internal tools built around how your team actually works, with proper permissions, history and integrations.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Every growing company runs on a hidden layer of spreadsheets, shared inboxes and copy-paste between tabs. It works until it does not. A formula breaks. A status is missed. Nobody knows which version is current. We replace that layer with internal tools built around how your team really works. They have proper permissions, history and integrations.",
+    "ctaLabel": "Plan My Internal Tool",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A web-based internal tool with role-based access, audit history, integrations to your existing systems and dashboards for managers, deployed to your own cloud account."
+      "text": "You get a web-based internal tool with role-based access, audit history and links to your existing systems. Managers get dashboards. It is deployed to your own cloud account."
     },
     {
       "title": "Who it is for",
-      "text": "Operations, finance, HR and support teams at SMBs and SaaS companies whose daily work runs through spreadsheets, email threads or a low-code app that has hit its limits."
+      "text": "Operations, finance, HR and support teams at SMBs and SaaS companies. It suits teams whose daily work runs through spreadsheets, email threads or a low-code app that has hit its limits."
     },
     {
       "title": "Timeline",
-      "text": "The first tool covering one workflow usually ships in 4 to 8 weeks, then grows one workflow at a time."
+      "text": "The first tool, covering one workflow, usually ships in 4 to 8 weeks. It then grows one workflow at a time."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a full-stack engineer and a designer who sits with your staff to watch how the work happens today."
+      "text": "You get a tech lead, a full-stack engineer and a designer. The designer sits with your staff to watch how the work happens today."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Sign-in and access",
-      "text": "Single sign-on with Google Workspace or Microsoft Entra ID, roles mapped to your teams, and an audit log of who changed what."
+      "text": "Staff sign in with Google Workspace or Microsoft Entra ID. Roles map to your teams, and an audit log shows who changed what."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Ops Teams Like Working With Us",
+    "title": "What Lives in the Spreadsheet Nobody Dares to Touch",
     "items": [
       {
         "title": "We watch the work",

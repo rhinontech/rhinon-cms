@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "AI Interview Automation Services for Recruiting Teams",
-    "intro": "We build AI interview automation services that run first-round screens, score answers against your rubric and write the results back to your ATS. A recruiter reviews every recommendation before a candidate moves forward or receives a rejection email.",
+    "intro": "Your recruiters stop running the same first-round call all day. We build AI interview automation services that run the screen, score answers against your rubric and update your ATS. A recruiter checks every result before a candidate moves on or gets a rejection email.",
     "pillars": [
       {
         "title": "Structured screens",
@@ -26,33 +26,33 @@
         "text": "No stage change or rejection is sent until a person approves it."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Plan My Screening Flow",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "A working screening flow: scheduling link, voice or chat interview, transcript, rubric score and an ATS update queued for approval."
+      "text": "A working screening flow. Candidates book a slot, then do a voice or chat interview. You get a transcript, a rubric score and an ATS update waiting for approval."
     },
     {
       "title": "Who it is for",
-      "text": "In-house talent teams, staffing agencies and HR tech vendors who run high volumes of first-round calls for repeatable roles."
+      "text": "In-house talent teams, staffing agencies and HR tech vendors. It suits you if you run many first-round calls for the same roles."
     },
     {
       "title": "Timeline",
-      "text": "A single-role pilot usually ships in 4 to 10 weeks, depending on how many ATS stages and interview formats you need."
+      "text": "A pilot for one role usually ships in 4 to 10 weeks. The time depends on how many ATS stages and interview formats you need."
     },
     {
       "title": "Team",
-      "text": "A product engineer, an AI engineer who owns prompts and evaluation, and a designer for the candidate-facing screens."
+      "text": "A product engineer, an AI engineer and a designer. The AI engineer owns the prompts and testing. The designer shapes the candidate screens."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the prompts, the scoring rubrics, the transcripts and the cloud account they live in."
+      "text": "You own the code, prompts, scoring rubrics and transcripts. You also own the cloud account they live in."
     },
     {
       "title": "Integrations",
-      "text": "Greenhouse, Lever, Workable and Ashby APIs, Google and Microsoft calendars, Twilio for phone screens and Slack for recruiter alerts."
+      "text": "We connect to Greenhouse, Lever, Workable and Ashby. We also link Google and Microsoft calendars, Twilio for phone screens and Slack for recruiter alerts."
     }
   ],
   "overview": {

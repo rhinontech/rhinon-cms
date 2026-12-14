@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "HL7 FHIR Integration Services for HealthTech Software Vendors",
-    "intro": "Your product needs patient, encounter and lab data from EHRs that speak FHIR R4, HL7 v2 or both. We build the interface layer: FHIR clients and servers, SMART on FHIR launch, v2 message parsing, and the mapping that turns all of it into clean records in your database.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your product needs patient, visit and lab data from EHRs. Those systems speak FHIR R4, HL7 v2 or both. FHIR and HL7 are the standard formats health systems use to share records. We build the link between them and your product. That means FHIR clients and servers, SMART on FHIR launch and v2 message parsing. We also build the mapping that turns it all into clean records in your database.",
+    "ctaLabel": "Plan My EHR Integration",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Working hl7 fhir integration solutions between your product and EHRs, labs or payers, with mapping documentation, message logs and replay tools."
+      "text": "Working hl7 fhir integration solutions between your product and EHRs, labs or payers. You get mapping notes, message logs and tools to replay messages."
     },
     {
       "title": "Who it is for",
@@ -40,15 +40,15 @@
     },
     {
       "title": "Timeline",
-      "text": "A first interface against a public sandbox can run in a few weeks. Go-live timing depends on each EHR's onboarding process."
+      "text": "A first interface against a public test server can run in a few weeks. Go-live depends on each EHR's own onboarding steps."
     },
     {
       "title": "Team",
-      "text": "A tech lead with interface experience, backend developers and QA who test with synthetic patient data."
+      "text": "A tech lead with interface experience, backend developers and QA. QA tests with synthetic patient data."
     },
     {
       "title": "Ownership",
-      "text": "You own all code, mappings, interface configs and cloud accounts."
+      "text": "You own all code, mappings, interface settings and cloud accounts."
     },
     {
       "title": "Compliance",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Vendors Bring Us Their Interface Work",
+    "title": "The Parts of EHR Integration That Take Longest",
     "items": [
       {
         "title": "Both standards",

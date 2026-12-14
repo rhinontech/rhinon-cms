@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "A JavaScript Development Company for One-Language Product Teams",
-    "intro": "With JavaScript and TypeScript you can run the API, the web app and the mobile app in one language and share types between them. Rhinon Labs places developers who work across Node.js, React and React Native, and who clean up the untyped legacy code most products carry. Dedicated developers start at $23 an hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "With JavaScript and TypeScript, one language runs your API, web app and mobile app. They can share the same data types. Rhinon Labs places developers who work across Node.js, React and React Native. They also clean up the untyped old code most products carry. Dedicated developers start at $23 an hour.",
+    "ctaLabel": "Talk Through My JS Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A JavaScript developer who works across your API and frontend, writes tests with Vitest or Jest and Playwright, and ships through your CI."
+      "text": "You get a JavaScript developer who works across your API and front end. They write tests with Vitest or Jest and Playwright, and ship through your CI."
     },
     {
       "title": "Who it is for",
-      "text": "Startups that want one stack for web, API and mobile, SaaS teams with a Node.js and React product, and companies carrying an old JavaScript codebase."
+      "text": "Startups that want one stack for web, API and mobile. Also SaaS teams with a Node.js and React product, and companies with an old JavaScript codebase."
     },
     {
       "title": "Timeline",
-      "text": "Interviews take a few days. The developer usually merges a first change in week one and owns a feature area by week three."
+      "text": "Interviews take a few days. The developer usually merges a first change in week one. By week three they own a feature area."
     },
     {
       "title": "Team",
-      "text": "Start with one full-stack developer. Add a frontend specialist, a React Native developer or QA as the product grows."
+      "text": "Start with one full-stack developer. Add a front-end specialist, a React Native developer or QA as the product grows."
     },
     {
       "title": "Ownership",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How We Differ From Other JavaScript Shops",
+    "title": "What Sets Our JavaScript Developers Apart",
     "items": [
       {
         "title": "Tested on both sides of the stack",

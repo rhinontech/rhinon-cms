@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "IT Architects Who Design the System Before You Fund the Build",
-    "intro": "You get senior engineers who map your data model, service boundaries, cloud setup and integrations before a sprint starts. We write a software architecture strategy you can hand to any team, with the trade-offs spelled out. If you want us to build it too, the same people stay on.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You get senior engineers who map your data, services, cloud setup and integrations before a sprint starts. We write a software architecture strategy you can hand to any team. The trade-offs are spelled out. If you want us to build it too, the same people stay on.",
+    "ctaLabel": "Review My System Design",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A system context diagram, data model, service map, cloud and environment plan, integration list, a set of decision records and a phased build estimate."
+      "text": "A diagram of the whole system, a data model and a service map. You also get a cloud plan, an integration list, a set of decision records and a phased build estimate."
     },
     {
       "title": "Who it is for",
-      "text": "Founders about to commission a build, SaaS teams whose codebase has outgrown its first design, and companies picking between rebuild and refactor."
+      "text": "Founders about to commission a build. SaaS teams whose codebase has outgrown its first design. Companies choosing between a rebuild and a refactor."
     },
     {
       "title": "Timeline",
-      "text": "A new-product architecture usually fits a 2-week discovery workshop. Reviewing and re-planning an existing system with live traffic fits the 4-week version."
+      "text": "A new product usually fits a 2-week discovery workshop. Reviewing a live system and planning its next stage fits the 4-week version."
     },
     {
       "title": "Team",
-      "text": "A lead architect plus a senior engineer from the relevant stack, with a cloud or data specialist pulled in when the design depends on them."
+      "text": "A lead architect and a senior engineer from the right stack. We add a cloud or data specialist when the design needs one."
     },
     {
       "title": "Ownership",
-      "text": "You own every diagram, document and proof-of-concept repository. Nothing is locked to our tooling or accounts."
+      "text": "You own every diagram, document and proof-of-concept repository. Nothing is locked to our tools or accounts."
     },
     {
       "title": "Stack",
-      "text": "We design mostly for TypeScript, Node.js, Python, PostgreSQL and AWS, and we will say plainly when another choice suits your team better."
+      "text": "We design mostly for TypeScript, Node.js, Python, PostgreSQL and AWS. We say plainly when another choice suits your team better."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why teams bring architecture work to us",
+    "title": "What Gets Decided Before the First Sprint",
     "items": [
       {
         "title": "We build what we design",

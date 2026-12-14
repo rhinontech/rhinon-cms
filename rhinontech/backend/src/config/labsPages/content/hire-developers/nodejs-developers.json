@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Node.js Development Company for TypeScript Backends",
-    "intro": "We build and staff Node.js backends in TypeScript: NestJS and Express APIs, BullMQ job queues, Socket.IO channels and the webhooks that tie your product to Stripe, Slack and your CRM. Take a dedicated developer from $23 per hour, or hand us a fixed-scope build with milestones you sign off.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build and staff Node.js backends in TypeScript. That covers NestJS and Express APIs, job queues, live chat channels and the webhooks that connect your product to Stripe, Slack and your CRM. Take a dedicated developer from $23 per hour. Or hand us a fixed-scope build with milestones you sign off.",
+    "ctaLabel": "Talk Through My Node.js Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Either a Node.js developer embedded in your team, or a Rhinon-run build of a defined service with weekly demos on staging."
+      "text": "You get either a Node.js developer inside your team, or a Rhinon-run build of a defined service. Weekly demos run on staging."
     },
     {
       "title": "Who it is for",
-      "text": "Product teams running JavaScript on both ends who need backend capacity, and founders who want one language across web, mobile and API."
+      "text": "Product teams running JavaScript on both ends who need backend capacity. Also founders who want one language across web, mobile and API."
     },
     {
       "title": "Timeline",
-      "text": "A developer can start within a week or two; a focused MVP backend typically ships in 4 to 10 weeks."
+      "text": "A developer can start within a week or two. A focused MVP backend usually ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "Individual developers report into your lead; fixed builds get a Rhinon tech lead, developers and QA."
+      "text": "Individual developers report to your lead. Fixed builds get a Rhinon tech lead, developers and QA."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Stripe, Twilio, SendGrid, AWS SES, Slack, HubSpot and Salesforce APIs, plus signed webhooks and OAuth flows for your own partners."
+      "text": "We connect Stripe, Twilio, SendGrid, AWS SES, Slack, HubSpot and Salesforce. We also build signed webhooks and OAuth sign-in for your own partners."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Choose Us Over Other Node.js Shops",
+    "title": "What a Node.js Backend Needs Beyond Routes",
     "items": [
       {
         "title": "Runtime-level vetting",

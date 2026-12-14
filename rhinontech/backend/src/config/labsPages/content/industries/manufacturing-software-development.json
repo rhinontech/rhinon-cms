@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Software Development for Manufacturing Companies on the Shop Floor",
-    "intro": "Plants run on clipboards, whiteboards and ERP screens nobody on the line can reach. We build the software between them: tablet apps for operators, live dashboards for supervisors, and data pipelines from machines into reports your plant manager trusts.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your plant runs on clipboards, whiteboards and ERP screens that nobody on the line can reach. We build the software between them. Operators get tablet apps. Supervisors get live dashboards. Machine data flows into reports your plant manager trusts.",
+    "ctaLabel": "Plan My Shop Floor App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Operator apps, supervisor dashboards and the integration layer to your ERP and machines, deployed on your cloud or an on-premise server."
+      "text": "Operator apps, supervisor dashboards and the link to your ERP and machines. We deploy on your cloud or an on-premise server."
     },
     {
       "title": "Who it is for",
-      "text": "Discrete and process manufacturers, contract manufacturers and software vendors selling into factories."
+      "text": "Discrete and process manufacturers, contract manufacturers and software vendors that sell into factories."
     },
     {
       "title": "Timeline",
-      "text": "A pilot on one line or cell typically ships in 4 to 10 weeks, then rolls out line by line."
+      "text": "A pilot on one line or cell typically ships in 4 to 10 weeks. Then it rolls out line by line."
     },
     {
       "title": "Team",
-      "text": "A tech lead, backend and mobile developers, and an engineer who handles PLC and gateway connectivity with your controls team."
+      "text": "A tech lead, backend and mobile developers, and an engineer for PLC and gateway connections. That engineer works with your controls team."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "OPC UA, MQTT, Modbus gateways, SAP, Odoo, NetSuite, barcode and label printers."
+      "text": "OPC UA, MQTT, Modbus gateways, SAP, Odoo, NetSuite, barcode scanners and label printers."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Plants Work With Us",
+    "title": "What Plants Lose Between the Line and the ERP",
     "items": [
       {
         "title": "We start on the floor",

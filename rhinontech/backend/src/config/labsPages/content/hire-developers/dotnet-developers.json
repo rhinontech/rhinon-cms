@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": ".NET Developers for Hire: C#, ASP.NET Core and Azure",
-    "intro": "Our .NET engineers work in C# 12, ASP.NET Core, Entity Framework Core and Azure every day. They join your repo, your stand-ups and your pull request reviews, and they can move a legacy .NET Framework app forward or build a new minimal API service.",
+    "intro": "Our .NET engineers work in C# 12, ASP.NET Core, Entity Framework Core and Azure every day. They join your repo, your stand-ups and your pull request reviews. They can move an old .NET Framework app forward, or build a new lightweight API service.",
     "pillars": [
       {
         "title": "Modern .NET",
@@ -26,33 +26,33 @@
         "text": "If the fit is wrong, we replace the developer at no cost."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Interview a .NET Developer",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "A .NET developer working in your codebase, tools and sprint process, billed hourly with no minimum commitment."
+      "text": "You get a .NET developer working in your codebase, tools and sprint process. You pay by the hour, with no minimum commitment."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS teams with a C# backend, companies migrating off .NET Framework or WCF, and startups building on Azure."
+      "text": "SaaS teams with a C# backend, and companies moving off .NET Framework or WCF. Also startups building on Azure."
     },
     {
       "title": "Timeline",
-      "text": "Profiles usually arrive within days, and the developer can start once you approve after an interview."
+      "text": "Profiles usually arrive within days. The developer can start once you approve them after an interview."
     },
     {
       "title": "Team",
-      "text": "One developer, a part-time engineer, or a small team with a lead, depending on your backlog."
+      "text": "One developer, a part-time engineer, or a small team with a lead. It depends on your backlog."
     },
     {
       "title": "Ownership",
-      "text": "All code, repositories and cloud resources belong to you, with an NDA signed before access."
+      "text": "All code, repositories and cloud resources belong to you. We sign an NDA before they get access."
     },
     {
       "title": "Skills vetted",
-      "text": "C#, ASP.NET Core Web API, EF Core and LINQ, async and dependency injection, SQL Server or PostgreSQL, Azure App Service and Functions, xUnit testing."
+      "text": "We test C#, ASP.NET Core Web API, EF Core and LINQ, async code and dependency injection. We also test SQL Server or PostgreSQL, Azure App Service and Functions, and xUnit testing."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What You Can Expect",
+    "title": "What a New .NET Developer Does in Week One",
     "items": [
       {
         "title": "Vetted on real code",

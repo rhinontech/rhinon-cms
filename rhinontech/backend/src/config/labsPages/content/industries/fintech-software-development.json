@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Fintech Software Solutions for Payments, Lending and Wealth Products",
-    "intro": "In fintech, the screens are the easy part. The hard part is a ledger that always balances, a payment that is retried without being charged twice, and an audit trail a partner bank will accept. Our fintech app development services start with those foundations, then build the app your customers see on top.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "In fintech, the screens are the easy part. The hard part is a ledger that always balances. A payment must be retried without charging twice. And you need an audit trail a partner bank will accept. Our fintech app development services start with those basics. Then we build the app your customers see on top.",
+    "ctaLabel": "Talk Through My Fintech Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A customer-facing web or mobile app, the ledger and payment services behind it, KYC and onboarding flows, and an operations console for your support and risk teams."
+      "text": "A web or mobile app for customers. The ledger and payment services behind it. Sign-up and identity check flows. And a console for your support and risk teams."
     },
     {
       "title": "Who it is for",
-      "text": "Fintech founders building on payment and banking partners, and finance teams at SaaS companies adding payments, payouts or lending to their product."
+      "text": "Fintech founders building on payment and banking partners. Also finance teams at SaaS companies adding payments, payouts or lending."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP on top of licensed partners usually ships in 6 to 10 weeks. Partner onboarding and their reviews often set the real launch date, so we start those early."
+      "text": "A focused MVP on top of licensed partners usually ships in 6 to 10 weeks. Partner onboarding and reviews often set the real launch date, so we start those early."
     },
     {
       "title": "Team",
-      "text": "A tech lead who owns the ledger and payment design, backend and mobile engineers, and a QA engineer who writes reconciliation tests."
+      "text": "A tech lead who owns the ledger and payment design, backend and mobile engineers, and a QA engineer who writes tests that match your books."
     },
     {
       "title": "Ownership",
-      "text": "Code, cloud accounts, partner API keys and ledger data stay in your name. Secrets are stored encrypted in your cloud key management service."
+      "text": "Code, cloud accounts, partner API keys and ledger data stay in your name. Secrets are stored encrypted in your cloud key service."
     },
     {
       "title": "Partners",
-      "text": "Stripe, Razorpay, Plaid, Modern Treasury, UPI through Indian payment gateways, and KYC providers such as Onfido, Persona or Digio."
+      "text": "Stripe, Razorpay, Plaid, Modern Treasury, UPI through Indian payment gateways, and ID check providers such as Onfido, Persona or Digio."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Fintech Teams Work With Us",
+    "title": "What Breaks First in a Money App",
     "items": [
       {
         "title": "Double-entry from day one",

@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Medical Device Software Development Services for Connected Devices",
-    "intro": "We build the software around a medical device: the BLE companion app, the cloud that receives readings, the clinician dashboard and the FHIR feed into the EHR. Every requirement is traced to code and tests so your quality and regulatory team can use the records.",
+    "intro": "We build the software around a medical device. That means the phone app that pairs with it and the cloud that stores its readings. It also means the clinician dashboard and the FHIR feed into the EHR. Every need is tied to code and tests. Your quality team can use those records.",
     "pillars": [
       {
         "title": "Device to cloud",
@@ -26,33 +26,33 @@
         "text": "Readings reach EHRs as FHIR Observations or HL7 v2 ORU messages."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Plan My Device Software",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "Companion mobile app, device ingestion service, clinician and patient portals, and the design history artifacts your quality team needs."
+      "text": "You get a phone app, a service that takes in device data, and portals for clinicians and patients. You also get the design records your quality team needs."
     },
     {
       "title": "Who it is for",
-      "text": "Device makers and digital health vendors with connected wearables, remote monitoring kits, home diagnostics or software as a medical device."
+      "text": "Device makers and digital health vendors with wearables, remote monitoring kits, home tests or software that is itself a medical device."
     },
     {
       "title": "Timeline",
-      "text": "A non-regulated companion or wellness MVP can ship in 4 to 10 weeks; regulated releases follow your QMS timeline."
+      "text": "A companion or wellness MVP with no regulation can ship in 4 to 10 weeks. Regulated releases follow your own quality timeline."
     },
     {
       "title": "Team",
-      "text": "Mobile engineer with BLE experience, backend engineer, QA engineer who writes traceable test protocols, and a designer."
+      "text": "A mobile engineer who knows Bluetooth, a backend engineer, a QA engineer who writes traceable tests and a designer."
     },
     {
       "title": "Ownership",
-      "text": "You own all code, firmware interfaces we write, design records, repositories and cloud accounts."
+      "text": "You own all code, the firmware links we write, design records, repositories and cloud accounts."
     },
     {
       "title": "Standards",
-      "text": "We work inside your QMS and produce records aligned to IEC 62304 and ISO 14971 practices; regulatory submissions stay with your RA team."
+      "text": "We work inside your quality system. Our records follow IEC 62304 and ISO 14971 practice. Your own team handles regulatory filings."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Device Teams Work With Us",
+    "title": "What Your Quality Team Needs From the Code",
     "items": [
       {
         "title": "Requirements traceability",

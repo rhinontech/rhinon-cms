@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Ruby on Rails Developers for Hire to Keep Your Monolith Moving",
-    "intro": "Plenty of profitable SaaS products run on a Rails monolith that is a few versions behind and short of people who know it. Rhinon Labs gives you Rails engineers who read the existing code first, add specs where they are missing, and then ship features. Rates start at $23 an hour, with no minimum commitment.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Plenty of profitable SaaS products run on a Rails app that is a few versions behind. Few people on the team know it well. Rhinon Labs gives you Rails engineers who read the existing code first. They add tests where tests are missing, then ship features. Rates start at $23 an hour, with no minimum commitment.",
+    "ctaLabel": "Talk Through My Rails Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Rails developer who picks up tickets from your board, writes specs, and ships to staging through your existing CI, whether that is GitHub Actions, CircleCI or Buildkite."
+      "text": "A Rails developer who picks up tickets from your board, writes tests and ships to staging through your CI. That can be GitHub Actions, CircleCI or Buildkite."
     },
     {
       "title": "Who it is for",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "Start with one engineer. A Rhinon tech lead reviews risky changes such as migrations on large tables, and you can add frontend or QA help later."
+      "text": "Start with one engineer. A Rhinon tech lead reviews risky changes, such as database changes on large tables. You can add frontend or QA help later."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Vetting",
-      "text": "Candidates are tested on ActiveRecord query plans and N+1 fixes, background jobs with Sidekiq, Hotwire screens, and writing specs for legacy code they did not write."
+      "text": "We test candidates on ActiveRecord query plans and N+1 fixes. We also test Sidekiq background jobs, Hotwire screens, and writing tests for legacy code they did not write."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes Our Rails Developers Easy to Work With",
+    "title": "What Rails Developers Fix in the First Month",
     "items": [
       {
         "title": "They respect your conventions",

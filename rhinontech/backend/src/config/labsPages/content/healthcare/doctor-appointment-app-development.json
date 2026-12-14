@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Doctor Appointment App Development Services That Fill Empty Slots",
-    "intro": "Booking screens are simple. The scheduling rules behind them are not: visit types with different lengths, providers working across three locations, slots held for new patients, and an EHR calendar that must never double-book. We build the engine, the patient booking flow and the front desk view, then keep them in sync with the EHR.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Booking screens are simple. The rules behind them are not. Visit types have different lengths. Providers work across three locations. Some slots are held for new patients. The EHR calendar must never double-book. We build the booking engine, the patient flow and the front desk view, then keep them in sync with the EHR.",
+    "ctaLabel": "Plan My Booking App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A patient booking app or widget, a front desk and provider schedule view, an admin console for rules and templates, and the scheduling API behind them."
+      "text": "You get a patient booking app or widget, a front desk and provider schedule, an admin console for rules and templates, and the scheduling API behind them."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech vendors selling scheduling to clinics, practice management platforms adding online booking, and multi-location groups' software partners."
+      "text": "HealthTech vendors selling scheduling to clinics, practice management platforms adding online booking, and software partners of multi-location groups."
     },
     {
       "title": "Timeline",
-      "text": "The doctor appointment app development timeline for a focused first release is typically 4 to 10 weeks. Two-way EHR sync for each vendor adds time, set out in the estimate."
+      "text": "The doctor appointment app development timeline for a focused first release is typically 4 to 10 weeks. Two-way EHR sync for each vendor adds time, and we set it out in the estimate."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a backend engineer who owns the scheduling engine, web and mobile engineers and a QA engineer who tests booking race conditions."
+      "text": "You get a tech lead, a backend engineer who owns the scheduling engine, web and mobile engineers, and a QA engineer who tests booking clashes."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "EHR schedules via FHIR Schedule, Slot and Appointment resources or HL7 v2 SIU feeds, plus Google and Microsoft calendars, Twilio, WhatsApp Business and Stripe or Razorpay."
+      "text": "We connect EHR schedules through FHIR Schedule, Slot and Appointment resources or HL7 v2 SIU feeds. FHIR is a standard format for health data. We also connect Google and Microsoft calendars, Twilio, WhatsApp Business and Stripe or Razorpay."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Where scheduling software usually breaks, and how we prevent it",
+    "title": "Where Appointment Scheduling Usually Double-Books",
     "items": [
       {
         "title": "Race conditions tested",

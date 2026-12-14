@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Cloud Application Development Services on AWS",
-    "intro": "A cloud app is more than code on a server. It is a set of choices about tenancy, queues, storage, regions and cost that are hard to undo later. We make those choices with you in writing, build the app in your own AWS account with infrastructure as code, and hand over something your next engineer can rebuild from the repo.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A cloud app is more than code on a server. It is a set of choices about how customers share the app, job queues, storage, regions and cost. These are hard to undo later. We make those choices with you, in writing. We build the app in your own AWS account with infrastructure as code. We hand over something your next engineer can rebuild from the repo.",
+    "ctaLabel": "Plan My Cloud Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working cloud application, its infrastructure defined in code, staging and production environments, CI/CD pipelines and a runbook for deploys and incidents."
+      "text": "You get a working cloud application with its setup defined in code. You get staging and production environments, release pipelines and a runbook for deploys and incidents."
     },
     {
       "title": "Who it is for",
-      "text": "Startups building a SaaS product, SMBs moving an internal tool off a single server, and software companies adding a new cloud service next to an existing one."
+      "text": "Startups building a SaaS product and SMBs moving an internal tool off a single server. Also software companies adding a new cloud service next to an existing one."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version typically ships in 4 to 10 weeks, with staging live in the first sprint."
+      "text": "A focused first version typically ships in 4 to 10 weeks. Staging is live in the first sprint."
     },
     {
       "title": "Team",
-      "text": "Backend and frontend engineers, a cloud engineer who owns infrastructure code and pipelines, and QA."
+      "text": "You get backend and frontend engineers, QA and a cloud engineer who owns the infrastructure code and pipelines."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Data residency",
-      "text": "We deploy to the AWS region you choose, such as us-east-1, eu-west-2, me-central-1 or ap-south-1, and keep data there."
+      "text": "We deploy to the AWS region you choose, such as us-east-1, eu-west-2, me-central-1 or ap-south-1. Your data stays there."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What You Get by Working With Us",
+    "title": "The Cloud Choices That Are Hard to Undo Later",
     "items": [
       {
         "title": "Decisions in writing",

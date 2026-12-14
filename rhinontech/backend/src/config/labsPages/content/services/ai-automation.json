@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI and Automation Development for Work Your Team Repeats Every Day",
-    "intro": "We build AI that does a specific job inside your operations: reading invoices, triaging support tickets, qualifying leads, drafting replies. Each automation acts on its own, then stops at an approval gate before it writes anything important. Every step is logged, so you can see what it did and why.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build AI that does one specific job inside your operations. It reads invoices, sorts support tickets, qualifies leads or drafts replies. Each automation acts on its own, then stops for approval before it writes anything important. Every step is logged, so you can see what it did and why.",
+    "ctaLabel": "Map My First Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A running automation in your environment, with its prompts, evaluation set, approval screens, logs and a runbook for your team."
+      "text": "You get a running automation in your own environment. It comes with its prompts, test set, approval screens, logs and a how-to guide for your team."
     },
     {
       "title": "Who it is for",
-      "text": "Ops, finance, sales and support leads at SMBs and SaaS companies who want an ai automation development company to take a repeated task off their team's plate."
+      "text": "Ops, finance, sales and support leads at SMBs and SaaS companies. You want an ai automation development company to take a repeated task off your team."
     },
     {
       "title": "Timeline",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "An AI engineer and a backend engineer from our India-based team, with a product lead who owns the scope and the evaluation set."
+      "text": "An AI engineer and a backend engineer from our India-based team. A product lead owns the scope and the test set."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation data and cloud accounts. Model API keys are yours, billed to you directly."
+      "text": "You own the code, prompts, test data and cloud accounts. Model API keys are yours and billed to you directly."
     },
     {
       "title": "Models",
-      "text": "We build on Claude, OpenAI and Gemini, chosen per task on accuracy, latency and cost, using LangChain, LangGraph or LlamaIndex where they help."
+      "text": "We build on Claude, OpenAI and Gemini, chosen per task on accuracy, speed and cost. We use LangChain, LangGraph or LlamaIndex where they help."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep AI Automation Safe to Run",
+    "title": "What Keeps an AI Automation From Going Rogue",
     "items": [
       {
         "title": "Approval gates by default",

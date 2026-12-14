@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "KPI Dashboard Software Built on Numbers Your Team Agrees On",
-    "intro": "If two managers bring different revenue figures to the same meeting, the problem is not the chart. We define each metric with you, pull the data from your CRM, accounting, product and operations tools into one warehouse, and build dashboards and scheduled reports on top. Every number can be traced to its source.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "If two managers bring different revenue figures to one meeting, the chart is not the problem. We define each metric with you. We pull data from your CRM, accounting, product and ops tools into one place. Then we build dashboards and scheduled reports on top. Every number can be traced to its source.",
+    "ctaLabel": "Plan My KPI Dashboard",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Data pipelines from your tools, a modeled warehouse, a metric glossary, dashboards for each audience and scheduled reports to email or Slack."
+      "text": "Data pipelines from your tools, a clean data model, a metric glossary, dashboards for each audience, and scheduled reports to email or Slack."
     },
     {
       "title": "Who it is for",
-      "text": "Founders, COOs and finance leads at SMBs and SaaS companies who currently build their weekly numbers by hand in spreadsheets."
+      "text": "Founders, COOs and finance leads at SMBs and SaaS companies who build their weekly numbers by hand in spreadsheets."
     },
     {
       "title": "Timeline",
-      "text": "A first dashboard over two or three sources usually takes 4 to 6 weeks. Each further source or audience is added in short cycles."
+      "text": "A first dashboard over two or three sources usually takes 4 to 6 weeks. We add each further source or audience in short cycles."
     },
     {
       "title": "Team",
-      "text": "A data engineer for pipelines and modeling, a full-stack engineer for custom dashboards, and a lead who runs the metric definition sessions."
+      "text": "A data engineer for pipelines, a full-stack engineer for custom dashboards, and a lead who runs the metric definition sessions."
     },
     {
       "title": "Ownership",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our dashboards get used",
+    "title": "Why Managers Bring Different Numbers to One Meeting",
     "items": [
       {
         "title": "Definitions everyone signed off",

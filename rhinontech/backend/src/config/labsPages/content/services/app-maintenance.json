@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "App Maintenance Services for Software Already in Production",
-    "intro": "Apps decay even when nobody touches them. iOS and Android ship new versions, libraries get security patches, an API you depend on changes its auth, and the store tells you to update by a deadline. We keep your web and mobile apps current, watch them in production and fix what breaks, on a plan sized to your app.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Apps decay even when nobody touches them. iOS and Android ship new versions. Libraries get security patches. An API you depend on changes how it signs you in. The store sets a deadline to update. We keep your web and mobile apps current, watch them in production and fix what breaks. The plan is sized to your app.",
+    "ctaLabel": "Hand Over My App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Monitoring, bug fixes, dependency and OS upgrades, store compliance updates, small enhancements and a monthly report of what changed and why."
+      "text": "You get monitoring, bug fixes, dependency and OS upgrades, and store compliance updates. You also get small improvements and a monthly report of what changed and why."
     },
     {
       "title": "Who it is for",
-      "text": "Companies whose original developer has moved on, SaaS teams that want their engineers on new features, and founders running an app with no in-house team."
+      "text": "Companies whose original developer has moved on. Also SaaS teams who want their engineers on new features, and founders running an app with no in-house team."
     },
     {
       "title": "Timeline",
-      "text": "Onboarding takes one to two weeks: code audit, access setup, monitoring and a first fix list. Monthly support starts after that."
+      "text": "Onboarding takes one to two weeks. It covers a code audit, access setup, monitoring and a first fix list. Monthly support starts after that."
     },
     {
       "title": "Team",
-      "text": "A named lead engineer who knows your codebase, backed by web, mobile and cloud engineers as each issue needs."
+      "text": "A named lead engineer who knows your codebase. Web, mobile and cloud engineers back them up as each issue needs."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "What we support",
-      "text": "Next.js, React, Node.js and Python web apps, React Native, Flutter and native mobile apps, PostgreSQL databases and AWS hosting."
+      "text": "Next.js, React, Node.js and Python web apps. React Native, Flutter and native mobile apps. PostgreSQL databases and AWS hosting."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Hand Us Their Apps",
+    "title": "What Quietly Breaks When Nobody Maintains an App",
     "items": [
       {
         "title": "A named lead engineer",

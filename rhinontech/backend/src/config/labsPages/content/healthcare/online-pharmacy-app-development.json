@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Online Pharmacy App Development Services With the Pharmacist in the Loop",
-    "intro": "An online pharmacy is an ecommerce store with a licensed pharmacist standing between the cart and the courier. Every prescription item has to be checked, every batch tracked to its expiry, and some medicines blocked from sale entirely. We build the patient app, the pharmacist verification queue and the dispensing back office as one system.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "An online pharmacy is a store with a licensed pharmacist between the cart and the courier. Each prescription item gets checked. Each batch is tracked to its expiry date. Some medicines cannot be sold at all. We build the patient app, the pharmacist check queue and the back office. They work as one system.",
+    "ctaLabel": "Plan My Pharmacy App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A patient app and website, a pharmacist verification console, an inventory and dispensing back office, a delivery dashboard and the APIs behind them."
+      "text": "You get a patient app and website, a pharmacist check console, a stock and dispensing back office, and a delivery dashboard. The APIs come too."
     },
     {
       "title": "Who it is for",
-      "text": "Licensed pharmacy operators going online, pharmacy software vendors, and HealthTech startups partnering with a licensed pharmacy to sell refills or chronic care."
+      "text": "Licensed pharmacy operators going online and pharmacy software vendors. Also HealthTech startups that team up with a licensed pharmacy."
     },
     {
       "title": "Timeline",
-      "text": "The online pharmacy app development timeline for a focused launch, such as refills for one chronic condition in one market, is typically 4 to 10 weeks. E-prescription network access can add lead time."
+      "text": "The online pharmacy app development timeline for a focused launch is typically 4 to 10 weeks. An example is refills for one long-term condition in one market. E-prescription network access can add time."
     },
     {
       "title": "Team",
-      "text": "A tech lead, backend, web and mobile engineers, and a QA engineer who tests every prescription and substitution path."
+      "text": "You get a tech lead, backend, web and mobile engineers, and QA. QA tests every prescription and substitution path."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, repositories, cloud accounts and payment provider accounts. The pharmacy licence and its obligations stay with the licensed operator."
+      "text": "You own the code, repositories, cloud accounts and payment accounts. The pharmacy licence and its duties stay with the licensed operator."
     },
     {
       "title": "Drug data",
-      "text": "We integrate drug reference data such as RxNorm and NDC codes in the US, or a licensed drug database in your market, so the catalogue is not maintained by hand."
+      "text": "We connect drug data, such as RxNorm and NDC codes in the US. In other markets we use a licensed drug database. Nobody updates the catalogue by hand."
     }
   ],
   "overview": {

@@ -78,14 +78,14 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
     'AI or AI agents' | 'New product or MVP' | 'Mobile app' | 'Web app or platform'
   >('AI or AI agents');
   const [scope, setScope] = useState<
-    'Focused MVP (4–6 weeks)' | 'Production Platform (8–12 weeks)' | 'Enterprise Scale (12+ weeks)'
-  >('Focused MVP (4–6 weeks)');
+    'Focused MVP (4–10 weeks)' | 'Production Platform (8–12 weeks)' | 'Enterprise Scale (12+ weeks)'
+  >('Focused MVP (4–10 weeks)');
   const [compliance, setCompliance] = useState<
-    'Standard SOC 2 Controls' | 'HIPAA / Clinical BAA' | 'PCI-DSS / Financial'
-  >('Standard SOC 2 Controls');
+    'Standard security' | 'Healthcare data (PHI)' | 'Payments data'
+  >('Standard security');
 
   const estimateMap = {
-    'Focused MVP (4–6 weeks)': {
+    'Focused MVP (4–10 weeks)': {
       price: '$18,000 – $32,000',
       pod: '1 Senior Architect + 2 Senior Engineers',
       commit: 'Day 5',
@@ -138,7 +138,7 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             {(
               [
-                'Focused MVP (4–6 weeks)',
+                'Focused MVP (4–10 weeks)',
                 'Production Platform (8–12 weeks)',
                 'Enterprise Scale (12+ weeks)',
               ] as const
@@ -166,9 +166,9 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
             {(
               [
-                'Standard SOC 2 Controls',
-                'HIPAA / Clinical BAA',
-                'PCI-DSS / Financial',
+                'Standard security',
+                'Healthcare data (PHI)',
+                'Payments data',
               ] as const
             ).map((opt) => (
               <button
@@ -251,7 +251,7 @@ export function CaseStudyModal({
   onNavigateContact,
 }: CaseStudyModalProps) {
   const [sectorFilter, setSectorFilter] = useState<string>('All');
-  const sectors = ['All', 'AI', 'Healthcare', 'Fintech', 'Ecommerce', 'Logistics', 'EdTech'];
+  const sectors = ['All', 'Construction', 'Consumer'];
 
   const filtered =
     sectorFilter === 'All'
@@ -441,8 +441,8 @@ export function SecurityPressModal({
     <ModalWrapper
       open={open}
       onClose={onClose}
-      subtitle="Security, Compliance & Recognition"
-      title="Enterprise Governance & Press"
+      subtitle="Security and ownership"
+      title="How we protect your project"
     >
       <div className="flex flex-col gap-6">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -459,7 +459,7 @@ export function SecurityPressModal({
 
         <div className="pt-4 border-t border-border-subtle">
           <h4 className="font-headline text-title-md text-ink-primary mb-3">
-            Press &amp; Certifications
+            Working commitments
           </h4>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             {PRESS_COVERAGE.map((item) => (
@@ -481,12 +481,12 @@ export function SecurityPressModal({
               onClose();
               onNavigateContact(
                 'AI or AI agents',
-                'Requesting ISO 27001 / HIPAA security packet and NDA.'
+                'Requesting your security practices and an NDA.'
               );
             }}
             className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >
-            Request Security &amp; NDA Packet →
+            Request an NDA →
           </button>
         </div>
       </div>

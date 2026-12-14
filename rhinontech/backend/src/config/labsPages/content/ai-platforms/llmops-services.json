@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "LLMOps Development Company for AI Features Already in Production",
-    "intro": "Your AI feature works, until someone edits a prompt, the provider updates a model or the bill doubles. We build LLMOps solutions that version prompts, run evaluations in CI, trace every call and show cost per feature, so changes to an AI system get the same discipline as changes to code.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your AI feature works, until someone edits a prompt, the provider updates a model or the bill doubles. We build LLMOps solutions that track prompt versions and run tests on every change. They record every call and show cost per feature. AI changes then get the same care as code changes.",
+    "ctaLabel": "Get My AI Under Control",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A model gateway, tracing, prompt and evaluation pipelines in CI, dashboards for quality and cost, and a runbook for incidents and model upgrades."
+      "text": "You get a gateway that sits in front of your models, call tracing, and prompt tests that run in CI. You get dashboards for quality and cost, plus a guide for incidents and model upgrades."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS teams with one or more LLM features live, especially where several engineers change prompts or several models are in use."
+      "text": "SaaS teams with one or more AI features live. It helps most when several engineers edit prompts or you use several models."
     },
     {
       "title": "Timeline",
-      "text": "Tracing and cost dashboards can be live in a couple of weeks. A full setup with evaluation in CI typically takes 4 to 10 weeks."
+      "text": "Tracing and cost dashboards can be live in a couple of weeks. A full setup with tests in CI usually takes 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "An AI engineer who designs evaluations and a platform engineer who handles gateways, CI and dashboards."
+      "text": "An AI engineer designs the tests. A platform engineer handles the gateway, CI and dashboards."
     },
     {
       "title": "Ownership",
-      "text": "Evaluation datasets, prompts, pipelines and observability accounts are yours, self-hosted where you prefer."
+      "text": "The test data, prompts, pipelines and monitoring accounts are yours. We can self-host them if you prefer."
     },
     {
       "title": "Stack fit",
-      "text": "We work with what you run today, whether that is OpenAI, Claude, Gemini, Bedrock, Azure OpenAI or self-hosted models."
+      "text": "We work with what you run today. That could be OpenAI, Claude, Gemini, Bedrock, Azure OpenAI or self-hosted models."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our LLMOps Setups Get Used",
+    "title": "What Changes When AI Gets the Same Care as Code",
     "items": [
       {
         "title": "Built into your workflow",

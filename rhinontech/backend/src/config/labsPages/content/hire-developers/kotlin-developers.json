@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "A Kotlin Development Company for Server and Android Teams",
-    "intro": "Kotlin runs your Android app and, more and more often, the JVM services behind it. Rhinon Labs places Kotlin engineers who write coroutine-based Ktor or Spring Boot APIs, Jetpack Compose screens, and shared logic with Kotlin Multiplatform. They also convert Java code a file at a time without breaking the build. Dedicated developers start at $23 an hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Kotlin runs your Android app. More and more, it runs the servers behind it too. Rhinon Labs places Kotlin engineers who build Ktor or Spring Boot APIs, Jetpack Compose screens and shared code with Kotlin Multiplatform. They also convert Java code one file at a time without breaking the build. Dedicated developers start at $23 an hour.",
+    "ctaLabel": "Meet a Kotlin Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Kotlin developer who works on your backend services, your Android app, or both, shipping reviewed pull requests through your Gradle builds and CI."
+      "text": "A Kotlin developer for your backend services, your Android app, or both. They ship reviewed pull requests through your Gradle builds and CI."
     },
     {
       "title": "Who it is for",
-      "text": "Teams with Spring Boot services moving from Java, Android products that need Compose work, and companies sharing logic between Android and iOS."
+      "text": "Teams moving Spring Boot services from Java. Also Android products that need Compose work, and companies sharing code between Android and iOS."
     },
     {
       "title": "Timeline",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Team",
-      "text": "One Kotlin engineer to start. Add an iOS developer, QA or a backend engineer in another language from the same team."
+      "text": "One Kotlin engineer to start. You can add an iOS developer, QA or a backend engineer from the same team."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Stack",
-      "text": "Kotlin, Ktor, Spring Boot, Exposed or JPA, PostgreSQL on the server, and Jetpack Compose, Room, Hilt and Retrofit or Ktor client on Android."
+      "text": "On the server: Kotlin, Ktor, Spring Boot, Exposed or JPA, and PostgreSQL. On Android: Jetpack Compose, Room, Hilt and Retrofit or the Ktor client."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Pick Rhinon Labs for Kotlin Work",
+    "title": "What a Kotlin Hire Does Before Week Two",
     "items": [
       {
         "title": "Both sides of the JVM",

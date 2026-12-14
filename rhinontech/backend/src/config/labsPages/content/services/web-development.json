@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Small Companies Web Design and Development That Stays Easy to Update",
-    "intro": "A small company's website has to do three jobs: explain what you sell, win the enquiry and not cost a developer every time you change a price. We design and build sites and web apps that load fast, are set up for search, and come with an editor your team can use without calling us.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A small company's website has to do three jobs. It must explain what you sell. It must win the enquiry. And it must not cost a developer every time you change a price. We design and build sites and web apps that load fast and are set up for search. They come with an editor your team can use without calling us.",
+    "ctaLabel": "Plan My New Website",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A designed and built website or web app, a CMS, analytics and conversion tracking, hosting set up in your account, and a short training session."
+      "text": "A designed and built website or web app. A CMS. Analytics and conversion tracking. Hosting in your account. A short training session."
     },
     {
       "title": "Who it is for",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Cost",
-      "text": "Web development cost depends on the number of page templates, integrations and whether you need ecommerce or logged-in features."
+      "text": "Web development cost depends on the number of page templates and integrations. It also depends on whether you need ecommerce or logged-in features."
     }
   ],
   "overview": {

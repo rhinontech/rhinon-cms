@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Computer Vision Retail Analytics and Custom Vision Software",
-    "intro": "Cameras already watch your shelves, entrances and job sites. We build the software that turns that footage into counts, alerts and dashboards: out-of-stock gaps, queue lengths, missing safety gear, progress against plan. Models run on edge devices or in your cloud, and you own the trained weights.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Cameras already watch your shelves, entrances and job sites. We build the software that turns that footage into counts, alerts and dashboards. Think empty shelf gaps, queue lengths, missing safety gear and progress against plan. Models run on small devices at the site or in your cloud. You own the trained model files.",
+    "ctaLabel": "Scope My Camera Project",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A trained detection or classification model, the inference service that runs it on your cameras, an event pipeline and a dashboard with alerts. You also get the labeled dataset and the evaluation results."
+      "text": "A trained model that spots what you care about, and the service that runs it on your cameras. You also get a dashboard with alerts, the labeled images and the test results."
     },
     {
       "title": "Who it is for",
-      "text": "Retail operators, ConTech companies and software vendors who want to add vision features to their product. It fits teams that already have cameras or photo uploads but no way to analyze them at scale."
+      "text": "Retail operators, ConTech companies and software vendors adding vision to their product. It suits teams that have cameras or photo uploads but no way to analyze them at scale."
     },
     {
       "title": "Timeline",
-      "text": "A proof of concept on your footage takes 3 to 5 weeks. A production pilot on a few locations typically follows in 6 to 10 weeks."
+      "text": "A proof of concept on your footage takes 3 to 5 weeks. A pilot at a few locations usually follows in 6 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A computer vision engineer, a backend engineer for the event pipeline and a frontend developer for the dashboard. Labeling is done by our team under your review."
+      "text": "A computer vision engineer, a backend engineer for the event pipeline and a frontend developer for the dashboard. Our team labels images under your review."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, model weights, labeled datasets, repositories and cloud accounts. You can retrain without us."
+      "text": "You own the code, model files, labeled images, repositories and cloud accounts. You can retrain without us."
     },
     {
       "title": "Hardware",
-      "text": "We work with your existing IP cameras over RTSP where possible, and recommend edge hardware such as NVIDIA Jetson devices only when cloud inference will not fit."
+      "text": "We use your existing IP cameras over RTSP where we can. We suggest edge hardware such as NVIDIA Jetson only when cloud processing will not fit."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep Vision Projects Honest",
+    "title": "Where Computer Vision Projects Go Wrong",
     "items": [
       {
         "title": "Baseline before budget",

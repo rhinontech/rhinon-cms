@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "LLM Development Services: Pick, Tune and Ship the Right Model for Your Task",
-    "intro": "Most teams do not need to train a model. They need to know which model handles their task, at what cost, and whether fine-tuning would help. We benchmark hosted and open models on your real inputs, set a prompt baseline, fine-tune only when the numbers justify it, and serve the result where your data rules allow.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most teams do not need to train a model. They need to know which model handles their task, at what cost, and whether fine-tuning would help. We test hosted and open models on your real inputs. We set a baseline prompt. We fine-tune only when the numbers justify it. Then we run the result where your data rules allow.",
+    "ctaLabel": "Pick the Right Model With Us",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An evaluation set for your task, a model comparison, a prompt or fine-tuned model that passes it, a serving setup and a regression test in CI."
+      "text": "You get a test set for your task and a comparison of models. You get a prompt or tuned model that passes the test, a way to run it, and an automatic check in CI."
     },
     {
       "title": "Who it is for",
-      "text": "Product teams whose AI feature is too slow, too expensive or not accurate enough, and companies that need a model running inside their own cloud."
+      "text": "Product teams whose AI feature is too slow, too costly or not accurate enough. Also companies that need a model running inside their own cloud."
     },
     {
       "title": "Timeline",
-      "text": "A model comparison and baseline usually take a few weeks. A fine-tune and serving setup fit inside a 4 to 10 week build, depending on data readiness."
+      "text": "A model comparison and baseline usually take a few weeks. A fine-tune and hosting setup fit inside a 4 to 10 week build, depending on your data."
     },
     {
       "title": "Team",
-      "text": "A tech lead, an ML engineer who owns training and evaluation, and a backend engineer for serving, monitoring and integration."
+      "text": "A tech lead runs the work. An ML engineer owns training and testing. A backend engineer handles hosting, monitoring and connections to your app."
     },
     {
       "title": "Ownership",
-      "text": "You own the training data, the evaluation set, the model weights from any fine-tune and the serving infrastructure."
+      "text": "You own the training data, the test set, the model weights from any fine-tune and the servers that run it."
     },
     {
       "title": "Model options",
-      "text": "Hosted models from Anthropic, OpenAI and Google, and open-weight models such as Llama, Mistral and Qwen."
+      "text": "We use hosted models from Anthropic, OpenAI and Google. We also use open-weight models such as Llama, Mistral and Qwen."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How we keep model work honest",
+    "title": "What We Check Before Anyone Trains a Model",
     "items": [
       {
         "title": "Evaluation first",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Product Discovery Workshop: Scope, Architecture and a Fixed Estimate",
-    "intro": "Most software projects go over budget because nobody wrote down what was out of scope. Our Product and AI Discovery Workshop runs for 2 or 4 weeks and ends with three things you can hold us to: a written scope, an architecture, and a fixed estimate. If you go ahead with the build, the fee is credited against it.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most software projects go over budget because nobody wrote down what was out of scope. Our Product and AI Discovery Workshop runs for 2 or 4 weeks. It ends with three things you can hold us to. You get a written scope, an architecture and a fixed estimate. If you go ahead with the build, we credit the fee against it.",
+    "ctaLabel": "Book My Scoping Workshop",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A scope document with user stories and acceptance criteria, clickable key screens, an architecture and data model, a risk list and a fixed estimate with milestones."
+      "text": "A scope document with user stories and acceptance criteria. You get clickable key screens, an architecture and data model, a risk list and a fixed estimate with milestones."
     },
     {
       "title": "Who it is for",
-      "text": "Founders with a funded idea, SaaS teams planning a new module, and operations leaders who need a business case before committing a build budget."
+      "text": "Founders with a funded idea. SaaS teams planning a new module. Operations leaders who need a business case before they commit a build budget."
     },
     {
       "title": "Timeline",
-      "text": "2 weeks for a focused product, 4 weeks for multi-role products, complex integrations or AI features that need a feasibility check."
+      "text": "2 weeks for a focused product. 4 weeks for products with many user roles, complex integrations or AI features that need a feasibility check."
     },
     {
       "title": "Team",
-      "text": "A product lead who runs the sessions, a senior engineer who owns the architecture, and a designer for key screens."
+      "text": "A product lead who runs the sessions, a senior engineer who owns the architecture and a designer for key screens."
     },
     {
       "title": "Ownership",
-      "text": "Every document, diagram and prototype from the workshop is yours, and you can take it to any team."
+      "text": "Every document, diagram and prototype from the workshop is yours. You can take it to any team."
     },
     {
       "title": "AI feasibility",
-      "text": "If the product relies on AI, we test the core task on a sample of your real data during the workshop, before you fund a build."
+      "text": "If the product relies on AI, we test the core task on a sample of your real data. We do this during the workshop, before you fund a build."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Run Discovery With Us",
+    "title": "What a Good Scope Document Catches Early",
     "items": [
       {
         "title": "Engineers in the room",

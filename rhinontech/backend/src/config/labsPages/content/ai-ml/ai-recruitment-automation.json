@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Recruitment Automation Services With a Recruiter in Control",
-    "intro": "Recruiters lose hours to CV triage, chasing candidates for availability and copying notes into the ATS. We build agents that do that groundwork inside Greenhouse, Lever, Workable or your own system, then stop at approval gates so a person decides who advances and who is declined.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Recruiters lose hours sorting CVs, chasing candidates and copying notes into the ATS. We build agents that do that groundwork inside Greenhouse, Lever, Workable or your own system. They stop at approval steps. A person decides who moves forward and who is declined.",
+    "ctaLabel": "Map My Hiring Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working automation connected to your ATS, email and calendar, with a review queue for recruiters, an evaluation set and a log of every action."
+      "text": "You get an automation linked to your ATS, email and calendar. Recruiters get a review queue. You also get a test set and a log of every action."
     },
     {
       "title": "Who it is for",
-      "text": "In-house talent teams, staffing agencies and HR tech vendors handling high application volumes with a small team."
+      "text": "In-house talent teams, staffing agencies and HR tech vendors. It suits teams with many applicants and few recruiters."
     },
     {
       "title": "Timeline",
-      "text": "One automation, such as screening or scheduling, usually reaches a pilot in a few weeks, with ai recruitment automation implementation finished after the evaluation results are reviewed."
+      "text": "One automation, like screening or scheduling, usually reaches a pilot in a few weeks. We finish the ai recruitment automation implementation after we review the test results with you."
     },
     {
       "title": "Team",
-      "text": "An AI engineer, a backend engineer for ATS integration and a QA lead who builds the evaluation set with your recruiters."
+      "text": "You get an AI engineer, a backend engineer for the ATS link, and a QA lead. The QA lead builds the test set with your recruiters."
     },
     {
       "title": "Ownership",
-      "text": "Code, prompts, evaluation data and API accounts belong to you and run in your cloud."
+      "text": "You own the code, prompts, test data and API accounts. It all runs in your cloud."
     },
     {
       "title": "Integrations",
-      "text": "Greenhouse, Lever, Workable, BambooHR, Google Workspace, Microsoft 365, Slack and LinkedIn job posting exports."
+      "text": "Greenhouse, Lever, Workable, BambooHR, Google Workspace, Microsoft 365, Slack and LinkedIn job post exports."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Keep Hiring Automation Fair and Traceable",
+    "title": "Where Hiring Automation Goes Wrong Without a Human Check",
     "items": [
       {
         "title": "Approval gates",

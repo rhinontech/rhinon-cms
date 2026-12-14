@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Web and Mobile Development Services From One Team, One API",
-    "intro": "When the web app and the mobile app are built by different vendors, they drift: different validation rules, different field names, bugs that only happen on one side. We build both, plus the backend they share, as one product. One API contract, one design system, one release calendar.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "When two vendors build your web app and mobile app, they drift. Rules differ. Field names differ. Some bugs show up on one side only. We build both, plus the backend they share, as one product. You get one API contract, one design system and one release calendar.",
+    "ctaLabel": "Plan My Web and Mobile Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A web app, iOS and Android apps, the backend API and an admin panel, with CI/CD for each and staging builds you can install on your phone."
+      "text": "You get a web app, iOS and Android apps, the backend API and an admin panel. Each has CI/CD, and you get test builds you can install on your phone."
     },
     {
       "title": "Who it is for",
-      "text": "Startups that need web and mobile from launch, and SaaS teams adding a mobile companion to an existing web product."
+      "text": "Startups that need web and mobile from launch. Also SaaS teams adding a mobile app to an existing web product."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release across web and mobile typically ships in 4 to 10 weeks, with app store review time planned in."
+      "text": "A focused first release across web and mobile usually ships in 4 to 10 weeks. We plan in time for app store review."
     },
     {
       "title": "Team",
-      "text": "Web, mobile and backend engineers from our India-based team, led by one engineer who owns the API contract."
+      "text": "Web, mobile and backend engineers from our India-based team. One engineer leads and owns the API contract."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Stack",
-      "text": "Next.js and React for web, React Native with Expo or Flutter for mobile, Node.js or Python on PostgreSQL and AWS behind both."
+      "text": "Next.js and React for web. React Native with Expo, or Flutter, for mobile. Node.js or Python on PostgreSQL and AWS behind both."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why One Team for Both Platforms",
+    "title": "How Web and Mobile Apps Drift Apart",
     "items": [
       {
         "title": "No blame between vendors",

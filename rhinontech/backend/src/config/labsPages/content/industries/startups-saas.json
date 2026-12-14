@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Software Development Companies for Startups: Build With an Engineering Partner",
-    "intro": "Founders need a first version in customers' hands before the runway shrinks, on foundations that survive the next hundred accounts. We build multi-tenant SaaS with auth, billing, roles and admin tooling from the start. If you need to build a SaaS product from scratch, we scope the smallest version that proves demand.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Founders need a first version in customers' hands before the runway shrinks. It must also survive the next hundred accounts. We build multi-tenant SaaS, where many customers safely share one app. It has sign-in, billing, roles and admin tools from the start. If you need to build a SaaS product from scratch, we scope the smallest version that proves demand.",
+    "ctaLabel": "Scope My SaaS Product",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A deployed SaaS product with sign-up, workspaces, roles, billing, your core workflow, admin tools and product analytics."
+      "text": "You get a live SaaS product with sign-up, workspaces, roles and billing. It has your core workflow, admin tools and product analytics."
     },
     {
       "title": "Who it is for",
-      "text": "Pre-seed to Series A founders, non-technical founders who need a build team, and B2B software companies adding a new product line."
+      "text": "Pre-seed to Series A founders and non-technical founders who need a build team. Also B2B software companies adding a new product line."
     },
     {
       "title": "Timeline",
-      "text": "Focused MVPs typically ship in 4 to 10 weeks, depending on the core workflow and integrations."
+      "text": "Focused MVPs typically ship in 4 to 10 weeks. It depends on the core workflow and integrations."
     },
     {
       "title": "Team",
-      "text": "A tech lead who owns architecture, two full-stack engineers and a product designer, with QA in each sprint."
+      "text": "You get a tech lead who owns the system design, two full-stack engineers and a product designer. QA joins each sprint."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Stack",
-      "text": "Usually Next.js, TypeScript, Node.js, PostgreSQL and AWS, with Python for AI and data work."
+      "text": "We usually use Next.js, TypeScript, Node.js, PostgreSQL and AWS. We add Python for AI and data work."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why founders pick us",
+    "title": "What a SaaS Product Needs Before Customer One Hundred",
     "items": [
       {
         "title": "We say no to scope creep",

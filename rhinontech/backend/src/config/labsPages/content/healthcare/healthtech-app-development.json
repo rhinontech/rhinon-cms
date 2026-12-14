@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "HealthTech App Development Company for Products Clinics Will Buy",
-    "intro": "Your app has two audiences: the patients or clinicians who use it, and the hospital IT team that decides whether it gets bought. We build for both. That means a patient app people finish onboarding in, a clinic portal with roles and SSO, and the audit logs and encryption a security questionnaire asks about.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your app has two audiences. One is the patients or clinicians who use it. The other is the hospital IT team that decides whether to buy it. We build for both. You get a patient app people finish signing up for, a clinic portal with roles and SSO, and the audit logs and encryption a security questionnaire asks about.",
+    "ctaLabel": "Prep My HealthTech Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working product: patient mobile app, clinician or admin web portal, API and database, deployed to your cloud with CI/CD. You also get the architecture notes and security answers your sales team needs for buyer reviews."
+      "text": "You get a working product: a patient mobile app, a clinician or admin web portal, an API and database, all live in your cloud. You also get the security answers your sales team needs for buyer reviews."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS vendors and funded digital health founders selling to clinics, hospital groups, employers or payers. We are not a fit for hospitals building internal tools."
+      "text": "HealthTech SaaS vendors and funded digital health founders who sell to clinics, hospital groups, employers or payers. We are not a fit for hospitals building internal tools."
     },
     {
       "title": "Timeline",
-      "text": "The healthtech app development timeline for a focused MVP is typically 4 to 10 weeks after discovery. Products with several EHR integrations or a native device link run longer, and we say so in the estimate."
+      "text": "The healthtech app development timeline for a focused MVP is typically 4 to 10 weeks after discovery. Several EHR integrations or a native device link run longer, and we say so in the estimate."
     },
     {
       "title": "Team",
-      "text": "A tech lead, two to four engineers across web, mobile and backend, a QA engineer and a part-time designer. You meet the people who will write the code."
+      "text": "You get a tech lead, two to four engineers across web, mobile and backend, a QA engineer and a part-time designer. You meet the people who write the code."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Security review",
-      "text": "We build the controls hospital questionnaires ask about: encryption at rest and in transit, SSO, role-based access and audit logs. The compliance scope is agreed in writing for each project."
+      "text": "We build the controls hospital questionnaires ask about: encryption at rest and in transit, SSO, role-based access and audit logs. We agree the compliance scope in writing for each project."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What changes when the team has built for healthcare buyers",
+    "title": "What a Hospital IT Team Checks Before Buying Your App",
     "items": [
       {
         "title": "Security answers ready for sales",

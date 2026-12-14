@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Hire Backend Developers for APIs, Data Models and Integrations",
-    "intro": "The backend is where most products break: a schema that cannot handle a second customer, a webhook that double-charges, a report query that locks a table at month end. Our backend engineers design the tables, APIs, queues and permissions underneath your product, in Node.js, Python, Go or Java, and own them in production.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "The backend is where most products break. A database that cannot handle a second customer. A webhook that charges twice. A report that locks a table at month end. Our backend engineers design the tables, APIs, queues and permissions under your product. They work in Node.js, Python, Go or Java, and they stay on call for it in production.",
+    "ctaLabel": "Talk Through My Backend Needs",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Backend engineers who design and build your APIs, schema, jobs and integrations, with migrations reviewed and CI/CD running from week one."
+      "text": "You get backend engineers who design and build your APIs, database, background jobs and integrations. Database changes are reviewed, and CI/CD runs from week one."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS teams whose front-end capacity outruns their backend, and products moving from a single customer to many."
+      "text": "SaaS teams whose front-end work has outrun the backend. Also products moving from one customer to many."
     },
     {
       "title": "Timeline",
-      "text": "A developer starts within a week or two; a focused MVP backend typically ships in 4 to 10 weeks."
+      "text": "A developer starts within a week or two. A focused MVP backend usually ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "One backend developer, or a small team with a lead for larger builds and re-architecture work."
+      "text": "One backend developer, or a small team with a lead for larger builds and rebuilds."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the database, the cloud accounts and every secret, stored in your own vault."
+      "text": "You own the code, the database, the cloud accounts and every secret. Secrets sit in your own vault."
     },
     {
       "title": "Architecture",
-      "text": "We default to a well-structured monolith on PostgreSQL and split out services only when a clear load or team reason appears."
+      "text": "We start with one well-organized app on PostgreSQL. We split out services only when load or team size gives a clear reason."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Backend Work With Rhinon Holds Up",
+    "title": "The Three Backend Mistakes That Hurt Most at Scale",
     "items": [
       {
         "title": "Multi-language bench",

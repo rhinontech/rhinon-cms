@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Android Development Company in India for Kotlin-First Apps",
-    "intro": "Android runs on thousands of device models, from flagship phones to rugged tablets on a job site. Our android application developers build in Kotlin and Jetpack Compose, test on the low-end hardware your users actually carry, and ship through staged rollouts in Play Console so a bad build reaches 5 users, not all of them.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Android runs on thousands of device models, from flagship phones to rugged tablets on a job site. Our android application developers build in Kotlin and Jetpack Compose. We test on the low-end hardware your users actually carry. We ship through staged rollouts in Play Console, so a bad build reaches 5 users, not all of them.",
+    "ctaLabel": "Scope My Android App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A signed Android app in your Play Console, the Kotlin source in your repository, a CI pipeline that builds every commit, and release notes for each version."
+      "text": "You get a signed Android app in your Play Console and the Kotlin code in your repository. A pipeline builds every commit, and each version gets release notes."
     },
     {
       "title": "Who it is for",
-      "text": "Startups launching on Android first, SaaS companies adding a native Android client, and construction teams that need field apps that work offline."
+      "text": "Startups launching on Android first and SaaS companies adding a native Android app. Also construction teams that need field apps that work offline."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version typically ships in 4 to 10 weeks, depending on how many screens, roles and integrations it needs."
+      "text": "A focused first version typically ships in 4 to 10 weeks. It depends on how many screens, roles and integrations it needs."
     },
     {
       "title": "Team",
-      "text": "Android engineers, a backend engineer when the app needs new APIs, a designer for the Compose UI and QA testing on physical devices."
+      "text": "You get Android engineers and a backend engineer when the app needs new APIs. A designer builds the Compose UI, and QA tests on real devices."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Play Store",
-      "text": "We handle the Data safety form, target API level updates, store listing assets and staged rollouts, so review delays don't surprise you."
+      "text": "We handle the Data safety form, target API level updates, store listing assets and staged rollouts. Review delays then do not surprise you."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Pick Us for Android",
+    "title": "How a Bad Android Build Reaches Only 5 Users",
     "items": [
       {
         "title": "Low-end devices are first-class",

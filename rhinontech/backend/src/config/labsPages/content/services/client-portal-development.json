@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Vendor Portal, Client Portal or B2B Ordering Portal: Built Around How You Work",
-    "intro": "Your clients email for status updates, your vendors send invoices as attachments, and your trade customers phone in orders your team retypes. A portal gives each of them a login, the information they are allowed to see, and a way to act on it without waiting for you. We build portals that read from and write to the systems you already run.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your clients email for status updates. Your vendors send invoices as attachments. Your trade customers phone in orders that your team retypes. A portal gives each of them a login and the information they may see. They can act on it without waiting for you. We build portals that read from and write to the systems you already run.",
+    "ctaLabel": "Sketch My Client Portal",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A branded web portal with logins for your clients, vendors or trade customers, an admin side for your staff, and integrations to your back-office systems."
+      "text": "A branded web portal with logins for your clients, vendors or trade customers. Your staff get an admin side. We link it to your back-office systems."
     },
     {
       "title": "Who it is for",
-      "text": "Service businesses sharing project updates and files, B2B suppliers taking repeat orders online, and SaaS or HealthTech vendors giving customers a support and billing area."
+      "text": "Service businesses sharing project updates and files. B2B suppliers taking repeat orders online. SaaS or HealthTech vendors giving customers a support and billing area."
     },
     {
       "title": "Timeline",
-      "text": "A first portal covering login, documents and one core workflow typically ships in 4 to 10 weeks."
+      "text": "A first portal covers login, documents and one core workflow. It typically ships in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A tech lead, a full-stack engineer, a designer focused on the external user experience, and QA covering permissions."
+      "text": "A tech lead, a full-stack engineer and a designer focused on the outside user. QA checks that each person sees only what they should."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the domain, the cloud account and all customer data. No per-user portal licence fees."
+      "text": "You own the code, the domain, the cloud account and all customer data. There are no per-user portal license fees."
     },
     {
       "title": "Security",
-      "text": "Encryption at rest and in transit, multi-factor sign-in, per-account data isolation, signed download links and an audit log of every view and change. Any compliance scope is agreed in writing for the project."
+      "text": "Encryption at rest and in transit, multi-factor sign-in and separate data for each account. Download links are signed. An audit log records every view and change. We agree any compliance scope in writing for the project."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Portals Get Used",
+    "title": "What Makes People Actually Log In to a Portal",
     "items": [
       {
         "title": "Designed for outsiders",

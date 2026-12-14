@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Healthcare Software Developers for Hire Who Already Read FHIR",
-    "intro": "You need engineers who can open a FHIR Bundle, trace an HL7 v2 ADT message and add an audit log entry without a week of onboarding. Our dedicated developers join your repo, your standups and your sprint board, from $23 per hour, with no minimum commitment and a free replacement if the fit is wrong.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "You need engineers who can open a FHIR Bundle, which is a package of patient records. They can trace an HL7 v2 ADT message and add an audit log entry without a week of onboarding. Our dedicated developers join your repo and standups. Rates start from $23 per hour, with no minimum commitment and a free replacement if the fit is wrong.",
+    "ctaLabel": "Talk Through My Healthcare Hire",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A full-time or part-time engineer who works only on your product, commits to your repositories and reports to your tech lead. You see their pull requests, their hours and their demo every week."
+      "text": "You get a full-time or part-time engineer who works only on your product. They commit to your repositories and report to your tech lead. You see their pull requests, hours and demo every week."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS vendors and digital health startups that have a product roadmap and need more hands who understand clinical data. It suits teams with an existing codebase more than teams starting from a blank page."
+      "text": "HealthTech SaaS vendors and digital health startups with a roadmap and a need for more hands who understand clinical data. It suits teams with an existing codebase more than a blank page."
     },
     {
       "title": "Timeline",
-      "text": "Shortlisted profiles usually arrive within a few working days of the call, and a developer can start once you pick one. Week one is spent on access, a local build and a first small merged change."
+      "text": "You usually get shortlisted profiles within a few working days of the call. A developer starts once you pick one. Week one covers access, a local build and a first small merged change."
     },
     {
       "title": "Team",
@@ -48,11 +48,11 @@
     },
     {
       "title": "Ownership",
-      "text": "You own every line of code, every repository and every cloud account the developer touches. Access is granted through your identity provider and removed by you on exit."
+      "text": "You own every line of code, every repository and every cloud account the developer touches. Access comes through your identity provider, and you remove it on exit."
     },
     {
       "title": "Data access",
-      "text": "Developers work on synthetic or de-identified data by default, and production PHI access is granted only if you approve it in writing. Least-privilege roles and access reviews are set up with your team."
+      "text": "Developers work on synthetic or de-identified data by default. Production patient data access is granted only if you approve it in writing. We set up least-privilege roles and access reviews with your team."
     }
   ],
   "overview": {

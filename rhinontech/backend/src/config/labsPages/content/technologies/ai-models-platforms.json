@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Models and Platforms: How We Pick the Right One for Each Job",
-    "intro": "Claude, GPT, Gemini, Llama, Mistral, DeepSeek: the list changes every quarter, and each vendor's benchmark says it wins. Our AI model integration services start from your task instead. We test a shortlist on your real inputs, price it at your volume, and put it behind a gateway so the next switch is cheap.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Claude, GPT, Gemini, Llama, Mistral, DeepSeek: the list changes every quarter. Each vendor's benchmark says it wins. Our AI model integration services start from your task instead. We test a shortlist on your real inputs and price it at your volume. Then we put it behind a gateway, so the next switch is cheap.",
+    "ctaLabel": "Compare Models for My Task",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A written model recommendation per feature, backed by evaluation scores, cost estimates and latency numbers, plus the integration itself."
+      "text": "A written model recommendation for each feature, backed by test scores, cost estimates and speed numbers. Plus the integration itself."
     },
     {
       "title": "Who it is for",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "An AI engineer who designs evaluations and integrations, with backend support for gateways and logging."
+      "text": "An AI engineer who designs tests and integrations, with backend support for gateways and logging."
     },
     {
       "title": "Ownership",
-      "text": "API accounts, keys, prompts, evaluation sets and gateway code are all yours, so you keep the vendor relationship."
+      "text": "API accounts, keys, prompts, test sets and gateway code are all yours, so you keep the vendor relationship."
     },
     {
       "title": "Providers",
-      "text": "We work with Anthropic, OpenAI and Google directly, through AWS Bedrock, Azure and Vertex AI, or with self-hosted open models."
+      "text": "We work with Anthropic, OpenAI and Google directly. We also use AWS Bedrock, Azure and Vertex AI, or self-hosted open models."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Model Recommendations Hold Up",
+    "title": "How to Pick an AI Model Without Trusting Benchmarks",
     "items": [
       {
         "title": "No vendor incentives",

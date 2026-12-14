@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Health Insurance Software Development Services for Payer-Tech Vendors",
-    "intro": "We build claims intake, eligibility checks, prior authorization and member portal software for companies that sell to health plans, TPAs and brokers. The work centers on X12 EDI transactions, FHIR payer APIs and the rules engines that decide what gets paid.",
+    "intro": "We build claims intake, eligibility checks, prior authorization and member portals. Our clients sell to health plans, TPAs and brokers. The work centers on X12 EDI, the standard format for claims files. It also covers FHIR payer APIs and the rules that decide what gets paid.",
     "pillars": [
       {
         "title": "EDI fluent",
@@ -26,13 +26,13 @@
         "text": "Automated decisions queue for a human adjuster when rules or confidence say so."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Scope My Payer Software",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "A working product slice: claim or authorization intake, rules, reviewer queue, member or broker screens and the EDI or FHIR interfaces behind them."
+      "text": "You get a working slice of your product. It covers claim or authorization intake, rules, a reviewer queue and member or broker screens. The EDI or FHIR links sit behind them."
     },
     {
       "title": "Who it is for",
@@ -40,11 +40,11 @@
     },
     {
       "title": "Timeline",
-      "text": "A focused module typically ships in 4 to 10 weeks; clearinghouse onboarding and payer testing can add calendar time."
+      "text": "A focused module usually ships in 4 to 10 weeks. Clearinghouse setup and payer testing can add calendar time."
     },
     {
       "title": "Team",
-      "text": "A backend engineer with EDI and FHIR experience, a full-stack engineer, a designer and an AI engineer if extraction or triage is in scope."
+      "text": "A backend engineer with EDI and FHIR experience leads. A full-stack engineer and a designer join. An AI engineer joins if extraction or triage is in scope."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Integrations",
-      "text": "Health insurance software integration with clearinghouses such as Availity or Change Healthcare, core admin systems, PBMs and CRM tools, via X12, FHIR R4 or REST."
+      "text": "Health insurance software integration with clearinghouses such as Availity or Change Healthcare. Also core admin systems, PBMs and CRM tools, through X12, FHIR R4 or REST."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What We Bring to Payer Software",
+    "title": "What Payer Software Gets Wrong About Claims",
     "items": [
       {
         "title": "Transaction-level testing",

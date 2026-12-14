@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Python Developers for Hire: APIs, Pipelines and AI Features",
-    "intro": "Our Python engineers write the FastAPI services, Celery workers, ETL jobs and LLM integrations that sit behind your product. They join your repo and your standups, ship typed and tested code from the first week, and overlap with US and UK hours. Rates start at $23 per hour with no minimum commitment.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your Python backend is growing faster than your team. Our engineers write the FastAPI services, Celery workers, data jobs and LLM features behind your product. They join your repo and standups. They ship typed, tested code from week one. They overlap with US and UK hours. Rates start at $23 per hour with no minimum commitment.",
+    "ctaLabel": "Meet a Python Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Python developer working your hours inside your GitHub, Jira or Linear, with pull requests reviewed by a Rhinon lead before they reach yours."
+      "text": "A Python developer who works your hours in your GitHub, Jira or Linear. A Rhinon lead reviews each pull request before it reaches yours."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS teams with a Python backend that is growing faster than their headcount, and founders adding data or AI features to an existing product."
+      "text": "SaaS teams whose Python backend is growing faster than their headcount. Also founders adding data or AI features to a product."
     },
     {
       "title": "Timeline",
-      "text": "Profiles usually reach you within days of the brief, and the developer opens a first pull request in week one."
+      "text": "Profiles usually reach you within days of the brief. The developer opens a first pull request in week one."
     },
     {
       "title": "Team",
-      "text": "One developer to start, with a Rhinon tech lead reviewing code and a QA engineer you can add for release weeks."
+      "text": "One developer to start. A Rhinon tech lead reviews code. You can add a QA engineer for release weeks."
     },
     {
       "title": "Ownership",
-      "text": "You own every line of code, every repository and every cloud account, and the NDA is signed before we see your codebase."
+      "text": "You own every line of code, every repository and every cloud account. The NDA is signed before we see your codebase."
     },
     {
       "title": "Stack",
-      "text": "FastAPI, Django, Flask, SQLAlchemy, Celery, pandas and Polars, plus LangChain, LangGraph and LlamaIndex for retrieval and agent work."
+      "text": "FastAPI, Django, Flask, SQLAlchemy, Celery, pandas and Polars. For search and agent work we add LangChain, LangGraph and LlamaIndex."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "What Is Different About Working With Rhinon Python Engineers",
+    "title": "What Our Python Engineers Do Differently",
     "items": [
       {
         "title": "Vetted on real code",

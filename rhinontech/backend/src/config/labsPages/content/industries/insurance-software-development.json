@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Insurance Software Development Services for MGAs, Brokers and Insurtechs",
-    "intro": "Insurance work is mostly documents and decisions: a submission comes in, someone reads it, rates it, and issues a policy or asks for more. We build custom insurance software that moves those documents through a clear set of steps, with rating, approvals and policyholder communication in one place instead of five inboxes.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Insurance work is mostly documents and decisions. A submission comes in. Someone reads it, rates it, and issues a policy or asks for more. We build custom insurance software that moves those documents through clear steps. Rating, approvals and policyholder messages live in one place, not five inboxes.",
+    "ctaLabel": "Map My Insurance Workflow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Broker and policyholder portals, an underwriting or claims workbench, rating and document services, and integrations with your policy admin system."
+      "text": "You get broker and policyholder portals, an underwriting or claims workbench, and rating and document services. We also connect to your policy admin system."
     },
     {
       "title": "Who it is for",
-      "text": "MGAs, brokers, insurtech startups and specialty carriers who want to move faster than their core policy system allows."
+      "text": "MGAs, brokers, insurtech startups and specialty carriers. It suits teams that want to move faster than their core policy system lets them."
     },
     {
       "title": "Timeline",
-      "text": "A quote-and-bind portal for one product line, or a claims intake app, typically ships in 6 to 10 weeks. Policy admin integrations can extend that."
+      "text": "A quote-and-bind portal for one product line, or a claims intake app, typically ships in 6 to 10 weeks. Policy admin links can add time."
     },
     {
       "title": "Team",
-      "text": "A tech lead who learns your product rules, full-stack and mobile engineers, an AI engineer for document work, and QA."
+      "text": "You get a tech lead who learns your product rules, full-stack and mobile engineers, an AI engineer for document work, and QA."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the rating tables, the models' prompts and evaluation sets, and every cloud account."
+      "text": "You own the code, the rating tables, the prompts and test sets, and every cloud account."
     },
     {
       "title": "Integrations",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Insurance Teams Work With Us",
+    "title": "Where Insurance Paperwork Gets Stuck Between Inboxes",
     "items": [
       {
         "title": "Rules as data",

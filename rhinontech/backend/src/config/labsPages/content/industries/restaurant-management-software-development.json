@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Restaurant Management Software Development Services for Multi-Outlet Groups",
-    "intro": "Orders arrive from the counter, QR tables, Swiggy, Zomato, Uber Eats and your own app, and the kitchen has to see them in one queue. We build ordering, kitchen display, recipe costing and outlet reporting tools around your menu. Restaurant management software integration with your POS and aggregators is scoped first.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Orders come from the counter, QR tables, Swiggy, Zomato, Uber Eats and your own app. Your kitchen needs one queue. We build ordering, kitchen screens, recipe costing and outlet reports around your menu. We scope restaurant management software integration with your POS and aggregators first.",
+    "ctaLabel": "Scope My Kitchen Software",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Software for the parts of service your current POS handles badly, such as central menu control, kitchen routing, stock and reporting across outlets."
+      "text": "Software for what your POS does badly. Think one menu for all outlets, kitchen routing, stock and reports."
     },
     {
       "title": "Who it is for",
-      "text": "Restaurant chains, cloud kitchen operators, franchise brands and hospitality software startups."
+      "text": "Restaurant chains, cloud kitchens, franchise brands and hospitality tech startups."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release, such as a kitchen display plus aggregator order intake, typically ships in 4 to 10 weeks."
+      "text": "A focused first release usually ships in 4 to 10 weeks. One example is a kitchen display plus orders from aggregators."
     },
     {
       "title": "Team",
-      "text": "A full-stack lead, a frontend developer who builds tablet-friendly kitchen screens, and QA who tests peak-hour order loads."
+      "text": "A full-stack lead, a frontend developer for tablet kitchen screens, and QA who tests rush-hour order loads."
     },
     {
       "title": "Ownership",
-      "text": "Your code, menu data, customer data and cloud accounts belong to you."
+      "text": "Your code, menu data, guest data and cloud accounts belong to you."
     },
     {
       "title": "POS and aggregators",
-      "text": "We work with the APIs your POS vendor exposes, aggregator partner integrations, payment gateways and accounting tools such as Tally, Xero or QuickBooks."
+      "text": "We use the APIs your POS vendor offers, links to aggregators, payment gateways and accounting tools like Tally, Xero and QuickBooks."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why restaurant operators choose us",
+    "title": "What Goes Wrong When Orders Arrive From Five Places",
     "items": [
       {
         "title": "We test for the rush",

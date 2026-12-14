@@ -11,7 +11,7 @@
   },
   "hero": {
     "title": "Vector Database Development Company for RAG and Semantic Search",
-    "intro": "We choose, set up and tune the vector store behind your AI features: chunking, embeddings, index type, metadata filters and hybrid search. Often the right answer is pgvector inside the Postgres you already run. Sometimes it is Pinecone, Qdrant or Weaviate, and we explain why.",
+    "intro": "A vector store is a database that finds text by meaning. We choose, set up and tune the one behind your AI features. That covers how text is split, how it is turned into numbers, the index type, filters and mixed search. Often the best answer is pgvector inside the Postgres you already run. Sometimes it is Pinecone, Qdrant or Weaviate, and we explain why.",
     "pillars": [
       {
         "title": "Retrieval measured",
@@ -26,29 +26,29 @@
         "text": "Index type and hosting chosen for your vector count and query load."
       }
     ],
-    "ctaLabel": "Book a Discovery Call",
+    "ctaLabel": "Review My Vector Setup",
     "ndaNote": "NDA signed before we look at anything."
   },
   "answers": [
     {
       "title": "What you get",
-      "text": "A tuned vector store, ingestion pipeline, retrieval API, evaluation set and dashboards for latency and recall."
+      "text": "You get a tuned vector store, a data loading pipeline, a search API and a test set. Dashboards show speed and how often it finds the right answer."
     },
     {
       "title": "Who it is for",
-      "text": "SaaS teams adding RAG, semantic search, recommendations or deduplication, and teams whose first RAG prototype returns the wrong chunks."
+      "text": "SaaS teams adding AI search, recommendations or duplicate detection. Also teams whose first RAG prototype returns the wrong chunks."
     },
     {
       "title": "Timeline",
-      "text": "A vector database setup with ingestion and evaluation typically takes 4 to 10 weeks, depending on sources and volume."
+      "text": "A vector database setup with data loading and testing typically takes 4 to 10 weeks. It depends on your sources and volume."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for embeddings and evaluation and a backend engineer for ingestion, APIs and infrastructure."
+      "text": "You get an AI engineer for embeddings and testing, and a backend engineer for data loading, APIs and infrastructure."
     },
     {
       "title": "Ownership",
-      "text": "You own the index, pipelines, evaluation data and cloud or vendor accounts."
+      "text": "You own the index, pipelines, test data and cloud or vendor accounts."
     },
     {
       "title": "Stack",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Approach Vector Work",
+    "title": "Why Your First AI Search Returns the Wrong Pages",
     "items": [
       {
         "title": "Evaluation before tuning",

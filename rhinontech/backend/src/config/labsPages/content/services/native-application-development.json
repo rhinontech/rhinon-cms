@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Native Mobile Development for Apps That Use the Phone Properly",
-    "intro": "Some apps need more than a wrapped website: offline sync, BLE pairing, background location, HealthKit or camera pipelines. We do custom native app development in Swift and Kotlin, or React Native with native modules where one codebase is enough. You get App Store and Play Store builds, crash reporting and a release pipeline.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Some apps need more than a wrapped website. Think offline sync, BLE pairing, background location, HealthKit or camera pipelines. We do custom native app development in Swift and Kotlin. Or in React Native with native modules where one codebase is enough. You get App Store and Play Store builds, crash reports and a release pipeline.",
+    "ctaLabel": "Scope My Native App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Signed iOS and Android builds, the source in your repository, a CI pipeline that ships to TestFlight and Play internal testing, and Sentry or Crashlytics wired in."
+      "text": "Signed iOS and Android builds. The source in your repository. A pipeline that ships to TestFlight and Play internal testing. Sentry or Crashlytics for crash reports."
     },
     {
       "title": "Who it is for",
-      "text": "Founders and product teams who need native app development for startups where hardware access, performance or offline work rules out a web app."
+      "text": "Founders and product teams who need native app development for startups. Hardware access, speed or offline work rules out a web app."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version typically ships in 4 to 10 weeks, depending on how many native integrations and screens it needs."
+      "text": "A focused first version typically ships in 4 to 10 weeks. It depends on how many native features and screens it needs."
     },
     {
       "title": "Team",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Device features",
-      "text": "Camera and barcode scanning, BLE peripherals, background location, push notifications, biometrics, HealthKit and Health Connect."
+      "text": "Camera and barcode scanning, BLE devices, background location, push alerts, biometrics, HealthKit and Health Connect."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Pick Us for Mobile",
+    "title": "When a Wrapped Website Is Not Enough",
     "items": [
       {
         "title": "Risky features proven early",

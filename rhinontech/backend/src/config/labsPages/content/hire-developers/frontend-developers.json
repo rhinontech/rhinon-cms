@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Hire Frontend Developers Who Close the Gap Between Figma and the Browser",
-    "intro": "A design file shows one screen at one width with perfect data. The browser has to handle every width, long names, empty lists, slow networks, keyboard users and screen readers. Our frontend engineers build for all of that, in plain HTML and CSS where it is enough and React, Vue or Angular where it is not.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A design file shows one screen at one width with perfect data. The browser must handle every width, long names, empty lists, slow networks, keyboard users and screen readers. Our frontend engineers build for all of that. They use plain HTML and CSS where that is enough. They use React, Vue or Angular where it is not.",
+    "ctaLabel": "Hire My Frontend Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A frontend developer working from your designs and board, shipping responsive, accessible UI with preview links for every change."
+      "text": "A frontend developer who works from your designs and task board. They ship screens that work on any device and for every user, with a preview link for each change."
     },
     {
       "title": "Who it is for",
@@ -40,11 +40,11 @@
     },
     {
       "title": "Timeline",
-      "text": "Developers start within a week or two of the brief; a website build is scheduled by template count once designs are ready."
+      "text": "Developers start within a week or two of the brief. A website build is scheduled by template count once designs are ready."
     },
     {
       "title": "Team",
-      "text": "One developer to start, with QA across browsers and devices, and design help if your Figma is incomplete."
+      "text": "One developer to start, with QA across browsers and devices. We add design help if your Figma is incomplete."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Frameworks",
-      "text": "React, Next.js, Vue, Angular and Astro, with Tailwind CSS or CSS modules, chosen to fit your existing stack."
+      "text": "React, Next.js, Vue, Angular and Astro, with Tailwind CSS or CSS modules. We pick what fits your existing stack."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Our Frontend Work Looks Right Everywhere",
+    "title": "What a Design File Never Shows You",
     "items": [
       {
         "title": "Vetted on a real frame",

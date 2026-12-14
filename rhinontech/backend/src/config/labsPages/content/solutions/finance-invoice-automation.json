@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Accounting Automation Solutions for Invoices, Payables and Collections",
-    "intro": "Your finance team should review exceptions, not key in vendor invoices or chase the same overdue client every Tuesday. We build automations that read invoices, match them to purchase orders and payments, and post drafts to your accounting system. A person approves anything that moves money.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your finance team should review exceptions. They should not key in vendor invoices or chase the same overdue client every Tuesday. We build automations that read invoices and match them to purchase orders and payments. They post drafts to your accounting system. A person approves anything that moves money.",
+    "ctaLabel": "Plan My Invoice Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Invoice capture from email and uploads, PO and payment matching, approval routing, reminder sequences and an exceptions screen, all logged."
+      "text": "You get invoice capture from email and uploads, PO and payment matching, approval routing and reminder emails. An exceptions screen shows what needs a person. All of it is logged."
     },
     {
       "title": "Who it is for",
-      "text": "SMB finance teams, construction firms handling subcontractor bills and SaaS companies with usage-based billing that outgrew spreadsheets."
+      "text": "SMB finance teams, construction firms handling subcontractor bills, and SaaS companies with usage-based billing that outgrew spreadsheets."
     },
     {
       "title": "Timeline",
-      "text": "Invoice capture with approval routing usually takes 3 to 6 weeks. Reconciliation against bank feeds adds 2 to 4 weeks."
+      "text": "Invoice capture with approval routing usually takes 3 to 6 weeks. Matching against bank feeds adds 2 to 4 weeks."
     },
     {
       "title": "Team",
-      "text": "A backend engineer who knows accounting APIs, an AI engineer for document extraction and a lead who works with your controller or bookkeeper."
+      "text": "A backend engineer who knows accounting APIs. An AI engineer for reading documents. A lead who works with your controller or bookkeeper."
     },
     {
       "title": "Ownership",
-      "text": "Code, prompts, extraction rules and the logs live in your cloud account. Your accounting data never sits on our systems."
+      "text": "Code, prompts, extraction rules and logs live in your cloud account. Your accounting data never sits on our systems."
     },
     {
       "title": "Accounting systems",
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Built the way finance teams need",
+    "title": "What Finance Teams Should Review, and What They Should Not",
     "items": [
       {
         "title": "Drafts, not auto-posts",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Automated Employee Onboarding Software That Has Day One Ready",
-    "intro": "When an offer is signed, a dozen people need to act: HR sends documents, IT creates accounts, the manager plans the first week, payroll needs bank details. We automate that chain so each task reaches the right person on time, and nothing depends on someone remembering a spreadsheet tab.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "When an offer is signed, a dozen people need to act. HR sends documents. IT creates accounts. The manager plans the first week. Payroll needs bank details. We automate that chain. Each task reaches the right person on time. Nothing depends on someone remembering a spreadsheet tab.",
+    "ctaLabel": "Plan My Onboarding Flow",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "An onboarding workflow from signed offer to end of first month: document collection, e-signatures, account setup, equipment, training tasks and a status board."
+      "text": "An onboarding workflow from signed offer to the end of month one. It covers document collection, e-signatures, account setup, equipment and training tasks. A status board shows progress."
     },
     {
       "title": "Who it is for",
-      "text": "HR and people ops teams at companies hiring regularly, often across countries, who still run onboarding from email and a checklist template."
+      "text": "HR and people ops teams that hire regularly, often across countries. Best if you still run onboarding from email and a checklist."
     },
     {
       "title": "Timeline",
-      "text": "A first version covering documents, accounts and checklists usually takes 4 to 6 weeks. A custom onboarding portal fits the 4 to 10 week MVP range."
+      "text": "A first version with documents, accounts and checklists usually takes 4 to 6 weeks. A custom onboarding portal fits the 4 to 10 week MVP range."
     },
     {
       "title": "Team",
-      "text": "A full-stack engineer, an integration engineer for HRIS and identity systems, and a lead who works with your HR and IT owners."
+      "text": "A full-stack engineer and an integration engineer for HR and login systems. A lead works with your HR and IT owners."
     },
     {
       "title": "Ownership",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why HR teams trust these workflows",
+    "title": "What Slips Through Between Offer and Day One",
     "items": [
       {
         "title": "IT approves access",

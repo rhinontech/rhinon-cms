@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI for Business Intelligence Your Managers Will Actually Open",
-    "intro": "Most companies already have the data. What they lack is one screen where the numbers agree with each other. We pull data from your CRM, accounting, product database and spreadsheets into one place, agree what each metric means, and build an operations dashboard your managers check every morning. AI then explains what moved and why.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most companies already have the data. What they lack is one screen where the numbers agree. We pull data from your CRM, accounting, product database and spreadsheets into one place. We agree what each metric means. Then we build an operations dashboard your managers check every morning. AI explains what moved and why.",
+    "ctaLabel": "Plan My Dashboard",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A data pipeline from your source systems, a clean reporting database, a metric glossary and dashboards for each audience, from the founder to the shift lead."
+      "text": "You get a data pipeline from your source systems and a clean reporting database. You get a glossary of metrics and dashboards for each audience, from the founder to the shift lead."
     },
     {
       "title": "Who it is for",
-      "text": "Founders, COOs and ops managers at SMBs and SaaS companies who spend Monday mornings reconciling spreadsheets before they can make a decision."
+      "text": "Founders, COOs and ops managers at SMBs and SaaS companies. You spend Monday mornings reconciling spreadsheets before you can decide anything."
     },
     {
       "title": "Timeline",
-      "text": "A first dashboard on two or three data sources usually goes live in a few weeks. More sources and views are added in releases."
+      "text": "A first dashboard on two or three data sources usually goes live in a few weeks. We add more sources and views in releases."
     },
     {
       "title": "Team",
-      "text": "A data engineer for pipelines and modelling, a full-stack engineer for custom views, and a product lead who runs the metric definitions."
+      "text": "A data engineer builds pipelines and models. A full-stack engineer builds custom views. A product lead runs the metric definitions."
     },
     {
       "title": "Ownership",
-      "text": "Pipelines, the reporting database, dashboards and credentials sit in your cloud account. Nothing runs through a tool we own."
+      "text": "Pipelines, the reporting database, dashboards and logins sit in your cloud account. Nothing runs through a tool we own."
     },
     {
       "title": "Cost",
-      "text": "Dashboard development cost depends mostly on the number of data sources and how messy they are, not on the number of charts."
+      "text": "Dashboard development cost depends mostly on how many data sources you have and how messy they are. It does not depend on the number of charts."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes a Dashboard Trusted",
+    "title": "Why Two Dashboards Show Two Different Numbers",
     "items": [
       {
         "title": "Metric glossary",

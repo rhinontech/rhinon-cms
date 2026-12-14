@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Agriculture Software Development Services for Farms, Co-ops and Agritech",
-    "intro": "Field staff work where the signal drops, and agronomists need plot-level history they can trust. We build farm records, scouting apps and supply traceability tools that sync when a phone finds coverage. Agriculture software integration with weather feeds, soil labs and buyer systems is planned before the first screen.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Field staff work where the signal drops. Agronomists need plot history they can trust. We build farm records, scouting apps and supply tracking tools. They sync when a phone finds coverage. We plan agriculture software integration with weather feeds, soil labs and buyer systems before the first screen.",
+    "ctaLabel": "Plan My Farm App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working farm or agribusiness app with field mapping, activity logs, inventory of seed and chemicals, and reports your agronomists and buyers actually read."
+      "text": "You get a working farm app. It has field maps, activity logs and stock of seed and chemicals. It also has reports your agronomists and buyers read."
     },
     {
       "title": "Who it is for",
-      "text": "Agritech startups, farmer producer organisations, input retailers and processors who outgrew paper registers and WhatsApp photo threads."
+      "text": "Agritech startups, farmer groups, input retailers and processors who have outgrown paper registers and WhatsApp photo threads."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release, such as a scouting app plus a manager dashboard, typically ships in 4 to 10 weeks."
+      "text": "A focused first release usually ships in 4 to 10 weeks. One example is a scouting app plus a manager dashboard."
     },
     {
       "title": "Team",
-      "text": "A product engineer, a mobile developer comfortable with offline sync, and a backend developer who handles geospatial queries in PostGIS."
+      "text": "A product engineer and a mobile developer who knows offline sync. A backend developer handles map queries in PostGIS."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Data sources",
-      "text": "We connect weather APIs, satellite index tiles such as NDVI, soil test reports, weighbridge exports and mandi or commodity price feeds where they are available."
+      "text": "We connect weather APIs, satellite crop-health maps such as NDVI, soil test reports, weighbridge exports and mandi or commodity price feeds, where available."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why agribusinesses work with us",
+    "title": "What Field Apps Get Wrong About Bad Signal",
     "items": [
       {
         "title": "We design for bad networks first",

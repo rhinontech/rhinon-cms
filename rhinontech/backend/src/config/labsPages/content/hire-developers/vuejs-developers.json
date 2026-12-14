@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Vue.js Developers for Hire, Fluent in Vue 3 and Nuxt",
-    "intro": "Rhinon Labs places Vue developers who write typed Composition API components, manage state in Pinia, and ship Nuxt apps that render fast on the server. Many teams bring us a Vue 2 codebase that has been past end of life since the end of 2023. We migrate it without stopping feature work. Rates start at $23 an hour.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Rhinon Labs places Vue developers who write typed Composition API components. They manage state in Pinia. They ship Nuxt apps that render fast on the server. Many teams bring us a Vue 2 codebase, which lost support at the end of 2023. We move it to Vue 3 without stopping feature work. Rates start at $23 an hour.",
+    "ctaLabel": "Hire My Vue Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Vue developer who builds screens from your Figma files, wires them to your API, and ships reviewed pull requests to staging every week."
+      "text": "A Vue developer who builds screens from your Figma files and connects them to your API. They ship reviewed pull requests to staging every week."
     },
     {
       "title": "Who it is for",
@@ -40,7 +40,7 @@
     },
     {
       "title": "Timeline",
-      "text": "After a few days of interviews, the developer starts with a real UI ticket and usually merges it in week one."
+      "text": "After a few days of interviews, the developer starts on a real UI ticket. They usually merge it in week one."
     },
     {
       "title": "Team",
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Hire Vue Developers From Rhinon Labs",
+    "title": "What Happens to a Vue 2 App After End of Life",
     "items": [
       {
         "title": "Migration experience",

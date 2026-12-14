@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Artificial Intelligence Development Services That Reach Production",
-    "intro": "A prompt in a notebook is not a product. We take AI features from prototype to production: retrieval over your data, agents that call your APIs, extraction from documents, and classic ML where a model trained on your data beats an LLM. Custom AI development starts with an evaluation set, not a demo.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A prompt in a notebook is not a product. We take AI features from prototype to live use. That covers search over your own data, agents that call your APIs, and reading documents. Sometimes a model trained on your data beats an LLM, so we use that too. Custom AI development starts with a test set, not a demo.",
+    "ctaLabel": "Scope My AI Feature",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,11 +32,11 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A production AI feature or system, its evaluation set, monitoring dashboard and the code in your repository."
+      "text": "You get a live AI feature, its test set, a monitoring dashboard and the code in your repository."
     },
     {
       "title": "Who it is for",
-      "text": "Software companies adding AI to their product and operations teams that want AI software development for business processes such as support, documents or sales ops."
+      "text": "Software companies adding AI to their product. Also operations teams that want AI software development for business tasks like support, documents or sales."
     },
     {
       "title": "Timeline",
@@ -44,15 +44,15 @@
     },
     {
       "title": "Team",
-      "text": "An AI engineer, a backend engineer for integrations and data pipelines, and a product engineer for the review interface."
+      "text": "You get an AI engineer, a backend engineer for data and integrations, and a product engineer for the review screen."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation data, fine-tuned weights and cloud accounts."
+      "text": "You own the code, prompts, test data, fine-tuned weights and cloud accounts."
     },
     {
       "title": "Models and tools",
-      "text": "Claude, OpenAI and Gemini, with LangChain, LangGraph or LlamaIndex where they help, plus scikit-learn or PyTorch for trained models."
+      "text": "We use Claude, OpenAI and Gemini. We add LangChain, LangGraph or LlamaIndex where they help, and scikit-learn or PyTorch for trained models."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "How we work differently",
+    "title": "What a Demo Hides That Production Exposes",
     "items": [
       {
         "title": "Measurement over demos",

@@ -160,3 +160,13 @@ Add these keys to each page JSON in your batch. Do NOT change any existing keywo
 
 All BRIEF rules above still apply: no invented clients, stats, percentages, certifications or compliance claims (HIPAA/GDPR/SOC 2/ISO/BAA), no "best/leading/#1".
 After editing, run `python3 -I validate.py <file>` for every file in your batch and fix until OK.
+
+## Plain-English pass (2026-12-14)
+
+Audience: founders and business owners who know their problem but not the technology. Lead with what the reader gets, then how. Edit ONLY these fields; leave every other field byte-for-byte unchanged:
+
+1. `hero.intro` and `answers[].text`: rewrite in plain English. Short sentences (aim for 12-15 words), everyday words, one idea per sentence. Say the business result first ("Your team stops re-typing orders"), then the mechanism. Explain any unavoidable term in a few words the first time ("FHIR, the standard format hospitals use to share records"). Keep every fact true and every keyword that the validator needs (it checks body keywords across intro, overview, answers and offerings). Keep `answers[].title` unless it is jargon.
+2. `edge.title`: replace any "Why … With Us / Choose Us / What We Do Differently" heading with a curiosity-driven heading specific to this page's subject, e.g. "The Parts of an MVP Most Teams Get Wrong" or "What Changes When the Bot Knows When to Stop". No "Why choose", "Our approach", "Our expertise".
+3. `hero.ctaLabel`: a page-specific 2-6 word button that still means "book a call", e.g. "Talk Through Your MVP", "Map My First Automation", "Plan My EHR Integration". Never "Book a Discovery Call". Do not reuse the same label across your pages.
+
+Validator target: `python3 -I validate.py <files>` passes, including reading ease of `hero.intro` + `answers` >= 60. All hard rules above still apply (no invented proof, no compliance claims, no em dashes, banned words).

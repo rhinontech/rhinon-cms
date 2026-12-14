@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Ecommerce Customer Service Automation Services for Order and Return Tickets",
-    "intro": "A large share of an online store's tickets ask the same few things: where is my order, can I return this, can I change my address. We connect your helpdesk to your store, carrier and returns data so those tickets get answered with real order details, and anything involving money waits for an agent to approve.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A large share of an online store's tickets ask the same few things. Where is my order? Can I return this? Can I change my address? We connect your helpdesk to your store, carrier and returns data. Those tickets then get answered with real order details. Anything involving money waits for an agent to approve.",
+    "ctaLabel": "Map My Support Automation",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,23 +32,23 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Automations for your most common ticket types, connected to your store, carriers and helpdesk, with a dashboard showing what was handled and what was escalated."
+      "text": "You get automations for your most common ticket types, linked to your store, carriers and helpdesk. A dashboard shows what was handled and what went to a person."
     },
     {
       "title": "Who it is for",
-      "text": "Shopify, WooCommerce and BigCommerce brands whose support team spends most of its day on order status, returns and simple account changes."
+      "text": "Shopify, WooCommerce and BigCommerce brands whose support team spends most of the day on order status, returns and simple account changes."
     },
     {
       "title": "Timeline",
-      "text": "Each automation has a fixed timeline in its spec; we usually start with order status because it is the highest-volume ticket type."
+      "text": "Each automation has a fixed timeline in its spec. We usually start with order status because it is the highest-volume ticket type."
     },
     {
       "title": "Team",
-      "text": "An engineer who studies your ticket history, a backend engineer for store and helpdesk integrations, and an AI engineer who builds the evaluation set."
+      "text": "You get an engineer who studies your ticket history, a backend engineer for store and helpdesk links, and an AI engineer who builds the test set."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets and accounts. Customer data stays in your systems and your cloud account."
+      "text": "You own the code, prompts, test sets and accounts. Customer data stays in your systems and your cloud account."
     },
     {
       "title": "Integrations",
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Brands Trust Our Automations With Customers",
+    "title": "What the Bot Does When a Refund Is on the Line",
     "items": [
       {
         "title": "Rules before models",

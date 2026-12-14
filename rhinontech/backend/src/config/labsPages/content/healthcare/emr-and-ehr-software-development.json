@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Electronic Medical Record (EMR) and EHR Software for Specialty Care",
-    "intro": "General EHRs are built for primary care and hospitals. A physiotherapy group, a dermatology chain or a dental platform ends up fighting templates that do not fit. We build specialty EMR and EHR products for HealthTech vendors: structured charting for the specialty, orders and results, signed and locked notes, a full audit trail and FHIR APIs on top.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "General EHRs are built for primary care and hospitals. A physiotherapy group, a dermatology chain or a dental platform ends up fighting forms that do not fit. We build specialty EMR and EHR products for HealthTech vendors. You get charting made for the specialty, orders and results, signed and locked notes, and a full audit trail. FHIR APIs sit on top.",
+    "ctaLabel": "Plan My Specialty EHR",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A clinician charting app, a patient record with problems, medications, allergies and history, orders and results, a document store, an admin console and FHIR APIs."
+      "text": "A charting app for clinicians and a patient record with problems, medications, allergies and history. Plus orders and results, a document store, an admin console and FHIR APIs (the standard format for sharing health records)."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech vendors building a specialty EHR or practice platform, and existing vendors replacing an aging charting module. We do not build internal EHRs for hospitals."
+      "text": "HealthTech vendors building a specialty EHR or practice platform, and vendors replacing an aging charting module. We do not build internal EHRs for hospitals."
     },
     {
       "title": "Timeline",
-      "text": "A focused charting module for one specialty can reach pilot in roughly 4 to 10 weeks. A full EHR with orders, results, billing hooks and patient portal is planned in phases over several months."
+      "text": "A charting module for one specialty can reach pilot in roughly 4 to 10 weeks. A full EHR with orders, results, billing hooks and a patient portal is planned in phases over several months."
     },
     {
       "title": "Team",
-      "text": "A tech lead with healthcare data modelling experience, backend and front-end engineers, an integration engineer for HL7 and FHIR, and QA."
+      "text": "A tech lead who knows healthcare data, backend and front-end engineers, an integration engineer for HL7 and FHIR, and QA."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Interoperability",
-      "text": "FHIR R4 resources aligned to US Core where you sell in the US, HL7 v2 ADT, ORM and ORU interfaces, and SMART on FHIR app launch support."
+      "text": "FHIR R4 resources aligned to US Core where you sell in the US. HL7 v2 ADT, ORM and ORU interfaces. Support for SMART on FHIR app launch."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why our EHR builds hold up under clinical use",
+    "title": "What Clinicians Notice First in a New EHR",
     "items": [
       {
         "title": "Rules in the data layer",

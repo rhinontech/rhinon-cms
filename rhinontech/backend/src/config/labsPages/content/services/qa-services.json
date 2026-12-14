@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Software Testing Company for Teams That Release Every Week",
-    "intro": "We write the test plan, the Playwright and Appium suites, and the regression gate that blocks a bad merge. Our api testing services cover contract checks on every endpoint your frontend and partners call. You get bugs filed with steps, logs and a screen recording, not a vague list.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We write the test plan, the Playwright and Appium test suites, and the check that blocks a bad merge. Our api testing services cover every endpoint your frontend and partners call. You get bugs filed with steps, logs and a screen recording, not a vague list.",
+    "ctaLabel": "Plan My Test Coverage",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A written test strategy, automated end-to-end and API suites in your repository, a manual exploratory pass before each release, and a defect board your developers already use."
+      "text": "A written test strategy. Automated end-to-end and API tests in your repository. A manual pass before each release. A bug board your developers already use."
     },
     {
       "title": "Who it is for",
-      "text": "Startups and SaaS teams with no dedicated tester, or with one tester buried under regression runs, and qa services for startups that need coverage before a funding demo or an enterprise pilot."
+      "text": "Startups and SaaS teams with no tester, or one tester buried under regression runs. Also qa services for startups that need coverage before a funding demo or an enterprise pilot."
     },
     {
       "title": "Timeline",
-      "text": "A smoke suite on your critical paths usually runs in CI within the first two weeks; broader regression coverage grows sprint by sprint after that."
+      "text": "A smoke suite on your key paths usually runs in CI within the first two weeks. Wider coverage grows sprint by sprint after that."
     },
     {
       "title": "Team",
-      "text": "A QA engineer who writes code, with a lead who reviews the test strategy, flaky-test triage and the release checklist."
+      "text": "A QA engineer who writes code, with a lead who reviews the test strategy, flaky tests and the release checklist."
     },
     {
       "title": "Ownership",
-      "text": "Every test, fixture, page object and CI workflow sits in your repository and stays yours if we part ways."
+      "text": "Every test, fixture, page object and CI workflow sits in your repository. It stays yours if we part ways."
     },
     {
       "title": "Tooling",
-      "text": "Playwright or Cypress for web, Appium or Detox for mobile, Postman and k6 for APIs and load, with results posted to Slack or your PR checks."
+      "text": "Playwright or Cypress for web. Appium or Detox for mobile. Postman and k6 for APIs and load. Results post to Slack or your PR checks."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "What Makes the Testing Hold Up",
+    "title": "What a Bug List Should Look Like",
     "items": [
       {
         "title": "Engineers who read code",

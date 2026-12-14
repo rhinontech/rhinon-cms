@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "IoT Software That Turns Device Data Into Decisions",
-    "intro": "Your devices already produce readings. The work is getting them to the cloud reliably, storing years of telemetry without a runaway bill, and showing the right alert to the right person on site. We build the cloud backend, fleet tools, mobile apps and dashboards around your hardware, and agree the device protocol with your firmware team up front.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Your devices already produce readings. The work is getting them to the cloud reliably. Then you must store years of data without a runaway bill. And the right alert has to reach the right person on site. We build the cloud backend, fleet tools, mobile apps and dashboards around your hardware. We agree the device message format with your firmware team up front.",
+    "ctaLabel": "Plan My Device Software",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,15 +32,15 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A device-to-dashboard system: secure ingest, a time-series store, rules and alerts, a fleet management console, and the mobile or web app your users open every day."
+      "text": "A device-to-dashboard system. It has secure data intake, a time-series store, rules and alerts, a fleet console, and the app your users open every day."
     },
     {
       "title": "Who it is for",
-      "text": "Hardware startups that need the software side of their product, and construction and facilities teams instrumenting equipment, concrete pours or site conditions."
+      "text": "Hardware startups that need the software side of their product. Also construction and facilities teams tracking equipment, concrete pours or site conditions."
     },
     {
       "title": "Timeline",
-      "text": "A pilot covering one device type, live telemetry and alerts typically ships in 4 to 10 weeks, depending on how ready the firmware is."
+      "text": "A pilot with one device type, live data and alerts typically ships in 4 to 10 weeks. It depends on how ready the firmware is."
     },
     {
       "title": "Team",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Device protocols",
-      "text": "MQTT, HTTPS and LoRaWAN via a network server, with BLE for local commissioning from a phone. Your firmware team or hardware partner owns the device code, and we agree the message format together."
+      "text": "MQTT, HTTPS and LoRaWAN through a network server. BLE for setup from a phone. Your firmware team or hardware partner owns the device code. We agree the message format together."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Connected-Product Teams Choose Us",
+    "title": "Where Connected-Device Projects Run Over Budget",
     "items": [
       {
         "title": "Simulation before hardware",

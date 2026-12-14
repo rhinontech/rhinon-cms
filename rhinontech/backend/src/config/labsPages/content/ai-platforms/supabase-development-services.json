@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Supabase Development Company for Products That Outgrow the Prototype",
-    "intro": "Supabase gets you a Postgres database, auth, storage and APIs in an afternoon. The hard part comes later: Row Level Security policies that actually hold, migrations that do not break production, and queries that stay fast at real volume. We build Supabase solutions with those problems handled from the first sprint.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Supabase gives you a database, logins, file storage and APIs in an afternoon. The hard part comes later. Access rules must hold, updates must not break production, and queries must stay fast as data grows. We build Supabase solutions with those problems handled from the first sprint.",
+    "ctaLabel": "Check My Supabase Project",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Supabase-backed app or backend with schema, policies, auth flows, Edge Functions, storage rules and CI-driven migrations."
+      "text": "A Supabase app or backend. It has a schema, access rules, login flows, Edge Functions and storage rules. Database changes ship through CI."
     },
     {
       "title": "Who it is for",
-      "text": "Startups building an MVP or first SaaS version, and teams whose early Supabase project needs hardening before more customers arrive."
+      "text": "Startups building an MVP or the first SaaS version. Also teams whose early Supabase project needs hardening before more customers arrive."
     },
     {
       "title": "Timeline",
-      "text": "A focused MVP on Supabase typically ships in 4 to 10 weeks. A security and performance review of an existing project is shorter."
+      "text": "A focused MVP on Supabase typically ships in 4 to 10 weeks. A security and speed review of an existing project is shorter."
     },
     {
       "title": "Team",
-      "text": "A full-stack engineer strong in Postgres and TypeScript, with a frontend or mobile developer for the client app."
+      "text": "A full-stack engineer who knows Postgres and TypeScript, plus a frontend or mobile developer for the app."
     },
     {
       "title": "Ownership",
-      "text": "The Supabase organisation, projects, repositories and migration history are in your name."
+      "text": "The Supabase organization, projects, repositories and change history are all in your name."
     },
     {
       "title": "Frontends",
-      "text": "We pair Supabase with Next.js on the web and React Native with Expo or Flutter on mobile."
+      "text": "We pair Supabase with Next.js on the web. On mobile we use React Native with Expo, or Flutter."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Founders Bring Their Supabase Projects to Us",
+    "title": "What Breaks When a Supabase Prototype Grows",
     "items": [
       {
         "title": "Postgres first",

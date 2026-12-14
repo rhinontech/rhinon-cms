@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "CRM Software Platforms Built Around Your Pipeline, Not a Template",
-    "intro": "A generic CRM assumes every sale is a lead, a deal and a close. A real estate sale has site visits, token amounts and broker splits. A construction bid has estimates, revisions and subcontractor quotes. Our crm software development services either extend the CRM you already pay for or build one that models your sale properly.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A generic CRM assumes every sale is a lead, a deal and a close. A real estate sale has site visits, token amounts and broker splits. A construction bid has estimates, revisions and subcontractor quotes. Our crm software development services extend the CRM you already pay for. Or we build one that fits your sale properly.",
+    "ctaLabel": "Map My Sales Process",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Either a custom CRM web and mobile app, or an extended Salesforce, HubSpot or Zoho setup with custom objects, integrations and automations, plus migration of your existing contacts and deals."
+      "text": "A custom CRM web and mobile app. Or an extended Salesforce, HubSpot or Zoho setup with custom objects, links to other tools and automations. We also move your existing contacts and deals."
     },
     {
       "title": "Who it is for",
-      "text": "Real estate developers and brokerages, construction and fit-out firms running bids, and B2B companies whose sales process does not fit an off-the-shelf pipeline."
+      "text": "Real estate developers and brokerages. Construction and fit-out firms that run bids. B2B companies whose sales process does not fit a standard pipeline."
     },
     {
       "title": "Timeline",
-      "text": "A focused custom CRM covering capture, pipeline and follow-ups typically ships in 6 to 10 weeks. Extending an existing CRM is usually faster."
+      "text": "A focused custom CRM with capture, pipeline and follow-ups typically ships in 6 to 10 weeks. Extending an existing CRM is usually faster."
     },
     {
       "title": "Team",
-      "text": "A tech lead who maps your sales process, full-stack and mobile engineers, and an integration engineer for portals, telephony and email."
+      "text": "A tech lead who maps your sales process. Full-stack and mobile engineers build it. An integration engineer handles portals, phone and email."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the database and every contact record. No per-seat fees on a custom build."
+      "text": "You own the code, the database and every contact record. A custom build has no per-seat fees."
     },
     {
       "title": "Integrations",
-      "text": "Email and calendar, telephony, WhatsApp Business, listing portals, accounting and e-signature, connected through their official APIs or feeds."
+      "text": "Email and calendar, phone, WhatsApp Business, listing portals, accounting and e-signature. We connect them through their official APIs or feeds."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Sales Teams Work With Us on CRM",
+    "title": "What a Template CRM Cannot Model",
     "items": [
       {
         "title": "Honest route advice",

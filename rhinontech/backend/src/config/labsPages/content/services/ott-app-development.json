@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "OTT App Development Services: From Encoding Pipeline to the TV Screen",
-    "intro": "A streaming product is four systems pretending to be one app: video ingest and encoding, a catalog and CMS, entitlement and billing, and players on every screen. We build all four as one product you own. Our ott app development solutions start with the pipeline, because a weak pipeline shows up as buffering on every device.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A streaming product is four systems pretending to be one app. There is video upload and encoding, a catalog and CMS, billing and access, and players on every screen. We build all four as one product you own. Our ott app development solutions start with the video pipeline. A weak pipeline shows up as buffering on every device.",
+    "ctaLabel": "Plan My Streaming Service",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working streaming service: encoding pipeline, content CMS, subscription billing, and player apps for the screens you launch on, plus the admin dashboards your content team uses daily."
+      "text": "You get a working streaming service. It has an encoding pipeline, a content CMS, subscription billing and player apps for your launch screens. Your content team also gets daily admin dashboards."
     },
     {
       "title": "Who it is for",
-      "text": "Founders launching a niche streaming service, media and education companies moving a video library behind a paywall, and teams replacing a white-label OTT platform they have outgrown."
+      "text": "Founders launching a niche streaming service. Also media and education companies putting a video library behind a paywall, and teams replacing a white-label OTT platform."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release on web and mobile with one billing model typically ships in 4 to 10 weeks. TV apps and DRM usually follow in the next phase."
+      "text": "A focused first release on web and mobile with one billing model usually ships in 4 to 10 weeks. TV apps and DRM, which is copy protection, usually follow in the next phase."
     },
     {
       "title": "Team",
-      "text": "A tech lead, mobile and web engineers, a backend engineer for the video pipeline, and QA who test playback on real devices and slow networks."
+      "text": "A tech lead, mobile and web engineers, and a backend engineer for the video pipeline. QA tests playback on real devices and slow networks."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, the repositories, the AWS account holding your media, and the app store listings. Nothing sits on our infrastructure."
+      "text": "You own the code, the repositories, the AWS account holding your media and the app store listings. Nothing sits on our infrastructure."
     },
     {
       "title": "Playback standards",
-      "text": "HLS and MPEG-DASH with adaptive bitrate, Widevine, FairPlay and PlayReady DRM where your content licenses require it, and captions in WebVTT."
+      "text": "We use HLS and MPEG-DASH with adaptive bitrate. We add Widevine, FairPlay and PlayReady DRM where your licenses require it, and captions in WebVTT."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Streaming Teams Work With Us",
+    "title": "The Part of a Streaming App Viewers Never See",
     "items": [
       {
         "title": "Playback tested on real devices",

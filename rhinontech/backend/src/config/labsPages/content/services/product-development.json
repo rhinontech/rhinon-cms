@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Software Product Development Company for Founders Who Need Shipped Code",
-    "intro": "Rhinon Labs takes a product from a written problem to working software in users' hands. We scope it, design the screens, build the web and mobile apps, wire up the data model and keep shipping after launch. You see a demo on staging every week, and every repository sits in your account from day one.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Rhinon Labs takes a product from a written problem to working software in users' hands. We scope it, design the screens and build the web and mobile apps. We set up the data model and keep shipping after launch. You see a demo on staging every week. Every repository sits in your account from day one.",
+    "ctaLabel": "Talk Through My Product",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working product: web app, mobile app or both, with its database, admin screens, CI/CD pipeline and a staging environment you can log into."
+      "text": "A working product. It can be a web app, a mobile app or both. It comes with a database, admin screens, a CI/CD pipeline and a staging site you can log into."
     },
     {
       "title": "Who it is for",
-      "text": "Founders who need a product development partner for startups, and SaaS teams who need a second squad to ship a new module or product line."
+      "text": "Founders who need a product development partner for startups. Also SaaS teams who need a second squad to ship a new module or product line."
     },
     {
       "title": "Timeline",
-      "text": "Focused MVPs typically ship in 4 to 10 weeks. Larger products are cut into releases so something usable goes live early."
+      "text": "Focused MVPs typically ship in 4 to 10 weeks. We cut larger products into releases, so something usable goes live early."
     },
     {
       "title": "Team",
-      "text": "A product engineer leads, with frontend, backend and mobile developers and a designer added as the scope needs them, all from our India-based team."
+      "text": "A product engineer leads. Frontend, backend and mobile developers and a designer join as the scope needs. They all come from our India-based team."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Stack",
-      "text": "Next.js, React, TypeScript, Node.js and Python on PostgreSQL and AWS, with React Native, Expo or Flutter for mobile."
+      "text": "Next.js, React, TypeScript, Node.js and Python on PostgreSQL and AWS. For mobile we use React Native, Expo or Flutter."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Hand Us the Product, Not Just Tickets",
+    "title": "What Founders Overlook Between Idea and Launch",
     "items": [
       {
         "title": "We push back on scope",

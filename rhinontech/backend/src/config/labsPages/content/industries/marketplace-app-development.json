@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Marketplace App Development Company for Two-Sided Platforms",
-    "intro": "A marketplace is two products sharing one database, plus a payments problem. We build the buyer app, the seller tools, split payouts and the admin your ops team uses to settle disputes. Our engineering team works on marketplace app development in India with daily overlap for US, UK and UAE founders.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A marketplace is two products sharing one database, plus a payments problem. We build the buyer app, the seller tools and split payouts. We also build the admin screen your ops team uses to settle disputes. Our engineering team does marketplace app development in India, with daily overlap for US, UK and UAE founders.",
+    "ctaLabel": "Plan My Marketplace Build",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "Buyer and seller apps or web apps, an admin console for listings, payouts and disputes, and the payment and notification plumbing behind them."
+      "text": "You get buyer and seller apps, or web apps. You also get an admin console for listings, payouts and disputes, and the payment and notification services behind them."
     },
     {
       "title": "Who it is for",
-      "text": "Founders launching a services or goods marketplace, and operators adding a marketplace to an existing business with existing suppliers."
+      "text": "Founders launching a services or goods marketplace. Also operators adding a marketplace to a business that already has suppliers."
     },
     {
       "title": "Timeline",
-      "text": "A focused first version usually ships in 6 to 10 weeks. We set the marketplace app development timeline in discovery, after we know your payment flows and seller onboarding rules."
+      "text": "A focused first version usually ships in 6 to 10 weeks. We set the marketplace app development timeline in discovery, once we know your payment flows and seller sign-up rules."
     },
     {
       "title": "Team",
-      "text": "A tech lead who owns the payments design, two full-stack engineers, a mobile engineer if you need native apps, and QA."
+      "text": "You get a tech lead who owns the payments design, two full-stack engineers, a mobile engineer if you need native apps, and QA."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Payments",
-      "text": "Stripe Connect for US, UK and UAE marketplaces, Razorpay Route for India, with escrow-style holds and scheduled payouts where your model needs them."
+      "text": "We use Stripe Connect for US, UK and UAE marketplaces and Razorpay Route for India. We add escrow-style holds and scheduled payouts where your model needs them."
     }
   ],
   "overview": {
@@ -124,7 +124,7 @@
     ]
   },
   "edge": {
-    "title": "Why Marketplace Founders Choose Us",
+    "title": "The Two-Sided Problems Marketplaces Hit After Launch",
     "items": [
       {
         "title": "Payments designed first",

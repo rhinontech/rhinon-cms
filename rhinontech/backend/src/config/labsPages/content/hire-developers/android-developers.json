@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Android App Development Company, India Based: Kotlin and Jetpack Compose",
-    "intro": "We build native Android apps in Kotlin with Jetpack Compose, and staff Android engineers into existing teams. That covers offline-first field apps that sync when signal returns, consumer apps that run on budget phones, and the Play Console release work that keeps you on the current target API level.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "We build native Android apps in Kotlin with Jetpack Compose. We also place Android engineers in your team. That covers field apps that work offline and sync when signal returns. It covers consumer apps that run on budget phones. It also covers Play Console release work, which keeps you on the current target API level.",
+    "ctaLabel": "Hire My Android Developer",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A native Android app delivered to the Play Store from your own developer account, or an Android engineer working inside your team."
+      "text": "You get a native Android app in the Play Store from your own developer account. Or you get an Android engineer working inside your team."
     },
     {
       "title": "Who it is for",
-      "text": "Companies whose users are mostly on Android, field teams that need offline apps, and product teams with an Android backlog that keeps slipping."
+      "text": "Companies whose users are mostly on Android and field teams that need offline apps. Also product teams whose Android backlog keeps slipping."
     },
     {
       "title": "Timeline",
-      "text": "A focused Android MVP typically ships in 4 to 10 weeks; a hired developer opens a first pull request in week one."
+      "text": "A focused Android MVP typically ships in 4 to 10 weeks. A hired developer opens a first pull request in week one."
     },
     {
       "title": "Team",
-      "text": "Builds get an Android developer, a backend developer if needed, QA on physical devices and a Rhinon tech lead."
+      "text": "A build gets an Android developer, a backend developer if needed, QA on real devices and a Rhinon tech lead."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Devices and OS",
-      "text": "We agree a minimum Android version and a device test list up front, based on your users' analytics where you have them."
+      "text": "We agree on a minimum Android version and a test device list up front. We base it on your users' analytics where you have them."
     }
   ],
   "overview": {
@@ -120,7 +120,7 @@
     ]
   },
   "edge": {
-    "title": "What Sets Our Android Work Apart",
+    "title": "What an Android Hire Does in Their First Week",
     "items": [
       {
         "title": "Native or cross-platform, honestly",

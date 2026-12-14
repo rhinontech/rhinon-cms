@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Healthcare IT Companies Need Engineers Who Read the FHIR Spec",
-    "intro": "HealthTech products succeed when they fit into clinical and wellness workflows and pass a buyer's security review. We build patient portals, booking, intake and care coordination software for HealthTech SaaS vendors, with FHIR R4 interfaces, encryption and audit trails designed in. Compliance scope is agreed in writing for each project.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "A HealthTech product wins when it fits real clinical and wellness workflows and passes a buyer's security review. We build patient portals, booking, intake and care coordination software for HealthTech SaaS vendors. We use FHIR R4, the standard format for sharing health records, and build in encryption and audit trails. We agree the compliance scope in writing for each project.",
+    "ctaLabel": "Plan My Healthcare Product",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,19 +32,19 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A working product such as a patient or member portal, booking engine, intake forms, provider dashboard and integration layer."
+      "text": "A working product, such as a patient or member portal, booking engine, intake forms, provider dashboard and an integration layer."
     },
     {
       "title": "Who it is for",
-      "text": "HealthTech SaaS vendors, digital health startups and wellness brands building software, not hospitals running their own IT."
+      "text": "HealthTech SaaS vendors, digital health startups and wellness brands that build software. Not hospitals running their own IT."
     },
     {
       "title": "Timeline",
-      "text": "A focused first release typically ships in 4 to 10 weeks, with EHR integrations planned as separate milestones."
+      "text": "A focused first release typically ships in 4 to 10 weeks. We plan EHR integrations as separate milestones."
     },
     {
       "title": "Team",
-      "text": "A tech lead familiar with FHIR and HL7 v2, full-stack engineers and QA who test role permissions explicitly."
+      "text": "A tech lead who knows FHIR and HL7 v2, full-stack engineers, and QA who test role permissions on purpose."
     },
     {
       "title": "Ownership",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Compliance",
-      "text": "We build the safeguards your market expects and agree the compliance scope in writing per project, rather than claiming a label."
+      "text": "We build the safeguards your market expects. We agree the compliance scope in writing for each project, rather than claiming a label."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why HealthTech vendors work with us",
+    "title": "What a HealthTech Buyer Checks Before Signing",
     "items": [
       {
         "title": "HealthTech SaaS focus",

@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "AI Transformation Company That Ships Working Systems, Not Decks",
-    "intro": "Most AI programs stall between the strategy slide and the first production workflow. We start from the work your team does every week, pick the two or three tasks where AI clearly pays, and build them into your existing tools with approval steps, logs and measurements you can check.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Most AI programs stall between the strategy slide and the first real workflow. We start with the work your team does every week. We pick the two or three tasks where AI clearly pays off. Then we build them into your existing tools, with approval steps, logs and results you can check.",
+    "ctaLabel": "Plan My AI Rollout",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,27 +32,27 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A ranked backlog of AI use cases tied to specific workflows, a data readiness check, and the first one or two automations running in production. You also get the measurement dashboard and a rollout plan for the rest."
+      "text": "You get a ranked list of AI ideas tied to real workflows and a check of your data. The first one or two automations run in production. You also get a dashboard that shows results and a plan for the rest."
     },
     {
       "title": "Who it is for",
-      "text": "Founders and COOs at startups and SMBs who know AI should change how work gets done but have no in-house AI team. It also fits software companies adding AI to their own product."
+      "text": "Founders and COOs at startups and SMBs who want AI to change how work gets done but have no AI team. It also fits software companies adding AI to their own product."
     },
     {
       "title": "Timeline",
-      "text": "The assessment takes 2 or 4 weeks through our discovery workshop. The first production workflow typically follows in 4 to 10 weeks."
+      "text": "The assessment takes 2 or 4 weeks in our discovery workshop. The first live workflow usually follows in 4 to 10 weeks."
     },
     {
       "title": "Team",
-      "text": "A delivery lead who runs the workflow interviews, an AI engineer and a full-stack developer. Your process owners join short weekly reviews."
+      "text": "A delivery lead interviews the people doing the work. An AI engineer and a full-stack developer build. Your process owners join a short weekly review."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets, repositories, cloud accounts and the use-case backlog. Nothing is locked into a platform we control."
+      "text": "You own the code, prompts, test sets, repositories, cloud accounts and the list of use cases. Nothing is locked into a platform we control."
     },
     {
       "title": "Change management",
-      "text": "We train the people who use each workflow, write short runbooks and keep a human approval step on any action that writes to a customer record or sends money."
+      "text": "We train the people who use each workflow and write short how-to guides. A person approves any action that writes to a customer record or sends money."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "Why Teams Pick an Engineering-Led Partner",
+    "title": "Where AI Programs Usually Stall, and How to Get Past It",
     "items": [
       {
         "title": "One team from scoring to shipping",

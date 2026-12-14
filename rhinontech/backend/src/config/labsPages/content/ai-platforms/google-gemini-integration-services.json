@@ -11,8 +11,8 @@
   },
   "hero": {
     "title": "Google Gemini Development Company for Multimodal Work",
-    "intro": "Gemini reads video, audio, images and long PDFs natively, and its Flash models are cheap enough for high-volume jobs. We build on it through Vertex AI or the Gemini API: site video review, scanned document extraction, meeting analysis and agents that work across Google Workspace and BigQuery.",
-    "ctaLabel": "Book a Discovery Call",
+    "intro": "Gemini reads video, audio, images and long PDFs directly. Its Flash models are cheap enough for high-volume jobs. We build on it through Vertex AI or the Gemini API. Typical jobs are site video review, scanned document extraction and meeting analysis. We also build agents that work across Google Workspace and BigQuery.",
+    "ctaLabel": "Scope My Gemini Feature",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
       {
@@ -32,7 +32,7 @@
   "answers": [
     {
       "title": "What you get",
-      "text": "A Gemini-powered feature or agent in production, with prompts and schemas in your repository, an evaluation set, request logging and a cost dashboard in your Google Cloud project."
+      "text": "A Gemini feature or agent running in production. Prompts and data formats sit in your repository. You also get a test set, request logs and a cost dashboard in your Google Cloud project."
     },
     {
       "title": "Who it is for",
@@ -40,19 +40,19 @@
     },
     {
       "title": "Timeline",
-      "text": "Focused features typically ship in 4 to 10 weeks. Video pipelines may need extra time for upload, chunking and storage design."
+      "text": "Focused features usually ship in 4 to 10 weeks. Video pipelines can need extra time for upload, chunking and storage."
     },
     {
       "title": "Team",
-      "text": "An AI engineer for prompts, multimodal handling and evaluation, a backend developer for pipelines on Google Cloud and a frontend developer when the feature has screens."
+      "text": "An AI engineer for prompts, multimodal inputs and testing. A backend developer for Google Cloud pipelines. A frontend developer when the feature has screens."
     },
     {
       "title": "Ownership",
-      "text": "You own the code, prompts, evaluation sets, repositories and the Google Cloud project. Billing runs on your account."
+      "text": "You own the code, prompts, test sets, repositories and the Google Cloud project. Billing runs on your account."
     },
     {
       "title": "Cloud fit",
-      "text": "We usually deploy on Vertex AI with Cloud Run and Cloud Storage. If the rest of your stack is on AWS, we call Gemini from there and keep data movement minimal."
+      "text": "We usually deploy on Vertex AI with Cloud Run and Cloud Storage. If the rest of your stack is on AWS, we call Gemini from there and move as little data as we can."
     }
   ],
   "overview": {
@@ -123,7 +123,7 @@
     ]
   },
   "edge": {
-    "title": "How We Build Gemini Features",
+    "title": "What Gemini Does Better Than Other Models",
     "items": [
       {
         "title": "Grounded answers",
