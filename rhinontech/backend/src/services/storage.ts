@@ -224,3 +224,23 @@ export async function deleteOrgObjects(organizationId: string): Promise<number> 
   }
   return deleted;
 }
+
+export interface StoredObject {
+  key: string;
+  size: number;
+  lastModified: string | null;
+}
+
+/** Every object under `prefix` (follows pagination). Callers build the prefix; never pass client input unchecked. */
+export async function listObjects(prefix: string): Promise<StoredObject[]> {
+  const objects: StoredObject[] = [];
+  let token: string | undefined;
+  do {
+    const page = await s3.send(new ListObjectsV2Command({ Bucket: BUCKET, Prefix: prefix, ContinuationToken: token }));
+    for (const o of page.Contents ?? []) {
+      if (o.Key) objects.push({ key: o.Key, size: o.Size ?? 0, lastModified: o.LastModified?.toISOString() ?? null });
+    }
+    token = page.IsTruncated ? page.NextContinuationToken : undefined;
+  } while (token);
+  return objects;
+}
