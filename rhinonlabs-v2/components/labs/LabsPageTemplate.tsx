@@ -5,7 +5,7 @@ import {
   ArrowRight, ArrowUpRight, Check, X, Building2, HeartPulse, Landmark, ShoppingBag, Truck, GraduationCap,
   Factory, Plane, Home, Briefcase, Cpu, Store, Stethoscope, HardHat, Leaf, Users,
 } from "lucide-react";
-import { HeroBackdrop, SectionDoodles, conceptsFor, themeFor, type HeroConcept } from "@/components/doodles/TemplateDoodles";
+import { FaqDoodle, HeroBackdrop, SectionDoodles, conceptsFor, themeFor, type HeroConcept } from "@/components/doodles/TemplateDoodles";
 import { TemplateFaqList } from "@/components/TemplateInteractiveUI";
 import { ReferenceList, WorkCarousel, type WorkCard } from "@/components/labs/LabsBlocks";
 import techLogos from "@/data/techLogos.json";
@@ -552,7 +552,17 @@ export default function LabsPageTemplate({ page, shared, family }: { page: any; 
       {has(s.faqs) && (
         <Section id="faqs" tone="dark" seed={s.slug} family={fam}>
           <Head dark eyebrow="FAQs" title="Frequently asked questions." />
-          <TemplateFaqList items={s.faqs} dark />
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="lg:col-span-8"><TemplateFaqList items={s.faqs} dark /></div>
+            <aside className="hidden self-start lg:col-span-4 lg:block" aria-label="Ask your own question">
+              <FaqDoodle palette={themeFor(fam)} />
+              <div className="mt-6 space-y-3">
+                <p className="font-display text-lg font-bold">Question not on the list?</p>
+                <p className="text-sm leading-relaxed text-white/60">Bring it to a 30-minute call and get a straight answer.</p>
+                <CtaButton light>Ask your question</CtaButton>
+              </div>
+            </aside>
+          </div>
         </Section>
       )}
 
