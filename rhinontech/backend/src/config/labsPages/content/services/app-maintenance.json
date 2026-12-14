@@ -1,0 +1,339 @@
+{
+  "n": 26,
+  "type": "service",
+  "category": "services",
+  "slug": "app-maintenance",
+  "nav": "App Maintenance",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Website Maintenance Charges and App Support Plans | Rhinon Labs",
+    "metaDesc": "Monthly support for web and mobile apps already in production: bug fixes, OS and dependency upgrades, monitoring and small features, priced after an audit."
+  },
+  "hero": {
+    "title": "App Maintenance Services for Software Already in Production",
+    "intro": "Apps decay even when nobody touches them. iOS and Android ship new versions. Libraries get security patches. An API you depend on changes how it signs you in. The store sets a deadline to update. We keep your web and mobile apps current, watch them in production and fix what breaks. The plan is sized to your app.",
+    "ctaLabel": "Hand Over My App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "We start with an audit",
+        "text": "Before quoting, we review the code, dependencies, hosting and error logs so the plan fits the real state of the app."
+      },
+      {
+        "title": "Proactive upgrades",
+        "text": "OS releases, framework versions and security patches are scheduled, not left until something fails."
+      },
+      {
+        "title": "Clear response terms",
+        "text": "Severity levels and response times are written into the contract before work begins."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get monitoring, bug fixes, dependency and OS upgrades, and store compliance updates. You also get small improvements and a monthly report of what changed and why."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Companies whose original developer has moved on. Also SaaS teams who want their engineers on new features, and founders running an app with no in-house team."
+    },
+    {
+      "title": "Timeline",
+      "text": "Onboarding takes one to two weeks. It covers a code audit, access setup, monitoring and a first fix list. Monthly support starts after that."
+    },
+    {
+      "title": "Team",
+      "text": "A named lead engineer who knows your codebase. Web, mobile and cloud engineers back them up as each issue needs."
+    },
+    {
+      "title": "Ownership",
+      "text": "You keep ownership of the code, repositories, cloud accounts, store accounts and all IP. We work through access you grant and can revoke."
+    },
+    {
+      "title": "What we support",
+      "text": "Next.js, React, Node.js and Python web apps. React Native, Flutter and native mobile apps. PostgreSQL databases and AWS hosting."
+    }
+  ],
+  "overview": {
+    "title": "What Software Maintenance and Support Actually Includes",
+    "paragraphs": [
+      "Good software maintenance and support has four parts. Corrective work fixes bugs users report. Adaptive work keeps the app running on new iOS, Android and browser versions and on changed third-party APIs. Preventive work upgrades libraries, rotates credentials and patches vulnerabilities before they become incidents. Small improvements cover the copy changes, new report columns and tweaks that pile up after launch.",
+      "Most teams only budget for the first. That is how an app ends up three framework versions behind, with an expired push certificate and a Play Store warning about the target API level. A software support retainer spreads that work across the year so it never lands as a rewrite. Managed software support means we track those deadlines for you.",
+      "We also take over apps we didn't build. The first two weeks go into reading the code, getting builds running in CI, adding error tracking with Sentry or Crashlytics and writing down what we found. You get an honest list of risks, ranked by how likely they are to hurt users, before you commit to a monthly plan.",
+      "Maintenance is easiest to ignore until a deadline arrives. Apple announces a minimum SDK, a payment provider retires an API version, or a dependency flags a critical vulnerability, and the original developers are no longer around. We take over the repo with a short audit: build reproducibility, dependency age, crash rates, test coverage and the list of environments. Then a monthly plan covers patches, OS compatibility and small fixes, with a report each month listing what changed, what crashed and what is coming due."
+    ],
+    "callout": {
+      "title": "Inherited an app nobody understands?",
+      "text": "Book a call and we will outline what an audit and a monthly plan would cover.",
+      "cta": "Audit your app"
+    }
+  },
+  "workflow": {
+    "title": "How Support Runs Each Month",
+    "steps": [
+      {
+        "title": "Triage",
+        "text": "Issues come in through a shared board or email, get a severity and an owner within the agreed response time."
+      },
+      {
+        "title": "Fix and test",
+        "text": "Fixes go to staging first with a regression check on the flows that matter most."
+      },
+      {
+        "title": "Release",
+        "text": "Web fixes deploy through CI; mobile fixes ship as store updates or over-the-air updates where supported."
+      },
+      {
+        "title": "Report",
+        "text": "A monthly summary lists fixes, upgrades, open risks and hours used."
+      }
+    ],
+    "banner": {
+      "text": "Inherited an app nobody on your team knows? Start with a two-week audit.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What Your App Maintenance Cost Covers",
+    "items": [
+      {
+        "title": "Application Support and Maintenance for Web and Mobile",
+        "text": "Bug fixes, performance problems, broken integrations and failed jobs, handled by engineers who know your codebase. Each fix comes with the root cause, not just the patch."
+      },
+      {
+        "title": "App Maintenance Contract With Written Response Terms",
+        "text": "Severity levels, response times, support hours and what counts as an enhancement are defined in writing. You know what happens at 2 a.m. on a Saturday before it happens."
+      },
+      {
+        "title": "Post Launch App Support for New Releases",
+        "text": "The first weeks after launch bring crash reports from devices nobody tested and edge cases from real data. We stay on to fix them quickly and tune the app based on what users do."
+      },
+      {
+        "title": "OS, Framework and Dependency Upgrades",
+        "text": "Yearly iOS and Android releases, Next.js and React Native version bumps, Node.js and Python runtime end-of-life dates and security advisories, scheduled into the plan."
+      },
+      {
+        "title": "Monitoring and Alerts",
+        "text": "Error tracking, uptime checks, slow query logs and job failure alerts wired to a channel your team reads, with a weekly review of anything noisy."
+      },
+      {
+        "title": "Small Enhancements",
+        "text": "New fields, reports, notifications and admin tweaks done within the plan's hours, so minor requests don't wait for a new project."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Quietly Breaks When Nobody Maintains an App",
+    "items": [
+      {
+        "title": "A named lead engineer",
+        "text": "One engineer owns your app's context, so you don't re-explain the system each time."
+      },
+      {
+        "title": "Audit before commitment",
+        "text": "You see the real state of the code before agreeing a monthly plan."
+      },
+      {
+        "title": "Everything logged",
+        "text": "Every change is a pull request with a description, linked to the issue that caused it."
+      },
+      {
+        "title": "Easy to leave",
+        "text": "Documentation stays in your repo, so moving support in-house later is straightforward."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Audit",
+      "text": "Code, dependencies, hosting, store status and error logs reviewed.",
+      "deliverable": "Audit report and risk list"
+    },
+    {
+      "title": "Stabilize",
+      "text": "CI builds fixed, monitoring added and urgent issues resolved.",
+      "deliverable": "Working pipeline and first fixes"
+    },
+    {
+      "title": "Plan",
+      "text": "Upgrade calendar for the year and agreed response terms.",
+      "deliverable": "Maintenance plan and contract"
+    },
+    {
+      "title": "Support",
+      "text": "Monthly triage, fixes, upgrades and small enhancements.",
+      "deliverable": "Releases with changelogs"
+    },
+    {
+      "title": "Review",
+      "text": "Quarterly look at risks, costs and what to rebuild or retire.",
+      "deliverable": "Quarterly health review"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Sentry"
+    },
+    {
+      "name": "Firebase Crashlytics"
+    },
+    {
+      "name": "Dependabot"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "Expo EAS Update"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS CloudWatch"
+    }
+  ],
+  "industries": [
+    "SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Retail and ecommerce"
+  ],
+  "pricing": {
+    "title": "How Maintenance Is Priced",
+    "range": "",
+    "intro": "We price support after the audit, because two apps with the same number of screens can need very different care.",
+    "paragraphs": [
+      "People searching for website maintenance charges often find flat monthly fees for content sites. Custom apps are different: the cost depends on how many platforms you run, how old the dependencies are, how many integrations can fail and what response times you need outside business hours.",
+      "Most clients choose a monthly plan with a set number of engineering hours. If you need someone close to full time, dedicated developers start from $23 per hour with no minimum commitment."
+    ],
+    "factors": [
+      {
+        "title": "Platforms",
+        "text": "Web, iOS and Android each have their own upgrade cycle and release process."
+      },
+      {
+        "title": "Code health",
+        "text": "Outdated frameworks and missing tests mean more time per fix until they are brought current."
+      },
+      {
+        "title": "Integrations",
+        "text": "Payment, CRM, ERP and messaging integrations are where most production failures start."
+      },
+      {
+        "title": "Response terms",
+        "text": "Out-of-hours and weekend coverage cost more than business-hours support."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Monthly support plan",
+      "text": "A fixed number of engineering hours each month for fixes, upgrades and small changes, with agreed response terms.",
+      "bestFor": "Apps in production with steady, predictable needs",
+      "featured": true
+    },
+    {
+      "title": "Dedicated developer",
+      "text": "An engineer working on your app most days, from $23 per hour, with no minimum commitment and free replacement.",
+      "bestFor": "Apps with a constant flow of changes",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope upgrade",
+      "text": "A one-off project with clear milestones, such as a major framework upgrade or a store compliance fix.",
+      "bestFor": "Apps that need catching up before regular support",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you maintain an app you didn't build?",
+      "a": "Yes, and most of our support work starts that way. We begin with a two-week audit so we understand the code and you understand the risks before any monthly commitment."
+    },
+    {
+      "q": "What is not included in a maintenance plan?",
+      "a": "New modules and large features fall outside the plan and are quoted as separate fixed-scope work. The contract defines the line between an enhancement and a new feature."
+    },
+    {
+      "q": "How fast do you respond to a production outage?",
+      "a": "As fast as your contract says for the top severity level, which we agree with you up front. Business-hours and round-the-clock options are priced differently."
+    },
+    {
+      "q": "Do unused hours roll over?",
+      "a": "That is set in your contract. Many clients use spare hours for upgrades or test coverage so they are not wasted."
+    },
+    {
+      "q": "Will you update our app for new iOS and Android versions?",
+      "a": "Yes. We test against beta releases when Apple and Google publish them and schedule the update so it ships before store deadlines."
+    }
+  ],
+  "relatedSlugs": [
+    "qa-services",
+    "devops-consulting-services",
+    "cloud-application-development"
+  ],
+  "finalCta": {
+    "title": "Get Your App Audited",
+    "text": "Share access to the repo and hosting under NDA. In two weeks you will know what state the app is in and what it will take to keep it healthy.",
+    "bullets": [
+      "Written audit and risk list",
+      "Upgrade calendar for the year",
+      "Response terms agreed before work starts"
+    ]
+  },
+  "matrix": {
+    "title": "App maintenance: ad hoc fixes vs a planned support plan",
+    "intro": "Compare calling a developer when something breaks with a monthly plan that prevents breakage.",
+    "columns": [
+      "On",
+      "Ad hoc developer calls",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Response",
+        "Whoever is free, when they are free.",
+        "Agreed response targets and a named developer."
+      ],
+      [
+        "Updates",
+        "Done after users complain.",
+        "Planned iOS, Android and dependency updates before deadlines."
+      ],
+      [
+        "Visibility",
+        "You hear about issues from users.",
+        "Monthly report with crashes, fixes and upcoming deadlines."
+      ],
+      [
+        "Knowledge",
+        "Lives in one person's head.",
+        "Documented builds, environments and runbooks."
+      ],
+      [
+        "Pricing",
+        "Emergency rates and surprise quotes.",
+        "Monthly plan, or dedicated developer from $23 per hour."
+      ],
+      [
+        "Ownership",
+        "Access shared informally.",
+        "You own repos, store accounts and cloud accounts."
+      ]
+    ]
+  }
+}

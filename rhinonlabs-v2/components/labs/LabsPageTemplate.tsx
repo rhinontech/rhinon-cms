@@ -1,0 +1,589 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+import Link from "next/link";
+import type { ReactNode } from "react";
+import {
+  ArrowRight, ArrowUpRight, Check, X, Building2, HeartPulse, Landmark, ShoppingBag, Truck, GraduationCap,
+  Factory, Plane, Home, Briefcase, Cpu, Store, Stethoscope, HardHat, Leaf, Users,
+} from "lucide-react";
+import { HeroBackdrop, SectionDoodles, conceptsFor, themeFor, type HeroConcept } from "@/components/doodles/TemplateDoodles";
+import { TemplateFaqList } from "@/components/TemplateInteractiveUI";
+import { ReferenceList, WorkCarousel, type WorkCard } from "@/components/labs/LabsBlocks";
+import techLogos from "@/data/techLogos.json";
+import type { SharedData } from "@/types/servicePage";
+
+/**
+ * One template for every keyword page (services, solutions, industries, healthcare, AI,
+ * hire-developers, technologies, regional). Section rhythm follows long-form agency pages:
+ * hero → answers panel → explainer → offerings → delivered work → testimonials → CTA →
+ * how we build (dark) → process → tools → industries → comparison → pricing → models → FAQ (dark).
+ * Case studies, testimonials, hero concepts/backgrounds and default models are common blocks from admin.
+ */
+
+type T = { title: string; text: string };
+const has = <X,>(a?: X[] | null): a is X[] => Array.isArray(a) && a.length > 0;
+const BLUE = "#1C2BFF";
+
+export type LabsFamily =
+  | "services" | "solutions" | "industries" | "healthcare" | "ai-ml" | "ai-platforms"
+  | "hire-developers" | "technologies" | "regional";
+
+const CRUMB: Record<LabsFamily, { label: string; href: string }> = {
+  services: { label: "Services", href: "/services" },
+  "ai-ml": { label: "AI Solutions", href: "/solutions" },
+  solutions: { label: "AI Solutions", href: "/solutions" },
+  industries: { label: "Industries", href: "/industries" },
+  healthcare: { label: "Healthcare", href: "/industries" },
+  "ai-platforms": { label: "AI Platforms", href: "/ai-platforms" },
+  "hire-developers": { label: "Hire Developers", href: "/hire-developers" },
+  technologies: { label: "Technologies", href: "/technologies" },
+  regional: { label: "Rhinon Labs", href: "/about" },
+};
+
+const BG_KEY: Record<LabsFamily, string> = {
+  services: "services", technologies: "services", regional: "services", solutions: "solutions",
+  industries: "industries", healthcare: "healthcare", "ai-ml": "ai", "ai-platforms": "ai", "hire-developers": "dev",
+};
+
+const DEFAULT_MODELS = [
+  { title: "Assessment first", text: "A short paid review that ends in a prioritised plan and a fixed price for the work.", bestFor: "Teams that know something hurts but not exactly what to build." },
+  { title: "Fixed-price build", text: "We build to an agreed scope with dated milestones and weekly demos on staging.", bestFor: "A clear scope you can describe today.", featured: true },
+  { title: "Dedicated engineers", text: "Engineers join your team for ongoing roadmap work, from $23 per hour.", bestFor: "Growing teams without a full-time hire yet." },
+];
+
+const INDUSTRY_ICONS: [RegExp, typeof Building2][] = [
+  [/health|clinic|medical|care|pharma/i, HeartPulse], [/fintech|bank|financ|insur|lend/i, Landmark],
+  [/commerce|retail|d2c|shop/i, ShoppingBag], [/logistic|fleet|transport|supply/i, Truck],
+  [/edu|learn|school/i, GraduationCap], [/manufactur|industrial/i, Factory], [/travel|hospitality|hotel/i, Plane],
+  [/real estate|property|home/i, Home], [/construct|contech|build/i, HardHat], [/saas|software|tech/i, Cpu],
+  [/restaurant|food|grocery/i, Store], [/dental|vet|pet/i, Stethoscope], [/agri|energy|climate/i, Leaf],
+  [/hr|recruit|staff/i, Users], [/legal|professional|agency/i, Briefcase],
+];
+const LOGOS = techLogos as Record<string, string>;
+const FAMILY_TAGS: Record<string, string[]> = {
+  services: ["Product", "Web", "App"], solutions: ["AI", "Automation", "Workflow"], industries: ["Industry", "App", "Platform"],
+  healthcare: ["Healthcare", "App", "Integrations"], ai: ["AI", "Agents", "Platform"], dev: ["Engineering", "Team", "Tools"],
+};
+const conceptFamily = (f: LabsFamily) => ({ "ai-ml": "ai", "ai-platforms": "ai", "hire-developers": "dev", technologies: "services", regional: "services" } as Record<string, string>)[f] ?? f;
+/** A short card headline: the title's tagline after a dash, else the description up to its first clause break. */
+const headlineFor = (title: string, description = "") => {
+  const tagline = title.split(/\s[—–-]\s/)[1];
+  if (tagline) return tagline;
+  const clause = description.split(/\s[—–]\s|(?<=[.!?])\s/)[0];
+  if (clause.length <= 110) return clause.replace(/[.,;:]$/, "");
+  return clause.slice(0, 110).replace(/\s+\S*$/, "") + "…";
+};
+/** Only real custom domains count as a fact; preview hosts do not. */
+const domain = (u?: string) => {
+  try {
+    const h = u ? new URL(u).hostname.replace(/^www\./, "") : "";
+    return /\.(vercel|netlify|herokuapp|pages)\.(app|com|dev)$/.test(h) ? "" : h;
+  } catch { return ""; }
+};
+const TAG_WORDS: [RegExp, string][] = [
+  [/\bsaas\b/i, "SaaS"], [/\b(app|mobile)\b/i, "App"], [/\b(site|web)\b/i, "Web"], [/\bportal\b/i, "Portal"],
+  [/\b(ai|agent)\b/i, "AI"], [/\bplatform\b/i, "Platform"], [/\bcommunity|social\b/i, "Community"], [/\bdesign\b/i, "Design"],
+];
+const shortTags = (text: string) => {
+  const t = TAG_WORDS.filter(([r]) => r.test(text)).map(([, w]) => w);
+  return [...new Set(t.length ? t : ["Design", "Build"])].slice(0, 3);
+};
+
+function workCards(shared: SharedData, family: LabsFamily, concepts?: HeroConcept[]): WorkCard[] {
+  const live: WorkCard[] = (shared.projects ?? []).map((p) => {
+    const facts = (p.stats ?? []).slice(0, 2);
+    if (facts.length < 2 && p.timeline) facts.push({ value: p.timeline, label: "From kick-off to launch" });
+    if (facts.length < 2 && domain(p.liveLink)) facts.push({ value: domain(p.liveLink), label: "Live in production" });
+    const ownProduct = !p.client || /in-house|rhinon labs/i.test(p.client);
+    return {
+      kind: "live", name: ownProduct ? p.title.split(/\s[—–-]\s/)[0] : p.client!, headline: headlineFor(p.title, p.description),
+      category: p.category, image: p.image, href: p.url, facts, tags: shortTags(`${p.tags.join(" ")} ${p.description ?? ""}`),
+    };
+  });
+  const fam = conceptFamily(family);
+  const concept: WorkCard[] = conceptsFor(family, concepts).slice(0, 5).map((c) => ({
+    kind: "concept", name: c.name, headline: c.pitch || `${/^[aeiou]/i.test(c.what) ? "An" : "A"} ${c.what} concept.`,
+    category: c.what.replace(/^\w/, (m) => m.toUpperCase()), image: c.src, facts: c.facts ?? [], tags: FAMILY_TAGS[fam] ?? FAMILY_TAGS.services,
+  }));
+  return [...live, ...concept];
+}
+
+const iconFor = (name: string) => (INDUSTRY_ICONS.find(([r]) => r.test(name))?.[1] ?? Building2);
+const TILE_TINTS = ["#FFF4D6", "#E3F2FF", "#E8F8EE", "#FDE7E4", "#EFE8FF", "#E0F7F4"];
+
+function Eyebrow({ children, dark }: { children: ReactNode; dark?: boolean }) {
+  return (
+    <span className={`inline-flex items-center gap-2 text-xs font-semibold ${dark ? "text-[#8FA6FF]" : "text-[#1C2BFF]"}`}>
+      <span className={`h-px w-6 ${dark ? "bg-[#8FA6FF]" : "bg-[#1C2BFF]"}`} />
+      {children}
+    </span>
+  );
+}
+
+function Head({ eyebrow, title, intro, dark }: { eyebrow: string; title: string; intro?: string; dark?: boolean }) {
+  return (
+    <div className="max-w-3xl space-y-3">
+      <Eyebrow dark={dark}>{eyebrow}</Eyebrow>
+      <h2 className="font-display text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-[-0.03em] leading-tight text-balance">{title}</h2>
+      {intro && <p className={`text-[15px] leading-7 ${dark ? "text-white/70" : "text-[#4A5670]"}`}>{intro}</p>}
+    </div>
+  );
+}
+
+function Section({ id, tone, seed, family, children }: { id: string; tone: "white" | "mist" | "dark"; seed: string; family: string; children: ReactNode }) {
+  const cls = tone === "dark" ? "bg-[#0B0F19] text-white" : tone === "mist" ? "bg-[#F5F7FC] text-[#0B0F19]" : "bg-white text-[#0B0F19]";
+  return (
+    <section id={id} className={`relative overflow-hidden scroll-mt-28 py-16 sm:py-20 ${cls}`}>
+      <SectionDoodles seed={`${seed}-${id}`} palette={themeFor(family)} dark={tone === "dark"} />
+      <div className="relative mx-auto max-w-6xl px-5 sm:px-8 space-y-10">{children}</div>
+    </section>
+  );
+}
+
+function CtaButton({ href = "/schedule-call", children, light }: { href?: string; children: ReactNode; light?: boolean }) {
+  return (
+    <Link href={href} className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${light ? "bg-white text-[#0B0F19] hover:bg-white/90" : "bg-[#1C2BFF] text-white hover:bg-[#1522D9]"}`}>
+      {children} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+    </Link>
+  );
+}
+
+function Callout({ title, text, cta }: { title: string; text?: string; cta?: string }) {
+  return (
+    <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[#E3E8F2] bg-white p-6 shadow-[0_10px_30px_-20px_rgba(26,31,54,0.35)] sm:flex-row sm:items-center sm:justify-between">
+      <div className="space-y-1">
+        <p className="font-display text-base font-bold">{title}</p>
+        {text && <p className="text-sm text-[#4A5670]">{text}</p>}
+      </div>
+      <CtaButton>{cta || "Talk to an engineer"}</CtaButton>
+    </div>
+  );
+}
+
+/** Pull the common keyword-page shape out of service/solution/industry data. */
+function normalize(p: any) {
+  return {
+    slug: p.slug as string,
+    nav: (p.nav as string) || p.hero?.title,
+    hero: p.hero ?? {},
+    answers: (p.answers ?? []) as T[],
+    overview: p.overview as { title: string; paragraphs: string[]; callout?: { title?: string; text?: string; cta?: string } } | undefined,
+    workflow: p.workflow as { title: string; steps: T[] } | undefined,
+    offerings: (p.offerings ?? p.capabilities) as { title: string; intro?: string; items: T[] } | undefined,
+    edge: p.edge as { title: string; items: T[] } | undefined,
+    process: (p.process ?? p.delivery?.stages ?? []) as { title: string; text: string; deliverable?: string }[],
+    tech: (p.tech ?? []) as { name: string }[],
+    industries: (p.industries ?? []) as string[],
+    matrix: p.matrix as { title: string; intro?: string; columns: string[]; rows: string[][] } | undefined,
+    rules: p.rulesAndStandards as { title: string; intro?: string; rows: { rule: string; requirement: string; whatWeBuild: string }[] } | undefined,
+    pricing: p.pricing as { title: string; range?: string; intro?: string; paragraphs?: string[]; factors?: T[] } | undefined,
+    models: (p.models ?? []) as { title: string; text: string; bestFor: string; featured?: boolean }[],
+    faqs: (p.faqs ?? []) as { q: string; a: string }[],
+    finalCta: p.finalCta as { title: string; text?: string; bullets?: string[] } | undefined,
+  };
+}
+
+export default function LabsPageTemplate({ page, shared, family }: { page: any; shared: SharedData; family: LabsFamily }) {
+  const s = normalize(page);
+  const fam = family;
+  const crumb = CRUMB[fam];
+  const blocks = (shared.blocks ?? {}) as {
+    heroConcepts?: HeroConcept[];
+    heroBackgrounds?: Record<string, string>;
+    defaultModels?: typeof DEFAULT_MODELS;
+  };
+  const bg = blocks.heroBackgrounds?.[BG_KEY[fam]] || `/images/backgrounds/${BG_KEY[fam]}.webp`;
+  const models = has(s.models) ? s.models : has(blocks.defaultModels) ? blocks.defaultModels : DEFAULT_MODELS;
+  const wa = `https://wa.me/${shared.contact?.whatsapp ?? ""}`;
+  const founder = shared.founder;
+  const proof = (shared.projects ?? []).flatMap((p) => (p.stats ?? []).slice(0, 1).map((st) => ({ name: p.title, ...st }))).slice(0, 5);
+
+  return (
+    <div className="bg-white font-body text-[#0B0F19]">
+      {/* ── Hero: pastel landscape + concept collage ── */}
+      <section className="relative overflow-hidden border-b border-[#E3E8F2]">
+        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} concepts={blocks.heroConcepts} backgroundImage={bg} />
+        <div className="relative z-10 mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
+          <div className="max-w-xl space-y-6">
+            <nav aria-label="Breadcrumb" className="text-xs text-[#4A5670]">
+              <Link href="/" className="hover:text-[#1C2BFF]">Home</Link> <span aria-hidden="true">/</span>{" "}
+              <Link href={crumb.href} className="hover:text-[#1C2BFF]">{crumb.label}</Link> <span aria-hidden="true">/</span>{" "}
+              <span className="text-[#0B0F19]">{s.nav}</span>
+            </nav>
+            <h1 className="font-display text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] text-balance sm:text-4xl lg:text-[46px]">{s.hero.title}</h1>
+            <p className="text-[15px] leading-7 text-[#4A5670] sm:text-base">{s.hero.intro}</p>
+            <div className="flex flex-wrap items-center gap-4">
+              <CtaButton>{s.hero.ctaLabel || "Book a 30-minute call"}</CtaButton>
+              {(s.hero.ndaNote || s.hero.auditNote) && <span className="text-xs text-[#4A5670]">{s.hero.ndaNote || s.hero.auditNote}</span>}
+            </div>
+            {has(shared.trustBadges) && (
+              <p className="text-xs font-medium text-[#4A5670]">{shared.trustBadges.join("  ·  ")}</p>
+            )}
+          </div>
+          {has(s.hero.pillars) && (
+            <div className="mt-10 grid max-w-3xl gap-3 sm:grid-cols-3">
+              {(s.hero.pillars as T[]).slice(0, 3).map((p) => (
+                <div key={p.title} className="rounded-xl border border-white/70 bg-white/80 p-4 backdrop-blur-sm">
+                  <p className="text-sm font-semibold">{p.title}</p>
+                  <p className="mt-1 text-xs leading-5 text-[#4A5670]">{p.text}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* ── Proof strip: real case-study numbers ── */}
+      {has(proof) && (
+        <section className="border-b border-[#E3E8F2] bg-white py-10">
+          <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-5 sm:px-8 md:grid-cols-5">
+            {proof.map((p) => (
+              <div key={p.name + p.label} className="rounded-2xl border border-[#E3E8F2] p-5">
+                <p className="text-xs font-semibold text-[#4A5670]">{p.name}</p>
+                <p className="mt-3 font-display text-2xl font-extrabold">{p.value}</p>
+                <p className="text-xs text-[#4A5670]">{p.label}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* ── Six answers: one article panel ── */}
+      {has(s.answers) && (
+        <Section id="answers" tone="white" seed={s.slug} family={fam}>
+          <div className="rounded-2xl border border-[#E3E8F2] border-l-4 border-l-[#1C2BFF] bg-white p-6 shadow-[0_20px_50px_-35px_rgba(26,31,54,0.4)] sm:p-10">
+            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-[28px]">{s.nav} at Rhinon Labs, in six answers.</h2>
+            <dl className="mt-8 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+              {s.answers.map((a) => (
+                <div key={a.title}>
+                  <dt className="font-display text-base font-bold">{a.title}</dt>
+                  <dd className="mt-1 text-sm leading-6 text-[#4A5670]">{a.text}</dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-8 flex flex-col gap-5 border-t border-[#E3E8F2] pt-6 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex flex-wrap gap-3">
+                <CtaButton>Get my quote</CtaButton>
+                <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#E3E8F2] px-5 py-2.5 text-sm font-semibold hover:border-[#1C2BFF]">Chat on WhatsApp</a>
+              </div>
+              {founder?.name && (
+                <div className="flex items-center gap-3">
+                  {founder.photo ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={founder.photo} alt={founder.name} className="h-11 w-11 rounded-full object-cover" />
+                  ) : (
+                    <span className="grid h-11 w-11 place-items-center rounded-full bg-[#E3E8FF] font-bold">{founder.name[0]}</span>
+                  )}
+                  <div className="text-sm">
+                    <p className="font-semibold">{founder.name}</p>
+                    <p className="text-xs text-[#4A5670]">{founder.role}</p>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </Section>
+      )}
+
+      {/* ── Explainer: long-form text + callout ── */}
+      {s.overview && (
+        <Section id="overview" tone="mist" seed={s.slug} family={fam}>
+          <div className="max-w-3xl space-y-5">
+            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.overview.title}</h2>
+            {s.overview.paragraphs.map((t, i) => (
+              <p key={i} className={`text-[15px] leading-7 ${i === 0 ? "font-medium text-[#0B0F19]" : "text-[#4A5670]"}`}>{t}</p>
+            ))}
+          </div>
+          {s.overview.callout?.title && <Callout title={s.overview.callout.title} text={s.overview.callout.text} cta={s.overview.callout.cta} />}
+        </Section>
+      )}
+
+      {/* ── Offerings grid ── */}
+      {s.offerings && has(s.offerings.items) && (
+        <Section id="offerings" tone="white" seed={s.slug} family={fam}>
+          <Head eyebrow={crumb.label} title={s.offerings.title} intro={s.offerings.intro} />
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {s.offerings.items.map((o, i) => (
+              <div key={o.title} className="rounded-2xl border border-[#E3E8F2] bg-white p-6 transition-shadow hover:shadow-[0_20px_40px_-28px_rgba(26,31,54,0.45)]">
+                <span className="grid h-9 w-9 place-items-center rounded-lg text-sm font-bold text-white" style={{ background: BLUE }}>{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-4 font-display text-lg font-bold leading-snug">{o.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#4A5670]">{o.text}</p>
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
+
+      {/* ── Delivered work (common) ── */}
+      <Section id="work" tone="mist" seed={s.slug} family={fam}>
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <Head
+            eyebrow="Delivered work"
+            title="Products we have built, and the ones we are designing."
+            intro={`Live products with a full case study behind each, plus product concepts our team designs. It is the clearest way to judge a ${s.nav.toLowerCase()} partner.`}
+          />
+          <Link href="/case-studies" className="inline-flex items-center gap-1 text-sm font-semibold text-[#1C2BFF]">View portfolio <ArrowRight className="h-4 w-4" /></Link>
+        </div>
+        <WorkCarousel cards={workCards(shared, fam, blocks.heroConcepts)} />
+      </Section>
+
+      {/* ── Client references (common) ── */}
+      {has(shared.testimonials) && (
+        <Section id="references" tone="white" seed={s.slug} family={fam}>
+          <Head eyebrow="Client references" title="Signed references from the teams we built for." intro="Each reference is published with the client's permission and can be read in full." />
+          <ReferenceList items={shared.testimonials} />
+        </Section>
+      )}
+
+      {/* ── Mid-page CTA band ── */}
+      <section className="bg-white py-10">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="flex flex-col gap-5 rounded-2xl bg-gradient-to-r from-[#0E1A5C] via-[#1C2BFF] to-[#3B4BFF] p-8 text-white sm:flex-row sm:items-center sm:justify-between">
+            <div className="max-w-xl space-y-2">
+              <p className="font-display text-xl font-extrabold sm:text-2xl">Find out what your {s.nav.toLowerCase()} project would cost.</p>
+              <p className="text-sm text-white/80">Tell us what you are building. An engineer replies within one working day with a fixed price after a 30-minute call.</p>
+            </div>
+            <div className="flex flex-col gap-2">
+              <CtaButton light>Get my fixed-price quote</CtaButton>
+              <a href={wa} target="_blank" rel="noopener noreferrer" className="text-center text-xs font-semibold text-white/85 hover:text-white">Chat on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── How we build: dark timeline + side panel ── */}
+      {s.workflow && has(s.workflow.steps) && (
+        <Section id="how" tone="dark" seed={s.slug} family={fam}>
+          <Head dark eyebrow="How we build" title={s.workflow.title} />
+          <div className="grid items-start gap-10 lg:grid-cols-[1.4fr_1fr]">
+            <ol>
+              {s.workflow.steps.map((st, i, all) => (
+                <li key={st.title} className="relative pb-9 pl-14 last:pb-0">
+                  {i < all.length - 1 && <span aria-hidden="true" className="absolute bottom-0 left-[17px] top-10 w-px bg-white/15" />}
+                  <span className="absolute left-0 top-0 grid h-9 w-9 place-items-center rounded-full border border-white/25 text-xs font-bold text-[#8FA6FF]">{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="pt-1 font-display text-lg font-bold">{st.title}</h3>
+                  <p className="mt-1.5 max-w-xl text-sm leading-6 text-white/65">{st.text}</p>
+                </li>
+              ))}
+            </ol>
+            {s.edge && has(s.edge.items) && (
+              <aside className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
+                <p className="font-display text-lg font-bold">{s.edge.title}</p>
+                <ul className="mt-4 space-y-4">
+                  {s.edge.items.map((e) => (
+                    <li key={e.title} className="text-sm leading-6 text-white/70">
+                      <span className="font-semibold text-white">{e.title}.</span> {e.text}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-6"><CtaButton light>Ask us how we build</CtaButton></div>
+              </aside>
+            )}
+          </div>
+        </Section>
+      )}
+
+      {/* ── Process stages with deliverables ── */}
+      {has(s.process) && (
+        <Section id="process" tone="mist" seed={s.slug} family={fam}>
+          <Head eyebrow="Our process" title={`${s.process.length} stages, from the first call to a release you trust.`} intro="Each stage ends with something running that you can check, not a slide deck." />
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {s.process.map((p, i) => (
+              <div key={p.title} className="flex flex-col rounded-2xl border border-[#E3E8F2] bg-white p-5">
+                <span className="grid h-7 w-7 place-items-center rounded-full bg-[#1C2BFF] text-[11px] font-bold text-white">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-4 font-display text-lg font-bold">{p.title}</h3>
+                <p className="mt-2 flex-1 text-sm leading-6 text-[#4A5670]">{p.text}</p>
+                {p.deliverable && (
+                  <p className="mt-4 border-t border-[#E3E8F2] pt-3 text-xs text-[#4A5670]">You get<br /><b className="text-[#0B0F19]">{p.deliverable}</b></p>
+                )}
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
+
+      {/* ── Tools grid ── */}
+      {has(s.tech) && (
+        <Section id="tech" tone="white" seed={s.slug} family={fam}>
+          <div className="mx-auto max-w-3xl space-y-3 text-center">
+            <Eyebrow>Technology</Eyebrow>
+            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">The tools we work with.</h2>
+          </div>
+          <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-3">
+            {s.tech.map((t, i) => {
+              const logo = LOGOS[t.name];
+              return (
+                <div key={t.name} className="flex h-[108px] w-[120px] flex-col items-center justify-center gap-2.5 rounded-xl px-2 text-center" style={{ background: TILE_TINTS[i % TILE_TINTS.length] }}>
+                  {logo ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={logo} alt="" loading="lazy" className="h-9 w-9 object-contain" />
+                  ) : (
+                    <span className="grid h-9 w-9 place-items-center rounded-lg bg-[#0B0F19] font-display text-[13px] font-extrabold text-white">
+                      {t.name.split(/[\s.-]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase()}
+                    </span>
+                  )}
+                  <span className="text-[11px] font-semibold leading-tight text-[#0B0F19]">{t.name}</span>
+                </div>
+              );
+            })}
+          </div>
+        </Section>
+      )}
+
+      {/* ── Industries tiles ── */}
+      {has(s.industries) && (
+        <Section id="industries" tone="white" seed={s.slug} family={fam}>
+          <Head eyebrow="Industries" title={`${s.nav} for the sectors we know.`} />
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+            {s.industries.map((name) => {
+              const Icon = iconFor(name);
+              return (
+                <Link key={name} href="/industries" className="flex flex-col items-center gap-3 rounded-2xl border border-[#E3E8F2] bg-white p-6 text-center transition-shadow hover:shadow-[0_18px_40px_-28px_rgba(26,31,54,0.45)]">
+                  <Icon className="h-7 w-7 text-[#0B0F19]" strokeWidth={1.5} aria-hidden="true" />
+                  <span className="font-display text-base font-bold">{name}</span>
+                </Link>
+              );
+            })}
+            <Link href="/industries" className="flex items-center justify-center rounded-2xl border border-dashed border-[#CBD5E1] p-6 font-display text-base font-bold text-[#1C2BFF]">More industries</Link>
+          </div>
+        </Section>
+      )}
+
+      {/* ── Comparison table ── */}
+      {s.matrix && has(s.matrix.rows) && (
+        <Section id="compare" tone="white" seed={s.slug} family={fam}>
+          <Head eyebrow="Why it matters" title={s.matrix.title} intro={s.matrix.intro} />
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[640px] border-separate border-spacing-0 text-sm">
+              <thead>
+                <tr>
+                  <th className="w-[22%] p-3 text-left text-xs font-semibold text-[#4A5670]">{s.matrix.columns?.[0] ?? "On"}</th>
+                  <th className="w-[36%] p-3 text-left text-xs font-semibold text-[#4A5670]">{s.matrix.columns?.[1] ?? "The usual way"}</th>
+                  <th className="w-[42%] rounded-t-xl bg-[#1C2BFF] p-3 text-left text-xs font-semibold text-white">{s.matrix.columns?.[2] ?? "Rhinon Labs"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {s.matrix.rows.map((r, i) => (
+                  <tr key={i}>
+                    <td className="border-t border-[#E3E8F2] p-3 font-display font-bold">{r[0]}</td>
+                    <td className="border-t border-[#E3E8F2] p-3 text-[#4A5670]"><X className="mr-2 inline h-3.5 w-3.5 text-[#E5484D]" aria-hidden="true" />{r[1]}</td>
+                    <td className={`border-x border-t border-[#1C2BFF]/25 bg-[#F3F5FF] p-3 ${i === s.matrix!.rows.length - 1 ? "rounded-b-xl border-b" : ""}`}><Check className="mr-2 inline h-3.5 w-3.5 text-[#1C2BFF]" aria-hidden="true" />{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Section>
+      )}
+
+      {/* ── Rules and standards (regulated pages) ── */}
+      {s.rules && has(s.rules.rows) && (
+        <Section id="rules" tone="mist" seed={s.slug} family={fam}>
+          <Head eyebrow="Rules and standards" title={s.rules.title} intro={s.rules.intro} />
+          <div className="overflow-x-auto rounded-2xl border border-[#E3E8F2] bg-white">
+            <table className="w-full min-w-[640px] text-sm">
+              <thead className="bg-[#F5F7FC] text-left text-xs text-[#4A5670]">
+                <tr><th className="p-4">Rule</th><th className="p-4">What it asks for</th><th className="p-4">What we build</th></tr>
+              </thead>
+              <tbody>
+                {s.rules.rows.map((r) => (
+                  <tr key={r.rule} className="border-t border-[#E3E8F2] align-top">
+                    <td className="p-4 font-semibold">{r.rule}</td><td className="p-4 text-[#4A5670]">{r.requirement}</td><td className="p-4 text-[#4A5670]">{r.whatWeBuild}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Section>
+      )}
+
+      {/* ── Pricing: text + quote box + factors ── */}
+      {s.pricing && (
+        <Section id="pricing" tone="mist" seed={s.slug} family={fam}>
+          <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr]">
+            <div className="space-y-4">
+              <Eyebrow>Pricing</Eyebrow>
+              <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.pricing.title}</h2>
+              {s.pricing.range && <p className="font-display text-lg font-bold text-[#1C2BFF]">{s.pricing.range}</p>}
+              {s.pricing.intro && <p className="text-[15px] font-medium leading-7">{s.pricing.intro}</p>}
+              {(s.pricing.paragraphs ?? []).map((t, i) => <p key={i} className="text-[15px] leading-7 text-[#4A5670]">{t}</p>)}
+            </div>
+            <div className="self-start rounded-2xl border-l-4 border-[#1C2BFF] bg-white p-6 shadow-[0_20px_50px_-35px_rgba(26,31,54,0.45)]">
+              <p className="font-display text-lg font-bold">Need an exact figure?</p>
+              <p className="mt-2 text-sm leading-6 text-[#4A5670]">A 30-minute call with an engineer, then a written scope, one fixed price and a release date.</p>
+              <div className="mt-5 flex flex-col gap-2">
+                <CtaButton>Get my fixed-price quote</CtaButton>
+                <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full border border-[#E3E8F2] px-5 py-2.5 text-center text-sm font-semibold text-[#128C4A]">Chat on WhatsApp</a>
+              </div>
+            </div>
+          </div>
+          {has(s.pricing.factors) && (
+            <div className="grid gap-x-8 gap-y-6 border-t border-[#E3E8F2] pt-8 sm:grid-cols-2 lg:grid-cols-3">
+              {s.pricing.factors.map((f) => (
+                <div key={f.title} className="border-b border-[#E3E8F2] pb-5">
+                  <p className="font-display text-base font-bold">{f.title}</p>
+                  <p className="mt-1 text-sm leading-6 text-[#4A5670]">{f.text}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </Section>
+      )}
+
+      {/* ── Engagement models ── */}
+      <Section id="models" tone="white" seed={s.slug} family={fam}>
+        <Head eyebrow="Ways to work together" title={`Three ways to start with our ${s.nav} team.`} intro="Pick by how clear the problem is. Most clients start with the assessment." />
+        <div className="grid gap-5 md:grid-cols-3">
+          {models.slice(0, 3).map((m) => (
+            <div key={m.title} className={`relative flex flex-col rounded-2xl p-6 ${m.featured ? "border-2 border-[#1C2BFF] shadow-[0_24px_50px_-30px_rgba(28,43,255,0.55)]" : "border border-[#E3E8F2]"}`}>
+              {m.featured && <span className="absolute -top-3 left-6 rounded-full bg-[#1C2BFF] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-white">Most chosen</span>}
+              <h3 className="font-display text-xl font-bold">{m.title}</h3>
+              <p className="mt-2 flex-1 text-sm leading-6 text-[#4A5670]">{m.text}</p>
+              <p className="mt-5 text-[10px] font-semibold uppercase tracking-wider text-[#1C2BFF]">Best for</p>
+              <p className="mt-1 text-sm font-semibold">{m.bestFor}</p>
+              <div className="mt-5">
+                {m.featured ? <CtaButton>Get my fixed-price quote</CtaButton> : <Link href="/schedule-call" className="inline-flex items-center gap-1 text-sm font-semibold text-[#1C2BFF]">Talk to us <ArrowRight className="h-4 w-4" /></Link>}
+              </div>
+            </div>
+          ))}
+        </div>
+      </Section>
+
+      {/* ── FAQ (dark) ── */}
+      {has(s.faqs) && (
+        <Section id="faqs" tone="dark" seed={s.slug} family={fam}>
+          <Head dark eyebrow="FAQs" title="Frequently asked questions." />
+          <TemplateFaqList items={s.faqs} dark />
+        </Section>
+      )}
+
+      {/* ── Final CTA + offices ── */}
+      <section className="bg-[#F5F7FC] py-16">
+        <div className="mx-auto grid max-w-6xl gap-8 px-5 sm:px-8 lg:grid-cols-[1.3fr_1fr]">
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.finalCta?.title || `Start your ${s.nav} project.`}</h2>
+            {s.finalCta?.text && <p className="text-[15px] leading-7 text-[#4A5670]">{s.finalCta.text}</p>}
+            {has(s.finalCta?.bullets) && (
+              <ul className="space-y-2">
+                {s.finalCta!.bullets!.map((b) => (
+                  <li key={b} className="flex items-start gap-2 text-sm"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#1C2BFF]" aria-hidden="true" />{b}</li>
+                ))}
+              </ul>
+            )}
+            <CtaButton>Book a 30-minute call</CtaButton>
+          </div>
+          {has(shared.offices) && (
+            <div className="grid gap-3">
+              {shared.offices.map((o) => (
+                <div key={o.city} className="rounded-xl border border-[#E3E8F2] bg-white p-4 text-sm">
+                  <p className="font-semibold">{o.city}</p>
+                  <p className="text-xs text-[#4A5670]">{o.address}</p>
+                  <p className="mt-1 text-xs text-[#1C2BFF]">{o.phone} · {o.email}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
+    </div>
+  );
+}

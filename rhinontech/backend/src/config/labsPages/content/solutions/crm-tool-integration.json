@@ -1,0 +1,350 @@
+{
+  "n": 63,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "crm-tool-integration",
+  "nav": "CRM and Tool Integration",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "CRM Software Platform Integration and Automation | Rhinon Labs",
+    "metaDesc": "Salesforce, HubSpot and Zoho CRM integration with your accounting, support and ops tools. Field mapping, sync logs and approval gates for SMB and SaaS teams."
+  },
+  "hero": {
+    "title": "Salesforce Implementation Services, Plus the Integrations Around It",
+    "intro": "Your CRM is only as good as the data that reaches it. We set up Salesforce, HubSpot or Zoho. Then we link it to your billing, support and ops tools through CRM API integration that logs every sync. Your reps stop copying invoice numbers between tabs. Finance stops asking sales which deals actually closed.",
+    "ctaLabel": "Fix My CRM Data Flow",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One record per customer",
+        "text": "We agree the system of record for each field before writing any sync code, so two tools never fight over the same phone number."
+      },
+      {
+        "title": "Every sync is logged",
+        "text": "Each push and pull lands in a sync log with the payload, the result and a retry button."
+      },
+      {
+        "title": "People approve the risky writes",
+        "text": "Bulk updates, merges and deletes pause at an approval gate until someone on your team confirms them."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a set-up CRM, a field map you can read and working syncs to the tools you name. An admin screen shows sync health and failed records."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Sales-led SMBs and SaaS companies whose CRM, accounting and support tools have drifted apart. Also teams whose ops person spends Fridays reconciling spreadsheets."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single two-way sync between a CRM and one other tool usually takes 2 to 4 weeks. A full Salesforce rollout with four or five integrations is closer to 8 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "You get a lead engineer who owns the field map, one or two integration engineers, and a QA engineer who tests with copies of your real records."
+    },
+    {
+      "title": "Ownership",
+      "text": "Your CRM org, integration code, middleware accounts and credentials stay in your name. We work through admin seats you grant and revoke."
+    },
+    {
+      "title": "Integrations",
+      "text": "We work with Salesforce, HubSpot, Zoho CRM and Pipedrive on the CRM side. On the other side we link QuickBooks, Xero, Tally, Stripe, Zendesk, Intercom, Slack and Google Workspace."
+    }
+  ],
+  "overview": {
+    "title": "The List of CRM Software We Work With, and What Breaks Between Them",
+    "paragraphs": [
+      "Our working list of CRM software is short on purpose: Salesforce, HubSpot, Zoho CRM and Pipedrive cover most of the teams we talk to. Each has a decent API, a webhook or event system, and admin tooling we can configure without custom code for every change. If you run something else, such as Freshsales or a homegrown CRM on PostgreSQL, we start by reading its API docs and rate limits before we promise anything.",
+      "The tool is rarely the problem. What breaks is the space between tools. A deal closes in HubSpot, but the invoice in Xero carries a different company name. A support ticket in Zendesk has no link to the account owner. CRM automation fixes this only when the matching rules are written down: which ID joins two records, which tool wins on conflict, and what happens when a record fails validation at 2 a.m.",
+      "So the first deliverable is a field map, not code. It lists every object and field that moves, the direction, the transform, and the owner. Your sales ops lead signs it off. Everything we build after that is traceable back to a line in that document.",
+      "A CRM is only as useful as the data inside it, and most of that data lives somewhere else: invoices in the accounting system, tickets in the helpdesk, usage in the product database. Sales sees an account as healthy while finance sees three overdue invoices. Our Salesforce, HubSpot and Zoho CRM integration work brings those signals together with mapped fields, sync rules and a log of every record that failed to sync."
+    ],
+    "callout": {
+      "title": "CRM data out of date?",
+      "text": "Book a call and tell us which systems your CRM should read from; we will outline the sync design.",
+      "cta": "Plan my CRM sync"
+    }
+  },
+  "workflow": {
+    "title": "How a Sync Moves a Record",
+    "steps": [
+      {
+        "title": "Event fires",
+        "text": "A deal stage change, a paid invoice or a new ticket triggers a webhook or a scheduled pull."
+      },
+      {
+        "title": "Match and transform",
+        "text": "The integration finds the matching record by external ID, applies the field map and checks required fields."
+      },
+      {
+        "title": "Write or hold",
+        "text": "Routine updates write straight through. Merges, owner changes and bulk edits wait in an approval queue."
+      },
+      {
+        "title": "Log and alert",
+        "text": "The result goes to the sync log. Failures post to a Slack channel with a link to retry or fix the record."
+      }
+    ],
+    "banner": {
+      "text": "Bring a list of the tools your team switches between every day. We will sketch the field map with you on the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "CRM Integration Services",
+    "items": [
+      {
+        "title": "Salesforce Setup and Data Migration",
+        "text": "We configure objects, page layouts, validation rules and Flows, then migrate accounts, contacts and open opportunities from your old tool or spreadsheets. Duplicates are flagged for review before import, not deleted silently."
+      },
+      {
+        "title": "Zoho CRM Integration for Sales and Support Teams",
+        "text": "We connect Zoho CRM to Zoho Desk, Books or non-Zoho tools through its REST API and webhooks. Custom Deluge functions are kept in version control so changes are reviewed like any other code."
+      },
+      {
+        "title": "CRM and Accounting Integration",
+        "text": "Closed-won deals create customers and draft invoices in QuickBooks, Xero or Tally, and payment status flows back to the account record. Finance reviews drafts before they post, so no invoice goes out on a sales rep's typo."
+      },
+      {
+        "title": "Sync CRM With Business Tools Your Team Already Uses",
+        "text": "Support tickets, product usage events, calendar meetings and Slack alerts all attach to the right account. Reps see the last ticket and the last invoice on the same screen."
+      },
+      {
+        "title": "Custom CRM API Integration Middleware",
+        "text": "When native connectors fall short, we write a small Node.js or Python service that moves records with retries, rate-limit backoff and an audit trail. It runs in your AWS account."
+      },
+      {
+        "title": "CRM Automation With AI Assists",
+        "text": "We add assists that draft follow-up emails, summarize call notes into the opportunity, and score inbound leads against rules you set. Drafts wait for a rep to send them, and every AI action is logged."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Your CRM Numbers Never Match Finance",
+    "items": [
+      {
+        "title": "Field map first",
+        "text": "You get a signed-off document of every field that moves before a single sync runs in production."
+      },
+      {
+        "title": "Sandbox before production",
+        "text": "Every integration runs against a Salesforce sandbox or HubSpot test portal with copied data before it touches live records."
+      },
+      {
+        "title": "Replay, not re-entry",
+        "text": "Failed syncs can be replayed from the log after a fix, so nobody retypes records."
+      },
+      {
+        "title": "No lock-in to us",
+        "text": "Middleware lives in your cloud account with a README and runbook. Your next admin can maintain it."
+      },
+      {
+        "title": "Connectors where they fit",
+        "text": "If n8n, Make or Zapier handles a flow cleanly, we use it and say so. Custom code is for the flows that need it."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We sit with sales ops and finance, list every tool, and watch how a deal turns into an invoice today.",
+      "deliverable": "Tool inventory and current-state flow diagram"
+    },
+    {
+      "title": "Field mapping",
+      "text": "We write the field map, pick the system of record per field, and agree conflict rules.",
+      "deliverable": "Signed-off field map"
+    },
+    {
+      "title": "Build in sandbox",
+      "text": "We build syncs against sandboxes with copied records and show them in weekly demos.",
+      "deliverable": "Working syncs on staging and test report"
+    },
+    {
+      "title": "Backfill and cutover",
+      "text": "We backfill historical records in batches, reconcile counts, then switch live syncs on.",
+      "deliverable": "Reconciliation report and cutover checklist"
+    },
+    {
+      "title": "Support",
+      "text": "We watch the sync log for the first weeks and fix edge cases as real data arrives.",
+      "deliverable": "Runbook and monthly sync health summary"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Salesforce"
+    },
+    {
+      "name": "HubSpot"
+    },
+    {
+      "name": "Zoho CRM"
+    },
+    {
+      "name": "Pipedrive"
+    },
+    {
+      "name": "QuickBooks Online"
+    },
+    {
+      "name": "Xero"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Zendesk"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS Lambda"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "Professional services"
+  ],
+  "pricing": {
+    "title": "What CRM Integration Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "We price each sync or automation as its own scoped piece of work, so you can start with the one that hurts most.",
+    "paragraphs": [
+      "A one-way push from your CRM into Slack sits at the low end. A two-way CRM and accounting sync with historical backfill, conflict rules and an approval queue sits toward the top. A full Salesforce implementation with several integrations is quoted as a fixed-scope build after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Direction of sync",
+        "text": "One-way pushes are simpler than two-way syncs that need conflict rules."
+      },
+      {
+        "title": "Data quality",
+        "text": "Duplicate accounts and missing IDs add cleanup and matching work before backfill."
+      },
+      {
+        "title": "API limits",
+        "text": "Tight rate limits or missing webhooks mean batching, queues and scheduled pulls."
+      },
+      {
+        "title": "Number of objects",
+        "text": "Syncing deals alone is smaller than syncing deals, line items, contacts and payments."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we pick Salesforce, HubSpot or Zoho?",
+      "a": "Pick the one your team will keep clean. HubSpot suits marketing-led teams, Salesforce suits complex sales processes with custom objects, and Zoho suits cost-conscious teams already using Zoho apps. We help you compare against your real workflows in discovery."
+    },
+    {
+      "q": "Can you fix our existing CRM instead of replacing it?",
+      "a": "Yes, most projects start that way. We audit fields, automations and duplicates, then clean up before adding integrations."
+    },
+    {
+      "q": "What happens when a sync fails?",
+      "a": "The record lands in a failed queue with the error and payload. Your team gets a Slack alert and can retry after fixing the data."
+    },
+    {
+      "q": "Do you use Zapier or write custom code?",
+      "a": "Both, depending on the flow. Simple triggers fit Zapier, Make or n8n. High-volume or two-way syncs with conflict rules get custom middleware."
+    },
+    {
+      "q": "How do you handle customer data during the project?",
+      "a": "We work in sandboxes with copied data where possible, use role-based access to your tools, and encrypt credentials at rest. The data handling scope is agreed in writing before we start."
+    },
+    {
+      "q": "Will AI write directly into our CRM?",
+      "a": "Only for low-risk fields you approve, like a call summary. Anything that changes owners, stages or amounts waits for a person to confirm."
+    }
+  ],
+  "relatedSlugs": [
+    "operations-automation",
+    "business-kpi-dashboard",
+    "ai-email-assistant",
+    "client-portal"
+  ],
+  "finalCta": {
+    "title": "Get Your CRM and Tools Agreeing With Each Other",
+    "text": "Tell us which tools your team copies data between. We will map the first sync with you and quote it as a fixed piece of work.",
+    "bullets": [
+      "Field map reviewed on the first call",
+      "Syncs built in a sandbox before production",
+      "Code and accounts stay in your name"
+    ]
+  },
+  "matrix": {
+    "title": "CRM Integration: Marketplace Apps or Custom-Built Sync",
+    "intro": "Marketplace connectors cover common cases; custom sync handles your own fields and rules.",
+    "columns": [
+      "On",
+      "Marketplace connector apps",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Monthly app fees stacking up per connector",
+        "Fixed price per integration, no per-record charges"
+      ],
+      [
+        "Field mapping",
+        "Standard fields only",
+        "Custom objects and fields mapped as your data requires"
+      ],
+      [
+        "Direction",
+        "Often one-way",
+        "Two-way sync with rules for which system wins"
+      ],
+      [
+        "Duplicates",
+        "Created when matching fails",
+        "Matching on email, domain and ID, with merge review"
+      ],
+      [
+        "Visibility",
+        "Failures hidden in the app's logs",
+        "Sync log and alert for each failed record"
+      ],
+      [
+        "Ownership",
+        "Connector tied to the vendor",
+        "You own the code, API credentials and documentation"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "CRM data audit",
+      "text": "We review your objects, fields and sources and write a sync plan with an estimate.",
+      "bestFor": "Teams with messy CRM data",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price CRM integration",
+      "text": "Mapped two-way sync with accounting, support or product data at a fixed scope.",
+      "bestFor": "Sales and ops teams ready to connect systems",
+      "featured": true
+    },
+    {
+      "title": "Dedicated CRM engineers",
+      "text": "Engineers from $23 per hour for custom objects, automations and reports.",
+      "bestFor": "Teams running Salesforce or HubSpot long-term",
+      "featured": false
+    }
+  ]
+}

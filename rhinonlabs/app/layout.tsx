@@ -9,6 +9,7 @@ import { Navbar } from "@/components/Common/Header/Navbar";
 import StructuredData from "@/components/Common/SEO/StructuredData";
 import { PageviewTracker } from "@/components/Common/Analytics/PageviewTracker";
 import { GoogleAnalytics } from "@/components/Common/Analytics/GoogleAnalytics";
+import Script from "next/script";
 import RhinonChatLoader from "@/components/RhinonChat";
 
 // const geistSans = Geist({
@@ -123,17 +124,14 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
+        {/* Preconnect & dns-prefetch to eliminate third-party connection latency */}
+        <link rel="preconnect" href="https://api.rhinontech.in" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://api.rhinontech.in" />
         {/* The hero background (.site-bg in globals.css) is the largest element on
             most pages; fetch the right size first instead of discovering it late. */}
-        <link rel="preload" as="image" type="image/avif" href="/images/background/background-960.avif" media="(max-width: 767px)" fetchPriority="high" />
-        <link rel="preload" as="image" type="image/avif" href="/images/background/background-1920.avif" media="(min-width: 768px)" fetchPriority="high" />
-        {/* Rhinon Analytics Tracking */}
-        <script
-          async
-          defer
-          src="https://api.rhinontech.in/t.js"
-          data-key="rt_50d801ebcd1cae883a7c45e8"
-        />
+        {/* <link rel="preload" as="image" type="image/avif" href="/images/background/background-960.avif" media="(max-width: 767px)" fetchPriority="high" />
+        <link rel="preload" as="image" type="image/avif" href="/images/background/background-1920.avif" media="(min-width: 768px)" fetchPriority="high" /> */}
+        {/* Audit H-08: Kept PageviewTracker as the single first-party tracker alongside GA4; removed redundant third-party t.js injection */}
       </head>
       <body
         className={`${inter.variable} ${instrumentSerif.variable} ${mulish.variable} relative font-sans antialiased text-foreground bg-background`}

@@ -1,0 +1,335 @@
+{
+  "n": 76,
+  "type": "industry",
+  "category": null,
+  "slug": "agriculture-software-development",
+  "nav": "Agriculture Software Development",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Agriculture Software Development Company | Rhinon Labs",
+    "metaDesc": "Farm management, field data capture, input tracking and buyer traceability software for agritech startups, co-ops and agribusinesses that need offline field apps."
+  },
+  "hero": {
+    "title": "Agriculture Software Development Services for Farms, Co-ops and Agritech",
+    "intro": "Field staff work where the signal drops. Agronomists need plot history they can trust. We build farm records, scouting apps and supply tracking tools. They sync when a phone finds coverage. We plan agriculture software integration with weather feeds, soil labs and buyer systems before the first screen.",
+    "ctaLabel": "Plan My Farm App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Offline-first field apps",
+        "text": "Scouting notes, photos and GPS pins save on the device and upload once the phone reconnects."
+      },
+      {
+        "title": "Plot-level records",
+        "text": "Every spray, sowing date and harvest weight is tied to a field boundary, not a spreadsheet tab."
+      },
+      {
+        "title": "Traceable lots",
+        "text": "Harvest batches carry their input history through grading, storage and dispatch to the buyer."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a working farm app. It has field maps, activity logs and stock of seed and chemicals. It also has reports your agronomists and buyers read."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Agritech startups, farmer groups, input retailers and processors who have outgrown paper registers and WhatsApp photo threads."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release usually ships in 4 to 10 weeks. One example is a scouting app plus a manager dashboard."
+    },
+    {
+      "title": "Team",
+      "text": "A product engineer and a mobile developer who knows offline sync. A backend developer handles map queries in PostGIS."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and farm data model from day one."
+    },
+    {
+      "title": "Data sources",
+      "text": "We connect weather APIs, satellite crop-health maps such as NDVI, soil test reports, weighbridge exports and mandi or commodity price feeds, where available."
+    }
+  ],
+  "overview": {
+    "title": "Custom Agriculture Software Built Around the Crop Calendar",
+    "paragraphs": [
+      "Off-the-shelf farm tools assume one crop, one owner and a laptop in the office. Real operations run contract farming across hundreds of smallholders, mixed crops per season and field officers who log visits on low-end Android phones. Custom software lets you model your own unit of work, whether that is a plot, a grower, a greenhouse bay or a cold store chamber, and attach the right activities to it.",
+      "We start from the crop calendar. Sowing, irrigation, scouting, spraying, harvest and dispatch each become a screen with the fields your staff fill today on paper. Pre-harvest intervals, chemical stock levels and pending advances to growers become checks the system runs, so a manager sees a warning before a non-compliant lot leaves the farm gate.",
+      "Before we estimate, we agree on what has to work without connectivity, which languages field staff need, and which outside systems the data has to reach. Those three answers drive most of the architecture and most of the cost. In our experience the best agriculture solutions are narrow tools that field officers open every day.",
+      "A field officer visiting forty smallholders in a day has no use for a form that needs signal to submit. The data entry that matters happens at the edge of a plot: crop stage, pest sighting, input applied, photo of a leaf. We build offline-first scouting and farm record apps that store everything locally and sync when coverage returns, with conflict rules for when two people edit the same plot. Back at the office, agronomists see plot history on a map and co-ops can trace a delivered lot to its source farms."
+    ],
+    "callout": {
+      "title": "Field data arriving late or not at all?",
+      "text": "Book a call and we will review how your officers capture and sync plot records.",
+      "cta": "Review field capture"
+    }
+  },
+  "workflow": {
+    "title": "From field visit to buyer report",
+    "steps": [
+      {
+        "title": "Capture in the field",
+        "text": "Officers record pest sightings, crop stage and photos against a mapped plot, even with no signal."
+      },
+      {
+        "title": "Sync and validate",
+        "text": "The server merges offline edits, flags conflicting entries and checks spray records against withholding periods."
+      },
+      {
+        "title": "Plan inputs and labour",
+        "text": "Managers see which plots need visits, fertiliser or harvest crews this week and assign them."
+      },
+      {
+        "title": "Trace the lot",
+        "text": "Harvested weights become batches linked to their plots and inputs, ready for a buyer or certifier export."
+      }
+    ],
+    "banner": {
+      "text": "Bring a sample register or a photo of your field form and we will map it to screens in the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Agriculture Process Automation and Farm Software We Build",
+    "items": [
+      {
+        "title": "Agriculture Software for Startups Testing a Farm Model",
+        "text": "Agritech founders often need a grower onboarding app and a simple dashboard to prove a sourcing or advisory model. We scope that narrowly so you can put it in front of growers in one season, then extend it with credit or marketplace features once the model holds."
+      },
+      {
+        "title": "Field Scouting and Crop Advisory Apps",
+        "text": "Android-first apps in React Native or Flutter with offline storage, local-language forms, image capture and GPS plot boundaries. Agronomists review submissions and push advisories back to growers."
+      },
+      {
+        "title": "Input Inventory and Grower Ledger",
+        "text": "Track seed, fertiliser and crop protection stock across depots, record issues to growers on credit, and settle against harvest purchases. Each ledger line links back to a plot and season."
+      },
+      {
+        "title": "Harvest, Grading and Traceability",
+        "text": "Weighbridge and grading entries create lots that carry their input history. Exports suit buyer audits and retailer traceability requests without retyping."
+      },
+      {
+        "title": "Agriculture Software Development Cost Planning",
+        "text": "Cost depends on offline sync depth, the number of grower and staff roles, map features, and integrations. We give a fixed estimate after a Discovery Workshop, and the fee is credited to the build."
+      },
+      {
+        "title": "Agriculture Software Development in India for Global Agribusiness",
+        "text": "Our India-based team works across US, UK and UAE hours, and we know the realities of Indian smallholder sourcing such as FPO structures, regional languages and patchy rural networks."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Field Apps Get Wrong About Bad Signal",
+    "items": [
+      {
+        "title": "We design for bad networks first",
+        "text": "Conflict handling for offline edits is planned in the data model, not patched after field complaints."
+      },
+      {
+        "title": "Geospatial done properly",
+        "text": "Plot polygons live in PostGIS, so area, overlap and distance queries are accurate and fast."
+      },
+      {
+        "title": "Season-aware releases",
+        "text": "We time launches before sowing or harvest so staff learn the app before the busiest weeks."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You see working screens every week and can test them with a field officer before release."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Walk through your crop calendar, roles, paper forms and current exports.",
+      "deliverable": "Scope, data model and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Low-literacy friendly mobile forms and a manager dashboard in clickable prototypes.",
+      "deliverable": "Field-tested prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Mobile app, sync engine and admin panel built with CI/CD from week one.",
+      "deliverable": "Staging build each week"
+    },
+    {
+      "title": "Pilot",
+      "text": "A small group of officers and growers use the app for one cycle of visits.",
+      "deliverable": "Pilot feedback log and fixes"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Rollout to all field staff, Play Store release and ongoing maintenance.",
+      "deliverable": "Production release and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "PostGIS"
+    },
+    {
+      "name": "WatermelonDB"
+    },
+    {
+      "name": "Mapbox"
+    },
+    {
+      "name": "Sentinel Hub"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Agritech",
+    "Food Processing",
+    "Commodity Trading"
+  ],
+  "pricing": {
+    "title": "What drives the price of farm software",
+    "range": "",
+    "intro": "We price after we understand your field operation, not from a rate card.",
+    "paragraphs": [
+      "A scouting app with plot maps and a dashboard costs far less than a full grower ledger with credit, procurement and buyer traceability. The Discovery Workshop ends with a fixed estimate for the first release."
+    ],
+    "factors": [
+      {
+        "title": "Offline depth",
+        "text": "Read-only offline maps are simple. Two-way offline editing with conflict rules takes more engineering."
+      },
+      {
+        "title": "Roles and languages",
+        "text": "Each extra role and local language adds forms, permissions and testing."
+      },
+      {
+        "title": "Maps and imagery",
+        "text": "Drawing plot boundaries and showing satellite indices adds geospatial work and tile costs."
+      },
+      {
+        "title": "Integrations",
+        "text": "Weighbridges, ERPs, payment rails and buyer portals each need their own connector."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can the app work in villages with no mobile data?",
+      "a": "Yes. Records, photos and plot maps are stored on the phone and sync when coverage returns. We define which actions need a live connection, such as approving grower credit, during discovery."
+    },
+    {
+      "q": "Which languages can field forms support?",
+      "a": "Any language your staff use, including Hindi, Marathi, Telugu, Kannada or Swahili. Labels, units and number formats are configurable per user."
+    },
+    {
+      "q": "Can you use satellite data for crop health?",
+      "a": "We can display vegetation index layers from providers such as Sentinel Hub on plot maps. We present them as a scouting aid, not as a diagnosis, and agronomists confirm on the ground."
+    },
+    {
+      "q": "Do you replace our ERP?",
+      "a": "Usually not. We connect field data to your existing accounting or ERP system and keep the farm operations layer separate."
+    },
+    {
+      "q": "What are the best agriculture solutions for a small team?",
+      "a": "Start with the one workflow that loses you the most money or time, often scouting or input credit, and build that well. A narrow tool your officers use daily beats a broad platform they avoid."
+    }
+  ],
+  "relatedSlugs": [
+    "logistics-software-development",
+    "manufacturing-software-development",
+    "marketplace-app-development",
+    "startups-saas"
+  ],
+  "finalCta": {
+    "title": "Get your field data off paper this season",
+    "text": "Show us your current forms and registers, and we will outline the first release and what it would take to build.",
+    "bullets": [
+      "Offline field app plan",
+      "Fixed estimate after discovery",
+      "You own all code and farm data"
+    ]
+  },
+  "matrix": {
+    "title": "Agriculture software: generic farm tool vs built for your operation",
+    "intro": "Compare an off-the-shelf farm app with software shaped to your crops and contracts.",
+    "columns": [
+      "On",
+      "Off-the-shelf farm app",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Connectivity",
+        "Needs signal to save a record.",
+        "Offline-first capture that syncs when coverage returns."
+      ],
+      [
+        "Crops and plots",
+        "One crop per field, one owner.",
+        "Mixed crops, seasons and contract-farming structures."
+      ],
+      [
+        "Traceability",
+        "Lot origin reconstructed from paper.",
+        "Delivered lots linked to source farms and inputs."
+      ],
+      [
+        "Field users",
+        "Office-style forms on a small screen.",
+        "Short forms, photos and local-language labels."
+      ],
+      [
+        "Integrations",
+        "Manual export to accounting or ERP.",
+        "Connectors to weather, satellite and accounting feeds as needed."
+      ],
+      [
+        "Pricing",
+        "Per-user licence growing with seasonal staff.",
+        "Fixed build, then hosting you control."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Field workflow discovery",
+      "text": "A 2 or 4 week workshop shadowing field officers, ending in scope, architecture and a fixed estimate.",
+      "bestFor": "Co-ops and agritech teams defining an app.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope farm app build",
+      "text": "Offline mobile app, sync backend and agronomist dashboard built to agreed milestones.",
+      "bestFor": "Operations with a defined crop and officer workflow.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated mobile and backend engineers",
+      "text": "Engineers on your board from $23 per hour for new seasons and crops.",
+      "bestFor": "Agritech products growing each season.",
+      "featured": false
+    }
+  ]
+}

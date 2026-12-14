@@ -10,6 +10,7 @@ import {
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
 import crypto from "crypto";
 import path from "path";
+import sharp from "sharp";
 import { currentOrganizationId, runAsSystem } from "./tenantContext";
 import { Organization } from "../models/Organization";
 
@@ -116,15 +117,33 @@ export async function uploadBuffer(
   folder: "avatars" | "documents" | "content" | "inbox" | "pages" | "tasks" | "reimbursements" | "resumes" | "chatbot" | "chat",
   mimeType: string
 ): Promise<string> {
-  const ext = path.extname(originalName) || "";
+  let   ext = path.extname(originalName) || "";
+  let body = buffer;
+  let contentType = mimeType;
+
+  if (
+    (folder === "content" || folder === "pages") &&
+    mimeType.startsWith("image/") &&
+    mimeType !== "image/svg+xml" &&
+    mimeType !== "image/gif"
+  ) {
+    body = await sharp(buffer)
+      .rotate()
+      .resize({ width: 1600, withoutEnlargement: true })
+      .webp({ quality: 82 })
+      .toBuffer();
+    ext = ".webp";
+    contentType = "image/webp";
+  }
+
   const key = namespacedKey(folder, ext);
 
   await s3.send(
     new PutObjectCommand({
       Bucket: BUCKET,
       Key: key,
-      Body: buffer,
-      ContentType: mimeType,
+      Body: body,
+      ContentType: contentType,
     })
   );
 

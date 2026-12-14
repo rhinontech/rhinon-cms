@@ -1,0 +1,351 @@
+{
+  "n": 118,
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "ai-interview-automation",
+  "nav": "AI Interview Automation",
+  "menuGroup": "HR & OPERATIONS",
+  "seo": {
+    "metaTitle": "AI Interview Automation Software | Rhinon Labs",
+    "metaDesc": "Custom AI interview automation for hiring teams: screening calls, structured scorecards, ATS sync and recruiter approval before any candidate is rejected."
+  },
+  "hero": {
+    "title": "AI Interview Automation Services for Recruiting Teams",
+    "intro": "Your recruiters stop running the same first-round call all day. We build AI interview automation services that run the screen, score answers against your rubric and update your ATS. A recruiter checks every result before a candidate moves on or gets a rejection email.",
+    "pillars": [
+      {
+        "title": "Structured screens",
+        "text": "Every candidate gets the same role-specific questions, asked in the same order."
+      },
+      {
+        "title": "Rubric scoring",
+        "text": "Answers are scored against criteria your hiring managers write, with the evidence quoted."
+      },
+      {
+        "title": "Recruiter sign-off",
+        "text": "No stage change or rejection is sent until a person approves it."
+      }
+    ],
+    "ctaLabel": "Plan My Screening Flow",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A working screening flow. Candidates book a slot, then do a voice or chat interview. You get a transcript, a rubric score and an ATS update waiting for approval."
+    },
+    {
+      "title": "Who it is for",
+      "text": "In-house talent teams, staffing agencies and HR tech vendors. It suits you if you run many first-round calls for the same roles."
+    },
+    {
+      "title": "Timeline",
+      "text": "A pilot for one role usually ships in 4 to 10 weeks. The time depends on how many ATS stages and interview formats you need."
+    },
+    {
+      "title": "Team",
+      "text": "A product engineer, an AI engineer and a designer. The AI engineer owns the prompts and testing. The designer shapes the candidate screens."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, scoring rubrics and transcripts. You also own the cloud account they live in."
+    },
+    {
+      "title": "Integrations",
+      "text": "We connect to Greenhouse, Lever, Workable and Ashby. We also link Google and Microsoft calendars, Twilio for phone screens and Slack for recruiter alerts."
+    }
+  ],
+  "overview": {
+    "title": "AI Interview Automation for Small Business Hiring",
+    "paragraphs": [
+      "A small recruiting team spends most of its week on phone screens that ask the same eight questions. AI interview automation for small business hiring takes that first conversation off the calendar. The candidate books a slot or starts immediately, answers by voice or chat, and the system produces a transcript, a rubric score per question and a short summary your recruiter can read in a minute.",
+      "The hard part is not the model. It is the rubric, the knock-out rules, the accommodation path for candidates who need a human, and the audit trail that shows why someone advanced. Good AI interview automation implementation starts there, and the best AI interview automation solutions treat the rubric as the product. We write those rules with your hiring managers, test them against past interview notes, and only then wire the flow into your ATS.",
+      "Hiring teams with one recruiter and fifty applicants a week know the failure mode: first calls get skipped, notes live in a personal notebook, and strong candidates go cold. We build the interview flow end to end: invite link, question set tied to your rubric, recorded answers, a scorecard per competency and a write-back to your ATS. Recruiters read a summary and decide. The model never rejects anyone alone, and every score links to the answer that produced it."
+    ],
+    "callout": {
+      "title": "Screening calls eating your week?",
+      "text": "Book a call and we will map your first-round rubric to an automated interview flow.",
+      "cta": "Plan My Screen"
+    }
+  },
+  "workflow": {
+    "title": "How a Screening Interview Runs",
+    "steps": [
+      {
+        "title": "Candidate invite",
+        "text": "An ATS stage change triggers an email or SMS with a link to start or book the interview."
+      },
+      {
+        "title": "Interview session",
+        "text": "The agent asks role-specific questions, follows up on vague answers and records the transcript."
+      },
+      {
+        "title": "Scoring and summary",
+        "text": "Each answer is scored against the rubric with quoted evidence and a confidence flag."
+      },
+      {
+        "title": "Recruiter decision",
+        "text": "The recruiter approves, overrides or requests a human interview, and the ATS is updated."
+      }
+    ],
+    "banner": {
+      "text": "Want to see a screening flow built on your own job descriptions?",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "AI Interview Automation Tools We Build",
+    "items": [
+      {
+        "title": "AI Interview Automation Workflow Design",
+        "text": "We map each role's stages, knock-out questions and escalation rules into a workflow your recruiters can read and edit. The output is a stage diagram plus the prompt set for each question."
+      },
+      {
+        "title": "Voice and Chat Screening Agents",
+        "text": "Candidates choose phone, browser voice or text chat. Speech-to-text, turn-taking and interruption handling are tuned so the conversation does not feel like a form."
+      },
+      {
+        "title": "Rubric Scoring and Evidence Panels",
+        "text": "Scores come with quoted transcript lines so a reviewer can check the reasoning. Low-confidence answers are flagged for a human rather than guessed."
+      },
+      {
+        "title": "ATS Write-Back and Scheduling",
+        "text": "Approved outcomes move candidates between stages, attach the transcript and book the next round on the hiring manager's calendar."
+      },
+      {
+        "title": "AI Interview Automation Cost Planning",
+        "text": "We size the cost per interview from call minutes, transcription and model tokens before you commit. That number goes into the estimate, not a surprise invoice later."
+      },
+      {
+        "title": "AI Interview Automation Examples and Pilots",
+        "text": "We prototype against two or three of your real roles, such as warehouse associates or SDRs, and compare the agent's scores with your recruiters' past decisions."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Makes These Screens Fair to Run",
+    "items": [
+      {
+        "title": "Bias checks on the rubric",
+        "text": "We review questions for proxies like accent, school or employment gaps before launch."
+      },
+      {
+        "title": "Human path always open",
+        "text": "Any candidate can ask for a person, and that request routes straight to a recruiter queue."
+      },
+      {
+        "title": "Evaluation set first",
+        "text": "Past interviews with known outcomes become a test set the agent must pass before going live."
+      },
+      {
+        "title": "Logged decisions",
+        "text": "Every score, override and stage change is stored with the user and timestamp."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We sit in on screens, collect job descriptions and list the decisions recruiters make.",
+      "deliverable": "Role map and rubric draft"
+    },
+    {
+      "title": "Design",
+      "text": "Candidate screens, recruiter review panel and ATS stage rules are drafted.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Agent, scoring service and ATS integration are built with weekly demos on staging.",
+      "deliverable": "Working pilot on staging"
+    },
+    {
+      "title": "Evaluate",
+      "text": "The agent is run against historical interviews and recruiter scores are compared.",
+      "deliverable": "Evaluation report"
+    },
+    {
+      "title": "Launch",
+      "text": "One role goes live, with monitoring on scores, drop-off and override rates.",
+      "deliverable": "Live role and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "Deepgram"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Staffing",
+    "Logistics",
+    "Retail",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What an Interview Automation Build Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Cost follows the number of roles, interview channels and systems the flow must update.",
+    "paragraphs": [
+      "A chat-only screen for one role writing back to a single ATS sits at the low end. Voice interviews, multiple languages, custom scoring dashboards and several ATS integrations push it higher. We give a fixed figure after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Interview channel",
+        "text": "Phone and browser voice need speech handling that text chat does not."
+      },
+      {
+        "title": "ATS coverage",
+        "text": "Each ATS has its own stage model and webhook behavior."
+      },
+      {
+        "title": "Rubric depth",
+        "text": "Role-specific rubrics with evidence quoting take longer to evaluate."
+      },
+      {
+        "title": "Language support",
+        "text": "Each extra language needs its own test interviews."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Hiring Rules That Shape the Design",
+    "intro": "Automated hiring tools are regulated in several places. The compliance scope is agreed in writing for each project; these are the rules we design around.",
+    "rows": [
+      {
+        "rule": "NYC Local Law 144",
+        "requirement": "Automated employment decision tools used for NYC roles need a bias audit and candidate notice.",
+        "whatWeBuild": "Candidate notice screens and exportable scoring data for an independent auditor."
+      },
+      {
+        "rule": "GDPR Article 22",
+        "requirement": "People have rights around decisions based solely on automated processing.",
+        "whatWeBuild": "A recruiter approval step before any rejection, plus consent and data deletion flows."
+      },
+      {
+        "rule": "Illinois AI Video Interview Act",
+        "requirement": "Employers using AI to analyse video interviews must notify and get consent.",
+        "whatWeBuild": "Consent capture and an option to run audio or text only."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Does the AI reject candidates on its own?",
+      "a": "No. It recommends, and a recruiter approves every rejection or stage change. The approval is logged with the recruiter's name."
+    },
+    {
+      "q": "Which roles suit automated screening?",
+      "a": "High-volume roles with clear must-have criteria suit it best, such as support agents, drivers or SDRs. Senior roles with judgment-heavy interviews are better left to people."
+    },
+    {
+      "q": "How do you check the scores are sensible?",
+      "a": "We build an evaluation set from past interviews with known outcomes and compare the agent's scores to your recruiters'. Disagreements are reviewed before launch."
+    },
+    {
+      "q": "Can candidates ask for a human?",
+      "a": "Yes. A clear option at the start and during the interview routes them to a recruiter's queue."
+    },
+    {
+      "q": "What happens to interview recordings?",
+      "a": "They are stored in your cloud account with a retention period you choose, and deleted automatically after it."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-recruitment-automation",
+    "employee-onboarding-automation",
+    "lead-qualification-agent"
+  ],
+  "finalCta": {
+    "title": "Put Your First-Round Screens on Autopilot, With a Recruiter in Charge",
+    "text": "Bring one role and its job description. We will show how the screen, rubric and ATS write-back would work.",
+    "bullets": [
+      "Rubric drafted with your hiring managers",
+      "Recruiter approval before any rejection",
+      "Transcripts and code owned by you"
+    ]
+  },
+  "matrix": {
+    "title": "Automated interview flow vs manual first-round screens",
+    "intro": "Where the recruiter hours go and who owns the scoring.",
+    "columns": [
+      "On",
+      "Manual phone screens",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Candidate scheduling",
+        "Email back and forth to find a slot",
+        "Candidates take the interview from a link, any hour"
+      ],
+      [
+        "Scoring",
+        "Varies by recruiter and mood that day",
+        "Same rubric applied to every answer, with the quote shown"
+      ],
+      [
+        "Records",
+        "Notes in personal documents",
+        "Transcript, scorecard and recording written to your ATS"
+      ],
+      [
+        "Final decision",
+        "Made on whoever got screened first",
+        "Recruiter reviews ranked summaries and decides every outcome"
+      ],
+      [
+        "Rubric changes",
+        "Retrain every recruiter",
+        "Edit the rubric once, applies to new interviews"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define your rubric, question bank, consent wording and ATS fields, ending with a fixed estimate.",
+      "bestFor": "Teams unsure which roles to automate first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the interview flow, scorecards, recruiter review screen and ATS sync against a fixed scope and milestones.",
+      "bestFor": "Recruiting teams with a defined rubric and an ATS.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who extend the flow with new roles, languages and reporting after launch.",
+      "bestFor": "Teams adding roles and question sets every month.",
+      "featured": false
+    }
+  ]
+}

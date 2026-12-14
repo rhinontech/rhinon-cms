@@ -1,0 +1,352 @@
+{
+  "n": 173,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "backend-developers",
+  "nav": "Backend Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Custom Backend Development by Dedicated Engineers | Rhinon Labs",
+    "metaDesc": "Hire backend developers for APIs, data models, multi-tenant SaaS, queues and integrations in Node.js, Python, Go or Java. From $23 per hour, no lock-in."
+  },
+  "hero": {
+    "title": "Hire Backend Developers for APIs, Data Models and Integrations",
+    "intro": "The backend is where most products break. A database that cannot handle a second customer. A webhook that charges twice. A report that locks a table at month end. Our backend engineers design the tables, APIs, queues and permissions under your product. They work in Node.js, Python, Go or Java, and they stay on call for it in production.",
+    "ctaLabel": "Talk Through My Backend Needs",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Data model first",
+        "text": "Tables, constraints and indexes designed for the queries you will run, before endpoints are written."
+      },
+      {
+        "title": "Language matched to the job",
+        "text": "Node.js, Python, Go or Java chosen for your team and workload, not for our convenience."
+      },
+      {
+        "title": "Run in production",
+        "text": "Logs, metrics, alerts and runbooks set up so problems surface before customers report them."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get backend engineers who design and build your APIs, database, background jobs and integrations. Database changes are reviewed, and CI/CD runs from week one."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS teams whose front-end work has outrun the backend. Also products moving from one customer to many."
+    },
+    {
+      "title": "Timeline",
+      "text": "A developer starts within a week or two. A focused MVP backend usually ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "One backend developer, or a small team with a lead for larger builds and rebuilds."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the database, the cloud accounts and every secret. Secrets sit in your own vault."
+    },
+    {
+      "title": "Architecture",
+      "text": "We start with one well-organized app on PostgreSQL. We split out services only when load or team size gives a clear reason."
+    }
+  ],
+  "overview": {
+    "title": "Backend Developers for Hire: Signs You Need One Now",
+    "paragraphs": [
+      "Your front-end developers are writing SQL in API routes. Every new customer needs a manual database change. The nightly import fails silently and someone notices a week later. Background work runs inside web requests and times out. Permissions are checked in the UI but not on the server. Any one of these means your product needs dedicated backend ownership, not another full-stack ticket.",
+      "The backend developers hiring process starts with your stack and those pain points. We shortlist engineers vetted on data modelling, transactions, idempotency and debugging a slow query plan. You interview them, and the one you pick spends week one mapping your schema, request paths and jobs, then ships a fix through your review.",
+      "Backend developers vs freelancers is a question of who carries the pager. Backend code fails at 2 a.m. and needs someone who knows it. A Rhinon developer documents what they build, has a lead who can step in, and comes with a free replacement if the fit is wrong. Runbooks for each job and integration mean the next person can act on an alert without phoning the last one.",
+      "The cheapest backend mistakes are made in the first month and paid for in the third year. A tenant column forgotten on one table, a money value stored as a float, a webhook handler that is not idempotent. A dedicated backend developer from us starts by reading your schema and auth flow, then writes down what is risky in a one-page note before touching features. After that, the developer works in your repo through reviewed pull requests, with migrations that can be rolled back and queue workers that can be retried safely."
+    ],
+    "callout": {
+      "title": "APIs slowing down as customers grow?",
+      "text": "Book a call and we will go through your slowest endpoints and schema with you.",
+      "cta": "Review your API"
+    }
+  },
+  "workflow": {
+    "title": "How a Backend Engineer Takes Ownership",
+    "steps": [
+      {
+        "title": "Map",
+        "text": "Schema diagram, request paths, jobs and integrations written down in the first week."
+      },
+      {
+        "title": "Stabilise",
+        "text": "Fix the riskiest issues first: missing indexes, non-idempotent webhooks, unchecked permissions."
+      },
+      {
+        "title": "Build",
+        "text": "New endpoints and services with migrations, tests and API docs in each pull request."
+      },
+      {
+        "title": "Observe",
+        "text": "Structured logs, metrics and alerts added so each new feature can be watched in production."
+      }
+    ],
+    "banner": {
+      "text": "Describe what keeps breaking in your backend. We will tell you what we would fix first.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Dedicated Backend Developers for SaaS Products",
+    "items": [
+      {
+        "title": "Backend Developers in India With Your Overlap Hours",
+        "text": "Engineers based in India who keep a daily overlap with US or UK teams for standups, incident calls and design reviews. Long-running jobs and migrations can run in your night."
+      },
+      {
+        "title": "Backend Developers for Startups Laying the Foundation",
+        "text": "Auth, roles, tenant isolation, billing with Stripe, audit logs and background jobs, set up once so you are not retrofitting them after your tenth customer."
+      },
+      {
+        "title": "Backend Developers Hourly Rate and Billing",
+        "text": "Rates start at $23 per hour and rise with seniority and specialism, such as distributed systems or data engineering. Billed monthly against logged hours with no minimum term."
+      },
+      {
+        "title": "Multi-Tenant SaaS Architecture",
+        "text": "Tenant isolation through scoped queries or Postgres row-level security, per-tenant configuration and plan limits, and migration paths from single-tenant setups."
+      },
+      {
+        "title": "Integrations, Queues and Webhooks",
+        "text": "Signed, idempotent webhooks, job queues with retries and dead-letter handling, and sync with ERPs, CRMs and accounting systems through their APIs."
+      },
+      {
+        "title": "Database Performance and Migrations",
+        "text": "Reading query plans, adding the right indexes, partitioning large tables and running zero-downtime schema migrations on live data."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Three Backend Mistakes That Hurt Most at Scale",
+    "items": [
+      {
+        "title": "Multi-language bench",
+        "text": "Node.js, Python, Go and Java engineers, so the recommendation follows your needs."
+      },
+      {
+        "title": "Migrations reviewed",
+        "text": "Every schema change is reviewed by a lead before it touches production data."
+      },
+      {
+        "title": "Security basics enforced",
+        "text": "Server-side authorisation, encrypted secrets, parameterised queries and audit logs as standard."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not the right fit, we replace them at no cost with a handover."
+      },
+      {
+        "title": "No lock-in",
+        "text": "Databases, cloud accounts and keys stay in your name."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Your stack, data volumes, integrations and current failure points.",
+      "deliverable": "Role brief and risk list"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Backend engineers matched on language, database and domain.",
+      "deliverable": "Two or three profiles"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Schema and request path mapping, then a first fix merged.",
+      "deliverable": "System map and first PR"
+    },
+    {
+      "title": "Delivery",
+      "text": "Sprints with weekly staging demos, migrations reviewed and API docs updated.",
+      "deliverable": "Weekly demo and changelog"
+    },
+    {
+      "title": "Operations",
+      "text": "Monitoring, alerts, runbooks and on-call cover as agreed.",
+      "deliverable": "Runbooks and alert setup"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Go"
+    },
+    {
+      "name": "Java"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "Kafka"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "OpenTelemetry"
+    },
+    {
+      "name": "Grafana"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Fintech",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "What Backend Development Costs",
+    "range": "From $23 per hour",
+    "intro": "Backend developers are billed hourly from $23 per hour. Defined services can also be built as fixed-scope projects after discovery.",
+    "paragraphs": [
+      "Hourly work is invoiced monthly against logged hours, with no setup fee or minimum term.",
+      "For a fixed build, a 2 or 4 week Product and AI Discovery Workshop produces the scope, architecture and a fixed estimate. The workshop fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Data complexity",
+        "text": "Many related entities, history tracking and reporting needs add modelling and testing time."
+      },
+      {
+        "title": "Integration count",
+        "text": "Each external system brings its own auth, limits and failure modes."
+      },
+      {
+        "title": "Scale and uptime",
+        "text": "High write volumes or strict uptime targets need more design and infrastructure work."
+      },
+      {
+        "title": "Legacy state",
+        "text": "Untested code or a schema without constraints means stabilisation before new features."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated backend developer",
+      "text": "Full-time owner of your APIs, schema and jobs.",
+      "bestFor": "Products with ongoing backend work",
+      "featured": true
+    },
+    {
+      "title": "Part-time backend developer",
+      "text": "Weekly hours for integrations, performance fixes and upkeep.",
+      "bestFor": "Stable products with occasional backend needs",
+      "featured": false
+    },
+    {
+      "title": "Backend team",
+      "text": "A lead and two or more engineers for a new platform or re-architecture.",
+      "bestFor": "Major rebuilds and multi-tenant moves",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which backend language should we use?",
+      "a": "Use the one your team can maintain unless the workload says otherwise. Node.js suits teams already on TypeScript, Python suits data and AI work, Go suits high-concurrency services, and Java suits large systems with existing JVM investment."
+    },
+    {
+      "q": "Should we use microservices?",
+      "a": "Usually not at first. A well-structured monolith with clear modules is cheaper to build and run. We split out a service when there is a clear load, deployment or team-ownership reason."
+    },
+    {
+      "q": "Can you make our app multi-tenant?",
+      "a": "Yes. We add a tenant key to every owned table, scope queries automatically or with Postgres row-level security, and migrate existing data in steps."
+    },
+    {
+      "q": "Do you handle DevOps as well?",
+      "a": "Our backend developers set up CI/CD, containers and basic infrastructure as code. For larger cloud setups we add a DevOps engineer."
+    },
+    {
+      "q": "What about security?",
+      "a": "We enforce authorisation on the server, encrypt secrets at rest, use parameterised queries and log sensitive actions. Formal compliance scope, if you need one, is agreed in writing for each project."
+    },
+    {
+      "q": "Who owns the database?",
+      "a": "You do. It runs in your cloud account, and backups and credentials are under your control."
+    }
+  ],
+  "relatedSlugs": [
+    "nodejs-developers",
+    "python-developers",
+    "golang-developers",
+    "java-developers"
+  ],
+  "finalCta": {
+    "title": "Give Your Backend an Owner",
+    "text": "Tell us your stack and what keeps breaking. We will reply with a short risk list and matched backend profiles.",
+    "bullets": [
+      "Node.js, Python, Go and Java engineers",
+      "From $23 per hour, no minimum term",
+      "Your database, your cloud, your keys"
+    ]
+  },
+  "matrix": {
+    "title": "Hiring backend developers: freelancer vs vetted dedicated engineer",
+    "intro": "Compare a solo contractor with a screened engineer backed by a replacement guarantee.",
+    "columns": [
+      "On",
+      "Freelance contractor",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Vetting",
+        "Portfolio and a short call.",
+        "Practical test on schema design, transactions and APIs."
+      ],
+      [
+        "Week one",
+        "Access requests and context gathering.",
+        "Repo access, risk note on schema and auth, first pull request."
+      ],
+      [
+        "Rate",
+        "Negotiated per person, often with minimums.",
+        "From $23 per hour, with no minimum commitment."
+      ],
+      [
+        "If it does not fit",
+        "You restart the search alone.",
+        "Free replacement guarantee."
+      ],
+      [
+        "Time zones",
+        "Whatever the contractor can offer.",
+        "Overlap with US and UK hours agreed up front."
+      ],
+      [
+        "Ownership",
+        "IP terms vary by contract.",
+        "You own all code, repositories and cloud accounts; NDA first."
+      ]
+    ]
+  }
+}

@@ -10,11 +10,13 @@ import { cn } from "@/lib/utils";
 import { apiFetch } from "@/lib/api";
 import { ProjectCollaborators } from "./ProjectCollaborators";
 import { portalPath } from "./Project/portalUrl";
+import { LAST_PROJECT_KEY } from "./Project/lastProject";
+import { CsvImportDialog } from "@/components/Admin/Common/CsvImportDialog";
 import { TbLayoutSidebarFilled, TbLayoutSidebarRightFilled, TbPlus, TbSearch, TbExternalLink, TbLock, TbUsers, TbLayoutGrid, TbInfoCircle, TbArrowRight, TbTrash } from "react-icons/tb";
 import { promptDialog } from "@/components/ui/dialogs";
 
 import { NativeSelect } from "@/components/ui/native-select";
-type ProjectStatus = "Active" | "Paused" | "Completed" | "Pipeline";
+type ProjectStatus = "Active" | "Paused" | "Completed" | "Pipeline" | "Archived";
 type ProjectVisibility = "workspace" | "team" | "private";
 type PanelMode = "view" | "create" | "edit";
 
@@ -61,6 +63,17 @@ const emptyForm = {
 export function WorkProjectsPage() {
   const { isExpanded: isSubNavExpanded } = useSideNav();
   const roleSlug = usePathname().split("/")[1];
+  // The project opened last in this browser, offered as "Continue" — Projects
+  // used to jump straight into it, which hid the list behind a second menu item.
+  const [lastProjectId, setLastProjectId] = useState<string | null>(null);
+  const [importOpen, setImportOpen] = useState(false);
+  useEffect(() => {
+    try {
+      setLastProjectId(window.localStorage.getItem(LAST_PROJECT_KEY));
+    } catch {
+      /* storage blocked: no shortcut, the list still works */
+    }
+  }, []);
   const router = useRouter();
   const [projects, setProjects] = useState<Project[]>([]);
   const [employees, setEmployees] = useState<EmployeeOption[]>([]);
@@ -105,10 +118,14 @@ export function WorkProjectsPage() {
       .catch(() => setTeams([]));
   }, []);
 
+  const lastProject = lastProjectId ? projects.find((p) => p.id === lastProjectId && p.status !== "Archived") : undefined;
+
   const visibleProjects = useMemo(() => {
     const query = search.toLowerCase();
     return projects.filter((project) => {
-      const matchesStatus = statusFilter === "All" || project.status === statusFilter;
+      // "All" means all live projects — archived ones only show under their own filter.
+      const matchesStatus =
+        statusFilter === "All" ? project.status !== "Archived" : project.status === statusFilter;
       const matchesSearch =
         project.name.toLowerCase().includes(query) ||
         (project.pointOfContact ?? "").toLowerCase().includes(query) ||
@@ -122,6 +139,12 @@ export function WorkProjectsPage() {
     setMode("create");
     (setIsPreviewExpanded(true), setMobileDetail(true));
   };
+
+  // Home's "New project" lands here with ?new=1 and opens the form straight away.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("new") === "1") startCreate();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const startEdit = () => {
     if (!selectedProject) return;
@@ -200,16 +223,50 @@ export function WorkProjectsPage() {
 
   return (
     <div className="flex h-full min-h-0 overflow-hidden">
+      <CsvImportDialog
+        open={importOpen}
+        onClose={() => setImportOpen(false)}
+        title="Import projects"
+        description="One project per row. Status is one of Active, Paused, Completed or Pipeline (Active if blank)."
+        columns={[
+          { key: "name", label: "Name", required: true, aliases: ["project", "project name"] },
+          { key: "status", label: "Status" },
+          { key: "pointOfContact", label: "Client contact", aliases: ["point of contact", "contact", "client"] },
+          { key: "notes", label: "Notes" },
+        ]}
+        endpoint="/work/projects"
+        buildBody={(row) => {
+          const status = row.status ? row.status[0].toUpperCase() + row.status.slice(1).toLowerCase() : "Active";
+          if (!["Active", "Paused", "Completed", "Pipeline"].includes(status)) return `Unknown status "${row.status}"`;
+          return { name: row.name, status, pointOfContact: row.pointOfContact || null, notes: row.notes || null };
+        }}
+        onDone={() => { void fetchProjects(); }}
+        template={"Name,Status,Client contact,Notes\nWebsite redesign,Active,Priya (Acme),Phase 1\n"}
+      />
       <main className={cn("flex h-full min-h-0 w-full flex-col overflow-hidden glass-panel", isSubNavExpanded ? "rounded-r-xl" : "rounded-xl")}>
         <div className="flex h-16 items-center justify-between border-b px-4">
           <div className="flex items-center gap-3">
             <SubNavToggle />
             <div>
-              <h1 className="text-base font-semibold tracking-tight text-foreground">Clients / Projects</h1>
-              <p className="text-xs text-muted-foreground">Single master list for all running and historical projects.</p>
+              <h1 className="text-base font-semibold tracking-tight text-foreground">Projects</h1>
+              <p className="text-xs text-muted-foreground">Every running and past project, with its client.</p>
             </div>
           </div>
           <div className="flex items-center gap-2">
+            {lastProject && (
+              <Link
+                href={`/${roleSlug}/work/projects/${lastProject.id}`}
+                prefetch={false}
+                className="hidden max-w-[240px] items-center gap-1.5 rounded-lg border border-border px-3 py-1.5 text-xs font-medium hover:bg-muted sm:inline-flex"
+                title={`Open ${lastProject.name}`}
+              >
+                <span className="truncate">{`Continue: ${lastProject.name}`}</span>
+                <TbArrowRight size={14} className="shrink-0" />
+              </Link>
+            )}
+            <button onClick={() => setImportOpen(true)} className="hidden items-center gap-2 rounded-lg border border-border px-3 py-1.5 text-xs font-medium hover:bg-muted sm:inline-flex">
+              Import CSV
+            </button>
             <button onClick={startCreate} className="inline-flex items-center gap-2 rounded-lg border border-border px-3 py-1.5 text-xs font-medium hover:bg-muted">
               Add project
               <TbPlus size={14} />
@@ -243,6 +300,7 @@ export function WorkProjectsPage() {
               <option>Paused</option>
               <option>Completed</option>
               <option>Pipeline</option>
+              <option>Archived</option>
             </NativeSelect>
           </div>
 
@@ -389,6 +447,7 @@ export function WorkProjectsPage() {
                     <option>Paused</option>
                     <option>Completed</option>
                     <option>Pipeline</option>
+                    <option>Archived</option>
                   </NativeSelect>
                 </label>
                 <label className="flex flex-col gap-1 text-sm font-medium text-foreground/85">
@@ -491,7 +550,7 @@ function VisibilityBadge({ visibility, teamName }: { visibility: ProjectVisibili
     <span
       title={isTeam ? `Visible to the ${teamName ?? "team"} team only` : "Visible only to you"}
       className={cn(
-        "inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-[10px] font-medium",
+        "inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-2xs font-medium",
         isTeam ? "bg-indigo-50 dark:bg-indigo-400/10 text-indigo-700 dark:text-indigo-300" : "bg-amber-50 dark:bg-amber-400/10 text-amber-700 dark:text-amber-300"
       )}
     >

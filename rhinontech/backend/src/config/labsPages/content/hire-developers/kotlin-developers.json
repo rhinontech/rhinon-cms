@@ -1,0 +1,333 @@
+{
+  "n": 180,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "kotlin-developers",
+  "nav": "Kotlin Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Kotlin Development Companies: Android and Backend | Rhinon Labs",
+    "metaDesc": "Kotlin engineers for Ktor and Spring Boot services, Jetpack Compose apps and Java-to-Kotlin moves. US and UK overlap, from $23 an hour, no minimum term."
+  },
+  "hero": {
+    "title": "A Kotlin Development Company for Server and Android Teams",
+    "intro": "Kotlin runs your Android app. More and more, it runs the servers behind it too. Rhinon Labs places Kotlin engineers who build Ktor or Spring Boot APIs, Jetpack Compose screens and shared code with Kotlin Multiplatform. They also convert Java code one file at a time without breaking the build. Dedicated developers start at $23 an hour.",
+    "ctaLabel": "Meet a Kotlin Developer",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Coroutines done right",
+        "text": "Structured concurrency, proper scopes and cancellation, and Flow instead of callback chains."
+      },
+      {
+        "title": "JVM fluency",
+        "text": "Developers who read Java, Gradle builds and Spring config as easily as Kotlin."
+      },
+      {
+        "title": "Null safety used",
+        "text": "No !! sprinkled through the code to silence the compiler."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Kotlin developer for your backend services, your Android app, or both. They ship reviewed pull requests through your Gradle builds and CI."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Teams moving Spring Boot services from Java. Also Android products that need Compose work, and companies sharing code between Android and iOS."
+    },
+    {
+      "title": "Timeline",
+      "text": "Interviews take a few days. The developer is usually merging code in week one."
+    },
+    {
+      "title": "Team",
+      "text": "One Kotlin engineer to start. You can add an iOS developer, QA or a backend engineer from the same team."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, Play Console listings, signing keys, cloud accounts and IP."
+    },
+    {
+      "title": "Stack",
+      "text": "On the server: Kotlin, Ktor, Spring Boot, Exposed or JPA, and PostgreSQL. On Android: Jetpack Compose, Room, Hilt and Retrofit or the Ktor client."
+    }
+  ],
+  "overview": {
+    "title": "Kotlin Development Services on the Server and on Android",
+    "paragraphs": [
+      "On the backend, Kotlin gives Java teams null safety, data classes and coroutines while keeping every JVM library they already use. Our developers build Ktor services for lean APIs and Spring Boot services when you need its ecosystem, with PostgreSQL, Kafka or SQS, and tests in JUnit 5 and Kotest. On Android, they write Compose UI with ViewModels, Room for offline data and WorkManager for background sync.",
+      "Founders who look for Kotlin developers for startups usually want one language for the Android app and the API, and with Kotlin Multiplatform, shared business logic for iOS too. We set the project up so that sharing stays practical: data models, validation and networking shared, UI kept native on each platform.",
+      "Field apps for construction teams are a good example of where this fits: offline forms on Android, photo uploads that retry when signal returns, and a Ktor API that syncs records to your main system. We also see Kotlin in HealthTech SaaS backends and B2B SaaS services moving off older Java code.",
+      "Kotlin projects usually fail at the boundary between teams: the Android app calls a Ktor API that was written by a different person with different null rules. Our Kotlin developers work both sides. In week one they pull the API contract, generate typed clients, move blocking calls onto coroutines and add tests on the serialization edge. Android code gets a clean architecture with ViewModels and Compose where it fits."
+    ],
+    "callout": {
+      "title": "Android and API out of sync?",
+      "text": "Book a call and we will review how your app and server share types today.",
+      "cta": "Review My Contract"
+    }
+  },
+  "workflow": {
+    "title": "Moving a Java Codebase to Kotlin, Safely",
+    "steps": [
+      {
+        "title": "Build first",
+        "text": "Get the Gradle build and tests running cleanly, and add the Kotlin plugin alongside Java."
+      },
+      {
+        "title": "Convert at the edges",
+        "text": "Start with new code and tests in Kotlin, then convert leaf classes such as DTOs and utilities."
+      },
+      {
+        "title": "Work inward",
+        "text": "Services and controllers move next, with nullability annotations on the Java side so the boundary stays safe."
+      }
+    ],
+    "banner": {
+      "text": "Send us your build.gradle and a short description of the app. We will suggest where Kotlin helps most.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Hire Kotlin Developers for the Work You Have",
+    "items": [
+      {
+        "title": "Kotlin Developers for Hire on Backend Services",
+        "text": "Ktor or Spring Boot APIs with coroutines, validation, auth and database access, deployed as containers on AWS. Each service ships with health checks, structured logs and integration tests."
+      },
+      {
+        "title": "Dedicated Kotlin Developers for Android Apps",
+        "text": "A developer who owns your Android app: Compose screens, offline storage, push notifications, Play Store releases and crash triage in Firebase Crashlytics."
+      },
+      {
+        "title": "Kotlin Developers in India With Your Working Hours",
+        "text": "Our India-based engineers overlap US mornings or most of the UK day. You get live standups and code reviews, and the kotlin developers hourly rate starts at $23 for a dedicated engineer."
+      },
+      {
+        "title": "Kotlin Multiplatform for Shared Logic",
+        "text": "Shared models, validation and networking for Android and iOS, with native UI on each side. We tell you plainly when Flutter or React Native would be the simpler choice."
+      },
+      {
+        "title": "Java to Kotlin Migration",
+        "text": "File-by-file conversion with the build green at every step, idiomatic rewrites after the automatic converter, and tests to prove behaviour did not change."
+      },
+      {
+        "title": "Compose Migration From XML Views",
+        "text": "Moving Android screens from XML layouts to Jetpack Compose one screen at a time, using interop so old and new screens live side by side."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What a Kotlin Hire Does Before Week Two",
+    "items": [
+      {
+        "title": "Both sides of the JVM",
+        "text": "We screen for server and Android work separately and match you to the side you need."
+      },
+      {
+        "title": "Mobile release discipline",
+        "text": "Staged rollouts, crash monitoring and version checks are part of every Android release."
+      },
+      {
+        "title": "No lock-in",
+        "text": "No minimum commitment, and signing keys and store listings stay in your accounts."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not the right fit, we replace them at no cost with a handover."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "Server, Android or both, your Kotlin and Java mix, and the backlog.",
+      "deliverable": "Role brief and skills checklist"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Developers matched on Ktor, Spring Boot, Compose or Multiplatform.",
+      "deliverable": "One to three developer profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You meet the developer and can set a coding exercise in your own repo.",
+      "deliverable": "Hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access, Gradle build running locally and a first ticket.",
+      "deliverable": "First merged pull request"
+    },
+    {
+      "title": "Ongoing review",
+      "text": "Monthly check-ins on output, build health and fit.",
+      "deliverable": "Check-in notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Kotlin"
+    },
+    {
+      "name": "Ktor"
+    },
+    {
+      "name": "Spring Boot"
+    },
+    {
+      "name": "Kotlin Coroutines"
+    },
+    {
+      "name": "Jetpack Compose"
+    },
+    {
+      "name": "Kotlin Multiplatform"
+    },
+    {
+      "name": "Room"
+    },
+    {
+      "name": "Hilt"
+    },
+    {
+      "name": "Gradle"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Firebase Crashlytics"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "What Kotlin Developers Cost",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated developer, with no placement fee and no minimum commitment.",
+    "paragraphs": [
+      "Feature work on an existing Kotlin service or Android app fits the starting rate. Multiplatform setups, large Java migrations and offline sync design need senior developers, and we price that before you interview."
+    ],
+    "factors": [
+      {
+        "title": "Platform",
+        "text": "Backend only, Android only, or shared code across both."
+      },
+      {
+        "title": "Java share",
+        "text": "A large Java codebase means migration work alongside features."
+      },
+      {
+        "title": "Offline and sync",
+        "text": "Apps that must work without signal need more design and testing."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time or part-time, and how much US overlap you need."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Kotlin developer",
+      "text": "One engineer full-time on your services or Android app.",
+      "bestFor": "Products with ongoing Kotlin work",
+      "featured": true
+    },
+    {
+      "title": "Part-time Kotlin support",
+      "text": "Fixed weekly hours for releases, dependency updates and fixes.",
+      "bestFor": "Stable apps and services",
+      "featured": false
+    },
+    {
+      "title": "Cross-platform team",
+      "text": "A Kotlin developer, an iOS developer and a tech lead for a shared-logic mobile product.",
+      "bestFor": "Android and iOS apps built together",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need separate developers for Kotlin backend and Android?",
+      "a": "Often, yes. Some engineers do both well, but most are stronger on one side, and we match you to the side your backlog needs."
+    },
+    {
+      "q": "Can you mix Kotlin into an existing Java project?",
+      "a": "Yes. Kotlin and Java compile together in the same Gradle module, so you can convert gradually."
+    },
+    {
+      "q": "Should we use Kotlin Multiplatform or Flutter?",
+      "a": "Kotlin Multiplatform suits teams that want native UI and already have Android in Kotlin. Flutter suits teams that want one UI codebase for both platforms."
+    },
+    {
+      "q": "Who holds the Play Store signing key?",
+      "a": "You do. We use Play App Signing under your account and never keep keys on our side."
+    },
+    {
+      "q": "Is Ktor or Spring Boot better for our backend?",
+      "a": "Ktor is lighter and suits small services. Spring Boot suits teams that need its security, data and integration modules or already run it."
+    }
+  ],
+  "relatedSlugs": [
+    "java-developers",
+    "backend-developers",
+    "golang-developers",
+    "nodejs-developers"
+  ],
+  "finalCta": {
+    "title": "Talk to Us About Your Kotlin Work",
+    "text": "Tell us whether it is server, Android or both. We will send a shortlist of developers who fit.",
+    "bullets": [
+      "From $23 an hour, no minimum term",
+      "Server and Android skills screened separately",
+      "Replacement at no cost, with a handover"
+    ]
+  },
+  "matrix": {
+    "title": "Kotlin full-stack developers vs separate hires",
+    "intro": "How well the app and the API agree on the data.",
+    "columns": [
+      "On",
+      "Separate Android and backend hires",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Ownership",
+        "Two people, two interpretations of the API",
+        "One engineer across Android and Ktor"
+      ],
+      [
+        "Types",
+        "Hand-written models drift apart",
+        "Shared contract and generated typed clients"
+      ],
+      [
+        "Concurrency",
+        "Callbacks and blocking calls",
+        "Coroutines and Flow with tests"
+      ],
+      [
+        "Cost",
+        "Two salaries or two contractors",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Replacement",
+        "Search starts over",
+        "Free replacement guarantee"
+      ]
+    ]
+  }
+}

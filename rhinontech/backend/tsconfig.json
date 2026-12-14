@@ -12,7 +12,13 @@
     "resolveJsonModule": true,
     "declaration": true,
     "declarationMap": true,
-    "sourceMap": true
+    "sourceMap": true,
+    // sharp >=0.35 publishes its types only via package.json "exports", which
+    // the default (node10) resolution for module=commonjs ignores. Types only;
+    // emitted code still require()s "sharp".
+    "paths": {
+      "sharp": ["./node_modules/sharp/dist/index.d.cts"]
+    }
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]

@@ -25,6 +25,10 @@ export default function PrivacyTermsClient() {
         {
           heading: "4. AI Ethics & Transparency",
           text: "Our AI systems are designed with transparency and ethics at their core. We do not use client-specific proprietary data to train generalized models without explicit, written consent. Every automated decision in our development pipeline is subject to human oversight by our expert engineering team."
+        },
+        {
+          heading: "5. Legal Entity & Privacy Contact",
+          text: "Rhinon Labs is operated by Rhinon Tech Private Limited (CIN: U62090OD2025PTC050800), registered at Plot No. 1696, Hanuman Nagar, 1st Lane, Medical Bank Colony, Near Bhabinipur Road, Brahmapur, Ganjam, Odisha 760004, India. For any privacy, data deletion, or compliance inquiries, contact us at prabhat@rhinontech.com or +91 8249 291 789."
         }
       ]
     },

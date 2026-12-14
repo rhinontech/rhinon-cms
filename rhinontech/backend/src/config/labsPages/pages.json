@@ -1,0 +1,6771 @@
+[
+ {
+  "n": 7,
+  "sheetSection": "Service Categories",
+  "page": "Product Development (Category)",
+  "sheetUrl": "https://www.rhinonlabs.com/services/product-development",
+  "type": "service",
+  "category": "services",
+  "slug": "product-development",
+  "nav": "Product Development",
+  "menu": "Services",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "keywords": {
+   "titleTag": "product development services",
+   "h1": "software product development company",
+   "h2": [
+    "product engineering services",
+    "product development outsourcing"
+   ],
+   "h3": [
+    "product development roadmap",
+    "digital product engineering",
+    "new product development software"
+   ],
+   "body": [
+    "product development partner for startups",
+    "mvp to saas product development"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-automation",
+   "automation-integration",
+   "internal-systems",
+   "web-mobile"
+  ]
+ },
+ {
+  "n": 8,
+  "sheetSection": "Service Categories",
+  "page": "AI and Automation (Category)",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ai-automation",
+  "type": "service",
+  "category": "services",
+  "slug": "ai-automation",
+  "nav": "AI and Automation",
+  "menu": "Services",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "keywords": {
+   "titleTag": "ai automation services",
+   "h1": "ai and automation development",
+   "h2": [
+    "ai and workflow automation company",
+    "automation and ai software services"
+   ],
+   "h3": [
+    "ai powered automation services",
+    "business ai automation",
+    "ai automation consulting"
+   ],
+   "body": [
+    "ai automation development company",
+    "ai agents and workflow automation"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "product-development",
+   "automation-integration",
+   "internal-systems",
+   "web-mobile"
+  ]
+ },
+ {
+  "n": 9,
+  "sheetSection": "Service Categories",
+  "page": "Automation and Integration (Category)",
+  "sheetUrl": "https://www.rhinonlabs.com/services/automation-integration",
+  "type": "service",
+  "category": "services",
+  "slug": "automation-integration",
+  "nav": "Automation and Integration",
+  "menu": "Services",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "keywords": {
+   "titleTag": "automation and integration services",
+   "h1": "business integration and automation",
+   "h2": [
+    "system integration and automation",
+    "workflow and api integration services"
+   ],
+   "h3": [
+    "integration and automation company",
+    "automation integration solutions",
+    "enterprise automation and integration"
+   ],
+   "body": [
+    "connect business systems and automate",
+    "automation integration consulting"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "product-development",
+   "ai-automation",
+   "internal-systems",
+   "web-mobile"
+  ]
+ },
+ {
+  "n": 10,
+  "sheetSection": "Service Categories",
+  "page": "Internal Systems (Category)",
+  "sheetUrl": "https://www.rhinonlabs.com/services/internal-systems",
+  "type": "service",
+  "category": "services",
+  "slug": "internal-systems",
+  "nav": "Internal Systems",
+  "menu": "Services",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "keywords": {
+   "titleTag": "internal systems development",
+   "h1": "custom internal business systems",
+   "h2": [
+    "internal business software development",
+    "internal operations software"
+   ],
+   "h3": [
+    "back office systems development",
+    "internal software for operations teams",
+    "custom business management software"
+   ],
+   "body": [
+    "internal system integration",
+    "operations management systems"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "product-development",
+   "ai-automation",
+   "automation-integration",
+   "web-mobile"
+  ]
+ },
+ {
+  "n": 11,
+  "sheetSection": "Service Categories",
+  "page": "Web and Mobile (Category)",
+  "sheetUrl": "https://www.rhinonlabs.com/services/web-mobile",
+  "type": "service",
+  "category": "services",
+  "slug": "web-mobile",
+  "nav": "Web and Mobile",
+  "menu": "Services",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "keywords": {
+   "titleTag": "web and mobile app development company",
+   "h1": "web and mobile development services",
+   "h2": [
+    "mobile and web application development",
+    "web and mobile app development for startups"
+   ],
+   "h3": [
+    "cross platform web and mobile development",
+    "full stack web and mobile development",
+    "web and mobile product development"
+   ],
+   "body": [
+    "web and mobile app builders",
+    "custom web and mobile applications"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "product-development",
+   "ai-automation",
+   "automation-integration",
+   "internal-systems"
+  ]
+ },
+ {
+  "n": 12,
+  "sheetSection": "Services",
+  "page": "MVP Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/mvp-development",
+  "type": "service",
+  "category": "services",
+  "slug": "mvp-development",
+  "nav": "MVP Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "mvp software development",
+   "h1": "mvp in software",
+   "h2": [
+    "startup mvp",
+    "mvp launch"
+   ],
+   "h3": [
+    "what is mvp in project",
+    "mvp development company",
+    "mvp development services"
+   ],
+   "body": [
+    "mvp development cost",
+    "mvp development process"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 13,
+  "sheetSection": "Services",
+  "page": "AI Agents",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ai-agents",
+  "type": "service",
+  "category": "services",
+  "slug": "ai-agents",
+  "nav": "AI Agents",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "ai agent development company",
+   "h1": "multi agent ai platform",
+   "h2": [
+    "agent evaluation",
+    "evaluating ai agents"
+   ],
+   "h3": [
+    "ai chatbot vs ai agent",
+    "what is an agentic ai",
+    "ai agent development services"
+   ],
+   "body": [
+    "agentic ai development company",
+    "custom ai agents for business"
+   ],
+   "competitorBacked": 6
+  },
+  "relatedCandidates": [
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 14,
+  "sheetSection": "Services",
+  "page": "Workflow Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/services/workflow-automation",
+  "type": "service",
+  "category": "services",
+  "slug": "workflow-automation",
+  "nav": "Workflow Automation",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "workflow ai company",
+   "h1": "workflow automation services",
+   "h2": [
+    "business workflow automation",
+    "workflow automation software"
+   ],
+   "h3": [
+    "workflow automation definition",
+    "crm workflow automation",
+    "automate manual business processes"
+   ],
+   "body": [
+    "workflow automation cost",
+    "zapier vs custom automation"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 15,
+  "sheetSection": "Services",
+  "page": "Internal Dashboards",
+  "sheetUrl": "https://www.rhinonlabs.com/services/internal-dashboards",
+  "type": "service",
+  "category": "services",
+  "slug": "internal-dashboards",
+  "nav": "Internal Dashboards",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "business analytics service",
+   "h1": "ai for business intelligence",
+   "h2": [
+    "business intelligence companies",
+    "ai powered business intelligence"
+   ],
+   "h3": [
+    "custom dashboard development",
+    "kpi dashboard development",
+    "real time dashboard development"
+   ],
+   "body": [
+    "operations dashboard",
+    "dashboard development cost"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 16,
+  "sheetSection": "Services",
+  "page": "Mobile App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/mobile-app-development",
+  "type": "service",
+  "category": "services",
+  "slug": "mobile-app-development",
+  "nav": "Mobile App Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "mobile application development company",
+   "h1": "mobile app development services",
+   "h2": [
+    "mobile app building services",
+    "native app development"
+   ],
+   "h3": [
+    "cost of mobile application development",
+    "flutter vs react native",
+    "android vs ios operating system"
+   ],
+   "body": [
+    "mobile app development company india",
+    "cross platform app development"
+   ],
+   "competitorBacked": 7
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 17,
+  "sheetSection": "Services",
+  "page": "Web Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/web-development",
+  "type": "service",
+  "category": "services",
+  "slug": "web-development",
+  "nav": "Web Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "top web development agencies",
+   "h1": "small companies web design",
+   "h2": [
+    "ecommerce website development services",
+    "web development company for startups"
+   ],
+   "h3": [
+    "website and web app development",
+    "web development services for small business",
+    "web development agency india"
+   ],
+   "body": [
+    "web development cost",
+    "website development process"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 18,
+  "sheetSection": "Services",
+  "page": "UI/UX Design",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ui-ux-design",
+  "type": "service",
+  "category": "services",
+  "slug": "ui-ux-design",
+  "nav": "UI/UX Design",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "mobile app ui design",
+   "h1": "ui design for mobile app",
+   "h2": [
+    "prototyping ux design",
+    "top ui ux design company"
+   ],
+   "h3": [
+    "ui ux design services",
+    "ui ux design for startups",
+    "ui ux design for business"
+   ],
+   "body": [
+    "ui ux design strategy",
+    "ui ux design cost"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 19,
+  "sheetSection": "Services",
+  "page": "Website Design and Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/website-design-and-development",
+  "type": "service",
+  "category": "services",
+  "slug": "website-design-and-development",
+  "nav": "Website Design and Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "saas website design agency",
+   "h1": "website development company",
+   "h2": [
+    "website development services for small business",
+    "cms website development"
+   ],
+   "h3": [
+    "website performance optimization",
+    "website development cost",
+    "landing page development"
+   ],
+   "body": [
+    "technical seo for websites",
+    "wordpress and webflow development"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 20,
+  "sheetSection": "Services",
+  "page": "Web Application Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/web-application-development",
+  "type": "service",
+  "category": "services",
+  "slug": "web-application-development",
+  "nav": "Web Application Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "web app development services",
+   "h1": "web application development company india",
+   "h2": [
+    "website application development company",
+    "website app development"
+   ],
+   "h3": [
+    "front-end web development technologies",
+    "cost of developing a web site",
+    "web application development services"
+   ],
+   "body": [
+    "web design services for nonprofits",
+    "custom web application development"
+   ],
+   "competitorBacked": 8
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 21,
+  "sheetSection": "Services",
+  "page": "Android Application Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/android-application-development",
+  "type": "service",
+  "category": "services",
+  "slug": "android-application-development",
+  "nav": "Android Application Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "android app development company",
+   "h1": "android development company in india",
+   "h2": [
+    "android app development firm",
+    "android app development companies"
+   ],
+   "h3": [
+    "android development companies",
+    "android software development company",
+    "android development company india"
+   ],
+   "body": [
+    "best android development company",
+    "android application developers"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 22,
+  "sheetSection": "Services",
+  "page": "iPhone Application Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/iphone-application-development",
+  "type": "service",
+  "category": "services",
+  "slug": "iphone-application-development",
+  "nav": "iPhone Application Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "iphone app development agencies",
+   "h1": "iphone app development company",
+   "h2": [
+    "iphone mobile application development company",
+    "iphone application developers"
+   ],
+   "h3": [
+    "iphone application development companies",
+    "iphone app development services",
+    "custom iphone app development"
+   ],
+   "body": [
+    "iphone app development for startups",
+    "iphone app development process"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 23,
+  "sheetSection": "Services",
+  "page": "Flutter Application Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/flutter-application-development",
+  "type": "service",
+  "category": "services",
+  "slug": "flutter-application-development",
+  "nav": "Flutter Application Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "flutter app development services",
+   "h1": "flutter app development companies",
+   "h2": [
+    "flutter app development service",
+    "flutter mobile app development company"
+   ],
+   "h3": [
+    "best flutter app development company",
+    "flutter mobile application development company",
+    "custom flutter app development"
+   ],
+   "body": [
+    "flutter app development for startups",
+    "flutter app development process"
+   ],
+   "competitorBacked": 6
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 24,
+  "sheetSection": "Services",
+  "page": "Cloud Application Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/cloud-application-development",
+  "type": "service",
+  "category": "services",
+  "slug": "cloud-application-development",
+  "nav": "Cloud Application Development",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "cloud application development company",
+   "h1": "cloud application development services",
+   "h2": [
+    "custom cloud application development",
+    "cloud application development for startups"
+   ],
+   "h3": [
+    "cloud application development process",
+    "cloud application development cost",
+    "cloud application development agency in india"
+   ],
+   "body": [
+    "cloud application development outsourcing",
+    "cloud application development solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 25,
+  "sheetSection": "Services",
+  "page": "Shopify App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/shopify-app-development",
+  "type": "service",
+  "category": "services",
+  "slug": "shopify-app-development",
+  "nav": "Shopify App Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "shopify development companies",
+   "h1": "shopify plus development firm",
+   "h2": [
+    "shopify app development company",
+    "shopify app development services"
+   ],
+   "h3": [
+    "custom shopify app development",
+    "shopify app development for startups",
+    "shopify app development process"
+   ],
+   "body": [
+    "shopify app development cost",
+    "shopify app development agency in india"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 26,
+  "sheetSection": "Services",
+  "page": "App Maintenance",
+  "sheetUrl": "https://www.rhinonlabs.com/services/app-maintenance",
+  "type": "service",
+  "category": "services",
+  "slug": "app-maintenance",
+  "nav": "App Maintenance",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "website maintenance charges",
+   "h1": "app maintenance services",
+   "h2": [
+    "software maintenance and support",
+    "app maintenance cost"
+   ],
+   "h3": [
+    "application support and maintenance",
+    "app maintenance contract",
+    "post launch app support"
+   ],
+   "body": [
+    "software support retainer",
+    "managed software support"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 27,
+  "sheetSection": "Services",
+  "page": "Business Process Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/services/business-process-automation",
+  "type": "service",
+  "category": "services",
+  "slug": "business-process-automation",
+  "nav": "Business Process Automation",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "business process automation company",
+   "h1": "business process automation services",
+   "h2": [
+    "business process automation for startups",
+    "business process automation for business"
+   ],
+   "h3": [
+    "business process automation strategy",
+    "business process automation cost",
+    "business process automation firm in india"
+   ],
+   "body": [
+    "business process automation process",
+    "business process automation solutions"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 28,
+  "sheetSection": "Services",
+  "page": "Discovery Workshop",
+  "sheetUrl": "https://www.rhinonlabs.com/services/discovery-workshop",
+  "type": "service",
+  "category": "services",
+  "slug": "discovery-workshop",
+  "nav": "Discovery Workshop",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "software discovery workshop",
+   "h1": "product discovery workshop",
+   "h2": [
+    "discovery phase in software development",
+    "product discovery services"
+   ],
+   "h3": [
+    "user requirements examples",
+    "scoping definition",
+    "requirements workshop for software projects"
+   ],
+   "body": [
+    "discovery workshop cost",
+    "discovery workshop agenda"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 29,
+  "sheetSection": "Services",
+  "page": "Ecommerce Customer Service Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ecommerce-customer-service-automation",
+  "type": "service",
+  "category": "services",
+  "slug": "ecommerce-customer-service-automation",
+  "nav": "Ecommerce Customer Service Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "ecommerce customer service automation software",
+   "h1": "ecommerce customer service automation services",
+   "h2": [
+    "ecommerce customer service automation for small business",
+    "ecommerce customer service automation tools"
+   ],
+   "h3": [
+    "ecommerce customer service automation workflow",
+    "ecommerce customer service automation cost",
+    "ecommerce customer service automation examples"
+   ],
+   "body": [
+    "ecommerce customer service automation with ai",
+    "best ecommerce customer service automation solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 30,
+  "sheetSection": "Services",
+  "page": "QA Services",
+  "sheetUrl": "https://www.rhinonlabs.com/services/qa-services",
+  "type": "service",
+  "category": "services",
+  "slug": "qa-services",
+  "nav": "QA Services",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "qa testing services",
+   "h1": "software testing company",
+   "h2": [
+    "manual and automated testing services",
+    "mobile app testing services"
+   ],
+   "h3": [
+    "test automation services",
+    "qa outsourcing company",
+    "software qa services cost"
+   ],
+   "body": [
+    "api testing services",
+    "qa services for startups"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 31,
+  "sheetSection": "Services",
+  "page": "Native Application Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/native-application-development",
+  "type": "service",
+  "category": "services",
+  "slug": "native-application-development",
+  "nav": "Native Application Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "native app development company",
+   "h1": "native mobile development",
+   "h2": [
+    "react native app development service",
+    "react native development companies"
+   ],
+   "h3": [
+    "react-native development company",
+    "top ai native companies",
+    "native app development services"
+   ],
+   "body": [
+    "custom native app development",
+    "native app development for startups"
+   ],
+   "competitorBacked": 6
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 32,
+  "sheetSection": "Services",
+  "page": "DevOps Consulting Services",
+  "sheetUrl": "https://www.rhinonlabs.com/services/devops-consulting-services",
+  "type": "service",
+  "category": "services",
+  "slug": "devops-consulting-services",
+  "nav": "DevOps Consulting Services",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "devops software company",
+   "h1": "top devops companies",
+   "h2": [
+    "hire devops team",
+    "devops software companies"
+   ],
+   "h3": [
+    "devops consulting company",
+    "devops consulting services",
+    "devops consulting for startups"
+   ],
+   "body": [
+    "devops consulting for business",
+    "devops consulting strategy"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 33,
+  "sheetSection": "Services",
+  "page": "Blockchain Development Company",
+  "sheetUrl": "https://www.rhinonlabs.com/services/blockchain-development-company",
+  "type": "service",
+  "category": "services",
+  "slug": "blockchain-development-company",
+  "nav": "Blockchain Development Company",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "blockchain development company",
+   "h1": "blockchain development services",
+   "h2": [
+    "blockchain app development company",
+    "custom blockchain development"
+   ],
+   "h3": [
+    "blockchain development for startups",
+    "blockchain development process",
+    "blockchain development cost"
+   ],
+   "body": [
+    "blockchain development agency in india",
+    "blockchain development outsourcing"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 34,
+  "sheetSection": "Services",
+  "page": "AR/VR App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ar-vr-app-development",
+  "type": "service",
+  "category": "services",
+  "slug": "ar-vr-app-development",
+  "nav": "AR/VR App Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "ar vr development company",
+   "h1": "augmented reality development company",
+   "h2": [
+    "ar app development company",
+    "augmented reality app development company"
+   ],
+   "h3": [
+    "augmented reality developer",
+    "ar vr app development company",
+    "ar vr app development services"
+   ],
+   "body": [
+    "custom ar vr app development",
+    "ar vr app development for startups"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 35,
+  "sheetSection": "Services",
+  "page": "OTT App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ott-app-development",
+  "type": "service",
+  "category": "services",
+  "slug": "ott-app-development",
+  "nav": "OTT App Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "ott app development company",
+   "h1": "ott app development services",
+   "h2": [
+    "custom ott app development",
+    "ott app development for startups"
+   ],
+   "h3": [
+    "ott app development process",
+    "ott app development cost",
+    "ott app development agency in india"
+   ],
+   "body": [
+    "ott app development outsourcing",
+    "ott app development solutions"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "iot-development-services",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 36,
+  "sheetSection": "Services",
+  "page": "IoT Development Services",
+  "sheetUrl": "https://www.rhinonlabs.com/services/iot-development-services",
+  "type": "service",
+  "category": "services",
+  "slug": "iot-development-services",
+  "nav": "IoT Development Services",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "iot app development companies",
+   "h1": "iot software",
+   "h2": [
+    "iot development company",
+    "iot development services"
+   ],
+   "h3": [
+    "custom iot development",
+    "iot development for startups",
+    "iot development process"
+   ],
+   "body": [
+    "iot development cost",
+    "iot development agency in india"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "custom-software-development",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 37,
+  "sheetSection": "Services",
+  "page": "Custom Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/custom-software-development",
+  "type": "service",
+  "category": "services",
+  "slug": "custom-software-development",
+  "nav": "Custom Software Development",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "it software development company",
+   "h1": "enterprise software development services",
+   "h2": [
+    "custom software development company",
+    "custom software development services"
+   ],
+   "h3": [
+    "custom software development cost",
+    "custom software development process",
+    "custom software development for startups"
+   ],
+   "body": [
+    "bespoke software development",
+    "software development outsourcing"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "product-discovery-prototyping"
+  ]
+ },
+ {
+  "n": 38,
+  "sheetSection": "Services",
+  "page": "Product Discovery and Prototyping",
+  "sheetUrl": "https://www.rhinonlabs.com/services/product-discovery-prototyping",
+  "type": "service",
+  "category": "services",
+  "slug": "product-discovery-prototyping",
+  "nav": "Product Discovery and Prototyping",
+  "menu": "Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "keywords": {
+   "titleTag": "proof of concept design",
+   "h1": "wireframe and prototype",
+   "h2": [
+    "user interface prototyping",
+    "prototype development company"
+   ],
+   "h3": [
+    "poc vs pilot",
+    "clickable prototype development",
+    "software requirements analysis"
+   ],
+   "body": [
+    "product design services",
+    "proof of concept development services"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "mvp-development",
+   "mobile-app-development",
+   "web-development",
+   "ui-ux-design",
+   "website-design-and-development",
+   "web-application-development",
+   "android-application-development",
+   "iphone-application-development",
+   "flutter-application-development",
+   "shopify-app-development",
+   "discovery-workshop",
+   "native-application-development",
+   "blockchain-development-company",
+   "ar-vr-app-development",
+   "ott-app-development",
+   "iot-development-services",
+   "custom-software-development"
+  ]
+ },
+ {
+  "n": 39,
+  "sheetSection": "Services",
+  "page": "AI Integration Services",
+  "sheetUrl": "https://www.rhinonlabs.com/services/ai-integration",
+  "type": "service",
+  "category": "services",
+  "slug": "ai-integration",
+  "nav": "AI Integration Services",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "ai integration services",
+   "h1": "integrate ai into existing software",
+   "h2": [
+    "ai api integration",
+    "openai api integration services"
+   ],
+   "h3": [
+    "what is ai api",
+    "add ai features to an existing app",
+    "ai integration for business"
+   ],
+   "body": [
+    "ai integration cost",
+    "ai crm integration"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 40,
+  "sheetSection": "Services",
+  "page": "API and Systems Integration",
+  "sheetUrl": "https://www.rhinonlabs.com/services/api-integration",
+  "type": "service",
+  "category": "services",
+  "slug": "api-integration",
+  "nav": "API and Systems Integration",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "api development company",
+   "h1": "erp integration consultant",
+   "h2": [
+    "api integration services",
+    "api integration for business systems"
+   ],
+   "h3": [
+    "third party api integration",
+    "payment gateway integration services",
+    "data integration between business tools"
+   ],
+   "body": [
+    "api integration cost",
+    "custom api development"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "internal-tools-development",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 41,
+  "sheetSection": "Services",
+  "page": "Internal Tools Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/internal-tools-development",
+  "type": "service",
+  "category": "services",
+  "slug": "internal-tools-development",
+  "nav": "Internal Tools Development",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "enterprise app development services",
+   "h1": "enterprise application development services",
+   "h2": [
+    "internal tools development",
+    "back office software development"
+   ],
+   "h3": [
+    "internal tools for startups",
+    "operations management software development",
+    "internal tool builder alternatives"
+   ],
+   "body": [
+    "employee portal development",
+    "custom admin tools"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "client-portal-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 42,
+  "sheetSection": "Services",
+  "page": "Client Portal Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/client-portal-development",
+  "type": "service",
+  "category": "services",
+  "slug": "client-portal-development",
+  "nav": "Client Portal Development",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "ecommerce portal development services",
+   "h1": "vendor portal",
+   "h2": [
+    "client portal development company",
+    "customer portal development"
+   ],
+   "h3": [
+    "secure client portal software",
+    "client portal for service businesses",
+    "client portal features"
+   ],
+   "body": [
+    "client portal development cost",
+    "custom client portal vs off the shelf"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "admin-panel-development"
+  ]
+ },
+ {
+  "n": 43,
+  "sheetSection": "Services",
+  "page": "Admin Panel Development",
+  "sheetUrl": "https://www.rhinonlabs.com/services/admin-panel-development",
+  "type": "service",
+  "category": "services",
+  "slug": "admin-panel-development",
+  "nav": "Admin Panel Development",
+  "menu": "Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "keywords": {
+   "titleTag": "custom cms development services",
+   "h1": "order management system",
+   "h2": [
+    "admin panel development",
+    "role based access admin panel"
+   ],
+   "h3": [
+    "admin dashboard development",
+    "back office admin system",
+    "management system development"
+   ],
+   "body": [
+    "approval workflow admin",
+    "admin portal development"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "workflow-automation",
+   "internal-dashboards",
+   "cloud-application-development",
+   "app-maintenance",
+   "business-process-automation",
+   "qa-services",
+   "devops-consulting-services",
+   "api-integration",
+   "internal-tools-development",
+   "client-portal-development"
+  ]
+ },
+ {
+  "n": 44,
+  "sheetSection": "Solutions",
+  "page": "CRM Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/crm-software-development",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "crm-software-development",
+  "nav": "CRM Software Development",
+  "menu": "AI Solutions",
+  "menuGroup": "PRODUCT TYPES",
+  "keywords": {
+   "titleTag": "crm software for real estate industry",
+   "h1": "crm software platforms",
+   "h2": [
+    "crm platform list",
+    "crm platforms list"
+   ],
+   "h3": [
+    "crm software development company",
+    "most popular crm software",
+    "crm development software"
+   ],
+   "body": [
+    "crm software development services",
+    "crm software development cost"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "saas-app-development",
+   "startup-app-development",
+   "enterprise-software-development",
+   "on-demand-app-development",
+   "architecture-as-a-service"
+  ]
+ },
+ {
+  "n": 45,
+  "sheetSection": "Solutions",
+  "page": "SaaS App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/saas-app-development",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "saas-app-development",
+  "nav": "SaaS App Development",
+  "menu": "AI Solutions",
+  "menuGroup": "PRODUCT TYPES",
+  "keywords": {
+   "titleTag": "saas development",
+   "h1": "saas application",
+   "h2": [
+    "saas apps",
+    "saas mvp development services"
+   ],
+   "h3": [
+    "saas based product development company",
+    "saas product development",
+    "multi tenant saas architecture"
+   ],
+   "body": [
+    "how to build a saas product",
+    "saas platform development"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "crm-software-development",
+   "startup-app-development",
+   "enterprise-software-development",
+   "on-demand-app-development",
+   "architecture-as-a-service"
+  ]
+ },
+ {
+  "n": 46,
+  "sheetSection": "Solutions",
+  "page": "Startup App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/startup-app-development",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "startup-app-development",
+  "nav": "Startup App Development",
+  "menu": "AI Solutions",
+  "menuGroup": "PRODUCT TYPES",
+  "keywords": {
+   "titleTag": "startup software companies",
+   "h1": "startup app developers",
+   "h2": [
+    "development startup",
+    "startup product development companies"
+   ],
+   "h3": [
+    "startup app development company",
+    "startup app development services",
+    "startup app development for startups"
+   ],
+   "body": [
+    "startup app development for small business",
+    "startup app development process"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "crm-software-development",
+   "saas-app-development",
+   "enterprise-software-development",
+   "on-demand-app-development",
+   "architecture-as-a-service"
+  ]
+ },
+ {
+  "n": 47,
+  "sheetSection": "Solutions",
+  "page": "Enterprise Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/enterprise-software-development",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "enterprise-software-development",
+  "nav": "Enterprise Software Development",
+  "menu": "AI Solutions",
+  "menuGroup": "PRODUCT TYPES",
+  "keywords": {
+   "titleTag": "enterprise mobile apps development",
+   "h1": "enterprise mobile development",
+   "h2": [
+    "enterprise app development companies",
+    "enterprise application development company"
+   ],
+   "h3": [
+    "enterprise ai development services",
+    "enterprise ai development company",
+    "enterprise web application development company"
+   ],
+   "body": [
+    "enterprise application solutions",
+    "enterprise application development companies"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "crm-software-development",
+   "saas-app-development",
+   "startup-app-development",
+   "on-demand-app-development",
+   "architecture-as-a-service"
+  ]
+ },
+ {
+  "n": 48,
+  "sheetSection": "Solutions",
+  "page": "On-Demand App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/on-demand-app-development",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "on-demand-app-development",
+  "nav": "On-Demand App Development",
+  "menu": "AI Solutions",
+  "menuGroup": "PRODUCT TYPES",
+  "keywords": {
+   "titleTag": "on demand app development",
+   "h1": "on-demand-application-development",
+   "h2": [
+    "on demand grocery delivery app development",
+    "on-demand tv apps"
+   ],
+   "h3": [
+    "on-demand delivery app development company",
+    "on-demand app development companies",
+    "on demand app development company"
+   ],
+   "body": [
+    "on demand app development services",
+    "custom on demand app development"
+   ],
+   "competitorBacked": 6
+  },
+  "relatedCandidates": [
+   "crm-software-development",
+   "saas-app-development",
+   "startup-app-development",
+   "enterprise-software-development",
+   "architecture-as-a-service"
+  ]
+ },
+ {
+  "n": 49,
+  "sheetSection": "Solutions",
+  "page": "Architecture as a Service",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/architecture-as-a-service",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "architecture-as-a-service",
+  "nav": "Architecture as a Service",
+  "menu": "AI Solutions",
+  "menuGroup": "PRODUCT TYPES",
+  "keywords": {
+   "titleTag": "architecture service",
+   "h1": "it architects",
+   "h2": [
+    "web app architecture",
+    "cloud architecture consulting"
+   ],
+   "h3": [
+    "software architecture company",
+    "software architecture services",
+    "software architecture for startups"
+   ],
+   "body": [
+    "software architecture for business",
+    "software architecture strategy"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "crm-software-development",
+   "saas-app-development",
+   "startup-app-development",
+   "enterprise-software-development",
+   "on-demand-app-development"
+  ]
+ },
+ {
+  "n": 50,
+  "sheetSection": "Solutions",
+  "page": "Sales Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/sales-automation",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "sales-automation",
+  "nav": "Sales Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "sales automation crm",
+   "h1": "crm development company",
+   "h2": [
+    "sales automation software",
+    "crm workflow automation software"
+   ],
+   "h3": [
+    "sales follow up automation",
+    "lead routing automation",
+    "automated sales reporting"
+   ],
+   "body": [
+    "sales pipeline automation",
+    "sales automation for small business"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "customer-support-automation",
+   "finance-invoice-automation",
+   "employee-onboarding-automation",
+   "lead-qualification-agent",
+   "ai-recruitment-automation",
+   "ai-interview-automation"
+  ]
+ },
+ {
+  "n": 51,
+  "sheetSection": "Solutions",
+  "page": "Customer Support Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/customer-support-automation",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "customer-support-automation",
+  "nav": "Customer Support Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "ai support bot",
+   "h1": "customer support automation",
+   "h2": [
+    "support ticket routing automation",
+    "customer service automation software"
+   ],
+   "h3": [
+    "ai customer support agent",
+    "help desk automation",
+    "support inbox triage automation"
+   ],
+   "body": [
+    "knowledge base support bot",
+    "customer support automation cost"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "sales-automation",
+   "finance-invoice-automation",
+   "employee-onboarding-automation",
+   "lead-qualification-agent",
+   "ai-recruitment-automation",
+   "ai-interview-automation"
+  ]
+ },
+ {
+  "n": 52,
+  "sheetSection": "Solutions",
+  "page": "Operations Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/operations-automation",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "operations-automation",
+  "nav": "Operations Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "business operations automation",
+   "h1": "operations workflow automation",
+   "h2": [
+    "automate repetitive operational tasks",
+    "operations automation for small business"
+   ],
+   "h3": [
+    "operations process automation",
+    "automated task handoffs",
+    "operations automation tools"
+   ],
+   "body": [
+    "operations reporting automation",
+    "operations automation cost"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 53,
+  "sheetSection": "Solutions",
+  "page": "Finance and Invoice Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/finance-invoice-automation",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "finance-invoice-automation",
+  "nav": "Finance and Invoice Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "invoice processing automation software",
+   "h1": "accounting automation solutions",
+   "h2": [
+    "invoice automation software",
+    "automated invoice reminders"
+   ],
+   "h3": [
+    "invoice reconciliation automation",
+    "finance process automation",
+    "accounts payable automation"
+   ],
+   "body": [
+    "payment reminder automation",
+    "billing automation software"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "sales-automation",
+   "customer-support-automation",
+   "employee-onboarding-automation",
+   "lead-qualification-agent",
+   "ai-recruitment-automation",
+   "ai-interview-automation"
+  ]
+ },
+ {
+  "n": 54,
+  "sheetSection": "Solutions",
+  "page": "Employee Onboarding Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/employee-onboarding-automation",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "employee-onboarding-automation",
+  "nav": "Employee Onboarding Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "employee onboarding automation",
+   "h1": "automated employee onboarding software",
+   "h2": [
+    "new hire onboarding automation",
+    "hr workflow automation"
+   ],
+   "h3": [
+    "onboarding checklist automation",
+    "employee onboarding workflow",
+    "it account setup automation"
+   ],
+   "body": [
+    "hr onboarding software development",
+    "client onboarding automation software"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "sales-automation",
+   "customer-support-automation",
+   "finance-invoice-automation",
+   "lead-qualification-agent",
+   "ai-recruitment-automation",
+   "ai-interview-automation"
+  ]
+ },
+ {
+  "n": 55,
+  "sheetSection": "Solutions",
+  "page": "Document Intelligence",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/document-intelligence",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "document-intelligence",
+  "nav": "Document Intelligence",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "automated document processing software",
+   "h1": "document processing company",
+   "h2": [
+    "best document assembly software",
+    "document intelligence software"
+   ],
+   "h3": [
+    "intelligent document processing",
+    "document data extraction software",
+    "ocr document processing"
+   ],
+   "body": [
+    "document classification automation",
+    "ai document summarization"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 56,
+  "sheetSection": "Solutions",
+  "page": "AI Knowledge Assistant",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/ai-knowledge-assistant",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "ai-knowledge-assistant",
+  "nav": "AI Knowledge Assistant",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "artificial intelligence virtual assistants",
+   "h1": "virtual ai assistants",
+   "h2": [
+    "ai knowledge assistant",
+    "internal knowledge search ai"
+   ],
+   "h3": [
+    "what is ai copilot",
+    "company knowledge base chatbot",
+    "ai assistant for employees"
+   ],
+   "body": [
+    "private ai assistant",
+    "rag knowledge assistant"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 57,
+  "sheetSection": "Solutions",
+  "page": "Lead Qualification Agent",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/lead-qualification-agent",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "lead-qualification-agent",
+  "nav": "Lead Qualification Agent",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "ai lead qualification",
+   "h1": "lead qualification agent",
+   "h2": [
+    "ai lead scoring software",
+    "lead qualification automation"
+   ],
+   "h3": [
+    "ai sdr agent",
+    "automated lead follow up",
+    "ai lead routing"
+   ],
+   "body": [
+    "lead research automation",
+    "crm lead enrichment"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "sales-automation",
+   "customer-support-automation",
+   "finance-invoice-automation",
+   "employee-onboarding-automation",
+   "ai-recruitment-automation",
+   "ai-interview-automation"
+  ]
+ },
+ {
+  "n": 58,
+  "sheetSection": "Solutions",
+  "page": "AI Email Assistant",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/ai-email-assistant",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "ai-email-assistant",
+  "nav": "AI Email Assistant",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "automated email platforms",
+   "h1": "automated email services",
+   "h2": [
+    "email automation services",
+    "ai email assistant"
+   ],
+   "h3": [
+    "ai email triage",
+    "email reply drafting ai",
+    "inbox automation for business"
+   ],
+   "body": [
+    "ai email classification",
+    "shared inbox automation"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 59,
+  "sheetSection": "Solutions",
+  "page": "Client Portal",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/client-portal",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "client-portal",
+  "nav": "Client Portal",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "client portal software",
+   "h1": "customer self service portal",
+   "h2": [
+    "client portal for small business",
+    "client project status portal"
+   ],
+   "h3": [
+    "client file sharing portal",
+    "client portal with login",
+    "client intake portal"
+   ],
+   "body": [
+    "client portal examples",
+    "client portal integration with crm"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 60,
+  "sheetSection": "Solutions",
+  "page": "Business KPI Dashboard",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/business-kpi-dashboard",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "business-kpi-dashboard",
+  "nav": "Business KPI Dashboard",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "business kpi dashboard",
+   "h1": "kpi dashboard software",
+   "h2": [
+    "kpi reporting automation",
+    "business reporting dashboard"
+   ],
+   "h3": [
+    "multi source reporting dashboard",
+    "executive kpi dashboard",
+    "sales and operations dashboard"
+   ],
+   "body": [
+    "real time kpi tracking",
+    "kpi dashboard for small business"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 61,
+  "sheetSection": "Solutions",
+  "page": "Field Operations App",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/field-operations-app",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "field-operations-app",
+  "nav": "Field Operations App",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "hvac field service software",
+   "h1": "field operations app",
+   "h2": [
+    "field service management software",
+    "offline field app development"
+   ],
+   "h3": [
+    "field inspection app",
+    "field team checklist app",
+    "job photo capture app"
+   ],
+   "body": [
+    "field service app development",
+    "field worker mobile app"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 62,
+  "sheetSection": "Solutions",
+  "page": "Booking and Intake System",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/booking-intake-system",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "booking-intake-system",
+  "nav": "Booking and Intake System",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "booking system development",
+   "h1": "appointment booking software",
+   "h2": [
+    "client intake form software",
+    "online booking and intake system"
+   ],
+   "h3": [
+    "custom booking app development",
+    "registration and booking portal",
+    "lead capture and booking"
+   ],
+   "body": [
+    "booking system with payments",
+    "service booking software"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "crm-tool-integration",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 63,
+  "sheetSection": "Solutions",
+  "page": "CRM and Tool Integration",
+  "sheetUrl": "https://www.rhinonlabs.com/solutions/crm-tool-integration",
+  "type": "solution",
+  "category": "solutions",
+  "slug": "crm-tool-integration",
+  "nav": "CRM and Tool Integration",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "crm software platform",
+   "h1": "salesforce implementation services",
+   "h2": [
+    "list of crm software",
+    "crm integration services"
+   ],
+   "h3": [
+    "zoho crm integration",
+    "crm and accounting integration",
+    "sync crm with business tools"
+   ],
+   "body": [
+    "crm api integration",
+    "crm automation"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "ai-voice-agent",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 64,
+  "sheetSection": "Industries",
+  "page": "Retail and Ecommerce App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/retail-ecommerce-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "retail-ecommerce-app-development",
+  "nav": "Retail and Ecommerce App Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "ecommerce app development company",
+   "h1": "ecommerce mobile app development company",
+   "h2": [
+    "ecommerce app development services",
+    "ai for retailers"
+   ],
+   "h3": [
+    "ai in retail",
+    "retail inventory management software",
+    "ecommerce automation"
+   ],
+   "body": [
+    "shopify app development",
+    "ecommerce operations dashboard"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 65,
+  "sheetSection": "Industries",
+  "page": "Marketplace App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/marketplace-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "marketplace-app-development",
+  "nav": "Marketplace App Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "online marketplace development company",
+   "h1": "marketplace app development company",
+   "h2": [
+    "marketplace app development services",
+    "custom marketplace app development"
+   ],
+   "h3": [
+    "marketplace app for startups",
+    "marketplace app features",
+    "marketplace app development cost"
+   ],
+   "body": [
+    "marketplace app development in india",
+    "marketplace app development timeline"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 66,
+  "sheetSection": "Industries",
+  "page": "Logistics Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/logistics-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "logistics-software-development",
+  "nav": "Logistics Software Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "logistics software development company",
+   "h1": "logistics software development services",
+   "h2": [
+    "logistics software development companies",
+    "on demand logistics app"
+   ],
+   "h3": [
+    "fleet management software development",
+    "warehouse management system development",
+    "dispatch software development"
+   ],
+   "body": [
+    "supply chain automation software",
+    "logistics dashboard development"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 67,
+  "sheetSection": "Industries",
+  "page": "Fintech Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/fintech-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "fintech-software-development",
+  "nav": "Fintech Software Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "fintech software development company",
+   "h1": "fintech software solutions",
+   "h2": [
+    "fintech app development companies",
+    "fintech software development companies"
+   ],
+   "h3": [
+    "finance software development services",
+    "finance mobile app development",
+    "finance ai companies"
+   ],
+   "body": [
+    "best fintech companies",
+    "fintech app development services"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 68,
+  "sheetSection": "Industries",
+  "page": "Banking Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/banking-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "banking-software-development",
+  "nav": "Banking Software Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "banking software development company",
+   "h1": "mobile banking app development services",
+   "h2": [
+    "banking it services",
+    "mobile application development for banking"
+   ],
+   "h3": [
+    "banking api providers",
+    "fintech banking apps",
+    "mobile banking app development company"
+   ],
+   "body": [
+    "mobile banking app developers",
+    "custom banking software development"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 69,
+  "sheetSection": "Industries",
+  "page": "Insurance Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/insurance-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "insurance-software-development",
+  "nav": "Insurance Software Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "insurance software development company",
+   "h1": "insurance software development services",
+   "h2": [
+    "ai insurance",
+    "insurance software development companies"
+   ],
+   "h3": [
+    "mobile app developer insurance",
+    "insurance it solutions",
+    "it solutions for insurance industry"
+   ],
+   "body": [
+    "custom insurance software",
+    "insurance process automation"
+   ],
+   "competitorBacked": 7
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 70,
+  "sheetSection": "Industries",
+  "page": "Real Estate App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/real-estate-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "real-estate-app-development",
+  "nav": "Real Estate App Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "real estate app development companies",
+   "h1": "real estate crm platforms",
+   "h2": [
+    "real estate crm program",
+    "real estate app development company"
+   ],
+   "h3": [
+    "real estate app development services",
+    "real estate customer relationship management software",
+    "mobile app development for real estate"
+   ],
+   "body": [
+    "proptech software development",
+    "customer relationship management software for real estate"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 71,
+  "sheetSection": "Industries",
+  "page": "eLearning App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/elearning-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "elearning-app-development",
+  "nav": "eLearning App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "elearning app development company",
+   "h1": "education app development company",
+   "h2": [
+    "e learning app development company",
+    "e learning portal"
+   ],
+   "h3": [
+    "education website developers",
+    "lms development company",
+    "training management software"
+   ],
+   "body": [
+    "edtech software development",
+    "ai tutoring app development"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 72,
+  "sheetSection": "Industries",
+  "page": "Food Delivery App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/food-delivery-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "food-delivery-app-development",
+  "nav": "Food Delivery App Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "best food delivery app development company",
+   "h1": "on demand food delivery app development company",
+   "h2": [
+    "best food delivery app development companies",
+    "online food delivery app development company"
+   ],
+   "h3": [
+    "food delivery app development services",
+    "custom food delivery app development",
+    "food delivery app for startups"
+   ],
+   "body": [
+    "food delivery app features",
+    "food delivery app development cost"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 73,
+  "sheetSection": "Industries",
+  "page": "Fitness App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/fitness-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "fitness-app-development",
+  "nav": "Fitness App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "fitness app development company",
+   "h1": "fitness app development services",
+   "h2": [
+    "custom fitness app development",
+    "fitness app for startups"
+   ],
+   "h3": [
+    "fitness app features",
+    "fitness app development cost",
+    "fitness app development in india"
+   ],
+   "body": [
+    "fitness app development timeline",
+    "best fitness solutions"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 74,
+  "sheetSection": "Industries",
+  "page": "Manufacturing Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/manufacturing-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "manufacturing-software-development",
+  "nav": "Manufacturing Software Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "manufacturing software companies",
+   "h1": "software development for manufacturing companies",
+   "h2": [
+    "manufacturing mobile app development",
+    "manufacturing software development company"
+   ],
+   "h3": [
+    "production monitoring software",
+    "manufacturing dashboard development",
+    "manufacturing workflow automation"
+   ],
+   "body": [
+    "quality inspection app",
+    "maintenance management software"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 75,
+  "sheetSection": "Industries",
+  "page": "TravelTech App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/traveltech-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "traveltech-app-development",
+  "nav": "TravelTech App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "travel tech companies",
+   "h1": "travel tech app development company",
+   "h2": [
+    "travel tech app development services",
+    "custom travel tech app development"
+   ],
+   "h3": [
+    "travel tech app for startups",
+    "travel tech app features",
+    "travel tech app development cost"
+   ],
+   "body": [
+    "travel tech app development in india",
+    "travel tech app development timeline"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 76,
+  "sheetSection": "Industries",
+  "page": "Agriculture Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/agriculture-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "agriculture-software-development",
+  "nav": "Agriculture Software Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "agriculture software development company",
+   "h1": "agriculture software development services",
+   "h2": [
+    "custom agriculture software",
+    "agriculture process automation"
+   ],
+   "h3": [
+    "agriculture software for startups",
+    "agriculture software development cost",
+    "agriculture software development in india"
+   ],
+   "body": [
+    "agriculture software integration",
+    "best agriculture solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 77,
+  "sheetSection": "Industries",
+  "page": "Construction Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/construction-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "construction-software-development",
+  "nav": "Construction Software Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "construction surveying software",
+   "h1": "construction software development",
+   "h2": [
+    "construction project management software",
+    "construction site reporting app"
+   ],
+   "h3": [
+    "construction field app development",
+    "snag list software",
+    "construction client portal"
+   ],
+   "body": [
+    "construction dashboard development",
+    "construction workflow automation"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 78,
+  "sheetSection": "Industries",
+  "page": "Entertainment App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/entertainment-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "entertainment-app-development",
+  "nav": "Entertainment App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "entertainment app development",
+   "h1": "media and entertainment software development",
+   "h2": [
+    "entertainment design companies",
+    "entertainment app for startups"
+   ],
+   "h3": [
+    "entertainment software examples",
+    "entertainment app features",
+    "best entertainment solutions"
+   ],
+   "body": [
+    "entertainment implementation",
+    "entertainment platform"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 79,
+  "sheetSection": "Industries",
+  "page": "Esports App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/esport-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "esport-app-development",
+  "nav": "Esports App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "esports app development company",
+   "h1": "esports app development services",
+   "h2": [
+    "custom esports app development",
+    "esports app for startups"
+   ],
+   "h3": [
+    "esports app features",
+    "esports app development cost",
+    "esports app development in india"
+   ],
+   "body": [
+    "esports app development timeline",
+    "best esports solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 80,
+  "sheetSection": "Industries",
+  "page": "EV Charging App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/ev-charging-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "ev-charging-app-development",
+  "nav": "EV Charging App Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "ev charging app development company",
+   "h1": "ev charging app development services",
+   "h2": [
+    "custom ev charging app development",
+    "ev charging app for startups"
+   ],
+   "h3": [
+    "ev charging app features",
+    "ev charging app development cost",
+    "ev charging app development in india"
+   ],
+   "body": [
+    "ev charging app development timeline",
+    "best ev charging solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 81,
+  "sheetSection": "Industries",
+  "page": "News and Magazine App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/news-magazine-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "news-magazine-app-development",
+  "nav": "News and Magazine App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "news and magazine app development company",
+   "h1": "news and magazine app development services",
+   "h2": [
+    "custom news and magazine app development",
+    "news and magazine app for startups"
+   ],
+   "h3": [
+    "news and magazine app features",
+    "news and magazine app development cost",
+    "news and magazine app development in india"
+   ],
+   "body": [
+    "news and magazine app development timeline",
+    "best news and magazine solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "social-media-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 82,
+  "sheetSection": "Industries",
+  "page": "Restaurant Management Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/restaurant-management-software-development",
+  "type": "industry",
+  "category": null,
+  "slug": "restaurant-management-software-development",
+  "nav": "Restaurant Management Software Development",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "restaurant management software development company",
+   "h1": "restaurant management software development services",
+   "h2": [
+    "custom restaurant management software",
+    "restaurant management process automation"
+   ],
+   "h3": [
+    "restaurant management software for startups",
+    "restaurant management software development cost",
+    "restaurant management software development in india"
+   ],
+   "body": [
+    "restaurant management software integration",
+    "best restaurant management solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "startups-saas",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 83,
+  "sheetSection": "Industries",
+  "page": "Social Media App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/social-media-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "social-media-app-development",
+  "nav": "Social Media App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "social media app development company",
+   "h1": "social media app developers",
+   "h2": [
+    "social media app development services",
+    "custom social media app development"
+   ],
+   "h3": [
+    "social media app for startups",
+    "social media app features",
+    "social media app development cost"
+   ],
+   "body": [
+    "social media app development in india",
+    "social media app development timeline"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "wearable-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 84,
+  "sheetSection": "Industries",
+  "page": "Wearable App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/wearable-app-development",
+  "type": "industry",
+  "category": null,
+  "slug": "wearable-app-development",
+  "nav": "Wearable App Development",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "wearable app development company",
+   "h1": "wearable app development service",
+   "h2": [
+    "wearable app development companies",
+    "wearable app development services"
+   ],
+   "h3": [
+    "custom wearable app development",
+    "wearable app for startups",
+    "wearable app features"
+   ],
+   "body": [
+    "wearable app development cost",
+    "wearable app development in india"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "pet-tech"
+  ]
+ },
+ {
+  "n": 85,
+  "sheetSection": "Industries",
+  "page": "Startups and SaaS",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/startups-saas",
+  "type": "industry",
+  "category": null,
+  "slug": "startups-saas",
+  "nav": "Startups and SaaS",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "startup software development company",
+   "h1": "software development companies for startups",
+   "h2": [
+    "startup product development company",
+    "saas startup development"
+   ],
+   "h3": [
+    "startup mvp to saas",
+    "ai features for saas products",
+    "startup technical partner"
+   ],
+   "body": [
+    "saas dashboard development",
+    "build a saas product from scratch"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "interior-design-fitout",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 86,
+  "sheetSection": "Industries",
+  "page": "Interior Design and Fit-Out",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/interior-design-fitout",
+  "type": "industry",
+  "category": null,
+  "slug": "interior-design-fitout",
+  "nav": "Interior Design and Fit-Out",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "software for interior design companies",
+   "h1": "interior design project management software",
+   "h2": [
+    "fit out project management software",
+    "client portal for interior designers"
+   ],
+   "h3": [
+    "interior design lead management",
+    "interior design crm software",
+    "interior design workflow automation"
+   ],
+   "body": [
+    "fit out company software",
+    "interior design quotation software"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "professional-services"
+  ]
+ },
+ {
+  "n": 87,
+  "sheetSection": "Industries",
+  "page": "Professional Services",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/professional-services",
+  "type": "industry",
+  "category": null,
+  "slug": "professional-services",
+  "nav": "Professional Services",
+  "menu": "Industries",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "keywords": {
+   "titleTag": "consulting firms it",
+   "h1": "artificial intelligence consulting service",
+   "h2": [
+    "software for professional services firms",
+    "professional services automation"
+   ],
+   "h3": [
+    "client onboarding automation",
+    "consulting firm workflow automation",
+    "agency project management software"
+   ],
+   "body": [
+    "professional services client portal",
+    "service business automation"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "retail-ecommerce-app-development",
+   "marketplace-app-development",
+   "logistics-software-development",
+   "real-estate-app-development",
+   "food-delivery-app-development",
+   "manufacturing-software-development",
+   "agriculture-software-development",
+   "construction-software-development",
+   "ev-charging-app-development",
+   "restaurant-management-software-development",
+   "startups-saas",
+   "interior-design-fitout"
+  ]
+ },
+ {
+  "n": 88,
+  "sheetSection": "Industries",
+  "page": "Pet Care and Pet Tech",
+  "sheetUrl": "https://www.rhinonlabs.com/industries/pet-tech",
+  "type": "industry",
+  "category": null,
+  "slug": "pet-tech",
+  "nav": "Pet Care and Pet Tech",
+  "menu": "Industries",
+  "menuGroup": "FINANCE & CONSUMER",
+  "keywords": {
+   "titleTag": "veterinary practice software",
+   "h1": "veterinary practice management systems",
+   "h2": [
+    "pet app development company",
+    "pet care app development"
+   ],
+   "h3": [
+    "pet tech software development",
+    "pet community app development",
+    "pet profile and records app"
+   ],
+   "body": [
+    "local pet services app",
+    "pet owner app features"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "fintech-software-development",
+   "banking-software-development",
+   "insurance-software-development",
+   "elearning-app-development",
+   "fitness-app-development",
+   "traveltech-app-development",
+   "entertainment-app-development",
+   "esport-app-development",
+   "news-magazine-app-development",
+   "social-media-app-development",
+   "wearable-app-development"
+  ]
+ },
+ {
+  "n": 89,
+  "sheetSection": "Healthcare",
+  "page": "Healthcare Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/healthcare-software-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-software-development",
+  "nav": "Healthcare Software Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "healthcare software development company",
+   "h1": "healthcare it companies",
+   "h2": [
+    "healthcare software development services",
+    "wellness app development company"
+   ],
+   "h3": [
+    "wellness software development",
+    "wellness client portal",
+    "appointment booking app for wellness"
+   ],
+   "body": [
+    "wellness membership app",
+    "fitness booking software"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 90,
+  "sheetSection": "Healthcare",
+  "page": "Healthcare App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/healthcare-app-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-app-development",
+  "nav": "Healthcare App Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "healthcare app development",
+   "h1": "healthcare app for startups",
+   "h2": [
+    "healthcare app features",
+    "best healthcare solutions"
+   ],
+   "h3": [
+    "healthcare implementation",
+    "healthcare platform",
+    "healthcare app development services"
+   ],
+   "body": [
+    "healthcare app development company",
+    "custom healthcare app development"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 91,
+  "sheetSection": "Healthcare",
+  "page": "Healthcare Software Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/healthcare-software-developers",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-software-developers",
+  "nav": "Healthcare Software Developers",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "hire healthcare software developers",
+   "h1": "healthcare software developers for hire",
+   "h2": [
+    "dedicated healthcare software developers",
+    "healthcare software developers in india"
+   ],
+   "h3": [
+    "healthcare software developers for startups",
+    "healthcare software developers hourly rate",
+    "healthcare software developers hiring process"
+   ],
+   "body": [
+    "healthcare software developers vs freelancers",
+    "best healthcare software developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 92,
+  "sheetSection": "Healthcare",
+  "page": "HealthTech App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/healthtech-app-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthtech-app-development",
+  "nav": "HealthTech App Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "healthcare application development services",
+   "h1": "healthtech app development company",
+   "h2": [
+    "healthtech app development services",
+    "custom healthtech app development"
+   ],
+   "h3": [
+    "healthtech app for startups",
+    "healthtech app features",
+    "healthtech app development cost"
+   ],
+   "body": [
+    "healthtech app development in india",
+    "healthtech app development timeline"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 93,
+  "sheetSection": "Healthcare",
+  "page": "Healthcare AI Solutions",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/healthcare-ai-solutions",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-ai-solutions",
+  "nav": "Healthcare AI Solutions",
+  "menu": "AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "keywords": {
+   "titleTag": "healthcare ai software",
+   "h1": "healthcare ai services",
+   "h2": [
+    "healthcare ai for small business",
+    "healthcare ai tools"
+   ],
+   "h3": [
+    "healthcare ai workflow",
+    "healthcare ai cost",
+    "healthcare ai examples"
+   ],
+   "body": [
+    "best healthcare ai solutions",
+    "healthcare ai implementation"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-data-analytics",
+   "ai-scribe-clinical-documentation",
+   "ai-revenue-cycle-management",
+   "prior-authorization-automation",
+   "ai-regulatory-document-generation"
+  ]
+ },
+ {
+  "n": 94,
+  "sheetSection": "Healthcare",
+  "page": "Healthcare Data Analytics",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/healthcare-data-analytics",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "healthcare-data-analytics",
+  "nav": "Healthcare Data Analytics",
+  "menu": "AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "keywords": {
+   "titleTag": "healthcare data analytics software",
+   "h1": "healthcare data analytics services",
+   "h2": [
+    "healthcare data analytics for small business",
+    "healthcare data analytics tools"
+   ],
+   "h3": [
+    "healthcare data analytics workflow",
+    "healthcare data analytics cost",
+    "healthcare data analytics examples"
+   ],
+   "body": [
+    "healthcare data analytics with ai",
+    "best healthcare data analytics solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-ai-solutions",
+   "ai-scribe-clinical-documentation",
+   "ai-revenue-cycle-management",
+   "prior-authorization-automation",
+   "ai-regulatory-document-generation"
+  ]
+ },
+ {
+  "n": 95,
+  "sheetSection": "Healthcare",
+  "page": "Telemedicine App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/telemedicine-app-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "telemedicine-app-development",
+  "nav": "Telemedicine App Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "telemedicine app development company",
+   "h1": "telemedicine software",
+   "h2": [
+    "telemedicine app development services",
+    "custom telemedicine app development"
+   ],
+   "h3": [
+    "telemedicine app for startups",
+    "telemedicine app features",
+    "telemedicine app development cost"
+   ],
+   "body": [
+    "telemedicine app development in india",
+    "telemedicine app development timeline"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 96,
+  "sheetSection": "Healthcare",
+  "page": "Doctor Appointment App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/doctor-appointment-app-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "doctor-appointment-app-development",
+  "nav": "Doctor Appointment App Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "doctor appointment app development company",
+   "h1": "doctor appointment app development services",
+   "h2": [
+    "custom doctor appointment app development",
+    "doctor appointment app for startups"
+   ],
+   "h3": [
+    "doctor appointment app features",
+    "doctor appointment app development cost",
+    "doctor appointment app development in india"
+   ],
+   "body": [
+    "doctor appointment app development timeline",
+    "best doctor appointment solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 97,
+  "sheetSection": "Healthcare",
+  "page": "Online Pharmacy App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/online-pharmacy-app-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "online-pharmacy-app-development",
+  "nav": "Online Pharmacy App Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "online pharmacy app development company",
+   "h1": "online pharmacy app development services",
+   "h2": [
+    "custom online pharmacy app development",
+    "online pharmacy app for startups"
+   ],
+   "h3": [
+    "online pharmacy app features",
+    "online pharmacy app development cost",
+    "online pharmacy app development in india"
+   ],
+   "body": [
+    "online pharmacy app development timeline",
+    "best online pharmacy solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 98,
+  "sheetSection": "Healthcare",
+  "page": "Mental Health App Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/mental-health-app-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "mental-health-app-development",
+  "nav": "Mental Health App Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "mental health app development company",
+   "h1": "mental health app development services",
+   "h2": [
+    "custom mental health app development",
+    "mental health app for startups"
+   ],
+   "h3": [
+    "mental health app features",
+    "mental health app development cost",
+    "mental health app development in india"
+   ],
+   "body": [
+    "mental health app development timeline",
+    "best mental health solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 99,
+  "sheetSection": "Healthcare",
+  "page": "EMR and EHR Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/emr-and-ehr-software-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "emr-and-ehr-software-development",
+  "nav": "EMR and EHR Software Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "ehr development company",
+   "h1": "electronic medical record emr",
+   "h2": [
+    "emr and ehr software development company",
+    "emr and ehr software development services"
+   ],
+   "h3": [
+    "custom emr and ehr software",
+    "emr and ehr process automation",
+    "emr and ehr software for startups"
+   ],
+   "body": [
+    "emr and ehr software development cost",
+    "emr and ehr software development in india"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 100,
+  "sheetSection": "Healthcare",
+  "page": "Health Insurance Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/health-insurance-software-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "health-insurance-software-development",
+  "nav": "Health Insurance Software Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "health insurance software development company",
+   "h1": "health insurance software development services",
+   "h2": [
+    "custom health insurance software",
+    "health insurance process automation"
+   ],
+   "h3": [
+    "health insurance software for startups",
+    "health insurance software development cost",
+    "health insurance software development in india"
+   ],
+   "body": [
+    "health insurance software integration",
+    "best health insurance solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "hl7-fhir-integration-services",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 101,
+  "sheetSection": "Healthcare",
+  "page": "HL7 FHIR Integration Services",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/hl7-fhir-integration-services",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "hl7-fhir-integration-services",
+  "nav": "HL7 FHIR Integration Services",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "hl7 fhir integration company",
+   "h1": "hl7 fhir integration services",
+   "h2": [
+    "hl7 fhir integration for startups",
+    "hl7 fhir integration for business"
+   ],
+   "h3": [
+    "hl7 fhir integration strategy",
+    "hl7 fhir integration cost",
+    "hl7 fhir integration firm in india"
+   ],
+   "body": [
+    "hl7 fhir integration process",
+    "hl7 fhir integration solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "medical-device-software-development"
+  ]
+ },
+ {
+  "n": 102,
+  "sheetSection": "Healthcare",
+  "page": "Medical Device Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/medical-device-software-development",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "medical-device-software-development",
+  "nav": "Medical Device Software Development",
+  "menu": "Industries",
+  "menuGroup": "HEALTHCARE",
+  "keywords": {
+   "titleTag": "medical device software development company",
+   "h1": "medical device software development services",
+   "h2": [
+    "custom medical device software",
+    "medical device process automation"
+   ],
+   "h3": [
+    "medical device software for startups",
+    "medical device software development cost",
+    "medical device software development in india"
+   ],
+   "body": [
+    "medical device software integration",
+    "best medical device solutions"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "healthcare-software-development",
+   "healthcare-app-development",
+   "healthcare-software-developers",
+   "healthtech-app-development",
+   "telemedicine-app-development",
+   "doctor-appointment-app-development",
+   "online-pharmacy-app-development",
+   "mental-health-app-development",
+   "emr-and-ehr-software-development",
+   "health-insurance-software-development",
+   "hl7-fhir-integration-services"
+  ]
+ },
+ {
+  "n": 103,
+  "sheetSection": "Healthcare",
+  "page": "AI Scribe Clinical Documentation",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/ai-scribe-clinical-documentation",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "ai-scribe-clinical-documentation",
+  "nav": "AI Scribe Clinical Documentation",
+  "menu": "AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "keywords": {
+   "titleTag": "ai scribe",
+   "h1": "ai scribe software",
+   "h2": [
+    "ai scribe services",
+    "ai scribe for small business"
+   ],
+   "h3": [
+    "ai scribe tools",
+    "ai scribe workflow",
+    "ai scribe cost"
+   ],
+   "body": [
+    "ai scribe examples",
+    "best ai scribe solutions"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "healthcare-ai-solutions",
+   "healthcare-data-analytics",
+   "ai-revenue-cycle-management",
+   "prior-authorization-automation",
+   "ai-regulatory-document-generation"
+  ]
+ },
+ {
+  "n": 104,
+  "sheetSection": "Healthcare",
+  "page": "AI Revenue Cycle Management",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/ai-revenue-cycle-management",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "ai-revenue-cycle-management",
+  "nav": "AI Revenue Cycle Management",
+  "menu": "AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "keywords": {
+   "titleTag": "revenue cycle management software",
+   "h1": "healthcare revenue cycle management",
+   "h2": [
+    "revenue cycle management application",
+    "ai revenue cycle management services"
+   ],
+   "h3": [
+    "ai revenue cycle management for small business",
+    "ai revenue cycle management tools",
+    "ai revenue cycle management workflow"
+   ],
+   "body": [
+    "ai revenue cycle management cost",
+    "ai revenue cycle management examples"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "healthcare-ai-solutions",
+   "healthcare-data-analytics",
+   "ai-scribe-clinical-documentation",
+   "prior-authorization-automation",
+   "ai-regulatory-document-generation"
+  ]
+ },
+ {
+  "n": 105,
+  "sheetSection": "Healthcare",
+  "page": "Prior Authorization Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/healthcare/prior-authorization-automation",
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "prior-authorization-automation",
+  "nav": "Prior Authorization Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "keywords": {
+   "titleTag": "prior authorization automation software",
+   "h1": "prior authorization automation services",
+   "h2": [
+    "prior authorization automation for small business",
+    "prior authorization automation tools"
+   ],
+   "h3": [
+    "prior authorization automation workflow",
+    "prior authorization automation cost",
+    "prior authorization automation examples"
+   ],
+   "body": [
+    "prior authorization automation with ai",
+    "best prior authorization automation solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-ai-solutions",
+   "healthcare-data-analytics",
+   "ai-scribe-clinical-documentation",
+   "ai-revenue-cycle-management",
+   "ai-regulatory-document-generation"
+  ]
+ },
+ {
+  "n": 106,
+  "sheetSection": "AI / ML",
+  "page": "AI Chatbot Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-chatbot-development",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "ai-chatbot-development",
+  "nav": "AI Chatbot Development",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "ai powered chatbot",
+   "h1": "chatbots development",
+   "h2": [
+    "ai driven chatbot",
+    "ai chatbot development company"
+   ],
+   "h3": [
+    "ai chatbot development services",
+    "custom ai chatbot development",
+    "ai chatbot development for startups"
+   ],
+   "body": [
+    "ai chatbot development process",
+    "ai chatbot development cost"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 107,
+  "sheetSection": "AI / ML",
+  "page": "AI Consulting Services",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-consulting-services",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "ai-consulting-services",
+  "nav": "AI Consulting Services",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "ai development",
+   "h1": "ai consulting company",
+   "h2": [
+    "ai consulting services",
+    "ai consulting for startups"
+   ],
+   "h3": [
+    "ai consulting for business",
+    "ai consulting strategy",
+    "ai consulting cost"
+   ],
+   "body": [
+    "ai consulting firm in india",
+    "ai consulting process"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 108,
+  "sheetSection": "AI / ML",
+  "page": "AI Voice Agent",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-voice-agent",
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "ai-voice-agent",
+  "nav": "AI Voice Agent",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "voice ai platform",
+   "h1": "voice ai companies",
+   "h2": [
+    "voice chatbot",
+    "ai voice platforms"
+   ],
+   "h3": [
+    "ai voice agent companies",
+    "best ai voice agent platform",
+    "ai voice agent company"
+   ],
+   "body": [
+    "ai voice agent services",
+    "ai voice agent for startups"
+   ],
+   "competitorBacked": 6
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "intelligent-document-processing"
+  ]
+ },
+ {
+  "n": 109,
+  "sheetSection": "AI / ML",
+  "page": "Generative AI Development",
+  "sheetUrl": "https://www.rhinonlabs.com/generative-ai-development",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "generative-ai-development",
+  "nav": "Generative AI Development",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "generative ai company",
+   "h1": "generative ai app",
+   "h2": [
+    "generative ai platform",
+    "generative ai apps"
+   ],
+   "h3": [
+    "what is genai",
+    "is copilot a generative ai tool",
+    "rag development company"
+   ],
+   "body": [
+    "generative ai development services",
+    "retrieval augmented generation development"
+   ],
+   "competitorBacked": 6
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 110,
+  "sheetSection": "AI / ML",
+  "page": "Enterprise RAG Development",
+  "sheetUrl": "https://www.rhinonlabs.com/enterprise-rag-development",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "enterprise-rag-development",
+  "nav": "Enterprise RAG Development",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "enterprise rag development company",
+   "h1": "enterprise rag development services",
+   "h2": [
+    "custom enterprise rag development",
+    "enterprise rag development for startups"
+   ],
+   "h3": [
+    "enterprise rag development process",
+    "enterprise rag development cost",
+    "enterprise rag development agency in india"
+   ],
+   "body": [
+    "enterprise rag development outsourcing",
+    "enterprise rag development solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 111,
+  "sheetSection": "AI / ML",
+  "page": "LLM Development Company",
+  "sheetUrl": "https://www.rhinonlabs.com/llm-development-company",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "llm-development-company",
+  "nav": "LLM Development Company",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "llm development company",
+   "h1": "llm development services",
+   "h2": [
+    "custom llm development",
+    "llm development for startups"
+   ],
+   "h3": [
+    "llm development process",
+    "llm development cost",
+    "llm development agency in india"
+   ],
+   "body": [
+    "llm development outsourcing",
+    "llm development solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 112,
+  "sheetSection": "AI / ML",
+  "page": "Intelligent Document Processing",
+  "sheetUrl": "https://www.rhinonlabs.com/intelligent-document-processing",
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "intelligent-document-processing",
+  "nav": "Intelligent Document Processing",
+  "menu": "AI Solutions",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "keywords": {
+   "titleTag": "intelligent document processing software",
+   "h1": "intelligent document processing services",
+   "h2": [
+    "intelligent document processing for small business",
+    "intelligent document processing tools"
+   ],
+   "h3": [
+    "intelligent document processing workflow",
+    "intelligent document processing cost",
+    "intelligent document processing examples"
+   ],
+   "body": [
+    "intelligent document processing with ai",
+    "best intelligent document processing solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ecommerce-customer-service-automation",
+   "operations-automation",
+   "document-intelligence",
+   "ai-knowledge-assistant",
+   "ai-email-assistant",
+   "client-portal",
+   "business-kpi-dashboard",
+   "field-operations-app",
+   "booking-intake-system",
+   "crm-tool-integration",
+   "ai-voice-agent"
+  ]
+ },
+ {
+  "n": 113,
+  "sheetSection": "AI / ML",
+  "page": "Private AI Deployment",
+  "sheetUrl": "https://www.rhinonlabs.com/private-ai-deployment",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "private-ai-deployment",
+  "nav": "Private AI Deployment",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "private ai deployment company",
+   "h1": "private ai deployment services",
+   "h2": [
+    "private ai deployment for startups",
+    "private ai deployment for business"
+   ],
+   "h3": [
+    "private ai deployment strategy",
+    "private ai deployment cost",
+    "private ai deployment firm in india"
+   ],
+   "body": [
+    "private ai deployment process",
+    "private ai deployment solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 114,
+  "sheetSection": "AI / ML",
+  "page": "Machine Learning Development",
+  "sheetUrl": "https://www.rhinonlabs.com/machine-learning-development",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "machine-learning-development",
+  "nav": "Machine Learning Development",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "machine learning consulting firms",
+   "h1": "machine learning consulting companies",
+   "h2": [
+    "machine learning consulting service",
+    "best machine learning company"
+   ],
+   "h3": [
+    "machine learning solution providers",
+    "machine learning agencies",
+    "machine learning solutions company"
+   ],
+   "body": [
+    "machine learning development firm",
+    "machine learning service provider"
+   ],
+   "competitorBacked": 9
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 115,
+  "sheetSection": "AI / ML",
+  "page": "Artificial Intelligence Development",
+  "sheetUrl": "https://www.rhinonlabs.com/artificial-intelligence-development",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "artificial-intelligence-development",
+  "nav": "Artificial Intelligence Development",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "artificial intelligence developers",
+   "h1": "artificial intelligence development services",
+   "h2": [
+    "ai ml development company",
+    "artificial intelligence development company"
+   ],
+   "h3": [
+    "best ai development company",
+    "top companies in artificial intelligence",
+    "artificial intelligence in software development"
+   ],
+   "body": [
+    "ai software development for business",
+    "custom ai development"
+   ],
+   "competitorBacked": 7
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 116,
+  "sheetSection": "AI / ML",
+  "page": "AI Recruitment Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-recruitment-automation",
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "ai-recruitment-automation",
+  "nav": "AI Recruitment Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "ai recruitment automation software",
+   "h1": "ai recruitment automation services",
+   "h2": [
+    "ai recruitment automation for small business",
+    "ai recruitment automation tools"
+   ],
+   "h3": [
+    "ai recruitment automation workflow",
+    "ai recruitment automation cost",
+    "ai recruitment automation examples"
+   ],
+   "body": [
+    "best ai recruitment automation solutions",
+    "ai recruitment automation implementation"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "sales-automation",
+   "customer-support-automation",
+   "finance-invoice-automation",
+   "employee-onboarding-automation",
+   "lead-qualification-agent",
+   "ai-interview-automation"
+  ]
+ },
+ {
+  "n": 117,
+  "sheetSection": "AI / ML",
+  "page": "Vibe Code Cleanup Services",
+  "sheetUrl": "https://www.rhinonlabs.com/vibe-code-cleanup-services",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "vibe-code-cleanup-services",
+  "nav": "Vibe Code Cleanup Services",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "vibe code cleanup services",
+   "h1": "ai generated code cleanup",
+   "h2": [
+    "fix vibe coded app",
+    "vibe coding to production"
+   ],
+   "h3": [
+    "ai code review services",
+    "production ready ai generated code",
+    "technical debt cleanup for ai code"
+   ],
+   "body": [
+    "vibe coded app security audit",
+    "vibe coding cleanup"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "ai-transformation",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 118,
+  "sheetSection": "AI / ML",
+  "page": "AI Interview Automation",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-interview-automation",
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "ai-interview-automation",
+  "nav": "AI Interview Automation",
+  "menu": "AI Solutions",
+  "menuGroup": "HR & OPERATIONS",
+  "keywords": {
+   "titleTag": "ai interview automation software",
+   "h1": "ai interview automation services",
+   "h2": [
+    "ai interview automation for small business",
+    "ai interview automation tools"
+   ],
+   "h3": [
+    "ai interview automation workflow",
+    "ai interview automation cost",
+    "ai interview automation examples"
+   ],
+   "body": [
+    "best ai interview automation solutions",
+    "ai interview automation implementation"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "sales-automation",
+   "customer-support-automation",
+   "finance-invoice-automation",
+   "employee-onboarding-automation",
+   "lead-qualification-agent",
+   "ai-recruitment-automation"
+  ]
+ },
+ {
+  "n": 119,
+  "sheetSection": "AI / ML",
+  "page": "AI Regulatory Document Generation",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-regulatory-document-generation",
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "ai-regulatory-document-generation",
+  "nav": "AI Regulatory Document Generation",
+  "menu": "AI Solutions",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "keywords": {
+   "titleTag": "ai regulatory document generation software",
+   "h1": "ai regulatory document generation services",
+   "h2": [
+    "ai regulatory document generation for small business",
+    "ai regulatory document generation tools"
+   ],
+   "h3": [
+    "ai regulatory document generation workflow",
+    "ai regulatory document generation cost",
+    "ai regulatory document generation examples"
+   ],
+   "body": [
+    "best ai regulatory document generation solutions",
+    "ai regulatory document generation implementation"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "healthcare-ai-solutions",
+   "healthcare-data-analytics",
+   "ai-scribe-clinical-documentation",
+   "ai-revenue-cycle-management",
+   "prior-authorization-automation"
+  ]
+ },
+ {
+  "n": 120,
+  "sheetSection": "AI / ML",
+  "page": "AI Transformation",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-transformation",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "ai-transformation",
+  "nav": "AI Transformation",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "digital transformation consulting firm",
+   "h1": "ai transformation company",
+   "h2": [
+    "ai transformation services",
+    "ai transformation for startups"
+   ],
+   "h3": [
+    "ai transformation for business",
+    "ai transformation strategy",
+    "ai transformation cost"
+   ],
+   "body": [
+    "ai transformation firm in india",
+    "ai transformation process"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "computer-vision-software-development",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 121,
+  "sheetSection": "AI / ML",
+  "page": "Computer Vision Software Development",
+  "sheetUrl": "https://www.rhinonlabs.com/computer-vision-software-development",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "computer-vision-software-development",
+  "nav": "Computer Vision Software Development",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "computer vision companies",
+   "h1": "computer vision retail analytics",
+   "h2": [
+    "computer vision software development company",
+    "computer vision software development services"
+   ],
+   "h3": [
+    "custom computer vision software development",
+    "computer vision software development for startups",
+    "computer vision software development process"
+   ],
+   "body": [
+    "computer vision software development cost",
+    "computer vision software development agency in india"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "legacy-ai-modernization"
+  ]
+ },
+ {
+  "n": 122,
+  "sheetSection": "AI / ML",
+  "page": "Legacy AI Modernization",
+  "sheetUrl": "https://www.rhinonlabs.com/legacy-ai-modernization",
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "legacy-ai-modernization",
+  "nav": "Legacy AI Modernization",
+  "menu": "Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "keywords": {
+   "titleTag": "legacy application modernization company",
+   "h1": "legacy application modernization services",
+   "h2": [
+    "legacy application modernization for startups",
+    "legacy application modernization for business"
+   ],
+   "h3": [
+    "legacy application modernization strategy",
+    "legacy application modernization cost",
+    "legacy application modernization firm in india"
+   ],
+   "body": [
+    "legacy application modernization process",
+    "legacy application modernization solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-agents",
+   "ai-integration",
+   "ai-chatbot-development",
+   "ai-consulting-services",
+   "generative-ai-development",
+   "enterprise-rag-development",
+   "llm-development-company",
+   "private-ai-deployment",
+   "machine-learning-development",
+   "artificial-intelligence-development",
+   "vibe-code-cleanup-services",
+   "ai-transformation",
+   "computer-vision-software-development"
+  ]
+ },
+ {
+  "n": 123,
+  "sheetSection": "AI Platforms",
+  "page": "Anthropic Claude Integration",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/anthropic-claude-integration-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "anthropic-claude-integration-services",
+  "nav": "Anthropic Claude Integration",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "anthropic claude integration services",
+   "h1": "anthropic claude development company",
+   "h2": [
+    "anthropic claude consulting",
+    "anthropic claude integration for business"
+   ],
+   "h3": [
+    "anthropic claude ai agents",
+    "anthropic claude integration cost",
+    "anthropic claude data privacy"
+   ],
+   "body": [
+    "anthropic claude use cases",
+    "anthropic claude solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "openai-consulting-services",
+   "google-gemini-integration-services",
+   "amazon-bedrock-development-services",
+   "azure-openai-integration-services",
+   "deepseek-integration-services",
+   "hugging-face-development-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 124,
+  "sheetSection": "AI Platforms",
+  "page": "OpenAI Consulting",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/openai-consulting-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "openai-consulting-services",
+  "nav": "OpenAI Consulting",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "openai consulting services",
+   "h1": "openai development company",
+   "h2": [
+    "openai integration for business",
+    "openai ai agents"
+   ],
+   "h3": [
+    "openai use cases",
+    "openai consulting cost",
+    "openai data privacy"
+   ],
+   "body": [
+    "openai vs alternatives",
+    "openai solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "google-gemini-integration-services",
+   "amazon-bedrock-development-services",
+   "azure-openai-integration-services",
+   "deepseek-integration-services",
+   "hugging-face-development-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 125,
+  "sheetSection": "AI Platforms",
+  "page": "Google Gemini Integration",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/google-gemini-integration-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "google-gemini-integration-services",
+  "nav": "Google Gemini Integration",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "google gemini integration services",
+   "h1": "google gemini development company",
+   "h2": [
+    "google gemini consulting",
+    "google gemini integration for business"
+   ],
+   "h3": [
+    "google gemini ai agents",
+    "google gemini integration cost",
+    "google gemini data privacy"
+   ],
+   "body": [
+    "google gemini use cases",
+    "google gemini solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "openai-consulting-services",
+   "amazon-bedrock-development-services",
+   "azure-openai-integration-services",
+   "deepseek-integration-services",
+   "hugging-face-development-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 126,
+  "sheetSection": "AI Platforms",
+  "page": "LangChain Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/langchain-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "langchain-development-services",
+  "nav": "LangChain Development",
+  "menu": "AI Platforms",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "keywords": {
+   "titleTag": "langchain development services",
+   "h1": "langchain development company",
+   "h2": [
+    "langchain consulting",
+    "langchain for business"
+   ],
+   "h3": [
+    "langchain use cases",
+    "langchain development cost",
+    "langchain architecture"
+   ],
+   "body": [
+    "langchain for startups",
+    "langchain solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "langgraph-development-services",
+   "crewai-development-services",
+   "mcp-server-development-services",
+   "llamaindex-development-services"
+  ]
+ },
+ {
+  "n": 127,
+  "sheetSection": "AI Platforms",
+  "page": "LangGraph Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/langgraph-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "langgraph-development-services",
+  "nav": "LangGraph Development",
+  "menu": "AI Platforms",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "keywords": {
+   "titleTag": "langgraph development services",
+   "h1": "langgraph development company",
+   "h2": [
+    "langgraph consulting",
+    "langgraph for business"
+   ],
+   "h3": [
+    "langgraph use cases",
+    "langgraph development cost",
+    "langgraph architecture"
+   ],
+   "body": [
+    "langgraph for startups",
+    "langgraph solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "langchain-development-services",
+   "crewai-development-services",
+   "mcp-server-development-services",
+   "llamaindex-development-services"
+  ]
+ },
+ {
+  "n": 128,
+  "sheetSection": "AI Platforms",
+  "page": "CrewAI Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/crewai-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "crewai-development-services",
+  "nav": "CrewAI Development",
+  "menu": "AI Platforms",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "keywords": {
+   "titleTag": "crewai development services",
+   "h1": "crewai development company",
+   "h2": [
+    "crewai consulting",
+    "crewai for business"
+   ],
+   "h3": [
+    "crewai use cases",
+    "crewai development cost",
+    "crewai architecture"
+   ],
+   "body": [
+    "crewai for startups",
+    "crewai solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "langchain-development-services",
+   "langgraph-development-services",
+   "mcp-server-development-services",
+   "llamaindex-development-services"
+  ]
+ },
+ {
+  "n": 129,
+  "sheetSection": "AI Platforms",
+  "page": "MCP Server Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/mcp-server-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "mcp-server-development-services",
+  "nav": "MCP Server Development",
+  "menu": "AI Platforms",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "keywords": {
+   "titleTag": "mcp server development services",
+   "h1": "mcp server development company",
+   "h2": [
+    "mcp server consulting",
+    "mcp server for business"
+   ],
+   "h3": [
+    "mcp server use cases",
+    "mcp server development cost",
+    "mcp server architecture"
+   ],
+   "body": [
+    "mcp server for startups",
+    "mcp server solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "langchain-development-services",
+   "langgraph-development-services",
+   "crewai-development-services",
+   "llamaindex-development-services"
+  ]
+ },
+ {
+  "n": 130,
+  "sheetSection": "AI Platforms",
+  "page": "Vector Database Services",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/vector-database-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "vector-database-services",
+  "nav": "Vector Database Services",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "vector database services",
+   "h1": "vector database development company",
+   "h2": [
+    "vector database for ai",
+    "vector database integration"
+   ],
+   "h3": [
+    "vector database comparison",
+    "vector database cost",
+    "vector database for rag"
+   ],
+   "body": [
+    "vector database setup",
+    "vector database solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "workflow-automation-platform",
+   "data-integration-services",
+   "databricks-consulting-services",
+   "snowflake-consulting-services",
+   "llmops-services",
+   "supabase-development-services"
+  ]
+ },
+ {
+  "n": 131,
+  "sheetSection": "AI Platforms",
+  "page": "Workflow Automation Platform",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/workflow-automation-platform",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "workflow-automation-platform",
+  "nav": "Workflow Automation Platform",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "workflow automation agency",
+   "h1": "legal workflow automation software",
+   "h2": [
+    "workflow automation platform development",
+    "ai workflow automation platform"
+   ],
+   "h3": [
+    "workflow automation platform cost",
+    "custom workflow automation platform",
+    "workflow automation platform integration"
+   ],
+   "body": [
+    "workflow automation platform for small business",
+    "ai workflow builder"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "vector-database-services",
+   "data-integration-services",
+   "databricks-consulting-services",
+   "snowflake-consulting-services",
+   "llmops-services",
+   "supabase-development-services"
+  ]
+ },
+ {
+  "n": 132,
+  "sheetSection": "AI Platforms",
+  "page": "Amazon Bedrock Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/amazon-bedrock-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "amazon-bedrock-development-services",
+  "nav": "Amazon Bedrock Development",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "amazon bedrock development services",
+   "h1": "amazon bedrock development company",
+   "h2": [
+    "amazon bedrock consulting",
+    "amazon bedrock for business"
+   ],
+   "h3": [
+    "amazon bedrock use cases",
+    "amazon bedrock development cost",
+    "amazon bedrock architecture"
+   ],
+   "body": [
+    "amazon bedrock for startups",
+    "amazon bedrock solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "openai-consulting-services",
+   "google-gemini-integration-services",
+   "azure-openai-integration-services",
+   "deepseek-integration-services",
+   "hugging-face-development-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 133,
+  "sheetSection": "AI Platforms",
+  "page": "Azure OpenAI Integration",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/azure-openai-integration-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "azure-openai-integration-services",
+  "nav": "Azure OpenAI Integration",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "azure openai integration services",
+   "h1": "azure openai development company",
+   "h2": [
+    "azure openai consulting",
+    "azure openai integration for business"
+   ],
+   "h3": [
+    "azure openai ai agents",
+    "azure openai integration cost",
+    "azure openai data privacy"
+   ],
+   "body": [
+    "azure openai use cases",
+    "azure openai solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "openai-consulting-services",
+   "google-gemini-integration-services",
+   "amazon-bedrock-development-services",
+   "deepseek-integration-services",
+   "hugging-face-development-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 134,
+  "sheetSection": "AI Platforms",
+  "page": "Data Integration Services",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/data-integration-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "data-integration-services",
+  "nav": "Data Integration Services",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "data integration services",
+   "h1": "data integration company",
+   "h2": [
+    "data integration for business",
+    "data integration tools"
+   ],
+   "h3": [
+    "data integration process",
+    "data integration cost",
+    "data integration for ai"
+   ],
+   "body": [
+    "data integration best practices",
+    "data integration solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "vector-database-services",
+   "workflow-automation-platform",
+   "databricks-consulting-services",
+   "snowflake-consulting-services",
+   "llmops-services",
+   "supabase-development-services"
+  ]
+ },
+ {
+  "n": 135,
+  "sheetSection": "AI Platforms",
+  "page": "Databricks Consulting",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/databricks-consulting-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "databricks-consulting-services",
+  "nav": "Databricks Consulting",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "databricks consulting services",
+   "h1": "databricks development company",
+   "h2": [
+    "databricks integration for business",
+    "databricks ai agents"
+   ],
+   "h3": [
+    "databricks use cases",
+    "databricks consulting cost",
+    "databricks data privacy"
+   ],
+   "body": [
+    "databricks vs alternatives",
+    "databricks solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "vector-database-services",
+   "workflow-automation-platform",
+   "data-integration-services",
+   "snowflake-consulting-services",
+   "llmops-services",
+   "supabase-development-services"
+  ]
+ },
+ {
+  "n": 136,
+  "sheetSection": "AI Platforms",
+  "page": "Snowflake Consulting",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/snowflake-consulting-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "snowflake-consulting-services",
+  "nav": "Snowflake Consulting",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "snowflake consulting services",
+   "h1": "snowflake development company",
+   "h2": [
+    "snowflake integration for business",
+    "snowflake ai agents"
+   ],
+   "h3": [
+    "snowflake use cases",
+    "snowflake consulting cost",
+    "snowflake data privacy"
+   ],
+   "body": [
+    "snowflake vs alternatives",
+    "snowflake solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "vector-database-services",
+   "workflow-automation-platform",
+   "data-integration-services",
+   "databricks-consulting-services",
+   "llmops-services",
+   "supabase-development-services"
+  ]
+ },
+ {
+  "n": 137,
+  "sheetSection": "AI Platforms",
+  "page": "DeepSeek Integration",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/deepseek-integration-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "deepseek-integration-services",
+  "nav": "DeepSeek Integration",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "deepseek integration services",
+   "h1": "deepseek development company",
+   "h2": [
+    "deepseek consulting",
+    "deepseek integration for business"
+   ],
+   "h3": [
+    "deepseek ai agents",
+    "deepseek integration cost",
+    "deepseek data privacy"
+   ],
+   "body": [
+    "deepseek use cases",
+    "deepseek solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "openai-consulting-services",
+   "google-gemini-integration-services",
+   "amazon-bedrock-development-services",
+   "azure-openai-integration-services",
+   "hugging-face-development-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 138,
+  "sheetSection": "AI Platforms",
+  "page": "Hugging Face Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/hugging-face-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "hugging-face-development-services",
+  "nav": "Hugging Face Development",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "hugging face development services",
+   "h1": "hugging face development company",
+   "h2": [
+    "hugging face consulting",
+    "hugging face for business"
+   ],
+   "h3": [
+    "hugging face use cases",
+    "hugging face development cost",
+    "hugging face architecture"
+   ],
+   "body": [
+    "hugging face for startups",
+    "hugging face solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "openai-consulting-services",
+   "google-gemini-integration-services",
+   "amazon-bedrock-development-services",
+   "azure-openai-integration-services",
+   "deepseek-integration-services",
+   "open-source-llm-development-services"
+  ]
+ },
+ {
+  "n": 139,
+  "sheetSection": "AI Platforms",
+  "page": "LlamaIndex Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/llamaindex-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "llamaindex-development-services",
+  "nav": "LlamaIndex Development",
+  "menu": "AI Platforms",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "keywords": {
+   "titleTag": "llamaindex development services",
+   "h1": "llamaindex development company",
+   "h2": [
+    "llamaindex consulting",
+    "llamaindex for business"
+   ],
+   "h3": [
+    "llamaindex use cases",
+    "llamaindex development cost",
+    "llamaindex architecture"
+   ],
+   "body": [
+    "llamaindex for startups",
+    "llamaindex solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "langchain-development-services",
+   "langgraph-development-services",
+   "crewai-development-services",
+   "mcp-server-development-services"
+  ]
+ },
+ {
+  "n": 140,
+  "sheetSection": "AI Platforms",
+  "page": "LLMOps Services",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/llmops-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "llmops-services",
+  "nav": "LLMOps Services",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "llmops consulting services",
+   "h1": "llmops development company",
+   "h2": [
+    "llmops integration for business",
+    "llmops ai agents"
+   ],
+   "h3": [
+    "llmops use cases",
+    "llmops consulting cost",
+    "llmops data privacy"
+   ],
+   "body": [
+    "llmops vs alternatives",
+    "llmops solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "vector-database-services",
+   "workflow-automation-platform",
+   "data-integration-services",
+   "databricks-consulting-services",
+   "snowflake-consulting-services",
+   "supabase-development-services"
+  ]
+ },
+ {
+  "n": 141,
+  "sheetSection": "AI Platforms",
+  "page": "Open-Source LLM Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/open-source-llm-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "open-source-llm-development-services",
+  "nav": "Open-Source LLM Development",
+  "menu": "AI Platforms",
+  "menuGroup": "AI MODELS",
+  "keywords": {
+   "titleTag": "open source llm development services",
+   "h1": "open source llm development company",
+   "h2": [
+    "open source llm consulting",
+    "open source llm for business"
+   ],
+   "h3": [
+    "open source llm use cases",
+    "open source llm development cost",
+    "open source llm architecture"
+   ],
+   "body": [
+    "open source llm for startups",
+    "open source llm solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "anthropic-claude-integration-services",
+   "openai-consulting-services",
+   "google-gemini-integration-services",
+   "amazon-bedrock-development-services",
+   "azure-openai-integration-services",
+   "deepseek-integration-services",
+   "hugging-face-development-services"
+  ]
+ },
+ {
+  "n": 142,
+  "sheetSection": "AI Platforms",
+  "page": "Supabase Development",
+  "sheetUrl": "https://www.rhinonlabs.com/ai-platforms/supabase-development-services",
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "supabase-development-services",
+  "nav": "Supabase Development",
+  "menu": "AI Platforms",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "keywords": {
+   "titleTag": "supabase development services",
+   "h1": "supabase development company",
+   "h2": [
+    "supabase consulting",
+    "supabase for business"
+   ],
+   "h3": [
+    "supabase use cases",
+    "supabase development cost",
+    "supabase architecture"
+   ],
+   "body": [
+    "supabase for startups",
+    "supabase solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "vector-database-services",
+   "workflow-automation-platform",
+   "data-integration-services",
+   "databricks-consulting-services",
+   "snowflake-consulting-services",
+   "llmops-services"
+  ]
+ },
+ {
+  "n": 144,
+  "sheetSection": "Technologies",
+  "page": "AI Models and Platforms",
+  "sheetUrl": "https://www.rhinonlabs.com/technologies/ai-models-platforms",
+  "type": "solution",
+  "category": "technologies",
+  "slug": "ai-models-platforms",
+  "nav": "AI Models and Platforms",
+  "menu": "Technologies",
+  "menuGroup": "TECHNOLOGIES",
+  "keywords": {
+   "titleTag": "which llm should i use",
+   "h1": "ai models and platforms",
+   "h2": [
+    "gemini integration for business",
+    "choosing an llm for your product"
+   ],
+   "h3": [
+    "claude vs gpt for business",
+    "ai model selection for business",
+    "multi llm architecture"
+   ],
+   "body": [
+    "private llm deployment",
+    "ai model integration services"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "automation-platforms",
+   "integrations"
+  ]
+ },
+ {
+  "n": 145,
+  "sheetSection": "Technologies",
+  "page": "Automation Platforms",
+  "sheetUrl": "https://www.rhinonlabs.com/technologies/automation-platforms",
+  "type": "solution",
+  "category": "technologies",
+  "slug": "automation-platforms",
+  "nav": "Automation Platforms",
+  "menu": "Technologies",
+  "menuGroup": "TECHNOLOGIES",
+  "keywords": {
+   "titleTag": "sales automation platform",
+   "h1": "low code development services",
+   "h2": [
+    "no code development agency",
+    "accounting automation platform"
+   ],
+   "h3": [
+    "automation platforms",
+    "zapier vs make vs n8n",
+    "n8n development services"
+   ],
+   "body": [
+    "make automation services",
+    "zapier alternatives for business"
+   ],
+   "competitorBacked": 4
+  },
+  "relatedCandidates": [
+   "ai-models-platforms",
+   "integrations",
+   "workflow-automation-platform"
+  ]
+ },
+ {
+  "n": 146,
+  "sheetSection": "Technologies",
+  "page": "Integrations",
+  "sheetUrl": "https://www.rhinonlabs.com/technologies/integrations",
+  "type": "solution",
+  "category": "technologies",
+  "slug": "integrations",
+  "nav": "Integrations",
+  "menu": "Technologies",
+  "menuGroup": "TECHNOLOGIES",
+  "keywords": {
+   "titleTag": "integration list",
+   "h1": "system integration firms",
+   "h2": [
+    "business tool integrations",
+    "hubspot integration services"
+   ],
+   "h3": [
+    "zoho integration services",
+    "stripe integration services",
+    "razorpay integration development"
+   ],
+   "body": [
+    "whatsapp business integration",
+    "quickbooks integration services"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "ai-models-platforms",
+   "automation-platforms",
+   "api-integration"
+  ]
+ },
+ {
+  "n": 164,
+  "sheetSection": "Hire Developers",
+  "page": "AI Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/ai-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "ai-developers",
+  "nav": "AI Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "TEAMS & AI",
+  "keywords": {
+   "titleTag": "platform for ai",
+   "h1": "ai development company",
+   "h2": [
+    "hire ai developers",
+    "ai developers for hire"
+   ],
+   "h3": [
+    "dedicated ai developers",
+    "ai developers in india",
+    "ai developers for startups"
+   ],
+   "body": [
+    "ai developers hourly rate",
+    "ai developers hiring process"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "hire-software-development-team",
+   "python-developers",
+   "enterprise-rag-development"
+  ]
+ },
+ {
+  "n": 165,
+  "sheetSection": "Hire Developers",
+  "page": "Python Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/python-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "python-developers",
+  "nav": "Python Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire python developers",
+   "h1": "python developers for hire",
+   "h2": [
+    "dedicated python developers",
+    "python developers in india"
+   ],
+   "h3": [
+    "python developers for startups",
+    "python developers hourly rate",
+    "python developers hiring process"
+   ],
+   "body": [
+    "python developers vs freelancers",
+    "best python developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 166,
+  "sheetSection": "Hire Developers",
+  "page": "Node.js Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/nodejs-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "nodejs-developers",
+  "nav": "Node.js Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "node.js development companies",
+   "h1": "node.js development company",
+   "h2": [
+    "hire node.js developers",
+    "node.js developers for hire"
+   ],
+   "h3": [
+    "dedicated node.js developers",
+    "node.js developers in india",
+    "node.js developers for startups"
+   ],
+   "body": [
+    "node.js developers hourly rate",
+    "node.js developers hiring process"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 167,
+  "sheetSection": "Hire Developers",
+  "page": "React.js Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/reactjs-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "reactjs-developers",
+  "nav": "React.js Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "FRONTEND",
+  "keywords": {
+   "titleTag": "react.js development company in usa",
+   "h1": "hire react.js developers",
+   "h2": [
+    "react.js developers for hire",
+    "dedicated react.js developers"
+   ],
+   "h3": [
+    "react.js developers in india",
+    "react.js developers for startups",
+    "react.js developers hourly rate"
+   ],
+   "body": [
+    "react.js developers hiring process",
+    "react.js developers vs freelancers"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "nextjs-developers",
+   "angular-developers",
+   "frontend-developers",
+   "javascript-developers",
+   "vuejs-developers"
+  ]
+ },
+ {
+  "n": 168,
+  "sheetSection": "Hire Developers",
+  "page": "Next.js Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/nextjs-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "nextjs-developers",
+  "nav": "Next.js Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "FRONTEND",
+  "keywords": {
+   "titleTag": "next.js development company",
+   "h1": "next.js development services",
+   "h2": [
+    "next.js development agency",
+    "hire next.js developers"
+   ],
+   "h3": [
+    "next.js developers for hire",
+    "dedicated next.js developers",
+    "next.js developers in india"
+   ],
+   "body": [
+    "next.js developers for startups",
+    "next.js developers hourly rate"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "reactjs-developers",
+   "angular-developers",
+   "frontend-developers",
+   "javascript-developers",
+   "vuejs-developers"
+  ]
+ },
+ {
+  "n": 169,
+  "sheetSection": "Hire Developers",
+  "page": "Android Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/android-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "android-developers",
+  "nav": "Android Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "MOBILE & ECOMMERCE",
+  "keywords": {
+   "titleTag": "android app development company in india",
+   "h1": "android app development company india",
+   "h2": [
+    "hire android developers",
+    "android developers for hire"
+   ],
+   "h3": [
+    "dedicated android developers",
+    "android developers in india",
+    "android developers for startups"
+   ],
+   "body": [
+    "android developers hourly rate",
+    "android developers hiring process"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "ios-developers",
+   "shopify-developers",
+   "swift-developers"
+  ]
+ },
+ {
+  "n": 170,
+  "sheetSection": "Hire Developers",
+  "page": "iOS Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/ios-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "ios-developers",
+  "nav": "iOS Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "MOBILE & ECOMMERCE",
+  "keywords": {
+   "titleTag": "hire ios app developer",
+   "h1": "hire ios developers",
+   "h2": [
+    "ios developers for hire",
+    "dedicated ios developers"
+   ],
+   "h3": [
+    "ios developers in india",
+    "ios developers for startups",
+    "ios developers hourly rate"
+   ],
+   "body": [
+    "ios developers hiring process",
+    "ios developers vs freelancers"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "android-developers",
+   "shopify-developers",
+   "swift-developers"
+  ]
+ },
+ {
+  "n": 171,
+  "sheetSection": "Hire Developers",
+  "page": "Hire Software Development Team",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-software-development-team",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "hire-software-development-team",
+  "nav": "Hire Software Development Team",
+  "menu": "Hire Developers",
+  "menuGroup": "TEAMS & AI",
+  "keywords": {
+   "titleTag": "hire software development team",
+   "h1": "dedicated software development team",
+   "h2": [
+    "build a software development team in india",
+    "offshore software development team"
+   ],
+   "h3": [
+    "remote development team for startups",
+    "dedicated team cost",
+    "dedicated team vs outsourcing"
+   ],
+   "body": [
+    "how to hire a software development team",
+    "remote software team for hire"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "ai-developers"
+  ]
+ },
+ {
+  "n": 172,
+  "sheetSection": "Hire Developers",
+  "page": "Angular Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/angular-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "angular-developers",
+  "nav": "Angular Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "FRONTEND",
+  "keywords": {
+   "titleTag": "angular development companies",
+   "h1": "angular company",
+   "h2": [
+    "top angular development company",
+    "angular software development company"
+   ],
+   "h3": [
+    "angular development team",
+    "hire angular developers",
+    "angular developers for hire"
+   ],
+   "body": [
+    "dedicated angular developers",
+    "angular developers in india"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": [
+   "reactjs-developers",
+   "nextjs-developers",
+   "frontend-developers",
+   "javascript-developers",
+   "vuejs-developers"
+  ]
+ },
+ {
+  "n": 173,
+  "sheetSection": "Hire Developers",
+  "page": "Backend Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/backend-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "backend-developers",
+  "nav": "Backend Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "custom backend development",
+   "h1": "hire backend developers",
+   "h2": [
+    "backend developers for hire",
+    "dedicated backend developers"
+   ],
+   "h3": [
+    "backend developers in india",
+    "backend developers for startups",
+    "backend developers hourly rate"
+   ],
+   "body": [
+    "backend developers hiring process",
+    "backend developers vs freelancers"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 174,
+  "sheetSection": "Hire Developers",
+  "page": "Frontend Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/frontend-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "frontend-developers",
+  "nav": "Frontend Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "FRONTEND",
+  "keywords": {
+   "titleTag": "frontend development website",
+   "h1": "hire frontend developers",
+   "h2": [
+    "frontend developers for hire",
+    "dedicated frontend developers"
+   ],
+   "h3": [
+    "frontend developers in india",
+    "frontend developers for startups",
+    "frontend developers hourly rate"
+   ],
+   "body": [
+    "frontend developers hiring process",
+    "frontend developers vs freelancers"
+   ],
+   "competitorBacked": 1
+  },
+  "relatedCandidates": [
+   "reactjs-developers",
+   "nextjs-developers",
+   "angular-developers",
+   "javascript-developers",
+   "vuejs-developers"
+  ]
+ },
+ {
+  "n": 175,
+  "sheetSection": "Hire Developers",
+  "page": "Django Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/django-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "django-developers",
+  "nav": "Django Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire django developers",
+   "h1": "django developers for hire",
+   "h2": [
+    "dedicated django developers",
+    "django developers in india"
+   ],
+   "h3": [
+    "django developers for startups",
+    "django developers hourly rate",
+    "django developers hiring process"
+   ],
+   "body": [
+    "django developers vs freelancers",
+    "best django developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 176,
+  "sheetSection": "Hire Developers",
+  "page": ".NET Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/dotnet-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "dotnet-developers",
+  "nav": ".NET Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire .net developers",
+   "h1": ".net developers for hire",
+   "h2": [
+    "dedicated .net developers",
+    ".net developers in india"
+   ],
+   "h3": [
+    ".net developers for startups",
+    ".net developers hourly rate",
+    ".net developers hiring process"
+   ],
+   "body": [
+    ".net developers vs freelancers",
+    "best .net developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 177,
+  "sheetSection": "Hire Developers",
+  "page": "Golang Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/golang-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "golang-developers",
+  "nav": "Golang Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire golang developers",
+   "h1": "golang developers for hire",
+   "h2": [
+    "dedicated golang developers",
+    "golang developers in india"
+   ],
+   "h3": [
+    "golang developers for startups",
+    "golang developers hourly rate",
+    "golang developers hiring process"
+   ],
+   "body": [
+    "golang developers vs freelancers",
+    "best golang developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 178,
+  "sheetSection": "Hire Developers",
+  "page": "Java Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/java-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "java-developers",
+  "nav": "Java Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire java developers",
+   "h1": "java developers for hire",
+   "h2": [
+    "dedicated java developers",
+    "java developers in india"
+   ],
+   "h3": [
+    "java developers for startups",
+    "java developers hourly rate",
+    "java developers hiring process"
+   ],
+   "body": [
+    "java developers vs freelancers",
+    "best java developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 179,
+  "sheetSection": "Hire Developers",
+  "page": "JavaScript Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/javascript-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "javascript-developers",
+  "nav": "JavaScript Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "FRONTEND",
+  "keywords": {
+   "titleTag": "javascript development companies",
+   "h1": "javascript development company",
+   "h2": [
+    "hire javascript developers",
+    "javascript developers for hire"
+   ],
+   "h3": [
+    "dedicated javascript developers",
+    "javascript developers in india",
+    "javascript developers for startups"
+   ],
+   "body": [
+    "javascript developers hourly rate",
+    "javascript developers hiring process"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "reactjs-developers",
+   "nextjs-developers",
+   "angular-developers",
+   "frontend-developers",
+   "vuejs-developers"
+  ]
+ },
+ {
+  "n": 180,
+  "sheetSection": "Hire Developers",
+  "page": "Kotlin Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/kotlin-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "kotlin-developers",
+  "nav": "Kotlin Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "kotlin development companies",
+   "h1": "kotlin development company",
+   "h2": [
+    "kotlin development services",
+    "hire kotlin developers"
+   ],
+   "h3": [
+    "kotlin developers for hire",
+    "dedicated kotlin developers",
+    "kotlin developers in india"
+   ],
+   "body": [
+    "kotlin developers for startups",
+    "kotlin developers hourly rate"
+   ],
+   "competitorBacked": 3
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 181,
+  "sheetSection": "Hire Developers",
+  "page": "Laravel Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/laravel-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "laravel-developers",
+  "nav": "Laravel Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire laravel developers",
+   "h1": "laravel developers for hire",
+   "h2": [
+    "dedicated laravel developers",
+    "laravel developers in india"
+   ],
+   "h3": [
+    "laravel developers for startups",
+    "laravel developers hourly rate",
+    "laravel developers hiring process"
+   ],
+   "body": [
+    "laravel developers vs freelancers",
+    "best laravel developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "ruby-on-rails-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 182,
+  "sheetSection": "Hire Developers",
+  "page": "Ruby on Rails Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/ruby-on-rails-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "ruby-on-rails-developers",
+  "nav": "Ruby on Rails Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire ruby on rails developers",
+   "h1": "ruby on rails developers for hire",
+   "h2": [
+    "dedicated ruby on rails developers",
+    "ruby on rails developers in india"
+   ],
+   "h3": [
+    "ruby on rails developers for startups",
+    "ruby on rails developers hourly rate",
+    "ruby on rails developers hiring process"
+   ],
+   "body": [
+    "ruby on rails developers vs freelancers",
+    "best ruby on rails developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "rust-developers"
+  ]
+ },
+ {
+  "n": 183,
+  "sheetSection": "Hire Developers",
+  "page": "Rust Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/rust-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "rust-developers",
+  "nav": "Rust Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "BACKEND",
+  "keywords": {
+   "titleTag": "hire rust developers",
+   "h1": "rust developers for hire",
+   "h2": [
+    "dedicated rust developers",
+    "rust developers in india"
+   ],
+   "h3": [
+    "rust developers for startups",
+    "rust developers hourly rate",
+    "rust developers hiring process"
+   ],
+   "body": [
+    "rust developers vs freelancers",
+    "best rust developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "python-developers",
+   "nodejs-developers",
+   "backend-developers",
+   "django-developers",
+   "dotnet-developers",
+   "golang-developers",
+   "java-developers",
+   "kotlin-developers",
+   "laravel-developers",
+   "ruby-on-rails-developers"
+  ]
+ },
+ {
+  "n": 184,
+  "sheetSection": "Hire Developers",
+  "page": "Shopify Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/shopify-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "shopify-developers",
+  "nav": "Shopify Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "MOBILE & ECOMMERCE",
+  "keywords": {
+   "titleTag": "hire shopify developers",
+   "h1": "shopify developers for hire",
+   "h2": [
+    "dedicated shopify developers",
+    "shopify developers in india"
+   ],
+   "h3": [
+    "shopify developers for startups",
+    "shopify developers hourly rate",
+    "shopify developers hiring process"
+   ],
+   "body": [
+    "shopify developers vs freelancers",
+    "best shopify developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "android-developers",
+   "ios-developers",
+   "swift-developers"
+  ]
+ },
+ {
+  "n": 185,
+  "sheetSection": "Hire Developers",
+  "page": "Swift Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/swift-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "swift-developers",
+  "nav": "Swift Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "MOBILE & ECOMMERCE",
+  "keywords": {
+   "titleTag": "swift app development companies",
+   "h1": "swift application development company",
+   "h2": [
+    "hire swift developers",
+    "swift developers for hire"
+   ],
+   "h3": [
+    "dedicated swift developers",
+    "swift developers in india",
+    "swift developers for startups"
+   ],
+   "body": [
+    "swift developers hourly rate",
+    "swift developers hiring process"
+   ],
+   "competitorBacked": 2
+  },
+  "relatedCandidates": [
+   "android-developers",
+   "ios-developers",
+   "shopify-developers"
+  ]
+ },
+ {
+  "n": 186,
+  "sheetSection": "Hire Developers",
+  "page": "Vue.js Developers",
+  "sheetUrl": "https://www.rhinonlabs.com/hire-developers/vuejs-developers",
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "vuejs-developers",
+  "nav": "Vue.js Developers",
+  "menu": "Hire Developers",
+  "menuGroup": "FRONTEND",
+  "keywords": {
+   "titleTag": "hire vue.js developers",
+   "h1": "vue.js developers for hire",
+   "h2": [
+    "dedicated vue.js developers",
+    "vue.js developers in india"
+   ],
+   "h3": [
+    "vue.js developers for startups",
+    "vue.js developers hourly rate",
+    "vue.js developers hiring process"
+   ],
+   "body": [
+    "vue.js developers vs freelancers",
+    "best vue.js developers solutions"
+   ],
+   "competitorBacked": 0
+  },
+  "relatedCandidates": [
+   "reactjs-developers",
+   "nextjs-developers",
+   "angular-developers",
+   "frontend-developers",
+   "javascript-developers"
+  ]
+ },
+ {
+  "n": 187,
+  "sheetSection": "Regional",
+  "page": "Software Development Company India",
+  "sheetUrl": "https://www.rhinonlabs.com/software-development-company-india",
+  "type": "solution",
+  "category": "regional",
+  "slug": "software-development-company-india",
+  "nav": "Software Development Company India",
+  "menu": "Regional",
+  "menuGroup": "REGIONAL (FOOTER ONLY)",
+  "keywords": {
+   "titleTag": "software development companies in india",
+   "h1": "indian software development companies",
+   "h2": [
+    "best app development company in india",
+    "app development company in bangalore"
+   ],
+   "h3": [
+    "indian app development company",
+    "software development company india",
+    "custom software development in india"
+   ],
+   "body": [
+    "offshore software development india",
+    "software development outsourcing to india"
+   ],
+   "competitorBacked": 5
+  },
+  "relatedCandidates": []
+ }
+]

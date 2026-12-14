@@ -15,6 +15,8 @@ import { NewTemplateDialog } from "@/components/Admin/People/NewTemplateDialog";
 import type { LetterBlock } from "@/types/letterBlocks";
 import { useOrganization } from "@/lib/useOrganization";
 import { GitHubAccessPanel } from "./GitHubAccessPanel";
+import { InviteDialog } from "./InviteDialog";
+import { CsvImportDialog } from "@/components/Admin/Common/CsvImportDialog";
 
 import { NativeSelect } from "@/components/ui/native-select";
 import { confirmDialog, alertDialog } from "@/components/ui/dialogs";
@@ -230,7 +232,7 @@ function formPayload(form: EmployeeForm, mode: PanelMode) {
   };
 }
 
-function StatusBadge({ status, exitDate }: { status: string; exitDate?: string | null }) {
+function StatusBadge({ status, exitDate, exitReason }: { status: string; exitDate?: string | null; exitReason?: string | null }) {
   if (status === "active" && exitDate) {
     return (
       <span className="px-2 py-0.5 rounded-full text-xs font-medium bg-amber-100 dark:bg-amber-400/15 text-amber-700 dark:text-amber-300" title={`Last working day: ${formatDate(exitDate)}`}>
@@ -240,7 +242,7 @@ function StatusBadge({ status, exitDate }: { status: string; exitDate?: string |
   }
   return (
     <span className={cn("px-2 py-0.5 rounded-full text-xs font-medium", status === "active" ? "bg-green-100 dark:bg-green-400/15 text-green-700 dark:text-green-300" : "bg-muted text-muted-foreground")}>
-      {status === "active" ? "active" : "relieved"}
+      {status === "active" ? "active" : exitReason === "Absconded" ? "offboarded" : "relieved"}
     </span>
   );
 }
@@ -348,9 +350,10 @@ function OffboardDialog({
 
 function Detail({ label, value }: { label: string; value: React.ReactNode }) {
   return (
-    <div className="rounded-lg border border-border p-3">
-      <p className="text-xs text-muted-foreground">{label}</p>
-      <div className="mt-1 font-medium text-foreground">{value}</div>
+    // A label/value row, not a bordered tile: one surface per panel (D6).
+    <div className="grid grid-cols-[120px_minmax(0,1fr)] items-baseline gap-3 border-b border-border/60 py-2 last:border-b-0">
+      <span className="text-xs text-muted-foreground">{label}</span>
+      <div className="min-w-0 text-foreground">{value}</div>
     </div>
   );
 }
@@ -422,9 +425,9 @@ function LetterPreviewDialog({
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="space-y-3 rounded-lg border border-border p-3">
+    <section className="space-y-1 border-t border-border pt-4">
       <h3 className="text-sm font-semibold text-foreground">{title}</h3>
-      <div className="grid grid-cols-2 gap-3 text-sm">{children}</div>
+      <div className="grid grid-cols-1 gap-x-8 text-sm sm:grid-cols-2">{children}</div>
     </section>
   );
 }
@@ -531,6 +534,8 @@ export function PeopleDirectory() {
   const [offerTemplateManuallySet, setOfferTemplateManuallySet] = useState(false);
   const [showNewTemplateDialog, setShowNewTemplateDialog] = useState(false);
   const [roles, setRoles] = useState<Role[]>([]);
+  const [inviteOpen, setInviteOpen] = useState(false);
+  const [importOpen, setImportOpen] = useState(false);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [search, setSearch] = useState("");
@@ -574,7 +579,9 @@ export function PeopleDirectory() {
           return nextEmployees.find((employee) => employee.id === current.id) ?? nextEmployees[0] ?? null;
         }
 
-        return nextEmployees[0] ?? null;
+        // Opened from search (⌘K) with ?person=<id>: show that person, not the first in the list.
+        const wanted = new URLSearchParams(window.location.search).get("person");
+        return (wanted ? nextEmployees.find((employee) => employee.id === wanted) : undefined) ?? nextEmployees[0] ?? null;
       });
 
       return nextEmployees;
@@ -667,6 +674,14 @@ export function PeopleDirectory() {
     setIsPreviewExpanded(true);
     setMobileDetail(true);
   };
+
+  // Home's "Invite teammate" lands here with ?new=1 and opens the form straight away.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("new") === "1") openCreate();
+    if (params.get("invite") === "1") setInviteOpen(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   // One combined action for both documents — mirrors the original create-time
   // flow (one shared signing session, one email covering both). Any already-
@@ -1098,6 +1113,26 @@ export function PeopleDirectory() {
             </div>
             {canManage && (
               <button
+                onClick={() => setInviteOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-border px-2.5 sm:px-3 py-1.5 text-xs font-medium text-foreground/90 hover:bg-muted whitespace-nowrap shrink-0"
+                title="Invite with just a name, email and role"
+              >
+                <TbMailForward size={14} />
+                <span className="hidden @2xl:inline">Invite</span>
+              </button>
+            )}
+            {canManage && (
+              <button
+                onClick={() => setImportOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-border px-2.5 sm:px-3 py-1.5 text-xs font-medium text-foreground/90 hover:bg-muted whitespace-nowrap shrink-0"
+                title="Invite many people from a CSV"
+              >
+                <span className="hidden @2xl:inline">Import CSV</span>
+                <span className="@2xl:hidden">CSV</span>
+              </button>
+            )}
+            {canManage && (
+              <button
                 onClick={openCreate}
                 className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-2.5 sm:px-3 py-1.5 text-xs font-medium text-primary-foreground hover:bg-primary/90 whitespace-nowrap shrink-0"
               >
@@ -1160,7 +1195,7 @@ export function PeopleDirectory() {
                       </td>
                       <td className="px-5 py-3 text-sm text-foreground/70">{emp.role?.name}</td>
                       <td className="px-5 py-3 text-sm text-foreground/70">{emp.department}</td>
-                      <td className="px-5 py-3"><StatusBadge status={emp.status} exitDate={emp.exitDate} /></td>
+                      <td className="px-5 py-3"><StatusBadge status={emp.status} exitDate={emp.exitDate} exitReason={emp.exitReason} /></td>
                       <td className="px-5 py-3 text-sm text-muted-foreground">
                         {formatDate(tab === "alumni" && emp.exitDate ? emp.exitDate : emp.joiningDate)}
                       </td>
@@ -1300,8 +1335,8 @@ export function PeopleDirectory() {
                     </div>
 
                     {/* Public info — visible to all */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                      <Detail label="Status" value={<StatusBadge status={selectedEmployee.status} exitDate={selectedEmployee.exitDate} />} />
+                    <div className="grid grid-cols-1 gap-x-8 text-sm sm:grid-cols-2">
+                      <Detail label="Status" value={<StatusBadge status={selectedEmployee.status} exitDate={selectedEmployee.exitDate} exitReason={selectedEmployee.exitReason} />} />
                       <Detail label="Role title" value={selectedEmployee.roleTitle || selectedEmployee.role?.name || "-"} />
                       <Detail label="Department" value={selectedEmployee.department} />
                       <Detail label="Work location" value={selectedEmployee.workLocation || "-"} />
@@ -1370,7 +1405,7 @@ export function PeopleDirectory() {
                             <>
                               <h3 className="text-sm font-semibold text-foreground">Offboarding</h3>
                               <p className="text-xs text-muted-foreground">
-                                Relieve this member — records their last working day, revokes access,
+                                Offboard this member — records their last working day, revokes access,
                                 and removes them from future payroll runs.
                               </p>
                               {selectedEmployee.role?.slug === "superadmin" ? (
@@ -1404,7 +1439,9 @@ export function PeopleDirectory() {
                             </>
                           ) : (
                             <>
-                              <h3 className="text-sm font-semibold text-foreground">Relieved</h3>
+                              <h3 className="text-sm font-semibold text-foreground">
+                                {selectedEmployee.exitReason === "Absconded" ? "Offboarded" : "Relieved"}
+                              </h3>
                               <p className="text-xs text-muted-foreground">
                                 Last working day{" "}
                                 <span className="font-semibold">
@@ -1430,7 +1467,9 @@ export function PeopleDirectory() {
                               <div>
                                 <p className="mb-2 text-xs font-semibold text-foreground/85">Exit checklist</p>
                                 <div className="grid grid-cols-1 gap-1.5">
-                                  {EXIT_CHECKLIST_ITEMS.map((item) => (
+                                  {EXIT_CHECKLIST_ITEMS.filter((item) => (
+                                    selectedEmployee.exitReason !== "Absconded" || item.key !== "lettersIssued"
+                                  )).map((item) => (
                                     <label key={item.key} className="flex items-center gap-2 text-xs text-foreground/70">
                                       <input
                                         type="checkbox"
@@ -1443,7 +1482,7 @@ export function PeopleDirectory() {
                                   ))}
                                 </div>
                               </div>
-                              {canWrite && (
+                              {canWrite && selectedEmployee.exitReason !== "Absconded" && (
                                 <div className="flex flex-wrap gap-2">
                                   <button
                                     onClick={() => openLetterPreview("relieving")}
@@ -1614,7 +1653,7 @@ export function PeopleDirectory() {
                       type="button"
                       onClick={() => setPreviewTab("offer")}
                       className={cn(
-                        "px-4 py-2 text-xs font-bold uppercase tracking-wider border-b-2 -mb-px transition-all",
+                        "px-4 py-2 text-xs font-semibold uppercase tracking-wider border-b-2 -mb-px transition-all",
                         previewTab === "offer" ? "border-primary text-foreground" : "border-transparent text-muted-foreground hover:text-foreground/70"
                       )}
                     >
@@ -1624,7 +1663,7 @@ export function PeopleDirectory() {
                       type="button"
                       onClick={() => setPreviewTab("nda")}
                       className={cn(
-                        "px-4 py-2 text-xs font-bold uppercase tracking-wider border-b-2 -mb-px transition-all",
+                        "px-4 py-2 text-xs font-semibold uppercase tracking-wider border-b-2 -mb-px transition-all",
                         previewTab === "nda" ? "border-primary text-foreground" : "border-transparent text-muted-foreground hover:text-foreground/70"
                       )}
                     >
@@ -1751,6 +1790,29 @@ export function PeopleDirectory() {
           onSend={sendLetter}
         />
       )}
+      <CsvImportDialog
+        open={importOpen}
+        onClose={() => setImportOpen(false)}
+        title="Import people"
+        description="Each row is invited like the Invite button: they get a setup email and a company address. Role is a role name from Settings → Roles (Employee if blank)."
+        columns={[
+          { key: "fullName", label: "Name", required: true, aliases: ["full name"] },
+          { key: "personalEmail", label: "Email", required: true, aliases: ["personal email", "e-mail"] },
+          { key: "role", label: "Role" },
+          { key: "department", label: "Department" },
+          { key: "joiningDate", label: "Joining date", aliases: ["joining", "start date"] },
+        ]}
+        endpoint="/employees"
+        buildBody={(row) => {
+          const wanted = (row.role || "Employee").toLowerCase();
+          const role = roles.find((r) => r.name.toLowerCase() === wanted || r.slug === wanted);
+          if (!role || role.slug === "superadmin" || role.slug === "collaborator") return `Unknown role "${row.role}"`;
+          return { fullName: row.fullName, personalEmail: row.personalEmail, roleId: role.id, ...(row.department ? { department: row.department } : {}), ...(row.joiningDate ? { joiningDate: row.joiningDate } : {}) };
+        }}
+        onDone={() => { void fetchEmployees(); }}
+        template={"Name,Email,Role,Department,Joining date\nAman Gupta,aman@gmail.com,Sales rep,Sales,2026-12-01\n"}
+      />
+      <InviteDialog open={inviteOpen} onClose={() => setInviteOpen(false)} roles={roles} onInvited={() => { void fetchEmployees(); }} />
     </div>
   );
 }

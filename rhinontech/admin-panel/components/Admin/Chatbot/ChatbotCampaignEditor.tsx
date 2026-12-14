@@ -65,7 +65,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
         setCampaign(r.campaign);
         setDraft(pickDraft(r.campaign));
       })
-      .catch((err) => setError(errorText(err, "Could not load the campaign")));
+      .catch((err) => setError(errorText(err, "Could not load the pop-up")));
   }, [id]);
 
   const accent = (state?.chatbot?.config.primaryColor as string) || "#1c1917";
@@ -84,7 +84,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
       });
       setCampaign(res.campaign);
       setDraft(pickDraft(res.campaign));
-      toast.success(status === "active" ? "Campaign is live on your site" : status === "paused" ? "Campaign paused" : "Saved");
+      toast.success(status === "active" ? "Pop-up is live on your site" : status === "paused" ? "Pop-up paused" : "Saved");
     } catch (err) {
       toast.error(errorText(err, "Could not save"));
     } finally {
@@ -94,8 +94,8 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
 
   if (error) {
     return (
-      <PageShell title="Campaign">
-        <Notice tone="danger">{error} <Link href={`${base}/campaigns`} className="font-medium underline">Back to campaigns</Link></Notice>
+      <PageShell title="Pop-up">
+        <Notice tone="danger">{error} <Link href={`${base}/campaigns`} className="font-medium underline">Back to pop-ups</Link></Notice>
       </PageShell>
     );
   }
@@ -108,7 +108,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
   return (
     <PageShell
       flush
-      title={draft?.name || "Campaign"}
+      title={draft?.name || "Pop-up"}
       subtitle={
         <Link href={`${base}/campaigns`} className="inline-flex items-center gap-1 hover:text-foreground">
           <TbArrowLeft size={12} /> All campaigns
@@ -125,7 +125,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
                   {busy === "pause" ? <Spinner /> : <TbPlayerPause size={16} />} Pause
                 </Button>
                 <Button onClick={() => save()} disabled={!dirty || !!busy} data-testid="save-campaign">
-                  {busy === "save" ? <Spinner /> : <TbDeviceFloppy size={16} />} {dirty ? "Update live campaign" : "Saved"}
+                  {busy === "save" ? <Spinner /> : <TbDeviceFloppy size={16} />} {dirty ? "Update live pop-up" : "Saved"}
                 </Button>
               </>
             ) : (
@@ -149,7 +149,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
             <fieldset className="mx-auto flex max-w-3xl flex-col gap-5 p-5 sm:p-7" disabled={!canEdit}>
               <Panel title="Basics">
                 <div className="grid gap-4">
-                  <Field label="Campaign name" hint="Only your team sees this.">
+                  <Field label="Pop-up name" hint="Only your team sees this.">
                     <Input value={draft.name} maxLength={200} onChange={(e) => setDraft({ ...draft, name: e.target.value })} data-testid="campaign-name" />
                   </Field>
                   <Field label="How often" hint={draft.type === "one-time" ? "Each visitor sees it once, ever (remembered in their browser)." : "Shows every time a visitor matches the targeting."}>
@@ -188,7 +188,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
                         >
                           <LayoutGlyph layout={l.value} />
                           <p className="mt-2 text-xs font-semibold">{l.label}</p>
-                          <p className="text-[11px] leading-snug text-muted-foreground">{l.hint}</p>
+                          <p className="text-2xs leading-snug text-muted-foreground">{l.hint}</p>
                         </button>
                       ))}
                     </div>
@@ -331,7 +331,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
                 </div>
               </Panel>
 
-              <Panel title="Schedule" description="Optional. Outside these dates a live campaign doesn't show.">
+              <Panel title="Schedule" description="Optional. Outside these dates a live pop-up doesn't show.">
                 <div className="grid gap-4 sm:grid-cols-2">
                   <Field label="Starts">
                     <Input type="datetime-local" value={toLocalInput(draft.startsAt)} onChange={(e) => setDraft({ ...draft, startsAt: e.target.value ? new Date(e.target.value).toISOString() : null })} />
@@ -346,7 +346,7 @@ export function ChatbotCampaignEditor({ id }: { id: string }) {
 
           <aside className="hidden w-[440px] shrink-0 flex-col border-l border-border/70 bg-muted/20 p-5 lg:flex" data-testid="campaign-preview">
             <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted-foreground">Preview</p>
-            <div className="flex flex-1 items-end justify-end rounded-2xl border border-border bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(127,127,127,0.05)_10px,rgba(127,127,127,0.05)_20px)] p-5">
+            <div className="flex flex-1 items-end justify-end rounded-xl border border-border bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(127,127,127,0.05)_10px,rgba(127,127,127,0.05)_20px)] p-5">
               <CampaignCardPreview content={content} accent={accent} />
             </div>
             <p className="mt-3 text-center text-xs text-muted-foreground">{layout?.label} · {describeTargeting(draft.targeting)}</p>
@@ -371,7 +371,7 @@ function pickDraft(c: Campaign): Draft {
 function Field({ label, hint, children }: { label: string; hint?: string; children: React.ReactNode }) {
   return (
     <div className="grid gap-1.5">
-      <Label className="text-[13px]">{label}</Label>
+      <Label className="text-ui">{label}</Label>
       {children}
       {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
     </div>
@@ -382,7 +382,7 @@ function MiniStat({ label, value }: { label: string; value: number }) {
   return (
     <div className="rounded-xl border border-border bg-background px-2 py-2">
       <p className="text-sm font-semibold tabular-nums">{value.toLocaleString()}</p>
-      <p className="text-[11px] text-muted-foreground">{label}</p>
+      <p className="text-2xs text-muted-foreground">{label}</p>
     </div>
   );
 }
@@ -515,17 +515,41 @@ function ConditionRow({ condition, onChange, onRemove }: { condition: CampaignCo
   );
 }
 
+/**
+ * An animated picture is shown on every page the widget runs on, so it has a
+ * hard size limit: a 980 KB GIF here was half the weight of the Rhinon Tech
+ * home page. Animated WebP is usually 70% smaller than the same GIF.
+ */
+const MAX_ANIMATED_BYTES = 500 * 1024;
+
+/** GIFs, and WebPs with an animation chunk. The cropper would flatten them to one PNG frame. */
+async function isAnimatedImage(file: File): Promise<boolean> {
+  if (file.type === "image/gif") return true;
+  if (file.type !== "image/webp") return false;
+  const head = new TextDecoder("latin1").decode(await file.slice(0, 64).arrayBuffer());
+  return head.includes("ANIM") || head.includes("ANMF");
+}
+
 function CampaignImage({ value, onChange }: { value?: string; onChange: (src: string | undefined) => void }) {
   const input = useRef<HTMLInputElement>(null);
   const [pending, setPending] = useState<{ src: string; name: string } | null>(null);
 
-  const pick = (file: File | undefined) => {
+  const pick = async (file: File | undefined) => {
+    if (input.current) input.current.value = "";
     if (!file) return;
     if (!/^image\//.test(file.type)) return void toast.error("Choose an image file.");
+    if (await isAnimatedImage(file)) {
+      if (file.size > MAX_ANIMATED_BYTES) {
+        return void toast.error(
+          `This animation is ${Math.round(file.size / 1024)} KB; the limit is 500 KB because it loads on every page. Convert it to an animated WebP (usually 70% smaller) or shorten it.`
+        );
+      }
+      // Uploaded as it is: cropping would turn the animation into a still picture.
+      return void upload(file);
+    }
     const reader = new FileReader();
     reader.onload = () => setPending({ src: String(reader.result), name: file.name });
     reader.readAsDataURL(file);
-    if (input.current) input.current.value = "";
   };
 
   const upload = async (file: File) => {
@@ -539,7 +563,7 @@ function CampaignImage({ value, onChange }: { value?: string; onChange: (src: st
   };
 
   return (
-    <Field label="Image" hint="Shown at the top of the card, 300 × 160. Landscape pictures work best.">
+    <Field label="Image" hint="Shown at the top of the card, 300 × 160. Landscape pictures work best. Animated GIF or WebP up to 500 KB is uploaded uncropped, so size it 600 × 320.">
       <div className="flex items-center gap-3 rounded-xl border border-border p-3">
         <div className="flex h-16 w-28 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-muted">
           {value ? (
@@ -549,7 +573,7 @@ function CampaignImage({ value, onChange }: { value?: string; onChange: (src: st
             <TbPhoto size={20} className="text-muted-foreground" />
           )}
         </div>
-        <input ref={input} type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={(e) => pick(e.target.files?.[0])} />
+        <input ref={input} type="file" accept="image/png,image/jpeg,image/webp,image/gif" className="hidden" onChange={(e) => void pick(e.target.files?.[0])} />
         <Button type="button" variant="outline" size="sm" onClick={() => input.current?.click()}>
           <TbUpload size={14} /> {value ? "Replace" : "Upload"}
         </Button>
@@ -559,7 +583,7 @@ function CampaignImage({ value, onChange }: { value?: string; onChange: (src: st
           </Button>
         )}
       </div>
-      <ImageCropDialog src={pending?.src ?? null} fileName={pending?.name ?? "image.png"} aspect={300 / 160} title="Crop campaign image" onCancel={() => setPending(null)} onCropped={upload} />
+      <ImageCropDialog src={pending?.src ?? null} fileName={pending?.name ?? "image.png"} aspect={300 / 160} title="Crop pop-up image" onCancel={() => setPending(null)} onCropped={upload} />
     </Field>
   );
 }

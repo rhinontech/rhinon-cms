@@ -1,0 +1,342 @@
+{
+  "n": 9,
+  "type": "service",
+  "category": "services",
+  "slug": "automation-integration",
+  "nav": "Automation and Integration",
+  "menuGroup": "CATEGORY LANDING PAGES",
+  "seo": {
+    "metaTitle": "Automation and Integration Services | Rhinon Labs",
+    "metaDesc": "We connect your CRM, accounting, ERP and SaaS tools through APIs and webhooks, then automate the hand-offs between them. Built with retries, alerts and logs."
+  },
+  "hero": {
+    "title": "Business Integration and Automation Between the Tools You Already Pay For",
+    "intro": "Your CRM, accounting package, project tool and spreadsheets each hold part of the truth. Someone copies data between them by hand. We connect business systems and automate the hand-offs. A deal closes, the invoice is drafted, the project is created and the client gets an email. Every sync is logged and every failure raises an alert.",
+    "ctaLabel": "Connect My Business Systems",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One source of truth per field",
+        "text": "We agree which system owns each piece of data before any sync is built."
+      },
+      {
+        "title": "Failures you hear about",
+        "text": "Retries, dead-letter queues and alerts mean a broken sync is noticed in minutes, not at month end."
+      },
+      {
+        "title": "Documented connections",
+        "text": "Every integration ships with a field map and a runbook your team can read."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get working links between your systems, a field-by-field data map and monitoring with alerts. You also get a runbook for fixing common failures."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SMBs and SaaS companies whose teams re-type data between tools. Also product teams that need their app to talk to customers' CRMs or ERPs."
+    },
+    {
+      "title": "Timeline",
+      "text": "A two-system sync usually takes a few weeks. We plan multi-system flows with approvals as milestones."
+    },
+    {
+      "title": "Team",
+      "text": "You get a backend engineer who owns the integration code and a product lead who owns the data map and acceptance tests."
+    },
+    {
+      "title": "Ownership",
+      "text": "Integration code, credentials and hosting live in your accounts. We store secrets encrypted, never in the repository."
+    },
+    {
+      "title": "Integrations",
+      "text": "Common targets include HubSpot, Salesforce, QuickBooks, Xero, Stripe, Slack, Google Workspace and Microsoft 365. We also connect any system with a documented API."
+    }
+  ],
+  "overview": {
+    "title": "System Integration and Automation, Designed Around Who Owns Each Field",
+    "paragraphs": [
+      "Integration projects fail when two systems both think they own the customer's address. Before we build anything, we list the objects that move between your tools, such as contacts, deals, invoices, projects and tickets, and decide which system is the master for each field and what happens on conflict. That table becomes the spec, and it is the first thing we hand you.",
+      "Our automation integration consulting then picks the right mechanism for each link. Native connectors where they are good enough. n8n, Make or Zapier when the logic is simple and your team wants to edit it. Custom Node.js or Python services with queues when volume, error handling or business rules outgrow a no-code tool. Most clients end up with a mix, and we document which is which.",
+      "Growing companies end up with six tools that do not talk to each other. A deal closes in the CRM, someone retypes it into the accounting system, and a week later support asks why the client has no login. Each manual hand-off is a place where data goes stale. Our business integration and automation work connects the CRM, accounting, ERP and SaaS tools you already pay for through APIs and webhooks, with field mapping, error queues and alerts when a sync fails."
+    ],
+    "callout": {
+      "title": "Retyping data between tools?",
+      "text": "Book a call and list the tools involved; we will sketch which syncs are worth building and which are not.",
+      "cta": "Map my tool stack"
+    }
+  },
+  "workflow": {
+    "title": "A Typical Sync, Step by Step",
+    "steps": [
+      {
+        "title": "Event",
+        "text": "A webhook or scheduled poll picks up a change, such as a deal marked won in your CRM."
+      },
+      {
+        "title": "Map and validate",
+        "text": "Fields are mapped to the target format and checked against rules before anything is sent."
+      },
+      {
+        "title": "Write with retries",
+        "text": "The target API is called, with retries on rate limits and a dead-letter queue for hard failures."
+      },
+      {
+        "title": "Log and alert",
+        "text": "Each run is logged with its payload, and failures post an alert to Slack or email."
+      }
+    ],
+    "banner": {
+      "text": "List the tools your team copies data between. We will sketch the integration map on the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Workflow and API Integration Services",
+    "items": [
+      {
+        "title": "Integration and Automation Company on Retainer",
+        "text": "APIs change, tokens expire and vendors deprecate endpoints. A monthly retainer covers monitoring, fixes and small changes so your integrations keep running after we ship them."
+      },
+      {
+        "title": "Automation Integration Solutions for Order-to-Cash",
+        "text": "Deal won in the CRM, invoice drafted in QuickBooks or Xero, payment link sent through Stripe, and status written back to the deal. A finance user approves the invoice before it goes out."
+      },
+      {
+        "title": "Enterprise Automation and Integration With SSO and Audit Logs",
+        "text": "For larger teams we add single sign-on, role-based access to the integration admin screens, and an audit log of every sync and manual override."
+      },
+      {
+        "title": "Custom API Connectors",
+        "text": "When a vendor has an API but no connector, we write one in Node.js or Python, with typed models, pagination, rate limit handling and tests against a sandbox account."
+      },
+      {
+        "title": "In-Product Integrations for SaaS",
+        "text": "If your customers want your product to sync with their CRM or accounting tool, we build the OAuth flow, the settings screen and the sync engine inside your app."
+      },
+      {
+        "title": "No-Code Flow Cleanup",
+        "text": "We audit existing Zapier, Make or n8n flows, remove duplicates, add error handling and move the fragile ones into code where needed."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens When a Sync Fails at 2 a.m.",
+    "items": [
+      {
+        "title": "Data map first",
+        "text": "You get a field-by-field ownership table before we write a connector."
+      },
+      {
+        "title": "Sandboxes, not production",
+        "text": "We build and test against vendor sandbox accounts so your live data is never the test bed."
+      },
+      {
+        "title": "Idempotent writes",
+        "text": "Syncs can be re-run safely without creating duplicate contacts or invoices."
+      },
+      {
+        "title": "Readable by your team",
+        "text": "Runbooks explain each flow, what can break and how to replay a failed run."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "System inventory",
+      "text": "We list every tool involved, its API, its auth method and who uses it.",
+      "deliverable": "System inventory with API notes and access requirements"
+    },
+    {
+      "title": "Data map",
+      "text": "Objects and fields are mapped across systems, with a master system for each field.",
+      "deliverable": "Field ownership table and conflict rules"
+    },
+    {
+      "title": "Build",
+      "text": "Connectors and flows are built against sandboxes and demoed weekly.",
+      "deliverable": "Working integrations on staging"
+    },
+    {
+      "title": "Backfill and cutover",
+      "text": "Historical data is reconciled, then live syncing is switched on in a planned window.",
+      "deliverable": "Reconciliation report and go-live checklist"
+    },
+    {
+      "title": "Monitor and support",
+      "text": "Alerts, dashboards and a support period while the flows bed in.",
+      "deliverable": "Monitoring dashboard and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS Lambda"
+    },
+    {
+      "name": "Amazon SQS"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "Stripe API"
+    },
+    {
+      "name": "QuickBooks Online API"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction and ConTech",
+    "Professional services",
+    "Ecommerce",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What Integration Work Costs",
+    "range": "",
+    "intro": "Integration cost follows the number of systems, the quality of their APIs and how much historical data has to be reconciled.",
+    "paragraphs": [
+      "We price each integration after the system inventory and data map, when we know the APIs and the edge cases. Simple no-code flows cost far less than custom connectors with queues and backfills.",
+      "Ongoing monitoring and fixes can be covered by a monthly retainer, sized to the number of flows you run."
+    ],
+    "factors": [
+      {
+        "title": "API quality",
+        "text": "Well-documented REST APIs with sandboxes are quick. Legacy SOAP, CSV drops or screen-only systems take longer."
+      },
+      {
+        "title": "Number of objects",
+        "text": "Syncing contacts is one job. Syncing contacts, deals, invoices and line items is four."
+      },
+      {
+        "title": "Direction of sync",
+        "text": "One-way pushes are simpler than two-way syncs that need conflict rules."
+      },
+      {
+        "title": "Historical backfill",
+        "text": "Reconciling years of existing records adds matching logic and review time."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use Zapier or custom code?",
+      "a": "Use Zapier, Make or n8n when the logic is simple, volume is modest and your team wants to edit it. Move to custom code when you need complex rules, high volume, strong error handling or lower running costs."
+    },
+    {
+      "q": "Can you integrate a system with no API?",
+      "a": "Sometimes. Options include scheduled file exports, database read replicas or email parsing. We tell you the trade-offs before recommending any of them."
+    },
+    {
+      "q": "What happens when a sync fails?",
+      "a": "It is retried automatically, and if it still fails it goes to a dead-letter queue and an alert is sent. The runbook explains how to fix and replay it."
+    },
+    {
+      "q": "How do you handle our API credentials?",
+      "a": "Credentials are stored encrypted in your cloud account's secrets manager, scoped to the minimum permissions needed, and never committed to code."
+    },
+    {
+      "q": "Can you add AI to an integration?",
+      "a": "Yes. Common cases are reading unstructured emails or PDFs before syncing, or classifying records. Those steps get approval gates and logging like any other AI work we do."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-automation",
+    "internal-systems",
+    "product-development"
+  ],
+  "finalCta": {
+    "title": "Show Us Where Data Gets Re-Typed",
+    "text": "Tell us which tools are involved and who copies what between them. We will map the integration and tell you what it takes.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Field-level data map before any build",
+      "Retries, alerts and logs on every flow"
+    ]
+  },
+  "matrix": {
+    "title": "Business Integration and Automation: Point-and-Click Connectors or Custom Integration",
+    "intro": "Connector tools handle simple flows; the gap opens when mapping, retries and error handling matter.",
+    "columns": [
+      "On",
+      "Self-serve connector tool",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Task-based plans that jump as volume grows",
+        "Fixed price per integration, plus hosting you control"
+      ],
+      [
+        "Field mapping",
+        "Basic fields only, edge cases skipped",
+        "Mapping for custom fields, currencies and status rules"
+      ],
+      [
+        "Failures",
+        "Task fails and someone may notice",
+        "Retries, error queue and an alert to a named owner"
+      ],
+      [
+        "Two-way sync",
+        "Often one-way, with loops risked",
+        "Conflict rules decide which system wins for each field"
+      ],
+      [
+        "Scale",
+        "Throttled by plan limits",
+        "Batching and rate-limit handling built to each API"
+      ],
+      [
+        "Ownership",
+        "Flows live in one account",
+        "You own the code, credentials and documentation"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Integration audit",
+      "text": "We review your tools and data flows and write a prioritized list with a fixed estimate.",
+      "bestFor": "Teams unsure which syncs to build first",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price integration build",
+      "text": "API or webhook syncs, mapping, retries and alerts for the systems you name.",
+      "bestFor": "Companies with a clear tool stack",
+      "featured": true
+    },
+    {
+      "title": "Dedicated integration engineers",
+      "text": "Engineers from $23 per hour to add systems and maintain connectors.",
+      "bestFor": "Teams adding tools every quarter",
+      "featured": false
+    }
+  ]
+}

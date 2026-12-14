@@ -1,0 +1,338 @@
+{
+  "n": 127,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "langgraph-development-services",
+  "nav": "LangGraph Development",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "seo": {
+    "metaTitle": "LangGraph Development Services | Rhinon Labs",
+    "metaDesc": "Stateful LangGraph agents that pause for human approval, resume after restarts and keep a full audit trail. Built in Python or TypeScript on your cloud."
+  },
+  "hero": {
+    "title": "LangGraph Development Company for Agents That Pause, Resume and Explain",
+    "intro": "Real business agents do not finish in one call. They wait for a manager to approve a refund. They retry a failed API. They hand a case to a person overnight. LangGraph models this as a clear graph of steps with saved state. We use it to build agents whose every step and decision you can inspect and replay.",
+    "ctaLabel": "Map My LangGraph Agent",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Explicit control flow",
+        "text": "Nodes and edges you can read, test and draw, instead of a prompt deciding everything."
+      },
+      {
+        "title": "Durable state",
+        "text": "Checkpoints in Postgres let an agent survive restarts and resume days later."
+      },
+      {
+        "title": "Human in the loop",
+        "text": "Interrupts stop the graph at approval points and continue once a person decides."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a LangGraph agent in production. Its steps, saved state, tools and approval screens sit in your repository. Every run has a trace, and there is a test set."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Teams automating multi-step work like claims triage, onboarding, procurement approvals or support escalations. It suits work where one prompt is not reliable enough and people must sign off."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused agent with one or two approval points typically ships in 4 to 10 weeks. We split multi-agent systems into milestones."
+    },
+    {
+      "title": "Team",
+      "text": "You get an AI engineer who designs the graph and tests, a backend developer for tools, and a frontend developer for the approval inbox."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, graph definitions, prompts, test sets, repositories and cloud accounts. You can self-host it fully."
+    },
+    {
+      "title": "Approvals",
+      "text": "Approval requests land in an inbox in your app, Slack or email. Each shows the proposed action, the evidence and the agent's reasoning. You approve, edit or reject."
+    }
+  ],
+  "overview": {
+    "title": "LangGraph Consulting: Designing the Graph Before Writing Prompts",
+    "paragraphs": [
+      "Most failed agents fail on control flow, not on the model. The agent loops, skips a check, or takes an action nobody approved. In LangGraph you define the state the agent carries, the nodes that change it and the edges between them, including conditional edges that route by result. That makes the agent's possible paths visible in code review. We start every project by drawing the graph with your process owner, marking where data is read, where writes happen and where a person must decide.",
+      "Checkpointing is the other big reason to choose LangGraph. Each step's state is saved, so an agent waiting on approval can sit for two days, survive a deploy and resume exactly where it stopped. You can replay a run from any checkpoint to debug it. For LangGraph for startups building agent products, this is the difference between a demo and something you can put in front of paying customers.",
+      "A simple chain of prompts is fine until a task takes minutes or days: an agent that waits for a manager's approval, a server restart mid-run, a step that fails and must be retried without redoing the first three. LangGraph treats the agent as a graph of nodes with saved state, so these cases are designed in rather than patched. We build LangGraph agents with checkpointing in PostgreSQL, interrupt points for human review, and traces that show exactly why each branch was taken."
+    ],
+    "callout": {
+      "title": "Agent loses its place mid-run?",
+      "text": "Book a call and we will review your current agent flow and show where state and approvals would sit in a graph.",
+      "cta": "Review my agent flow"
+    }
+  },
+  "workflow": {
+    "title": "How a LangGraph Agent Handles One Case",
+    "steps": [
+      {
+        "title": "Start a thread",
+        "text": "A new case creates a thread with its own saved state, linked to the record that triggered it."
+      },
+      {
+        "title": "Run read steps",
+        "text": "Nodes gather data, classify the case and draft a proposed action, saving state after each step."
+      },
+      {
+        "title": "Interrupt for approval",
+        "text": "The graph pauses at the approval node and posts the proposal to a reviewer."
+      },
+      {
+        "title": "Resume and act",
+        "text": "Once approved or edited, the graph resumes, executes the write and logs the outcome."
+      }
+    ],
+    "banner": {
+      "text": "Walk us through the process you want automated. We will sketch the graph and its approval points in the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "LangGraph for Business Processes",
+    "items": [
+      {
+        "title": "LangGraph Use Cases We Build",
+        "text": "Support escalation agents, vendor onboarding with document checks, purchase approvals, insurance or warranty claims triage, and research agents that gather data and draft reports for review."
+      },
+      {
+        "title": "LangGraph Development Cost Breakdown",
+        "text": "Cost follows the number of nodes, tools and approval points, plus the evaluation needed per path. We estimate each subgraph separately and give a per-run token estimate for each path through the graph."
+      },
+      {
+        "title": "LangGraph Architecture Design",
+        "text": "State schemas, node boundaries, conditional routing, subgraphs for specialist agents and a supervisor that delegates between them. We keep graphs small enough to test path by path."
+      },
+      {
+        "title": "Human Approval Inboxes",
+        "text": "Screens where reviewers see what the agent wants to do, the evidence behind it and the trace, then approve, edit or reject. Decisions are stored with the run."
+      },
+      {
+        "title": "Durable Execution and Recovery",
+        "text": "Postgres checkpointers, retries on failing tools, timeouts on stuck steps and replay from any checkpoint for debugging."
+      },
+      {
+        "title": "Migration From Ad-Hoc Agents",
+        "text": "LangGraph solutions that replace fragile prompt loops or older agent executors with an explicit graph, keeping your existing tools and prompts where they work."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens When an Agent Has to Wait for a Person",
+    "items": [
+      {
+        "title": "Graph-level tests",
+        "text": "We test each path through the graph with fixed inputs, not just the final answer."
+      },
+      {
+        "title": "Approval gates on writes",
+        "text": "Agents act, then pause where a person must confirm an important write."
+      },
+      {
+        "title": "Full traces",
+        "text": "Every node, tool call, state change and decision is logged and viewable in LangSmith or Langfuse."
+      },
+      {
+        "title": "Self-hosted by default",
+        "text": "The graph runs as a normal service in your cloud, with no required hosted runtime."
+      },
+      {
+        "title": "Monitoring after launch",
+        "text": "We track stuck threads, approval wait times, failure paths and cost per run."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Process mapping",
+      "text": "We map the real process, its decisions, systems and approvers with your team.",
+      "deliverable": "Graph diagram and fixed estimate"
+    },
+    {
+      "title": "Graph skeleton",
+      "text": "We build state, nodes and edges with stubbed tools and test every path.",
+      "deliverable": "Runnable graph with path tests"
+    },
+    {
+      "title": "Tools and approvals",
+      "text": "We connect real systems and build the approval inbox.",
+      "deliverable": "Working agent on staging, demoed weekly"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We run cases from your history through the agent and score outcomes per path.",
+      "deliverable": "Evaluation report by path"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We deploy, monitor threads and costs and refine routing as volume grows.",
+      "deliverable": "Production release and operations runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LangSmith"
+    },
+    {
+      "name": "Langfuse"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Insurance"
+  ],
+  "pricing": {
+    "title": "How LangGraph Builds Are Priced",
+    "range": "",
+    "intro": "Each agent is a fixed-scope build, often split into milestones by subgraph. Running costs are tokens, hosting and the Postgres that stores checkpoints.",
+    "paragraphs": [
+      "A single-path agent with one approval step is a modest build. A supervisor with several specialist subgraphs, many tools and strict audit needs is larger. Because paths are explicit, we can estimate tokens per path and tell you what a typical case will cost to run."
+    ],
+    "factors": [
+      {
+        "title": "Number of paths",
+        "text": "Each branch needs its own tests and evaluation cases."
+      },
+      {
+        "title": "Tools and systems",
+        "text": "Every API the agent reads or writes adds integration and permission work."
+      },
+      {
+        "title": "Approval design",
+        "text": "Multi-level approvals, delegation and escalation timers add screens and logic."
+      },
+      {
+        "title": "Run volume and length",
+        "text": "Long-running threads with many steps use more tokens and storage."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why use LangGraph instead of a simple agent loop?",
+      "a": "Because you can see and control every path the agent can take. A simple loop lets the model decide everything, which is hard to test and audit. LangGraph makes routing, state and approvals explicit code."
+    },
+    {
+      "q": "Do we have to use LangChain's hosted platform?",
+      "a": "No. LangGraph is open source and we usually deploy it as a service in your own cloud with Postgres for checkpoints. A managed option exists if you prefer it."
+    },
+    {
+      "q": "Can a LangGraph agent wait days for approval?",
+      "a": "Yes. State is checkpointed, so the thread can pause indefinitely and resume after approval, even across deploys and restarts."
+    },
+    {
+      "q": "Does LangGraph work with Claude and Gemini?",
+      "a": "Yes. It works with any model LangChain supports, and different nodes can use different models, such as a small model for routing and a larger one for drafting."
+    },
+    {
+      "q": "How do you test an agent?",
+      "a": "We test each path with fixed inputs and stubbed tools, then run historical cases end to end and score outcomes. Tests rerun on every prompt, model or graph change."
+    }
+  ],
+  "relatedSlugs": [
+    "langchain-development-services",
+    "crewai-development-services",
+    "mcp-server-development-services"
+  ],
+  "finalCta": {
+    "title": "Draw the Graph Before You Build the Agent",
+    "text": "Start with a process mapping session. You leave with a graph diagram, approval points and a fixed estimate.",
+    "bullets": [
+      "Graph diagram with every decision and approval marked",
+      "Fixed estimate per subgraph",
+      "NDA signed before we look at anything"
+    ]
+  },
+  "matrix": {
+    "title": "LangGraph Development: Loose Prompt Chains or Stateful Agent Graphs",
+    "intro": "Plain chains are quicker to start; this compares them with a stateful graph once real workflows appear.",
+    "columns": [
+      "On",
+      "A prompt chain in app code",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Rework each time the flow changes shape",
+        "Fixed price for an agreed graph, with clear nodes to extend"
+      ],
+      [
+        "State",
+        "Held in memory and lost on restart",
+        "Checkpointed to PostgreSQL so runs resume where they stopped"
+      ],
+      [
+        "Human review",
+        "Bolted on with a polling loop",
+        "Interrupt nodes that pause until a person approves or edits"
+      ],
+      [
+        "Failures",
+        "Whole run restarts from the top",
+        "Retries scoped to the failed node with the saved state"
+      ],
+      [
+        "Debugging",
+        "Reading logs line by line",
+        "Step-by-step traces of nodes, tool calls and branch choices"
+      ],
+      [
+        "Ownership",
+        "Framework knowledge sits with one developer",
+        "You own the graph code, tests and deployment scripts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Agent design workshop",
+      "text": "We map the workflow into nodes, state and approval points and give a fixed estimate.",
+      "bestFor": "Teams with an agent idea but no structure",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price LangGraph agent",
+      "text": "A stateful agent with checkpoints, approval gates, tracing and an evaluation set.",
+      "bestFor": "Products needing long-running or multi-step agents",
+      "featured": true
+    },
+    {
+      "title": "Dedicated agent engineers",
+      "text": "Engineers from $23 per hour to add graphs, tools and evaluation over time.",
+      "bestFor": "Teams building a library of agents",
+      "featured": false
+    }
+  ]
+}

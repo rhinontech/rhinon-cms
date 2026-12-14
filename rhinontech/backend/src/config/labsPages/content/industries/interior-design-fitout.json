@@ -1,0 +1,330 @@
+{
+  "n": 86,
+  "type": "industry",
+  "category": null,
+  "slug": "interior-design-fitout",
+  "nav": "Interior Design and Fit-Out",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Software for Interior Design Companies | Rhinon Labs",
+    "metaDesc": "Custom software for interior design and fit-out firms: quotes from BOQs, FF&E schedules, procurement tracking, site snags and a client approval portal."
+  },
+  "hero": {
+    "title": "Interior Design Project Management Software for Studios and Fit-Out Firms",
+    "intro": "Design studios and fit-out contractors run on spreadsheets, WhatsApp groups and supplier emails. We build fit out company software that ties your BOQ, FF&E schedule, purchase orders, site progress and client approvals to one project record. So nothing gets ordered from an old revision.",
+    "ctaLabel": "Map My Studio Workflow",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One source for the schedule",
+        "text": "Every finish, fixture and furniture item has one line with spec, supplier, lead time and status."
+      },
+      {
+        "title": "Approvals on record",
+        "text": "Clients sign off samples, drawings and variations in a portal, with dates and comments kept."
+      },
+      {
+        "title": "Site to studio in real time",
+        "text": "Site teams log progress and snags with photos from a phone, even without signal."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A project system for leads, quotes, FF&E schedules, buying, site snagging and a client portal. We set it up around how your studio works."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Residential and commercial interior design studios, office and retail fit-out contractors, and the joinery workshops that supply them."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first module, often quoting or the FF&E schedule, typically ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A product lead who learns your workflow, full-stack and mobile engineers, and QA who test in site-like conditions."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the project data and every cloud account it runs on."
+    },
+    {
+      "title": "Integrations",
+      "text": "Xero, QuickBooks or Zoho Books. Google Drive or SharePoint. DocuSign, WhatsApp Business, and supplier price lists in Excel."
+    }
+  ],
+  "overview": {
+    "title": "Fit Out Project Management Software That Follows the Job",
+    "paragraphs": [
+      "A fit-out job moves from survey to concept, detailed design, BOQ, procurement, site works, snagging and handover. Each stage produces documents that the next one depends on. When the BOQ changes after a client swaps a stone finish, the purchase order, the lead time and the site programme all need to follow. That is where spreadsheets break.",
+      "We model the job as linked records: rooms, items, suppliers, orders and tasks. A change to an item creates a variation with cost and time impact, sends it to the client for approval, and updates procurement once signed. Project managers see which orders threaten the handover date.",
+      "A fit-out job runs from survey to concept, drawings, BOQ, procurement, site works, snagging and handover. Each stage creates files that the next depends on, and they live in email and WhatsApp. When a client changes a finish, the BOQ and purchase orders are out of date for days. We build project software for studios with BOQ and cost tracking, material approvals, site photo logs, snag lists and a client portal. You see margin per project as it moves."
+    ],
+    "callout": {
+      "title": "BOQ and site updates scattered?",
+      "text": "Book a call and describe one live project; we will map where the changes get lost.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "A Fit-Out Job in the System",
+    "steps": [
+      {
+        "title": "Enquiry and site survey",
+        "text": "Leads arrive with floor area, budget band and photos; surveys are logged from a tablet."
+      },
+      {
+        "title": "Design and quotation",
+        "text": "Items are picked from your library with supplier prices, and the quote is generated with your margins."
+      },
+      {
+        "title": "Procurement and site works",
+        "text": "Approved items become purchase orders, with delivery dates feeding the site programme."
+      },
+      {
+        "title": "Snagging and handover",
+        "text": "Snags are pinned on floor plans with photos, assigned to trades and closed before handover."
+      }
+    ],
+    "banner": {
+      "text": "Send one recent project's spreadsheet. We will show how it would look as linked records.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "A Client Portal for Interior Designers and the Tools Behind It",
+    "items": [
+      {
+        "title": "Interior Design Lead Management",
+        "text": "Enquiries from your website, Instagram and Houzz land in one pipeline with project type, area and budget. Follow-ups and site survey bookings are tracked so no lead goes cold."
+      },
+      {
+        "title": "Interior Design CRM Software Built Around Projects",
+        "text": "Client records hold every project, quote, mood board and conversation. Repeat clients and referrals are visible, and handover dates trigger aftercare reminders."
+      },
+      {
+        "title": "Interior Design Workflow Automation",
+        "text": "Approved quotes create projects, signed variations update budgets, and late deliveries alert the project manager. n8n or custom jobs handle the hand-offs between tools."
+      },
+      {
+        "title": "Quotes, BOQs and Variations",
+        "text": "Interior design quotation software that pulls items from your library, applies supplier prices and markups, and produces branded PDFs. Variations track cost and time against the original."
+      },
+      {
+        "title": "FF&E Schedules and Procurement",
+        "text": "Each item carries spec, image, supplier, lead time, PO and delivery status, with exports for contractors and clients."
+      },
+      {
+        "title": "Site App for Progress and Snags",
+        "text": "Site supervisors log daily progress, upload photos and pin snags on drawings from a phone, with offline storage for basements and new builds."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How Old Revisions End Up on Site",
+    "items": [
+      {
+        "title": "Built around the item list",
+        "text": "The FF&E schedule is the core record, as it is in your studio."
+      },
+      {
+        "title": "Clients see only what they should",
+        "text": "The portal shows approvals, progress and documents, not your margins."
+      },
+      {
+        "title": "Works on site",
+        "text": "Mobile capture works offline and syncs when back in signal."
+      },
+      {
+        "title": "Fits your accounting",
+        "text": "Invoices and supplier bills sync to your existing books."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Sit with designers, PMs and site leads to map a real project.",
+      "deliverable": "Workflow map and data model"
+    },
+    {
+      "title": "Prototype",
+      "text": "Click-through of quoting, schedule and portal screens.",
+      "deliverable": "Tested Figma prototype"
+    },
+    {
+      "title": "Build",
+      "text": "First module with weekly staging demos.",
+      "deliverable": "Working module on staging"
+    },
+    {
+      "title": "Data import",
+      "text": "Bring in item library, suppliers and live projects.",
+      "deliverable": "Verified import"
+    },
+    {
+      "title": "Rollout",
+      "text": "Train the team and add the next module.",
+      "deliverable": "Live system and training guide"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS S3"
+    },
+    {
+      "name": "Xero API"
+    },
+    {
+      "name": "DocuSign"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "PDFKit"
+    }
+  ],
+  "industries": [
+    "Interior Design",
+    "Commercial Fit-Out",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "What Drives the Cost",
+    "range": "",
+    "intro": "Most firms start with the module that hurts most, usually quoting or the FF&E schedule.",
+    "paragraphs": [
+      "We give a fixed estimate for each module after a discovery workshop, with the workshop fee credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Modules in scope",
+        "text": "Leads, quotes, procurement, site app and portal can be built one at a time."
+      },
+      {
+        "title": "Item library size",
+        "text": "Cleaning and importing large supplier catalogues takes time."
+      },
+      {
+        "title": "Accounting sync",
+        "text": "Two-way sync with your books adds mapping and testing."
+      },
+      {
+        "title": "Mobile offline needs",
+        "text": "Offline site capture adds sync and conflict handling."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can it import our existing Excel schedules?",
+      "a": "Yes. We map your columns to item fields and import live projects so the team starts with real data."
+    },
+    {
+      "q": "Will clients see our supplier prices?",
+      "a": "No. The portal shows only what you choose, such as approved selling prices, images and status."
+    },
+    {
+      "q": "Does the site app work without internet?",
+      "a": "Yes. Photos and snags are stored on the device and sync once a connection returns."
+    },
+    {
+      "q": "Can it generate quotes in our brand format?",
+      "a": "Yes. Quote and variation PDFs follow your template, logo and terms."
+    },
+    {
+      "q": "Do we have to replace all our tools at once?",
+      "a": "No. We start with one module and connect it to the tools you keep."
+    }
+  ],
+  "relatedSlugs": [
+    "construction-software-development",
+    "real-estate-app-development",
+    "professional-services"
+  ],
+  "finalCta": {
+    "title": "Run Every Fit-Out From One Record",
+    "text": "Tell us where your projects slip today. We will scope the first module that fixes it.",
+    "bullets": [
+      "Quotes and FF&E schedules linked",
+      "Client approvals on record",
+      "Offline site app for snags"
+    ]
+  },
+  "matrix": {
+    "title": "Spreadsheets and chat vs a fit-out project system",
+    "intro": "This compares running jobs from spreadsheets and chats with software built for fit-out work.",
+    "columns": [
+      "On",
+      "Spreadsheets and chat groups",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Staff hours reconciling files",
+        "Fixed build price for the workflow you scope"
+      ],
+      [
+        "BOQ changes",
+        "Edited by hand, versions multiply",
+        "Revisions tracked with cost impact shown"
+      ],
+      [
+        "Approvals",
+        "Photos in a chat thread",
+        "Material and design approvals logged against items"
+      ],
+      [
+        "Site progress",
+        "Verbal updates",
+        "Dated photo logs and snag lists per room"
+      ],
+      [
+        "Client view",
+        "Emailed PDFs",
+        "Client portal with status, approvals and invoices"
+      ],
+      [
+        "Margins",
+        "Known after handover",
+        "Budget against actual per project, live"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Studio discovery",
+      "text": "A 2 or 4 week workshop mapping your project stages, with a fixed estimate.",
+      "bestFor": "Studios unsure what to digitize first",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price project system",
+      "text": "BOQ, approvals, site logs and client portal delivered in milestones.",
+      "bestFor": "A defined job workflow from survey to handover",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Developers from $23 per hour to extend modules and reports.",
+      "bestFor": "Growing studios with new needs each quarter",
+      "featured": false
+    }
+  ]
+}

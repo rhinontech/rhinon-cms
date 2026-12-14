@@ -74,27 +74,86 @@ async function getJSON<T>(path: string): Promise<T | null> {
 }
 
 /**
+ * Hardened blog unwrap:
  * Some older blog rows have contentBlocks stored double-encoded (a JSON string
- * inside the JSONB column). Unwrap it so the renderer always gets an array.
+ * inside the JSONB column), or an array containing stringified block lists
+ * followed by appended link blocks.
+ * Recursively parse string items until reaching pure block objects, ensuring
+ * content is never dropped even if data has nested JSON encoding.
  */
 function normalizeBlog<T extends { contentBlocks?: unknown }>(blog: T | null): T | null {
   if (!blog) return blog;
-  if (typeof blog.contentBlocks === "string") {
-    try {
-      const parsed = JSON.parse(blog.contentBlocks);
-      blog.contentBlocks = Array.isArray(parsed) ? parsed : undefined;
-    } catch {
-      blog.contentBlocks = undefined;
+
+  const unwrapBlocks = (items: unknown): BlogBlock[] => {
+    const result: BlogBlock[] = [];
+
+    const processItem = (item: unknown) => {
+      let val = item;
+      while (typeof val === "string") {
+        const trimmed = val.trim();
+        try {
+          const parsed = JSON.parse(trimmed);
+          val = parsed;
+        } catch {
+          break;
+        }
+      }
+
+      if (Array.isArray(val)) {
+        val.forEach(processItem);
+      } else if (val && typeof val === "object") {
+        result.push(val as BlogBlock);
+      }
+    };
+
+    if (Array.isArray(items)) {
+      items.forEach(processItem);
+    } else {
+      processItem(items);
     }
-  } else if (blog.contentBlocks != null && !Array.isArray(blog.contentBlocks)) {
-    blog.contentBlocks = undefined;
+
+    return result;
+  };
+
+  if (blog.contentBlocks != null) {
+    const flattened = unwrapBlocks(blog.contentBlocks);
+    blog.contentBlocks = flattened.length > 0 ? (flattened as any) : undefined;
   }
+
   return blog;
+}
+
+export interface PaginatedBlogsResponse {
+  blogs: Blog[];
+  total: number;
+  page: number;
+  limit: number;
+  totalPages: number;
+  hasMore: boolean;
 }
 
 export async function getBlogs(): Promise<Blog[]> {
   const blogs = (await getJSON<Blog[]>("/public/blogs?domain=rhinonlabs")) ?? [];
   return blogs.map((b) => normalizeBlog(b) as Blog);
+}
+
+export async function getPaginatedBlogs(page = 1, limit = 9, category?: string): Promise<PaginatedBlogsResponse> {
+  const params = new URLSearchParams({
+    domain: "rhinonlabs",
+    page: String(page),
+    limit: String(limit),
+  });
+  if (category) {
+    params.set("category", category);
+  }
+  const res = await getJSON<PaginatedBlogsResponse>(`/public/blogs?${params.toString()}`);
+  if (!res) {
+    return { blogs: [], total: 0, page: 1, limit, totalPages: 0, hasMore: false };
+  }
+  return {
+    ...res,
+    blogs: res.blogs.map((b) => normalizeBlog(b) as Blog),
+  };
 }
 
 export async function getBlog(slug: string): Promise<Blog | null> {
@@ -114,12 +173,21 @@ export interface PlatformLeadPayload {
   name: string;
   email: string;
   phone: string;
-  website: string;
-  institutionType: string;
-  annualLeadVolume: string;
+  website?: string;
+  buildTarget?: string;
+  budgetRange?: string;
+  idealStartDate?: string;
+  institutionType?: string;
+  annualLeadVolume?: string;
   teamSize?: string;
   message?: string;
   source?: string;
+  utmSource?: string;
+  utmMedium?: string;
+  utmCampaign?: string;
+  utmTerm?: string;
+  utmContent?: string;
+  referrer?: string;
 }
 
 export async function createPlatformLead(payload: PlatformLeadPayload): Promise<void> {

@@ -1,0 +1,336 @@
+{
+  "n": 107,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "ai-consulting-services",
+  "nav": "AI Consulting Services",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "AI Development Consulting for Startups and SMBs | Rhinon Labs",
+    "metaDesc": "A 2 or 4 week AI discovery run by engineers: ranked use cases, data checks, architecture and a fixed build estimate. Fee credited to the build."
+  },
+  "hero": {
+    "title": "An AI Consulting Company That Ends Every Engagement With a Build Plan",
+    "intro": "You do not need another slide deck about what AI could do. The engineers who would build it run our consulting. You get a ranked list of use cases and a check of whether your data supports them. You also get an architecture and a fixed estimate. Sometimes the honest answer is that a SaaS tool already does the job.",
+    "ctaLabel": "Find My First AI Project",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Engineers, not presenters",
+        "text": "The people in your workshops are the people who write the code later."
+      },
+      {
+        "title": "Fixed-length discovery",
+        "text": "Two or four weeks, with a defined deliverable at the end."
+      },
+      {
+        "title": "Fee credited",
+        "text": "If you build with us, the discovery fee comes off the build."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a ranked list of AI ideas, a note on whether your data is ready, and a plan for how it would work. You also get a way to test each AI feature and a fixed price for the first build."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders, COOs and product leads at startups, SMBs and software companies. You have an AI budget or board pressure, but no agreed first project."
+    },
+    {
+      "title": "Timeline",
+      "text": "The Product and AI Discovery Workshop runs 2 or 4 weeks. Pick 4 weeks if you have several ideas or messy, scattered data."
+    },
+    {
+      "title": "Team",
+      "text": "A senior engineer leads the workshops. An AI engineer tests ideas against your data. A product lead writes the scope."
+    },
+    {
+      "title": "Ownership",
+      "text": "Every document, diagram and estimate is yours. You can build with us, with your own team or with another vendor."
+    },
+    {
+      "title": "Stack",
+      "text": "We are not tied to one model. We use Claude, OpenAI, Gemini or open models. Where a no-code flow is enough, we use n8n, Make or Zapier."
+    }
+  ],
+  "overview": {
+    "title": "AI Consulting Services That Start With Your Workflows, Not a Model",
+    "paragraphs": [
+      "Most AI projects that stall picked the model first. Our AI consulting process starts with the work: who reads which documents, who re-types data between systems, which decisions wait on someone searching an inbox. We sit with the people doing it, look at the screens and count the steps. Only then do we ask whether a model, a rule or a better form would help.",
+      "Each candidate use case gets scored on four things: how often it happens, what a mistake costs, whether the data exists and is reachable, and how a person would review the output. A use case that scores well on frequency but has no clean data is a data project first, and we say so.",
+      "As an AI consulting firm in India working with teams in the US, UK and UAE, we run workshops in your working hours and hand over documents your engineers can build from without us.",
+      "If you are weighing AI consulting services, the cost of skipping the work-first step is usually a pilot that impresses in a demo and never touches a real queue. Common examples are a chatbot nobody trusts, or a document summarizer that ignores the three file formats your team actually receives. Our consulting engagement is scoped to avoid that: we interview the people doing the task, sample your data, score each idea on effort and payoff, and hand you an architecture and a fixed estimate for the first build. You can take that plan to us or to any other team."
+    ],
+    "callout": {
+      "title": "Not sure which AI idea deserves budget first?",
+      "text": "Book a call and bring your two or three candidate use cases; we will tell you which one the data supports.",
+      "cta": "Talk it through"
+    }
+  },
+  "workflow": {
+    "title": "How a discovery engagement runs",
+    "steps": [
+      {
+        "title": "Interviews and shadowing",
+        "text": "We talk to the people doing the work and watch the current process in the actual tools."
+      },
+      {
+        "title": "Use-case scoring",
+        "text": "Each idea is scored on frequency, error cost, data availability and reviewability."
+      },
+      {
+        "title": "Data and feasibility checks",
+        "text": "We pull samples of the real data and test the top ideas against it."
+      },
+      {
+        "title": "Plan and estimate",
+        "text": "Architecture, approval gates, evaluation plan and a fixed estimate for the first build."
+      }
+    ],
+    "banner": {
+      "text": "Two or four weeks. A plan you can build from, with or without us.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "AI Consulting for Startups, SMBs and Software Teams",
+    "items": [
+      {
+        "title": "AI Consulting for Business Process Audits",
+        "text": "We map one department's workflow step by step and mark where an agent, an extraction model or a plain integration would remove manual work. You get the map, the scored list and the reasoning behind each score."
+      },
+      {
+        "title": "AI Consulting Strategy: Build, Buy or Wait",
+        "text": "For each use case we compare a custom build against existing SaaS tools and against doing nothing yet. If an off-the-shelf product covers most of the need, we tell you which one and what it will not do."
+      },
+      {
+        "title": "AI Consulting Cost Estimates You Can Take to Any Vendor",
+        "text": "A scoped estimate broken down by integration, model work, evaluation and interface. It also projects running costs such as tokens and hosting, so the monthly bill is not a surprise."
+      },
+      {
+        "title": "AI Feature Planning for SaaS Products",
+        "text": "For software companies adding AI to their product: which feature to ship first, how it fits your data model and tenancy, and how you will measure quality after launch."
+      },
+      {
+        "title": "Data Readiness Review",
+        "text": "We check where your data lives, how clean it is, who can access it and what has to change before a model can use it. The output is a short list of fixes in order."
+      },
+      {
+        "title": "Risk and Review Design",
+        "text": "For each AI feature we define the approval gates, what gets logged and who reviews outputs. Your compliance scope is agreed in writing before any build starts."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What makes our advice usable",
+    "items": [
+      {
+        "title": "We have to build what we recommend",
+        "text": "Our estimates are fixed, so we cannot afford vague recommendations."
+      },
+      {
+        "title": "Tested on your data",
+        "text": "Top use cases are checked against real samples during discovery, not judged on a whiteboard."
+      },
+      {
+        "title": "No platform to sell you",
+        "text": "We do not resell a model or a SaaS tool, so the recommendation follows the problem."
+      },
+      {
+        "title": "Timezone overlap",
+        "text": "Workshops run inside US and UK business hours, with written notes the same day."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Kickoff",
+      "text": "Agree goals, stakeholders and the processes in scope. NDA signed before any data is shared.",
+      "deliverable": "Interview schedule and data request list"
+    },
+    {
+      "title": "Discovery interviews",
+      "text": "Sessions with the people doing the work, plus screen walkthroughs of the tools they use.",
+      "deliverable": "Current-state process maps"
+    },
+    {
+      "title": "Scoring and testing",
+      "text": "Score each use case and test the top ones against samples of your real data.",
+      "deliverable": "Ranked use-case list with evidence"
+    },
+    {
+      "title": "Architecture",
+      "text": "Design the first build: data flow, model choice, approval gates, logging and evaluation.",
+      "deliverable": "Architecture document and evaluation plan"
+    },
+    {
+      "title": "Estimate and handover",
+      "text": "A fixed estimate and a readout with your leadership team.",
+      "deliverable": "Fixed build estimate and roadmap"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS"
+  ],
+  "pricing": {
+    "title": "How consulting is priced",
+    "range": "",
+    "intro": "Discovery is a fixed fee set by its length and scope, and it is credited to the build if you go ahead with us.",
+    "paragraphs": [
+      "The 2 week workshop covers one department or one product area. The 4 week workshop covers several areas or needs deeper data work.",
+      "The fixed fee is agreed before we start, so the cost does not grow with the number of meetings."
+    ],
+    "factors": [
+      {
+        "title": "Number of processes",
+        "text": "Each extra workflow adds interviews, mapping and scoring."
+      },
+      {
+        "title": "Data access",
+        "text": "Spread-out or locked-down data takes longer to sample and test."
+      },
+      {
+        "title": "Stakeholders",
+        "text": "More teams and sign-offs mean more sessions."
+      },
+      {
+        "title": "Depth of testing",
+        "text": "Some use cases need a quick technical spike to judge feasibility."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What do we have at the end of the workshop?",
+      "a": "A ranked use-case list, a data readiness note, an architecture for the first build, an evaluation plan and a fixed estimate. All of it is yours to use with any team."
+    },
+    {
+      "q": "Do we have to build with you afterwards?",
+      "a": "No. The documents are written so your team or another vendor can build from them. If you do build with us, the discovery fee is credited."
+    },
+    {
+      "q": "What if AI is the wrong answer?",
+      "a": "We will say so. Some problems are better solved by a form, an integration or an existing SaaS tool, and the report will name it."
+    },
+    {
+      "q": "How much of our time does it need?",
+      "a": "Usually a few hours per week from a sponsor and short sessions with the people who do the work. We schedule inside your business hours."
+    },
+    {
+      "q": "Do you need access to our data?",
+      "a": "Samples help us test feasibility, so yes where possible. We sign an NDA first and can work from redacted or de-identified samples."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-transformation",
+    "ai-integration",
+    "ai-agents",
+    "generative-ai-development"
+  ],
+  "finalCta": {
+    "title": "Pick your first AI project with evidence",
+    "text": "Tell us which team is drowning in manual work. We will scope a 2 or 4 week discovery around it.",
+    "bullets": [
+      "Use cases ranked on your real data",
+      "Fixed estimate for the first build",
+      "Discovery fee credited if you build with us"
+    ]
+  },
+  "matrix": {
+    "title": "AI consulting that ends in a build plan",
+    "intro": "Compare a typical strategy-only engagement with ours.",
+    "columns": [
+      "On",
+      "Strategy-only consultancy",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Main deliverable",
+        "A slide deck of opportunities and a maturity score.",
+        "A ranked backlog, data readiness notes, architecture and a fixed estimate."
+      ],
+      [
+        "Who does the work",
+        "Analysts who hand off to a different team to build.",
+        "The engineers who would write the code run the interviews."
+      ],
+      [
+        "Evidence used",
+        "Workshops and benchmarks from other industries.",
+        "Samples of your documents, tickets and records."
+      ],
+      [
+        "Pricing",
+        "Day rates that grow with each new workshop.",
+        "Fixed discovery fee, credited to the build if you proceed."
+      ],
+      [
+        "After the report",
+        "You find and brief a build vendor yourself.",
+        "Same team starts the first automation within weeks."
+      ],
+      [
+        "What you keep",
+        "A report that ages quickly.",
+        "Backlog, evaluation sets and architecture notes you own."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery workshop",
+      "text": "A 2 or 4 week workshop that ends in scope, architecture and a fixed estimate, with the fee credited to the build.",
+      "bestFor": "Teams with several AI ideas and no clear first pick.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope AI build",
+      "text": "One use case built to agreed milestones with weekly demos, approval gates and logging, typically 4 to 10 weeks.",
+      "bestFor": "A single use case already chosen and ready to ship.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated AI engineer",
+      "text": "An engineer inside your sprint board from $23 per hour, with no minimum commitment.",
+      "bestFor": "Teams with a backlog and a lead who can direct the work.",
+      "featured": false
+    }
+  ]
+}

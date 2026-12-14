@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { X } from 'lucide-react';
 import './Campaigns.scss';
 import {
@@ -7,12 +7,21 @@ import {
 } from '@/services/campaign';
 import type { Campaign, ButtonElement, CampaignsProps } from '@/types';
 
+/**
+ * Phones get a one-line teaser beside the launcher instead of the full card.
+ * The card (image included) covered a third of the first screen, often the
+ * site's own call to action, which Google counts as an intrusive dialog.
+ */
+const isPhoneScreen = () =>
+  typeof window !== 'undefined' && Boolean(window.matchMedia?.('(max-width: 640px)').matches);
+
 export const Campaigns: React.FC<CampaignsProps & { appId?: string }> = ({
   setIsOpen,
   activeCampaign,
   appId = '',
 }) => {
   // The view is counted once, where the campaign is chosen (useCampaignLogic).
+  const [expanded, setExpanded] = useState(() => !isPhoneScreen());
 
   const handleButtonClick = async (btn: ButtonElement) => {
     // Track click
@@ -92,40 +101,77 @@ export const Campaigns: React.FC<CampaignsProps & { appId?: string }> = ({
     setIsOpen(false);
   };
 
+  const { content } = activeCampaign;
+
+  if (!expanded) {
+    return (
+      <div
+        className='campaign-card campaign-peek'
+        role='button'
+        tabIndex={0}
+        aria-label={`${content.heading} — show more`}
+        onClick={() => setExpanded(true)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            setExpanded(true);
+          }
+        }}
+      >
+        <button
+          type='button'
+          className='campaign-peek-close'
+          aria-label='Dismiss'
+          onClick={(e) => {
+            e.stopPropagation();
+            handleClose();
+          }}
+        >
+          <X size={14} />
+        </button>
+        <p className='campaign-peek-text'>{content.heading}</p>
+      </div>
+    );
+  }
+
   return (
     <>
       {/* Campaign Content */}
       <div className='campaign-card'>
         <div className='campaign-card-inner'>
           {/* Close Button */}
-          <button className='campaign-close-btn' onClick={handleClose}>
+          <button type='button' className='campaign-close-btn' aria-label='Dismiss' onClick={handleClose}>
             <X size={18} />
           </button>
 
           {/* Image Section */}
-          {activeCampaign.content.hasImage && activeCampaign.content.media && (
+          {content.hasImage && content.media && (
             <div className='campaign-image'>
               <img
-                src={activeCampaign.content.media.src}
-                alt={activeCampaign.content.media.alt || 'Campaign image'}
+                src={content.media.src}
+                alt={content.media.alt || ''}
+                width={300}
+                height={160}
+                decoding='async'
               />
             </div>
           )}
 
-          {/* Content Section */}
+          {/* Content Section. A <p>, not a heading: Google reads the widget's
+              text as part of the host page, and a sitewide <h3> muddles its outline. */}
           <div className='campaign-content'>
             <div className='campaign-text'>
-              <h3>{activeCampaign.content.heading}</h3>
-              {(activeCampaign.content.layout.includes('subheading') ||
-                activeCampaign.content.subheading) && (
-                  <p>{activeCampaign.content.subheading}</p>
-                )}
+              <p className='campaign-heading'>{content.heading}</p>
+              {(content.layout.includes('subheading') || content.subheading) && (
+                <p className='campaign-subheading'>{content.subheading}</p>
+              )}
             </div>
 
             {/* Buttons */}
             <div className='campaign-buttons'>
-              {activeCampaign.content.buttons.map((btn) => (
+              {content.buttons.map((btn) => (
                 <button
+                  type='button'
                   key={btn.id}
                   className={`campaign-btn ${btn.style === 'primary'
                     ? 'primary'

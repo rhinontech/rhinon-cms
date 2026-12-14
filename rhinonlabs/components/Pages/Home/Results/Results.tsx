@@ -30,6 +30,9 @@ const CSS = `
 @keyframes rx-bar { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
 .rx-num { background: linear-gradient(180deg, #fff 10%, #dfe6ff 45%, #7f95ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(0 0 24px rgba(91,123,255,.35)); }
+@media (max-width: 768px) {
+  .rx-tile { animation: none !important; }
+}
 @media (prefers-reduced-motion: reduce) {
   .rx-tile, .rx-draw, .rx-ring, .rx-needle, .rx-pulse, .rx-bar { animation: none !important; }
   .rx-draw { stroke-dashoffset: 0; } .rx-ring { stroke-dashoffset: 39.6; } .rx-needle { transform: rotate(86deg); }
@@ -114,13 +117,13 @@ export function Results() {
 
                     {/* Weekly — gauge */}
                     <Tile>
-                        <div className="flex h-full items-center justify-between gap-4 p-6">
-                            <div>
+                        <div className="flex h-full items-center justify-between gap-2 p-6">
+                            <div className="min-w-0">
                                 <Label>Release cadence</Label>
-                                <p className="rx-num mt-3 text-6xl font-semibold tracking-tighter leading-none">Weekly</p>
+                                <p className="rx-num mt-3 text-[42px] xl:text-5xl font-semibold tracking-tighter leading-none">Weekly</p>
                                 <p className="mt-2 text-xs text-white/55">releases to a live staging link</p>
                             </div>
-                            <svg viewBox="0 0 120 70" className="h-20 w-28 shrink-0" aria-hidden="true">
+                            <svg viewBox="0 0 120 70" className="h-14 w-20 shrink-0" aria-hidden="true">
                                 <defs><linearGradient id="rx-gauge" x1="0" x2="1"><stop offset="0" stopColor="#f59e0b" /><stop offset=".5" stopColor="#a26bff" /><stop offset="1" stopColor="#2dd4bf" /></linearGradient></defs>
                                 <path d="M10 60 A 50 50 0 0 1 110 60" fill="none" stroke="url(#rx-gauge)" strokeWidth="8" strokeLinecap="round" />
                                 <g className="rx-needle"><line x1="60" y1="60" x2="60" y2="18" stroke="#fff" strokeWidth="3" strokeLinecap="round" transform="translate(0 0)" /></g>

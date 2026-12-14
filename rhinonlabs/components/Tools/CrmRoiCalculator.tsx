@@ -4,6 +4,7 @@ import { useState, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { TrendingUp, Clock, Percent, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import { trackToolComplete } from "@/lib/analytics-events";
 
 function fmt(n: number) {
   if (n >= 10000000) return `₹${(n / 10000000).toFixed(1)}Cr`;
@@ -59,6 +60,14 @@ export default function CrmRoiCalculator() {
   function handleCalculate(e: React.FormEvent) {
     e.preventDefault();
     setCalculated(true);
+    // Track tool completion (Audit H-08)
+    trackToolComplete("crm_roi_calculator", {
+      team_size: teamSize,
+      deal_value: dealValue,
+      win_rate: winRate,
+      estimated_uplift: result.revenueUplift,
+      roi_percent: result.roi,
+    });
   }
 
   return (
@@ -66,9 +75,9 @@ export default function CrmRoiCalculator() {
       {/* Hero */}
       <section className="relative overflow-hidden">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0.9, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="pt-40 max-sm:pt-28 pb-10 px-5 max-w-4xl mx-auto w-full flex flex-col items-center"
         >
           <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm">

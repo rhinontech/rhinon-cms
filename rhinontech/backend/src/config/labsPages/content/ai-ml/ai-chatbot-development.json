@@ -1,0 +1,340 @@
+{
+  "n": 106,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "ai-chatbot-development",
+  "nav": "AI Chatbot Development",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "AI Powered Chatbot Builds for SaaS and SMB Teams | Rhinon Labs",
+    "metaDesc": "Custom chatbots that answer from your help docs, hand off to a human, open tickets and take approved actions. Built in your stack, owned by you."
+  },
+  "hero": {
+    "title": "Chatbots Development That Answers From Your Own Docs and Knows When to Stop",
+    "intro": "Most support bots fail the same way. They give confident answers that are not in your docs. And they give customers no way to reach a person. Our bots answer from your help center and product data, and they show their sources. They pass the chat to a human when needed. They only act after a user or staff member says yes.",
+    "ctaLabel": "Plan My Support Bot",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Grounded answers",
+        "text": "Replies come from your indexed content, with a link to the article they used."
+      },
+      {
+        "title": "Human handoff",
+        "text": "Low confidence, angry tone or a billing question routes to a live agent with the full transcript."
+      },
+      {
+        "title": "Actions with consent",
+        "text": "Refunds, bookings and account changes need an explicit confirm before the write happens."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Customers get a chat widget or in-app assistant. Your team gets an inbox for handoffs and a list of questions the bot could not answer."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Teams that answer the same fifty questions every week. Customers use the bot instead of working around it."
+    },
+    {
+      "title": "Timeline",
+      "text": "One channel and one knowledge base usually take 4 to 10 weeks. If scope is unclear, we start with a 2 or 4 week discovery."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a full-stack engineer for the widget and inbox, and an AI engineer. The AI engineer owns search, prompts and the test set."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the search index, the prompts and the model API keys. The bot runs in your cloud account."
+    },
+    {
+      "title": "Channels",
+      "text": "Your website, in-app chat, WhatsApp Business, Slack or Microsoft Teams. All share one backend and one chat history."
+    }
+  ],
+  "overview": {
+    "title": "What an AI Driven Chatbot Should Actually Do for Your Customers",
+    "paragraphs": [
+      "An AI driven chatbot earns its place when it resolves a question the customer would otherwise email about, and gets out of the way when it cannot. That means three jobs. Find the right passage in your docs, policies or order data. Answer in plain language with a link. Recognize when the question needs a person, and pass it over without making the customer repeat themselves.",
+      "Our AI chatbot development process starts with your real transcripts and tickets, not a prompt. We sort the last few months of questions into the ones the bot should answer, the ones it should act on, and the ones it should always hand off. That list becomes the evaluation set we test against before launch.",
+      "From there we build the retrieval index, the conversation logic and the handoff inbox. Every conversation is logged with the sources used, so your team can see why the bot said what it said and fix the doc rather than the prompt.",
+      "If you run SaaS support or a service desk, you already know which questions repeat: password resets, plan limits, delivery windows, invoice copies. Without a grounded chatbot, an agent types the same answer forty times a week, or a generic bot invents a policy and a customer quotes it back. We build the retrieval index, the widget, the agent inbox for handoffs and the dashboard of unanswered questions, then tune against your own transcripts. Your team sees every conversation and every source the bot cited."
+    ],
+    "callout": {
+      "title": "Support queue full of repeat questions?",
+      "text": "Book a call and bring a week of tickets; we will tell you which questions a bot can safely own.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "What happens when a customer types a question",
+    "steps": [
+      {
+        "title": "Classify",
+        "text": "The bot decides whether this is a how-to, an account action or something that needs a person."
+      },
+      {
+        "title": "Retrieve",
+        "text": "It searches your help center, policy pages and allowed product data, and ranks the passages."
+      },
+      {
+        "title": "Answer or act",
+        "text": "It replies with sources, or proposes an action and waits for the customer to confirm."
+      },
+      {
+        "title": "Hand off",
+        "text": "If confidence is low or the topic is restricted, a live agent picks up with the transcript attached."
+      }
+    ],
+    "banner": {
+      "text": "Send us a month of support tickets. We will show which ones a bot can close.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Work We Do as an AI Chatbot Development Company",
+    "items": [
+      {
+        "title": "AI Chatbot Development Services for Website Support",
+        "text": "A lightweight widget on your marketing site and help center that answers product and pricing questions, captures leads and opens tickets in your helpdesk. It loads lazily so it does not slow the page."
+      },
+      {
+        "title": "Custom AI Chatbot Development Inside Your Product",
+        "text": "An in-app assistant that knows who is logged in and can read their plan, usage and recent activity through scoped APIs. It answers account questions that a public help bot never could."
+      },
+      {
+        "title": "AI Chatbot Development for Startups Shipping a First Assistant",
+        "text": "A narrow first version on one channel with one knowledge source, so you learn what users ask before investing in integrations. It also keeps your first AI chatbot development cost small. We keep the architecture ready for tools and more channels later."
+      },
+      {
+        "title": "Live Agent Inbox and Handoff",
+        "text": "A shared inbox where your team sees bot conversations in real time, takes over with one click and hands back when done. Handoff rules are editable without a deploy."
+      },
+      {
+        "title": "Tool Calls With Confirmation",
+        "text": "Look up an order, reschedule a booking or issue a credit through your APIs. Each write shows the customer what will change and waits for their confirm, and staff approval where you require it."
+      },
+      {
+        "title": "Gap Reports and Content Fixes",
+        "text": "A weekly view of questions the bot could not answer, grouped by topic. Your team writes the missing article once and the bot picks it up on the next index run."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Keeps a Chatbot From Being Ignored",
+    "items": [
+      {
+        "title": "Evaluation sets from your tickets",
+        "text": "We test against questions your customers really asked, including the awkward ones, before the bot goes live."
+      },
+      {
+        "title": "Every answer is traceable",
+        "text": "Logs show the retrieved passages, the model response and any tool call, so debugging takes minutes."
+      },
+      {
+        "title": "Model choice stays open",
+        "text": "We build behind an adapter so you can switch between Claude, OpenAI and Gemini as prices and quality change."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You talk to the bot every week and tell us where it sounds wrong."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Transcript review",
+      "text": "We read your recent tickets and chats and sort them by what the bot should do with each.",
+      "deliverable": "Question map and handoff rules"
+    },
+    {
+      "title": "Content and index",
+      "text": "We clean up and chunk your help content, set up the vector index and test retrieval quality.",
+      "deliverable": "Indexed knowledge base with retrieval tests"
+    },
+    {
+      "title": "Conversation build",
+      "text": "Widget, conversation logic, tool calls and the agent inbox, demoed weekly.",
+      "deliverable": "Working bot on staging"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We run the evaluation set, review wrong or risky answers with you and fix the causes.",
+      "deliverable": "Evaluation results and launch checklist"
+    },
+    {
+      "title": "Launch and tuning",
+      "text": "Staged rollout, output monitoring and a weekly gap report for the first weeks.",
+      "deliverable": "Production bot and monitoring dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "What drives the cost of a chatbot build",
+    "range": "",
+    "intro": "Your AI chatbot development cost depends on what the bot is allowed to do, not on how clever it sounds.",
+    "paragraphs": [
+      "A read-only help bot over a clean knowledge base is the smallest build. Each tool call into your systems, each extra channel and each handoff destination adds integration and testing work.",
+      "Running costs are separate: model tokens per conversation, vector storage and hosting. We estimate these from your current ticket volume during discovery."
+    ],
+    "factors": [
+      {
+        "title": "Content quality",
+        "text": "Scattered or outdated docs need cleanup before retrieval works well."
+      },
+      {
+        "title": "Actions",
+        "text": "Each write action needs an API, a confirmation step and tests."
+      },
+      {
+        "title": "Channels",
+        "text": "Web, in-app, WhatsApp and Slack each have their own delivery and formatting rules."
+      },
+      {
+        "title": "Handoff setup",
+        "text": "Building our inbox costs differently from routing into Zendesk, Intercom or Freshdesk."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How do you stop the chatbot from making things up?",
+      "a": "We restrict answers to retrieved passages, require a source link, and route to a person when nothing relevant is found. We also test against an evaluation set of real questions before launch and monitor outputs after."
+    },
+    {
+      "q": "Can the bot work with our existing helpdesk?",
+      "a": "Yes. We can create tickets and hand off conversations into Zendesk, Intercom, Freshdesk or HubSpot through their APIs, or build a lightweight inbox if you do not have one."
+    },
+    {
+      "q": "Which model do you use?",
+      "a": "It depends on your cost and quality needs. We often start with Claude or OpenAI models and keep a model adapter so you can switch later without rewriting the bot."
+    },
+    {
+      "q": "Can it take actions like refunds or bookings?",
+      "a": "Yes, through your APIs, with a confirmation step for the customer and an optional staff approval. Every action is logged with who confirmed it."
+    },
+    {
+      "q": "How long until the bot is live?",
+      "a": "A focused bot on one channel usually ships in 4 to 10 weeks. If the scope is unclear, a 2 or 4 week discovery comes first and ends with a fixed estimate."
+    },
+    {
+      "q": "Who maintains it after launch?",
+      "a": "Your team can, since you own the code and content. We also offer post-launch support for index updates, prompt changes and new tools."
+    }
+  ],
+  "relatedSlugs": [
+    "enterprise-rag-development",
+    "ai-agents",
+    "ai-integration",
+    "generative-ai-development"
+  ],
+  "finalCta": {
+    "title": "Find out which tickets a bot can close",
+    "text": "Share a sample of recent conversations and your help content. We will come back with a question map, a handoff plan and an estimate.",
+    "bullets": [
+      "Question map built from your real tickets",
+      "Clear rules for when the bot hands off",
+      "Code, index and prompts in your accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Off-the-shelf chat widget vs a chatbot built for your docs",
+    "intro": "The usual route is a plug-in widget; this is how a custom build differs for support work.",
+    "columns": [
+      "On",
+      "Off-the-shelf widget",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Monthly seat or per-resolution fee that grows with volume",
+        "Fixed price for the build, then only your model API costs"
+      ],
+      [
+        "Answer source",
+        "Generic model, loosely trained on pasted pages",
+        "Retrieval over your help center, with the cited article linked"
+      ],
+      [
+        "Handoff",
+        "Email form or a basic live chat switch",
+        "Agent inbox with full transcript and confidence-based routing"
+      ],
+      [
+        "Actions",
+        "Mostly read-only answers",
+        "Refunds and bookings run only after explicit user confirm"
+      ],
+      [
+        "Quality checks",
+        "Spot checks after complaints",
+        "Evaluation set from real tickets run before every release"
+      ],
+      [
+        "Ownership",
+        "Vendor hosts index and prompts",
+        "You own code, index, prompts and API keys"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Chatbot discovery",
+      "text": "A 2 or 4 week workshop that sorts your tickets into answer, act and hand off, ending in scope, architecture and a fixed estimate.",
+      "bestFor": "Teams unsure which questions a bot should own",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price chatbot build",
+      "text": "Widget, retrieval index, agent inbox and evaluation set delivered in milestones with weekly staging demos.",
+      "bestFor": "One channel and one knowledge base ready to scope",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "An AI engineer and a full-stack developer on your roadmap from $23 per hour, no minimum commitment.",
+      "bestFor": "Adding channels and actions after launch",
+      "featured": false
+    }
+  ]
+}

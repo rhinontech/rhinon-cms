@@ -1,0 +1,343 @@
+{
+  "n": 14,
+  "type": "service",
+  "category": "services",
+  "slug": "workflow-automation",
+  "nav": "Workflow Automation",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Workflow AI Company for Ops and Sales Teams | Rhinon Labs",
+    "metaDesc": "Workflow automation for SMBs and SaaS teams: CRM updates, approvals, document routing and hand-offs, built in n8n, Zapier or code with AI where it pays off."
+  },
+  "hero": {
+    "title": "Workflow Automation Services for the Hand-Offs Your Team Chases",
+    "intro": "Most delays are not in the work itself. They are in the wait between steps. A form nobody routed. An approval stuck in someone's inbox. A CRM field never updated. We automate those hand-offs. We use plain rules where rules work, and AI where the input is messy. We log every run.",
+    "ctaLabel": "Map My First Automation",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Map before automating",
+        "text": "We draw the process as it really runs, including the workarounds."
+      },
+      {
+        "title": "Right tool per step",
+        "text": "No-code where it is enough, custom code where volume or logic demands it."
+      },
+      {
+        "title": "Visible failures",
+        "text": "Every run is logged, and stuck items raise an alert instead of vanishing."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get running automations for one or more processes. You also get a process map, error alerts, a run log and notes your team can edit from."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Ops, sales and finance leads at SMBs and SaaS companies. It suits teams that spend hours each week moving information between people and tools."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single process is often automated in a couple of weeks. Workflow automation cost is fixed per flow before the build starts. We roll out larger programmes one process at a time."
+    },
+    {
+      "title": "Team",
+      "text": "You get an automation engineer who builds the flows and a product lead who maps the process with your staff."
+    },
+    {
+      "title": "Ownership",
+      "text": "Flows, code and accounts belong to you. No-code flows sit in your own n8n, Make or Zapier workspace."
+    },
+    {
+      "title": "Tooling",
+      "text": "On zapier vs custom automation, we decide per step. Zapier, Make or n8n suit simple, low-volume links. Node.js or Python services suit complex rules or high volume."
+    }
+  ],
+  "overview": {
+    "title": "Business Workflow Automation Starts With the Real Process",
+    "paragraphs": [
+      "The process document says a new client is set up in two days. In practice, the sales rep emails ops, ops asks finance for a credit check, finance replies to the wrong thread, and the kickoff slips a week. We map that version, with the people who live in it. Every step gets an owner, an input, an output and a time it usually waits. The waits are where automation pays.",
+      "Once the map is agreed, we pick what to automate first by hours saved and errors avoided, not by what is easiest to demo. Some steps become simple triggers and notifications. Some need an approval queue. A few need AI to read an email, a PDF or a free-text form. Each automation is small, logged and owned by someone on your team.",
+      "Every business has hand-offs that depend on someone remembering: the sales rep who must tell finance a deal closed, the manager who has to approve a purchase, the document that waits in an inbox. When people forget, customers wait. Workflow automation moves those hand-offs into software that routes the task, nudges the owner and records the outcome. We build them with n8n, Make or custom code, with approval steps for anything that writes to a customer record."
+    ],
+    "callout": {
+      "title": "Tasks dying in inboxes?",
+      "text": "Book a call and name the three hand-offs that most often stall; we will show how each could be automated.",
+      "cta": "Fix my hand-offs"
+    }
+  },
+  "workflow": {
+    "title": "A Client Onboarding Flow, Automated",
+    "steps": [
+      {
+        "title": "Deal closes",
+        "text": "A won deal in the CRM triggers the flow and creates an onboarding record."
+      },
+      {
+        "title": "Checks run",
+        "text": "Credit and document checks are requested, and missing items are chased automatically."
+      },
+      {
+        "title": "Approval",
+        "text": "A manager approves the account setup from a Slack message or a simple queue."
+      },
+      {
+        "title": "Kickoff",
+        "text": "The project is created, the client gets a welcome email and the team is assigned."
+      }
+    ],
+    "banner": {
+      "text": "Pick the process your team complains about most. We will map it with you on the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Workflow Automation Software We Set Up and Build",
+    "items": [
+      {
+        "title": "A Workflow Automation Definition Written for Your Process",
+        "text": "Before any build, we write down what the automation does, step by step: triggers, rules, approvals, outputs and what happens on failure. It becomes the spec and the documentation."
+      },
+      {
+        "title": "CRM Workflow Automation",
+        "text": "Lead assignment, follow-up tasks, stage changes, deal-to-project hand-offs and data hygiene in HubSpot, Salesforce or Pipedrive, so reps stop updating fields by hand."
+      },
+      {
+        "title": "Automate Manual Business Processes in Finance and Ops",
+        "text": "Purchase requests, expense approvals, invoice routing, vendor onboarding and month-end checklists, with each approval recorded and each stuck item flagged."
+      },
+      {
+        "title": "AI Steps Inside Workflows",
+        "text": "Where an input is messy, such as an email request or a scanned form, a model extracts the fields and proposes the next step. A person confirms before anything important is written."
+      },
+      {
+        "title": "No-Code to Code Migration",
+        "text": "When a Zapier or Make flow becomes slow, expensive or fragile, we rebuild it as a small service with queues, retries and tests, and keep the simple flows where they are."
+      },
+      {
+        "title": "Automation Monitoring and Upkeep",
+        "text": "A monthly plan for watching runs, fixing breaks when a vendor changes an API, and adding new steps as the process changes."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Where Work Really Gets Stuck Between Steps",
+    "items": [
+      {
+        "title": "Owner per flow",
+        "text": "Each automation has a named person on your side who gets its alerts."
+      },
+      {
+        "title": "Retries and alerts",
+        "text": "Temporary failures retry on their own. Real failures notify someone with the details."
+      },
+      {
+        "title": "Approvals where they matter",
+        "text": "Money, customer communication and record changes go through a person first."
+      },
+      {
+        "title": "Documented in plain words",
+        "text": "Every flow has a one-page description your ops team can read and update."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Process mapping",
+      "text": "Sessions with the staff who run the process, plus a look at the emails, sheets and tools involved.",
+      "deliverable": "Current-state process map with wait times"
+    },
+    {
+      "title": "Prioritise",
+      "text": "Steps are ranked by hours saved, error cost and ease of automation.",
+      "deliverable": "Automation backlog and fixed estimate for the first flows"
+    },
+    {
+      "title": "Build",
+      "text": "Flows are built in your tools or as code and tested against real past cases.",
+      "deliverable": "Working automations on staging or in test mode"
+    },
+    {
+      "title": "Parallel run",
+      "text": "The automation runs alongside the manual process until results match.",
+      "deliverable": "Comparison log and sign-off from the process owner"
+    },
+    {
+      "title": "Go live and monitor",
+      "text": "The manual steps are retired and monitoring begins.",
+      "deliverable": "Live flows, alerting and documentation"
+    }
+  ],
+  "tech": [
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "HubSpot"
+    },
+    {
+      "name": "Salesforce"
+    },
+    {
+      "name": "Slack API"
+    },
+    {
+      "name": "Google Workspace APIs"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "industries": [
+    "Professional services",
+    "B2B SaaS",
+    "Construction and ConTech",
+    "Ecommerce",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "What Workflow Automation Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Price depends on the number of steps, the systems involved and whether any step needs AI. Indicative pricing is per automation, scoped to the use case.",
+    "paragraphs": [
+      "A notification-and-routing flow across two tools sits near the low end. A multi-system process with approvals, AI extraction and a custom service sits near the high end. We fix the price after mapping the process.",
+      "Running costs include no-code tool subscriptions or hosting, plus model usage for any AI steps. We estimate those before you commit."
+    ],
+    "factors": [
+      {
+        "title": "Steps and branches",
+        "text": "Each decision point and exception path adds logic and test cases."
+      },
+      {
+        "title": "Systems involved",
+        "text": "Every tool the flow touches adds auth, mapping and failure handling."
+      },
+      {
+        "title": "AI steps",
+        "text": "Reading unstructured inputs needs a model, an evaluation set and approval design."
+      },
+      {
+        "title": "Volume",
+        "text": "High volume can make no-code tools expensive, which shifts the build to code."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use Zapier or build custom automation?",
+      "a": "Use Zapier, Make or n8n when the flow is simple and volume is modest. Build custom when you need complex rules, strong error handling, high volume or lower per-run cost."
+    },
+    {
+      "q": "Do we need AI for workflow automation?",
+      "a": "Usually only for some steps. Routing, notifications and field updates need rules, not models. AI helps when a step involves reading emails, documents or free text."
+    },
+    {
+      "q": "What happens when an automation breaks?",
+      "a": "It retries temporary failures automatically and alerts the flow's owner when it cannot recover, with enough detail to fix it."
+    },
+    {
+      "q": "Can our team edit the automations later?",
+      "a": "Yes. No-code flows live in your workspace, and each flow has plain-language documentation. Custom services come with a runbook."
+    },
+    {
+      "q": "How do you decide what to automate first?",
+      "a": "We rank steps by weekly hours saved and the cost of errors, then start with the one that pays back fastest."
+    }
+  ],
+  "relatedSlugs": [
+    "business-process-automation",
+    "api-integration",
+    "internal-dashboards",
+    "internal-tools-development"
+  ],
+  "finalCta": {
+    "title": "Find the Hours Hidden in Your Hand-Offs",
+    "text": "Tell us which process slows your team down. We will map it and tell you which steps are worth automating.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Process map before any build",
+      "Logs and alerts on every flow"
+    ]
+  },
+  "matrix": {
+    "title": "Workflow Automation: DIY Zaps or Engineered Workflows",
+    "intro": "Simple Zaps work well alone; shared business processes need monitoring and ownership.",
+    "columns": [
+      "On",
+      "DIY Zapier or Make scenarios",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Subscription tiers rising with task counts",
+        "Fixed price per workflow, plus tool fees you can see"
+      ],
+      [
+        "Error handling",
+        "Failed run emailed to whoever set it up",
+        "Retry rules, error queue and a named owner alerted"
+      ],
+      [
+        "Approvals",
+        "Added by email links",
+        "Approval steps with reminders, escalation and logs"
+      ],
+      [
+        "Documentation",
+        "Lives in one person's head",
+        "Flow diagrams and runbooks handed over"
+      ],
+      [
+        "Edge cases",
+        "Break the flow",
+        "Edge cases found in discovery and handled or flagged"
+      ],
+      [
+        "Ownership",
+        "Tied to one user's account",
+        "You own the accounts, flows and any custom code"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Workflow audit",
+      "text": "We map your hand-offs and rank them by time saved, with a fixed estimate for the first few.",
+      "bestFor": "Teams not sure where to begin",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price automation build",
+      "text": "n8n, Make or coded workflows with approvals and monitoring, from $4,000 to $39,000 per automation.",
+      "bestFor": "Companies with clear repeat processes",
+      "featured": true
+    },
+    {
+      "title": "Dedicated automation engineers",
+      "text": "Engineers from $23 per hour to keep building and maintaining workflows.",
+      "bestFor": "Operations teams with a long list of requests",
+      "featured": false
+    }
+  ]
+}

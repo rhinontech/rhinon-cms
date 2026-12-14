@@ -35,7 +35,7 @@ const write = authorize("chat:write");
 router.get("/directory", read, handle(async () => chat.listDirectory()));
 router.get("/unread", read, handle(async (req) => ({ total: await chat.unreadTotal(me(req)) })));
 router.get("/search", read, handle(async (req) => chat.search(me(req), req.query.q)));
-router.get("/ice-servers", read, handle(async (req) => ({ iceServers: iceServersFor(`team-${me(req).slice(0, 8)}`) })));
+router.get("/ice-servers", read, handle(async (req) => ({ iceServers: await iceServersFor(`team-${me(req).slice(0, 8)}`) })));
 
 router.get("/conversations", read, handle(async (req) => chat.listConversations(me(req))));
 router.get("/channels/browse", read, handle(async (req) => chat.browseChannels(me(req))));

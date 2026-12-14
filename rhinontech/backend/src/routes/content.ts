@@ -7,6 +7,9 @@ import type { BlogDomain } from "../models/Blog";
 import { authenticate, authorize, requirePlatformOrg, AuthRequest } from "../middleware/authenticate";
 import { uploadBuffer, publicUrl } from "../services/storage";
 import eventsRouter from "./events";
+import servicePagesRouter from "./servicePages";
+import solutionsRouter from "./solutions";
+import industriesRouter from "./industries";
 import { generateBlogDraft, readTimeFor, RHINONTECH_BRAND, RHINONLABS_BRAND, type LinkTarget } from "../services/blogGenerator";
 import { generateBlogImage } from "../services/aiImage";
 import { pingIndexNow } from "../services/indexNow";
@@ -14,6 +17,29 @@ import { pingIndexNow } from "../services/indexNow";
 const BLOG_DOMAINS: BlogDomain[] = ["rhinonlabs", "uppercurve"];
 function parseDomain(value: unknown): BlogDomain {
   return BLOG_DOMAINS.includes(value as BlogDomain) ? (value as BlogDomain) : "rhinonlabs";
+}
+
+/**
+ * Strict write validation (Audit C-02 Fix #3: "Reject non-object blocks in the content API"):
+ * Enforces that contentBlocks, if provided, must be an array of objects.
+ * Rejects non-array values and any non-object items (strings, numbers, nested arrays).
+ */
+function validateContentBlocks(input: unknown): any[] | null {
+  if (input === undefined || input === null) {
+    return null;
+  }
+
+  if (!Array.isArray(input)) {
+    throw new Error("contentBlocks must be an array");
+  }
+
+  for (const item of input) {
+    if (!item || typeof item !== "object" || Array.isArray(item)) {
+      throw new Error("Every content block must be an object");
+    }
+  }
+
+  return input as any[];
 }
 
 /**
@@ -44,6 +70,10 @@ const router = Router();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 8 * 1024 * 1024 } });
 const MAX_VIDEO_MB = 100;
 const uploadVideo = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_VIDEO_MB * 1024 * 1024 } });
+
+router.use("/services", servicePagesRouter);
+router.use("/solutions", solutionsRouter);
+router.use("/industries", industriesRouter);
 
 router.use(authenticate);
 // The CMS behind rhinonlabs.com and uppercurve — not part of a customer's
@@ -344,6 +374,9 @@ router.get("/blogs/:id", authorize("content:read"), async (req: AuthRequest, res
 router.post("/blogs", authorize("content:write"), async (req: AuthRequest, res: Response) => {
   try {
     const b = req.body || {};
+    if (b.contentBlocks !== undefined) {
+      b.contentBlocks = validateContentBlocks(b.contentBlocks);
+    }
     const hasBlocks = Array.isArray(b.contentBlocks) && b.contentBlocks.length > 0;
     if (!b.title || !b.excerpt || (!b.content && !hasBlocks)) {
       res.status(400).json({ message: "title, excerpt and content (or content blocks) are required" });
@@ -351,9 +384,11 @@ router.post("/blogs", authorize("content:write"), async (req: AuthRequest, res: 
     }
     const slug = await uniqueSlug(Blog, b.slug || b.title);
     const site = await resolveSite(b);
+    const calculatedReadTime = readTimeFor(b.content || "", b.contentBlocks);
     const blog = await Blog.create({
       ...b,
       content: b.content || "",
+      readTime: calculatedReadTime,
       slug,
       siteId: site?.id ?? null,
       // Legacy column, kept so the Uppercurve site (a separate repo) can keep
@@ -379,6 +414,9 @@ router.put("/blogs/:id", authorize("content:write"), async (req: AuthRequest, re
     // Site/domain are set at creation time and never re-assigned from the editor.
     delete b.domain;
     delete b.siteId;
+    if (b.contentBlocks !== undefined) {
+      b.contentBlocks = validateContentBlocks(b.contentBlocks);
+    }
     // Re-slug only when an explicit slug/title change requires it
     if (b.slug && b.slug !== blog.slug) {
       b.slug = await uniqueSlug(Blog, b.slug, blog.id);
@@ -387,6 +425,12 @@ router.put("/blogs/:id", authorize("content:write"), async (req: AuthRequest, re
     }
     const wasPublished = blog.status === "Published";
     const oldSlug = blog.slug;
+
+    // Recalculate readTime if content or contentBlocks are updated
+    const nextContent = b.content !== undefined ? b.content : blog.content;
+    const nextBlocks = b.contentBlocks !== undefined ? b.contentBlocks : blog.contentBlocks;
+    b.readTime = readTimeFor(nextContent || "", nextBlocks);
+
     await blog.update(b);
     if (blog.status === "Published") {
       const site = blog.siteId ? await Site.findByPk(blog.siteId) : null;
@@ -430,12 +474,20 @@ router.post("/case-studies", authorize("content:write"), async (req: AuthRequest
       res.status(400).json({ message: "title and description are required" });
       return;
     }
+    if (b.contentBlocks !== undefined) {
+      b.contentBlocks = validateContentBlocks(b.contentBlocks);
+    }
     const slug = await uniqueSlug(CaseStudy, b.slug || b.title);
     const item = await CaseStudy.create({
       ...b,
       slug,
       createdById: req.user!.userId,
     });
+
+    // Audit H-09: Extend IndexNow ping to case-study updates so Bing/ChatGPT search crawls them instantly
+    const site = await resolveSite({ ...(req.query as any), ...b });
+    void pingIndexNow(site?.siteUrl, [`/case-studies/${item.slug}`, "/case-studies"]);
+
     res.status(201).json(item);
   } catch (error: any) {
     res.status(400).json({ message: error.message });
@@ -448,13 +500,24 @@ router.put("/case-studies/:id", authorize("content:write"), async (req: AuthRequ
     if (!item) { res.status(404).json({ message: "Case study not found" }); return; }
     const b = { ...req.body };
     delete b.id;
+    if (b.contentBlocks !== undefined) {
+      b.contentBlocks = validateContentBlocks(b.contentBlocks);
+    }
     delete b.createdById;
     if (b.slug && b.slug !== item.slug) {
       b.slug = await uniqueSlug(CaseStudy, b.slug, item.id);
     } else {
       delete b.slug;
     }
+    const oldSlug = item.slug;
     await item.update(b);
+
+    // Audit H-09: Extend IndexNow ping on case study update
+    const site = await resolveSite({ ...(req.query as any), ...b });
+    const paths = [`/case-studies/${item.slug}`, "/case-studies"];
+    if (b.slug && b.slug !== oldSlug) paths.push(`/case-studies/${oldSlug}`);
+    void pingIndexNow(site?.siteUrl, paths);
+
     res.json(item);
   } catch (error: any) {
     res.status(400).json({ message: error.message });

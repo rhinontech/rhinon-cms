@@ -1,0 +1,342 @@
+{
+  "n": 141,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "open-source-llm-development-services",
+  "nav": "Open-Source LLM Development",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "Open Source LLM Development Services | Rhinon Labs",
+    "metaDesc": "Private LLM deployments on Llama, Mistral, Qwen, Gemma and gpt-oss: model selection, fine-tuning and vLLM serving in your VPC or on your own servers."
+  },
+  "hero": {
+    "title": "Open Source LLM Development Company for Private Deployments",
+    "intro": "Some data cannot leave your network. Some products cannot depend on another company's price list. We build open source LLM solutions on models like Llama, Mistral, Qwen, Gemma and gpt-oss. They run in your VPC or data centre, tuned on your data, behind an API your team controls.",
+    "ctaLabel": "Plan My Self-Hosted LLM",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Data stays put",
+        "text": "Inference runs on infrastructure you own or rent, with no third-party model API in the path."
+      },
+      {
+        "title": "Model chosen by test",
+        "text": "Candidate open models are compared on your tasks, not on public leaderboards."
+      },
+      {
+        "title": "Fixed infrastructure cost",
+        "text": "GPU spend you can forecast instead of a per-token bill that grows with every user."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a chosen and, where useful, fine-tuned open model. You also get a serving setup with autoscaling and monitoring, and an OpenAI-compatible API for your apps."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Companies with strict data residency needs or high, steady request volumes. Also teams with offline or on-premise needs, or a product that ships a model to customers."
+    },
+    {
+      "title": "Timeline",
+      "text": "A private deployment of an existing model for one use case typically takes 4 to 10 weeks, including load testing. Fine-tuning adds time to prepare data."
+    },
+    {
+      "title": "Team",
+      "text": "You get an ML engineer for model choice and fine-tuning, and an infrastructure engineer for GPUs, serving and monitoring."
+    },
+    {
+      "title": "Ownership",
+      "text": "Fine-tuned weights, adapters, training data, settings and cloud accounts are yours. Each base model's license still applies."
+    },
+    {
+      "title": "Hardware",
+      "text": "We size for AWS GPU instances or your own servers. For small models at the edge, we use Apple silicon and CPUs."
+    }
+  ],
+  "overview": {
+    "title": "Open Source LLM Consulting: When Self-Hosting Makes Sense",
+    "paragraphs": [
+      "Self-hosting is not automatically cheaper or better. It makes sense when data must stay inside your network, when request volume is high and steady enough to keep GPUs busy, when you need to run offline or on customer premises, or when you want a model that will not change underneath you. If none of those apply, a hosted API is usually simpler, and we will tell you that in the first call.",
+      "Open source LLM for startups works best with a narrow job. A 7B or 8B model fine-tuned to extract fields from your documents or draft replies in your format can match a much larger model on that one task while running on a single GPU. We start with the smallest model that passes your evaluation set and only scale up when the scores say we must.",
+      "Licenses matter. Llama models ship under Meta's community license with its own conditions, many Mistral and Qwen models use Apache 2.0, and Gemma has its own terms. We record the license of every model and adapter in your stack before launch, and flag any terms that affect reselling, user caps or how outputs may be used to train other models.",
+      "Choosing an open-weight model is not a matter of picking the biggest one. Llama, Mistral, Qwen, Gemma and gpt-oss differ in context length, language coverage, licensing terms and how much GPU memory they eat, and the wrong pick can double your hosting bill. Our open source LLM development work begins with a bake-off on your own data, then covers quantization, optional fine-tuning, vLLM serving and the retrieval layer, so a private deployment runs at a cost you can predict."
+    ],
+    "callout": {
+      "title": "Which open model fits you?",
+      "text": "Book a call and share a sample task; we will explain which open models are worth testing and what hosting would cost.",
+      "cta": "Shortlist my models"
+    }
+  },
+  "workflow": {
+    "title": "How a Private LLM Deployment Runs",
+    "steps": [
+      {
+        "title": "Requirements",
+        "text": "We pin down data rules, latency targets, peak load and where the model must physically run."
+      },
+      {
+        "title": "Model trial",
+        "text": "Three or four open models run against your evaluation set at different sizes and quantization levels."
+      },
+      {
+        "title": "Serving stack",
+        "text": "vLLM or TGI is deployed with autoscaling, a gateway, auth and logs inside your network."
+      },
+      {
+        "title": "Load test and launch",
+        "text": "We test at peak concurrency, tune batch settings and release with monitoring."
+      }
+    ],
+    "banner": {
+      "text": "Need an LLM that never sends data outside your VPC? Let us size it for you.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Open Source LLM for Business Use Behind Your Firewall",
+    "items": [
+      {
+        "title": "Open Source LLM Use Cases That Fit Self-Hosting",
+        "text": "Private document Q&A over contracts or records, extraction from forms and PDFs, internal coding assistants that cannot send code outside, on-device assistants in field apps, and features you resell to customers with predictable unit cost."
+      },
+      {
+        "title": "Fine-Tuning With LoRA and QLoRA",
+        "text": "Parameter-efficient fine-tuning on your examples, using a held-out set to confirm the tuned model beats prompting alone. Adapters can be swapped per customer or per task on one base model."
+      },
+      {
+        "title": "Open Source LLM Architecture for Production",
+        "text": "A gateway exposing an OpenAI-compatible API, vLLM workers on GPU nodes with autoscaling, a vector store in PostgreSQL with pgvector for retrieval, and logs and metrics in your own monitoring stack."
+      },
+      {
+        "title": "Open Source LLM Development Cost Planning",
+        "text": "We compare GPU instance hours at your expected load against hosted API pricing, including idle time, redundancy and the engineering time to operate the stack."
+      },
+      {
+        "title": "Quantization and Edge Deployment",
+        "text": "AWQ, GPTQ or GGUF quantized models for cheaper GPUs, and llama.cpp or Ollama builds for laptops, workstations or offline devices."
+      },
+      {
+        "title": "Guardrails and Agent Approval Gates",
+        "text": "Input and output checks for your domain, tool calling with defined schemas, and human approval before agents write to your systems. Every step is logged."
+      }
+    ]
+  },
+  "edge": {
+    "title": "When Renting a Model Stops Making Sense",
+    "items": [
+      {
+        "title": "Straight advice on build versus buy",
+        "text": "If a hosted API fits better, we say so before you buy GPUs."
+      },
+      {
+        "title": "Measured on your tasks",
+        "text": "Model and quantization choices come from your evaluation set, not marketing claims."
+      },
+      {
+        "title": "Operations included",
+        "text": "Autoscaling, health checks, model upgrades and on-call runbooks are part of the build."
+      },
+      {
+        "title": "Portable by design",
+        "text": "The OpenAI-compatible API means your apps can move between open and hosted models without rewrites."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We define the use cases, data constraints, load profile and hardware options.",
+      "deliverable": "Architecture, sizing and fixed estimate"
+    },
+    {
+      "title": "Model selection",
+      "text": "Candidate models are tested at several sizes and quantization levels on your data.",
+      "deliverable": "Model comparison report"
+    },
+    {
+      "title": "Build",
+      "text": "Serving stack, gateway and app integration are built with weekly demos and CI/CD.",
+      "deliverable": "Private model endpoint on staging"
+    },
+    {
+      "title": "Fine-tune and harden",
+      "text": "Optional fine-tuning, guardrails, load tests and failover are completed.",
+      "deliverable": "Load test results and evaluation scores"
+    },
+    {
+      "title": "Launch and operate",
+      "text": "We release, monitor quality and GPU use, and handle upgrades under support.",
+      "deliverable": "Runbook, dashboards and upgrade plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Llama"
+    },
+    {
+      "name": "Mistral"
+    },
+    {
+      "name": "Qwen"
+    },
+    {
+      "name": "Gemma"
+    },
+    {
+      "name": "gpt-oss"
+    },
+    {
+      "name": "vLLM"
+    },
+    {
+      "name": "llama.cpp"
+    },
+    {
+      "name": "Ollama"
+    },
+    {
+      "name": "PEFT"
+    },
+    {
+      "name": "Kubernetes"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "Construction",
+    "B2B SaaS",
+    "Fintech"
+  ],
+  "pricing": {
+    "title": "What Self-Hosting an LLM Costs",
+    "range": "",
+    "intro": "You pay for the build once and for GPUs every month. We estimate both before you commit.",
+    "paragraphs": [
+      "Build cost is fixed after discovery, with the discovery fee credited to it. Running cost depends on model size, quantization, peak load and how many replicas you need for uptime."
+    ],
+    "factors": [
+      {
+        "title": "Model size",
+        "text": "A 7B model can run on one mid-range GPU. A 70B model needs several high-memory GPUs."
+      },
+      {
+        "title": "Load pattern",
+        "text": "Steady traffic keeps GPUs busy and cost-efficient. Spiky traffic needs autoscaling or a hosted fallback."
+      },
+      {
+        "title": "Fine-tuning",
+        "text": "Training adds data preparation, GPU hours and evaluation work."
+      },
+      {
+        "title": "Where it runs",
+        "text": "Your own data centre or air-gapped sites add setup and update work compared with a cloud VPC."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is an open model as good as GPT or Claude?",
+      "a": "On broad reasoning and writing, the top hosted models usually still lead. On a narrow task with fine-tuning, a smaller open model is often close enough, and we measure that on your data."
+    },
+    {
+      "q": "Is self-hosting cheaper than an API?",
+      "a": "Only at enough steady volume. Below that, idle GPUs and operations time make hosted APIs cheaper, and our cost model shows where your break-even sits."
+    },
+    {
+      "q": "Can it run fully offline?",
+      "a": "Yes. Models, weights and serving can run on air-gapped servers, with updates delivered through your own approved process."
+    },
+    {
+      "q": "Which open model should we start with?",
+      "a": "It depends on task, language and license. We usually test a Llama, a Qwen or Mistral model and a smaller Gemma or gpt-oss variant on your examples, then pick."
+    },
+    {
+      "q": "Can we use our fine-tuned model in a product we sell?",
+      "a": "Usually yes, but it depends on the base model's license. We review the terms with you before you ship."
+    }
+  ],
+  "relatedSlugs": [
+    "hugging-face-development-services",
+    "deepseek-integration-services",
+    "amazon-bedrock-development-services",
+    "azure-openai-integration-services"
+  ],
+  "finalCta": {
+    "title": "Run Your Own Model, on Your Own Terms",
+    "text": "Tell us the task, the data rules and the load you expect. We will size a private deployment and give you a fixed estimate.",
+    "bullets": [
+      "Models tested on your data",
+      "Serving inside your network",
+      "Weights, adapters and configs owned by you"
+    ]
+  },
+  "matrix": {
+    "title": "Open Source LLM Development: Closed API or Open Weights You Host",
+    "intro": "Both work in production; the trade is convenience against control, and this lays it out plainly.",
+    "columns": [
+      "On",
+      "Closed model API",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Metered per token, tied to vendor price changes",
+        "Fixed build fee plus GPU hosting you size to your traffic"
+      ],
+      [
+        "Model choice",
+        "Limited to the vendor's lineup",
+        "Llama, Mistral, Qwen, Gemma or gpt-oss, tested on your task"
+      ],
+      [
+        "Customization",
+        "Prompting and limited tuning options",
+        "Fine-tuning on your data where tests show it helps"
+      ],
+      [
+        "Data handling",
+        "Prompts leave your environment",
+        "Serving on vLLM inside your own cloud or servers"
+      ],
+      [
+        "Licensing",
+        "Terms set by one company",
+        "License terms for each model reviewed before you commit"
+      ],
+      [
+        "Ownership",
+        "Dependence on the provider's roadmap",
+        "You own the weights you deploy, code and evaluation sets"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Model selection study",
+      "text": "A bake-off of candidate models on your data with hosting cost estimates and a recommendation.",
+      "bestFor": "Teams new to open-weight models",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price private LLM build",
+      "text": "Model setup, vLLM serving, retrieval and an application layer built to a fixed scope.",
+      "bestFor": "Products that need private inference",
+      "featured": true
+    },
+    {
+      "title": "Dedicated ML engineers",
+      "text": "Engineers from $23 per hour for fine-tuning runs, serving tweaks and upgrades.",
+      "bestFor": "Teams maintaining several models",
+      "featured": false
+    }
+  ]
+}

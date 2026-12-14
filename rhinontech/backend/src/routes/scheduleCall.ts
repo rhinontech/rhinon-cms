@@ -105,11 +105,20 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
 
     const phone = str(b.phone, 40);
     const website = str(b.website, 300);
-    const institutionType = str(b.institutionType, 200);
-    const annualLeadVolume = str(b.annualLeadVolume, 100);
+    const buildTarget = str(b.buildTarget, 200);
+    const budgetRange = str(b.budgetRange, 100);
+    const idealStartDate = str(b.idealStartDate, 100);
+    const institutionType = buildTarget || str(b.institutionType, 200);
+    const annualLeadVolume = budgetRange || str(b.annualLeadVolume, 100);
     const teamSize = str(b.teamSize, 100);
     const message = str(b.message, 5000);
     const visitorTimezone = str(b.timezone, 100) || BUSINESS_TIMEZONE;
+    const utmSource = str(b.utmSource, 200);
+    const utmMedium = str(b.utmMedium, 200);
+    const utmCampaign = str(b.utmCampaign, 200);
+    const utmTerm = str(b.utmTerm, 200);
+    const utmContent = str(b.utmContent, 200);
+    const referrer = str(b.referrer, 500);
 
     let company = str(b.company, 200);
     if (!company && website) {
@@ -134,21 +143,31 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
     }
 
     const summary = [
-      institutionType && `Institution: ${institutionType}`,
+      buildTarget ? `What to build: ${buildTarget}` : (institutionType && `Institution: ${institutionType}`),
+      budgetRange ? `Budget: ${budgetRange}` : (annualLeadVolume && `Annual lead volume: ${annualLeadVolume}`),
+      idealStartDate && `Ideal start date: ${idealStartDate}`,
       teamSize && `Team size: ${teamSize}`,
-      annualLeadVolume && `Annual lead volume: ${annualLeadVolume}`,
       message && `Message: ${message}`,
     ]
       .filter(Boolean)
       .join(" · ");
 
     const raw = {
+      buildTarget: buildTarget || institutionType,
+      budgetRange: budgetRange || annualLeadVolume,
+      idealStartDate,
       institutionType,
       annualLeadVolume,
       teamSize,
       message,
       bookedFor: slot.startTime.toISOString(),
       visitorTimezone,
+      utmSource,
+      utmMedium,
+      utmCampaign,
+      utmTerm,
+      utmContent,
+      referrer,
       submittedAt: new Date().toISOString(),
     };
 
@@ -223,9 +242,10 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
           ["Requested slot", `${slot.startTime.toISOString()} (visitor tz: ${visitorTimezone})`],
           ["On calendar", booked ? "yes" : "NO — needs manual booking"],
           ["Website", website],
-          ["Institution Type", institutionType],
+          ["What to build", buildTarget || institutionType],
+          ["Budget Range", budgetRange || annualLeadVolume],
+          ["Ideal Start Date", idealStartDate],
           ["Team Size", teamSize],
-          ["Annual Lead Volume", annualLeadVolume],
         ],
       }
     );

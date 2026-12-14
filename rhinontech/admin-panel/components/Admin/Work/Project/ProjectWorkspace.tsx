@@ -26,6 +26,8 @@ import { useProjectWorkspace } from "./useProjectWorkspace";
 import type { ProjectTask } from "./types";
 import { promptDialog } from "@/components/ui/dialogs";
 import { rememberProject } from "./lastProject";
+import { toast } from "sonner";
+import { useOptionalPermissions } from "@/context/PermissionsContext";
 
 type Tab = "table" | "board" | "gantt" | "files" | "analytics" | "calendar" | "github" | "requests";
 
@@ -97,6 +99,24 @@ export function ProjectWorkspace({
   const [openTask, setOpenTask] = useState<ProjectTask | null>(null);
   const [openDay, setOpenDay] = useState<Date | null>(null);
   const ws = useProjectWorkspace(projectId, isPublic ? "public" : "internal");
+
+  // Mirrors the backend rule: assignee, creator, work:write, or an unassigned card. Only the internal
+  // shell has a signed-in user to compare against; the backend still enforces
+  // it for collaborators.
+  const perms = useOptionalPermissions();
+  const canEditTask = (t: ProjectTask | undefined) =>
+    mode !== "internal" || !t || !perms?.ready ||
+    perms.has("work:write") || !t.assigneeId ||
+    (!!perms.userId && (t.assigneeId === perms.userId || t.createdById === perms.userId));
+  const findTask = (id: string) => ws.tasks.find((t) => t.id === id);
+  const denied = () => toast.error("Only the assignee, the creator or a manager can change this card");
+  const patchTask = (id: string, patch: Parameters<typeof ws.patchTask>[1]) =>
+    canEditTask(findTask(id)) ? ws.patchTask(id, patch) : denied();
+  const deleteTask = (id: string) => (canEditTask(findTask(id)) ? ws.deleteTask(id) : denied());
+  const addDependency = (successorId: string, predecessorId: string) =>
+    canEditTask(findTask(successorId)) ? ws.addDependency(successorId, predecessorId) : denied();
+  const removeDependency = (taskId: string, depId: string) =>
+    canEditTask(findTask(taskId)) ? ws.removeDependency(taskId, depId) : denied();
   const loadedName = ws.project?.name;
   // A notification links here with ?task=<id>: open that task once tasks load.
   const hasTasks = ws.tasks.length > 0;
@@ -132,7 +152,7 @@ export function ProjectWorkspace({
             : "It may have been deleted, or its visibility changed so it is no longer shared with you."}
         </p>
         {mode === "internal" && (
-          <Link href={`/${roleSlug}/work/clients`} className="mt-1 text-xs font-medium text-blue-600 dark:text-blue-300 underline">
+          <Link href={`/${roleSlug}/work/projects`} className="mt-1 text-xs font-medium text-blue-600 dark:text-blue-300 underline">
             Back to projects
           </Link>
         )}
@@ -161,7 +181,7 @@ export function ProjectWorkspace({
         <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
           {isPublic ? (
             <>
-              <span className="rounded-full bg-blue-100 dark:bg-blue-400/15 px-2 py-0.5 text-[10px] font-semibold text-blue-800 dark:text-blue-200">
+              <span className="rounded-full bg-blue-100 dark:bg-blue-400/15 px-2 py-0.5 text-2xs font-semibold text-blue-800 dark:text-blue-200">
                 Client portal
               </span>
               <span>Status: {p.status}</span>
@@ -169,7 +189,7 @@ export function ProjectWorkspace({
             </>
           ) : isCollab ? (
             <>
-              <span className="rounded bg-muted px-1.5 py-0.5 text-[10px] font-medium text-foreground/70">
+              <span className="rounded bg-muted px-1.5 py-0.5 text-2xs font-medium text-foreground/70">
                 Collaborator
               </span>
               <TbChevronRight size={12} />
@@ -182,7 +202,7 @@ export function ProjectWorkspace({
             </>
           ) : (
             <>
-              <Link href={`/${roleSlug}/work/clients`} className="flex items-center gap-1 hover:text-foreground">
+              <Link href={`/${roleSlug}/work/projects`} className="flex items-center gap-1 hover:text-foreground">
                 <TbArrowLeft size={13} /> Projects
               </Link>
               <TbChevronRight size={12} />
@@ -192,17 +212,17 @@ export function ProjectWorkspace({
         </div>
 
         <div className="mt-1 flex items-center gap-2">
-          <span className={cn("flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-[11px] font-bold text-white", accentFor(p.id))}>
+          <span className={cn("flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-2xs font-semibold text-white", accentFor(p.id))}>
             {p.name.replace(/[^\p{L}\p{N} ]/gu, "").trim().slice(0, 2).toUpperCase()}
           </span>
-          <h1 className="truncate text-xl font-bold tracking-tight text-foreground">{p.name}</h1>
+          <h1 className="truncate text-xl font-semibold tracking-tight text-foreground">{p.name}</h1>
           {p.visibility === "team" && (
-            <span className="flex items-center gap-1 rounded-full bg-indigo-50 dark:bg-indigo-400/10 px-2 py-0.5 text-[10px] font-medium text-indigo-700 dark:text-indigo-300">
+            <span className="flex items-center gap-1 rounded-full bg-indigo-50 dark:bg-indigo-400/10 px-2 py-0.5 text-2xs font-medium text-indigo-700 dark:text-indigo-300">
               <TbUsers size={11} /> {p.team?.name ?? "Team"}
             </span>
           )}
           {p.visibility === "private" && (
-            <span className="flex items-center gap-1 rounded-full bg-amber-50 dark:bg-amber-400/10 px-2 py-0.5 text-[10px] font-medium text-amber-700 dark:text-amber-300">
+            <span className="flex items-center gap-1 rounded-full bg-amber-50 dark:bg-amber-400/10 px-2 py-0.5 text-2xs font-medium text-amber-700 dark:text-amber-300">
               <TbLock size={11} /> Private
             </span>
           )}
@@ -256,9 +276,9 @@ export function ProjectWorkspace({
             readOnlyColumns={isCollab}
             readOnly={isPublic}
             onToggleCollapsed={ws.toggleCollapsed}
-            onPatch={ws.patchTask}
+            onPatch={patchTask}
             onCreate={ws.createTask}
-            onDelete={ws.deleteTask}
+            onDelete={deleteTask}
             onAddField={ws.addField}
             onRemoveField={ws.removeField}
             onOpenTask={setOpenTask}
@@ -270,7 +290,7 @@ export function ProjectWorkspace({
             rows={ws.rows}
             statuses={ws.statuses}
             people={ws.people}
-            onPatch={ws.patchTask}
+            onPatch={patchTask}
             onCreateInStatus={ws.createInStatus}
             onOpenTask={setOpenTask}
             readOnly={isPublic}
@@ -284,10 +304,10 @@ export function ProjectWorkspace({
             statuses={ws.statuses}
             collapsed={ws.collapsed}
             onToggleCollapsed={ws.toggleCollapsed}
-            onPatch={ws.patchTask}
+            onPatch={patchTask}
             onOpenTask={setOpenTask}
-            onAddDependency={ws.addDependency}
-            onRemoveDependency={ws.removeDependency}
+            onAddDependency={addDependency}
+            onRemoveDependency={removeDependency}
             readOnly={isPublic}
           />
         )}
@@ -337,12 +357,14 @@ export function ProjectWorkspace({
           people={ws.people}
           projectName={p.name}
           canShareWithGuests={!isCollab}
+          readOnly={!canEditTask(live)}
           onClose={() => setOpenTask(null)}
-          onPatch={ws.patchTask}
-          onDelete={ws.deleteTask}
+          onPatch={patchTask}
+          onDelete={deleteTask}
           onCreateChild={(title, parentId) => ws.createTask(title, parentId)}
-          onRemoveDependency={ws.removeDependency}
+          onRemoveDependency={removeDependency}
           onChanged={ws.refetch}
+          onOpenTask={setOpenTask}
         />
       )}
     </div>

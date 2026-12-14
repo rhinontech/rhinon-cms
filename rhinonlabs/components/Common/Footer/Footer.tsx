@@ -49,6 +49,7 @@ const navLinks = [
     { name: 'Blog', href: '/blogs' },
     { name: 'Free Tools', href: '/tools' },
     { name: 'Contact', href: '/contact-us' },
+    { name: 'About', href: '/about' }, 
     { name: 'Privacy & Terms', href: '/privacy-terms' },
 ];
 
@@ -107,11 +108,15 @@ export function Footer() {
 
                 {/* Bottom Row */}
                 <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center text-[13px] text-white/60 gap-4">
-                    <p>© {new Date().getFullYear()} Rhinon Labs</p>
+                    <div>
+                        <p>© {new Date().getFullYear()} Rhinon Labs · Operated by Rhinon Tech Private Limited</p>
+                        <p className="mt-1 text-xs text-white/45">
+                            Plot No. 1696, Hanuman Nagar, 1st Lane, Medical Bank Colony, Brahmapur, Odisha 760004, India
+                        </p>
+                    </div>
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
-                        {/* <p>Made by <span className="text-white/80 font-medium">Framebase</span></p> */}
-                        <a href="mailto:prabhat@rhinon.tech" className="text-white/80 font-medium flex items-center gap-2 hover:text-white transition-colors">
-                            <Mail className='h-4 w-4' /> Send us an email
+                        <a href="mailto:prabhat@rhinontech.com" className="text-white/80 font-medium flex items-center gap-2 hover:text-white transition-colors">
+                            <Mail className='h-4 w-4' /> prabhat@rhinontech.com
                         </a>
                     </div>
                 </div>

@@ -200,6 +200,13 @@ router.post("/web-leads", async (req: Request, res: Response) => {
     const message = str(b.message, 5000);
     const company = str(b.company, 200);
     const projectType = str(b.projectType, 200);
+    const source = str(b.source, 100) || "Website";
+    const utmSource = str(b.utmSource, 200);
+    const utmMedium = str(b.utmMedium, 200);
+    const utmCampaign = str(b.utmCampaign, 200);
+    const utmTerm = str(b.utmTerm, 200);
+    const utmContent = str(b.utmContent, 200);
+    const referrer = str(b.referrer, 500);
 
     if (!name || !email) {
       res.status(400).json({ message: "Name and email are required" });
@@ -210,7 +217,19 @@ router.post("/web-leads", async (req: Request, res: Response) => {
       return;
     }
 
-    const raw = { whatsapp, message, company, projectType, submittedAt: new Date().toISOString() };
+    const raw = {
+      whatsapp,
+      message,
+      company,
+      projectType,
+      utmSource,
+      utmMedium,
+      utmCampaign,
+      utmTerm,
+      utmContent,
+      referrer,
+      submittedAt: new Date().toISOString()
+    };
 
     // Avoid duplicate leads: if this email already exists, append the new enquiry to its notes
     // instead of failing on the unique constraint.
@@ -223,6 +242,7 @@ router.post("/web-leads", async (req: Request, res: Response) => {
       await existing.update({
         notes: appended,
         phone: existing.phone || whatsapp || undefined,
+        raw: { ...(existing.raw || {}), ...raw },
       });
       res.status(200).json({ ok: true, deduped: true });
     } else {
@@ -237,7 +257,7 @@ router.post("/web-leads", async (req: Request, res: Response) => {
         company: company || "Website Enquiry",
         phone: whatsapp,
         notes: message,
-        source: "Website",
+        source,
         status: "New",
         raw,
       } as any);
@@ -284,11 +304,20 @@ router.post("/platform-leads", async (req: Request, res: Response) => {
 
     const phone = str(b.phone, 40);
     const website = str(b.website, 300);
-    const institutionType = str(b.institutionType, 200);
-    const annualLeadVolume = str(b.annualLeadVolume, 100);
+    const buildTarget = str(b.buildTarget, 200);
+    const budgetRange = str(b.budgetRange, 100);
+    const idealStartDate = str(b.idealStartDate, 100);
+    const institutionType = buildTarget || str(b.institutionType, 200);
+    const annualLeadVolume = budgetRange || str(b.annualLeadVolume, 100);
     const teamSize = str(b.teamSize, 100);
     const message = str(b.message, 5000);
     const source = str(b.source, 100) || "Platform";
+    const utmSource = str(b.utmSource, 200);
+    const utmMedium = str(b.utmMedium, 200);
+    const utmCampaign = str(b.utmCampaign, 200);
+    const utmTerm = str(b.utmTerm, 200);
+    const utmContent = str(b.utmContent, 200);
+    const referrer = str(b.referrer, 500);
 
     // Company fallback: explicit value → website domain → generic label.
     let company = str(b.company, 200);
@@ -300,13 +329,29 @@ router.post("/platform-leads", async (req: Request, res: Response) => {
     company = company || "Platform Lead";
 
     const summary = [
-      institutionType && `Institution: ${institutionType}`,
+      buildTarget ? `What to build: ${buildTarget}` : (institutionType && `Institution: ${institutionType}`),
+      budgetRange ? `Budget: ${budgetRange}` : (annualLeadVolume && `Annual lead volume: ${annualLeadVolume}`),
+      idealStartDate && `Ideal start date: ${idealStartDate}`,
       teamSize && `Team size: ${teamSize}`,
-      annualLeadVolume && `Annual lead volume: ${annualLeadVolume}`,
       message && `Message: ${message}`,
     ].filter(Boolean).join(" · ");
 
-    const raw = { institutionType, annualLeadVolume, teamSize, message, submittedAt: new Date().toISOString() };
+    const raw = {
+      buildTarget: buildTarget || institutionType,
+      budgetRange: budgetRange || annualLeadVolume,
+      idealStartDate,
+      institutionType,
+      annualLeadVolume,
+      teamSize,
+      message,
+      utmSource,
+      utmMedium,
+      utmCampaign,
+      utmTerm,
+      utmContent,
+      referrer,
+      submittedAt: new Date().toISOString()
+    };
 
     // Same dedupe behaviour as web-leads: repeat enquiries append to notes instead of failing
     // on the unique email constraint.
@@ -456,16 +501,49 @@ router.post("/visitors", express.text({ type: ["text/plain"] }), async (req: Req
 });
 
 
-// GET /public/blogs?domain=rhinonlabs|uppercurve — published blogs for the marketing site,
-// newest first. `domain` defaults to rhinonlabs so the existing Rhinon Labs site (which doesn't
-// send it) keeps working unchanged.
+// GET /public/blogs?domain=rhinonlabs|uppercurve&page=1&limit=9&category=...
+// published blogs for the marketing site, newest first.
+// Backwards compatible: if no page/limit is provided, returns all blogs as an array.
+// If page or limit is provided, returns { blogs, total, page, totalPages, hasMore }
 router.get("/blogs", async (req: Request, res: Response) => {
   try {
-    // Site, not domain: ?domain= is kept as the legacy spelling the Uppercurve
-    // site still sends, and resolves to that workspace's matching site.
     const site = await resolvePublicSite(req.query.domain, req);
+    const where: any = { status: "Published", ...(site ? { siteId: site.id } : {}) };
+
+    if (typeof req.query.category === "string" && req.query.category.trim()) {
+      where.category = req.query.category.trim();
+    }
+
+    const pageQuery = req.query.page;
+    const limitQuery = req.query.limit;
+
+    if (pageQuery !== undefined || limitQuery !== undefined) {
+      const page = Math.max(1, parseInt(String(pageQuery || "1"), 10) || 1);
+      const limit = Math.max(1, Math.min(100, parseInt(String(limitQuery || "9"), 10) || 9));
+      const offset = (page - 1) * limit;
+
+      const { count, rows } = await Blog.findAndCountAll({
+        where,
+        attributes: PUBLIC_BLOG_LIST_FIELDS as unknown as string[],
+        order: [["publishedAt", "DESC"]],
+        limit,
+        offset,
+      });
+
+      const totalPages = Math.ceil(count / limit);
+      res.json({
+        blogs: rows,
+        total: count,
+        page,
+        limit,
+        totalPages,
+        hasMore: page < totalPages,
+      });
+      return;
+    }
+
     const blogs = await Blog.findAll({
-      where: { status: "Published", ...(site ? { siteId: site.id } : {}) },
+      where,
       attributes: PUBLIC_BLOG_LIST_FIELDS as unknown as string[],
       order: [["publishedAt", "DESC"]],
     });
@@ -1093,6 +1171,7 @@ router.get("/legal", (_req: Request, res: Response) => {
     termsUrl: legal.termsUrl || null,
     privacyUrl: legal.privacyUrl || null,
     dpaUrl: legal.dpaUrl || null,
+    supportEmail: legal.supportEmail || null,
     acceptanceRequired: legal.requireAcceptance,
   });
 });

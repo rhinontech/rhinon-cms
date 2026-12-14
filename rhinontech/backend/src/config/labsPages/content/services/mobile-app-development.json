@@ -1,0 +1,338 @@
+{
+  "n": 16,
+  "type": "service",
+  "category": "services",
+  "slug": "mobile-app-development",
+  "nav": "Mobile App Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Mobile Application Development Company | Rhinon Labs",
+    "metaDesc": "iOS and Android apps for startups and SaaS teams, built in React Native, Expo, Flutter or native code. Store submission, push, offline sync and post-launch care."
+  },
+  "hero": {
+    "title": "Mobile App Development Services From First Build to App Store Review",
+    "intro": "A mobile app lives or dies on details that web teams often skip. These include start-up time, offline use, push permissions and store review rules. We build iOS and Android apps that handle those from the first sprint. We publish them under your developer accounts. You install a test build on your own phone within the first few weeks.",
+    "ctaLabel": "Plan My Mobile App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "On your phone early",
+        "text": "TestFlight and Play internal testing builds are set up in the first sprints."
+      },
+      {
+        "title": "Built for real networks",
+        "text": "Offline storage, retries and sync for users on sites, in transit or on weak signal."
+      },
+      {
+        "title": "Store-ready",
+        "text": "Privacy labels, permission prompts and review notes are prepared as part of the build."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "iOS and Android apps, plus the backend API they call. You also get an admin panel, push notifications, crash reports and published store listings."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups whose product is the app. Also SaaS companies adding a mobile app for users who work away from a desk."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first version typically ships in 4 to 10 weeks. Store review comes on top, and we plan it into the schedule."
+    },
+    {
+      "title": "Team",
+      "text": "As a mobile app development company india based team, we staff mobile and backend engineers. A designer joins them, and a lead owns releases. Working hours overlap with the US and UK."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, repositories, signing keys, cloud accounts and the Apple and Google developer accounts are all yours."
+    },
+    {
+      "title": "Approach",
+      "text": "We usually recommend cross platform app development with React Native or Flutter. We go fully native when the app needs platform-specific hardware or speed."
+    }
+  ],
+  "overview": {
+    "title": "Mobile App Building Services That Start With How People Hold the Phone",
+    "paragraphs": [
+      "A mobile user is usually doing something else at the same time: walking a site, standing at a counter, between meetings. So we design around one-handed use, short sessions and interruptions. What does the user need within three taps of opening the app? What happens if they lose signal halfway through a form? Which notification is worth the permission prompt? Those answers shape the screens before any code is written.",
+      "On the build side we care about the parts users feel but never name. Fast cold starts. Lists that scroll smoothly with thousands of rows. Photos that upload in the background and resume after a dropped connection. Forms that save drafts. Crash reporting from the first internal build, so problems are found by us, not by reviewers in the store.",
+      "Teams new to mobile are surprised by the parts that are not code: app store screenshots, privacy labels, permission prompts that users deny, a build that must run on a three-year-old Android phone. We handle those alongside the app. Native or cross-platform is decided from your features, not our preference: React Native, Expo and Flutter for most products, native where hardware access requires it. TestFlight and internal tracks are live from the first sprint."
+    ],
+    "callout": {
+      "title": "App store review worries you?",
+      "text": "Book a call and we will walk through the rules your app has to pass.",
+      "cta": "Check My App"
+    }
+  },
+  "workflow": {
+    "title": "From Figma to the App Stores",
+    "steps": [
+      {
+        "title": "Design for thumbs",
+        "text": "Core flows are designed for one-handed use and tested on real device sizes."
+      },
+      {
+        "title": "Build and test on devices",
+        "text": "Weekly builds go to TestFlight and Play internal testing for you and your testers."
+      },
+      {
+        "title": "Store preparation",
+        "text": "Listings, screenshots, privacy details and review notes are drafted alongside the build."
+      },
+      {
+        "title": "Release and watch",
+        "text": "Phased rollout, crash monitoring and fast fixes in the first weeks after launch."
+      }
+    ],
+    "banner": {
+      "text": "Want a straight answer on React Native, Flutter or native for your app? We will give one on the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Native App Development and Cross-Platform Options",
+    "items": [
+      {
+        "title": "Cost of Mobile Application Development, Broken Down",
+        "text": "We price by feature and platform after discovery. The biggest drivers are the number of user roles, device features such as camera or Bluetooth, offline needs and the backend behind the app."
+      },
+      {
+        "title": "Flutter vs React Native: How We Choose",
+        "text": "React Native with Expo when you have a React web app or team, since code and types can be shared. Flutter when the app is the whole product and you want precise control over every pixel on both platforms."
+      },
+      {
+        "title": "Android vs iOS Operating System: Which to Launch First",
+        "text": "We look at where your users are, how they pay and which devices they carry for work. Consumer apps in the US often lead on iOS, while field and enterprise apps in India often need Android first."
+      },
+      {
+        "title": "Fully Native iOS and Android Builds",
+        "text": "Swift and Kotlin apps for products that depend on background location, Bluetooth devices, heavy camera work or platform features cross-platform tools reach late."
+      },
+      {
+        "title": "Offline-First Field Apps",
+        "text": "Local storage, queued uploads and conflict handling for construction, inspection and delivery teams who work without reliable signal."
+      },
+      {
+        "title": "App Takeover and Maintenance",
+        "text": "If your current app is unstable or stuck on old SDKs, we audit it, fix crashes, upgrade dependencies and get releases moving again."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Mobile Details Web Teams Tend to Miss",
+    "items": [
+      {
+        "title": "Real-device testing",
+        "text": "We test on a spread of older and newer phones, not only the simulator."
+      },
+      {
+        "title": "Release discipline",
+        "text": "Versioning, signing, phased rollouts and over-the-air updates where the platform allows."
+      },
+      {
+        "title": "Backend included",
+        "text": "The API, push service and admin panel are built by the same team."
+      },
+      {
+        "title": "Store review experience",
+        "text": "We prepare privacy labels, permission wording and review notes before submission."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Users, devices, platforms and the core mobile tasks are defined.",
+      "deliverable": "Platform recommendation, scope and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Mobile-first screens in Figma, following iOS and Android conventions where they differ.",
+      "deliverable": "Clickable prototype on a phone"
+    },
+    {
+      "title": "Setup",
+      "text": "Repository, CI builds, signing, crash reporting and test distribution are configured.",
+      "deliverable": "First installable build on TestFlight and Play internal testing"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints with new builds on your phone and a changelog.",
+      "deliverable": "Feature-complete app in testing"
+    },
+    {
+      "title": "Launch",
+      "text": "Store submission, phased release and close monitoring.",
+      "deliverable": "Published apps, release runbook and monitoring dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Swift"
+    },
+    {
+      "name": "Kotlin"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    },
+    {
+      "name": "Sentry"
+    },
+    {
+      "name": "Fastlane"
+    }
+  ],
+  "industries": [
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Field services",
+    "Marketplaces"
+  ],
+  "pricing": {
+    "title": "What a Mobile App Costs",
+    "range": "",
+    "intro": "Mobile cost depends on platforms, device features and the backend, more than on the number of screens.",
+    "paragraphs": [
+      "We give a fixed price after discovery, when the platforms and features are agreed. Cross-platform builds usually cost less than two native apps for the same scope.",
+      "Budget for ongoing work too: each year brings new iOS and Android versions, and apps need SDK updates to stay in the stores."
+    ],
+    "factors": [
+      {
+        "title": "One codebase or two",
+        "text": "React Native or Flutter shares most code. Separate native apps roughly double client work."
+      },
+      {
+        "title": "Device features",
+        "text": "Camera, Bluetooth, background location and payments add native work and testing."
+      },
+      {
+        "title": "Offline support",
+        "text": "Local storage and sync logic add meaningful time to the build."
+      },
+      {
+        "title": "Backend and admin",
+        "text": "A new API and admin panel cost more than plugging into an existing one."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we build with React Native or Flutter?",
+      "a": "React Native with Expo if you have a React web app or team, because code and types can be shared. Flutter if the mobile app is the main product and design control matters most. Both ship to iOS and Android from one codebase."
+    },
+    {
+      "q": "Do we need both iOS and Android at launch?",
+      "a": "Not always. With a cross-platform build, adding the second platform is cheap, so the question is mostly about store setup and testing time. We advise based on where your users are."
+    },
+    {
+      "q": "Who owns the app in the stores?",
+      "a": "You do. The apps are published under your Apple and Google developer accounts, and you hold the signing keys."
+    },
+    {
+      "q": "Can the app work offline?",
+      "a": "Yes. We store data on the device, queue changes and sync them when the connection returns, with rules for conflicts."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We monitor crashes and reviews, ship fixes, keep SDKs current for new OS versions and continue feature work on a monthly plan."
+    }
+  ],
+  "relatedSlugs": [
+    "flutter-application-development",
+    "iphone-application-development",
+    "android-application-development",
+    "ui-ux-design"
+  ],
+  "finalCta": {
+    "title": "Get a Test Build on Your Phone Within Weeks",
+    "text": "Tell us who uses the app and where. We will recommend a platform approach and estimate the first release.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Published under your own store accounts",
+      "Weekly builds you can install and test"
+    ]
+  },
+  "matrix": {
+    "title": "Dedicated mobile engineering vs a web agency adding mobile",
+    "intro": "Whether the app feels native and passes review.",
+    "columns": [
+      "On",
+      "Web agency adding mobile",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Cold start",
+        "Slow wrapped web view",
+        "Profiled launch time on older devices"
+      ],
+      [
+        "Offline",
+        "App blank without signal",
+        "Local storage and sync designed up front"
+      ],
+      [
+        "Store review",
+        "Rejection found at submission",
+        "Review rules checked from the first build"
+      ],
+      [
+        "Permissions",
+        "Prompts at launch, many denials",
+        "Contextual prompts explained before they appear"
+      ],
+      [
+        "Releases",
+        "Manual builds on one laptop",
+        "CI/CD with TestFlight and internal tracks"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define platforms, offline needs, integrations and store requirements.",
+      "bestFor": "Founders deciding native or cross-platform.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the iOS and Android apps with backend integration and store submission to a fixed scope.",
+      "bestFor": "Products with a defined first release.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who ship updates, handle OS releases and add features.",
+      "bestFor": "Apps in steady release cycles.",
+      "featured": false
+    }
+  ]
+}

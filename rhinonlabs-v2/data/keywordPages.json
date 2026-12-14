@@ -1,0 +1,578 @@
+{
+  "/": {
+    "title": "AI Automation Company",
+    "heading": "Software and AI Automation Partner for Startups",
+    "intro": "Start with the handoff your team repeats every week. We build operations software for growing businesses that need a shared record for approvals, follow-ups and exceptions.",
+    "details": "For custom software that scales operations, we scope one concrete outcome at a time and review it with you on staging.",
+    "sections": [
+      "AI Automation and Custom Software",
+      "Scale Operations with Software"
+    ],
+    "cards": [
+      {
+        "title": "Reduce Manual Work with Automation",
+        "text": "Route repetitive intake and updates through one queue, with a person approving material changes."
+      },
+      {
+        "title": "AI Automation for Small Business",
+        "text": "Give a small team a manageable first workflow, from document intake to an internal knowledge assistant."
+      },
+      {
+        "title": "Startup and SME Software Partner",
+        "text": "Work with one team for discovery, implementation and handover."
+      }
+    ]
+  },
+  "/services": {
+    "title": "Software Development Services",
+    "heading": "AI Development Services",
+    "intro": "Our software engineering services span web and mobile products, system integrations and internal tools.",
+    "details": "We offer product development services for startups that want an MVP with a clear milestone and a codebase they own.",
+    "sections": [
+      "Software Services",
+      "New Product Development Company"
+    ],
+    "cards": [
+      {
+        "title": "AI and Automation Development Services",
+        "text": "Add an AI feature with an evaluation set, review gates and an operating budget."
+      },
+      {
+        "title": "Digital Product Development Company",
+        "text": "Turn a product brief into testable workflows and a delivery plan."
+      },
+      {
+        "title": "Web and Mobile App Development Services",
+        "text": "Build web and mobile experiences around the devices, permissions and connections your users have."
+      }
+    ]
+  },
+  "/solutions": {
+    "title": "Business Automation Solutions",
+    "heading": "Custom Software Solutions for Business",
+    "intro": "Business dashboard solutions give operators a shared view of work, exceptions and owners.",
+    "details": "We build automation solutions for service businesses that need to connect systems while keeping people in control of important actions.",
+    "sections": [
+      "AI Automation Solutions for Business",
+      "Sales Automation Solutions"
+    ],
+    "cards": [
+      {
+        "title": "Operations Automation Software",
+        "text": "Route internal requests and approvals with a trace of each step."
+      },
+      {
+        "title": "Document Processing Solutions",
+        "text": "Extract fields, put uncertain records in a review queue and retain the original document."
+      },
+      {
+        "title": "Client Portal Solutions",
+        "text": "Give clients a place to submit requests, share files and check status."
+      }
+    ]
+  },
+  "/industries": {
+    "title": "Industry Specific Software Development",
+    "heading": "Software Solutions by Industry",
+    "intro": "Industry automation solutions start with the data, people and operational constraints of your sector.",
+    "details": "Explore software development by industry to see the workflows each team needs to support.",
+    "sections": [
+      "Vertical Software Development",
+      "Custom Industry Software"
+    ],
+    "cards": [
+      {
+        "title": "Software Development for Growing Businesses",
+        "text": "Agree on a first release that the people doing the work can test on staging."
+      },
+      {
+        "title": "Industries We Serve",
+        "text": "Explore products for construction, HealthTech SaaS, retail, finance and other sectors."
+      },
+      {
+        "title": "Sector Specific Automation",
+        "text": "Connect the systems that hold the source records and document how exceptions are handled."
+      }
+    ]
+  },
+  "/ai-platforms": {
+    "title": "AI Platform",
+    "heading": "AI Integration Platforms",
+    "intro": "As an AI platform development company, we help you compare providers against real product requirements and evaluate them on examples from your workflow.",
+    "details": "Use an AI platform comparison to review data handling, evaluation tooling, operating cost and integration effort before choosing a stack.",
+    "sections": [
+      "LLM Platform Integration",
+      "AI Agent Frameworks"
+    ],
+    "cards": [
+      {
+        "title": "AI Development Frameworks",
+        "text": "Connect models and tools into an application with versioned prompts, traces and retrieval tests."
+      },
+      {
+        "title": "Best AI Platforms for Business",
+        "text": "Compare providers on your own examples, including failures and operating constraints."
+      },
+      {
+        "title": "LLM Platforms for Enterprise",
+        "text": "Plan identity, data access and review gates before rolling out model-backed workflows to multiple teams."
+      }
+    ]
+  },
+  "/hire-developers": {
+    "title": "Hire Dedicated Developers",
+    "heading": "Hire Software Developers in India",
+    "intro": "When comparing hire developers cost estimates, account for the hours of overlap, onboarding and the review time your team can provide. Dedicated developers start at $23 per hour.",
+    "details": "You can hire developers on contract to extend an existing team or own a defined workstream. We agree on responsibilities and access before onboarding starts.",
+    "sections": [
+      "Dedicated Development Team",
+      "Hire Offshore Developers"
+    ],
+    "cards": [
+      {
+        "title": "Hire Remote Developers",
+        "text": "Bring a developer into your codebase with a first-week change you can review."
+      },
+      {
+        "title": "Developers for Hire",
+        "text": "Choose a specialist by framework, integration needs and the work you need shipped."
+      },
+      {
+        "title": "Hire Developers for Startups",
+        "text": "Define a focused backlog around your next release so the developer can contribute early."
+      }
+    ]
+  },
+  "/technologies": {
+    "title": "Technologies We Use",
+    "heading": "AI and Automation Technology Stack",
+    "intro": "The tech stack for custom software should follow your workflow, team skills and deployment needs.",
+    "details": "Explore the tools we integrate with across frontends, backend services, data stores and business operations.",
+    "sections": [
+      "Software Development Technology Stack",
+      "Technology Stack for Startups"
+    ],
+    "cards": [
+      {
+        "title": "Automation Tools and Platforms",
+        "text": "Connect triggers, approvals and retries using tools that your team can operate."
+      },
+      {
+        "title": "AI Models and Automation Tools",
+        "text": "Choose a model, an evaluation set and a review workflow to fit the task."
+      },
+      {
+        "title": "Integration Technologies",
+        "text": "Agree which systems own each field before connecting APIs and webhooks."
+      }
+    ]
+  },
+  "/how-we-work": {
+    "title": "Agile Scrum Software Development",
+    "heading": "Software Development Process",
+    "intro": "If you want the software development phases explained in project terms, start with discovery, scope, build and handover.",
+    "details": "Our software project management approach keeps decisions and acceptance criteria visible through weekly staging demos.",
+    "sections": [
+      "Software Project Kickoff",
+      "Development Sprints for Startups"
+    ],
+    "cards": [
+      {
+        "title": "How We Build Software for Startups",
+        "text": "Agree on users, outcomes and the core workflow before selecting milestones."
+      },
+      {
+        "title": "Software Delivery Process",
+        "text": "Review what changed in working software and make decisions while the work is still easy to adjust."
+      },
+      {
+        "title": "What to Expect When Outsourcing Software",
+        "text": "Ask who owns the backlog, cloud access, acceptance decisions and post-launch support."
+      }
+    ]
+  },
+  "/how-we-work/fixed-scope-development": {
+    "title": "Fixed Scope Software Development",
+    "heading": "Fixed Price Software Development",
+    "intro": "We review change requests in fixed price projects against the signed scope, the new acceptance checks and any effect on delivery dates.",
+    "details": "Milestone based software development lets your team approve a defined outcome at each checkpoint.",
+    "sections": [
+      "Fixed Price MVP Development",
+      "Fixed Scope Project Plan"
+    ],
+    "cards": [
+      {
+        "title": "Fixed Price vs Time and Materials",
+        "text": "Compare pricing models based on how much discovery is still required and how likely priorities are to change."
+      },
+      {
+        "title": "Software Project Scope Document",
+        "text": "Record deliverables, dependencies and acceptance criteria before work starts."
+      },
+      {
+        "title": "Fixed Bid Software Development Cost",
+        "text": "Price the agreed work and identify integrations or inputs the estimate depends on."
+      }
+    ]
+  },
+  "/ai-cost-calculator": {
+    "title": "Software Development Cost Calculator",
+    "heading": "Mobile App Development Cost",
+    "intro": "A custom software cost estimate should account for engineering effort, each external system and the cost of operating the product.",
+    "details": "Use the AI chatbot cost calculator below with your own usage and model rates to estimate recurring inference costs.",
+    "sections": [
+      "Cost to Develop a Mobile App",
+      "Cost of Application Development"
+    ],
+    "cards": [
+      {
+        "title": "App Development Company Cost",
+        "text": "The estimate depends on features, device coverage, authentication and data migration."
+      },
+      {
+        "title": "AI Cost Calculator",
+        "text": "Enter expected token usage and the rates for your chosen provider to estimate the model portion of operations."
+      },
+      {
+        "title": "AI Development Cost",
+        "text": "Model usage is one cost. Include design, evaluation, integrations and support when you estimate the full build."
+      }
+    ]
+  },
+  "/tools": {
+    "title": "Automation ROI Calculator",
+    "heading": "Free Software Cost Calculator",
+    "intro": "Explore software development tools for startups planning an automation or deciding which product work to scope first.",
+    "details": "These free tools for founders help you estimate an outcome, document inputs and plan the next conversation.",
+    "sections": [
+      "MVP Cost Calculator",
+      "AI Project Cost Estimator"
+    ],
+    "cards": [
+      {
+        "title": "Software Estimate Tool",
+        "text": "List the first milestone and the work it depends on before estimating development time."
+      },
+      {
+        "title": "App Cost Estimator",
+        "text": "Estimate the ongoing cost of model use from projected volume and provider rates."
+      },
+      {
+        "title": "Website Cost Calculator",
+        "text": "List the screens, integrations and device coverage you need before requesting a project estimate."
+      }
+    ]
+  },
+  "/resources/calculators": {
+    "title": "App Development Cost Calculator",
+    "heading": "AI Development Cost Calculator",
+    "intro": "A CRM development cost calculator is useful once you know which records, integrations and reporting flows need to be in the first release.",
+    "details": "When estimating ecommerce app development cost, account for inventory sync, payment handling, refunds and the systems your team already uses.",
+    "sections": [
+      "Automation Savings Calculator",
+      "SaaS Development Cost Calculator"
+    ],
+    "cards": [
+      {
+        "title": "Website Development Cost Calculator",
+        "text": "A site estimate depends on the content model, page types and publishing workflow."
+      },
+      {
+        "title": "How Much Does Software Development Cost",
+        "text": "Start with one user workflow and inventory its data sources, integrations and access rules."
+      },
+      {
+        "title": "App Maintenance Cost Calculator",
+        "text": "Forecast maintenance separately from build costs and name who will own releases and support."
+      }
+    ]
+  },
+  "/resources": {
+    "title": "Software Development Resources",
+    "heading": "Startup Software Resources",
+    "intro": "Use these startup tech resources to plan a first release and identify which workflow to automate.",
+    "details": "Our software cost resources include calculators for estimates and guides for scoping work with an engineering team.",
+    "sections": [
+      "Automation Resources for Business",
+      "AI Automation Resources"
+    ],
+    "cards": [
+      {
+        "title": "Software Project Planning Resources",
+        "text": "Scope around the first audience, the workflow it needs and an observable outcome."
+      },
+      {
+        "title": "Tools and Calculators for Software Projects",
+        "text": "Use an estimate to compare scenarios, then take a clear brief into discovery."
+      },
+      {
+        "title": "Business Automation Resources",
+        "text": "Browse business automation resources for ideas you can adapt to existing systems."
+      }
+    ]
+  },
+  "/contact-us": {
+    "title": "Contact Rhinon Labs",
+    "heading": "Software Project Consultation",
+    "intro": "Bring a product brief, sample workflow or the problem you want to solve so we can help you start a software project.",
+    "details": "Use the form to contact for custom software development, AI integrations or engineering support.",
+    "sections": [
+      "Hire a Software Development Agency",
+      "Software Development Inquiry"
+    ],
+    "cards": [
+      {
+        "title": "Talk to a Software Development Company",
+        "text": "Tell us the workflow and outcome so we can assess which kind of engagement suits it."
+      },
+      {
+        "title": "Contact AI Automation Company",
+        "text": "Share constraints, integrations and questions you need answered before starting."
+      },
+      {
+        "title": "Software Project Enquiry",
+        "text": "Include the first task you want automated and the systems that hold the source records."
+      }
+    ]
+  },
+  "/about-us": {
+    "title": "About Rhinon Labs",
+    "heading": "Software Development Partner for Startups",
+    "intro": "Rhinon Labs is a software and AI automation partner for startups and growing businesses.",
+    "details": "As your product engineering partner, we can help with discovery, a first release and the engineering needed to support it.",
+    "sections": [
+      "Custom Software Development Partner",
+      "AI Automation Team"
+    ],
+    "cards": [
+      {
+        "title": "How We Work with Startups",
+        "text": "Define a first milestone you can review with users and adjust from feedback."
+      },
+      {
+        "title": "Our Software Development Approach",
+        "text": "Review the work on staging and make ownership and acceptance criteria clear from discovery."
+      },
+      {
+        "title": "Why Choose Rhinon Labs",
+        "text": "Work with an India-based engineering team on web, mobile and AI products."
+      }
+    ]
+  },
+  "/faqs": {
+    "title": "Software Development FAQs",
+    "heading": "AI Automation FAQs",
+    "intro": "Bring your AI agent security questions to discovery. Ask what the agent can access, which actions require approval and where activity is logged.",
+    "details": "We agree on ongoing support after launch during scoping so you know who owns monitoring, fixes and future releases.",
+    "sections": [
+      "Workflow Automation Pricing Questions",
+      "Who Owns the Code in Custom Software"
+    ],
+    "cards": [
+      {
+        "title": "How Much Does It Cost to Build a CRM?",
+        "text": "A CRM estimate depends on data migration, role permissions, integrations and the workflows users need first."
+      },
+      {
+        "title": "How Much Does It Cost to Make a Website?",
+        "text": "A website estimate depends on the number of distinct page types, the CMS and any lead or payment integrations."
+      },
+      {
+        "title": "How Long Does MVP Development Take?",
+        "text": "A focused MVP typically ships in 4 to 10 weeks. Discovery helps establish the first scope and the work it depends on."
+      }
+    ]
+  },
+  "/security-and-compliance": {
+    "title": "Mobile App Security",
+    "heading": "Software Development Security Practices",
+    "intro": "We plan secure software development lifecycle checks around your release workflow and application risks.",
+    "details": "Decide which access control and audit logs your operators need to review before connecting sensitive systems.",
+    "sections": [
+      "Secure AI Development",
+      "Data Privacy in AI Automation"
+    ],
+    "cards": [
+      {
+        "title": "App Security Checklist",
+        "text": "Review authentication, permission checks, local data and API traffic before release."
+      },
+      {
+        "title": "Cloud Security Tips",
+        "text": "Clarify who can access environments and how credentials, logs and backups are handled."
+      },
+      {
+        "title": "Secure API Integration",
+        "text": "Define which identities can call each integration and how errors are investigated."
+      }
+    ]
+  },
+  "/ip-protection": {
+    "title": "IP Protection in Software Development",
+    "heading": "Source Code Ownership",
+    "intro": "Plan code handover after development around repositories, deployment notes and the access your team needs to operate the product.",
+    "details": "Discuss source code escrow during contracting if it is a requirement for your project.",
+    "sections": [
+      "NDA for Software Development",
+      "IP Ownership in Outsourced Software Development"
+    ],
+    "cards": [
+      {
+        "title": "Protect Ideas When Outsourcing Development",
+        "text": "Share sensitive materials after agreeing on confidentiality terms and access."
+      },
+      {
+        "title": "Software Development Contract IP",
+        "text": "Document deliverables, pre-existing components and ownership terms with your contract owners."
+      },
+      {
+        "title": "Who Owns Outsourced Software Code",
+        "text": "Rhinon Labs hands over the agreed source code and project artifacts under the signed agreement."
+      }
+    ]
+  },
+  "/gdpr-compliance": {
+    "title": "Planning GDPR Compliant Software Development",
+    "heading": "GDPR Compliance for Custom Software",
+    "intro": "Plan cookie consent implementation with the team responsible for your privacy requirements.",
+    "details": "Bring the decisions from your GDPR compliance consulting team into discovery so engineers can scope the required controls.",
+    "sections": [
+      "GDPR Data Processing Agreement",
+      "Privacy by Design in Software"
+    ],
+    "cards": [
+      {
+        "title": "Planning GDPR Compliant AI Automation",
+        "text": "List the workflow, data sources, model access and retention choices your privacy team wants reviewed."
+      },
+      {
+        "title": "GDPR Checklist for Software Projects",
+        "text": "Record data sources, permissions, vendors and the people who own approvals for each change."
+      },
+      {
+        "title": "Data Protection in Software Development",
+        "text": "Define access, retention and removal behavior in the product and the systems connected to it."
+      }
+    ]
+  },
+  "/hipaa-compliance": {
+    "title": "HIPAA Compliance for Software Development",
+    "heading": "Planning HIPAA Compliant Software Development",
+    "intro": "Budget for the technical work in your project when discussing HIPAA compliance cost for software. The agreed scope determines which controls engineers implement and test.",
+    "details": "If your team is evaluating HIPAA compliant cloud hosting for apps, bring their hosting and operational requirements into the architecture review.",
+    "sections": [
+      "Planning HIPAA Compliant App Development",
+      "Evaluating HIPAA Compliant AI Tools"
+    ],
+    "cards": [
+      {
+        "title": "HIPAA Compliance Checklist Software",
+        "text": "Ask your compliance owner what evidence is needed and agree on who will produce it."
+      },
+      {
+        "title": "HIPAA Technical Safeguards Software",
+        "text": "Turn your team's agreed safeguards into access rules, event records and testable application behavior."
+      },
+      {
+        "title": "PHI Data Security in Apps",
+        "text": "With your compliance team, identify where sensitive data moves and how that data will be protected."
+      }
+    ]
+  },
+  "/company/team": {
+    "title": "AI Software Developers",
+    "heading": "Hire Dedicated Developers in India",
+    "intro": "Our startup software team works on product engineering, AI automation and the tools your operations teams use.",
+    "details": "Read our About page for the story behind the company and the founders of Rhinon Labs.",
+    "sections": [
+      "Rhinon Labs Team",
+      "Software Development Team India"
+    ],
+    "cards": [
+      {
+        "title": "Meet Our Software Engineers",
+        "text": "Bring a product workflow and discuss how our engineers would scope and test it."
+      },
+      {
+        "title": "AI Automation Engineers",
+        "text": "Work with engineers who design model evaluations, integration code and human approval steps."
+      },
+      {
+        "title": "Product Engineering Team",
+        "text": "Talk to the team about a complete build or a defined engineering workstream."
+      }
+    ]
+  },
+  "/get-a-proposal": {
+    "title": "Software Development Cost Estimate",
+    "heading": "Software Development Proposal",
+    "intro": "If you have a request for proposal software development brief, include what users are trying to do, existing systems and any launch deadline.",
+    "details": "Your software project estimate starts with the smallest useful milestone and a list of the decisions that affect scope.",
+    "sections": [
+      "Request a Software Proposal",
+      "AI Automation Proposal"
+    ],
+    "cards": [
+      {
+        "title": "Get a Software Quote",
+        "text": "Share the outcome, who needs it and any existing screens or workflows we should review."
+      },
+      {
+        "title": "Custom Software Quote",
+        "text": "List integrations, data migration needs and who approves the release."
+      },
+      {
+        "title": "MVP Development Quote",
+        "text": "Pick one workflow your first users can test and describe what success would look like."
+      }
+    ]
+  },
+  "/book-a-discovery-call": {
+    "title": "Book a Software Consultation",
+    "heading": "Free Discovery Call Software",
+    "intro": "A startup tech consultation can cover what to build first, which integration to test or where automation might remove repeated work.",
+    "details": "Use the scheduler to book an AI consultation or discuss a product scope with our engineering team.",
+    "sections": [
+      "AI Automation Consultation",
+      "Free Software Consultation"
+    ],
+    "cards": [
+      {
+        "title": "Schedule a Discovery Call",
+        "text": "Choose a time and add a short description of the workflow you want to discuss."
+      },
+      {
+        "title": "Talk to a Software Development Expert",
+        "text": "Bring the decisions you need to make about your first milestone, stack or integration."
+      },
+      {
+        "title": "Workflow Audit Consultation",
+        "text": "Walk through a representative example and identify who handles exceptions."
+      }
+    ]
+  },
+  "/company/careers": {
+    "title": "Careers At Rhinon Labs",
+    "heading": "Software Developer Jobs in India",
+    "intro": "Explore the kinds of work our teams take on if you are considering automation engineer jobs or product engineering roles.",
+    "details": "If you are looking for AI developer jobs, share work you can discuss and describe your own contribution.",
+    "sections": [
+      "AI Engineer Careers",
+      "Join a Software Startup Team"
+    ],
+    "cards": [
+      {
+        "title": "Remote Software Engineer Jobs India",
+        "text": "Review current openings for location and remote work details."
+      },
+      {
+        "title": "Product Engineer Jobs",
+        "text": "Show a product decision you helped shape or a user-facing feature you helped ship."
+      },
+      {
+        "title": "Software Engineering Careers",
+        "text": "Tell us what system you worked on, what you owned and what you learned from operating it."
+      }
+    ]
+  }
+}

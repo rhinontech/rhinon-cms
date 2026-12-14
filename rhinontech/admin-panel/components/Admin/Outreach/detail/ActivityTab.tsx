@@ -5,6 +5,7 @@ import { TbActivity, TbMail, TbMessage, TbSparkles, TbX, TbChevronDown } from "r
 import { apiFetch } from "@/lib/api";
 import { Skeleton } from "@/components/ui/skeleton";
 import { EmptyState } from "../shared/EmptyState";
+import { EmailFrame } from "../shared/EmailFrame";
 import { cn } from "@/lib/utils";
 
 interface Activity {
@@ -82,17 +83,17 @@ export function ActivityTab({
                   </span>
                   <div className="min-w-0 flex-1">
                     <p className="text-sm text-foreground">
-                      {a.lead && <span className="font-bold">{a.lead.name}</span>}
+                      {a.lead && <span className="font-semibold">{a.lead.name}</span>}
                       {a.lead?.company && <span className="text-muted-foreground"> ({a.lead.company})</span>}
                       {a.lead && " — "}
                       {a.content}
                     </p>
                     <div className="mt-0.5 flex items-center gap-2">
-                      <p className="text-[11px] text-muted-foreground">{new Date(a.timestamp).toLocaleString()}</p>
+                      <p className="text-2xs text-muted-foreground">{new Date(a.timestamp).toLocaleString()}</p>
                       {isReply && (
                         <button
                           onClick={() => setExpandedId(expanded ? null : a.id)}
-                          className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-emerald-600 dark:text-emerald-300 hover:underline"
+                          className="inline-flex items-center gap-0.5 text-2xs font-semibold text-emerald-600 dark:text-emerald-300 hover:underline"
                         >
                           {expanded ? "Hide reply" : "View reply"}
                           <TbChevronDown size={12} className={cn("transition-transform", expanded && "rotate-180")} />
@@ -102,10 +103,10 @@ export function ActivityTab({
                   </div>
                 </div>
                 {isReply && expanded && (
-                  <div
-                    className="prose prose-sm mt-3 ml-10 max-w-none rounded-lg border border-emerald-100 dark:border-emerald-400/20 bg-emerald-50/30 dark:bg-emerald-400/10 p-3 text-sm text-foreground [&_*]:!my-1"
-                    dangerouslySetInnerHTML={{ __html: a.generatedContent! }}
-                  />
+                  // A reply is mail from outside: it renders in the same script-free sandbox as the Inbox.
+                  <div className="mt-3 ml-10 overflow-hidden rounded-lg border border-emerald-100 dark:border-emerald-400/20">
+                    <EmailFrame html={a.generatedContent ?? ""} title="Reply" />
+                  </div>
                 )}
               </div>
             );

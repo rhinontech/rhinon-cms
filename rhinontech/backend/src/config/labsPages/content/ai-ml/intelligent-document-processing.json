@@ -1,0 +1,340 @@
+{
+  "n": 112,
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "intelligent-document-processing",
+  "nav": "Intelligent Document Processing",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Intelligent Document Processing Software | Rhinon Labs",
+    "metaDesc": "Document pipelines that classify, extract and validate invoices, forms and contracts, send low-confidence fields to a review queue and post to your ERP."
+  },
+  "hero": {
+    "title": "Intelligent Document Processing Services for Invoices, Forms and Contracts",
+    "intro": "Your team opens a PDF, reads a number and types it into another system. They do it hundreds of times a week. We build a pipeline that takes in documents, sorts them and pulls out the fields you need. It checks them against your records and posts them. Unsure fields go to a person first.",
+    "ctaLabel": "Plan My Document Pipeline",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Checked against your data",
+        "text": "Extracted vendor, PO and job numbers are matched to your master records before posting."
+      },
+      {
+        "title": "Review only what is unsure",
+        "text": "Fields below a confidence threshold go to a review queue, the rest flow through."
+      },
+      {
+        "title": "Every field traceable",
+        "text": "Each value links to the spot on the page it came from."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get document intake from email and uploads, plus sorting and field extraction. You also get checks, a review queue and posting into your accounting, ERP or project system."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Finance, operations and project teams that key in data from invoices, delivery tickets, forms or contracts. Also SaaS vendors adding document upload to their product."
+    },
+    {
+      "title": "Timeline",
+      "text": "One or two document types, a review queue and one posting target usually ship in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "You get a tech lead, a backend engineer, an AI engineer and a frontend engineer. They cover intake, extraction and the review screen."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the pipeline code, prompts, rules, test documents and the cloud storage that holds your files."
+    },
+    {
+      "title": "Integrations",
+      "text": "QuickBooks, Xero, NetSuite, Procore, Google Drive, SharePoint, Outlook and Gmail, or your own database through an API."
+    }
+  ],
+  "overview": {
+    "title": "Intelligent Document Processing for Small Business Back Offices",
+    "paragraphs": [
+      "A small finance team does not need an enterprise capture suite with a six-month rollout. It needs the invoices arriving in the AP inbox to show up as draft bills with the vendor, amounts, tax and PO already filled in. Intelligent document processing for small business works best when it starts with the one document type that eats the most hours.",
+      "Intelligent document processing with AI has changed what is practical. Older template-based tools broke every time a vendor changed their layout. Vision-capable language models read a new layout without a template, and OCR services such as Textract handle scans and tables. We combine both, then validate every field against your own records.",
+      "When you compare the best intelligent document processing solutions, look past the model to the review screen. Reviewers should see the document on the left, the extracted fields on the right, and the uncertain ones highlighted. One click confirms a field. A correction is saved as a new test case.",
+      "Finance and operations teams still re-key invoices, onboarding forms and contract terms by hand, and the errors only surface when a payment goes to the wrong account or a renewal date is missed. Intelligent document processing replaces the typing, not the checking. We build pipelines that classify each file, extract fields, validate them against purchase orders or master data, and send low-confidence fields to a review screen where a person corrects them before anything posts."
+    ],
+    "callout": {
+      "title": "Drowning in invoices and forms?",
+      "text": "Book a call with a sample batch of your documents and we will show what extraction and validation could look like.",
+      "cta": "Send us a sample"
+    }
+  },
+  "workflow": {
+    "title": "What happens to a document after it arrives",
+    "steps": [
+      {
+        "title": "Ingest",
+        "text": "Documents arrive from a shared inbox, an upload form, a scanner folder or an API."
+      },
+      {
+        "title": "Classify and extract",
+        "text": "The system identifies the document type and extracts its fields with page references."
+      },
+      {
+        "title": "Validate",
+        "text": "Values are checked against vendor lists, open POs, job numbers and arithmetic rules."
+      },
+      {
+        "title": "Review and post",
+        "text": "Uncertain fields go to a person. Approved records post to your system with a link to the source file."
+      }
+    ],
+    "banner": {
+      "text": "Send us twenty real documents of one type. We will show you what extraction gets right.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Intelligent Document Processing Tools We Build and Connect",
+    "items": [
+      {
+        "title": "An Intelligent Document Processing Workflow With a Review Queue",
+        "text": "Intake, classification, extraction, validation and posting as one tracked pipeline. Each document has a status, a history and a reviewer, so nothing disappears between steps."
+      },
+      {
+        "title": "Intelligent Document Processing Cost per Document Type",
+        "text": "We price and measure per document type, because an invoice and a 40-page contract are different problems. After launch, a dashboard shows processing cost and review time per type."
+      },
+      {
+        "title": "Intelligent Document Processing Examples: Invoices, Submittals and Intake Forms",
+        "text": "Vendor invoices with line items, construction submittals and delivery tickets, insurance certificates, and patient intake forms for HealthTech products. Each gets its own field schema and validation rules."
+      },
+      {
+        "title": "Three-Way Match for Accounts Payable",
+        "text": "Compare invoice lines against purchase orders and receiving records. Mismatches over your tolerance are flagged with the reason before a bill is created."
+      },
+      {
+        "title": "Contract Clause Extraction",
+        "text": "Pull parties, dates, renewal terms, payment terms and liability caps from contracts into a searchable table. Reviewers confirm each clause against the highlighted text."
+      },
+      {
+        "title": "Document Upload Inside Your Product",
+        "text": "For SaaS vendors: an upload flow that turns a customer's document into structured records in your app, with a confirmation screen before anything is saved."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Keeps a Document Pipeline Running After Launch",
+    "items": [
+      {
+        "title": "Validation beats confidence scores",
+        "text": "A matching PO number tells you more than a model's confidence. We check every field we can against your data."
+      },
+      {
+        "title": "Test sets from your documents",
+        "text": "We measure extraction on your real files, including the blurry and handwritten ones."
+      },
+      {
+        "title": "Corrections feed back",
+        "text": "Every reviewer correction becomes a test case for the next prompt change."
+      },
+      {
+        "title": "Files stay in your cloud",
+        "text": "Documents are stored encrypted in your storage, with access logged."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Document sampling",
+      "text": "Collect a representative sample of each document type, including the bad scans.",
+      "deliverable": "Document inventory and field list"
+    },
+    {
+      "title": "Extraction test",
+      "text": "Run OCR and model extraction on the sample and measure field-level results.",
+      "deliverable": "Extraction baseline per field"
+    },
+    {
+      "title": "Pipeline build",
+      "text": "Intake, extraction, validation rules, review screen and posting integration.",
+      "deliverable": "Pipeline on staging"
+    },
+    {
+      "title": "Parallel run",
+      "text": "Process live documents alongside your current manual process and compare.",
+      "deliverable": "Parallel run report"
+    },
+    {
+      "title": "Cutover and support",
+      "text": "Switch to the pipeline as primary, monitor review rates and tune.",
+      "deliverable": "Production pipeline and monitoring dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Amazon Textract"
+    },
+    {
+      "name": "Google Document AI"
+    },
+    {
+      "name": "Azure AI Document Intelligence"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Amazon S3"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Next.js"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "Professional services"
+  ],
+  "pricing": {
+    "title": "What document processing costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each document type with its intake, validation and posting target is scoped as one automation.",
+    "paragraphs": [
+      "A single clean document type posting to one system sits at the lower end. Multi-page documents, handwriting, line-item matching or several posting targets push it higher.",
+      "Per-page running costs come from OCR services and model tokens. We estimate them from your monthly volume during discovery."
+    ],
+    "factors": [
+      {
+        "title": "Document variety",
+        "text": "More layouts and vendors mean more test documents and rules."
+      },
+      {
+        "title": "Scan quality",
+        "text": "Phone photos and handwriting need more OCR work and review."
+      },
+      {
+        "title": "Validation depth",
+        "text": "Three-way matching and job costing checks take more integration."
+      },
+      {
+        "title": "Posting targets",
+        "text": "Each ERP, accounting or project system adds integration and testing."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need templates for each vendor layout?",
+      "a": "No. Vision-capable models and modern OCR read new layouts without templates. We still test on your real vendors and add rules for any that cause trouble."
+    },
+    {
+      "q": "What happens when extraction is wrong?",
+      "a": "Validation rules and confidence thresholds route doubtful fields to a reviewer before posting. Each correction is saved as a test case."
+    },
+    {
+      "q": "How should we compare document processing tools?",
+      "a": "Test them on your own documents and count the fields a person still has to fix. Also check whether the tool validates against your records and posts into your systems, since that is where manual work tends to remain."
+    },
+    {
+      "q": "Can it handle handwritten forms?",
+      "a": "Often, but quality varies with handwriting and scan quality. We measure it on your sample during discovery and set review rules to match."
+    },
+    {
+      "q": "Where are our documents stored?",
+      "a": "In your cloud storage, encrypted at rest and in transit, with access logged. Retention rules are set by you."
+    },
+    {
+      "q": "Can we start with just invoices?",
+      "a": "Yes. Starting with one high-volume type is the fastest way to see value, and the pipeline is built to add types later."
+    }
+  ],
+  "relatedSlugs": [
+    "document-intelligence",
+    "operations-automation",
+    "ai-email-assistant",
+    "crm-tool-integration"
+  ],
+  "finalCta": {
+    "title": "Stop retyping the same documents",
+    "text": "Pick the document type your team types up most. Send a sample and we will measure extraction on it.",
+    "bullets": [
+      "Extraction measured on your real files",
+      "Review queue for uncertain fields only",
+      "Pipeline, prompts and files in your accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Intelligent Document Processing: Templates and OCR Tools or a Custom Pipeline",
+    "intro": "Template-based OCR works until layouts change; this compares it with a pipeline built around your documents.",
+    "columns": [
+      "On",
+      "Template-based OCR tool",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-page fees that rise with volume",
+        "Fixed price for the document types and fields agreed"
+      ],
+      [
+        "New layouts",
+        "Each new supplier format needs a new template",
+        "Extraction handles layout variation without per-vendor templates"
+      ],
+      [
+        "Validation",
+        "Fields are read but rarely checked against your data",
+        "Checks against POs, vendor records and tax rules before posting"
+      ],
+      [
+        "Low-confidence fields",
+        "Wrong values pass through silently",
+        "Routed to a review screen with the source image beside the field"
+      ],
+      [
+        "Downstream systems",
+        "CSV export you import by hand",
+        "Direct write to your accounting, ERP or CRM through APIs"
+      ],
+      [
+        "Ownership",
+        "Documents processed on the vendor's platform",
+        "Runs in your cloud account; you own code and extracted data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Document audit",
+      "text": "We sample your real files, measure how varied they are and write the extraction scope and estimate.",
+      "bestFor": "Teams unsure how messy their documents are",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price extraction pipeline",
+      "text": "Classify, extract, validate and review screens for the document types you name, built to a fixed scope.",
+      "bestFor": "Finance or ops teams with a clear volume problem",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour add new document types and downstream integrations over time.",
+      "bestFor": "Companies with many document sources",
+      "featured": false
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "n": 123,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "anthropic-claude-integration-services",
+  "nav": "Anthropic Claude Integration",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "Anthropic Claude Integration Services | Rhinon Labs",
+    "metaDesc": "We build on Claude: tool-using agents, long-document analysis and coding assistants, via the Anthropic API, Amazon Bedrock or Vertex AI, with approval gates."
+  },
+  "hero": {
+    "title": "Anthropic Claude Development Company for Agents and Document Work",
+    "intro": "Claude reads long documents well and follows detailed instructions. It can also use tools across many steps. We build production features on it. These include agents that act in your systems and pause for approval, contract and report review, and support drafting. We run them through the Anthropic API, Amazon Bedrock or Google Vertex AI.",
+    "ctaLabel": "Talk Through Claude Use Cases",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Tool use done properly",
+        "text": "Typed tool schemas, validated arguments and a human gate before any important write."
+      },
+      {
+        "title": "Cost under control",
+        "text": "Prompt caching, batch jobs and model tiering keep token spend predictable."
+      },
+      {
+        "title": "Deploy where your data lives",
+        "text": "Anthropic API, Amazon Bedrock or Vertex AI, chosen by your cloud and data terms."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Claude feature or agent running in production. Prompts and tool settings sit in version control. You also get a test set, a log of every call and a cost dashboard."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Software companies and SMBs building on Claude. Typical Anthropic Claude use cases include contract review, support drafting, data extraction and code help."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused Claude feature typically ships in 4 to 10 weeks. A prototype on your own data is usually ready for review in two weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer who owns prompts, tools and testing, and a full-stack developer for the integration and screens. A tech lead reviews design and cost."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, test sets, repositories and the API or cloud accounts. We use your keys, not ours."
+    },
+    {
+      "title": "Model access",
+      "text": "We use the Anthropic API directly. Or we use Claude through Amazon Bedrock or Google Vertex AI, so it stays in your cloud account, region and billing."
+    }
+  ],
+  "overview": {
+    "title": "Anthropic Claude Consulting: When Claude Is the Right Choice",
+    "paragraphs": [
+      "Claude tends to do well on tasks with long inputs and careful instructions: reading a 200-page tender and listing the obligations, comparing a contract against your playbook, or running a ten-step support resolution with tool calls in between. Its tiers let you route work by difficulty, with Haiku for high-volume classification and Sonnet or Opus for harder reasoning. It is also the origin of the Model Context Protocol, so connecting it to your tools through MCP servers is well supported.",
+      "It is not the right fit for everything. Anthropic does not offer its own embedding model, so retrieval uses a separate embedding provider such as Voyage AI or OpenAI. It does not generate images. Rate limits depend on your usage tier, which matters for bursty workloads. We test Claude against OpenAI and Gemini on a sample of your real tasks before you commit, and we keep the integration behind an interface so a model swap is a configuration change.",
+      "Teams often start with Claude in a chat window, then try to wire it into a product with a single long prompt. It works until the document is 300 pages or the task needs five tool calls in order. We build the structured version: a system prompt split by job, tool definitions with typed inputs, long documents chunked or cached, and an evaluation set that tells you whether a new Claude release helped or broke your flow."
+    ],
+    "callout": {
+      "title": "Prompt too long to maintain?",
+      "text": "Book a call and we will review your Claude prompts, tools and test cases.",
+      "cta": "Review My Prompts"
+    }
+  },
+  "workflow": {
+    "title": "How a Claude Agent Runs a Task",
+    "steps": [
+      {
+        "title": "Receive the task",
+        "text": "A ticket, document or chat message arrives with the user's permissions attached."
+      },
+      {
+        "title": "Gather context",
+        "text": "Claude calls read-only tools to fetch records, documents or search results it needs."
+      },
+      {
+        "title": "Propose the action",
+        "text": "It drafts the reply, update or decision and the exact tool call it wants to make."
+      },
+      {
+        "title": "Approve and execute",
+        "text": "A person confirms important writes, the action runs, and the full trace is logged."
+      }
+    ],
+    "banner": {
+      "text": "Bring five real examples of the task. We will run them through Claude and show you the output and the cost.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Anthropic Claude Integration for Business Workflows",
+    "items": [
+      {
+        "title": "Anthropic Claude AI Agents With Approval Gates",
+        "text": "Agents built with Claude tool use or the Claude Agent SDK that read from your CRM, help desk or database and propose actions. Writes such as refunds, record updates or outbound emails pause for a person to confirm."
+      },
+      {
+        "title": "Anthropic Claude Integration Cost and Token Planning",
+        "text": "We model cost per task from real samples, then cut it with prompt caching for repeated context, the Message Batches API for overnight jobs and routing simple work to smaller models."
+      },
+      {
+        "title": "Anthropic Claude Data Privacy and Deployment Options",
+        "text": "We choose between the Anthropic API, Amazon Bedrock and Vertex AI based on where your data may go, add redaction for sensitive fields and keep logs in your account."
+      },
+      {
+        "title": "Long-Document Analysis",
+        "text": "Contract, tender, policy and report analysis that returns structured fields with quotes from the source, so reviewers can check each answer against the page it came from."
+      },
+      {
+        "title": "MCP Servers for Your Tools",
+        "text": "Model Context Protocol servers that expose your internal APIs and data to Claude Desktop, Claude Code or your own agents, with scoped permissions per user."
+      },
+      {
+        "title": "Claude in Your Product",
+        "text": "Anthropic Claude solutions embedded in your SaaS: drafted replies, summaries, natural-language search and assistants, streamed into your UI with usage limits per customer."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Changes When You Build on Claude",
+    "items": [
+      {
+        "title": "Evaluation before launch",
+        "text": "Every feature has a test set of real inputs with expected outputs, run on each prompt or model change."
+      },
+      {
+        "title": "Structured outputs",
+        "text": "Responses are validated against schemas, and failures are retried or routed to a person instead of reaching users."
+      },
+      {
+        "title": "Everything is logged",
+        "text": "Inputs, tool calls, outputs, approvals and token counts are stored for review and cost tracking."
+      },
+      {
+        "title": "Provider-portable code",
+        "text": "Model calls sit behind one interface, so you can move between Claude, OpenAI or Gemini without a rewrite."
+      },
+      {
+        "title": "Monitoring after launch",
+        "text": "We watch output quality, latency and spend, and flag drift when Anthropic releases new model versions."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We collect sample tasks, define success criteria and compare Claude with alternatives on your data.",
+      "deliverable": "Model comparison and fixed estimate"
+    },
+    {
+      "title": "Prototype",
+      "text": "We build the prompt, tools and a thin UI around your real data.",
+      "deliverable": "Working prototype on staging"
+    },
+    {
+      "title": "Build",
+      "text": "We add integrations, approval gates, logging and error handling.",
+      "deliverable": "Production-ready feature, demoed weekly"
+    },
+    {
+      "title": "Evaluate",
+      "text": "We run the evaluation set and tune prompts, caching and model routing.",
+      "deliverable": "Evaluation and cost report"
+    },
+    {
+      "title": "Launch and monitor",
+      "text": "We release, monitor quality and spend, and maintain prompts as models change.",
+      "deliverable": "Production release and monitoring dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Anthropic API"
+    },
+    {
+      "name": "Claude Agent SDK"
+    },
+    {
+      "name": "Model Context Protocol"
+    },
+    {
+      "name": "Amazon Bedrock"
+    },
+    {
+      "name": "Google Vertex AI"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Legal"
+  ],
+  "pricing": {
+    "title": "What Drives the Cost of a Claude Build",
+    "range": "",
+    "intro": "There are two costs: the build, priced as a fixed scope, and running costs, which are tokens and hosting.",
+    "paragraphs": [
+      "Token spend depends on input length, output length and which tier you use. Long documents processed repeatedly are where prompt caching pays off most. We give you a per-task cost estimate from real samples before the build, and a dashboard that tracks it after launch."
+    ],
+    "factors": [
+      {
+        "title": "Model tier",
+        "text": "Opus costs more per token than Sonnet, which costs more than Haiku. We route each step to the smallest model that passes the evaluation set."
+      },
+      {
+        "title": "Context size",
+        "text": "Sending long documents or large histories on every call drives input tokens. Caching and retrieval reduce that."
+      },
+      {
+        "title": "Tool and integration count",
+        "text": "Each system the agent reads from or writes to adds build and testing work."
+      },
+      {
+        "title": "Hosting route",
+        "text": "The Anthropic API, Bedrock and Vertex AI have different pricing, quotas and billing, which we compare for your volume."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Does Anthropic train on our data?",
+      "a": "Under Anthropic's commercial terms, API inputs and outputs are not used to train models by default. Retention and terms can change, so we confirm the current policy for your account. If you need data to stay in your cloud, we use Claude through Bedrock or Vertex AI."
+    },
+    {
+      "q": "Should we use Claude or GPT?",
+      "a": "It depends on the task, so we test both on your samples. Claude often does well on long documents and multi-step tool use, while OpenAI has a broader set of built-in tools such as embeddings and image generation. We often use both in one system."
+    },
+    {
+      "q": "Can Claude take actions in our systems?",
+      "a": "Yes, through tool use. We define each tool with a strict schema and permission checks, and important writes wait for a person to approve them."
+    },
+    {
+      "q": "How do you handle Claude model updates?",
+      "a": "We pin model versions and rerun the evaluation set before moving to a new one. That way a model update is a tested change, not a surprise in production."
+    },
+    {
+      "q": "Can we use Claude through our AWS account?",
+      "a": "Yes. Claude is available on Amazon Bedrock, which keeps billing, IAM and region choice inside your AWS setup."
+    }
+  ],
+  "relatedSlugs": [
+    "openai-consulting-services",
+    "amazon-bedrock-development-services",
+    "google-gemini-integration-services"
+  ],
+  "finalCta": {
+    "title": "Test Claude on Your Real Tasks",
+    "text": "Start with five sample tasks. We will show you Claude's output, a comparison with alternatives and the cost per task.",
+    "bullets": [
+      "Side-by-side results on your own data",
+      "Per-task cost estimate before you build",
+      "NDA signed before we look at anything"
+    ]
+  },
+  "matrix": {
+    "title": "Structured Claude integration vs one long prompt",
+    "intro": "How the feature behaves on the hundredth edge case.",
+    "columns": [
+      "On",
+      "Single long prompt",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Structure",
+        "One giant prompt nobody dares edit",
+        "Prompts split by task, versioned in your repo"
+      ],
+      [
+        "Tools",
+        "Free-text instructions to call things",
+        "Typed tool definitions, validated inputs and outputs"
+      ],
+      [
+        "Long documents",
+        "Pasted whole, cost climbs",
+        "Chunking and prompt caching where it pays off"
+      ],
+      [
+        "Model upgrades",
+        "Swap the model and hope",
+        "Evaluation set compares old and new before switching"
+      ],
+      [
+        "Oversight",
+        "Output goes straight to the user",
+        "Approval step before writes, full request logging"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to pick the tasks Claude should handle, draft tool schemas and score a sample set.",
+      "bestFor": "Teams deciding whether Claude is the right model.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the Claude integration, tools, evaluation set and logging against a fixed scope.",
+      "bestFor": "Products adding a document or agent feature.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who maintain prompts, add tools and test each new model release.",
+      "bestFor": "Teams with several Claude features live.",
+      "featured": false
+    }
+  ]
+}

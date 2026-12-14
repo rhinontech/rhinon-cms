@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Search } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 import type { CaseStudy } from "@/lib/api";
@@ -11,19 +12,19 @@ import SchedulerModal from "@/components/Common/CTA/SchedulerModal";
 const FALLBACK_COVER = "/images/background/q3lzdr4u88731.jpg";
 
 const fadeUpVariant: Variants = {
-  hidden: { opacity: 0, y: 30 },
+  hidden: { opacity: 0.9, y: 8 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] },
   },
 };
 
 const staggerContainer: Variants = {
-  hidden: { opacity: 0 },
+  hidden: { opacity: 0.9 },
   visible: {
     opacity: 1,
-    transition: { staggerChildren: 0.15 },
+    transition: { staggerChildren: 0.1 },
   },
 };
 
@@ -85,17 +86,37 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
               Works
             </span>
           </motion.h1>
-          <motion.p variants={fadeUpVariant} className="text-white/70 sm:text-lg max-w-2xl mx-auto mb-6 px-4">
+          <motion.p variants={fadeUpVariant} className="text-white/85 sm:text-lg max-w-2xl mx-auto mb-5 px-4 leading-relaxed">
             Mission-critical digital platforms for forward-thinking enterprises — scalable, high-performance tools
             that drive business growth.
           </motion.p>
-          <motion.p variants={fadeUpVariant} className="text-white/50 text-sm max-w-xl mx-auto mb-8 px-4 leading-relaxed">
-            Every project below was built from scratch by our team — no templates, no off-the-shelf platforms. We work
-            directly with founders and ops leads to scope, design and ship internal tools, SaaS products and client
-            portals. These are real products used by real teams every day: FurrCircle (a pet-parent app on iOS and
-            Android), SR Fitout (a Bengaluru interiors studio&apos;s client portal and admin dashboard), and Apexis Pro
-            (a construction SaaS managing drawings, snag tracking and handover across sites).
-          </motion.p>
+          <motion.div variants={fadeUpVariant} className="max-w-2xl mx-auto mb-8 px-4 space-y-4">
+            <p className="text-white/70 text-sm sm:text-[15px] leading-relaxed">
+              Every project below was built from scratch by our team — no templates, no off-the-shelf platforms. We work
+              directly with founders and ops leads to scope, design and ship internal tools, SaaS products and client
+              portals. These real products used by real teams every day:
+            </p>
+            <div className="rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-md divide-y divide-white/5 text-left shadow-[inset_0_1px_1px_rgba(207,231,255,0.12)]">
+              <div className="flex items-start sm:items-center gap-3 px-5 py-3.5">
+                <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]" />
+                <p className="text-xs sm:text-[13px] text-white/70 leading-relaxed">
+                  <strong className="text-white font-semibold">FurrCircle</strong> — A pet-parent app on iOS and Android.
+                </p>
+              </div>
+              <div className="flex items-start sm:items-center gap-3 px-5 py-3.5">
+                <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)]" />
+                <p className="text-xs sm:text-[13px] text-white/70 leading-relaxed">
+                  <strong className="text-white font-semibold">SR Fitout</strong> — A Bengaluru interiors studio&apos;s client portal and admin dashboard.
+                </p>
+              </div>
+              <div className="flex items-start sm:items-center gap-3 px-5 py-3.5">
+                <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
+                <p className="text-xs sm:text-[13px] text-white/70 leading-relaxed">
+                  <strong className="text-white font-semibold">Apexis Pro</strong> — A construction SaaS managing drawings, snag tracking and handover across sites.
+                </p>
+              </div>
+            </div>
+          </motion.div>
           <motion.div variants={fadeUpVariant}>
             <Button
               onClick={() => setIsSchedulerOpen(true)}
@@ -112,7 +133,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
           <div className="w-full max-w-[1200px] mx-auto px-6 mb-20 relative z-10">
             <h2 className="text-2xl font-medium text-white mb-8 border-b border-white/5 pb-4">Recent Work</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {recentCaseStudies.map((cs) => {
+              {recentCaseStudies.map((cs, idx) => {
                 const cover = cs.image || cs.images?.[0] || FALLBACK_COVER;
                 return (
                   <Link
@@ -121,15 +142,20 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                     className="group flex flex-col rounded-[20px] border border-border/7 bg-background/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-white/20 transition-all duration-300"
                   >
                     <div className="aspect-[21/9] overflow-hidden relative bg-white/5">
-                      <img
+                      <Image
                         src={cover}
                         alt={cs.title}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                        loading="lazy"
+                        fill
+                        priority={idx === 0}
+                        fetchPriority={idx === 0 ? "high" : "auto"}
+                        loading={idx === 0 ? "eager" : "lazy"}
+                        sizes="(min-width: 1024px) 580px, 100vw"
+                        quality={85}
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80 pointer-events-none" />
                       {(cs.category || cs.industry) && (
-                        <div className="absolute top-4 left-4">
+                        <div className="absolute top-4 left-4 z-10">
                           <span className="px-2.5 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/10 text-[9px] font-black uppercase tracking-widest text-white/90">
                             {cs.category || cs.industry}
                           </span>
@@ -180,7 +206,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
 
           {displayedAll.length > 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {displayedAll.map((cs) => {
+              {displayedAll.map((cs, idx) => {
                 const cover = cs.image || cs.images?.[0] || FALLBACK_COVER;
                 return (
                   <Link
@@ -189,13 +215,17 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                     className="group flex flex-col rounded-[16px] border border-border/7 bg-background/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-white/20 transition-all duration-300"
                   >
                     <div className="aspect-[16/10] overflow-hidden relative bg-white/5">
-                      <img
+                      <Image
                         src={cover}
                         alt={cs.title}
-                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                        loading="lazy"
+                        fill
+                        sizes="(min-width: 1024px) 380px, (min-width: 768px) 50vw, 100vw"
+                        quality={85}
+                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        loading={idx < 3 ? "eager" : "lazy"}
+                        priority={idx < 2}
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80 pointer-events-none" />
                     </div>
                     <div className="p-6 flex flex-col flex-1">
                       {(cs.category || cs.industry) && (

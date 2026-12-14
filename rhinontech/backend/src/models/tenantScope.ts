@@ -86,6 +86,7 @@ import { Activity } from "./Activity";
 import { SavedView } from "./SavedView";
 import { Unsubscribe } from "./Unsubscribe";
 import { UsageCounter } from "./UsageCounter";
+import { ProductEvent } from "./ProductEvent";
 import { AuditLog } from "./AuditLog";
 import { DocsAccess } from "./DocsAccess";
 import { StartupIdea } from "./StartupIdea";
@@ -95,6 +96,7 @@ import { Deployment } from "./Deployment";
 import { PageView } from "./PageView";
 import { Visitor } from "./Visitor";
 import { DeviceToken } from "./DeviceToken";
+import { Sprint } from "./Sprint";
 
 /**
  * Every model whose rows belong to exactly one organization.
@@ -111,7 +113,7 @@ export const TENANT_MODELS: ModelStatic<any>[] = [
   JobOpening, Candidate, Interview, CompensationRevision,
   Task, Subtask, TaskComment, TaskTag, TaskDependency, TaskAttachment, TaskActivity, TimeEntry,
   Attendance, AttendanceRequest, AttendancePolicy,
-  Project, ProjectMember, ClientRequest, Team, TeamMember, WorkflowStatus, FieldDefinition,
+  Project, ProjectMember, ClientRequest, Team, TeamMember, WorkflowStatus, FieldDefinition, Sprint,
   Lead, Campaign, CampaignTemplate, CampaignActivity, ContactGroup, ContactGroupMember,
   LeaveType, LeaveBalance, LeaveRequest,
   ReviewCycle, ReviewGoal, ReviewSubmission,
@@ -123,7 +125,7 @@ export const TENANT_MODELS: ModelStatic<any>[] = [
   Page, PageShare, PageAttachment,
   Workflow, WorkflowEnrollment,
   Account, PipelineStage, Deal, Activity, SavedView,
-  Unsubscribe, UsageCounter, AuditLog, DocsAccess,
+  Unsubscribe, UsageCounter, ProductEvent, AuditLog, DocsAccess,
   StartupIdea, Deployment, BlogTopic, LeadFinderTarget,
   PageView, Visitor,
   Chatbot, ChatbotSource, ChatConversation, ChatMessage, ChatbotCampaign,

@@ -1,0 +1,332 @@
+{
+  "n": 146,
+  "type": "solution",
+  "category": "technologies",
+  "slug": "integrations",
+  "nav": "Integrations",
+  "menuGroup": "TECHNOLOGIES",
+  "seo": {
+    "metaTitle": "Integration List: HubSpot, Stripe, Zoho and More | Rhinon Labs",
+    "metaDesc": "Our integration list covers HubSpot, Zoho, Stripe, Razorpay, QuickBooks and WhatsApp Business, built as tested, monitored syncs for SaaS and SMB teams."
+  },
+  "hero": {
+    "title": "System Integration Firms Get Judged on Failure Handling. So Do We.",
+    "intro": "We connect the tools your business already pays for. That means CRM, billing, payments, accounting and messaging. Each link has field mappings you sign off. Failed messages retry on their own. You get a search log of every sync and an alert when records stop matching.",
+    "pillars": [
+      {
+        "title": "Mapped, not guessed",
+        "text": "Every field, status and ID mapping is written down before code."
+      },
+      {
+        "title": "Retries and replays",
+        "text": "Failed webhooks and API calls are retried and can be replayed from a log."
+      },
+      {
+        "title": "Owned by you",
+        "text": "Integration code runs in your cloud account, not a black-box connector."
+      }
+    ],
+    "ctaLabel": "Map My Integrations",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Working two-way or one-way syncs. You get a mapping document, a sync log screen, alerts and a runbook for each integration."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS products adding built-in integrations for customers. Also SMBs whose CRM, billing and accounting tools disagree with each other."
+    },
+    {
+      "title": "Timeline",
+      "text": "One integration usually takes days to a few weeks. A set of them fits in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A backend engineer owns the API work, including QuickBooks integration services where accounting is involved. A full-stack engineer builds the settings screens and sync log."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, credentials vault, logs and cloud account. OAuth tokens are encrypted at rest."
+    },
+    {
+      "title": "Platforms",
+      "text": "HubSpot, Zoho CRM and Books, Salesforce, Stripe, Razorpay, QuickBooks Online, Xero, WhatsApp Business Platform, Slack and Google Workspace."
+    }
+  ],
+  "overview": {
+    "title": "Business Tool Integrations That Survive Real Data",
+    "paragraphs": [
+      "Integrations break on edge cases: a deal with no contact, a refund partly applied, a customer renamed in one system but not the other, an API rate limit hit at month end. We start by pulling sample records from both sides and writing the mapping, including what wins when the two disagree. Then we build with idempotency keys so a retried webhook never creates a second invoice.",
+      "Off-the-shelf connectors like Zapier, Make or n8n fit simple one-way flows, and we use them where they do. Custom code fits when you need two-way sync, high volume or customer-facing settings inside your own product. WhatsApp Business integration is a common example: template approval, opt-in tracking and conversation windows need more care than a generic connector gives.",
+      "Integrations fail quietly. A webhook times out, a field changes from string to number, a rate limit hits during month end, and an invoice never reaches accounting. We build with failure first: idempotency keys so retries cannot double-post, queues that hold work during outages, dead-letter review for bad records and alerts that name the record. Field mappings are written down and signed off before code, so no one is surprised later."
+    ],
+    "callout": {
+      "title": "Syncs failing silently?",
+      "text": "Book a call and list the tools you connect. We will show where each one can break.",
+      "cta": "Check My Syncs"
+    }
+  },
+  "workflow": {
+    "title": "How We Build an Integration",
+    "steps": [
+      {
+        "title": "Sample and map",
+        "text": "Pull real records from both systems and agree field and status mappings."
+      },
+      {
+        "title": "Auth and sandbox",
+        "text": "Set up OAuth apps and sandbox accounts, with tokens stored encrypted."
+      },
+      {
+        "title": "Sync and webhooks",
+        "text": "Build the sync with idempotency, retries and rate limit handling."
+      },
+      {
+        "title": "Monitor",
+        "text": "Ship a sync log, mismatch reports and alerts to Slack or email."
+      }
+    ],
+    "banner": {
+      "text": "Two systems that never agree? Send us the pair and a few sample records.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "HubSpot Integration Services and More",
+    "items": [
+      {
+        "title": "Zoho Integration Services",
+        "text": "Zoho CRM, Books and Desk via their REST APIs, with handling for Zoho's data centre domains and per-module field names."
+      },
+      {
+        "title": "Stripe Integration Services",
+        "text": "Checkout, subscriptions, invoices and webhooks, with reconciliation reports so finance can match Stripe payouts to your records."
+      },
+      {
+        "title": "Razorpay Integration Development",
+        "text": "Payments, subscriptions, UPI and payment links for Indian customers, including webhook signature checks and settlement reports."
+      },
+      {
+        "title": "HubSpot Contact and Deal Sync",
+        "text": "Contacts, companies, deals and custom objects synced with your product data, using HubSpot's association API and property history."
+      },
+      {
+        "title": "QuickBooks Integration Services",
+        "text": "Invoices, payments and customers pushed to QuickBooks Online with tax codes and classes mapped, plus a queue for records that need an accountant's review."
+      },
+      {
+        "title": "Native Integrations for SaaS Products",
+        "text": "Settings screens, OAuth connect flows and per-customer sync status so your own users can connect their tools without a support ticket."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens When a Sync Quietly Fails",
+    "items": [
+      {
+        "title": "Idempotent writes",
+        "text": "Retries never duplicate invoices, contacts or payments."
+      },
+      {
+        "title": "Searchable sync log",
+        "text": "Support staff can see what synced, when, and why something failed."
+      },
+      {
+        "title": "Rate limit aware",
+        "text": "Calls are queued and backed off against each API's published limits."
+      },
+      {
+        "title": "Version tracking",
+        "text": "API version changes from vendors are tracked and tested before they bite."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "List systems, objects, direction of sync and who owns each record.",
+      "deliverable": "Integration inventory"
+    },
+    {
+      "title": "Mapping",
+      "text": "Field, status and ID mappings agreed with sample data.",
+      "deliverable": "Signed-off mapping sheet"
+    },
+    {
+      "title": "Build",
+      "text": "Sync services, webhooks and settings screens with weekly demos.",
+      "deliverable": "Staging integrations"
+    },
+    {
+      "title": "Test",
+      "text": "Edge cases replayed from real sample records.",
+      "deliverable": "Test log"
+    },
+    {
+      "title": "Launch",
+      "text": "Backfill, cutover and monitoring switched on.",
+      "deliverable": "Live sync and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS Lambda"
+    },
+    {
+      "name": "SQS"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "Stripe API"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "What an Integration Costs",
+    "range": "",
+    "intro": "Cost scales with direction of sync, data volume and how messy the source data is.",
+    "paragraphs": [
+      "A one-way push into a single tool is quick. Two-way sync with conflict rules, backfills of historic data and customer-facing settings take longer. We estimate per integration after mapping."
+    ],
+    "factors": [
+      {
+        "title": "Sync direction",
+        "text": "Two-way sync needs conflict rules and loop prevention."
+      },
+      {
+        "title": "Data cleanliness",
+        "text": "Duplicate or inconsistent records need clean-up rules first."
+      },
+      {
+        "title": "Volume",
+        "text": "High volumes need queues, batching and rate limit planning."
+      },
+      {
+        "title": "Customer-facing setup",
+        "text": "OAuth connect flows and settings screens add UI work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use Zapier or custom code?",
+      "a": "Use Zapier, Make or n8n for simple, low-volume flows. Choose custom code for two-way sync, high volume or integrations your customers configure."
+    },
+    {
+      "q": "What happens when an API changes?",
+      "a": "We pin API versions, watch vendor changelogs and test upgrades on staging before switching."
+    },
+    {
+      "q": "How are credentials stored?",
+      "a": "OAuth tokens and API keys are encrypted at rest in your database or secrets manager, never in code."
+    },
+    {
+      "q": "Can you backfill historic data?",
+      "a": "Yes. We run backfills in batches with a dry-run report first so you can check the mapping."
+    },
+    {
+      "q": "Do you support WhatsApp Business?",
+      "a": "Yes, through the WhatsApp Business Platform API, with template messages, opt-in tracking and the 24-hour service window handled."
+    }
+  ],
+  "relatedSlugs": [
+    "api-integration",
+    "automation-platforms",
+    "ai-models-platforms"
+  ],
+  "finalCta": {
+    "title": "Get Your Tools Talking to Each Other",
+    "text": "Name the systems and the records that need to match. We will map the sync and scope the work.",
+    "bullets": [
+      "Mappings agreed before code",
+      "Retries, replays and a sync log",
+      "Code and credentials in your account"
+    ]
+  },
+  "matrix": {
+    "title": "Engineered integrations vs ad hoc scripts and no-code chains",
+    "intro": "What happens when a sync fails at 2am.",
+    "columns": [
+      "On",
+      "Zapier chain or ad hoc script",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Retries",
+        "Run again and hope",
+        "Idempotent retries with backoff"
+      ],
+      [
+        "Failures",
+        "Found when a customer complains",
+        "Dead-letter queue and alerts with the record"
+      ],
+      [
+        "Mappings",
+        "Buried in step settings",
+        "Documented and signed off before build"
+      ],
+      [
+        "Ownership",
+        "Tied to one person's login",
+        "Code in your repo, credentials in your account"
+      ],
+      [
+        "Volume",
+        "Breaks past a rate limit",
+        "Queues and batching sized for peak load"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to list systems, data flows and mappings and test the riskiest connection.",
+      "bestFor": "Teams unsure how many systems to connect.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the connectors, queues, monitoring and docs to a fixed scope.",
+      "bestFor": "Teams with a defined set of systems to connect.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add connectors and fix integration issues as vendors change APIs.",
+      "bestFor": "Teams with a continuing stream of integrations.",
+      "featured": false
+    }
+  ]
+}

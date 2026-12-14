@@ -1,0 +1,347 @@
+{
+  "n": 166,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "nodejs-developers",
+  "nav": "Node.js Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Node.js Development Companies: What to Compare | Rhinon Labs",
+    "metaDesc": "A Node.js development company for TypeScript APIs, real-time features and integrations. Dedicated Node.js developers from $23 per hour, no minimum term."
+  },
+  "hero": {
+    "title": "Node.js Development Company for TypeScript Backends",
+    "intro": "We build and staff Node.js backends in TypeScript. That covers NestJS and Express APIs, job queues, live chat channels and the webhooks that connect your product to Stripe, Slack and your CRM. Take a dedicated developer from $23 per hour. Or hand us a fixed-scope build with milestones you sign off.",
+    "ctaLabel": "Talk Through My Node.js Hire",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "TypeScript end to end",
+        "text": "Strict mode, shared types between API and client, and zod or class-validator checks on every request body."
+      },
+      {
+        "title": "Event loop discipline",
+        "text": "CPU-heavy work moves to workers or queues so one slow request does not stall every other user."
+      },
+      {
+        "title": "Hire or hand over a build",
+        "text": "Add one developer to your team, or give us a scoped service to deliver against milestones."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get either a Node.js developer inside your team, or a Rhinon-run build of a defined service. Weekly demos run on staging."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Product teams running JavaScript on both ends who need backend capacity. Also founders who want one language across web, mobile and API."
+    },
+    {
+      "title": "Timeline",
+      "text": "A developer can start within a week or two. A focused MVP backend usually ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "Individual developers report to your lead. Fixed builds get a Rhinon tech lead, developers and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the repositories, the npm org and the cloud accounts from the first commit."
+    },
+    {
+      "title": "Integrations",
+      "text": "We connect Stripe, Twilio, SendGrid, AWS SES, Slack, HubSpot and Salesforce. We also build signed webhooks and OAuth sign-in for your own partners."
+    }
+  ],
+  "overview": {
+    "title": "Hire Node.js Developers Who Understand the Runtime",
+    "paragraphs": [
+      "Most Node.js bugs we are called in to fix are not syntax problems. They are an unawaited promise that swallows an error, a JSON.parse on a 40 MB payload blocking the event loop, or a memory leak from listeners added on every request. We vet for exactly these. Candidates debug a small Express service with a leak and a blocked loop, and we watch how they use the inspector and clinic.js to find it.",
+      "Once on your team, a developer starts by reading the request path end to end: middleware, auth, the ORM layer, the queue and the deploy. They write that down. Then they pick up tickets from your board and merge through your review. Node.js developers hourly rate starts at $23, and the rate covers code review by a Rhinon lead, not just the developer's own hours.",
+      "The Node.js developers hiring process has four steps: your brief, our shortlist, your interview, and a first week of onboarding inside your repo. You can set a short paid task in your own codebase before deciding, which shows more than any whiteboard question. There is no minimum term. If the developer is not the right fit, we replace them at no cost, and the outgoing developer leaves notes on open branches.",
+      "A Node.js service looks fine in development and misbehaves on a busy Tuesday. One synchronous parse blocks the event loop, a queue retries a job forever, or a socket server keeps references to disconnected clients. Our developers add what prevents it: BullMQ with backoff and dead-letter queues, request timeouts, event loop lag metrics, and load tests before launch. They write TypeScript with strict mode on, work in NestJS or Express as your codebase already does, and document how each webhook to Stripe or Slack verifies signatures."
+    ],
+    "callout": {
+      "title": "Node API slowing or dropping jobs under load?",
+      "text": "Book a call and we will go through your queues, timeouts and event loop metrics.",
+      "cta": "Check your Node setup"
+    }
+  },
+  "workflow": {
+    "title": "From Brief to First Merged Pull Request",
+    "steps": [
+      {
+        "title": "Stack call",
+        "text": "We go through your framework, ORM, queue, hosting and the parts of the codebase nobody wants to touch."
+      },
+      {
+        "title": "Matched profiles",
+        "text": "Developers vetted on async error handling, Postgres and the framework you run, NestJS, Express or Fastify."
+      },
+      {
+        "title": "First week",
+        "text": "Environment running, request path documented, a small bug fixed and merged."
+      }
+    ],
+    "banner": {
+      "text": "Share your repo structure and your next quarter's backend work. We will tell you who fits.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Node.js Developers for Hire, Matched to Your Framework",
+    "items": [
+      {
+        "title": "Dedicated Node.js Developers for Product Teams",
+        "text": "A full-time developer inside your sprint, owning a service or a set of endpoints. They join standups in your overlap window and keep a running architecture note as they learn the system."
+      },
+      {
+        "title": "Node.js Developers in India With US and UK Overlap",
+        "text": "Our engineers work from India and plan a daily overlap window with your team. For UK teams that is most of the working day; for US teams it is usually your morning."
+      },
+      {
+        "title": "Node.js Developers for Startups Building a First API",
+        "text": "A NestJS or Fastify project with auth, Prisma or Drizzle on Postgres, a job queue and CI/CD to AWS or Render. Simple enough for your next hire to read on day one."
+      },
+      {
+        "title": "Real-Time and Event-Driven Features",
+        "text": "Socket.IO or WebSocket channels for live dashboards, chat and notifications, with Redis adapters so they keep working when you scale past one instance."
+      },
+      {
+        "title": "Integration and Webhook Services",
+        "text": "Idempotent webhook receivers with signature checks, retries with backoff and a dead-letter queue you can inspect, so a partner outage does not lose data."
+      },
+      {
+        "title": "Performance and Stability Fixes",
+        "text": "Profiling slow endpoints, moving CPU work to worker threads, fixing connection pool limits and adding the logs and traces you need to see the next problem early."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What a Node.js Backend Needs Beyond Routes",
+    "items": [
+      {
+        "title": "Runtime-level vetting",
+        "text": "We test for event loop, streams and memory behaviour, not only framework syntax."
+      },
+      {
+        "title": "Two ways to engage",
+        "text": "Staff augmentation or a fixed-scope build, from the same team and the same standards."
+      },
+      {
+        "title": "CI/CD from week one",
+        "text": "Lint, type check, tests and a staging deploy run on every pull request from the start."
+      },
+      {
+        "title": "Lead review included",
+        "text": "A Rhinon tech lead reviews each pull request before your team sees it."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not working out, we swap them at no cost with a written handover."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map your services, data stores and deploy pipeline and agree what the role or build covers.",
+      "deliverable": "Role brief or scope document"
+    },
+    {
+      "title": "Match",
+      "text": "Shortlist of Node.js developers, or a proposed team and milestone plan for a fixed build.",
+      "deliverable": "Profiles or milestone plan"
+    },
+    {
+      "title": "Onboard",
+      "text": "Access through your SSO, local setup, request path written up.",
+      "deliverable": "Service notes and first merged PR"
+    },
+    {
+      "title": "Build",
+      "text": "Sprint work with weekly demos on staging and pull requests through your review.",
+      "deliverable": "Weekly staging demo"
+    },
+    {
+      "title": "Support",
+      "text": "Post-launch fixes, dependency upgrades and Node LTS moves on a planned schedule.",
+      "deliverable": "Maintenance log"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "NestJS"
+    },
+    {
+      "name": "Express"
+    },
+    {
+      "name": "Fastify"
+    },
+    {
+      "name": "Prisma"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "BullMQ"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Jest"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Marketplaces",
+    "Fintech"
+  ],
+  "pricing": {
+    "title": "Node.js Pricing: Hourly Developers or a Fixed Build",
+    "range": "From $23 per hour",
+    "intro": "Hourly rates apply to dedicated developers. Fixed builds are priced from a scope we agree after discovery.",
+    "paragraphs": [
+      "For staff augmentation you pay for logged hours each month, starting at $23 per hour. There is no setup fee and no minimum term.",
+      "For a fixed-scope service, a 2 or 4 week Product and AI Discovery Workshop produces the scope, architecture and a fixed estimate. The workshop fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Seniority",
+        "text": "Designing service boundaries and data models costs more than implementing endpoints in an existing design."
+      },
+      {
+        "title": "Real-time load",
+        "text": "Live features with many concurrent connections need more design and load testing."
+      },
+      {
+        "title": "Integration count",
+        "text": "Each third-party API adds auth, error handling and test fixtures."
+      },
+      {
+        "title": "Legacy state",
+        "text": "Old Node versions, callback code or no tests mean upgrade work before feature work."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Node.js developer",
+      "text": "Full-time on your backend, working tickets from your board.",
+      "bestFor": "Teams with an ongoing backlog",
+      "featured": true
+    },
+    {
+      "title": "Part-time developer",
+      "text": "A set number of hours a week for integrations, upgrades or on-call fixes.",
+      "bestFor": "Stable products with lighter backend needs",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope backend build",
+      "text": "A Rhinon team delivers a defined service against milestones.",
+      "bestFor": "New products or a new service with a clear spec",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What should I compare between Node.js development companies?",
+      "a": "Compare how they vet runtime skills, who reviews code and who owns the accounts. Ask how a candidate would find a memory leak, whether a lead reviews pull requests, and whether your repos stay in your organisation. Those answers tell you more than a portfolio page."
+    },
+    {
+      "q": "Do you use TypeScript for every Node.js project?",
+      "a": "Yes for new work. On existing JavaScript codebases we add TypeScript gradually, starting with the modules that change most, rather than stopping feature work for a rewrite."
+    },
+    {
+      "q": "NestJS or Express?",
+      "a": "NestJS suits larger teams that want structure, dependency injection and a standard layout. Express or Fastify suits smaller services where less framework means less to learn. We work in all three."
+    },
+    {
+      "q": "Can a Node.js developer also work on our React front end?",
+      "a": "Often, yes. Many of our developers work across the stack, and we will tell you honestly which side each one is stronger on."
+    },
+    {
+      "q": "How do you handle Node.js version upgrades?",
+      "a": "We move to the active LTS line on a planned schedule, checking native modules and deprecated APIs in a branch first and running the full test suite before release."
+    },
+    {
+      "q": "What if we need to stop?",
+      "a": "There is no minimum term. Give notice, the developer writes a handover, and access is removed from your systems."
+    }
+  ],
+  "relatedSlugs": [
+    "python-developers",
+    "backend-developers",
+    "golang-developers"
+  ],
+  "finalCta": {
+    "title": "Get Node.js Capacity Without a Long Hiring Cycle",
+    "text": "Tell us your framework, your hosting and what is waiting in the backlog. We will send matched profiles or a build plan.",
+    "bullets": [
+      "Developers from $23 per hour",
+      "Fixed-scope builds with milestones",
+      "You own every repo and account"
+    ]
+  },
+  "matrix": {
+    "title": "Node.js developers: general contractor vs backend specialist",
+    "intro": "Compare a general JavaScript hire with a developer who runs Node services in production.",
+    "columns": [
+      "On",
+      "General JavaScript contractor",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Error handling",
+        "Unawaited promises swallow failures.",
+        "Typed errors, lint rules for floating promises and alerting."
+      ],
+      [
+        "Background jobs",
+        "Cron scripts inside the API process.",
+        "BullMQ workers with retries, backoff and dead-letter queues."
+      ],
+      [
+        "Performance",
+        "Optimised after customers complain.",
+        "Load tests and event loop lag metrics before launch."
+      ],
+      [
+        "Webhooks",
+        "Accepted without verification.",
+        "Signature checks and idempotent handlers for Stripe and Slack."
+      ],
+      [
+        "Rate",
+        "Varies by individual.",
+        "From $23 per hour, with no minimum commitment."
+      ],
+      [
+        "If it does not fit",
+        "Start the search again.",
+        "Free replacement guarantee."
+      ]
+    ]
+  }
+}

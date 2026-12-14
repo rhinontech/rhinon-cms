@@ -1,0 +1,974 @@
+{
+ "note": "sha1 of the copy each field held before the 2026-12-14 plain-English pass; a field is replaced only while the DB still holds exactly that copy",
+ "pages": {
+  "service:ai-ml:ai-chatbot-development": {
+   "hero.intro": "53e6fc011b38082a229292e59b8b3615d67cc8bb",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "99a092cf3c77e21a19e7dbbd08e98c7b893e615a",
+   "answers": "96dd53f5a06497fb82b7d8c1b10690cd5ba38ff0"
+  },
+  "service:ai-ml:ai-consulting-services": {
+   "hero.intro": "b908979ccb5bdf5021962c3808f18f603ca5ce5e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "5b30569f8e6d9d0c88782839dc4dc3ce3a20595f"
+  },
+  "solution:ai-ml:ai-interview-automation": {
+   "hero.intro": "afcf3253efd4d89745e0126b8c64f5c7586e16a8",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "b664ee6027bc8ca31af5aa9627c08c87f848a7ac"
+  },
+  "solution:ai-ml:ai-recruitment-automation": {
+   "hero.intro": "5851f329b92b775446dae77b8c468ac822726e06",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "dbd6b8e89bf57941575e54ffd4961899062e80aa",
+   "answers": "f221e2816b17b820b051c7bca55bdb653106c4a3"
+  },
+  "solution:ai-ml:ai-regulatory-document-generation": {
+   "hero.intro": "af604f6269be6578953b8e5c7f4e01c7f8416f16",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "da7c6d5e9ea0d29e2b4a00fc9e4d59c9c2246254",
+   "answers": "bcf6f6f6f36437110b28e7e5f19cf46c97e764c1"
+  },
+  "service:ai-ml:ai-transformation": {
+   "hero.intro": "38f2499d275258e03368dae27255cb9384b8cb45",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "9dc11c821e6cee5a7d72f7616b199bfa74d81e02",
+   "answers": "4ba2019c9cc116e8fc59c6180cbb5293c9c6b7d0"
+  },
+  "solution:ai-ml:ai-voice-agent": {
+   "hero.intro": "a3120591e3fcb32679fad006acc55431e8aaee50",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "356c0d1d567d9dea48f80bc6796c330a1ecaebff"
+  },
+  "service:ai-ml:artificial-intelligence-development": {
+   "hero.intro": "444b93c98e31ae3f9dc4b9383d4ca20f453cf8f3",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "40a47d611a07936609b7f61a43f36e4ec0099b8f",
+   "answers": "e54839ba8852d61a91e60bf52654aa01e5eeab69"
+  },
+  "service:ai-ml:computer-vision-software-development": {
+   "hero.intro": "3528295add9a220f97455e58d1b7725d1476263b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "05fd0e0ffc94a7b07c062bdc2d7c354f58959510",
+   "answers": "90bfbbdc67665e30c86779e8ac428450edfd5d15"
+  },
+  "service:ai-ml:enterprise-rag-development": {
+   "hero.intro": "c7df35a8e4217ca59c4f3df5454fc3c1f2cd947a",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "3a5573361f7c1b110cf08668e52493a0e60fa7b5",
+   "answers": "33122b8d275b2fa55a8b73a2b1029c3c9d1781d0"
+  },
+  "service:ai-ml:generative-ai-development": {
+   "hero.intro": "5749c1e20883e212673607ac3bb2e503c5b96ced",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "70db8fd27820d810bcf819bb5efeb20458de005b",
+   "answers": "5fd3a2ebff2101fc2f6b71368bc1a66d1ee23065"
+  },
+  "solution:ai-ml:intelligent-document-processing": {
+   "hero.intro": "300e00223767c6f55c3ba2d8df63cb7b492c5249",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0ece79c85fe999596f0333ef73344f2742906d52",
+   "answers": "80ec00e12a26bb01467eb14875bb31e094997b9b"
+  },
+  "service:ai-ml:legacy-ai-modernization": {
+   "hero.intro": "76c665cf6a89d8c345accaa0f15c8012ba95a45d",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "a75cf6d6844e039457196bf88b4ec5e1ea78661c",
+   "answers": "5d9d18abe5c90ee17e3499332aefdb503a290d09"
+  },
+  "service:ai-ml:llm-development-company": {
+   "hero.intro": "6e07a2ee287b3c7e6a86e77d2468f0e3288644e6",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "97acef2d2112a127e69f021a8376b516b52648ba",
+   "answers": "466ad587343a5c6aa2a388841db4686e657fdd3f"
+  },
+  "service:ai-ml:machine-learning-development": {
+   "hero.intro": "11ea6360664e35ac65875ed5823a1d561acbffa7",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "ae915531d78035b2247c722da3a753f32cce16b0",
+   "answers": "dc4f1d1e41ebeca07e2a3c004faef0d662186756"
+  },
+  "service:ai-ml:private-ai-deployment": {
+   "hero.intro": "6fe857036faeaa552c1be5dcb2fd1df6efa3b91a",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "1bebe5e1bf04603232b3027482cf3bb70abad28c",
+   "answers": "ae8f908ab381845d969e79906448c8c96264f27e"
+  },
+  "service:ai-ml:vibe-code-cleanup-services": {
+   "hero.intro": "3713f2bc186f853a40bfac0a42eefe1bf7aac891",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "fffb900a3f667ac3dbea3125aa918771cec0f605",
+   "answers": "a95d52d4f7bf3657be857aec61bb110834e68eeb"
+  },
+  "solution:ai-platforms:amazon-bedrock-development-services": {
+   "hero.intro": "d8c06923bd8d1334a35d32f3d06e313266e43837",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "a52d86ce07646a3c1d7e4ce6f841894aece518ec",
+   "answers": "3ea4243bdb89c2c14a378724a0948674ac356cbd"
+  },
+  "solution:ai-platforms:anthropic-claude-integration-services": {
+   "hero.intro": "a3235a1bfe7935d379a0525adb470d10fa28d37f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7f5a969ebde27583073ffde29b52ebe0927f96a9",
+   "answers": "d6dba39300f2648245b0f54b1a60fa8abec8ed0b"
+  },
+  "solution:ai-platforms:azure-openai-integration-services": {
+   "hero.intro": "860b4d73e70825a550c8583cc3355baf8b030ccf",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "579b80359ce19bcb109a491a7d7708403bbca93c",
+   "answers": "2af9c318e8ce75c7ce07df766d31e1897bb1f1a2"
+  },
+  "solution:ai-platforms:crewai-development-services": {
+   "hero.intro": "15a27902a6b947bafc0c9f68f7934f5882b61038",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "db9fe76c899fc3228343a4f9a1906e60e7a42bb8",
+   "answers": "793545ce14774bdc8bb4d228dfa54514681acec6"
+  },
+  "solution:ai-platforms:data-integration-services": {
+   "hero.intro": "6fed18e9382453d1fa7db767fda0862c3a256682",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "712507b641861bdd7a1860a30afb4bdd57c9f47f",
+   "answers": "c8abb0d85fa7b2ee8d7cdcb4cfa533b46f7d4f69"
+  },
+  "solution:ai-platforms:databricks-consulting-services": {
+   "hero.intro": "cd5abd1a217d1efe2389710818583eab267a110e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "4cffce07fd5b58e7a00bf9b2cc51f035ea6107f6",
+   "answers": "b5ea2d8046a286c286011855ef5ac6e5981c5f95"
+  },
+  "solution:ai-platforms:deepseek-integration-services": {
+   "hero.intro": "85f6cab848aa3f209725f46cc2784210c20fbbe7",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "6dfd0bfb19a373d93accb54d46e4820be6807d45",
+   "answers": "4065ceceea437d62a2be847be9cc7d611b48c09d"
+  },
+  "solution:ai-platforms:google-gemini-integration-services": {
+   "hero.intro": "9566fc930a228f827fe075560d4d524dcc9ab6b8",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "8b51de92a6dd523822fe393b1d2c59bc5aebd612",
+   "answers": "36814a3a7f04f3811b82339d9e372c4794cc32c4"
+  },
+  "solution:ai-platforms:hugging-face-development-services": {
+   "hero.intro": "015f3f4d84db741a1eee086a8fbfdd0c2c49fa70",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f3d56e0ef396b4799dfb9a25635198edde9340d5",
+   "answers": "7b7ac566c4ca2b21f63835e53eb82275c2f6673d"
+  },
+  "solution:ai-platforms:langchain-development-services": {
+   "hero.intro": "b92366e6c12528213bace7735c1fd71b90154961",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "24da426ca171687ea724f10ce5227b31f9bdedc5",
+   "answers": "c1190cb7997da99c76c6745df107668eecedae50"
+  },
+  "solution:ai-platforms:langgraph-development-services": {
+   "hero.intro": "434cb076f1da24f19f924e72ee7de948970435f8",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "18c70c4c3c92e5b9b5bf84a19d327ba25a1ccb81",
+   "answers": "eb0fc9a6bd4b5604bd63fda179f4847068cdac55"
+  },
+  "solution:ai-platforms:llamaindex-development-services": {
+   "hero.intro": "7ed2711bb372592282ceac7aaa75dcc171c9362f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "dbd632493e2147b30d20c35193b7dc03f7a7da77",
+   "answers": "eb73cfb6fa449226b982911e026593648f997ea1"
+  },
+  "solution:ai-platforms:llmops-services": {
+   "hero.intro": "9c04e3727d1eedf0078102d369fcca1f2d256c26",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "923b5b4a5558da4e153fc9f1f58f2fe6e7fddcb0",
+   "answers": "4fa019d71d730f163e1a6c62a52836dabb67961e"
+  },
+  "solution:ai-platforms:mcp-server-development-services": {
+   "hero.intro": "d6a8ae6b271a6c3056cd4e50a12b3831d4570e3b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "419a039706b3f3652cf05941b709f9d66f6d0af3",
+   "answers": "d73004c3a3a0184d0e497a735f5576c028bd1272"
+  },
+  "solution:ai-platforms:open-source-llm-development-services": {
+   "hero.intro": "40ea0cbad2040b83c918a74d3040905d1bacadf9",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "39d89ad0bbdf2c443435654d2b80eeac0dd70eae",
+   "answers": "e3da304b53f253fbf59eb57829ec595478609d22"
+  },
+  "solution:ai-platforms:openai-consulting-services": {
+   "hero.intro": "70cc589b2cf196b3e564d8a1f05ea180fe80e989",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c356eade00128e0a6178af03a5a05512fc123515",
+   "answers": "da8cd513eb91dc2dd9384347bcc6cb3b6ed2621d"
+  },
+  "solution:ai-platforms:snowflake-consulting-services": {
+   "hero.intro": "c28b45fe7933594078a3a1ae0a834cd4e688ef43",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "794e0d77f6145df8af2cb815c9258dcf4727e665",
+   "answers": "3fd6b8d029a37f26b12b38a4ab87470524d711e2"
+  },
+  "solution:ai-platforms:supabase-development-services": {
+   "hero.intro": "b6babc49a7af6fe6f754d950b558c2563ecaed1b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "71db5cb412e2ee3ab5e68712f7a4977cec32ca47",
+   "answers": "19795f8c86c6595f7fc8ff9e7f11e03f011b7307"
+  },
+  "solution:ai-platforms:vector-database-services": {
+   "hero.intro": "5879382a29e5fcc6b3183c4a26d349d18afe39b0",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "cbc8974994f6fd287c28622b80779936387e77bc",
+   "answers": "ba6889360b48d2e1962b91d97a958a5f51727e1a"
+  },
+  "solution:ai-platforms:workflow-automation-platform": {
+   "hero.intro": "63916fde71aa4afd12f170a2ae810d0f67ebfcb8",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c1d2dd8d926dba65f7b9f301ab39b69856be0723",
+   "answers": "91a92508c2619acc8da3e3b173454c0455d51b5a"
+  },
+  "solution:healthcare:ai-revenue-cycle-management": {
+   "hero.intro": "d86b3dc45bddbbeed1e5a00d693e87c021bfcd33",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "043f29372f9a4c9b085a27ddf50017c15ad87009",
+   "answers": "5a35ef7cd5bd539acf2e59fceb920d61ca3f7dfe"
+  },
+  "solution:healthcare:ai-scribe-clinical-documentation": {
+   "hero.intro": "7176bfa18d09ec926b01c80b1a2a14d5744bf94f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c37391f3c4726d9dc5ec0a398a96c789985bde6b",
+   "answers": "e4c780357e5e12da75dfdb5b5a970e6ac9e99dd4"
+  },
+  "solution:healthcare:doctor-appointment-app-development": {
+   "hero.intro": "9fc3a614a2d1e68210947977ed9a3cc097eeec1e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "a4c6642515d3416e40fa85eff491c94adbb39850",
+   "answers": "15696046b32848f8af30fac302cd002d352f49f8"
+  },
+  "solution:healthcare:emr-and-ehr-software-development": {
+   "hero.intro": "fdf65a709c1cf20f67e9fd52ec6c8cef1cc0674f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "cf27acbf2da9cc6e197267d713e5c4ba2a7111d8",
+   "answers": "15024ff617b155da0654c8a5220031a06d65d3bd"
+  },
+  "solution:healthcare:health-insurance-software-development": {
+   "hero.intro": "162ce550929210bb409df4529deaca23f6490546",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "92b70951b04aadbc3b3da1a0d8d28fdd16efea5d",
+   "answers": "14c79a4c6c860a49dfea3a8362b102f8e2d5c987"
+  },
+  "solution:healthcare:healthcare-ai-solutions": {
+   "hero.intro": "c135ada0de7eff270ecdce77ed697e0edf5b5af8",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "cfe0e123f570b3d5bd5fad06ac8c57e18848bf5b",
+   "answers": "05273680885dd1c0d5e4a1a0cc2471ae52df1396"
+  },
+  "solution:healthcare:healthcare-app-development": {
+   "hero.intro": "5b547679471f7a58da772bb485cd3563dbd2e72a",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "d426c26ff743fbc81763a930465f1254f4031aad",
+   "answers": "3b6b20ce3e8f8ec39639da9b4cee14bdfd9741b3"
+  },
+  "solution:healthcare:healthcare-data-analytics": {
+   "hero.intro": "bed0866171ab20ad5e09f0344d97dfd85bc711fe",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "ec93df8c0d147541ad5868bbb8f09d8dadaef894",
+   "answers": "8d3f1ec5e4df1e57647e0da479ca5f64dfa5f75b"
+  },
+  "solution:healthcare:healthcare-software-developers": {
+   "hero.intro": "fd688879693372bd4045756da5793c2c55772f1c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "5ee85d2df836c43fabf92cbe540e5efeb05eb7c3"
+  },
+  "solution:healthcare:healthcare-software-development": {
+   "hero.intro": "c3bc1c9187e7938537d628d998f8b345a3fda9df",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "55cae1c4ee2bbe201c38e4f5d731af27edf3a817",
+   "answers": "44d39ca43a9518a54011117bbb6196f1b9282a27"
+  },
+  "solution:healthcare:healthtech-app-development": {
+   "hero.intro": "e454f976e1faa594f94f2e8210c94a09bb9ea342",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "133097ff833bb1ae1e10d3a65f7928673ef68339",
+   "answers": "4faccacd4e7c8ddf57f75a69d749553291d93181"
+  },
+  "solution:healthcare:hl7-fhir-integration-services": {
+   "hero.intro": "a4bb82df889064246b52d36ba9d8f12fb153fc83",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "05ffba9ebe8c0b0a90f9b0fe10437d69364c7f85",
+   "answers": "36761827e07032b8d8e7bc3d6f2975766553fae1"
+  },
+  "solution:healthcare:medical-device-software-development": {
+   "hero.intro": "ee73d43cc53e72b5737fb671ad7a4eef49219094",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0c4d55c024e8461ddfef5cd2158bf339412b8428",
+   "answers": "4688ba82d24c41178f6e027a47eadc3f92535803"
+  },
+  "solution:healthcare:mental-health-app-development": {
+   "hero.intro": "318cf0328db7a2944de7cb3f5c7e179440734a80",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "661afb1c741946ef3de7161e7373a22d83ca7fb3",
+   "answers": "ccc2501f4707e2c4133919c9667e326a92641f97"
+  },
+  "solution:healthcare:online-pharmacy-app-development": {
+   "hero.intro": "73a8d07b665730049c9c69e004d9f015528e3f57",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "9172d634a46fa9348ed5b9b694e9d070ec8f73c9"
+  },
+  "solution:healthcare:prior-authorization-automation": {
+   "hero.intro": "0219263d7dd984949ef9b56a97a84ab921985a0b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "df768d57a326dc7aff209960190978d9142f8588",
+   "answers": "feb5c9497323a6a52b552a02e5602c4a34ffed4b"
+  },
+  "solution:healthcare:telemedicine-app-development": {
+   "hero.intro": "0deaa1d571a672f73beae618f910de2857ceb01f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "bfdb78971c2e938708f5f9b3054c13546d060d14",
+   "answers": "ac4b70f733bdfb9a3420a33e32a2fe0772b7caa4"
+  },
+  "solution:hire-developers:ai-developers": {
+   "hero.intro": "74f261f8d71d2ca786d97c31cb814d7e93878769",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "41444ef3ea5b3ca60397825ef97764aad8387e14",
+   "answers": "4eaa30922f10b89b7b1b1ec4ed6e0a9b94e5222d"
+  },
+  "solution:hire-developers:android-developers": {
+   "hero.intro": "cacabce911a289b6b97e0d7d52240e841e7674db",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "b07046916177dda017b86800a942090661b6c107",
+   "answers": "193ccbbdab494705ef2e514e48e87358510eed0c"
+  },
+  "solution:hire-developers:angular-developers": {
+   "hero.intro": "e1c7813382f215fb2e354ab0e0a789dff21a035c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "a79c5db19d3cbef4733b30f00966f0223c8682c6",
+   "answers": "def160a38f635653aea52fa25f34897be0eaff65"
+  },
+  "solution:hire-developers:backend-developers": {
+   "hero.intro": "4cd84a8f0342ed3bed561717e8fdcd6be9f515f4",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "471588a2260516284f917fb6071f79757a69ee7e",
+   "answers": "731e59af63ead5cc96d0bea17f2da804850cb050"
+  },
+  "solution:hire-developers:django-developers": {
+   "hero.intro": "409e4441f193eef52dca496f573eba767a238c58",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "325a96024b64bd890edbc85f00cf229c810ee535"
+  },
+  "solution:hire-developers:dotnet-developers": {
+   "hero.intro": "77438941ba8b1733c284b9905dcc1bbeb80040ba",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "9e973f03cbec15479a1c83a0e734a6b0737ffc63",
+   "answers": "e80f4c3d6fa9455268000c802c861d0ef8e73ab0"
+  },
+  "solution:hire-developers:frontend-developers": {
+   "hero.intro": "843bf90bc95bb3abd9478a868610b9139d66c29c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "492c0ab8d641f40c4173f6441283fc855f9952ee",
+   "answers": "6f1986e69650485ee2ad579d9731ae1203188f45"
+  },
+  "solution:hire-developers:golang-developers": {
+   "hero.intro": "cfd51af07abb44a5585d0cdb320b4e226e78f240",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "8af37ef64be6870afab1c84ab3ff7aaee0623179",
+   "answers": "2e0d7302fcc811ca3ed1b61956568d76c65c145c"
+  },
+  "solution:hire-developers:hire-software-development-team": {
+   "hero.intro": "bb9b216a4a33f27b0a04fc48737de2de8d139b84",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "ae262a9ab59b3c11a724e44d1b4a3d52f531ce48",
+   "answers": "9806a16ff993f6d4bf56d1544bbd6d4a13d32206"
+  },
+  "solution:hire-developers:ios-developers": {
+   "hero.intro": "c82faeaf9a2300bae38275200e8d0ef34f2414de",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "367e86ae03fbc9b6ed098bd94b536acd45eb7c3f",
+   "answers": "d0e0b81efa16a306968aa04f75b62cb5a428560a"
+  },
+  "solution:hire-developers:java-developers": {
+   "hero.intro": "acac0153bc87dea03f777239991414c1791a549c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f6090944956c29e1be317c4467b9035b56408128",
+   "answers": "a9e550020cc1da158c874cbc71cfe97c8c05772a"
+  },
+  "solution:hire-developers:javascript-developers": {
+   "hero.intro": "e2a1dd351153ad4f386db873ee5a949b3d142b6e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "fee16d6bfce243af95dbc448b391cd9856f74976",
+   "answers": "631cd05582bf3d418a0cb55e267bd920eb55a5d2"
+  },
+  "solution:hire-developers:kotlin-developers": {
+   "hero.intro": "88c9bfeb7efba14cdd9e5d61b9e79bea388592a1",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "575e575931a80a6816e4046b39a3f5a8e1698eaf",
+   "answers": "f1389cc50b380d227da42df747f4a4fa667dee17"
+  },
+  "solution:hire-developers:laravel-developers": {
+   "hero.intro": "7a2a7546efd3d9012ea3683ebd877cdde425d464",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "537ff60be5cd51ffefdcb63f4cdd1d8cda047811",
+   "answers": "cef35092298271e4b01b104da1e19d7851bb9215"
+  },
+  "solution:hire-developers:nextjs-developers": {
+   "hero.intro": "2c86eb9d1d6bee5b2ce2c4bab3c058d87e52db74",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "653028fdd4b21e658627ab3f63863e73e9bdecad",
+   "answers": "25ed608e0e95c6dbaf1e2361f7c51f29f9e350d6"
+  },
+  "solution:hire-developers:nodejs-developers": {
+   "hero.intro": "e2c0fa7744f6b1a9f8a5d529030aa01b2e1a8be1",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0b9bd52834362fadd503b5f8e085c210f40a9ac6",
+   "answers": "da81a6b4057d8f474e5d1a90ff7a63cda8102e5c"
+  },
+  "solution:hire-developers:python-developers": {
+   "hero.intro": "6b84e0af844eaafab368c5ba7329619fd0f94b3c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "df4851ff4fc3f312179a318e934e5cb41156bddd",
+   "answers": "0d9cdf344274c1e859321452937cc2e7ecf5a22e"
+  },
+  "solution:hire-developers:reactjs-developers": {
+   "hero.intro": "4b31504590c21da215dbea2931759f50758cd5e5",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "54bf12c64b4d192ce730c4c60c647da09806c329"
+  },
+  "solution:hire-developers:ruby-on-rails-developers": {
+   "hero.intro": "36cf87343c9100b68bf33e1c6e82c8b912c8fc2d",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "cca51d917d42ee818c5dcb19cc0a72bd75d835b7",
+   "answers": "1e4ad90220bf51bd88813c8dd558352159039097"
+  },
+  "solution:hire-developers:rust-developers": {
+   "hero.intro": "f8df4e107cf48cd23735b043486b954ff09f4b48",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "d9f5ca1e96fbeef861489d3d8fbf8c9ef6a040ff",
+   "answers": "9f81f04da512df500168633cbb2ab11aacc3681a"
+  },
+  "solution:hire-developers:shopify-developers": {
+   "hero.intro": "9c26a87d36658ddd608695cd6df0452cf7d08007",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "288b982d4005c1c8deb53c7937b226fd8bc86bef",
+   "answers": "0d5716aa8fa59fc994fcd8f855dcd757f7087cf5"
+  },
+  "solution:hire-developers:swift-developers": {
+   "hero.intro": "a8e04ea4b84273254056574e845f1d853b3e9cbc",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "3a50d45c4f4c5fb03ae0b45a5f99c363b9fb0394",
+   "answers": "b77042c274209b6a99fe84a4c8766b2b1ddaddb9"
+  },
+  "solution:hire-developers:vuejs-developers": {
+   "hero.intro": "0ac05c40fe68642cee6c1d05b0f931e81c28a3ec",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "5d62d5be5b4ac9054267cb316e6498a39696ad4e",
+   "answers": "d1762a36dda4c4b8d04833cf8ba02886a5971291"
+  },
+  "industry:null:agriculture-software-development": {
+   "hero.intro": "b6308e41cc2739f9388e39d5076a8bc140c36fcc",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "03a583c0ec564b20f5983beb93e054bb8d199ee3",
+   "answers": "5176327fa4158e2e14ea4900d94af64d1d0056ce"
+  },
+  "industry:null:banking-software-development": {
+   "hero.intro": "1706f90a965a8426d2dd4796faac551188db8f99",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0bf32fc9e5fce43dd96907ead2287adae7edf1c1",
+   "answers": "7189b886b9528671c3dc76180f2df1506962b095"
+  },
+  "industry:null:construction-software-development": {
+   "hero.intro": "294986207d395ae0ba0bdbcca20b010313c62009",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "40aaf8b162ad0f73080808eace58c87a5c6369d6",
+   "answers": "0d3b6a39ad04a7af4896e4f83e3ea9f115f69d86"
+  },
+  "industry:null:elearning-app-development": {
+   "hero.intro": "840a70a5e94272213840949f4462f24ab42ed2ce",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7c0d095f076820daaa73727c2a0be4bfb87d66d8",
+   "answers": "47514c9b83c75838a6f7c3d470e7120672461677"
+  },
+  "industry:null:entertainment-app-development": {
+   "hero.intro": "5bc2d1f13cfecc8d7cdfc4593e927b318043134f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "b49037ca3f489a0659118e7af7fb00bf2ed884d4",
+   "answers": "297a17ce546bcc5b3592ff97458d7daff2cba3d9"
+  },
+  "industry:null:esport-app-development": {
+   "hero.intro": "382fa9b96686cdb54a83808d0b2b41cd8a21b3f9",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "114e2605d3df6ff9c5a18d0ddd3ca109bc7cd9c5",
+   "answers": "193589d2a39b76cea18bc14f04912bbbbc672ae4"
+  },
+  "industry:null:ev-charging-app-development": {
+   "hero.intro": "129b24370485d70b0131824ee6b7453e606989f2",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "e64fd674e1ddade6efa32922169e6db8826ecb31",
+   "answers": "db5523aaf609701e08d1b12a18ac1ee334bf3641"
+  },
+  "industry:null:fintech-software-development": {
+   "hero.intro": "5c5b44f6fa139eb6d1bb1989e60281dc3e4f46cf",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "cb5280bfb2422dbfe0d8559b662026b54b33cbe5",
+   "answers": "b8db131a59d31dcd1dac751104aa4c496c75bca9"
+  },
+  "industry:null:fitness-app-development": {
+   "hero.intro": "695d4412dfbd2f239cfc38cf3bd598a8630f312a",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "83c4503b0fe69a9daf759d505c79a2e54894daf0",
+   "answers": "5c7445ea1c966f1782bc4a9fd510f7909db957a5"
+  },
+  "industry:null:food-delivery-app-development": {
+   "hero.intro": "61872249cda8dc799ebca80f882d8c3f2ac9381c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "319175a13e5cf81a5e40d364bd0b3ab4e825bf7f",
+   "answers": "1061c1140b528894f024d02d1a6e831d77753029"
+  },
+  "industry:null:insurance-software-development": {
+   "hero.intro": "7f2454fd4d45ce5339cd07c652af0d066b19494e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7e06fd0dc28d832858036e5ac802350cdd1cad8e",
+   "answers": "18ed3085d789c526e2d4fce5a8086b3928508ff1"
+  },
+  "industry:null:interior-design-fitout": {
+   "hero.intro": "227d08ad4ea006e82a54ea4a6388b5053389cdc5",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "4c07f96fd8ce2ccd701c0a730c29fe9aaae65d41",
+   "answers": "a10e72682e91d46c7a011335f3f6404376e0d81c"
+  },
+  "industry:null:logistics-software-development": {
+   "hero.intro": "35c857409dd42b91574ceb3b8b224976e5770f2d",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7368bf02e2391d10e8857259949247adc332cf68",
+   "answers": "86635e803667eba53a37512daca0dabd787304d1"
+  },
+  "industry:null:manufacturing-software-development": {
+   "hero.intro": "7eea9ccd0c75e99ae6490a4f49aae2d7266c92d0",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "80056778465227544990dfdb14e7e921b445fd72",
+   "answers": "73b965d10c881ba6e63792b6244e0193c3d52c36"
+  },
+  "industry:null:marketplace-app-development": {
+   "hero.intro": "63567c84e1e9df1c1fcc5b80d82ee7778252906b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "8fbd43800378c18bfc3e0f8754a3835c7f9b65b2",
+   "answers": "470cc6d5e330331d5d01d6c332d1c614443cc69f"
+  },
+  "industry:null:news-magazine-app-development": {
+   "hero.intro": "ee2634124e7c8ab709901eaf591aeed1a5b33cae",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "cb65164cbcddd1b3cc9a219b49081153ce8cbeac",
+   "answers": "07bc1a442fa37b4ea3783624d81dd591ffaa04af"
+  },
+  "industry:null:pet-tech": {
+   "hero.intro": "065c6414632787050bc820ccc67eb0a0562226e4",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "dcb01b53ff4a489510f92bb0eec14200104d0c63",
+   "answers": "8ac2187c666fe934bc487c93e428bb28a1db10e7"
+  },
+  "industry:null:professional-services": {
+   "hero.intro": "71b01cd8a26b606feed610da124d042dab9fc9c1",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "557b6a232cce9ae04fa8cd8a43c021fd2ab70ea2",
+   "answers": "fa687743625eef648c01a17942f670bc94912282"
+  },
+  "industry:null:real-estate-app-development": {
+   "hero.intro": "079f236b207e46ec99d6872334a9df6c9f14f683",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "e1ebe6da3caa4d41a7221e677010c99329a2bbe9",
+   "answers": "5bfe4228f560fa7b7a09dfe0739f4cb1ef293d30"
+  },
+  "industry:null:restaurant-management-software-development": {
+   "hero.intro": "8855494a30f1882a7868fdd002bfb4a23ec2d473",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f3dade6a48579b1c22fc11e48c640806f42e62ca",
+   "answers": "4884bef103304f64b36f77f7cf72a60a28d39c3c"
+  },
+  "industry:null:retail-ecommerce-app-development": {
+   "hero.intro": "12c71aee954f85a18ea761f803b781632fd3ec03",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "43db7bb4ea46bdd4df83f42ebc555636a51b9627",
+   "answers": "393c816fb49b077b1755cc93493c073cfbdff6f2"
+  },
+  "industry:null:social-media-app-development": {
+   "hero.intro": "48160e5172f9a6e6bce8e8917bdb95f858d3136e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "e2d8bd9f65ae5c8054420dfcbedb4e9eab40de98",
+   "answers": "bd68148a9acba53228d535eb6bd6225e8cecfedb"
+  },
+  "industry:null:startups-saas": {
+   "hero.intro": "ad2e8a44d5454f71678769127b28eb088f9c7ff1",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "d45ecdaa6b4e7c2f0719d40ff818b6da632f821a",
+   "answers": "491e8d295b240de3bd5f3d7b76cfc475285dee49"
+  },
+  "industry:null:traveltech-app-development": {
+   "hero.intro": "c3376737920c9249c81260d94eed3b91f977e6f4",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "8f112c111f87a71664dad7ea05e4333985d8d684",
+   "answers": "8a61aff1efad0ddddba94fb5c95aa68b6342bfbc"
+  },
+  "industry:null:wearable-app-development": {
+   "hero.intro": "1ecd24b6633a2ca3603acbfd54e9498edfd0c2dc",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "b4b80e38800ef90dff95579708df971ed97c3344",
+   "answers": "da40aa766bc1cafd0113694032e1ab77b62ea1da"
+  },
+  "solution:regional:software-development-company-india": {
+   "hero.intro": "98c3a15c18eede167483c96c30aaf907f4b5530b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "be2f09bb6769ca6c54399fa0f536cd65e41bddef",
+   "answers": "8ec5c94e46106fcb2fca66e878851f1c0b1d9b55"
+  },
+  "service:services:admin-panel-development": {
+   "hero.intro": "2e656309e274c1e31e2f5d43f3d329f5d608cff4",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7172998cb184800cb487d63f5d84b5a11cf4fd0b",
+   "answers": "3d12a295f769d79fb7ea93a59fa227297c9dccfa"
+  },
+  "service:services:ai-agents": {
+   "hero.intro": "2b003f86cf48f9ce75c153c892a58e57e1223cdd",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c2b5074bfcd57d770d2194f370325800fe1f9ac7",
+   "answers": "583169909db44562924a9a9f5bdb06be69a10242"
+  },
+  "service:services:ai-automation": {
+   "hero.intro": "5591e0cf2af0692c32037655e60e3c30c0db5d88",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f09b154fbdd1ac01187455fe1b448c642cd01e2d",
+   "answers": "a9724078d6828c613c7be4d4b9295b86839a9b68"
+  },
+  "service:services:ai-integration": {
+   "hero.intro": "5982a2e6e6109e257e2cce9792c31ae4d402655c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "ca4af1f688863d0ef76a81abb224f4d078c3e673",
+   "answers": "4e07893fee5296b879e7dd6444100c6faac4bafe"
+  },
+  "service:services:android-application-development": {
+   "hero.intro": "533a5dada4ceb1042d4b706c858c82f480146f9d",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "690089d4efdab9aedd21735d1e9b163d53ab380b",
+   "answers": "caaef601bf4cb75c8642609d95c9a65780415f14"
+  },
+  "service:services:api-integration": {
+   "hero.intro": "8955eeb45e569dd7f0c083bf1fd3e4a5d91f985f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "d13084ab7a6ffab0f29f4fefc5b58c91075b9012",
+   "answers": "f3d29e827fa1992a30c512716bd95cdf67670372"
+  },
+  "service:services:app-maintenance": {
+   "hero.intro": "8c286193e5b14addc6bd944e6bf4fc3443174c38",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "6d829b5aca452f67bc8884544380e4b06dae3d98",
+   "answers": "76dd1be3f1ac639735618b5070f5ba22add0cbdc"
+  },
+  "service:services:ar-vr-app-development": {
+   "hero.intro": "a6bab699684b7aa8d6c1e632dc922ff878fc2ace",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "6ae4508f9f8745e93f7d4a4c8cf006b7265b8bca",
+   "answers": "1209b305a3cbcff7e09bb317eb63ae3551520c84"
+  },
+  "service:services:automation-integration": {
+   "hero.intro": "bf7e23d3be6edf267295f30095c97cdff10ddc38",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "8467d3ce91f9ad827bc0812b4c416a7295734088",
+   "answers": "14d1ed9f2d351efac008fc3e75140456f4426a1a"
+  },
+  "service:services:blockchain-development-company": {
+   "hero.intro": "1a8d3367bb5766ba09ffdd27c0686ecc2140cca6",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0bdc13f077691f7f12edb57fe8c7d8030f6e1696",
+   "answers": "c452acb7cb0a06c0bd04974c2cf62267372b75f1"
+  },
+  "service:services:business-process-automation": {
+   "hero.intro": "b2e2bde4a82d9861075c4b817d7e19de4c13ccb9",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "1f78e0f80408b54e3d91d26da8fcc22a6eb4f51e",
+   "answers": "f3ca2906b15ad9ed8d0c9c71152e44d61c7d52ce"
+  },
+  "service:services:client-portal-development": {
+   "hero.intro": "5cd47e5a969e44b108ec152191b2d295a0b55afe",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "e06a7bf6c50a27d95a79e80e45729fd4bf718bfc",
+   "answers": "eb264fdb9fcb2e7cbc74cdfba6fac22cc4c1c9a0"
+  },
+  "service:services:cloud-application-development": {
+   "hero.intro": "5e132f1e7e57018f952b5dca9eaf31526fad9f3e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "6ed5eb1da0223accd41c2867bc0e9ae0ed9a53f8",
+   "answers": "f01f70b87edda8aa0a58130d89cc3c3aa7f8a783"
+  },
+  "service:services:custom-software-development": {
+   "hero.intro": "a5e0818f526e434af7909fb521cda0021ff16e03",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f71a1cecf60279acf916bac2a8a7316039fdc17f",
+   "answers": "1fa289706e68f71f2379743d1b7ccff95af7e3c5"
+  },
+  "service:services:devops-consulting-services": {
+   "hero.intro": "061c140cc46e15a7659d3bcba744ead0f42afeea",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "9c77be4c8a7ee106c7c391a729eda33cdeaf93a2",
+   "answers": "7e6c28c91f3e736f2e1c74139fb0529daff9499d"
+  },
+  "service:services:discovery-workshop": {
+   "hero.intro": "aa026f2c011935ab70654564abb3b70f3125f523",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "6a188c254ec3a1f6fbefab0fa277f4eafd7a9a59",
+   "answers": "cad89b8f9f728d0bb1a290a1ad1ea4e0c6d3065e"
+  },
+  "service:services:ecommerce-customer-service-automation": {
+   "hero.intro": "8cde5cbce9bb853bc3eaa4e254289a39aec3501f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "1c73d0a917299d3c16ffc612146638df19e4d341",
+   "answers": "bee39adf7cb0e133722ca9a7c6c24e2efb8d28e2"
+  },
+  "service:services:flutter-application-development": {
+   "hero.intro": "767edfa551e3cc506de27381c6a1008f2c79222c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "70277bbb051d18b5d3067320d13588217609a1b0",
+   "answers": "d8933488f50a93c4dc690b58a7afdd3234f655e1"
+  },
+  "service:services:internal-dashboards": {
+   "hero.intro": "1917a4eb2fa096d6b1d3322edb1b72addcc7f4f2",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0238181c945fc66cd40bb1f8710a4410212ecfb9",
+   "answers": "7ce5efe15ef5525e158af0b64f54a88c1b80e6bf"
+  },
+  "service:services:internal-systems": {
+   "hero.intro": "4b8762a0a62a8ac980680c98ad3441574c85cba2",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "4a8bf6f3a3e76588c6156f9e9b30c369dc421150",
+   "answers": "60698b317955349826bb7c91213275e93012423b"
+  },
+  "service:services:internal-tools-development": {
+   "hero.intro": "8192728156ad2ae60d9ccd9e6813c84219c0cf28",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "12d0a379b3f5451cecb5cb0253f25df237f95a65",
+   "answers": "cb7325465d2833694c138a871dc196a044804834"
+  },
+  "service:services:iot-development-services": {
+   "hero.intro": "183eb6c054712b77958832d632fa197e56e7c099",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "5f880a51a3d12783c5554b0fc5572cca25613e0f",
+   "answers": "c675030fa27a82d2c4de9385c2d4e16225784f26"
+  },
+  "service:services:iphone-application-development": {
+   "hero.intro": "01cb4d854fe5465ec8e20a0388849c0e1e9dad6d",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "8550bd74cbf6f3f4f9f86c42a7a7231f48057422",
+   "answers": "6950f05d9d334c9e0a4b6b7016abff8456219d94"
+  },
+  "service:services:mobile-app-development": {
+   "hero.intro": "3783f0dd833b5213b3b79742f744afafb78ed4d7",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "73a21f871f10aae51ac18686ecf955f49ad3b913",
+   "answers": "f36238969b01f13a7370a6c6f16a6dffc58563c3"
+  },
+  "service:services:mvp-development": {
+   "hero.intro": "e7a5584c4cdd83cdd14313bcbc74a0ffe1be5bed",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f0f31f642abb5a35d994b8f16d1ba5fd6119d8b4",
+   "answers": "d71b4151a4e5da9e94e1b7d302828d39e8894ca2"
+  },
+  "service:services:native-application-development": {
+   "hero.intro": "e28a6793cfc32b8bb84d2a0cbc04c4599f956906",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "632ed6fb506ba84114855f8226d36cd383249061",
+   "answers": "396f4834f2d74eaae2137311c98fb76b176d403e"
+  },
+  "service:services:ott-app-development": {
+   "hero.intro": "957a5a3b1fa2a5ca102819a627909b78ee68ebf8",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "076a92555945038e3d9c16a8876fc34d0c582e5f",
+   "answers": "a94562f778e68d106e8aba7e40b8a77391c87782"
+  },
+  "service:services:product-development": {
+   "hero.intro": "df06781dffb28f8a642f00b9a484f4f9c10b93b5",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "ef3ffa24e7998b7d7fc8b7aaa4e4a325f80ac1a3",
+   "answers": "4148456ddbc70bddaecb7fbe2d3fe086181607e5"
+  },
+  "service:services:product-discovery-prototyping": {
+   "hero.intro": "b64f4498ce89caf8d0b4769ead680eec048d4408",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "1a3a7585ea7c06212382ecd1d52581aaf44664a3"
+  },
+  "service:services:qa-services": {
+   "hero.intro": "5da4de4c676f0854bb91a3646d2afc7177217cb6",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "9507e4338f0e88aea26c36407544ea24f6834992",
+   "answers": "fba58db97d16873cc6832cc973d725c23e15453d"
+  },
+  "service:services:shopify-app-development": {
+   "hero.intro": "5025b992ce6eb15a6c9859544226506629d445c4",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "eed5f34bceb3f98e5e4ee2b4577a611f66fb6186",
+   "answers": "a020c2a00d13384e9ced2a0a138bb17f64ee5359"
+  },
+  "service:services:ui-ux-design": {
+   "hero.intro": "7dc36147a4e9169a6912dd30990961760b5b4d83",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "fe27d17bbf0a4ea6ba5779e0b392f01d949c9c8c",
+   "answers": "bea1730a4ceb0171944ecb22f28cd1467fb07f05"
+  },
+  "service:services:web-application-development": {
+   "hero.intro": "5e71c75cceffaae055b13cf45350a325d9f724a6",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "981a6b626fc400fab85b84fb790df16980f9b6ab",
+   "answers": "3b8a10923b850cf9d1ee681139026b0302de352a"
+  },
+  "service:services:web-development": {
+   "hero.intro": "f78f25076852d656d088a0b37adf0f0d6f0adf27",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "answers": "7f341e587cc24f4181291cacbbc206fab0a5ca91"
+  },
+  "service:services:web-mobile": {
+   "hero.intro": "150f4b6b6f4d2ad20861d1496109de673fe68a8e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "952cc363b13de49a87a020c79e75b3b2c89546b1",
+   "answers": "f80674de571a19decb35e85459b9c27663e0a246"
+  },
+  "service:services:website-design-and-development": {
+   "hero.intro": "9bfa9516caaa110124155c961515083df878ab79",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "349d48e92923ecde24660970da7780cc993d2a1e",
+   "answers": "e0f53d522f60f2f81c729e7173dcaa95a9c20de8"
+  },
+  "service:services:workflow-automation": {
+   "hero.intro": "b8d6a11fca6d45b3e4f8be07d6a79e42eaadb176",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c95b0a25974e294c5131253c214a7cfba9537731",
+   "answers": "87c9df899028165de6b40397365d1e65e7617cdc"
+  },
+  "solution:solutions:ai-email-assistant": {
+   "hero.intro": "30a93a98d48c7f14b681e4aeab910cff45b0b205",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "502a715db827cd4b965d492f4f40b3cb7054b17d",
+   "answers": "d7d12d37e7a2976061a228722d92ac590ab7226b"
+  },
+  "solution:solutions:ai-knowledge-assistant": {
+   "hero.intro": "1569a037cae89314063efd22461b739ecaaa3764",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7b6657ac6f2078a10218dc88494b60e505a0c153",
+   "answers": "15b976863ff1451d2c453231641541ec986b82bf"
+  },
+  "solution:solutions:architecture-as-a-service": {
+   "hero.intro": "f29333739356535d0a6c5db9c25708c914c3debb",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "f4d59b55d65c254c9e846ee5623827c3fdd3d293",
+   "answers": "865b777c6ffbf6d71dcc1e7346f39192c8c3a231"
+  },
+  "solution:solutions:booking-intake-system": {
+   "hero.intro": "23469d29db1c46a8fca5becf8105ff1dbbd585a3",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "3176638aff03ff8d4c3a645814989ce79c3a7409",
+   "answers": "124ad4d0c9fde821f88b4b342f1c9954eb8edff2"
+  },
+  "solution:solutions:business-kpi-dashboard": {
+   "hero.intro": "dca18b8192e2ca12bf51bba54cb7e5db70bcaa25",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "08dd9a0e667423ca299a990dcd536e1433903474",
+   "answers": "0e8172ec349510cd47915985520b756e23dee218"
+  },
+  "solution:solutions:client-portal": {
+   "hero.intro": "1af4967e3749beb2eeafa5ab26a9c9896871e8de",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "d8e7dacd952fecc5388595219da5266bdf5e6e4d",
+   "answers": "77e944ffbdc647b228cd2a46c0c15035358eda77"
+  },
+  "solution:solutions:crm-software-development": {
+   "hero.intro": "cdd9a592d0dfe590d0bc592c88553448db29f639",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "469e814f21bed8afe3cdff86e92a7c75a63aec80",
+   "answers": "930855ef24233896707152d6f8c1b2dff0095acc"
+  },
+  "solution:solutions:crm-tool-integration": {
+   "hero.intro": "578f7487c58deb6da0e2983cd6dd9157fe2e60ec",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c19cf7d0bcdf1ef1271558c175f8e3d2ffa7bf0d",
+   "answers": "851baf7ffd5346cb7105c13dfb2b572fbc9c4873"
+  },
+  "solution:solutions:customer-support-automation": {
+   "hero.intro": "197adb0b53fba60b36af0483d11a7e43846738ff",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "61071c052f47bae28f32e5e3f3c63239dc96e989",
+   "answers": "2fb27edc1273b054160c8746bb33c15ab008cf9c"
+  },
+  "solution:solutions:document-intelligence": {
+   "hero.intro": "9890b57c0c599215df8993e8129a25d5411b07bb",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "fae59edaf581786e3d46611a5134ef7a8517e9a1",
+   "answers": "bf77729a1437e4b73a1bdb8fcb19ed0cf838dcf0"
+  },
+  "solution:solutions:employee-onboarding-automation": {
+   "hero.intro": "6563a2183f1367d07bb4d23c058beeba6212607f",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "e2768ff15b9f094cae1942295d4a63732aaf72d6",
+   "answers": "d736fe0c4f1402809f1d647ea3d9f7a081119adf"
+  },
+  "solution:solutions:enterprise-software-development": {
+   "hero.intro": "0b1fcd9c2efbaab9a708dcaae2b5e5a83f69be38",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "bc2365f482210b448c1ba23faa0ba863930b3c00",
+   "answers": "2e8007f4780120a80ec404c055a8f57ee0b4cb5f"
+  },
+  "solution:solutions:field-operations-app": {
+   "hero.intro": "113a707f6d912f847a7a46e8a366b4e7a0257f0b",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "6406f5d29546a69c45058ce60ccd84245968544d",
+   "answers": "719fc54500378995a2d85bcac098f4fec0ba15df"
+  },
+  "solution:solutions:finance-invoice-automation": {
+   "hero.intro": "f9b158d269facb0c2e5b40627fb4ba41f2a446f5",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "54ba767f38407834370f42140d598dbee1fd8f69",
+   "answers": "07953f561b5c61e41d3d73feaa89c26502a2dd6c"
+  },
+  "solution:solutions:lead-qualification-agent": {
+   "hero.intro": "1d5c476e0b1760ae3c27135890b7e5c207ec7c53",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "9e9c374da9260fef28d8b1e51d513d28edeed81c",
+   "answers": "a9cd68cf6365cdc0d0923127e9ebe2d18dba75b3"
+  },
+  "solution:solutions:on-demand-app-development": {
+   "hero.intro": "090e48e6b3479722e93161cda087191581009b2e",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "db4268b8ae6a76cc62e30bbd4ca0b2169c15b860",
+   "answers": "acf13e82732e1c03194c13f4286241f1aa98af05"
+  },
+  "solution:solutions:operations-automation": {
+   "hero.intro": "357a8f62fb9bf921e0c53e94675c7ecee6379240",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "7488d2b58a8c68cfc8456a30713deb00f88682d4",
+   "answers": "7c73f71557d72e320ffe993d8c8feecd1515c01c"
+  },
+  "solution:solutions:saas-app-development": {
+   "hero.intro": "e129c1dfc285046bd19e9bfe4e6fcbf51c3e3d2c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c81a4457621cb9d74b8b748fb01f202ac5ba92c5",
+   "answers": "cbba51c919385ed5fc29970e4489e46ff093d07e"
+  },
+  "solution:solutions:sales-automation": {
+   "hero.intro": "aecc0fecbec6f8090138ede49fb091ce46ef5ef0",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "5fc36fe1c41cfbf6f41f66b7eaca3074e6af0e8d",
+   "answers": "174b12edc48ca00c516d15b8eea0ddc5020e8590"
+  },
+  "solution:solutions:startup-app-development": {
+   "hero.intro": "e8f1e1d444f10fac47fb1e652ec80c0c2fc10086",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "0fd1ec60ab4c7f6e210d23e7da4fd857286fe482",
+   "answers": "ebeb68aa81c9870515c18bd45f66ac146f84ee28"
+  },
+  "solution:technologies:ai-models-platforms": {
+   "hero.intro": "145d7cb52b6025714acce5f04d9ad573fd37949c",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "bd804cb82179c414872a1a3a2e1e5f63e04257dd",
+   "answers": "8ceac455eeddc708dff1e493ae0ef766fb0d5850"
+  },
+  "solution:technologies:automation-platforms": {
+   "hero.intro": "80798088db84bf12fcbe86b3665fcb895ccd9215",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "c95b0a25974e294c5131253c214a7cfba9537731",
+   "answers": "4f797650d8e6254c04cce97a03ee1a904e2d2c09"
+  },
+  "solution:technologies:integrations": {
+   "hero.intro": "0e299a3a44dd5af8fe6cc34df21b6f244255ccee",
+   "hero.ctaLabel": "c0615e93a77112587104d02a4e27030300791153",
+   "edge.title": "e2a96f304430eea8eacb89fde787baedef1be93f",
+   "answers": "61f29cbdf51cabaf65135f757c8f5daa2a9ee073"
+  }
+ }
+}

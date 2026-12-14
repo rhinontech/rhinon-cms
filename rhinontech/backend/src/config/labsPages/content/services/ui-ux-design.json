@@ -1,0 +1,331 @@
+{
+  "n": 18,
+  "type": "service",
+  "category": "services",
+  "slug": "ui-ux-design",
+  "nav": "UI/UX Design",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Mobile App UI Design and UX for Startups | Rhinon Labs",
+    "metaDesc": "UI and UX design for mobile apps and SaaS products: user flows, clickable prototypes, usability tests and design systems your developers can build from."
+  },
+  "hero": {
+    "title": "UI Design for Mobile App Teams Who Need Screens Developers Can Build",
+    "intro": "Good-looking screens are not the hard part. The hard part is a design that covers empty states, errors, slow networks and the second-time user. Engineers must be able to build it without guessing. Our designers sit next to our developers. So each screen we hand over has already been checked against how it will be built.",
+    "ctaLabel": "Review My App Screens",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Flows before pixels",
+        "text": "We map what the user is trying to do before deciding what the screen looks like."
+      },
+      {
+        "title": "Tested with people",
+        "text": "Prototypes are put in front of real users before development starts."
+      },
+      {
+        "title": "Build-ready hand-off",
+        "text": "Components, states and spacing are specified in Figma and matched in code."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "User flows, wireframes and finished screens. You also get a clickable prototype, notes from usability tests and a component library in Figma."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders preparing to build or raise. Also SaaS teams whose product works but confuses new users."
+    },
+    {
+      "title": "Timeline",
+      "text": "Design for a focused first release usually runs a few weeks ahead of development. Then it continues sprint by sprint."
+    },
+    {
+      "title": "Team",
+      "text": "A product designer, with a front-end engineer who checks what can be built. A product lead runs the user sessions."
+    },
+    {
+      "title": "Ownership",
+      "text": "Figma files, the design system and research notes are yours. They stay in your workspace."
+    },
+    {
+      "title": "Strategy",
+      "text": "Our ui ux design strategy ties each screen to a user task and a goal. Examples are sign-up completion or time to first report."
+    }
+  ],
+  "overview": {
+    "title": "Prototyping UX Design Before Anyone Writes Code",
+    "paragraphs": [
+      "Changing a screen in Figma costs minutes. Changing it after it is built, wired to an API and shipped to the store costs days. So we prototype the risky flows first: onboarding, the core task and anything involving money or permissions. We click through them with you, then with five or so target users, and watch where they hesitate. Most of the useful changes come from those sessions, not from design reviews.",
+      "Mobile adds its own constraints. Thumbs reach the bottom of the screen more easily than the top. Keyboards cover half the form. Users switch apps mid-task and expect to come back to where they were. We design for those cases explicitly, using platform conventions on iOS and Android where they differ, so the app feels native rather than like a website in a frame. UI UX design cost depends on the number of user flows, the research needed and whether the work starts from an existing design system.",
+      "A design that only covers the happy path leaves developers guessing, and guesses become bugs. We design every state: empty list, loading, error, offline, first-time user, permission denied. Components are named in Figma the same way they will be in code, spacing uses a token scale, and every screen has a note for interaction and data. Developers get a handoff file they can build from without asking."
+    ],
+    "callout": {
+      "title": "Designs developers cannot build?",
+      "text": "Book a call and share your Figma. We will check for missing states.",
+      "cta": "Review My Figma"
+    }
+  },
+  "workflow": {
+    "title": "How a Screen Goes From Idea to Build-Ready",
+    "steps": [
+      {
+        "title": "Task and flow",
+        "text": "We write the user's goal and draw the steps to reach it, including errors and dead ends."
+      },
+      {
+        "title": "Low-fidelity layout",
+        "text": "Grey-box screens test structure and content order before any visual styling."
+      },
+      {
+        "title": "Prototype and test",
+        "text": "A clickable prototype is tested with real users and revised."
+      },
+      {
+        "title": "Specify and hand off",
+        "text": "Final screens, components and every state are documented for development."
+      }
+    ],
+    "banner": {
+      "text": "Have screens that users struggle with? Send us a recording or a link and we will point out the first three fixes.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What to Expect From a Top UI UX Design Company",
+    "items": [
+      {
+        "title": "UI UX Design Services for Web and Mobile Products",
+        "text": "End-to-end design for a new product or feature: research, flows, wireframes, visual design and prototypes, delivered in step with development sprints."
+      },
+      {
+        "title": "UI UX Design for Startups Before Funding or Launch",
+        "text": "A focused prototype of the core flow that you can test with users and show to investors, scoped so it can go straight into an MVP build."
+      },
+      {
+        "title": "UI UX Design for Business Software and SaaS",
+        "text": "Dense screens done well: tables, filters, bulk actions, permissions and dashboards for users who spend hours a day in your product."
+      },
+      {
+        "title": "Usability Testing and UX Audits",
+        "text": "Moderated sessions with target users, a review of analytics and session recordings, and a prioritised list of fixes ranked by impact on your key flows."
+      },
+      {
+        "title": "Design Systems in Figma and Code",
+        "text": "Tokens, components and usage rules in Figma, matched to a component library in React or React Native so design and code stay in sync."
+      },
+      {
+        "title": "Onboarding and Activation Redesign",
+        "text": "Rework of sign-up, setup and first-use screens to get new users to their first useful result faster."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Gets Lost Between Design and Build",
+    "items": [
+      {
+        "title": "Designers work with engineers",
+        "text": "Feasibility is checked while designing, not after hand-off."
+      },
+      {
+        "title": "Every state is drawn",
+        "text": "Empty, loading, error, offline and permission-denied screens are part of the deliverable."
+      },
+      {
+        "title": "Accessible by default",
+        "text": "Contrast, touch target size, text scaling and screen reader labels are checked."
+      },
+      {
+        "title": "Evidence over taste",
+        "text": "Disagreements are settled by testing with users, not by who is most senior in the room."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Research",
+      "text": "Interviews with you and target users, plus a review of competitors and existing analytics.",
+      "deliverable": "User goals, key tasks and design principles"
+    },
+    {
+      "title": "Flows and wireframes",
+      "text": "User flows and low-fidelity screens for the core tasks.",
+      "deliverable": "Annotated flow diagrams and wireframes"
+    },
+    {
+      "title": "Visual design",
+      "text": "Brand applied to screens, with a component library built alongside.",
+      "deliverable": "High-fidelity screens and Figma components"
+    },
+    {
+      "title": "Prototype testing",
+      "text": "Clickable prototype tested with users, then revised.",
+      "deliverable": "Test notes and updated prototype"
+    },
+    {
+      "title": "Hand-off",
+      "text": "Specs, states and assets prepared, with design review during the build.",
+      "deliverable": "Build-ready Figma file and design QA checklist"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Figma"
+    },
+    {
+      "name": "FigJam"
+    },
+    {
+      "name": "Maze"
+    },
+    {
+      "name": "Storybook"
+    },
+    {
+      "name": "Tailwind CSS"
+    },
+    {
+      "name": "shadcn/ui"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Lottie"
+    },
+    {
+      "name": "PostHog"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Marketplaces"
+  ],
+  "pricing": {
+    "title": "What Design Work Costs",
+    "range": "",
+    "intro": "UI UX design cost depends on the number of distinct flows, the platforms and how much user research and testing you want.",
+    "paragraphs": [
+      "Design is usually priced as part of a product build. Standalone design work, such as an audit or a prototype for fundraising, is quoted on a fixed scope.",
+      "Testing with users adds time but is the cheapest way to avoid building the wrong screen."
+    ],
+    "factors": [
+      {
+        "title": "Number of flows",
+        "text": "Each distinct user task needs its own flow, screens and states."
+      },
+      {
+        "title": "Platforms",
+        "text": "Designing for web, iOS and Android adds adaptation work for each."
+      },
+      {
+        "title": "Research depth",
+        "text": "More user interviews and test rounds give better evidence and take longer."
+      },
+      {
+        "title": "Design system scope",
+        "text": "A full component library costs more up front and saves time on every later feature."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between UI and UX design?",
+      "a": "UX design decides what the user needs to do and the steps to get there. UI design decides how each screen looks and behaves. We do both together, because one constrains the other."
+    },
+    {
+      "q": "Do you test designs with real users?",
+      "a": "Yes. We test clickable prototypes with target users before development, usually with five or so people per round, and change the design based on what we see."
+    },
+    {
+      "q": "Can you design for an app another team will build?",
+      "a": "Yes. We hand over a build-ready Figma file with components, states and specs, and can review the build against the design."
+    },
+    {
+      "q": "Do you follow iOS and Android design guidelines?",
+      "a": "Yes, where they help users. Navigation, gestures and system controls follow each platform's conventions, while your brand carries across both."
+    },
+    {
+      "q": "How long does design take?",
+      "a": "For a focused first release, a few weeks of design ahead of development, then continuing sprint by sprint. Audits and prototypes are shorter fixed scopes."
+    }
+  ],
+  "relatedSlugs": [
+    "mobile-app-development",
+    "product-discovery-prototyping",
+    "mvp-development",
+    "web-application-development"
+  ],
+  "finalCta": {
+    "title": "Find Out Where Users Get Stuck",
+    "text": "Send us your product, prototype or idea. We will tell you which flows to design or fix first.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Prototypes tested with real users",
+      "Figma files and design system are yours"
+    ]
+  },
+  "matrix": {
+    "title": "Build-ready UI/UX design vs visual-only mockups",
+    "intro": "How many questions developers ask during the build.",
+    "columns": [
+      "On",
+      "Visual-only design",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Coverage",
+        "Hero screens only",
+        "Empty, error, loading and offline states designed"
+      ],
+      [
+        "Components",
+        "One-off shapes per screen",
+        "Reusable library mirroring the code components"
+      ],
+      [
+        "Testing",
+        "Opinion-based review",
+        "Clickable prototype tested with real users"
+      ],
+      [
+        "Handoff",
+        "Exported images",
+        "Annotated Figma with tokens, specs and flows"
+      ],
+      [
+        "Accessibility",
+        "Left to the developer",
+        "Contrast, tap targets and labels checked in design"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to research users, map flows and test a rough prototype before polishing.",
+      "bestFor": "Teams with unclear flows.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We design the screens, component library and handoff files to a fixed scope.",
+      "bestFor": "Products with a defined feature set.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Designers who work sprint by sprint alongside your developers.",
+      "bestFor": "Teams needing design throughout delivery.",
+      "featured": false
+    }
+  ]
+}

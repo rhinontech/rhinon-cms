@@ -1,0 +1,336 @@
+{
+  "n": 126,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "langchain-development-services",
+  "nav": "LangChain Development",
+  "menuGroup": "FRAMEWORKS & AGENTS",
+  "seo": {
+    "metaTitle": "LangChain Development Services | Rhinon Labs",
+    "metaDesc": "LangChain builds for RAG search, document pipelines and tool-calling apps, traced in LangSmith and tested with evaluation sets. Fixed scope, code you own."
+  },
+  "hero": {
+    "title": "LangChain Development Company for RAG and Tool-Calling Apps",
+    "intro": "LangChain gives you ready-made parts for search over documents and for most model providers. We use it to build document search and tool-using features fast. Then we make them solid with tracing in LangSmith and test sets. Where the library gets in the way, we write plain code.",
+    "ctaLabel": "Review My LangChain Plan",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Integrations, not boilerplate",
+        "text": "Hundreds of ready connectors for data sources, vector stores and model providers."
+      },
+      {
+        "title": "Traced end to end",
+        "text": "Every chain run is visible in LangSmith, from retrieved chunks to final output."
+      },
+      {
+        "title": "Swap models freely",
+        "text": "One chat model interface across Claude, OpenAI, Gemini and open-weight models."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A LangChain app running in production. Your repository holds the document intake, search, prompts and tools. You also get LangSmith tracing, a test set and an API or screen your users can use."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Product teams that need AI search over their own documents, or features that call tools. Also LangChain for startups that built a prototype and now need it to hold up."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused search or tool feature typically ships in 4 to 10 weeks. Fixing an existing LangChain prototype often takes 3 to 6 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer, a backend developer for intake and APIs, and a frontend developer if you need a user interface."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, test sets, LangSmith project, repositories and cloud accounts."
+    },
+    {
+      "title": "Stack",
+      "text": "LangChain in Python or TypeScript, with LangSmith for tracing and tests. We add pgvector or a managed vector store, and FastAPI or Node.js services on AWS."
+    }
+  ],
+  "overview": {
+    "title": "LangChain Consulting: When the Framework Helps and When It Does Not",
+    "paragraphs": [
+      "LangChain saves the most time at the edges of an AI app: loading PDFs, HTML and Notion pages, splitting them sensibly, embedding them into a vector store, and retrieving with filters. It also standardizes tool calling and structured output across providers, so moving from OpenAI to Claude is a config change. For a team building retrieval search over support articles, contracts or product docs, that is weeks of plumbing you do not write.",
+      "It is less helpful when the feature is a single model call. Layers of abstraction can hide what is actually sent to the model, and the library moves fast, so version pinning matters. For agents with loops, branches and human approval, we use LangGraph, which LangChain's own agents now run on. Our rule is simple: use LangChain for integrations and retrieval, LangGraph for control flow, and plain SDK calls where neither adds value.",
+      "LangChain is a toolbox, and the usual mistake is to use every tool. A retrieval app needs a loader, a splitter, a vector store and a retriever, not eight chained abstractions that no one can debug. We keep the chain short, add tracing so you can see each retrieval and prompt, and switch to LangGraph when the flow needs loops, branches or a pause for approval. Where plain code is simpler, we write plain code."
+    ],
+    "callout": {
+      "title": "Chain too tangled to debug?",
+      "text": "Book a call and we will trace one of your failing runs together.",
+      "cta": "Debug My Chain"
+    }
+  },
+  "workflow": {
+    "title": "How a LangChain Retrieval App Answers a Question",
+    "steps": [
+      {
+        "title": "Ingest",
+        "text": "Loaders pull documents from S3, Google Drive, Confluence or your database, and splitters cut them into chunks with metadata."
+      },
+      {
+        "title": "Retrieve",
+        "text": "The retriever runs hybrid search with permission filters so users only see chunks they may access."
+      },
+      {
+        "title": "Answer",
+        "text": "The model drafts an answer from retrieved chunks and cites the source of each claim."
+      },
+      {
+        "title": "Trace and score",
+        "text": "LangSmith records the run, and sampled answers are scored against the evaluation set."
+      }
+    ],
+    "banner": {
+      "text": "Have a LangChain prototype that works in demos but not with real users? Send it over for a review.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "LangChain for Business Applications",
+    "items": [
+      {
+        "title": "LangChain Use Cases We Build",
+        "text": "Help center and internal knowledge search, contract and policy Q&A with citations, document extraction pipelines, and assistants that call your APIs to look up orders, tickets or projects."
+      },
+      {
+        "title": "LangChain Development Cost Estimates",
+        "text": "We price ingestion, retrieval and evaluation work separately, because data cleanup is often the largest part. You also get a per-query running cost estimate covering embeddings, model tokens and vector storage."
+      },
+      {
+        "title": "LangChain Architecture Reviews",
+        "text": "We review chain structure, chunking, retrieval settings, prompt design and error handling in your existing app, then fix the weak points with traces and evaluation scores to prove the change."
+      },
+      {
+        "title": "Retrieval Tuning",
+        "text": "Chunk size, overlap, hybrid keyword and vector search, metadata filters and reranking, tuned against a question set drawn from real user queries."
+      },
+      {
+        "title": "Evaluation With LangSmith",
+        "text": "Datasets of real questions with reference answers, automated scoring for correctness and citation quality, and regression runs on every prompt or model change."
+      },
+      {
+        "title": "Production Hardening",
+        "text": "LangChain solutions moved from notebooks to services: pinned versions, retries, timeouts, streaming responses, rate limits per tenant and logging of every call."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Where LangChain Prototypes Break in Production",
+    "items": [
+      {
+        "title": "Pinned versions",
+        "text": "The library changes quickly, so we pin versions and upgrade deliberately with tests."
+      },
+      {
+        "title": "Permission-aware retrieval",
+        "text": "Document access rules are enforced in the retriever, not left to the prompt."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "Every app ships with a question set and scores you can rerun after each change."
+      },
+      {
+        "title": "Readable code",
+        "text": "We avoid deep abstraction stacks so your engineers can see what each call sends to the model."
+      },
+      {
+        "title": "Everything is logged",
+        "text": "Inputs, retrieved chunks, outputs and costs are traced for review and debugging."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review your data sources, user questions and any existing prototype.",
+      "deliverable": "Data map, question set draft and fixed estimate"
+    },
+    {
+      "title": "Ingestion",
+      "text": "We build loaders, chunking and embedding for your sources with metadata and permissions.",
+      "deliverable": "Indexed corpus with refresh jobs"
+    },
+    {
+      "title": "Retrieval and chains",
+      "text": "We build retrieval, prompts and tools and wire them into an API.",
+      "deliverable": "Working app on staging, demoed weekly"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We score the app against the question set and tune retrieval and prompts.",
+      "deliverable": "Evaluation report in LangSmith"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We deploy, monitor traces and costs, and refresh the index as content changes.",
+      "deliverable": "Production release and maintenance runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LangSmith"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "FastAPI"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Legal"
+  ],
+  "pricing": {
+    "title": "What a LangChain Build Costs",
+    "range": "",
+    "intro": "We price a LangChain app as a fixed-scope build. Running costs are embeddings, model tokens, vector storage and hosting.",
+    "paragraphs": [
+      "The framework is free and open source. What you pay for is the engineering around it: clean ingestion, tuned retrieval, evaluation and production hardening. Running costs scale with document volume and query traffic, and we estimate both before you approve the build."
+    ],
+    "factors": [
+      {
+        "title": "Source count and quality",
+        "text": "Clean Markdown is cheap to ingest. Scanned PDFs, tables and many separate systems take more work."
+      },
+      {
+        "title": "Permission rules",
+        "text": "Per-user or per-tenant document access adds metadata design and testing."
+      },
+      {
+        "title": "Answer quality bar",
+        "text": "Higher accuracy targets mean a larger evaluation set and more tuning rounds."
+      },
+      {
+        "title": "Query volume",
+        "text": "Traffic drives model tokens and hosting, so we size infrastructure to your expected load."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is LangChain still worth using?",
+      "a": "Yes, for integrations and retrieval it saves real time. For complex agent control flow we use LangGraph, and for single model calls we often skip the framework. We decide per feature, not by habit."
+    },
+    {
+      "q": "What is the difference between LangChain and LangGraph?",
+      "a": "LangChain provides components such as loaders, retrievers, model wrappers and tools. LangGraph is a runtime for stateful, multi-step agents with loops, branches and human approval. Most of our production apps use both."
+    },
+    {
+      "q": "Can you fix our existing LangChain prototype?",
+      "a": "Yes. We start by adding tracing and an evaluation set so we can measure the problems, then fix retrieval, prompts and error handling. Often most of your code stays."
+    },
+    {
+      "q": "Do we need LangSmith?",
+      "a": "It is not required, but it is the easiest way to trace and evaluate LangChain apps. If you prefer an open-source option, we can use Langfuse instead."
+    },
+    {
+      "q": "Which vector database should we use with LangChain?",
+      "a": "For most teams, Postgres with pgvector is enough and keeps data in one place. We move to a dedicated vector store only when volume or query patterns call for it."
+    }
+  ],
+  "relatedSlugs": [
+    "langgraph-development-services",
+    "llamaindex-development-services",
+    "mcp-server-development-services"
+  ],
+  "finalCta": {
+    "title": "Get Your LangChain App Ready for Real Users",
+    "text": "Start with a review of your data and questions, or of the prototype you already have.",
+    "bullets": [
+      "Retrieval and architecture review with traces",
+      "Fixed estimate for the production build",
+      "NDA signed before we look at anything"
+    ]
+  },
+  "matrix": {
+    "title": "Maintainable LangChain build vs a framework-heavy prototype",
+    "intro": "How easy it is to find out why an answer was wrong.",
+    "columns": [
+      "On",
+      "Framework-heavy prototype",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Structure",
+        "Deep chains copied from tutorials",
+        "Short chains, plain code where it is clearer"
+      ],
+      [
+        "Debugging",
+        "Print statements and guesswork",
+        "Tracing for each retrieval, prompt and tool call"
+      ],
+      [
+        "Control flow",
+        "Loops hacked into prompts",
+        "LangGraph state machines with approval pauses"
+      ],
+      [
+        "Retrieval quality",
+        "Never measured",
+        "Hit rate scored on a labelled question set"
+      ],
+      [
+        "Upgrades",
+        "Breaks when the library changes",
+        "Pinned versions and tests around each integration"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to choose retrieval design, vector store and model, with a scored sample set and estimate.",
+      "bestFor": "Teams unsure whether LangChain is needed.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the retrieval pipeline, tools, tracing and tests against a fixed scope.",
+      "bestFor": "Teams with a defined RAG or agent use case.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who extend the agent, tune retrieval and handle library upgrades.",
+      "bestFor": "Teams with several LLM apps in production.",
+      "featured": false
+    }
+  ]
+}
