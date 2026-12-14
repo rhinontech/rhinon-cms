@@ -15,76 +15,196 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Front-end checks", "text": "Eligibility and benefits verified through 270/271 transactions before the visit." },
-      { "title": "Cleaner claims", "text": "Claims scrubbed against payer rules and coding edits before the 837 goes out." },
-      { "title": "Denial follow-up", "text": "835 denial codes grouped, root causes surfaced and appeal letters drafted for review." }
+      {
+        "title": "Front-end checks",
+        "text": "Eligibility and benefits verified through 270/271 transactions before the visit."
+      },
+      {
+        "title": "Cleaner claims",
+        "text": "Claims scrubbed against payer rules and coding edits before the 837 goes out."
+      },
+      {
+        "title": "Denial follow-up",
+        "text": "835 denial codes grouped, root causes surfaced and appeal letters drafted for review."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "One or more RCM automations wired into your billing system, with a review queue, logs and a dashboard of what the agent did." },
-    { "title": "Who it is for", "text": "RCM software vendors, medical billing companies and practice management platforms adding automation for their users." },
-    { "title": "Timeline", "text": "A single automation, such as denial triage, typically goes from discovery to a supervised pilot in 4 to 10 weeks." },
-    { "title": "Team", "text": "An AI engineer, a backend engineer who knows X12 EDI and clearinghouse APIs, and QA who builds the evaluation set." },
-    { "title": "Ownership", "text": "You own the code, prompts, evaluation sets and cloud accounts." },
-    { "title": "Compliance", "text": "We build encryption, access control, data minimisation in prompts and full audit logs, and agree the compliance scope in writing for each project." }
+    {
+      "title": "What you get",
+      "text": "One or more RCM automations wired into your billing system, with a review queue, logs and a dashboard of what the agent did."
+    },
+    {
+      "title": "Who it is for",
+      "text": "RCM software vendors, medical billing companies and practice management platforms adding automation for their users."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single automation, such as denial triage, typically goes from discovery to a supervised pilot in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer, a backend engineer who knows X12 EDI and clearinghouse APIs, and QA who builds the evaluation set."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation sets and cloud accounts."
+    },
+    {
+      "title": "Compliance",
+      "text": "We build encryption, access control, data minimisation in prompts and full audit logs, and agree the compliance scope in writing for each project."
+    }
   ],
   "overview": {
     "title": "Revenue Cycle Management Application Workflows We Automate",
     "paragraphs": [
       "Revenue cycle work is a chain: registration, eligibility, charge capture, coding, claim submission, remittance posting, denial management and patient statements. Each link has repetitive steps with clear inputs, like a 271 response or a CARC and RARC code on an 835. Those are good candidates for AI. Judgement calls, like whether to write off a balance, stay with your staff.",
       "Typical ai revenue cycle management examples include reading clinical notes to suggest CPT and ICD-10 codes for a coder to confirm, matching remittance lines to open claims, grouping denials by root cause, and drafting appeal letters with the right attachments. The agent prepares the work, a biller approves it, and the system records who approved what.",
-      "We build these as part of your existing product, not a separate tool, so billers stay in the screens they know."
-    ]
+      "We build these as part of your existing product, not a separate tool, so billers stay in the screens they know.",
+      "Billing teams at RCM vendors lose hours to work that follows a pattern: checking eligibility on a payer portal, matching an 835 line to the right claim, working out why a CO-45 adjustment came back, drafting the same appeal letter with small changes. We build agents that handle the pattern and queue the exception. The biller opens a worklist sorted by reason code, sees the drafted appeal beside the remittance and the clinical note it cites, and approves, edits or rejects it. Nothing is submitted without that click."
+    ],
+    "callout": {
+      "title": "Denial queue growing faster than your billers?",
+      "text": "Book a call and we will map your top denial reasons to automations with approval steps.",
+      "cta": "Map your denials"
+    }
   },
   "workflow": {
     "title": "How a denial moves through the agent",
     "steps": [
-      { "title": "Ingest", "text": "835 files and clearinghouse responses are parsed and matched to claims." },
-      { "title": "Classify", "text": "Denials are grouped by reason code, payer and likely fix." },
-      { "title": "Prepare", "text": "The agent drafts a corrected claim or appeal with supporting documents." },
-      { "title": "Approve and send", "text": "A biller reviews, edits if needed and approves, and the action is logged." }
+      {
+        "title": "Ingest",
+        "text": "835 files and clearinghouse responses are parsed and matched to claims."
+      },
+      {
+        "title": "Classify",
+        "text": "Denials are grouped by reason code, payer and likely fix."
+      },
+      {
+        "title": "Prepare",
+        "text": "The agent drafts a corrected claim or appeal with supporting documents."
+      },
+      {
+        "title": "Approve and send",
+        "text": "A biller reviews, edits if needed and approves, and the action is logged."
+      }
     ],
-    "banner": { "text": "Send us a de-identified sample of your denial reports and we will show which steps can be automated.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Send us a de-identified sample of your denial reports and we will show which steps can be automated.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "AI Revenue Cycle Management Services",
     "items": [
-      { "title": "AI Revenue Cycle Management for Small Business Billing Teams", "text": "Small billing companies cannot hire a data team. We build one targeted automation, such as eligibility checks or denial triage, that pays for itself in staff hours, and add more later." },
-      { "title": "AI Revenue Cycle Management Tools for RCM Vendors", "text": "Add AI features to your RCM platform: coding suggestions, claim scrubbing assistants and payer rule lookups, built as product features with usage metering." },
-      { "title": "AI Revenue Cycle Management Workflow Design", "text": "We map your current workflow step by step and decide where the agent acts, where it suggests, and where a human must approve." },
-      { "title": "Eligibility and Prior Auth Checks", "text": "Automated 270/271 checks and payer portal lookups before visits, with exceptions routed to staff." },
-      { "title": "Payment Posting and Reconciliation", "text": "Match 835 remittance lines and deposits to claims, flag underpayments against contracted rates." },
-      { "title": "Pricing for RCM Automations", "text": "AI revenue cycle management cost depends on the step automated, data sources and volume. Indicative pricing is $4,000 to $39,000 per automation, scoped to the use case." }
+      {
+        "title": "AI Revenue Cycle Management for Small Business Billing Teams",
+        "text": "Small billing companies cannot hire a data team. We build one targeted automation, such as eligibility checks or denial triage, that pays for itself in staff hours, and add more later."
+      },
+      {
+        "title": "AI Revenue Cycle Management Tools for RCM Vendors",
+        "text": "Add AI features to your RCM platform: coding suggestions, claim scrubbing assistants and payer rule lookups, built as product features with usage metering."
+      },
+      {
+        "title": "AI Revenue Cycle Management Workflow Design",
+        "text": "We map your current workflow step by step and decide where the agent acts, where it suggests, and where a human must approve."
+      },
+      {
+        "title": "Eligibility and Prior Auth Checks",
+        "text": "Automated 270/271 checks and payer portal lookups before visits, with exceptions routed to staff."
+      },
+      {
+        "title": "Payment Posting and Reconciliation",
+        "text": "Match 835 remittance lines and deposits to claims, flag underpayments against contracted rates."
+      },
+      {
+        "title": "Pricing for RCM Automations",
+        "text": "AI revenue cycle management cost depends on the step automated, data sources and volume. Indicative pricing is $4,000 to $39,000 per automation, scoped to the use case."
+      }
     ]
   },
   "edge": {
     "title": "Why RCM teams build with us",
     "items": [
-      { "title": "Approval gates", "text": "Agents pause before any claim, appeal or posting is sent." },
-      { "title": "Evaluation before launch", "text": "We test against a labelled set of your past cases and monitor outputs after." },
-      { "title": "EDI fluency", "text": "We work with X12 837, 835, 270/271 and 276/277 transactions directly." },
-      { "title": "No accuracy promises", "text": "We report measured results from your own evaluation set instead of quoting marketing figures." }
+      {
+        "title": "Approval gates",
+        "text": "Agents pause before any claim, appeal or posting is sent."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "We test against a labelled set of your past cases and monitor outputs after."
+      },
+      {
+        "title": "EDI fluency",
+        "text": "We work with X12 837, 835, 270/271 and 276/277 transactions directly."
+      },
+      {
+        "title": "No accuracy promises",
+        "text": "We report measured results from your own evaluation set instead of quoting marketing figures."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Map the revenue cycle, volumes, systems and pain points.", "deliverable": "Automation shortlist and fixed estimate" },
-    { "title": "Evaluation set", "text": "Collect and label de-identified past cases.", "deliverable": "Labelled test set" },
-    { "title": "Build", "text": "Agent, integrations and review queue built with weekly demos.", "deliverable": "Staging automation" },
-    { "title": "Supervised pilot", "text": "Billers review every output while we measure quality.", "deliverable": "Pilot results report" },
-    { "title": "Rollout and monitoring", "text": "Expand volume, monitor drift and support.", "deliverable": "Production automation and dashboard" }
+    {
+      "title": "Discovery",
+      "text": "Map the revenue cycle, volumes, systems and pain points.",
+      "deliverable": "Automation shortlist and fixed estimate"
+    },
+    {
+      "title": "Evaluation set",
+      "text": "Collect and label de-identified past cases.",
+      "deliverable": "Labelled test set"
+    },
+    {
+      "title": "Build",
+      "text": "Agent, integrations and review queue built with weekly demos.",
+      "deliverable": "Staging automation"
+    },
+    {
+      "title": "Supervised pilot",
+      "text": "Billers review every output while we measure quality.",
+      "deliverable": "Pilot results report"
+    },
+    {
+      "title": "Rollout and monitoring",
+      "text": "Expand volume, monitor drift and support.",
+      "deliverable": "Production automation and dashboard"
+    }
   ],
   "tech": [
-    { "name": "Python" },
-    { "name": "LangGraph" },
-    { "name": "Claude" },
-    { "name": "OpenAI" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "Node.js" },
-    { "name": "AWS" },
-    { "name": "n8n" }
+    {
+      "name": "Python"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "n8n"
+    }
   ],
-  "industries": ["RCM Software", "Medical Billing", "HealthTech SaaS"],
+  "industries": [
+    "RCM Software",
+    "Medical Billing",
+    "HealthTech SaaS"
+  ],
   "pricing": {
     "title": "What RCM automation costs",
     "range": "$4,000 to $39,000 per automation",
@@ -93,23 +213,120 @@
       "A denial triage agent reading 835 files is at the lower end. A coding assistant that reads clinical notes, integrates with an EHR and needs a large evaluation set sits higher."
     ],
     "factors": [
-      { "title": "Data sources", "text": "Clearinghouse APIs, EHR access and payer portals each add integration work." },
-      { "title": "Volume", "text": "Higher claim volume raises model usage and hosting costs." },
-      { "title": "Evaluation depth", "text": "More case types need larger labelled sets." },
-      { "title": "Write-back", "text": "Posting results into your billing system needs careful approval flows." }
+      {
+        "title": "Data sources",
+        "text": "Clearinghouse APIs, EHR access and payer portals each add integration work."
+      },
+      {
+        "title": "Volume",
+        "text": "Higher claim volume raises model usage and hosting costs."
+      },
+      {
+        "title": "Evaluation depth",
+        "text": "More case types need larger labelled sets."
+      },
+      {
+        "title": "Write-back",
+        "text": "Posting results into your billing system needs careful approval flows."
+      }
     ]
   },
   "faqs": [
-    { "q": "Will AI submit claims on its own?", "a": "No. Agents prepare claims, appeals and postings, and a person approves before anything is sent." },
-    { "q": "Can AI code charts?", "a": "It can suggest CPT and ICD-10 codes from notes for a qualified coder to confirm. We do not promise accuracy figures; we measure against your own labelled cases." },
-    { "q": "How is patient data protected?", "a": "Encryption in transit and at rest, role-based access, minimal data in prompts and audit logs. The compliance scope is agreed in writing per project." },
-    { "q": "Which clearinghouses can you connect to?", "a": "Any with an API or SFTP exchange for X12 files, such as those your platform already uses." },
-    { "q": "Which model do you use?", "a": "Claude, OpenAI or Gemini, chosen per task after testing, with options for private deployment." }
+    {
+      "q": "Will AI submit claims on its own?",
+      "a": "No. Agents prepare claims, appeals and postings, and a person approves before anything is sent."
+    },
+    {
+      "q": "Can AI code charts?",
+      "a": "It can suggest CPT and ICD-10 codes from notes for a qualified coder to confirm. We do not promise accuracy figures; we measure against your own labelled cases."
+    },
+    {
+      "q": "How is patient data protected?",
+      "a": "Encryption in transit and at rest, role-based access, minimal data in prompts and audit logs. The compliance scope is agreed in writing per project."
+    },
+    {
+      "q": "Which clearinghouses can you connect to?",
+      "a": "Any with an API or SFTP exchange for X12 files, such as those your platform already uses."
+    },
+    {
+      "q": "Which model do you use?",
+      "a": "Claude, OpenAI or Gemini, chosen per task after testing, with options for private deployment."
+    }
   ],
-  "relatedSlugs": ["prior-authorization-automation", "ai-scribe-clinical-documentation", "healthcare-data-analytics", "healthcare-ai-solutions"],
+  "relatedSlugs": [
+    "prior-authorization-automation",
+    "ai-scribe-clinical-documentation",
+    "healthcare-data-analytics",
+    "healthcare-ai-solutions"
+  ],
   "finalCta": {
     "title": "Automate one step of your revenue cycle first",
     "text": "Pick the step that costs your billers the most time, and we will scope an automation with approval gates.",
-    "bullets": ["Indicative $4,000 to $39,000 per automation", "Human approval before anything is sent", "Evaluated on your own cases"]
-  }
+    "bullets": [
+      "Indicative $4,000 to $39,000 per automation",
+      "Human approval before anything is sent",
+      "Evaluated on your own cases"
+    ]
+  },
+  "matrix": {
+    "title": "RCM automation: manual work queues vs reviewed agents",
+    "intro": "Compare how denials and remittances are handled today with an agent-assisted worklist.",
+    "columns": [
+      "On",
+      "Manual biller workflow",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Remittance posting",
+        "Billers read 835 lines and key adjustments by hand.",
+        "Agent parses the 835 and proposes matched postings."
+      ],
+      [
+        "Denial triage",
+        "Sorted by date, worked in order received.",
+        "Grouped by reason code with a drafted next step."
+      ],
+      [
+        "Appeals",
+        "Letters rewritten from old documents each time.",
+        "Draft built from the claim, note and payer rules, then reviewed."
+      ],
+      [
+        "Control",
+        "Errors found after submission.",
+        "Approval gate on every submission, with a full audit log."
+      ],
+      [
+        "Pricing",
+        "Added headcount as claim volume grows.",
+        "Fixed price per automation, scoped to your workflow."
+      ],
+      [
+        "Compliance scope",
+        "Handled informally.",
+        "Safeguards listed, and scope agreed in writing per project."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "RCM discovery",
+      "text": "A 2 or 4 week workshop mapping claim flows and denial reasons, ending in architecture and a fixed estimate.",
+      "bestFor": "Vendors unsure which automations to build first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope RCM automation",
+      "text": "One workflow such as denial drafting or eligibility checks, built with approval gates and logging.",
+      "bestFor": "Teams with a prioritized denial or posting workflow.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated healthcare engineer",
+      "text": "An engineer who reads X12 and FHIR, on your board from $23 per hour.",
+      "bestFor": "Vendors extending an existing billing platform.",
+      "featured": false
+    }
+  ]
 }

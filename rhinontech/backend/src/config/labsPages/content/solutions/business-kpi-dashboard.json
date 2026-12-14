@@ -15,78 +15,204 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Metric definitions first", "text": "Each KPI gets a written definition, owner and formula before anything is charted." },
-      { "title": "One warehouse", "text": "Data from every source lands in one PostgreSQL or BigQuery store, refreshed on a schedule." },
-      { "title": "Drill to the row", "text": "Click any number to see the records behind it." }
+      {
+        "title": "Metric definitions first",
+        "text": "Each KPI gets a written definition, owner and formula before anything is charted."
+      },
+      {
+        "title": "One warehouse",
+        "text": "Data from every source lands in one PostgreSQL or BigQuery store, refreshed on a schedule."
+      },
+      {
+        "title": "Drill to the row",
+        "text": "Click any number to see the records behind it."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Data pipelines from your tools, a modeled warehouse, a metric glossary, dashboards for each audience and scheduled reports to email or Slack." },
-    { "title": "Who it is for", "text": "Founders, COOs and finance leads at SMBs and SaaS companies who currently build their weekly numbers by hand in spreadsheets." },
-    { "title": "Timeline", "text": "A first dashboard over two or three sources usually takes 4 to 6 weeks. Each further source or audience is added in short cycles." },
-    { "title": "Team", "text": "A data engineer for pipelines and modeling, a full-stack engineer for custom dashboards, and a lead who runs the metric definition sessions." },
-    { "title": "Ownership", "text": "You own the warehouse, pipelines, SQL models and dashboards, all in your cloud or BI accounts." },
-    { "title": "Data sources", "text": "HubSpot, Salesforce, Stripe, QuickBooks, Xero, Google Analytics 4, your product database, Jira, Procore and spreadsheets." }
+    {
+      "title": "What you get",
+      "text": "Data pipelines from your tools, a modeled warehouse, a metric glossary, dashboards for each audience and scheduled reports to email or Slack."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders, COOs and finance leads at SMBs and SaaS companies who currently build their weekly numbers by hand in spreadsheets."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first dashboard over two or three sources usually takes 4 to 6 weeks. Each further source or audience is added in short cycles."
+    },
+    {
+      "title": "Team",
+      "text": "A data engineer for pipelines and modeling, a full-stack engineer for custom dashboards, and a lead who runs the metric definition sessions."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the warehouse, pipelines, SQL models and dashboards, all in your cloud or BI accounts."
+    },
+    {
+      "title": "Data sources",
+      "text": "HubSpot, Salesforce, Stripe, QuickBooks, Xero, Google Analytics 4, your product database, Jira, Procore and spreadsheets."
+    }
   ],
   "overview": {
     "title": "KPI Reporting Automation Starts With Agreed Definitions",
     "paragraphs": [
       "Before building anything we run a short working session for each metric. What counts as a new customer: signed contract, first payment or first login? Is revenue booked, billed or collected? Which date decides the month? These answers go into a metric glossary, and the SQL models follow it exactly. That glossary is often the most useful thing a leadership team gets from the project.",
       "Then the pipelines do the work people did by hand. Sources sync on a schedule, models recalculate, and the Monday report is ready before anyone opens a laptop. Where a decision depends on minutes, not days, we add real time KPI tracking for that metric only, such as open support tickets or jobs in progress, rather than making every chart live and expensive.",
-      "A KPI dashboard for small business teams does not need a heavy BI platform. Sometimes Metabase or Looker Studio on a clean warehouse is enough. We recommend custom-built screens only when the dashboard sits inside your product or needs workflows next to the numbers."
-    ]
+      "A KPI dashboard for small business teams does not need a heavy BI platform. Sometimes Metabase or Looker Studio on a clean warehouse is enough. We recommend custom-built screens only when the dashboard sits inside your product or needs workflows next to the numbers.",
+      "Without agreed definitions, finance counts a customer at signature and sales counts at first login, so the dashboard starts an argument instead of ending one. We build the metric dictionary first, then the pipelines that pull from your CRM, billing and product database, then the views: executive summary, sales, operations and finance. Each number links to its definition and its source query. Access is role-based, so each team sees what it should."
+    ],
+    "callout": {
+      "title": "Teams arguing over the numbers?",
+      "text": "Book a call and tell us three metrics that never match.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How the numbers get to the dashboard",
     "steps": [
-      { "title": "Extract", "text": "Connectors pull data from each source on a schedule, or by webhook for live metrics." },
-      { "title": "Model", "text": "SQL models clean, join and calculate each metric according to the glossary." },
-      { "title": "Check", "text": "Automated tests catch missing data, duplicates and sudden jumps before they reach a chart." },
-      { "title": "Publish", "text": "Dashboards refresh and scheduled reports go out by email or Slack with a short written summary." }
+      {
+        "title": "Extract",
+        "text": "Connectors pull data from each source on a schedule, or by webhook for live metrics."
+      },
+      {
+        "title": "Model",
+        "text": "SQL models clean, join and calculate each metric according to the glossary."
+      },
+      {
+        "title": "Check",
+        "text": "Automated tests catch missing data, duplicates and sudden jumps before they reach a chart."
+      },
+      {
+        "title": "Publish",
+        "text": "Dashboards refresh and scheduled reports go out by email or Slack with a short written summary."
+      }
     ],
-    "banner": { "text": "Send us the spreadsheet your team builds every week. We will show you how it would run on its own.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Send us the spreadsheet your team builds every week. We will show you how it would run on its own.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Business Reporting Dashboard Builds",
     "items": [
-      { "title": "Multi Source Reporting Dashboard on One Warehouse", "text": "CRM, billing, accounting, product and support data are joined on shared keys such as customer ID. You can finally see revenue, usage and support load for the same account on one screen." },
-      { "title": "Executive KPI Dashboard for Weekly Leadership Reviews", "text": "A single page of the ten or so numbers leadership reviews each week, with targets, trend lines and the change since last week. Each metric links to its definition and owner." },
-      { "title": "Sales and Operations Dashboard for Team Leads", "text": "Pipeline, bookings, capacity, jobs in progress and backlog in one view, so sales and delivery plan against the same numbers. Filters by region, team or product line." },
-      { "title": "Scheduled Reports With Written Summaries", "text": "Reports go out on a schedule with a short AI-written summary of what changed and why, based only on the numbers in the report. A person can review the summary before it is sent." },
-      { "title": "Data Quality Checks and Alerts", "text": "Tests run after each refresh and alert the owner when a source fails, a value jumps or rows go missing. Broken numbers are flagged instead of shown." },
-      { "title": "Embedded Dashboards in Your Product", "text": "For SaaS companies, we build customer-facing analytics inside your app with tenant isolation, so each customer sees only their own data." }
+      {
+        "title": "Multi Source Reporting Dashboard on One Warehouse",
+        "text": "CRM, billing, accounting, product and support data are joined on shared keys such as customer ID. You can finally see revenue, usage and support load for the same account on one screen."
+      },
+      {
+        "title": "Executive KPI Dashboard for Weekly Leadership Reviews",
+        "text": "A single page of the ten or so numbers leadership reviews each week, with targets, trend lines and the change since last week. Each metric links to its definition and owner."
+      },
+      {
+        "title": "Sales and Operations Dashboard for Team Leads",
+        "text": "Pipeline, bookings, capacity, jobs in progress and backlog in one view, so sales and delivery plan against the same numbers. Filters by region, team or product line."
+      },
+      {
+        "title": "Scheduled Reports With Written Summaries",
+        "text": "Reports go out on a schedule with a short AI-written summary of what changed and why, based only on the numbers in the report. A person can review the summary before it is sent."
+      },
+      {
+        "title": "Data Quality Checks and Alerts",
+        "text": "Tests run after each refresh and alert the owner when a source fails, a value jumps or rows go missing. Broken numbers are flagged instead of shown."
+      },
+      {
+        "title": "Embedded Dashboards in Your Product",
+        "text": "For SaaS companies, we build customer-facing analytics inside your app with tenant isolation, so each customer sees only their own data."
+      }
     ]
   },
   "edge": {
     "title": "Why our dashboards get used",
     "items": [
-      { "title": "Definitions everyone signed off", "text": "Fewer arguments about whose number is right." },
-      { "title": "Traceable numbers", "text": "Every figure drills down to the underlying rows and their source system." },
-      { "title": "Tested pipelines", "text": "Data tests run on each refresh, so problems surface before the meeting." },
-      { "title": "Right tool for the size", "text": "We pick Metabase, Looker Studio, Power BI or a custom build based on your team, not our preference." },
-      { "title": "Cost-aware refresh", "text": "Only metrics that need it run in real time, keeping warehouse costs down." }
+      {
+        "title": "Definitions everyone signed off",
+        "text": "Fewer arguments about whose number is right."
+      },
+      {
+        "title": "Traceable numbers",
+        "text": "Every figure drills down to the underlying rows and their source system."
+      },
+      {
+        "title": "Tested pipelines",
+        "text": "Data tests run on each refresh, so problems surface before the meeting."
+      },
+      {
+        "title": "Right tool for the size",
+        "text": "We pick Metabase, Looker Studio, Power BI or a custom build based on your team, not our preference."
+      },
+      {
+        "title": "Cost-aware refresh",
+        "text": "Only metrics that need it run in real time, keeping warehouse costs down."
+      }
     ]
   },
   "process": [
-    { "title": "Metric workshop", "text": "Agree definitions, owners and targets for each KPI with the people who use them.", "deliverable": "Metric glossary" },
-    { "title": "Source audit", "text": "Check access, data quality and join keys across every source.", "deliverable": "Source map and data quality notes" },
-    { "title": "Pipelines and models", "text": "Build connectors, warehouse tables and SQL models with tests.", "deliverable": "Modeled warehouse" },
-    { "title": "Dashboards", "text": "Build dashboards and reports per audience, reviewed in weekly demos.", "deliverable": "Dashboards on staging" },
-    { "title": "Launch", "text": "Parallel run against your current spreadsheets, then switch over with monitoring.", "deliverable": "Live dashboards and runbook" }
+    {
+      "title": "Metric workshop",
+      "text": "Agree definitions, owners and targets for each KPI with the people who use them.",
+      "deliverable": "Metric glossary"
+    },
+    {
+      "title": "Source audit",
+      "text": "Check access, data quality and join keys across every source.",
+      "deliverable": "Source map and data quality notes"
+    },
+    {
+      "title": "Pipelines and models",
+      "text": "Build connectors, warehouse tables and SQL models with tests.",
+      "deliverable": "Modeled warehouse"
+    },
+    {
+      "title": "Dashboards",
+      "text": "Build dashboards and reports per audience, reviewed in weekly demos.",
+      "deliverable": "Dashboards on staging"
+    },
+    {
+      "title": "Launch",
+      "text": "Parallel run against your current spreadsheets, then switch over with monitoring.",
+      "deliverable": "Live dashboards and runbook"
+    }
   ],
   "tech": [
-    { "name": "PostgreSQL" },
-    { "name": "BigQuery" },
-    { "name": "dbt" },
-    { "name": "Airbyte" },
-    { "name": "Metabase" },
-    { "name": "Looker Studio" },
-    { "name": "Power BI" },
-    { "name": "Python" },
-    { "name": "Next.js" },
-    { "name": "Apache ECharts" }
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "BigQuery"
+    },
+    {
+      "name": "dbt"
+    },
+    {
+      "name": "Airbyte"
+    },
+    {
+      "name": "Metabase"
+    },
+    {
+      "name": "Looker Studio"
+    },
+    {
+      "name": "Power BI"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Apache ECharts"
+    }
   ],
-  "industries": ["B2B SaaS", "Construction and ConTech", "HealthTech SaaS", "Ecommerce"],
+  "industries": [
+    "B2B SaaS",
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "Ecommerce"
+  ],
   "pricing": {
     "title": "What a KPI dashboard costs",
     "range": "",
@@ -95,23 +221,119 @@
       "Two or three sources with a dozen metrics in Metabase is a small build. Many sources, messy joins, real-time metrics and custom embedded dashboards increase scope. Warehouse, connector and BI licenses are billed to your accounts, and we estimate them up front."
     ],
     "factors": [
-      { "title": "Number of sources", "text": "Each source needs a connector, schema mapping and tests." },
-      { "title": "Data quality", "text": "Missing IDs and inconsistent records across tools need cleanup logic." },
-      { "title": "Refresh frequency", "text": "Real-time metrics cost more to build and run than daily refreshes." },
-      { "title": "Custom versus BI tool", "text": "A custom dashboard in your app is more work than configuring a BI tool." }
+      {
+        "title": "Number of sources",
+        "text": "Each source needs a connector, schema mapping and tests."
+      },
+      {
+        "title": "Data quality",
+        "text": "Missing IDs and inconsistent records across tools need cleanup logic."
+      },
+      {
+        "title": "Refresh frequency",
+        "text": "Real-time metrics cost more to build and run than daily refreshes."
+      },
+      {
+        "title": "Custom versus BI tool",
+        "text": "A custom dashboard in your app is more work than configuring a BI tool."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a data warehouse?", "a": "For more than one or two sources, yes. A small PostgreSQL or BigQuery warehouse is cheap to run and makes every number traceable." },
-    { "q": "Can you work with our existing BI tool?", "a": "Yes. We build the pipelines and models, and the dashboards can sit in Power BI, Looker Studio, Metabase or Tableau." },
-    { "q": "How fresh will the data be?", "a": "Most metrics refresh daily or hourly. Metrics that drive same-day decisions can update in near real time from webhooks." },
-    { "q": "Will the AI summaries make things up?", "a": "They are generated only from the numbers in the report and can be reviewed before sending. We test them against past reports before launch." },
-    { "q": "What if our source data is messy?", "a": "We find that in the source audit and either clean it in the models or recommend fixes at the source, with the trade-offs explained." }
+    {
+      "q": "Do we need a data warehouse?",
+      "a": "For more than one or two sources, yes. A small PostgreSQL or BigQuery warehouse is cheap to run and makes every number traceable."
+    },
+    {
+      "q": "Can you work with our existing BI tool?",
+      "a": "Yes. We build the pipelines and models, and the dashboards can sit in Power BI, Looker Studio, Metabase or Tableau."
+    },
+    {
+      "q": "How fresh will the data be?",
+      "a": "Most metrics refresh daily or hourly. Metrics that drive same-day decisions can update in near real time from webhooks."
+    },
+    {
+      "q": "Will the AI summaries make things up?",
+      "a": "They are generated only from the numbers in the report and can be reviewed before sending. We test them against past reports before launch."
+    },
+    {
+      "q": "What if our source data is messy?",
+      "a": "We find that in the source audit and either clean it in the models or recommend fixes at the source, with the trade-offs explained."
+    }
   ],
-  "relatedSlugs": ["operations-automation", "client-portal", "crm-tool-integration"],
+  "relatedSlugs": [
+    "operations-automation",
+    "client-portal",
+    "crm-tool-integration"
+  ],
   "finalCta": {
     "title": "Walk into Monday with numbers everyone trusts",
     "text": "Show us the reports you build by hand today. We will map the sources and price a dashboard that runs on its own.",
-    "bullets": ["Metric glossary agreed with your team", "Every number traceable to its source", "Warehouse and dashboards in your accounts"]
-  }
+    "bullets": [
+      "Metric glossary agreed with your team",
+      "Every number traceable to its source",
+      "Warehouse and dashboards in your accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Spreadsheet reporting vs a governed KPI dashboard",
+    "intro": "This compares weekly spreadsheet reports with a dashboard built on agreed definitions.",
+    "columns": [
+      "On",
+      "Manual spreadsheets",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Analyst hours every reporting cycle",
+        "Fixed build price, then light maintenance"
+      ],
+      [
+        "Definitions",
+        "Each report defines terms its own way",
+        "One metric dictionary, shown beside every number"
+      ],
+      [
+        "Data sources",
+        "Exports pasted by hand",
+        "Automated pulls from CRM, billing and product"
+      ],
+      [
+        "Freshness",
+        "Updated on Mondays",
+        "Scheduled refresh with last-updated time shown"
+      ],
+      [
+        "Traceability",
+        "Hard to explain a figure",
+        "Each number links to its source query"
+      ],
+      [
+        "Access",
+        "Everyone sees everything or nothing",
+        "Role-based views per team"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Metrics discovery",
+      "text": "A 2 or 4 week workshop that agrees definitions and sources, ending in a fixed estimate.",
+      "bestFor": "Teams without shared definitions",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price dashboard build",
+      "text": "Pipelines, metric dictionary and role-based views delivered in milestones.",
+      "bestFor": "A defined set of core metrics",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Data engineers from $23 per hour for new metrics.",
+      "bestFor": "Companies adding sources each quarter",
+      "featured": false
+    }
+  ]
 }

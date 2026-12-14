@@ -59,8 +59,14 @@
     "title": "Legacy Application Modernization for Startups Outgrowing Their First Codebase",
     "paragraphs": [
       "Legacy does not only mean twenty-year-old mainframes. A startup that grew fast on a single Laravel or Django monolith often hits the same wall by year four: slow deploys, a schema nobody fully understands, no tests, and one engineer who knows how invoicing works. Rewriting from scratch is tempting and usually wrong. It freezes the roadmap for months and rediscovers every edge case the old code already handles.",
-      "Our legacy application modernization process follows the strangler fig pattern. We put a routing layer in front of the old app, build a new service for one bounded area such as reporting or user management, mirror traffic to compare results, then switch. AI tools help us read and summarize large unfamiliar codebases faster, but every change is reviewed by an engineer and covered by tests. Once data sits behind clean APIs, adding search, document extraction or an AI assistant becomes a normal feature, not a research project."
-    ]
+      "Our legacy application modernization process follows the strangler fig pattern. We put a routing layer in front of the old app, build a new service for one bounded area such as reporting or user management, mirror traffic to compare results, then switch. AI tools help us read and summarize large unfamiliar codebases faster, but every change is reviewed by an engineer and covered by tests. Once data sits behind clean APIs, adding search, document extraction or an AI assistant becomes a normal feature, not a research project.",
+      "If your monolith is the product, a full rewrite is the riskiest option on the table. Teams that attempt it freeze features for a year and then discover the old code held rules nobody documented. We take a module at a time: map the dependencies, write tests around current behavior, move the module behind an API, and only then replace the internals. You keep shipping, billing and reporting through the whole process, and each module has its own rollback."
+    ],
+    "callout": {
+      "title": "Monolith slowing every release?",
+      "text": "Book a call and we will review your module structure and suggest the safest first slice.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How One Slice Moves From Old to New",
@@ -267,5 +273,66 @@
       "Sequenced plan with a fixed estimate for the first slice",
       "NDA signed before we read any code"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Big-bang rewrite vs incremental modernization",
+    "intro": "The common alternative is a rewrite from scratch; this shows how module-by-module work differs.",
+    "columns": [
+      "On",
+      "Full rewrite",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Large upfront estimate that tends to drift",
+        "Fixed price per module, agreed before each starts"
+      ],
+      [
+        "Features during work",
+        "Frozen or built twice, in old and new",
+        "Old system keeps shipping while modules move"
+      ],
+      [
+        "Hidden rules",
+        "Discovered after launch, by customers",
+        "Characterization tests capture current behavior first"
+      ],
+      [
+        "Risk",
+        "One cutover date, one chance",
+        "Each module cut over with its own rollback"
+      ],
+      [
+        "Data",
+        "Big migration at the end",
+        "Incremental sync and checked data moves per module"
+      ],
+      [
+        "Ownership",
+        "Often a new vendor lock-in",
+        "You own repos, cloud accounts and documentation"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Modernization assessment",
+      "text": "A 2 or 4 week workshop mapping modules, risks and order of work, with a fixed estimate.",
+      "bestFor": "Teams unsure where to start with the monolith",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price module migration",
+      "text": "One module at a time, tested and cut over with rollback, in agreed milestones.",
+      "bestFor": "A clear first module such as billing or auth",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers embedded in your codebase from $23 per hour, no minimum commitment.",
+      "bestFor": "Long programs spanning many modules",
+      "featured": false
+    }
+  ]
 }

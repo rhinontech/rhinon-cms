@@ -60,8 +60,14 @@
     "paragraphs": [
       "Good software maintenance and support has four parts. Corrective work fixes bugs users report. Adaptive work keeps the app running on new iOS, Android and browser versions and on changed third-party APIs. Preventive work upgrades libraries, rotates credentials and patches vulnerabilities before they become incidents. Small improvements cover the copy changes, new report columns and tweaks that pile up after launch.",
       "Most teams only budget for the first. That is how an app ends up three framework versions behind, with an expired push certificate and a Play Store warning about the target API level. A software support retainer spreads that work across the year so it never lands as a rewrite. Managed software support means we track those deadlines for you.",
-      "We also take over apps we didn't build. The first two weeks go into reading the code, getting builds running in CI, adding error tracking with Sentry or Crashlytics and writing down what we found. You get an honest list of risks, ranked by how likely they are to hurt users, before you commit to a monthly plan."
-    ]
+      "We also take over apps we didn't build. The first two weeks go into reading the code, getting builds running in CI, adding error tracking with Sentry or Crashlytics and writing down what we found. You get an honest list of risks, ranked by how likely they are to hurt users, before you commit to a monthly plan.",
+      "Maintenance is easiest to ignore until a deadline arrives. Apple announces a minimum SDK, a payment provider retires an API version, or a dependency flags a critical vulnerability, and the original developers are no longer around. We take over the repo with a short audit: build reproducibility, dependency age, crash rates, test coverage and the list of environments. Then a monthly plan covers patches, OS compatibility and small fixes, with a report each month listing what changed, what crashed and what is coming due."
+    ],
+    "callout": {
+      "title": "Inherited an app nobody understands?",
+      "text": "Book a call and we will outline what an audit and a monthly plan would cover.",
+      "cta": "Audit your app"
+    }
   },
   "workflow": {
     "title": "How Support Runs Each Month",
@@ -243,12 +249,14 @@
     {
       "title": "Dedicated developer",
       "text": "An engineer working on your app most days, from $23 per hour, with no minimum commitment and free replacement.",
-      "bestFor": "Apps with a constant flow of changes"
+      "bestFor": "Apps with a constant flow of changes",
+      "featured": false
     },
     {
       "title": "Fixed-scope upgrade",
       "text": "A one-off project with clear milestones, such as a major framework upgrade or a store compliance fix.",
-      "bestFor": "Apps that need catching up before regular support"
+      "bestFor": "Apps that need catching up before regular support",
+      "featured": false
     }
   ],
   "faqs": [
@@ -285,6 +293,47 @@
       "Written audit and risk list",
       "Upgrade calendar for the year",
       "Response terms agreed before work starts"
+    ]
+  },
+  "matrix": {
+    "title": "App maintenance: ad hoc fixes vs a planned support plan",
+    "intro": "Compare calling a developer when something breaks with a monthly plan that prevents breakage.",
+    "columns": [
+      "On",
+      "Ad hoc developer calls",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Response",
+        "Whoever is free, when they are free.",
+        "Agreed response targets and a named developer."
+      ],
+      [
+        "Updates",
+        "Done after users complain.",
+        "Planned iOS, Android and dependency updates before deadlines."
+      ],
+      [
+        "Visibility",
+        "You hear about issues from users.",
+        "Monthly report with crashes, fixes and upcoming deadlines."
+      ],
+      [
+        "Knowledge",
+        "Lives in one person's head.",
+        "Documented builds, environments and runbooks."
+      ],
+      [
+        "Pricing",
+        "Emergency rates and surprise quotes.",
+        "Monthly plan, or dedicated developer from $23 per hour."
+      ],
+      [
+        "Ownership",
+        "Access shared informally.",
+        "You own repos, store accounts and cloud accounts."
+      ]
     ]
   }
 }

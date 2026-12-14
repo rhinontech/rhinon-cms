@@ -60,8 +60,14 @@
     "paragraphs": [
       "Private AI deployment for startups is often a sales problem before it is a technical one. Your product works, but a hospital software buyer, a bank or a government contractor will not allow customer data to leave a named region or a named cloud. A private model setup lets you answer the security questionnaire with an architecture diagram instead of a promise.",
       "There are three levels, and most teams need the first or second. A managed private endpoint such as AWS Bedrock or Azure OpenAI keeps traffic inside your cloud provider and region. A self-hosted open-weight model on vLLM gives full control and no third-party model provider at all. An on-premises or air-gapped install suits the strictest buyers and costs the most to run.",
-      "Our private AI deployment process starts by writing down what your contracts actually require, then picks the lightest setup that meets it. Overbuilding here is expensive, because idle GPUs still cost money."
-    ]
+      "Our private AI deployment process starts by writing down what your contracts actually require, then picks the lightest setup that meets it. Overbuilding here is expensive, because idle GPUs still cost money.",
+      "Some data cannot go to a public AI API: patient notes, legal drafts, unreleased financials, customer lists under contract. Teams in that position often ban AI outright, then watch staff paste the same text into consumer chatbots anyway. Private AI deployment gives them a sanctioned path. We run the model inside your own cloud account or servers, put access control and logging in front of it, and connect it to your documents so the answers stay inside the boundary you set."
+    ],
+    "callout": {
+      "title": "Data too sensitive for public AI?",
+      "text": "Book a call and we will walk through where the model could run in your cloud and what it would cost to host.",
+      "cta": "Plan my private AI"
+    }
   },
   "workflow": {
     "title": "How a request flows in a private setup",
@@ -265,5 +271,66 @@
       "Per-token vs per-GPU cost modeled upfront",
       "Runs in accounts and regions you control"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Private AI Deployment: Public API or Models Inside Your Cloud",
+    "intro": "A public API is quickest to start; this shows how a private setup differs on data, cost and control.",
+    "columns": [
+      "On",
+      "Public AI API",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Where data goes",
+        "Prompts leave your network to the provider",
+        "Prompts stay inside your cloud account or servers"
+      ],
+      [
+        "How you pay",
+        "Per-token charges, unpredictable at scale",
+        "Fixed build fee plus GPU or managed-endpoint hosting costs"
+      ],
+      [
+        "Model choice",
+        "Whatever the provider currently offers",
+        "Bedrock, Azure OpenAI or open models on vLLM, chosen by need"
+      ],
+      [
+        "Access control",
+        "One shared key for the whole app",
+        "Role-based access and per-user audit logs"
+      ],
+      [
+        "Updates",
+        "Provider can retire or change a model",
+        "You pin versions and upgrade on your own schedule"
+      ],
+      [
+        "Compliance scope",
+        "Assumed from the provider's own documents",
+        "Agreed in writing for each project, with safeguards described"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Hosting and model assessment",
+      "text": "We compare Bedrock, Azure OpenAI and self-hosted options against your data rules and write the estimate.",
+      "bestFor": "Teams choosing where the model should run",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price private deployment",
+      "text": "Model hosting, access control, logging and a first retrieval use case built to a fixed scope.",
+      "bestFor": "Companies ready to move off public APIs",
+      "featured": true
+    },
+    {
+      "title": "Dedicated AI infrastructure engineers",
+      "text": "Engineers from $23 per hour for model upgrades, GPU tuning and new use cases.",
+      "bestFor": "Teams running several private models",
+      "featured": false
+    }
+  ]
 }

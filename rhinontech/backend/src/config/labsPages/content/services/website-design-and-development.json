@@ -59,8 +59,14 @@
     "title": "Website Development Services for Small Business and SaaS Teams",
     "paragraphs": [
       "A small business site has one job: turn a visitor into a call, a demo booking or a signup. Website development services for small business teams should start with that conversion path, then design the pages around it. We map the main visitor types, the questions each one asks, and the page that answers them, before a pixel is drawn.",
-      "Technical SEO for websites is part of the build: clean URL structure, canonical tags, XML sitemaps, schema markup for products and FAQs, redirects from every old URL, and server-rendered pages that search engines can read. We do not promise rankings, but we make sure nothing in the build holds them back."
-    ]
+      "Technical SEO for websites is part of the build: clean URL structure, canonical tags, XML sitemaps, schema markup for products and FAQs, redirects from every old URL, and server-rendered pages that search engines can read. We do not promise rankings, but we make sure nothing in the build holds them back.",
+      "Most marketing sites die from the same two things: slow pages and a marketing team that needs a developer to change a headline. We build on Next.js with a headless CMS, so editors change copy, add landing pages and publish blog posts without a deploy. Pages are statically generated, images optimized, metadata and schema set per page, and analytics events fire on the actions that matter, such as demo requests."
+    ],
+    "callout": {
+      "title": "Waiting on dev for copy edits?",
+      "text": "Book a call and we will show how editors publish without a developer.",
+      "cta": "See the Editor"
+    }
   },
   "workflow": {
     "title": "How a Site Comes Together",
@@ -266,5 +272,61 @@
       "CMS your marketers can use",
       "Technical SEO done in the build"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Custom Next.js website vs a template site builder",
+    "intro": "How fast it loads and how freely you can change it.",
+    "columns": [
+      "On",
+      "Template site builder",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Speed",
+        "Heavy themes and plug-ins",
+        "Static pages, optimized images, measured Core Web Vitals"
+      ],
+      [
+        "Editing",
+        "Locked to the builder's blocks",
+        "Headless CMS fields tailored to your pages"
+      ],
+      [
+        "SEO",
+        "Basic settings",
+        "Metadata, schema, sitemaps and redirects per page"
+      ],
+      [
+        "Integrations",
+        "Plug-in marketplace",
+        "Forms and CRM wired to your stack"
+      ],
+      [
+        "Ownership",
+        "Hosted on their platform",
+        "Code in your repository, hosting in your account"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to plan structure, content types, keywords and redirects before design starts.",
+      "bestFor": "Teams migrating an existing site.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We design and build the site, CMS and integrations to a fixed scope.",
+      "bestFor": "Companies launching or rebuilding a site.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add pages, tools and experiments each month.",
+      "bestFor": "Teams iterating on the site constantly.",
+      "featured": false
+    }
+  ]
 }

@@ -60,8 +60,14 @@
     "paragraphs": [
       "On the backend, Kotlin gives Java teams null safety, data classes and coroutines while keeping every JVM library they already use. Our developers build Ktor services for lean APIs and Spring Boot services when you need its ecosystem, with PostgreSQL, Kafka or SQS, and tests in JUnit 5 and Kotest. On Android, they write Compose UI with ViewModels, Room for offline data and WorkManager for background sync.",
       "Founders who look for Kotlin developers for startups usually want one language for the Android app and the API, and with Kotlin Multiplatform, shared business logic for iOS too. We set the project up so that sharing stays practical: data models, validation and networking shared, UI kept native on each platform.",
-      "Field apps for construction teams are a good example of where this fits: offline forms on Android, photo uploads that retry when signal returns, and a Ktor API that syncs records to your main system. We also see Kotlin in HealthTech SaaS backends and B2B SaaS services moving off older Java code."
-    ]
+      "Field apps for construction teams are a good example of where this fits: offline forms on Android, photo uploads that retry when signal returns, and a Ktor API that syncs records to your main system. We also see Kotlin in HealthTech SaaS backends and B2B SaaS services moving off older Java code.",
+      "Kotlin projects usually fail at the boundary between teams: the Android app calls a Ktor API that was written by a different person with different null rules. Our Kotlin developers work both sides. In week one they pull the API contract, generate typed clients, move blocking calls onto coroutines and add tests on the serialization edge. Android code gets a clean architecture with ViewModels and Compose where it fits."
+    ],
+    "callout": {
+      "title": "Android and API out of sync?",
+      "text": "Book a call and we will review how your app and server share types today.",
+      "cta": "Review My Contract"
+    }
   },
   "workflow": {
     "title": "Moving a Java Codebase to Kotlin, Safely",
@@ -286,6 +292,42 @@
       "From $23 an hour, no minimum term",
       "Server and Android skills screened separately",
       "Replacement at no cost, with a handover"
+    ]
+  },
+  "matrix": {
+    "title": "Kotlin full-stack developers vs separate hires",
+    "intro": "How well the app and the API agree on the data.",
+    "columns": [
+      "On",
+      "Separate Android and backend hires",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Ownership",
+        "Two people, two interpretations of the API",
+        "One engineer across Android and Ktor"
+      ],
+      [
+        "Types",
+        "Hand-written models drift apart",
+        "Shared contract and generated typed clients"
+      ],
+      [
+        "Concurrency",
+        "Callbacks and blocking calls",
+        "Coroutines and Flow with tests"
+      ],
+      [
+        "Cost",
+        "Two salaries or two contractors",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Replacement",
+        "Search starts over",
+        "Free replacement guarantee"
+      ]
     ]
   }
 }

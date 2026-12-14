@@ -15,79 +15,209 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Scope before code", "text": "A 2 or 4 week discovery workshop ends with a scope, an architecture and a fixed estimate." },
-      { "title": "Weekly demos", "text": "You click through real features on staging every week, not slides about progress." },
-      { "title": "Yours from day one", "text": "Code, repositories, cloud accounts and IP sit under your ownership from the first commit." }
+      {
+        "title": "Scope before code",
+        "text": "A 2 or 4 week discovery workshop ends with a scope, an architecture and a fixed estimate."
+      },
+      {
+        "title": "Weekly demos",
+        "text": "You click through real features on staging every week, not slides about progress."
+      },
+      {
+        "title": "Yours from day one",
+        "text": "Code, repositories, cloud accounts and IP sit under your ownership from the first commit."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A working product: web app, mobile app or both, with its database, admin screens, CI/CD pipeline and a staging environment you can log into." },
-    { "title": "Who it is for", "text": "Founders who need a product development partner for startups, and SaaS teams who need a second squad to ship a new module or product line." },
-    { "title": "Timeline", "text": "Focused MVPs typically ship in 4 to 10 weeks. Larger products are cut into releases so something usable goes live early." },
-    { "title": "Team", "text": "A product engineer leads, with frontend, backend and mobile developers and a designer added as the scope needs them, all from our India-based team." },
-    { "title": "Ownership", "text": "You own all code, repositories, cloud accounts and IP. We work inside your GitHub and AWS accounts, not ours." },
-    { "title": "Stack", "text": "Next.js, React, TypeScript, Node.js and Python on PostgreSQL and AWS, with React Native, Expo or Flutter for mobile." }
+    {
+      "title": "What you get",
+      "text": "A working product: web app, mobile app or both, with its database, admin screens, CI/CD pipeline and a staging environment you can log into."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders who need a product development partner for startups, and SaaS teams who need a second squad to ship a new module or product line."
+    },
+    {
+      "title": "Timeline",
+      "text": "Focused MVPs typically ship in 4 to 10 weeks. Larger products are cut into releases so something usable goes live early."
+    },
+    {
+      "title": "Team",
+      "text": "A product engineer leads, with frontend, backend and mobile developers and a designer added as the scope needs them, all from our India-based team."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP. We work inside your GitHub and AWS accounts, not ours."
+    },
+    {
+      "title": "Stack",
+      "text": "Next.js, React, TypeScript, Node.js and Python on PostgreSQL and AWS, with React Native, Expo or Flutter for mobile."
+    }
   ],
   "overview": {
     "title": "Product Engineering Services That Start With a Written Problem",
     "paragraphs": [
       "Most product builds go wrong before the first commit. The brief says \"a platform\" and nobody has written down who logs in first, what they do on screen one, and which number tells you it worked. Our product engineering work starts there. We write user stories against real roles, sketch the core screens, and agree the one metric the first release has to move. Only then do we pick a stack and estimate.",
-      "From there we run mvp to saas product development as a series of releases. The first release proves one workflow with real users. Later releases add billing, roles and permissions, an admin panel, integrations and reporting as usage justifies them. Each release has its own acceptance list, so you always know what is done, what is in progress and what has been cut to protect the date."
-    ]
+      "From there we run mvp to saas product development as a series of releases. The first release proves one workflow with real users. Later releases add billing, roles and permissions, an admin panel, integrations and reporting as usage justifies them. Each release has its own acceptance list, so you always know what is done, what is in progress and what has been cut to protect the date.",
+      "A product company fails most often by building the wrong first version. We take a written problem and turn it into a scoped release: the three user jobs, the screens that cover them, the data model, and a list of what waits for version two. Then web, mobile and backend are built together against that scope with weekly demos. Focused MVPs typically ship in 4 to 10 weeks, and you decide each week what moves up or down."
+    ],
+    "callout": {
+      "title": "Idea needs an engineering team?",
+      "text": "Book a call and describe the problem. We will propose the smallest release that tests it.",
+      "cta": "Scope My MVP"
+    }
   },
   "workflow": {
     "title": "How a Product Moves From Idea to Release",
     "steps": [
-      { "title": "Frame the bet", "text": "We write down the user, the job they are hiring the product for, and the metric the first release must move." },
-      { "title": "Cut the scope", "text": "Features are sorted into launch, next and later. Launch gets estimated and fixed." },
-      { "title": "Build in weekly slices", "text": "Each week ends with a demo on staging and a short written note on what changed." },
-      { "title": "Release and learn", "text": "We ship to real users, watch the analytics events we agreed, and plan the next release from what they do." }
+      {
+        "title": "Frame the bet",
+        "text": "We write down the user, the job they are hiring the product for, and the metric the first release must move."
+      },
+      {
+        "title": "Cut the scope",
+        "text": "Features are sorted into launch, next and later. Launch gets estimated and fixed."
+      },
+      {
+        "title": "Build in weekly slices",
+        "text": "Each week ends with a demo on staging and a short written note on what changed."
+      },
+      {
+        "title": "Release and learn",
+        "text": "We ship to real users, watch the analytics events we agreed, and plan the next release from what they do."
+      }
     ],
-    "banner": { "text": "Not sure what the first release should contain? The discovery workshop answers that in 2 or 4 weeks, and the fee is credited to the build.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Not sure what the first release should contain? The discovery workshop answers that in 2 or 4 weeks, and the fee is credited to the build.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Product Development Outsourcing, Broken Into Pieces You Can Buy",
     "items": [
-      { "title": "Product Development Roadmap and Discovery", "text": "A 2 or 4 week workshop that turns your idea into user stories, clickable screens, an architecture diagram and a fixed estimate. You leave with a release plan you could take to any team." },
-      { "title": "Digital Product Engineering for Web and Mobile", "text": "Full builds across a Next.js web app, a React Native or Flutter mobile app and a Node.js or Python backend on PostgreSQL. One team owns the API contract between them, so the apps do not drift apart." },
-      { "title": "New Product Development Software From a Blank Repo", "text": "For a product that does not exist yet, we set up the repository, environments, auth, roles and CI/CD in week one. Feature work starts on a base that will not need rewriting at your first hundred customers." },
-      { "title": "Second Squad for an Existing SaaS", "text": "When your core team is busy, we ship a new module, integration or product line inside your codebase and follow your review rules, branching model and release calendar." },
-      { "title": "AI Features Inside the Product", "text": "Search over your own data with pgvector, drafting assistants, document extraction or agents that act inside the app. Every AI action that writes data pauses for a person to confirm it, and every call is logged." },
-      { "title": "Post-Launch Iteration and Support", "text": "After launch we keep a smaller team on bug fixes, dependency updates, monitoring and the next round of features, priced monthly so you can scale it up or down." }
+      {
+        "title": "Product Development Roadmap and Discovery",
+        "text": "A 2 or 4 week workshop that turns your idea into user stories, clickable screens, an architecture diagram and a fixed estimate. You leave with a release plan you could take to any team."
+      },
+      {
+        "title": "Digital Product Engineering for Web and Mobile",
+        "text": "Full builds across a Next.js web app, a React Native or Flutter mobile app and a Node.js or Python backend on PostgreSQL. One team owns the API contract between them, so the apps do not drift apart."
+      },
+      {
+        "title": "New Product Development Software From a Blank Repo",
+        "text": "For a product that does not exist yet, we set up the repository, environments, auth, roles and CI/CD in week one. Feature work starts on a base that will not need rewriting at your first hundred customers."
+      },
+      {
+        "title": "Second Squad for an Existing SaaS",
+        "text": "When your core team is busy, we ship a new module, integration or product line inside your codebase and follow your review rules, branching model and release calendar."
+      },
+      {
+        "title": "AI Features Inside the Product",
+        "text": "Search over your own data with pgvector, drafting assistants, document extraction or agents that act inside the app. Every AI action that writes data pauses for a person to confirm it, and every call is logged."
+      },
+      {
+        "title": "Post-Launch Iteration and Support",
+        "text": "After launch we keep a smaller team on bug fixes, dependency updates, monitoring and the next round of features, priced monthly so you can scale it up or down."
+      }
     ]
   },
   "edge": {
     "title": "Why Teams Hand Us the Product, Not Just Tickets",
     "items": [
-      { "title": "We push back on scope", "text": "If a feature does not serve the launch metric, we say so and move it to a later release." },
-      { "title": "CI/CD from week one", "text": "Automated tests, preview deployments and a staging environment exist before the first feature does." },
-      { "title": "Estimates you can hold us to", "text": "Fixed-scope builds come with milestones and an acceptance list for each one." },
-      { "title": "Hours that overlap yours", "text": "Our India-based team keeps working hours that overlap with US and UK teams for standups and reviews." },
-      { "title": "Nothing locked to us", "text": "Your repos, your cloud accounts, your domain. You can take the code to another team at any point." }
+      {
+        "title": "We push back on scope",
+        "text": "If a feature does not serve the launch metric, we say so and move it to a later release."
+      },
+      {
+        "title": "CI/CD from week one",
+        "text": "Automated tests, preview deployments and a staging environment exist before the first feature does."
+      },
+      {
+        "title": "Estimates you can hold us to",
+        "text": "Fixed-scope builds come with milestones and an acceptance list for each one."
+      },
+      {
+        "title": "Hours that overlap yours",
+        "text": "Our India-based team keeps working hours that overlap with US and UK teams for standups and reviews."
+      },
+      {
+        "title": "Nothing locked to us",
+        "text": "Your repos, your cloud accounts, your domain. You can take the code to another team at any point."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Interviews with you and, where possible, a few target users. We map roles, core workflows and the data each screen needs.", "deliverable": "User stories, a scope split into launch and later, and a fixed estimate" },
-    { "title": "Design", "text": "Wireframes for the core flows, then high-fidelity screens in Figma for the launch scope.", "deliverable": "Clickable Figma prototype and a component list" },
-    { "title": "Architecture", "text": "We choose the stack, draw the data model and define the API contract between web, mobile and backend.", "deliverable": "Architecture diagram, schema draft and environment plan" },
-    { "title": "Build", "text": "Weekly sprints with a demo on staging at the end of each one, and a written changelog.", "deliverable": "Working features on staging, reviewed against the acceptance list" },
-    { "title": "Launch and iterate", "text": "Production deploy, app store submission if needed, error tracking and analytics events switched on.", "deliverable": "Live product, runbook and a plan for the next release" }
+    {
+      "title": "Discovery",
+      "text": "Interviews with you and, where possible, a few target users. We map roles, core workflows and the data each screen needs.",
+      "deliverable": "User stories, a scope split into launch and later, and a fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Wireframes for the core flows, then high-fidelity screens in Figma for the launch scope.",
+      "deliverable": "Clickable Figma prototype and a component list"
+    },
+    {
+      "title": "Architecture",
+      "text": "We choose the stack, draw the data model and define the API contract between web, mobile and backend.",
+      "deliverable": "Architecture diagram, schema draft and environment plan"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints with a demo on staging at the end of each one, and a written changelog.",
+      "deliverable": "Working features on staging, reviewed against the acceptance list"
+    },
+    {
+      "title": "Launch and iterate",
+      "text": "Production deploy, app store submission if needed, error tracking and analytics events switched on.",
+      "deliverable": "Live product, runbook and a plan for the next release"
+    }
   ],
   "tech": [
-    { "name": "Next.js" },
-    { "name": "React" },
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "Python" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "AWS" },
-    { "name": "React Native" },
-    { "name": "Expo" },
-    { "name": "Flutter" },
-    { "name": "Figma" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Figma"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction and ConTech", "Professional services"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Professional services"
+  ],
   "pricing": {
     "title": "What a Product Build Costs",
     "range": "",
@@ -97,29 +227,118 @@
       "If you want people rather than a fixed scope, dedicated developers start from $23 per hour with no minimum commitment."
     ],
     "factors": [
-      { "title": "Platforms", "text": "A web app alone costs less than web plus iOS and Android. Cross-platform mobile narrows the gap." },
-      { "title": "Roles and permissions", "text": "Each user type adds screens, rules and test cases. Two roles is a very different build from six." },
-      { "title": "Integrations", "text": "Payments, CRM, accounting or healthcare APIs each add mapping, error handling and test accounts." },
-      { "title": "AI features", "text": "Retrieval, agents and document extraction add evaluation work and ongoing model usage costs." }
+      {
+        "title": "Platforms",
+        "text": "A web app alone costs less than web plus iOS and Android. Cross-platform mobile narrows the gap."
+      },
+      {
+        "title": "Roles and permissions",
+        "text": "Each user type adds screens, rules and test cases. Two roles is a very different build from six."
+      },
+      {
+        "title": "Integrations",
+        "text": "Payments, CRM, accounting or healthcare APIs each add mapping, error handling and test accounts."
+      },
+      {
+        "title": "AI features",
+        "text": "Retrieval, agents and document extraction add evaluation work and ongoing model usage costs."
+      }
     ]
   },
   "models": [
-    { "title": "Fixed-scope build", "text": "A defined launch scope, split into milestones with acceptance criteria and a fixed price.", "bestFor": "New products with a clear first release", "featured": true },
-    { "title": "Discovery workshop first", "text": "2 or 4 weeks to agree scope, architecture and a fixed estimate. The fee is credited to the build.", "bestFor": "Ideas that are not yet written down as a spec", "featured": false },
-    { "title": "Dedicated developers", "text": "Developers who join your team and work from your backlog, from $23 per hour.", "bestFor": "SaaS teams with a product manager and a running roadmap", "featured": false }
+    {
+      "title": "Fixed-scope build",
+      "text": "A defined launch scope, split into milestones with acceptance criteria and a fixed price.",
+      "bestFor": "New products with a clear first release",
+      "featured": true
+    },
+    {
+      "title": "Discovery workshop first",
+      "text": "2 or 4 weeks to agree scope, architecture and a fixed estimate. The fee is credited to the build.",
+      "bestFor": "Ideas that are not yet written down as a spec",
+      "featured": false
+    },
+    {
+      "title": "Dedicated developers",
+      "text": "Developers who join your team and work from your backlog, from $23 per hour.",
+      "bestFor": "SaaS teams with a product manager and a running roadmap",
+      "featured": false
+    }
   ],
   "faqs": [
-    { "q": "Do you only build MVPs?", "a": "No. We build first releases, and we also add modules, integrations and AI features to products that are already live. Many engagements start as an MVP and continue as ongoing development." },
-    { "q": "Who owns the code?", "a": "You do. Code, repositories, cloud accounts and IP belong to you, and we work inside your accounts from the start, so there is nothing to transfer at the end." },
-    { "q": "Can you work with our in-house engineers?", "a": "Yes. We follow your branching model, code review rules and release process, and we join your standups and planning sessions in overlapping hours." },
-    { "q": "What happens if the scope changes mid-build?", "a": "We write the change down, estimate it and agree whether it replaces something in the current milestone or moves to a later one. Nothing gets added silently." },
-    { "q": "Do you help after launch?", "a": "Yes. Post-launch support covers bug fixes, monitoring, dependency updates and new features, on a monthly plan you can resize." },
-    { "q": "How do we start?", "a": "Book a discovery call. We sign an NDA, read what you have, and tell you whether a workshop, a fixed-scope build or dedicated developers fits best." }
+    {
+      "q": "Do you only build MVPs?",
+      "a": "No. We build first releases, and we also add modules, integrations and AI features to products that are already live. Many engagements start as an MVP and continue as ongoing development."
+    },
+    {
+      "q": "Who owns the code?",
+      "a": "You do. Code, repositories, cloud accounts and IP belong to you, and we work inside your accounts from the start, so there is nothing to transfer at the end."
+    },
+    {
+      "q": "Can you work with our in-house engineers?",
+      "a": "Yes. We follow your branching model, code review rules and release process, and we join your standups and planning sessions in overlapping hours."
+    },
+    {
+      "q": "What happens if the scope changes mid-build?",
+      "a": "We write the change down, estimate it and agree whether it replaces something in the current milestone or moves to a later one. Nothing gets added silently."
+    },
+    {
+      "q": "Do you help after launch?",
+      "a": "Yes. Post-launch support covers bug fixes, monitoring, dependency updates and new features, on a monthly plan you can resize."
+    },
+    {
+      "q": "How do we start?",
+      "a": "Book a discovery call. We sign an NDA, read what you have, and tell you whether a workshop, a fixed-scope build or dedicated developers fits best."
+    }
   ],
-  "relatedSlugs": ["web-mobile", "ai-automation", "internal-systems"],
+  "relatedSlugs": [
+    "web-mobile",
+    "ai-automation",
+    "internal-systems"
+  ],
   "finalCta": {
     "title": "Tell Us What the First Release Has to Prove",
     "text": "Send us the idea, the users and the deadline. We will reply with how we would scope it and which engagement model fits.",
-    "bullets": ["NDA signed before we look at anything", "Fixed estimate after discovery", "You own all code and cloud accounts"]
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Fixed estimate after discovery",
+      "You own all code and cloud accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Fixed-scope product engineering vs an hourly agency",
+    "intro": "Who carries the risk when scope moves.",
+    "columns": [
+      "On",
+      "Hourly agency",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Open hours, delays add cost",
+        "Fixed scope and milestones, changes priced openly"
+      ],
+      [
+        "Scope",
+        "Grows through the build",
+        "Written scope with items clearly deferred"
+      ],
+      [
+        "Visibility",
+        "Updates when asked",
+        "Weekly demo on staging"
+      ],
+      [
+        "Ownership",
+        "Often unclear until the end",
+        "You own code, repos, cloud accounts and IP"
+      ],
+      [
+        "After launch",
+        "New contract needed",
+        "Support and maintenance included in the plan"
+      ]
+    ]
   }
 }

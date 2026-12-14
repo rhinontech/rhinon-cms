@@ -1,6 +1,6 @@
+import LabsPageTemplate from "@/components/labs/LabsPageTemplate";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import ServicePageTemplate from "@/components/ServicePageTemplate";
 import { fetchServicePage } from "@/lib/servicePages";
 
 export const revalidate = 60;
@@ -20,5 +20,5 @@ export default async function ServiceSlugPage({ params }: { params: Promise<{ sl
   const { slug } = await params;
   const data = await fetchServicePage("services", slug);
   if (!data) notFound();
-  return <ServicePageTemplate s={data.service} shared={data.shared} />;
+  return <LabsPageTemplate page={data.service} shared={data.shared} family={data.service.category === "ai-ml" ? "ai-ml" : "services"} />;
 }

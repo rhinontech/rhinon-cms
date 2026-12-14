@@ -1,6 +1,6 @@
+import LabsPageTemplate from "@/components/labs/LabsPageTemplate";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import SolutionPageTemplate from "@/components/SolutionPageTemplate";
 import { contentPagePath, isDirectoryCategory } from "@/lib/contentPaths";
 import { fetchSolutionPage } from "@/lib/servicePages";
 
@@ -29,5 +29,5 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function DirectoryDetailPage(props: Props) {
   const { solution, shared } = await fetchDirectoryPage(props);
-  return <SolutionPageTemplate s={solution} shared={shared} />;
+  return <LabsPageTemplate page={solution} shared={shared} family={solution.category} />;
 }

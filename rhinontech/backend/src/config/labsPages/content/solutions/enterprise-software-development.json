@@ -15,90 +15,319 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Identity done properly", "text": "SAML or OIDC single sign-on, SCIM provisioning and roles mapped to your directory groups." },
-      { "title": "Integration-first design", "text": "We map ERP, CRM and data warehouse touchpoints before drawing screens." },
-      { "title": "Reviewable by IT", "text": "Architecture diagrams, data flow notes and audit trails ready for your security team." }
+      {
+        "title": "Identity done properly",
+        "text": "SAML or OIDC single sign-on, SCIM provisioning and roles mapped to your directory groups."
+      },
+      {
+        "title": "Integration-first design",
+        "text": "We map ERP, CRM and data warehouse touchpoints before drawing screens."
+      },
+      {
+        "title": "Reviewable by IT",
+        "text": "Architecture diagrams, data flow notes and audit trails ready for your security team."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A production app on web, mobile or both, integrated with your identity provider and core systems, with audit logs, admin consoles and runbooks." },
-    { "title": "Who it is for", "text": "Mid-size companies replacing spreadsheets and email approvals, and SaaS vendors adding enterprise features for larger customers." },
-    { "title": "Timeline", "text": "A first module usually reaches production users within a quarter, with later modules added in planned releases." },
-    { "title": "Team", "text": "A solution architect, backend and frontend engineers, a mobile engineer when needed, and QA with a release manager." },
-    { "title": "Ownership", "text": "You own the code, cloud tenancy and integration credentials, deployed in your AWS or Azure account." },
-    { "title": "Integrations", "text": "Azure AD, Okta, SAP, Microsoft Dynamics, Salesforce, ServiceNow, SharePoint and data warehouses like Snowflake." }
+    {
+      "title": "What you get",
+      "text": "A production app on web, mobile or both, integrated with your identity provider and core systems, with audit logs, admin consoles and runbooks."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Mid-size companies replacing spreadsheets and email approvals, and SaaS vendors adding enterprise features for larger customers."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first module usually reaches production users within a quarter, with later modules added in planned releases."
+    },
+    {
+      "title": "Team",
+      "text": "A solution architect, backend and frontend engineers, a mobile engineer when needed, and QA with a release manager."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, cloud tenancy and integration credentials, deployed in your AWS or Azure account."
+    },
+    {
+      "title": "Integrations",
+      "text": "Azure AD, Okta, SAP, Microsoft Dynamics, Salesforce, ServiceNow, SharePoint and data warehouses like Snowflake."
+    }
   ],
   "overview": {
     "title": "How Enterprise App Development Companies Should Handle Legacy Systems",
     "paragraphs": [
       "The hard part of enterprise work is rarely the new screen. It is the twenty-year-old ERP with a SOAP API, the nightly CSV drop that a finance team depends on, and the approval rules nobody wrote down. We spend discovery tracing those flows, then wrap old systems behind a clean service layer so the new app does not inherit their quirks.",
-      "Rollout is staged. One department or region goes first, old and new run side by side, and a reconciliation report shows records match before the old process is switched off. That is slower than a big-bang launch and much safer. When you compare enterprise application development companies, ask each one how they plan the cutover, not just the build."
-    ]
+      "Rollout is staged. One department or region goes first, old and new run side by side, and a reconciliation report shows records match before the old process is switched off. That is slower than a big-bang launch and much safer. When you compare enterprise application development companies, ask each one how they plan the cutover, not just the build.",
+      "Enterprise buyers ask questions small customers never do. Can users sign in with the company's identity provider? Who can see which records? Where is the audit log? Can it read from our ERP? Teams that built for a startup customer find these questions in the middle of a procurement process. Our enterprise software development builds with single sign-on, role-based access, audit logs and ERP integrations from the first sprint, for both internal tools and customer-facing apps."
+    ],
+    "callout": {
+      "title": "Enterprise buyer asking hard questions?",
+      "text": "Book a call and share the security checklist you received; we will mark what is built and what is missing.",
+      "cta": "Review my checklist"
+    }
   },
   "workflow": {
     "title": "How Enterprise Projects Move",
     "steps": [
-      { "title": "Process and system mapping", "text": "We document who approves what, in which system, and where data is copied by hand." },
-      { "title": "Security and architecture review", "text": "Your IT team reviews hosting, identity, data flows and logging before build starts." },
-      { "title": "Module-by-module build", "text": "Each module ships to a pilot group with weekly demos on staging." },
-      { "title": "Parallel run and cutover", "text": "Reconciliation reports confirm parity before the old process is retired." }
+      {
+        "title": "Process and system mapping",
+        "text": "We document who approves what, in which system, and where data is copied by hand."
+      },
+      {
+        "title": "Security and architecture review",
+        "text": "Your IT team reviews hosting, identity, data flows and logging before build starts."
+      },
+      {
+        "title": "Module-by-module build",
+        "text": "Each module ships to a pilot group with weekly demos on staging."
+      },
+      {
+        "title": "Parallel run and cutover",
+        "text": "Reconciliation reports confirm parity before the old process is retired."
+      }
     ],
-    "banner": { "text": "Show us the spreadsheet your team cannot live without. We will map what replacing it involves.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Show us the spreadsheet your team cannot live without. We will map what replacing it involves.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Work We Do as an Enterprise Application Development Company",
     "items": [
-      { "title": "Enterprise Web Application Development Company for Internal Portals", "text": "Approval workflows, procurement requests, asset registers and operations dashboards with role-based views. Every state change is written to an audit table with who, when and from where." },
-      { "title": "Field and Frontline Mobile Apps", "text": "React Native or native apps for inspections, deliveries and service visits, with offline forms, photo capture and builds distributed through Intune or another MDM." },
-      { "title": "Enterprise AI Development Services With Approval Gates", "text": "Agents that draft purchase orders, summarize contracts or triage tickets, then pause for a person to confirm before writing to SAP or Salesforce. Every action is logged." },
-      { "title": "What to Expect From an Enterprise AI Development Company", "text": "Private deployment options on Azure OpenAI or AWS Bedrock, retrieval over SharePoint with permission checks, and evaluation sets run before each release." },
-      { "title": "ERP and CRM Integration Layers", "text": "Typed service layers over SAP, Dynamics and Salesforce APIs with retries, idempotency keys and dead-letter queues for failed syncs." },
-      { "title": "Legacy Modernization", "text": "Move a desktop or classic ASP app to a modern web stack one module at a time, keeping data in sync during the move." }
+      {
+        "title": "Enterprise Web Application Development Company for Internal Portals",
+        "text": "Approval workflows, procurement requests, asset registers and operations dashboards with role-based views. Every state change is written to an audit table with who, when and from where."
+      },
+      {
+        "title": "Field and Frontline Mobile Apps",
+        "text": "React Native or native apps for inspections, deliveries and service visits, with offline forms, photo capture and builds distributed through Intune or another MDM."
+      },
+      {
+        "title": "Enterprise AI Development Services With Approval Gates",
+        "text": "Agents that draft purchase orders, summarize contracts or triage tickets, then pause for a person to confirm before writing to SAP or Salesforce. Every action is logged."
+      },
+      {
+        "title": "What to Expect From an Enterprise AI Development Company",
+        "text": "Private deployment options on Azure OpenAI or AWS Bedrock, retrieval over SharePoint with permission checks, and evaluation sets run before each release."
+      },
+      {
+        "title": "ERP and CRM Integration Layers",
+        "text": "Typed service layers over SAP, Dynamics and Salesforce APIs with retries, idempotency keys and dead-letter queues for failed syncs."
+      },
+      {
+        "title": "Legacy Modernization",
+        "text": "Move a desktop or classic ASP app to a modern web stack one module at a time, keeping data in sync during the move."
+      }
     ]
   },
   "edge": {
     "title": "Why IT Teams Approve Our Builds",
     "items": [
-      { "title": "Documentation for review", "text": "Architecture, data flow and access control documents come with each release." },
-      { "title": "Your cloud, your keys", "text": "Deployments run in your tenancy with infrastructure as code." },
-      { "title": "Logged actions", "text": "User and system actions are captured in audit logs your team can query." },
-      { "title": "Clear compliance scope", "text": "Safeguards like encryption at rest and in transit are built in, and the compliance scope is agreed in writing per project." }
+      {
+        "title": "Documentation for review",
+        "text": "Architecture, data flow and access control documents come with each release."
+      },
+      {
+        "title": "Your cloud, your keys",
+        "text": "Deployments run in your tenancy with infrastructure as code."
+      },
+      {
+        "title": "Logged actions",
+        "text": "User and system actions are captured in audit logs your team can query."
+      },
+      {
+        "title": "Clear compliance scope",
+        "text": "Safeguards like encryption at rest and in transit are built in, and the compliance scope is agreed in writing per project."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Map processes, systems, users and constraints.", "deliverable": "Process map and integration inventory" },
-    { "title": "Architecture", "text": "Design identity, data flows, hosting and logging.", "deliverable": "Architecture document for IT review" },
-    { "title": "Build", "text": "Module delivery with weekly staging demos.", "deliverable": "Pilot-ready module" },
-    { "title": "Pilot", "text": "One team uses it alongside the old process.", "deliverable": "Reconciliation and feedback report" },
-    { "title": "Rollout", "text": "Wider release, training and support handover.", "deliverable": "Production release and runbooks" }
+    {
+      "title": "Discovery",
+      "text": "Map processes, systems, users and constraints.",
+      "deliverable": "Process map and integration inventory"
+    },
+    {
+      "title": "Architecture",
+      "text": "Design identity, data flows, hosting and logging.",
+      "deliverable": "Architecture document for IT review"
+    },
+    {
+      "title": "Build",
+      "text": "Module delivery with weekly staging demos.",
+      "deliverable": "Pilot-ready module"
+    },
+    {
+      "title": "Pilot",
+      "text": "One team uses it alongside the old process.",
+      "deliverable": "Reconciliation and feedback report"
+    },
+    {
+      "title": "Rollout",
+      "text": "Wider release, training and support handover.",
+      "deliverable": "Production release and runbooks"
+    }
   ],
   "tech": [
-    { "name": "TypeScript" }, { "name": "Next.js" }, { "name": "Node.js" }, { "name": "React Native" }, { "name": "PostgreSQL" }, { "name": "Azure AD" }, { "name": "Okta" }, { "name": "Terraform" }, { "name": "AWS" }, { "name": "Microsoft Intune" }
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Azure AD"
+    },
+    {
+      "name": "Okta"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Microsoft Intune"
+    }
   ],
-  "industries": ["Construction", "B2B SaaS", "Manufacturing"],
+  "industries": [
+    "Construction",
+    "B2B SaaS",
+    "Manufacturing"
+  ],
   "pricing": {
     "title": "What Shapes Enterprise Project Cost",
     "range": "",
     "intro": "Integration count and review requirements usually matter more than screen count.",
-    "paragraphs": ["We price each module as a fixed-scope build after discovery. Teams that need ongoing capacity add dedicated developers."],
+    "paragraphs": [
+      "We price each module as a fixed-scope build after discovery. Teams that need ongoing capacity add dedicated developers."
+    ],
     "factors": [
-      { "title": "Number of systems", "text": "Each ERP, CRM or directory integration adds mapping, testing and error handling." },
-      { "title": "Legacy API quality", "text": "Documented REST APIs are quicker to use than SOAP services or file drops." },
-      { "title": "Security review cycles", "text": "Formal reviews and penetration tests add calendar time." },
-      { "title": "User groups", "text": "More roles and regions mean more permission rules and training material." }
+      {
+        "title": "Number of systems",
+        "text": "Each ERP, CRM or directory integration adds mapping, testing and error handling."
+      },
+      {
+        "title": "Legacy API quality",
+        "text": "Documented REST APIs are quicker to use than SOAP services or file drops."
+      },
+      {
+        "title": "Security review cycles",
+        "text": "Formal reviews and penetration tests add calendar time."
+      },
+      {
+        "title": "User groups",
+        "text": "More roles and regions mean more permission rules and training material."
+      }
     ]
   },
   "faqs": [
-    { "q": "Can you deploy in our own cloud tenancy?", "a": "Yes. We deploy into your AWS or Azure account with Terraform so your IT team keeps control." },
-    { "q": "Do you work with SAP?", "a": "Yes, through its OData and BAPI interfaces or middleware you already run. We map fields with your SAP team before building." },
-    { "q": "How do you handle single sign-on?", "a": "We use SAML or OIDC with your identity provider and map directory groups to app roles." },
-    { "q": "Can AI features run without sending data to public APIs?", "a": "Yes. Options include Azure OpenAI, AWS Bedrock or self-hosted models, chosen with your security team." },
-    { "q": "How do you avoid disrupting current operations?", "a": "We pilot with one team and run old and new side by side until reconciliation shows they match." }
+    {
+      "q": "Can you deploy in our own cloud tenancy?",
+      "a": "Yes. We deploy into your AWS or Azure account with Terraform so your IT team keeps control."
+    },
+    {
+      "q": "Do you work with SAP?",
+      "a": "Yes, through its OData and BAPI interfaces or middleware you already run. We map fields with your SAP team before building."
+    },
+    {
+      "q": "How do you handle single sign-on?",
+      "a": "We use SAML or OIDC with your identity provider and map directory groups to app roles."
+    },
+    {
+      "q": "Can AI features run without sending data to public APIs?",
+      "a": "Yes. Options include Azure OpenAI, AWS Bedrock or self-hosted models, chosen with your security team."
+    },
+    {
+      "q": "How do you avoid disrupting current operations?",
+      "a": "We pilot with one team and run old and new side by side until reconciliation shows they match."
+    }
   ],
-  "relatedSlugs": ["crm-software-development", "saas-app-development", "architecture-as-a-service"],
+  "relatedSlugs": [
+    "crm-software-development",
+    "saas-app-development",
+    "architecture-as-a-service"
+  ],
   "finalCta": {
     "title": "Replace the Spreadsheet Workflow",
     "text": "Tell us which process and systems are involved. We will map the integration points and a first module.",
-    "bullets": ["SSO and audit logs built in", "Runs in your cloud tenancy", "Staged rollout with parallel runs"]
-  }
+    "bullets": [
+      "SSO and audit logs built in",
+      "Runs in your cloud tenancy",
+      "Staged rollout with parallel runs"
+    ]
+  },
+  "matrix": {
+    "title": "Enterprise Software Development: Quick Build or Built for IT Review",
+    "intro": "Speed matters, but an app that fails IT review ends up shelved. Here is the difference in approach.",
+    "columns": [
+      "On",
+      "Quick build for one team",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Cheap start, costly retrofit of access controls",
+        "Fixed price including SSO, roles and audit logging"
+      ],
+      [
+        "Sign-in",
+        "Passwords created in the app",
+        "SSO through SAML or OIDC with your identity provider"
+      ],
+      [
+        "Access",
+        "Admin and user only",
+        "Role and record-level permissions matched to your org"
+      ],
+      [
+        "Audit",
+        "Basic logs, if any",
+        "Searchable audit log of reads and writes"
+      ],
+      [
+        "ERP links",
+        "Manual exports",
+        "API integrations with retries and monitoring"
+      ],
+      [
+        "Ownership",
+        "Hosting set up by whoever built it",
+        "You own code, cloud accounts and deployment scripts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Requirements and architecture review",
+      "text": "We read your IT rules and write architecture, scope and a fixed estimate.",
+      "bestFor": "Teams entering enterprise procurement",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price enterprise build",
+      "text": "Web or mobile app with SSO, roles, audit and ERP integration at a fixed scope.",
+      "bestFor": "Companies with defined internal or customer needs",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour for integrations and continuing releases.",
+      "bestFor": "Enterprises with a long roadmap",
+      "featured": false
+    }
+  ]
 }

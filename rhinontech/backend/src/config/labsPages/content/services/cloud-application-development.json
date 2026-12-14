@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most cloud application development solutions fail on decisions made in week one. Should each customer get a separate database or share one with an organization ID on every row? Do background jobs run in a queue with retries, or in a cron script that silently stops? Is file upload direct to S3 with presigned URLs, or routed through your API? We write these decisions down as short design records so you can see the reasoning.",
       "Our default stack is Next.js and React on the front end, Node.js or Python services, PostgreSQL, and AWS for hosting, storage and queues. We pick containers on ECS or Lambda functions based on traffic shape and long-running jobs, not habit. Search and AI features use pgvector inside PostgreSQL before reaching for a separate service.",
-      "Cloud application development outsourcing works when you can still run the system without us. So the repo holds the infrastructure code, the pipeline config and a README that gets a new engineer to a running local environment in an afternoon. Access is granted through IAM roles in your account, which you can revoke at any time, and nobody on our side needs root credentials."
-    ]
+      "Cloud application development outsourcing works when you can still run the system without us. So the repo holds the infrastructure code, the pipeline config and a README that gets a new engineer to a running local environment in an afternoon. Access is granted through IAM roles in your account, which you can revoke at any time, and nobody on our side needs root credentials.",
+      "Cloud bills surprise teams that moved fast. A forgotten NAT gateway, an oversized database and logs that never expire can cost more than the engineer who set them up. Worse, infrastructure clicked together in the console cannot be rebuilt when something breaks. Our cloud application development on AWS defines infrastructure in Terraform, sets up CI/CD from week one, isolates tenants in a multi-tenant design and adds cost alerts, so staging and production match and you see spend before the invoice."
+    ],
+    "callout": {
+      "title": "AWS bill creeping up?",
+      "text": "Book a call and share your last invoice breakdown; we will point out likely causes and what we would change.",
+      "cta": "Review my AWS bill"
+    }
   },
   "workflow": {
     "title": "How We Take an App From Repo to Production",
@@ -272,5 +278,66 @@
       "Infrastructure defined in code",
       "Cost alerts and runbook from launch"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Cloud Application Development: Console-Built Setup or Infrastructure as Code",
+    "intro": "Both reach production; they differ when something breaks at 2 a.m. or an auditor asks how it was built.",
+    "columns": [
+      "On",
+      "Console-built infrastructure",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Costs discovered after the invoice arrives",
+        "Fixed build price with budgets and cost alerts configured"
+      ],
+      [
+        "Environments",
+        "Staging differs from production in unknown ways",
+        "Terraform builds both from the same definitions"
+      ],
+      [
+        "Deploys",
+        "Manual steps and tribal knowledge",
+        "CI/CD pipeline from week one with rollbacks"
+      ],
+      [
+        "Tenancy",
+        "Isolation added after the second customer",
+        "Multi-tenant data and access model designed upfront"
+      ],
+      [
+        "Recovery",
+        "Rebuilding from memory",
+        "Infrastructure re-created from code and database backups"
+      ],
+      [
+        "Ownership",
+        "Accounts created by the contractor",
+        "You own the AWS accounts, Terraform and pipelines"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Cloud architecture review",
+      "text": "We examine your current setup and write a target design with costs and a fixed estimate.",
+      "bestFor": "Teams with an existing AWS footprint",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price cloud build",
+      "text": "Terraform, CI/CD, monitoring and a multi-tenant app foundation built to a fixed scope.",
+      "bestFor": "Startups launching a SaaS on AWS",
+      "featured": true
+    },
+    {
+      "title": "Dedicated cloud engineers",
+      "text": "Engineers from $23 per hour for cost tuning, migrations and on-call support.",
+      "bestFor": "Teams scaling infrastructure steadily",
+      "featured": false
+    }
+  ]
 }

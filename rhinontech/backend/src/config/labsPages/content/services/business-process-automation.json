@@ -60,8 +60,14 @@
     "paragraphs": [
       "Our business process automation process starts with watching the work, not with picking a tool. We sit with the people who do the task, record each step, where the data comes from, which decisions follow a rule and which need judgment. Then we time it. A process that takes 20 minutes and happens 300 times a month is worth automating. One that happens twice a quarter usually is not.",
       "For a startup or a small operations team, the right automation is often a few hundred lines of code and a queue, not a platform. We use n8n, Make or Zapier when the steps are simple and the volume is modest. We write custom services when you need retries, idempotency, complex branching or data that should never leave your cloud account.",
-      "AI fits where a step needs reading or judgment: pulling fields from a PDF, classifying an email, drafting a reply. Those steps are tested against an evaluation set of your real examples before launch, and a person approves anything that changes money, customer records or external communication. That is the difference between business process automation solutions you can trust and a demo."
-    ]
+      "AI fits where a step needs reading or judgment: pulling fields from a PDF, classifying an email, drafting a reply. Those steps are tested against an evaluation set of your real examples before launch, and a person approves anything that changes money, customer records or external communication. That is the difference between business process automation solutions you can trust and a demo.",
+      "Process automation fails when it copies the official procedure rather than the real one. The approval that is supposed to take a day waits four because the approver is travelling, and everyone knows to ask a colleague to sign. We map the actual path first, including the workarounds. Then we automate the rule-following steps, such as pulling data between systems and routing by amount, and keep people at the approvals. Delegation, reminders and escalation rules are built in so a missing person does not stop the flow."
+    ],
+    "callout": {
+      "title": "Approvals waiting on someone's inbox?",
+      "text": "Book a call and we will map one process end to end, workarounds included.",
+      "cta": "Map a process"
+    }
   },
   "workflow": {
     "title": "From Manual Process to Running Automation",
@@ -273,5 +279,66 @@
       "Approval gates on important writes",
       "Every run logged and visible"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Process automation: scripts and tools vs managed build",
+    "intro": "Compare ad hoc scripts and connectors with a process automated and monitored end to end.",
+    "columns": [
+      "On",
+      "Scattered scripts and connectors",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Process mapping",
+        "Based on the written procedure.",
+        "Observed with the people who do the work, workarounds included."
+      ],
+      [
+        "Approvals",
+        "Email chains.",
+        "Routed with delegation, reminders and escalation."
+      ],
+      [
+        "Failures",
+        "Silent until someone asks.",
+        "Alerts to a named owner with a retry path."
+      ],
+      [
+        "Records",
+        "Scattered across inboxes.",
+        "Searchable log of each step and decision."
+      ],
+      [
+        "Pricing",
+        "Staff hours that never end.",
+        "Fixed price per process, scoped to your steps."
+      ],
+      [
+        "Ownership",
+        "Connectors tied to personal accounts.",
+        "Workflows and accounts owned by your company."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Process discovery",
+      "text": "A 2 or 4 week workshop observing one or more processes, ending in a design and a fixed estimate.",
+      "bestFor": "Teams with several candidate processes.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope process automation",
+      "text": "One process built with approval steps, alerts and logs to agreed milestones.",
+      "bestFor": "A single process already chosen.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated automation engineer",
+      "text": "An engineer maintaining and extending workflows from $23 per hour.",
+      "bestFor": "Companies automating process after process.",
+      "featured": false
+    }
+  ]
 }

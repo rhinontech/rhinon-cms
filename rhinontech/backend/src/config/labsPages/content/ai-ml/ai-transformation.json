@@ -59,8 +59,14 @@
     "title": "AI Transformation Services Grounded in Your Operations",
     "paragraphs": [
       "Transformation sounds large, but in a 40-person company it usually means a handful of changes: support tickets triaged and drafted before a person opens them, sales calls summarized into the CRM, invoices matched against purchase orders, weekly reports assembled from three systems. Each of those is a workflow with an owner, inputs, a system of record and a measurable cost. We treat AI transformation as a sequence of those changes, ranked by value and risk, rather than a single program with a launch date.",
-      "Our AI transformation process runs in three passes. First we interview process owners, pull sample data and score each candidate task on volume, error cost, data availability and integration effort. Then we build the top candidate end to end, with approval gates, logging and an evaluation set. Finally we review the numbers with you and decide what to build next. As an AI transformation firm in India working with teams in the US, UK and UAE, we keep overlap hours for those reviews."
-    ]
+      "Our AI transformation process runs in three passes. First we interview process owners, pull sample data and score each candidate task on volume, error cost, data availability and integration effort. Then we build the top candidate end to end, with approval gates, logging and an evaluation set. Finally we review the numbers with you and decide what to build next. As an AI transformation firm in India working with teams in the US, UK and UAE, we keep overlap hours for those reviews.",
+      "AI transformation stalls when it is run as a company-wide program with a steering committee and no owner for any single workflow. Six months later there is a roadmap and a vendor shortlist but nobody's Tuesday has changed. We scope it the other way round: pick the first two or three workflows, name the person who owns each one, build them into the tools that person already opens, and measure time saved and errors against a baseline taken before launch. The next workflow starts only when the previous one is stable."
+    ],
+    "callout": {
+      "title": "Roadmap done, but nothing live yet?",
+      "text": "Book a call and we will pick the first workflow worth shipping from your existing plan.",
+      "cta": "Pick a first workflow"
+    }
   },
   "workflow": {
     "title": "From Task Inventory to a Running Workflow",
@@ -268,5 +274,66 @@
       "Fixed estimate, with the discovery fee credited to the build",
       "NDA signed before we look at your data"
     ]
-  }
+  },
+  "matrix": {
+    "title": "AI transformation: program deck vs shipped workflows",
+    "intro": "See how a build-first rollout differs from a roadmap-first one.",
+    "columns": [
+      "On",
+      "Large transformation program",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Starting point",
+        "Enterprise-wide maturity assessment and a multi-year roadmap.",
+        "Two or three weekly tasks where AI clearly pays."
+      ],
+      [
+        "Who builds",
+        "A separate implementation vendor is hired after the roadmap.",
+        "The team that scores the use cases writes the code."
+      ],
+      [
+        "Proof of value",
+        "Projected savings in a business case.",
+        "A baseline before launch and a dashboard after it."
+      ],
+      [
+        "Staff involvement",
+        "Steering committees and change-management workshops.",
+        "Process owners in short weekly reviews on staging."
+      ],
+      [
+        "Control",
+        "Automation acts inside the vendor platform.",
+        "Approval gates on important writes, with full logs."
+      ],
+      [
+        "Exit",
+        "Platform contracts and licences tie you in.",
+        "You own code, prompts, evaluation sets and cloud accounts."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Assessment first",
+      "text": "A 2 or 4 week assessment ending in a ranked backlog, data check and fixed estimate for the first workflow.",
+      "bestFor": "Leaders who need a defensible plan before budget is released.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price workflow build",
+      "text": "The first workflow built, evaluated and monitored in production within a milestone plan.",
+      "bestFor": "Teams with a chosen workflow and a named owner.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI and full-stack engineers on your board from $23 per hour to keep adding workflows.",
+      "bestFor": "Companies rolling out several automations in sequence.",
+      "featured": false
+    }
+  ]
 }

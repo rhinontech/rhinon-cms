@@ -59,8 +59,14 @@
     "title": "Prototyping UX Design Before Anyone Writes Code",
     "paragraphs": [
       "Changing a screen in Figma costs minutes. Changing it after it is built, wired to an API and shipped to the store costs days. So we prototype the risky flows first: onboarding, the core task and anything involving money or permissions. We click through them with you, then with five or so target users, and watch where they hesitate. Most of the useful changes come from those sessions, not from design reviews.",
-      "Mobile adds its own constraints. Thumbs reach the bottom of the screen more easily than the top. Keyboards cover half the form. Users switch apps mid-task and expect to come back to where they were. We design for those cases explicitly, using platform conventions on iOS and Android where they differ, so the app feels native rather than like a website in a frame. UI UX design cost depends on the number of user flows, the research needed and whether the work starts from an existing design system."
-    ]
+      "Mobile adds its own constraints. Thumbs reach the bottom of the screen more easily than the top. Keyboards cover half the form. Users switch apps mid-task and expect to come back to where they were. We design for those cases explicitly, using platform conventions on iOS and Android where they differ, so the app feels native rather than like a website in a frame. UI UX design cost depends on the number of user flows, the research needed and whether the work starts from an existing design system.",
+      "A design that only covers the happy path leaves developers guessing, and guesses become bugs. We design every state: empty list, loading, error, offline, first-time user, permission denied. Components are named in Figma the same way they will be in code, spacing uses a token scale, and every screen has a note for interaction and data. Developers get a handoff file they can build from without asking."
+    ],
+    "callout": {
+      "title": "Designs developers cannot build?",
+      "text": "Book a call and share your Figma. We will check for missing states.",
+      "cta": "Review My Figma"
+    }
   },
   "workflow": {
     "title": "How a Screen Goes From Idea to Build-Ready",
@@ -265,5 +271,61 @@
       "Prototypes tested with real users",
       "Figma files and design system are yours"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Build-ready UI/UX design vs visual-only mockups",
+    "intro": "How many questions developers ask during the build.",
+    "columns": [
+      "On",
+      "Visual-only design",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Coverage",
+        "Hero screens only",
+        "Empty, error, loading and offline states designed"
+      ],
+      [
+        "Components",
+        "One-off shapes per screen",
+        "Reusable library mirroring the code components"
+      ],
+      [
+        "Testing",
+        "Opinion-based review",
+        "Clickable prototype tested with real users"
+      ],
+      [
+        "Handoff",
+        "Exported images",
+        "Annotated Figma with tokens, specs and flows"
+      ],
+      [
+        "Accessibility",
+        "Left to the developer",
+        "Contrast, tap targets and labels checked in design"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to research users, map flows and test a rough prototype before polishing.",
+      "bestFor": "Teams with unclear flows.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We design the screens, component library and handoff files to a fixed scope.",
+      "bestFor": "Products with a defined feature set.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Designers who work sprint by sprint alongside your developers.",
+      "bestFor": "Teams needing design throughout delivery.",
+      "featured": false
+    }
+  ]
 }

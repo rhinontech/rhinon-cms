@@ -15,79 +15,207 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Offline-first field apps", "text": "Forms, photos and markups save on the device and sync when the signal comes back." },
-      { "title": "Survey and drawing data", "text": "Points, levels and setting-out data come in from survey exports instead of being retyped." },
-      { "title": "Office systems connected", "text": "Approved quantities and variations flow to Procore, Autodesk Construction Cloud, Xero or your ERP." }
+      {
+        "title": "Offline-first field apps",
+        "text": "Forms, photos and markups save on the device and sync when the signal comes back."
+      },
+      {
+        "title": "Survey and drawing data",
+        "text": "Points, levels and setting-out data come in from survey exports instead of being retyped."
+      },
+      {
+        "title": "Office systems connected",
+        "text": "Approved quantities and variations flow to Procore, Autodesk Construction Cloud, Xero or your ERP."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A working field app, back-office web app or client portal, with source code, CI/CD pipelines, infrastructure scripts and admin notes handed over at each milestone." },
-    { "title": "Who it is for", "text": "General contractors, specialist subcontractors, surveying firms and ConTech startups that have outgrown spreadsheets, WhatsApp photo threads or a generic tool that does not fit their process." },
-    { "title": "Timeline", "text": "A focused MVP, such as a daily site report app with a manager dashboard, typically ships in 4 to 10 weeks. ERP or accounting integrations add time and are scoped in discovery." },
-    { "title": "Team", "text": "A product lead, mobile and web engineers and QA from our India-based team, with working hours that overlap US and UK site offices." },
-    { "title": "Ownership", "text": "You own all code, repositories, cloud accounts and IP. We sign an NDA before we look at your drawings, rates or process documents." },
-    { "title": "Integrations", "text": "Procore, Autodesk Construction Cloud, Xero, QuickBooks, Sage and Microsoft 365 through their public APIs, plus CSV and LandXML imports for survey data." }
+    {
+      "title": "What you get",
+      "text": "A working field app, back-office web app or client portal, with source code, CI/CD pipelines, infrastructure scripts and admin notes handed over at each milestone."
+    },
+    {
+      "title": "Who it is for",
+      "text": "General contractors, specialist subcontractors, surveying firms and ConTech startups that have outgrown spreadsheets, WhatsApp photo threads or a generic tool that does not fit their process."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused MVP, such as a daily site report app with a manager dashboard, typically ships in 4 to 10 weeks. ERP or accounting integrations add time and are scoped in discovery."
+    },
+    {
+      "title": "Team",
+      "text": "A product lead, mobile and web engineers and QA from our India-based team, with working hours that overlap US and UK site offices."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP. We sign an NDA before we look at your drawings, rates or process documents."
+    },
+    {
+      "title": "Integrations",
+      "text": "Procore, Autodesk Construction Cloud, Xero, QuickBooks, Sage and Microsoft 365 through their public APIs, plus CSV and LandXML imports for survey data."
+    }
   ],
   "overview": {
     "title": "Construction Project Management Software Built Around Your Site Process",
     "paragraphs": [
       "Most construction project management software is built for the general case: a schedule, a document register, an RFI log. Your firm runs on details the general case misses. Who signs off a pour, how a variation gets priced, what the client sees and when. We start by mapping those steps with your site managers and QS team, then build only the screens and records that carry them. Construction workflow automation follows from that map, not the other way round.",
       "Survey data is a common gap. Setting-out points, as-built levels and progress measurements arrive as CSV or LandXML files from the instrument or the surveyor, and someone retypes them into a spreadsheet. We build importers that validate those files, tie each point to a drawing and a work package, and flag readings outside tolerance. The same records feed construction dashboard development: progress against programme, open snags by trade and valued work for the monthly application.",
-      "Everything is built to be handed over. You get the repositories, the AWS account, the database schema and a runbook. If you later hire an in-house team, they start from working code with tests, not a black box they have to reverse engineer."
-    ]
+      "Everything is built to be handed over. You get the repositories, the AWS account, the database schema and a runbook. If you later hire an in-house team, they start from working code with tests, not a black box they have to reverse engineer.",
+      "On a construction site the office plan and the real site drift apart within a day. Foremen log progress on paper, snag photos sit in a WhatsApp group, and the project manager learns about a delay when an invoice arrives. Our construction software development builds the layer between them: offline-first field apps that save daily reports, photos and snag items without signal, then sync to a back office with RFIs, subcontractor tracking and a cost-to-date view for the project manager."
+    ],
+    "callout": {
+      "title": "Site data still on paper?",
+      "text": "Book a call and we will go through your daily report, snag and RFI steps and sketch an offline-first app around them.",
+      "cta": "Sketch my site app"
+    }
   },
   "workflow": {
     "title": "How a Site Report Moves Through the System",
     "steps": [
-      { "title": "Captured on site", "text": "The foreman fills in the daily diary on a phone: labour, plant, weather, deliveries and photos, all saved offline first." },
-      { "title": "Checked by the site manager", "text": "Entries land in a review queue. The manager corrects, adds notes and approves before anything reaches the client." },
-      { "title": "Rolled up for the office", "text": "Approved reports update the programme view, the snag register and the cost dashboard without a second round of data entry." },
-      { "title": "Shared with the client", "text": "The client portal shows the approved summary and photos, not the raw notes your team typed at 7 am." }
+      {
+        "title": "Captured on site",
+        "text": "The foreman fills in the daily diary on a phone: labour, plant, weather, deliveries and photos, all saved offline first."
+      },
+      {
+        "title": "Checked by the site manager",
+        "text": "Entries land in a review queue. The manager corrects, adds notes and approves before anything reaches the client."
+      },
+      {
+        "title": "Rolled up for the office",
+        "text": "Approved reports update the programme view, the snag register and the cost dashboard without a second round of data entry."
+      },
+      {
+        "title": "Shared with the client",
+        "text": "The client portal shows the approved summary and photos, not the raw notes your team typed at 7 am."
+      }
     ],
-    "banner": { "text": "Bring one paper form or spreadsheet you want gone. In the first workshop we sketch what the app version looks like.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Bring one paper form or spreadsheet you want gone. In the first workshop we sketch what the app version looks like.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What Goes Into a Construction Site Reporting App and the Tools Around It",
     "items": [
-      { "title": "Construction Field App Development for iOS and Android", "text": "React Native or Flutter apps for daily diaries, permits to work, inspections and toolbox talks. Forms work offline, photos are compressed and geotagged, and sync conflicts follow a clear rule instead of silently overwriting each other." },
-      { "title": "Snag List Software With Drawing Pins", "text": "Pin each defect on the PDF drawing, assign it to a trade and attach before and after photos. Subcontractors get a link to their own list, so they do not need a full licence to close out their items." },
-      { "title": "Construction Client Portal", "text": "Clients and their project managers log in to see approved progress reports, photos, variations awaiting sign-off and handover documents. Every view and approval is logged with a timestamp and a user." },
-      { "title": "Survey Data Import and Tolerance Checks", "text": "Load points and levels from CSV or LandXML exports, match them to design values and flag anything out of tolerance before the next pour or fix. Each check is stored against the drawing revision it was measured against." },
-      { "title": "Dashboards for Programme, Cost and Quality", "text": "Next.js dashboards that roll site data into the views directors ask for: progress against programme, open snags by trade and age, labour hours by package and valued work to date." },
-      { "title": "Variation and Approval Workflows", "text": "Construction workflow automation for variations, RFIs and payment applications. Each request moves through named approvers with reminders and an audit trail, and ends as a signed PDF record." }
+      {
+        "title": "Construction Field App Development for iOS and Android",
+        "text": "React Native or Flutter apps for daily diaries, permits to work, inspections and toolbox talks. Forms work offline, photos are compressed and geotagged, and sync conflicts follow a clear rule instead of silently overwriting each other."
+      },
+      {
+        "title": "Snag List Software With Drawing Pins",
+        "text": "Pin each defect on the PDF drawing, assign it to a trade and attach before and after photos. Subcontractors get a link to their own list, so they do not need a full licence to close out their items."
+      },
+      {
+        "title": "Construction Client Portal",
+        "text": "Clients and their project managers log in to see approved progress reports, photos, variations awaiting sign-off and handover documents. Every view and approval is logged with a timestamp and a user."
+      },
+      {
+        "title": "Survey Data Import and Tolerance Checks",
+        "text": "Load points and levels from CSV or LandXML exports, match them to design values and flag anything out of tolerance before the next pour or fix. Each check is stored against the drawing revision it was measured against."
+      },
+      {
+        "title": "Dashboards for Programme, Cost and Quality",
+        "text": "Next.js dashboards that roll site data into the views directors ask for: progress against programme, open snags by trade and age, labour hours by package and valued work to date."
+      },
+      {
+        "title": "Variation and Approval Workflows",
+        "text": "Construction workflow automation for variations, RFIs and payment applications. Each request moves through named approvers with reminders and an audit trail, and ends as a signed PDF record."
+      }
     ]
   },
   "edge": {
     "title": "Why ConTech Teams Work With Us",
     "items": [
-      { "title": "Construction is a focus market", "text": "Contractor and ConTech software is one of the areas we concentrate on, so variations, valuations and snag close-out are familiar ground from the first call." },
-      { "title": "Offline is the default", "text": "We test on throttled networks and in airplane mode, because basements, tunnels and remote sites do not have reliable signal." },
-      { "title": "Weekly demos on staging", "text": "You see working screens every week and can put them in front of a site manager before we build the next part." },
-      { "title": "Approval gates on AI features", "text": "Where we add AI, such as summarising a diary or drafting a snag description from a photo, a person confirms before anything is saved or sent." },
-      { "title": "No lock-in", "text": "Your code, your cloud account, your data. We document it so another team could pick it up." }
+      {
+        "title": "Construction is a focus market",
+        "text": "Contractor and ConTech software is one of the areas we concentrate on, so variations, valuations and snag close-out are familiar ground from the first call."
+      },
+      {
+        "title": "Offline is the default",
+        "text": "We test on throttled networks and in airplane mode, because basements, tunnels and remote sites do not have reliable signal."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You see working screens every week and can put them in front of a site manager before we build the next part."
+      },
+      {
+        "title": "Approval gates on AI features",
+        "text": "Where we add AI, such as summarising a diary or drafting a snag description from a photo, a person confirms before anything is saved or sent."
+      },
+      {
+        "title": "No lock-in",
+        "text": "Your code, your cloud account, your data. We document it so another team could pick it up."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We walk through a typical site day on paper: which forms, which approvals, which reports. Then we map the data and the integrations.", "deliverable": "Workflow map, data model and fixed estimate" },
-    { "title": "Prototype", "text": "Clickable prototypes of the field app and the office screens, tested with a foreman and a project manager before any code.", "deliverable": "Tested clickable prototype" },
-    { "title": "Build", "text": "Short sprints with weekly demos on staging and CI/CD from week one, so every change is deployable.", "deliverable": "Working app on staging each week" },
-    { "title": "Site pilot", "text": "One live site uses the app with real crews. We fix what they hit before the wider rollout.", "deliverable": "Pilot feedback log and fixes" },
-    { "title": "Rollout and support", "text": "App store release, admin training for your office team and post-launch maintenance with a named support channel.", "deliverable": "Production release and runbook" }
+    {
+      "title": "Discovery",
+      "text": "We walk through a typical site day on paper: which forms, which approvals, which reports. Then we map the data and the integrations.",
+      "deliverable": "Workflow map, data model and fixed estimate"
+    },
+    {
+      "title": "Prototype",
+      "text": "Clickable prototypes of the field app and the office screens, tested with a foreman and a project manager before any code.",
+      "deliverable": "Tested clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Short sprints with weekly demos on staging and CI/CD from week one, so every change is deployable.",
+      "deliverable": "Working app on staging each week"
+    },
+    {
+      "title": "Site pilot",
+      "text": "One live site uses the app with real crews. We fix what they hit before the wider rollout.",
+      "deliverable": "Pilot feedback log and fixes"
+    },
+    {
+      "title": "Rollout and support",
+      "text": "App store release, admin training for your office team and post-launch maintenance with a named support channel.",
+      "deliverable": "Production release and runbook"
+    }
   ],
   "tech": [
-    { "name": "React Native" },
-    { "name": "Expo" },
-    { "name": "Flutter" },
-    { "name": "Next.js" },
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL" },
-    { "name": "AWS" },
-    { "name": "PDF.js" },
-    { "name": "Procore API" },
-    { "name": "Autodesk Platform Services" }
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "PDF.js"
+    },
+    {
+      "name": "Procore API"
+    },
+    {
+      "name": "Autodesk Platform Services"
+    }
   ],
-  "industries": ["Construction", "Surveying", "Commercial Fit-Out", "ConTech SaaS"],
+  "industries": [
+    "Construction",
+    "Surveying",
+    "Commercial Fit-Out",
+    "ConTech SaaS"
+  ],
   "pricing": {
     "title": "What Construction Software Costs",
     "range": "",
@@ -96,33 +224,145 @@
       "We give a fixed estimate after a 2 or 4 week Product and AI Discovery Workshop, and the workshop fee is credited to the build. Most clients start with one workflow, such as daily reports or snags, prove it on a live site and then add the next."
     ],
     "factors": [
-      { "title": "Offline sync", "text": "Read-only offline access is simple. Offline editing by several people on the same record needs conflict rules and more testing." },
-      { "title": "Integrations", "text": "Each connection to Procore, an ERP or accounting software adds mapping, error handling and testing against that system's sandbox." },
-      { "title": "Roles and approvals", "text": "More roles and approval paths mean more screens, permission rules and test cases." },
-      { "title": "Drawings and survey data", "text": "PDF pinning is straightforward. Large drawing sets, revisions and survey file formats add processing and storage work." }
+      {
+        "title": "Offline sync",
+        "text": "Read-only offline access is simple. Offline editing by several people on the same record needs conflict rules and more testing."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each connection to Procore, an ERP or accounting software adds mapping, error handling and testing against that system's sandbox."
+      },
+      {
+        "title": "Roles and approvals",
+        "text": "More roles and approval paths mean more screens, permission rules and test cases."
+      },
+      {
+        "title": "Drawings and survey data",
+        "text": "PDF pinning is straightforward. Large drawing sets, revisions and survey file formats add processing and storage work."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Standards the Software Has to Respect",
     "intro": "These are the standards and rules we design around most often in construction. Which ones apply to your project, and how far, is agreed in writing during discovery.",
     "rows": [
-      { "rule": "ISO 19650", "requirement": "Information management for projects using BIM, including a common data environment with document status and revision control.", "whatWeBuild": "Document registers with status codes, revision history and controlled sharing between parties." },
-      { "rule": "Building Safety Act 2022 (UK)", "requirement": "A golden thread of accurate, up-to-date building information for higher-risk buildings.", "whatWeBuild": "Change-logged records for design changes, inspections and sign-offs that export as a complete history." },
-      { "rule": "OSHA recordkeeping, 29 CFR 1904 (US)", "requirement": "Covered employers must record work-related injuries and illnesses on OSHA forms.", "whatWeBuild": "Incident reports in the field app that capture the details your safety team needs to complete those records." }
+      {
+        "rule": "ISO 19650",
+        "requirement": "Information management for projects using BIM, including a common data environment with document status and revision control.",
+        "whatWeBuild": "Document registers with status codes, revision history and controlled sharing between parties."
+      },
+      {
+        "rule": "Building Safety Act 2022 (UK)",
+        "requirement": "A golden thread of accurate, up-to-date building information for higher-risk buildings.",
+        "whatWeBuild": "Change-logged records for design changes, inspections and sign-offs that export as a complete history."
+      },
+      {
+        "rule": "OSHA recordkeeping, 29 CFR 1904 (US)",
+        "requirement": "Covered employers must record work-related injuries and illnesses on OSHA forms.",
+        "whatWeBuild": "Incident reports in the field app that capture the details your safety team needs to complete those records."
+      }
     ]
   },
   "faqs": [
-    { "q": "Can the app work without signal on site?", "a": "Yes. Forms, photos and drawings are stored on the device and sync when a connection returns. We agree how conflicts are handled, for example when two people edit the same snag, during design." },
-    { "q": "Do you replace Procore or Autodesk Construction Cloud?", "a": "Usually not. Most firms keep their main platform and use us for the pieces it does not cover, such as a custom inspection flow or a client portal, connected through its API." },
-    { "q": "Can you work with our survey data?", "a": "Yes, if your instruments or software can export it. We build importers for CSV and LandXML and can add other formats after checking sample files in discovery." },
-    { "q": "How do subcontractors get access?", "a": "Through a scoped login or a magic link that shows only their snags, permits or packages. They do not see other trades' items or your commercial figures." },
-    { "q": "What does a first release usually include?", "a": "One workflow done well, for example a daily site diary with photo capture, manager approval and a weekly PDF report. A focused MVP like that typically ships in 4 to 10 weeks." },
-    { "q": "Who owns the software?", "a": "You do. Code, repositories, cloud accounts and IP are yours from day one, and the NDA is signed before we see your documents." }
+    {
+      "q": "Can the app work without signal on site?",
+      "a": "Yes. Forms, photos and drawings are stored on the device and sync when a connection returns. We agree how conflicts are handled, for example when two people edit the same snag, during design."
+    },
+    {
+      "q": "Do you replace Procore or Autodesk Construction Cloud?",
+      "a": "Usually not. Most firms keep their main platform and use us for the pieces it does not cover, such as a custom inspection flow or a client portal, connected through its API."
+    },
+    {
+      "q": "Can you work with our survey data?",
+      "a": "Yes, if your instruments or software can export it. We build importers for CSV and LandXML and can add other formats after checking sample files in discovery."
+    },
+    {
+      "q": "How do subcontractors get access?",
+      "a": "Through a scoped login or a magic link that shows only their snags, permits or packages. They do not see other trades' items or your commercial figures."
+    },
+    {
+      "q": "What does a first release usually include?",
+      "a": "One workflow done well, for example a daily site diary with photo capture, manager approval and a weekly PDF report. A focused MVP like that typically ships in 4 to 10 weeks."
+    },
+    {
+      "q": "Who owns the software?",
+      "a": "You do. Code, repositories, cloud accounts and IP are yours from day one, and the NDA is signed before we see your documents."
+    }
   ],
-  "relatedSlugs": ["interior-design-fitout", "real-estate-app-development", "manufacturing-software-development", "professional-services"],
+  "relatedSlugs": [
+    "interior-design-fitout",
+    "real-estate-app-development",
+    "manufacturing-software-development",
+    "professional-services"
+  ],
   "finalCta": {
     "title": "Show Us the Form Your Site Team Hates",
     "text": "Bring a paper form, a spreadsheet or a WhatsApp group that runs part of your projects. We will map it and show you what the software version would look like.",
-    "bullets": ["NDA signed before we look at anything", "Fixed estimate after discovery", "You own the code and the cloud account"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Fixed estimate after discovery",
+      "You own the code and the cloud account"
+    ]
+  },
+  "matrix": {
+    "title": "Construction Software: Off-the-Shelf Suite or Custom Field and Back-Office Build",
+    "intro": "Big suites cover many contractors; a custom build covers your trades, forms and approval chain.",
+    "columns": [
+      "On",
+      "Off-the-shelf construction suite",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-user licences with paid modules",
+        "Fixed price for the workflows and screens you choose"
+      ],
+      [
+        "Field use",
+        "Needs signal and a long login",
+        "Offline-first, saves reports and photos until sync"
+      ],
+      [
+        "Your forms",
+        "Vendor's templates you work around",
+        "Your daily report, snag and inspection forms as built"
+      ],
+      [
+        "Integrations",
+        "Limited to the vendor's partner list",
+        "Your accounting, scheduling and drawing tools via APIs"
+      ],
+      [
+        "Subcontractors",
+        "Accounts for each one, or none",
+        "Light access for subs to submit progress and claims"
+      ],
+      [
+        "Ownership",
+        "Data export on request, if available",
+        "You own the code, cloud accounts and project data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Site workflow discovery",
+      "text": "We shadow your reporting steps and write scope, architecture and a fixed estimate.",
+      "bestFor": "Contractors and ConTech teams planning a first build",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price field and office app",
+      "text": "Offline field app, project dashboard, RFIs and snag tracking at a fixed scope.",
+      "bestFor": "Firms with a clear reporting problem",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour for new modules and integrations.",
+      "bestFor": "ConTech vendors growing a platform",
+      "featured": false
+    }
+  ]
 }

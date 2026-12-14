@@ -10,6 +10,7 @@ import {
   SERVICE_SETTINGS_FIELDS,
   SERVICE_PROJECT_FIELDS,
   SERVICE_TESTIMONIAL_FIELDS,
+  appliesToSlug,
 } from "./contentPageHelpers";
 
 const router = Router();
@@ -54,11 +55,11 @@ async function buildSharedForSlug(slug: string, relatedSlugs: string[] = []) {
   const settings = settingsRow ? settingsRow.toJSON() : DEFAULT_SHARED_SETTINGS;
   const projects = allProjects
     .map((p) => p.toJSON())
-    .filter((p) => Array.isArray(p.services) && p.services.includes(slug));
+    .filter((p) => appliesToSlug(p, slug));
 
   const testimonials = allTestimonials
     .map((t) => t.toJSON())
-    .filter((t) => Array.isArray(t.services) && t.services.includes(slug));
+    .filter((t) => appliesToSlug(t, slug));
 
   const related = relatedRows.map((r) => {
     const json = r.toJSON();
@@ -77,6 +78,7 @@ async function buildSharedForSlug(slug: string, relatedSlugs: string[] = []) {
     defaultAfterLaunch: settings.defaultAfterLaunch,
     offices: settings.offices,
     contact: settings.contact,
+    blocks: (settings as { blocks?: unknown }).blocks || {},
     projects,
     testimonials,
     related,

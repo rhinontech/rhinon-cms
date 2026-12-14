@@ -15,77 +15,202 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Hosting decided first", "text": "Self-hosted, cloud marketplace or vendor API, chosen against your data rules before code is written." },
-      { "title": "Reasoning where it helps", "text": "R1-style reasoning for multi-step problems, smaller distilled models for fast, cheap tasks." },
-      { "title": "Swappable by design", "text": "An OpenAI-compatible interface lets you compare DeepSeek against other models on the same evaluation set." }
+      {
+        "title": "Hosting decided first",
+        "text": "Self-hosted, cloud marketplace or vendor API, chosen against your data rules before code is written."
+      },
+      {
+        "title": "Reasoning where it helps",
+        "text": "R1-style reasoning for multi-step problems, smaller distilled models for fast, cheap tasks."
+      },
+      {
+        "title": "Swappable by design",
+        "text": "An OpenAI-compatible interface lets you compare DeepSeek against other models on the same evaluation set."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A DeepSeek-backed feature or agent, the hosting setup it runs on, an evaluation set and dashboards for latency, tokens and errors." },
-    { "title": "Who it is for", "text": "Startups and SaaS teams that want lower inference cost, open weights they can host themselves, or a reasoning model they can inspect." },
-    { "title": "Timeline", "text": "A focused feature on a managed endpoint typically ships in 4 to 10 weeks. Self-hosting on your own GPU servers adds setup and load testing time." },
-    { "title": "Team", "text": "An AI engineer for prompts, retrieval and agents, plus an infrastructure engineer when we host the model on GPUs." },
-    { "title": "Ownership", "text": "Code, prompts, fine-tuned adapters, inference configs and cloud accounts belong to you." },
-    { "title": "Data location", "text": "DeepSeek's own hosted API processes data on servers in China under its privacy policy, so for sensitive data we usually self-host or use a cloud provider in your region." }
+    {
+      "title": "What you get",
+      "text": "A DeepSeek-backed feature or agent, the hosting setup it runs on, an evaluation set and dashboards for latency, tokens and errors."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups and SaaS teams that want lower inference cost, open weights they can host themselves, or a reasoning model they can inspect."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused feature on a managed endpoint typically ships in 4 to 10 weeks. Self-hosting on your own GPU servers adds setup and load testing time."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for prompts, retrieval and agents, plus an infrastructure engineer when we host the model on GPUs."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, prompts, fine-tuned adapters, inference configs and cloud accounts belong to you."
+    },
+    {
+      "title": "Data location",
+      "text": "DeepSeek's own hosted API processes data on servers in China under its privacy policy, so for sensitive data we usually self-host or use a cloud provider in your region."
+    }
   ],
   "overview": {
     "title": "DeepSeek Consulting Starts With Where the Model Runs",
     "paragraphs": [
       "There are three practical ways to run DeepSeek. Call DeepSeek's own API, which is the cheapest to start but sends data to servers in China. Use a managed offering such as Amazon Bedrock or Azure AI Foundry, which keeps traffic in your cloud account and region. Or host open weights yourself with vLLM or SGLang on GPU instances you control. We help you pick based on what data the feature touches and who has to approve it.",
-      "Good DeepSeek use cases tend to be reasoning-heavy and tolerant of a few extra seconds: working through multi-step calculations, reviewing code or SQL, planning tool calls in an agent, or checking a document against a list of rules. For quick classification or extraction, a distilled model in the 7B to 32B range often gives you most of the quality at a fraction of the GPU cost. We measure both before you commit."
-    ]
+      "Good DeepSeek use cases tend to be reasoning-heavy and tolerant of a few extra seconds: working through multi-step calculations, reviewing code or SQL, planning tool calls in an agent, or checking a document against a list of rules. For quick classification or extraction, a distilled model in the 7B to 32B range often gives you most of the quality at a fraction of the GPU cost. We measure both before you commit.",
+      "DeepSeek is attractive because its weights are open and its reasoning models do well on structured tasks, but the choice brings real decisions. Do you call the vendor's hosted API, rent GPUs from your cloud, or run it on your own servers? Each answer changes cost, latency and where your data goes. Our DeepSeek integration services start by testing R1 and V3 against your actual prompts, then build the agent, approval steps and hosting around whichever option your data rules allow."
+    ],
+    "callout": {
+      "title": "Weighing DeepSeek for your product?",
+      "text": "Book a call and we will compare it with Claude, OpenAI and Gemini on a sample of your own prompts.",
+      "cta": "Compare on my prompts"
+    }
   },
   "workflow": {
     "title": "How We Ship a DeepSeek Feature",
     "steps": [
-      { "title": "Data and hosting review", "text": "We classify the data involved and choose API, managed cloud or self-hosted on that basis." },
-      { "title": "Model bake-off", "text": "DeepSeek variants and at least one alternative are scored on your evaluation questions." },
-      { "title": "Build", "text": "The winning setup goes behind a gateway with retries, timeouts, logging and approval steps for writes." },
-      { "title": "Load test and launch", "text": "We test concurrency and latency at expected peak, then release with monitoring." }
+      {
+        "title": "Data and hosting review",
+        "text": "We classify the data involved and choose API, managed cloud or self-hosted on that basis."
+      },
+      {
+        "title": "Model bake-off",
+        "text": "DeepSeek variants and at least one alternative are scored on your evaluation questions."
+      },
+      {
+        "title": "Build",
+        "text": "The winning setup goes behind a gateway with retries, timeouts, logging and approval steps for writes."
+      },
+      {
+        "title": "Load test and launch",
+        "text": "We test concurrency and latency at expected peak, then release with monitoring."
+      }
     ],
-    "banner": { "text": "Wondering if DeepSeek can replace a pricier model in your product? We will test it on your data.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Wondering if DeepSeek can replace a pricier model in your product? We will test it on your data.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "DeepSeek Integration for Business Workflows",
     "items": [
-      { "title": "DeepSeek AI Agents With Visible Reasoning", "text": "Agents plan steps with a reasoning model, call your tools through defined functions and stop for human approval before important writes. We log the tool calls and decisions so reviewers can follow what happened." },
-      { "title": "Self-Hosted Inference on Your GPUs", "text": "We deploy full or distilled checkpoints with vLLM or SGLang on AWS GPU instances or your own servers, with quantization chosen to fit your hardware and latency target." },
-      { "title": "Managed DeepSeek on Bedrock or Azure", "text": "When you want DeepSeek without running GPUs, we use the cloud provider's hosted version in your region, with IAM or Entra ID access and logs in your account." },
-      { "title": "DeepSeek Integration Cost Modelling", "text": "We compare per-token API pricing against GPU hours for self-hosting at your real request volume. Reasoning models produce long thinking output, so we measure tokens per task, not just per prompt." },
-      { "title": "DeepSeek Data Privacy Design", "text": "For sensitive data we keep inference inside your network, encrypt data at rest and in transit, restrict access by role and keep audit logs. The compliance scope is agreed in writing for each project." },
-      { "title": "Fine-Tuning Distilled Models", "text": "LoRA fine-tuning of smaller DeepSeek distilled models on your labelled examples for narrow tasks such as ticket routing or field extraction, with a held-out set to check results." }
+      {
+        "title": "DeepSeek AI Agents With Visible Reasoning",
+        "text": "Agents plan steps with a reasoning model, call your tools through defined functions and stop for human approval before important writes. We log the tool calls and decisions so reviewers can follow what happened."
+      },
+      {
+        "title": "Self-Hosted Inference on Your GPUs",
+        "text": "We deploy full or distilled checkpoints with vLLM or SGLang on AWS GPU instances or your own servers, with quantization chosen to fit your hardware and latency target."
+      },
+      {
+        "title": "Managed DeepSeek on Bedrock or Azure",
+        "text": "When you want DeepSeek without running GPUs, we use the cloud provider's hosted version in your region, with IAM or Entra ID access and logs in your account."
+      },
+      {
+        "title": "DeepSeek Integration Cost Modelling",
+        "text": "We compare per-token API pricing against GPU hours for self-hosting at your real request volume. Reasoning models produce long thinking output, so we measure tokens per task, not just per prompt."
+      },
+      {
+        "title": "DeepSeek Data Privacy Design",
+        "text": "For sensitive data we keep inference inside your network, encrypt data at rest and in transit, restrict access by role and keep audit logs. The compliance scope is agreed in writing for each project."
+      },
+      {
+        "title": "Fine-Tuning Distilled Models",
+        "text": "LoRA fine-tuning of smaller DeepSeek distilled models on your labelled examples for narrow tasks such as ticket routing or field extraction, with a held-out set to check results."
+      }
     ]
   },
   "edge": {
     "title": "Why Work With Us on DeepSeek",
     "items": [
-      { "title": "Clear about data flows", "text": "You get a one-page diagram showing exactly where prompts, outputs and logs are stored." },
-      { "title": "Model-agnostic code", "text": "Your app talks to a gateway, so moving between DeepSeek, Claude, GPT or Llama is a config change plus an evaluation run." },
-      { "title": "GPU sizing done properly", "text": "We load test before launch, so you do not discover your throughput limit on a busy Monday." },
-      { "title": "License checks", "text": "We confirm the license of the exact checkpoint you deploy, including distilled models built on other base models." }
+      {
+        "title": "Clear about data flows",
+        "text": "You get a one-page diagram showing exactly where prompts, outputs and logs are stored."
+      },
+      {
+        "title": "Model-agnostic code",
+        "text": "Your app talks to a gateway, so moving between DeepSeek, Claude, GPT or Llama is a config change plus an evaluation run."
+      },
+      {
+        "title": "GPU sizing done properly",
+        "text": "We load test before launch, so you do not discover your throughput limit on a busy Monday."
+      },
+      {
+        "title": "License checks",
+        "text": "We confirm the license of the exact checkpoint you deploy, including distilled models built on other base models."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We define the task, classify the data and shortlist hosting options.", "deliverable": "Hosting decision, architecture and fixed estimate" },
-    { "title": "Evaluation", "text": "DeepSeek variants and alternatives run against your real examples.", "deliverable": "Model comparison report" },
-    { "title": "Build", "text": "We build the feature or agent with weekly demos on staging and CI/CD from week one.", "deliverable": "Working feature on staging" },
-    { "title": "Hardening", "text": "Load tests, guardrails, approval gates and monitoring are added and tested.", "deliverable": "Load test results and launch checklist" },
-    { "title": "Launch and support", "text": "We release, watch quality and cost, and handle model upgrades under support.", "deliverable": "Runbook and dashboards" }
+    {
+      "title": "Discovery",
+      "text": "We define the task, classify the data and shortlist hosting options.",
+      "deliverable": "Hosting decision, architecture and fixed estimate"
+    },
+    {
+      "title": "Evaluation",
+      "text": "DeepSeek variants and alternatives run against your real examples.",
+      "deliverable": "Model comparison report"
+    },
+    {
+      "title": "Build",
+      "text": "We build the feature or agent with weekly demos on staging and CI/CD from week one.",
+      "deliverable": "Working feature on staging"
+    },
+    {
+      "title": "Hardening",
+      "text": "Load tests, guardrails, approval gates and monitoring are added and tested.",
+      "deliverable": "Load test results and launch checklist"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We release, watch quality and cost, and handle model upgrades under support.",
+      "deliverable": "Runbook and dashboards"
+    }
   ],
   "tech": [
-    { "name": "DeepSeek-R1" },
-    { "name": "DeepSeek-V3" },
-    { "name": "vLLM" },
-    { "name": "SGLang" },
-    { "name": "Amazon Bedrock" },
-    { "name": "Hugging Face" },
-    { "name": "Ollama" },
-    { "name": "LangGraph" },
-    { "name": "Python" },
-    { "name": "PostgreSQL with pgvector" },
-    { "name": "AWS" }
+    {
+      "name": "DeepSeek-R1"
+    },
+    {
+      "name": "DeepSeek-V3"
+    },
+    {
+      "name": "vLLM"
+    },
+    {
+      "name": "SGLang"
+    },
+    {
+      "name": "Amazon Bedrock"
+    },
+    {
+      "name": "Hugging Face"
+    },
+    {
+      "name": "Ollama"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["B2B SaaS", "Construction", "HealthTech SaaS", "Fintech"],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Fintech"
+  ],
   "pricing": {
     "title": "What a DeepSeek Integration Costs",
     "range": "",
@@ -94,24 +219,124 @@
       "We give a fixed build estimate after discovery, with the discovery fee credited to the build. For running costs, we model API tokens or GPU hours at your expected volume and peak."
     ],
     "factors": [
-      { "title": "Hosting choice", "text": "Self-hosting needs GPU instances and someone to run them, while API and managed options bill per token." },
-      { "title": "Model size", "text": "The full models need multi-GPU nodes, while distilled models can run on a single GPU." },
-      { "title": "Reasoning length", "text": "Reasoning output adds tokens and latency, which affects both cost and user experience." },
-      { "title": "Integrations", "text": "Each system an agent reads from or writes to adds tool design, testing and approval logic." }
+      {
+        "title": "Hosting choice",
+        "text": "Self-hosting needs GPU instances and someone to run them, while API and managed options bill per token."
+      },
+      {
+        "title": "Model size",
+        "text": "The full models need multi-GPU nodes, while distilled models can run on a single GPU."
+      },
+      {
+        "title": "Reasoning length",
+        "text": "Reasoning output adds tokens and latency, which affects both cost and user experience."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each system an agent reads from or writes to adds tool design, testing and approval logic."
+      }
     ]
   },
   "faqs": [
-    { "q": "Is it safe to use DeepSeek with customer data?", "a": "It depends on where it runs. Self-hosted weights or a cloud-hosted version in your region keep data under your control, while DeepSeek's own API sends it to servers in China, which many companies rule out for customer data." },
-    { "q": "Can DeepSeek run on our own servers?", "a": "Yes, the weights are openly available. The full models need a multi-GPU server, while distilled versions run on a single GPU or even a workstation for testing." },
-    { "q": "Is DeepSeek as good as GPT or Claude?", "a": "On some reasoning and coding tasks it is competitive, on others it trails. We test it against alternatives on your own examples instead of relying on public benchmarks." },
-    { "q": "Can we switch models later?", "a": "Yes. We put a gateway between your app and the model, so switching is a configuration change followed by an evaluation run." },
-    { "q": "Do you fine-tune DeepSeek models?", "a": "We fine-tune smaller distilled models with LoRA for narrow tasks when prompting alone is not enough. Fine-tuning the full models is rarely worth the cost for SMB use cases." },
-    { "q": "What about content filtering?", "a": "We add our own input and output checks for your use case, since hosted and self-hosted versions behave differently on sensitive topics." }
+    {
+      "q": "Is it safe to use DeepSeek with customer data?",
+      "a": "It depends on where it runs. Self-hosted weights or a cloud-hosted version in your region keep data under your control, while DeepSeek's own API sends it to servers in China, which many companies rule out for customer data."
+    },
+    {
+      "q": "Can DeepSeek run on our own servers?",
+      "a": "Yes, the weights are openly available. The full models need a multi-GPU server, while distilled versions run on a single GPU or even a workstation for testing."
+    },
+    {
+      "q": "Is DeepSeek as good as GPT or Claude?",
+      "a": "On some reasoning and coding tasks it is competitive, on others it trails. We test it against alternatives on your own examples instead of relying on public benchmarks."
+    },
+    {
+      "q": "Can we switch models later?",
+      "a": "Yes. We put a gateway between your app and the model, so switching is a configuration change followed by an evaluation run."
+    },
+    {
+      "q": "Do you fine-tune DeepSeek models?",
+      "a": "We fine-tune smaller distilled models with LoRA for narrow tasks when prompting alone is not enough. Fine-tuning the full models is rarely worth the cost for SMB use cases."
+    },
+    {
+      "q": "What about content filtering?",
+      "a": "We add our own input and output checks for your use case, since hosted and self-hosted versions behave differently on sensitive topics."
+    }
   ],
-  "relatedSlugs": ["open-source-llm-development-services", "hugging-face-development-services", "amazon-bedrock-development-services", "azure-openai-integration-services"],
+  "relatedSlugs": [
+    "open-source-llm-development-services",
+    "hugging-face-development-services",
+    "amazon-bedrock-development-services",
+    "azure-openai-integration-services"
+  ],
   "finalCta": {
     "title": "Test DeepSeek on Your Own Work",
     "text": "Send us a sample of the task you want to automate. We will propose a hosting plan, run a model comparison and give you a fixed estimate.",
-    "bullets": ["Hosting chosen against your data rules", "Side-by-side model evaluation", "Code, weights config and accounts in your name"]
-  }
+    "bullets": [
+      "Hosting chosen against your data rules",
+      "Side-by-side model evaluation",
+      "Code, weights config and accounts in your name"
+    ]
+  },
+  "matrix": {
+    "title": "DeepSeek Integration: Hosted API or Self-Hosted Weights",
+    "intro": "The two ways to run DeepSeek differ in cost, control and effort; here is how we weigh them for you.",
+    "columns": [
+      "On",
+      "Vendor-hosted API only",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-token pricing set by the vendor",
+        "Hosting fees in your cloud, with usage visible per request"
+      ],
+      [
+        "Data location",
+        "Prompts sent to the vendor's servers",
+        "Weights run in your account, so prompts stay inside it"
+      ],
+      [
+        "Model fit",
+        "Chosen from a leaderboard or a blog post",
+        "R1 or V3 tested against your tasks before you commit"
+      ],
+      [
+        "Reasoning output",
+        "Long chains returned and shown as-is",
+        "Reasoning steps trimmed, logged and checked by approval gates"
+      ],
+      [
+        "Fallbacks",
+        "One provider, one outage",
+        "Routing to another model when DeepSeek is slow or unavailable"
+      ],
+      [
+        "Ownership",
+        "Prompts and glue code stay with the integrator",
+        "You own prompts, code, evaluation sets and deployments"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Model bake-off",
+      "text": "We run DeepSeek and alternatives on your prompts and report quality, speed and hosting cost.",
+      "bestFor": "Teams not yet sure DeepSeek is the right model",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price DeepSeek build",
+      "text": "Hosting, reasoning agent, approval gates and logging built to a fixed scope.",
+      "bestFor": "Products with a defined reasoning or extraction task",
+      "featured": true
+    },
+    {
+      "title": "Dedicated LLM engineers",
+      "text": "Engineers from $23 per hour to tune, evaluate and upgrade as new versions appear.",
+      "bestFor": "Teams iterating on model behavior",
+      "featured": false
+    }
+  ]
 }

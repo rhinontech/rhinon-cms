@@ -197,6 +197,7 @@ export async function seedServiceDrafts(limit = Infinity, sampleProof = true) {
   const settings = await ServiceSettings.findOne();
   if (!settings) {
     await ServiceSettings.create({
+      blocks: {},
       founder: {
         name: "Prabhat Patra",
         role: "Founder @ Rhinon Labs",

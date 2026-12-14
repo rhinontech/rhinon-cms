@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most JavaScript developers say they are full-stack. In practice, many are strong on React and shaky on database queries, or the reverse. We test both sides: a Node.js API with a real schema and transactions, and a React screen with forms, loading states and errors. You get someone who can take a feature from migration to UI without a handoff.",
       "The javascript developers hiring process with us is short. You tell us the stack and the work, we shortlist engineers we have already tested, you interview them, and they start on a real ticket. There is no minimum term, so if your needs change you can scale hours down or stop with notice.",
-      "We work mostly with B2B SaaS, construction software and HealthTech SaaS products. Typical work is customer portals, admin dashboards, real-time features with WebSockets, third-party API integrations and adding AI features such as document parsing or a support assistant through the OpenAI or Claude APIs. Where an AI feature writes data, the developer adds an approval step so a person confirms the change first."
-    ]
+      "We work mostly with B2B SaaS, construction software and HealthTech SaaS products. Typical work is customer portals, admin dashboards, real-time features with WebSockets, third-party API integrations and adding AI features such as document parsing or a support assistant through the OpenAI or Claude APIs. Where an AI feature writes data, the developer adds an approval step so a person confirms the change first.",
+      "A common hiring gap in JavaScript teams is the product that looks good and has no safety underneath. The React screens are polished, but the API accepts anything, money is rounded in the browser, and the mobile app copies the web code with small changes. Our developers work across the stack so types are shared from database to screen: a Zod schema validates the request on the server and drives the form on the client. React Native screens reuse the same API client rather than a second copy of the rules."
+    ],
+    "callout": {
+      "title": "One language, but two teams not talking?",
+      "text": "Book a call and we will look at where your web, API and mobile code diverge.",
+      "cta": "Review your stack"
+    }
   },
   "workflow": {
     "title": "What a JavaScript Developer Does in the First Weeks",
@@ -298,6 +304,47 @@
       "From $23 an hour, no minimum term",
       "TypeScript, tests and CI from week one",
       "Replacement at no cost if the match is off"
+    ]
+  },
+  "matrix": {
+    "title": "JavaScript hiring: split specialists vs one-language developers",
+    "intro": "Compare separate front-end and back-end hires with developers who span the TypeScript stack.",
+    "columns": [
+      "On",
+      "Separate front and back specialists",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Contract between layers",
+        "Documented in a wiki and drifting.",
+        "Shared types and validation schemas across API and client."
+      ],
+      [
+        "Mobile",
+        "A separate team and codebase.",
+        "React Native sharing the API client and models."
+      ],
+      [
+        "Vetting",
+        "Framework trivia.",
+        "A Node.js API with a real schema plus a React screen to build."
+      ],
+      [
+        "Handoffs",
+        "Tickets bounce between teams.",
+        "One developer takes a feature from table to screen."
+      ],
+      [
+        "Rate",
+        "Two sets of hires to manage.",
+        "From $23 per hour per developer, no minimum commitment."
+      ],
+      [
+        "Replacement",
+        "Rehire and retrain.",
+        "Free replacement guarantee."
+      ]
     ]
   }
 }

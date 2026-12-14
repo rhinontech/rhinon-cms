@@ -15,79 +15,207 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Native Kotlin first", "text": "Compose UI, coroutines and Flow, Hilt for dependency injection and Room for local storage." },
-      { "title": "Built for real devices", "text": "Tested on low-memory phones and older Android versions your users actually carry, not only a Pixel emulator." },
-      { "title": "Release work included", "text": "Signing, staged rollouts, Play policy updates and crash monitoring with Firebase Crashlytics." }
+      {
+        "title": "Native Kotlin first",
+        "text": "Compose UI, coroutines and Flow, Hilt for dependency injection and Room for local storage."
+      },
+      {
+        "title": "Built for real devices",
+        "text": "Tested on low-memory phones and older Android versions your users actually carry, not only a Pixel emulator."
+      },
+      {
+        "title": "Release work included",
+        "text": "Signing, staged rollouts, Play policy updates and crash monitoring with Firebase Crashlytics."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A native Android app delivered to the Play Store from your own developer account, or an Android engineer working inside your team." },
-    { "title": "Who it is for", "text": "Companies whose users are mostly on Android, field teams that need offline apps, and product teams with an Android backlog that keeps slipping." },
-    { "title": "Timeline", "text": "A focused Android MVP typically ships in 4 to 10 weeks; a hired developer opens a first pull request in week one." },
-    { "title": "Team", "text": "Builds get an Android developer, a backend developer if needed, QA on physical devices and a Rhinon tech lead." },
-    { "title": "Ownership", "text": "You own the code, the signing keys, the Play Console account and every backend service." },
-    { "title": "Devices and OS", "text": "We agree a minimum Android version and a device test list up front, based on your users' analytics where you have them." }
+    {
+      "title": "What you get",
+      "text": "A native Android app delivered to the Play Store from your own developer account, or an Android engineer working inside your team."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Companies whose users are mostly on Android, field teams that need offline apps, and product teams with an Android backlog that keeps slipping."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused Android MVP typically ships in 4 to 10 weeks; a hired developer opens a first pull request in week one."
+    },
+    {
+      "title": "Team",
+      "text": "Builds get an Android developer, a backend developer if needed, QA on physical devices and a Rhinon tech lead."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the signing keys, the Play Console account and every backend service."
+    },
+    {
+      "title": "Devices and OS",
+      "text": "We agree a minimum Android version and a device test list up front, based on your users' analytics where you have them."
+    }
   ],
   "overview": {
     "title": "Hire Android Developers Who Have Shipped Through Play Review",
     "paragraphs": [
       "Writing Kotlin is the easy part. The work that sinks Android projects is everything around it: a background sync that Doze mode kills, a camera flow that crashes on one manufacturer's skin, a release blocked because the app still targets an old API level, a policy rejection over a permission you did not need. We vet Android developers on these. Candidates walk us through an app they shipped, the worst crash they fixed and how they found it.",
       "The Android developers hiring process starts with your brief: the app, the minimum Android version, the backend it talks to. We shortlist developers who match, you interview them, and the one you pick starts by building your app locally, reading the crash reports and fixing something small through your review. By the end of week one you get a short note on the build setup, the riskiest screens and the top crashes.",
-      "Android developers hourly rate starts at $23 per hour, with no minimum term and a free replacement if the fit is wrong. A Rhinon lead reviews pull requests, so code quality does not depend on one person. Hours are logged against your tickets and invoiced monthly. If you move from a build phase into maintenance, the same developer can drop to part-time at the same rate, keeping the context they built."
-    ]
+      "Android developers hourly rate starts at $23 per hour, with no minimum term and a free replacement if the fit is wrong. A Rhinon lead reviews pull requests, so code quality does not depend on one person. Hours are logged against your tickets and invoiced monthly. If you move from a build phase into maintenance, the same developer can drop to part-time at the same rate, keeping the context they built.",
+      "Hiring an Android developer from a CV is a gamble because the platform is wide: hundreds of device models, vendor skins that kill background work, and Play Store policy changes every year. Many candidates know Compose screens but have never debugged a sync job that dies on a cheap phone. Our Android developers for hire are vetted on Kotlin, coroutines, Room, Compose state and a live task, then spend week one reading your codebase and shipping a small fix to a test track."
+    ],
+    "callout": {
+      "title": "Android hire taking too long?",
+      "text": "Book a call and tell us your stack and release cadence; we will introduce an Android developer you can interview this week.",
+      "cta": "Meet an Android dev"
+    }
   },
   "workflow": {
     "title": "How an Android Build Moves From Brief to Play Store",
     "steps": [
-      { "title": "Screens and data", "text": "We list every screen, what it reads and writes, and what must work offline." },
-      { "title": "Internal test track", "text": "From the second week, builds go to the Play internal testing track so your team installs them on real phones." },
-      { "title": "Staged rollout", "text": "Production releases go out to a small share of users first, with Crashlytics watched before widening." }
+      {
+        "title": "Screens and data",
+        "text": "We list every screen, what it reads and writes, and what must work offline."
+      },
+      {
+        "title": "Internal test track",
+        "text": "From the second week, builds go to the Play internal testing track so your team installs them on real phones."
+      },
+      {
+        "title": "Staged rollout",
+        "text": "Production releases go out to a small share of users first, with Crashlytics watched before widening."
+      }
     ],
-    "banner": { "text": "Tell us who uses your app and on what phones. We will propose the stack and the test device list.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us who uses your app and on what phones. We will propose the stack and the test device list.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Android Developers for Hire, From One Engineer to an App Team",
     "items": [
-      { "title": "Dedicated Android Developers for Product Teams", "text": "A full-time Kotlin developer in your sprint, owning features from Compose screens to the repository layer. They keep your Gradle build, lint rules and dependency versions current." },
-      { "title": "Android Developers in India on Your Schedule", "text": "Our developers work from India with a planned overlap for standups and release calls. A release day can be covered across both time zones without anyone working overnight." },
-      { "title": "Android Developers for Startups Launching a First App", "text": "A focused first release: sign-in, the core flow, push notifications through Firebase Cloud Messaging, analytics and a crash reporter. Built so a second developer can join without a rewrite." },
-      { "title": "Offline-First Field Apps", "text": "Apps for site inspectors, delivery drivers and technicians that store work in Room, queue changes with WorkManager and sync when the connection returns, with clear conflict rules." },
-      { "title": "XML to Jetpack Compose Migration", "text": "Screen-by-screen moves from XML layouts to Compose, using interop so old and new screens ship together and the app never freezes for a rewrite." },
-      { "title": "Stability and Performance Work", "text": "Fixing ANRs and top Crashlytics issues, cutting cold start time with Baseline Profiles, and reducing APK size so the app installs on low-storage phones." }
+      {
+        "title": "Dedicated Android Developers for Product Teams",
+        "text": "A full-time Kotlin developer in your sprint, owning features from Compose screens to the repository layer. They keep your Gradle build, lint rules and dependency versions current."
+      },
+      {
+        "title": "Android Developers in India on Your Schedule",
+        "text": "Our developers work from India with a planned overlap for standups and release calls. A release day can be covered across both time zones without anyone working overnight."
+      },
+      {
+        "title": "Android Developers for Startups Launching a First App",
+        "text": "A focused first release: sign-in, the core flow, push notifications through Firebase Cloud Messaging, analytics and a crash reporter. Built so a second developer can join without a rewrite."
+      },
+      {
+        "title": "Offline-First Field Apps",
+        "text": "Apps for site inspectors, delivery drivers and technicians that store work in Room, queue changes with WorkManager and sync when the connection returns, with clear conflict rules."
+      },
+      {
+        "title": "XML to Jetpack Compose Migration",
+        "text": "Screen-by-screen moves from XML layouts to Compose, using interop so old and new screens ship together and the app never freezes for a rewrite."
+      },
+      {
+        "title": "Stability and Performance Work",
+        "text": "Fixing ANRs and top Crashlytics issues, cutting cold start time with Baseline Profiles, and reducing APK size so the app installs on low-storage phones."
+      }
     ]
   },
   "edge": {
     "title": "What Sets Our Android Work Apart",
     "items": [
-      { "title": "Native or cross-platform, honestly", "text": "If you also need iOS, we will tell you whether React Native or Flutter fits better than two native apps." },
-      { "title": "Physical device testing", "text": "QA runs on a mix of real phones, including low-memory devices, before each release." },
-      { "title": "Your Play account", "text": "Apps publish from your developer account, and you hold the signing keys." },
-      { "title": "Lead review on every PR", "text": "A Rhinon tech lead reviews architecture and code before it reaches your team." },
-      { "title": "Free replacement", "text": "If a developer is not right, we swap them at no cost with a written handover." }
+      {
+        "title": "Native or cross-platform, honestly",
+        "text": "If you also need iOS, we will tell you whether React Native or Flutter fits better than two native apps."
+      },
+      {
+        "title": "Physical device testing",
+        "text": "QA runs on a mix of real phones, including low-memory devices, before each release."
+      },
+      {
+        "title": "Your Play account",
+        "text": "Apps publish from your developer account, and you hold the signing keys."
+      },
+      {
+        "title": "Lead review on every PR",
+        "text": "A Rhinon tech lead reviews architecture and code before it reaches your team."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If a developer is not right, we swap them at no cost with a written handover."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Users, devices, offline needs, backend APIs and Play policy constraints.", "deliverable": "Screen list and technical plan" },
-    { "title": "Design", "text": "Material 3 based screens in Figma, checked against your brand and accessibility needs.", "deliverable": "Clickable prototype" },
-    { "title": "Build", "text": "Kotlin and Compose development with weekly builds on the internal test track.", "deliverable": "Weekly test build and demo" },
-    { "title": "Release", "text": "Store listing, data safety form, signing and a staged production rollout.", "deliverable": "Live app in your Play Console" },
-    { "title": "Support", "text": "Crash triage, OS version updates and target API level changes each year.", "deliverable": "Maintenance and release log" }
+    {
+      "title": "Discovery",
+      "text": "Users, devices, offline needs, backend APIs and Play policy constraints.",
+      "deliverable": "Screen list and technical plan"
+    },
+    {
+      "title": "Design",
+      "text": "Material 3 based screens in Figma, checked against your brand and accessibility needs.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Kotlin and Compose development with weekly builds on the internal test track.",
+      "deliverable": "Weekly test build and demo"
+    },
+    {
+      "title": "Release",
+      "text": "Store listing, data safety form, signing and a staged production rollout.",
+      "deliverable": "Live app in your Play Console"
+    },
+    {
+      "title": "Support",
+      "text": "Crash triage, OS version updates and target API level changes each year.",
+      "deliverable": "Maintenance and release log"
+    }
   ],
   "tech": [
-    { "name": "Kotlin" },
-    { "name": "Jetpack Compose" },
-    { "name": "Kotlin Coroutines" },
-    { "name": "Room" },
-    { "name": "Hilt" },
-    { "name": "WorkManager" },
-    { "name": "Retrofit" },
-    { "name": "Firebase Crashlytics" },
-    { "name": "Firebase Cloud Messaging" },
-    { "name": "Android Studio" },
-    { "name": "React Native" },
-    { "name": "Flutter" }
+    {
+      "name": "Kotlin"
+    },
+    {
+      "name": "Jetpack Compose"
+    },
+    {
+      "name": "Kotlin Coroutines"
+    },
+    {
+      "name": "Room"
+    },
+    {
+      "name": "Hilt"
+    },
+    {
+      "name": "WorkManager"
+    },
+    {
+      "name": "Retrofit"
+    },
+    {
+      "name": "Firebase Crashlytics"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    },
+    {
+      "name": "Android Studio"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    }
   ],
-  "industries": ["Construction and ConTech", "HealthTech SaaS", "Logistics", "Field services", "B2B SaaS"],
+  "industries": [
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "Logistics",
+    "Field services",
+    "B2B SaaS"
+  ],
   "pricing": {
     "title": "What Android Development Costs",
     "range": "From $23 per hour",
@@ -97,29 +225,123 @@
       "For a new app, a 2 or 4 week Product and AI Discovery Workshop ends with scope, architecture and a fixed estimate, and the fee is credited to the build."
     ],
     "factors": [
-      { "title": "Offline and sync", "text": "Apps that must work without signal need local storage, conflict handling and more testing." },
-      { "title": "Device range", "text": "Supporting older Android versions and low-end phones adds testing time." },
-      { "title": "Hardware features", "text": "Camera, Bluetooth, GPS tracking and background services each add work and Play policy checks." },
-      { "title": "Backend readiness", "text": "If the API does not exist yet, backend work is part of the estimate." }
+      {
+        "title": "Offline and sync",
+        "text": "Apps that must work without signal need local storage, conflict handling and more testing."
+      },
+      {
+        "title": "Device range",
+        "text": "Supporting older Android versions and low-end phones adds testing time."
+      },
+      {
+        "title": "Hardware features",
+        "text": "Camera, Bluetooth, GPS tracking and background services each add work and Play policy checks."
+      },
+      {
+        "title": "Backend readiness",
+        "text": "If the API does not exist yet, backend work is part of the estimate."
+      }
     ]
   },
   "models": [
-    { "title": "Dedicated Android developer", "text": "Full-time in your team on Kotlin and Compose work.", "bestFor": "Teams with an ongoing Android roadmap", "featured": true },
-    { "title": "Part-time Android developer", "text": "Fixed weekly hours for crash fixes, OS updates and small features.", "bestFor": "Stable apps that need steady upkeep", "featured": false },
-    { "title": "Fixed-scope app build", "text": "A Rhinon team delivers the app to the Play Store against milestones.", "bestFor": "New apps and major rebuilds", "featured": false }
+    {
+      "title": "Dedicated Android developer",
+      "text": "Full-time in your team on Kotlin and Compose work.",
+      "bestFor": "Teams with an ongoing Android roadmap",
+      "featured": true
+    },
+    {
+      "title": "Part-time Android developer",
+      "text": "Fixed weekly hours for crash fixes, OS updates and small features.",
+      "bestFor": "Stable apps that need steady upkeep",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope app build",
+      "text": "A Rhinon team delivers the app to the Play Store against milestones.",
+      "bestFor": "New apps and major rebuilds",
+      "featured": false
+    }
   ],
   "faqs": [
-    { "q": "Native Android or cross-platform?", "a": "Native Kotlin is the better choice when the app leans on hardware, background work or Android-specific UI. If you need iOS too and the app is mostly forms and lists, React Native or Flutter usually costs less. We will recommend one after looking at your feature list." },
-    { "q": "What is the lowest Android version you support?", "a": "That depends on your users. We look at your analytics, agree a minimum SDK level up front and test on a device list that matches." },
-    { "q": "Do you handle Play Store submission?", "a": "Yes. We prepare the listing, the data safety form, content rating and signing, and release through staged rollouts from your developer account." },
-    { "q": "Can the app work without internet?", "a": "Yes, if it is designed for it from the start. We store data locally in Room, queue changes with WorkManager and sync when the connection returns, with rules for conflicting edits." },
-    { "q": "Who holds the signing keys?", "a": "You do. We set up Play App Signing in your account and document the upload key handling so you are never locked out." },
-    { "q": "What happens after launch?", "a": "We offer ongoing support for crash fixes, Android version updates and the yearly target API level changes Google Play requires." }
+    {
+      "q": "Native Android or cross-platform?",
+      "a": "Native Kotlin is the better choice when the app leans on hardware, background work or Android-specific UI. If you need iOS too and the app is mostly forms and lists, React Native or Flutter usually costs less. We will recommend one after looking at your feature list."
+    },
+    {
+      "q": "What is the lowest Android version you support?",
+      "a": "That depends on your users. We look at your analytics, agree a minimum SDK level up front and test on a device list that matches."
+    },
+    {
+      "q": "Do you handle Play Store submission?",
+      "a": "Yes. We prepare the listing, the data safety form, content rating and signing, and release through staged rollouts from your developer account."
+    },
+    {
+      "q": "Can the app work without internet?",
+      "a": "Yes, if it is designed for it from the start. We store data locally in Room, queue changes with WorkManager and sync when the connection returns, with rules for conflicting edits."
+    },
+    {
+      "q": "Who holds the signing keys?",
+      "a": "You do. We set up Play App Signing in your account and document the upload key handling so you are never locked out."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We offer ongoing support for crash fixes, Android version updates and the yearly target API level changes Google Play requires."
+    }
   ],
-  "relatedSlugs": ["ios-developers", "swift-developers", "shopify-developers"],
+  "relatedSlugs": [
+    "ios-developers",
+    "swift-developers",
+    "shopify-developers"
+  ],
   "finalCta": {
     "title": "Start Your Android App or Add an Android Engineer",
     "text": "Send us the screens you need and who will use them. We will come back with a plan, a device list and the right engagement.",
-    "bullets": ["Kotlin and Jetpack Compose engineers", "Your Play account, your signing keys", "From $23 per hour, no minimum term"]
+    "bullets": [
+      "Kotlin and Jetpack Compose engineers",
+      "Your Play account, your signing keys",
+      "From $23 per hour, no minimum term"
+    ]
+  },
+  "matrix": {
+    "title": "Hire Android Developers: Freelance Marketplace, Local Hire or Rhinon Labs",
+    "intro": "Each route solves a different problem; here is how they compare on cost, risk and replacement.",
+    "columns": [
+      "On",
+      "Freelance marketplace",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hourly bids that vary widely by profile",
+        "Rate from $23 per hour with no minimum commitment"
+      ],
+      [
+        "Vetting",
+        "Self-reported skills and star ratings",
+        "Kotlin, Compose and Room tests plus a live coding review"
+      ],
+      [
+        "Replacement",
+        "Start your search again if they leave",
+        "Free replacement guarantee if the fit is wrong"
+      ],
+      [
+        "Time zones",
+        "Whatever the freelancer chooses",
+        "Overlap with US and UK working hours agreed up front"
+      ],
+      [
+        "Week one",
+        "Setup time you pay for yourself",
+        "Codebase read, build running, first fix to a test track"
+      ],
+      [
+        "Ownership",
+        "Often unclear who holds the Play Console",
+        "You own code, repos, signing keys and the Play listing"
+      ]
+    ]
   }
 }

@@ -59,8 +59,14 @@
     "title": "What a Computer Vision Software Development Company Should Build First",
     "paragraphs": [
       "Vision projects fail on data, not on model choice. A shelf model trained on stock photos breaks under your store lighting, and a hard-hat detector trained on clean images misses workers half hidden behind scaffolding. So we start by pulling a few days of footage from your cameras, labeling a few thousand frames in CVAT or Label Studio, and measuring a baseline model before promising anything. You see precision and recall on your own images in the first weeks.",
-      "Then the work becomes ordinary software engineering. Frames are sampled from RTSP streams, run through a YOLO-family or similar detector exported to ONNX or TensorRT, and turned into events: shelf gap at aisle 4, queue over six people at till 2, worker without vest in zone B. Events go to a Postgres store, rules decide what becomes an alert, and a dashboard shows trends by location. As a computer vision software development agency in India, we keep the stack standard so your own team can maintain it."
-    ]
+      "Then the work becomes ordinary software engineering. Frames are sampled from RTSP streams, run through a YOLO-family or similar detector exported to ONNX or TensorRT, and turned into events: shelf gap at aisle 4, queue over six people at till 2, worker without vest in zone B. Events go to a Postgres store, rules decide what becomes an alert, and a dashboard shows trends by location. As a computer vision software development agency in India, we keep the stack standard so your own team can maintain it.",
+      "Suppose you want to count stock on shelves or flag missing hard hats. Without proper data work, a model that looked perfect in a demo fails in your real lighting, angles and clutter, and nobody can tell why. We start by collecting and labeling frames from your actual cameras, hold out a test set from a different day, and build the pipeline around it: capture, inference, a review screen for uncertain detections and a dashboard of results. People correct the model, and those corrections feed retraining."
+    ],
+    "callout": {
+      "title": "Vision demo that fails on site?",
+      "text": "Book a call and share a few sample frames; we will tell you what the data can and cannot support.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "From Camera Feed to Alert",
@@ -270,5 +276,66 @@
       "Fixed estimate for a pilot on real locations",
       "NDA signed before we see any footage"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Generic vision API vs custom computer vision software",
+    "intro": "This compares calling a generic image API with building vision software fitted to your cameras.",
+    "columns": [
+      "On",
+      "Generic vision API",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-image fees that climb with camera count",
+        "Fixed build price, then hosting and inference costs you control"
+      ],
+      [
+        "Training data",
+        "Generic pretrained categories",
+        "Frames from your cameras, labeled and held-out for testing"
+      ],
+      [
+        "Edge cases",
+        "Silent misses nobody reviews",
+        "Review screen queues low-confidence detections for a person"
+      ],
+      [
+        "Deployment",
+        "Cloud only, needs steady bandwidth",
+        "Edge or cloud, chosen per site and connection"
+      ],
+      [
+        "Improvement",
+        "Wait for the vendor model update",
+        "Corrections feed your own retraining set"
+      ],
+      [
+        "Ownership",
+        "Vendor holds the model and logs",
+        "You own code, weights and labeled data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Vision feasibility sprint",
+      "text": "A 2 or 4 week discovery that tests your sample frames and ends in scope, architecture and a fixed estimate.",
+      "bestFor": "Teams with cameras but no proven use case",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price vision build",
+      "text": "Capture pipeline, model, review screen and results dashboard delivered in milestones.",
+      "bestFor": "One clearly defined detection task",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "ML and backend engineers from $23 per hour to widen coverage and retrain.",
+      "bestFor": "Scaling across sites and camera types",
+      "featured": false
+    }
+  ]
 }

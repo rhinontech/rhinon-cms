@@ -59,8 +59,14 @@
     "title": "AI Scribe Services: What the Pipeline Actually Does",
     "paragraphs": [
       "A scribe pipeline has five stages. Audio is captured in the browser or a mobile app. Speech-to-text produces a transcript with speaker labels for clinician and patient. An LLM turns that transcript into a draft note in your template, pulling out problems, medications and plan. A review screen shows the draft beside the transcript so the clinician can check each sentence against what was said. Finally the signed note is written to the EHR.",
-      "Useful ai scribe examples include primary care visits drafted as SOAP notes, therapy sessions summarised as progress notes, and telehealth calls where the note is ready before the next patient joins. Each specialty needs its own template and its own evaluation set, because a dermatology note and a psychiatry note emphasise very different details. When vendors ask us to compare the best ai scribe solutions for their product, we run candidate models on their own recorded visits rather than relying on vendor demos."
-    ]
+      "Useful ai scribe examples include primary care visits drafted as SOAP notes, therapy sessions summarised as progress notes, and telehealth calls where the note is ready before the next patient joins. Each specialty needs its own template and its own evaluation set, because a dermatology note and a psychiatry note emphasise very different details. When vendors ask us to compare the best ai scribe solutions for their product, we run candidate models on their own recorded visits rather than relying on vendor demos.",
+      "A scribe feature fails in small ways: a medication name misheard, a left side recorded as right, a note that reads well but misses the plan. We design for review. The draft shows each statement next to the transcript line that supports it, the clinician edits inline, and nothing reaches the record until it is signed. Notes are written back as FHIR DocumentReference or Composition resources, so your product stores them the same way as any other clinical document."
+    ],
+    "callout": {
+      "title": "Clinicians still typing notes?",
+      "text": "Book a call and we will walk through a sample visit and the note it should produce.",
+      "cta": "Plan My Scribe"
+    }
   },
   "workflow": {
     "title": "From Consultation to Signed Note",
@@ -262,5 +268,61 @@
       "Evaluation set before launch",
       "You own the prompts and code"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Embedded AI scribe vs a standalone dictation tool",
+    "intro": "Where the note ends up and who signs it.",
+    "columns": [
+      "On",
+      "Standalone dictation tool",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Workflow",
+        "Copy and paste into another system",
+        "Draft appears inside your product's note screen"
+      ],
+      [
+        "Evidence",
+        "Note with no source",
+        "Each statement linked to a transcript line"
+      ],
+      [
+        "Sign-off",
+        "Note saved automatically",
+        "Clinician reviews and signs before anything is filed"
+      ],
+      [
+        "Data format",
+        "Free text blob",
+        "Structured FHIR resources written to your store"
+      ],
+      [
+        "Safeguards",
+        "Defined by the vendor",
+        "Encryption, access roles and audit logs; compliance scope agreed in writing"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map note templates, specialties and FHIR resources, and score sample transcripts.",
+      "bestFor": "HealthTech vendors still choosing a speech provider.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build audio capture, transcription, drafting, review screen and FHIR write-back to a fixed scope.",
+      "bestFor": "Products adding a first scribe feature.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add specialties, templates and evaluation cases each sprint.",
+      "bestFor": "Teams extending to more specialties.",
+      "featured": false
+    }
+  ]
 }

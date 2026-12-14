@@ -59,8 +59,14 @@
     "title": "Custom Medical Device Software, From BLE Packet to Clinician Screen",
     "paragraphs": [
       "A connected device produces readings that have to survive flaky Bluetooth, phones that kill background apps and patients who forget to sync. Custom medical device software handles that: GATT profiles parsed on the phone, readings buffered with device timestamps, retries that never duplicate a value, and a cloud service that rejects malformed packets and logs why. The best medical device solutions are the ones patients barely notice because sync just works.",
-      "Medical device software integration is where many projects stall. Clinicians want readings in the EHR, not another login. We map device data to FHIR R4 Observation and Device resources, or to HL7 v2 ORU messages for older interfaces, and test against HAPI FHIR and SMART on FHIR sandboxes. Safeguards include encryption at rest and in transit, role-based access and audit logs; compliance scope is agreed in writing for each project."
-    ]
+      "Medical device software integration is where many projects stall. Clinicians want readings in the EHR, not another login. We map device data to FHIR R4 Observation and Device resources, or to HL7 v2 ORU messages for older interfaces, and test against HAPI FHIR and SMART on FHIR sandboxes. Safeguards include encryption at rest and in transit, role-based access and audit logs; compliance scope is agreed in writing for each project.",
+      "Device teams often have firmware done and a phone app that works on the engineers' desks, then discover that readings vanish when iOS suspends the app or an Android vendor kills the background service. We build the software around the device with those failures in mind: a buffered BLE sync with retry, idempotent uploads so a repeated reading is not duplicated, and a clinician dashboard that shows data freshness. Requirements trace to code and tests so your regulatory consultant has the paper trail they need."
+    ],
+    "callout": {
+      "title": "Readings lost between device and cloud?",
+      "text": "Book a call and we will walk through your sync and background-handling design.",
+      "cta": "Review your sync"
+    }
   },
   "workflow": {
     "title": "How a Reading Reaches a Clinician",
@@ -291,5 +297,66 @@
       "Traceable requirements and tests",
       "All code and records owned by you"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Device software: prototype app vs traceable product",
+    "intro": "Compare a quick companion-app prototype with software built for a regulated device.",
+    "columns": [
+      "On",
+      "Prototype app",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "BLE reliability",
+        "Works on the bench, drops in the background.",
+        "Buffered sync with retry and idempotent uploads."
+      ],
+      [
+        "Requirements",
+        "Notes in a chat thread.",
+        "Each requirement traced to code and tests."
+      ],
+      [
+        "Clinician view",
+        "A basic chart with no freshness indicator.",
+        "Dashboard showing last sync and flagged gaps."
+      ],
+      [
+        "EHR connection",
+        "Manual export of readings.",
+        "FHIR Observation feed into the receiving system."
+      ],
+      [
+        "Change control",
+        "Whatever got merged last.",
+        "Reviewed releases with documented change history."
+      ],
+      [
+        "Compliance scope",
+        "Treated as someone else's problem.",
+        "Safeguards built in, and scope agreed in writing with your regulatory advisers."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Device software discovery",
+      "text": "A 2 or 4 week workshop on sync, data model and traceability, ending in architecture and a fixed estimate.",
+      "bestFor": "Device makers defining the software scope.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope device software build",
+      "text": "Companion app, cloud ingestion and dashboard built to agreed milestones with traced requirements.",
+      "bestFor": "Teams with firmware stable and a launch plan.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated device software engineers",
+      "text": "Mobile and cloud engineers on your board from $23 per hour.",
+      "bestFor": "Manufacturers iterating alongside firmware releases.",
+      "featured": false
+    }
+  ]
 }

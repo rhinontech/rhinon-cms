@@ -60,8 +60,14 @@
     "paragraphs": [
       "A good internal tool is boring in the best way. Staff open it, see the queue of work assigned to them, act on it in a few clicks, and move on. Behind that are the parts spreadsheets cannot give you: validation that stops bad data at entry, permissions so a contractor sees only their jobs, a history of every change, and automatic hand-offs to the next person.",
       "We start by sitting with the people who do the work. The real process is usually different from the documented one, with side sheets, sticky notes and messages to a colleague who knows the exception. Those exceptions become rules in the tool, and the colleague stops being a single point of failure.",
-      "Typical builds include employee portal development for leave, expenses and documents, custom admin tools for support and finance teams, and operations consoles that pull data from your CRM, accounting and project systems into one screen. Each one starts small, usually a single queue or approval flow, and earns the next workflow by being used every day."
-    ]
+      "Typical builds include employee portal development for leave, expenses and documents, custom admin tools for support and finance teams, and operations consoles that pull data from your CRM, accounting and project systems into one screen. Each one starts small, usually a single queue or approval flow, and earns the next workflow by being used every day.",
+      "Every growing company runs on a spreadsheet nobody dares touch. It holds the approvals, the stock counts or the customer onboarding checklist, and when the one person who understands it goes on leave, work stops. Enterprise application development for internal teams means replacing that sheet with software that has logins, permissions and history. We build ops consoles, employee portals and approval flows connected to your database, so the process survives staff changes."
+    ],
+    "callout": {
+      "title": "One spreadsheet running the business?",
+      "text": "Book a call and send the sheet; we will say what it would take to turn it into a proper tool.",
+      "cta": "Replace my spreadsheet"
+    }
   },
   "workflow": {
     "title": "What a Day Looks Like After the Tool Goes Live",
@@ -266,5 +272,66 @@
       "No per-seat licence fees, ever",
       "You own the code, data and cloud account"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Internal Tools Development: Low-Code Builder or Custom-Coded Tool",
+    "intro": "Low-code is good for quick forms; custom code takes over when logic and scale increase.",
+    "columns": [
+      "On",
+      "Low-code app builder",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-user fees that rise as more staff log in",
+        "Fixed price for the tool, with hosting you control"
+      ],
+      [
+        "Logic",
+        "Complex rules become tangled workflows",
+        "Rules written in code, tested and versioned"
+      ],
+      [
+        "Permissions",
+        "Coarse roles tied to the builder's model",
+        "Role and field-level access matched to your org chart"
+      ],
+      [
+        "Data",
+        "Copies stored in the platform",
+        "Reads and writes your own database and APIs"
+      ],
+      [
+        "Approvals",
+        "Email links with weak tracking",
+        "Approval steps with reminders, history and escalation"
+      ],
+      [
+        "Ownership",
+        "App cannot leave the platform",
+        "You own the code and can host it anywhere"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Process mapping workshop",
+      "text": "We map the spreadsheet or manual process into screens, roles and a fixed estimate.",
+      "bestFor": "Teams not sure what to build first",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price internal tool",
+      "text": "Dashboard, forms, approvals and permissions built in 4 to 10 weeks.",
+      "bestFor": "Ops teams with a defined process",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to keep adding tools and integrations.",
+      "bestFor": "Companies with a queue of internal requests",
+      "featured": false
+    }
+  ]
 }

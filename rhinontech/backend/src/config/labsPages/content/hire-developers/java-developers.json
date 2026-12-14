@@ -15,77 +15,199 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Spring Boot depth", "text": "REST and event-driven services with Spring Data, Spring Security and Kafka or RabbitMQ." },
-      { "title": "JVM know-how", "text": "Heap tuning, thread dumps and GC logs when production slows down." },
-      { "title": "Your hours", "text": "Daily overlap with US and UK working hours for standups and reviews." }
+      {
+        "title": "Spring Boot depth",
+        "text": "REST and event-driven services with Spring Data, Spring Security and Kafka or RabbitMQ."
+      },
+      {
+        "title": "JVM know-how",
+        "text": "Heap tuning, thread dumps and GC logs when production slows down."
+      },
+      {
+        "title": "Your hours",
+        "text": "Daily overlap with US and UK working hours for standups and reviews."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A Java engineer working in your repositories, tools and sprint rituals, with a lead from our side for escalation." },
-    { "title": "Who it is for", "text": "SaaS companies with Spring backends, enterprises modernising Java EE apps, and startups that chose the JVM for its ecosystem." },
-    { "title": "Timeline", "text": "We share matched profiles quickly after a call, and the developer can start once you approve after interviews." },
-    { "title": "Team", "text": "One developer, a part-time engineer, or a small pod with a tech lead and QA." },
-    { "title": "Ownership", "text": "All code written belongs to you, in your repositories, under NDA." },
-    { "title": "Stack", "text": "Java 17 and 21, Spring Boot, Hibernate, Kafka, PostgreSQL, JUnit 5, Testcontainers, Docker and AWS." }
+    {
+      "title": "What you get",
+      "text": "A Java engineer working in your repositories, tools and sprint rituals, with a lead from our side for escalation."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies with Spring backends, enterprises modernising Java EE apps, and startups that chose the JVM for its ecosystem."
+    },
+    {
+      "title": "Timeline",
+      "text": "We share matched profiles quickly after a call, and the developer can start once you approve after interviews."
+    },
+    {
+      "title": "Team",
+      "text": "One developer, a part-time engineer, or a small pod with a tech lead and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "All code written belongs to you, in your repositories, under NDA."
+    },
+    {
+      "title": "Stack",
+      "text": "Java 17 and 21, Spring Boot, Hibernate, Kafka, PostgreSQL, JUnit 5, Testcontainers, Docker and AWS."
+    }
   ],
   "overview": {
     "title": "Dedicated Java Developers Who Work Inside Your Team",
     "paragraphs": [
       "In week one a developer sets up your build, runs the test suite, reads the module structure and picks a small ticket. By the end of that week you see a pull request with tests, written to your style guide. From there they take on features, refactors or performance work like any team member, attending your standups and using your Jira or Linear board.",
       "We vet for Java skills that matter in real codebases: Spring configuration and dependency injection, JPA query performance and N+1 problems, concurrency with executors and CompletableFuture, and writing integration tests with Testcontainers. Candidates do a live coding session and a code review exercise on a realistic Spring service.",
-      "If you need someone to move a monolith to services or upgrade from Java 8, we match engineers who have done that work before. Among the best Java developers solutions for a long-lived codebase, continuity matters most."
-    ]
+      "If you need someone to move a monolith to services or upgrade from Java 8, we match engineers who have done that work before. Among the best Java developers solutions for a long-lived codebase, continuity matters most.",
+      "A Java service that nobody wants to touch is a business risk. Without a dedicated owner, Spring upgrades stall, JVM memory issues surface in production and the one engineer who knows the batch jobs leaves. Our Java developers read your module structure, add tests around the risky parts, tune queries and move services toward current Spring Boot releases. Each change goes through your pull request process, with a staging demo every week."
+    ],
+    "callout": {
+      "title": "Java service nobody wants to touch?",
+      "text": "Book a call and we will review your build and test setup.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How hiring works",
     "steps": [
-      { "title": "Brief", "text": "Tell us your stack, codebase size and the work ahead." },
-      { "title": "Match", "text": "We share profiles with relevant Java and Spring experience." },
-      { "title": "Interview", "text": "You interview and set a technical task if you like." },
-      { "title": "Start", "text": "The developer onboards to your tools and ships in week one." }
+      {
+        "title": "Brief",
+        "text": "Tell us your stack, codebase size and the work ahead."
+      },
+      {
+        "title": "Match",
+        "text": "We share profiles with relevant Java and Spring experience."
+      },
+      {
+        "title": "Interview",
+        "text": "You interview and set a technical task if you like."
+      },
+      {
+        "title": "Start",
+        "text": "The developer onboards to your tools and ships in week one."
+      }
     ],
-    "banner": { "text": "Describe your Java stack and we will send matching profiles.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Describe your Java stack and we will send matching profiles.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Java Developers in India With US and UK Overlap",
     "items": [
-      { "title": "Java Developers for Startups on Spring Boot", "text": "Startups get engineers who can set up a clean Spring Boot service, wire Flyway migrations and deploy on AWS without heavy process." },
-      { "title": "Java Developers Hourly Rate and Terms", "text": "Rates start from $23 per hour, with no minimum commitment. Senior and lead engineers cost more, and we quote clearly before you interview." },
-      { "title": "Java Developers Hiring Process", "text": "Live coding, a Spring code review task and a communication check before any profile reaches you. You make the final call after your own interview." },
-      { "title": "Microservices and Event-Driven Systems", "text": "Services split along clear boundaries, Kafka topics with schema versioning and idempotent consumers." },
-      { "title": "Legacy Java Modernisation", "text": "Upgrades from Java 8 to current LTS versions, Java EE to Spring Boot, and monolith extraction done in safe steps." },
-      { "title": "Performance and Reliability", "text": "Profiling with JFR and async-profiler, query tuning, connection pool sizing and GC configuration." }
+      {
+        "title": "Java Developers for Startups on Spring Boot",
+        "text": "Startups get engineers who can set up a clean Spring Boot service, wire Flyway migrations and deploy on AWS without heavy process."
+      },
+      {
+        "title": "Java Developers Hourly Rate and Terms",
+        "text": "Rates start from $23 per hour, with no minimum commitment. Senior and lead engineers cost more, and we quote clearly before you interview."
+      },
+      {
+        "title": "Java Developers Hiring Process",
+        "text": "Live coding, a Spring code review task and a communication check before any profile reaches you. You make the final call after your own interview."
+      },
+      {
+        "title": "Microservices and Event-Driven Systems",
+        "text": "Services split along clear boundaries, Kafka topics with schema versioning and idempotent consumers."
+      },
+      {
+        "title": "Legacy Java Modernisation",
+        "text": "Upgrades from Java 8 to current LTS versions, Java EE to Spring Boot, and monolith extraction done in safe steps."
+      },
+      {
+        "title": "Performance and Reliability",
+        "text": "Profiling with JFR and async-profiler, query tuning, connection pool sizing and GC configuration."
+      }
     ]
   },
   "edge": {
     "title": "Why teams hire Java engineers through us",
     "items": [
-      { "title": "Free replacement", "text": "If the fit is wrong, we replace the developer at no cost." },
-      { "title": "No minimum commitment", "text": "Scale up or down as your roadmap changes." },
-      { "title": "Vetted on real code", "text": "Every engineer passes Spring and code review tests." },
-      { "title": "Continuity during leave", "text": "Knowledge stays with our team, so cover is available during leave." }
+      {
+        "title": "Free replacement",
+        "text": "If the fit is wrong, we replace the developer at no cost."
+      },
+      {
+        "title": "No minimum commitment",
+        "text": "Scale up or down as your roadmap changes."
+      },
+      {
+        "title": "Vetted on real code",
+        "text": "Every engineer passes Spring and code review tests."
+      },
+      {
+        "title": "Continuity during leave",
+        "text": "Knowledge stays with our team, so cover is available during leave."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery call", "text": "Stack, team setup and expectations.", "deliverable": "Role brief" },
-    { "title": "Shortlist", "text": "Matched, vetted profiles.", "deliverable": "Candidate profiles" },
-    { "title": "Interviews", "text": "Your technical interview and optional task.", "deliverable": "Your selection" },
-    { "title": "Onboarding", "text": "Access, environment setup and first ticket.", "deliverable": "First pull request" },
-    { "title": "Ongoing", "text": "Regular check-ins and replacement if needed.", "deliverable": "Monthly review" }
+    {
+      "title": "Discovery call",
+      "text": "Stack, team setup and expectations.",
+      "deliverable": "Role brief"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Matched, vetted profiles.",
+      "deliverable": "Candidate profiles"
+    },
+    {
+      "title": "Interviews",
+      "text": "Your technical interview and optional task.",
+      "deliverable": "Your selection"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access, environment setup and first ticket.",
+      "deliverable": "First pull request"
+    },
+    {
+      "title": "Ongoing",
+      "text": "Regular check-ins and replacement if needed.",
+      "deliverable": "Monthly review"
+    }
   ],
   "tech": [
-    { "name": "Java" },
-    { "name": "Spring Boot" },
-    { "name": "Hibernate" },
-    { "name": "Apache Kafka" },
-    { "name": "PostgreSQL" },
-    { "name": "JUnit 5" },
-    { "name": "Testcontainers" },
-    { "name": "Gradle" },
-    { "name": "Docker" },
-    { "name": "AWS" }
+    {
+      "name": "Java"
+    },
+    {
+      "name": "Spring Boot"
+    },
+    {
+      "name": "Hibernate"
+    },
+    {
+      "name": "Apache Kafka"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "JUnit 5"
+    },
+    {
+      "name": "Testcontainers"
+    },
+    {
+      "name": "Gradle"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Fintech"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Fintech"
+  ],
   "pricing": {
     "title": "Java developer rates",
     "range": "From $23 per hour",
@@ -94,27 +216,116 @@
       "The rate depends on seniority and the skills required. We quote the rate before you interview anyone."
     ],
     "factors": [
-      { "title": "Seniority", "text": "Leads who design systems cost more than mid-level feature developers." },
-      { "title": "Specialist skills", "text": "Kafka, performance tuning or modernisation experience affects the rate." },
-      { "title": "Hours and overlap", "text": "Full-time, part-time and extended overlap needs change the arrangement." }
+      {
+        "title": "Seniority",
+        "text": "Leads who design systems cost more than mid-level feature developers."
+      },
+      {
+        "title": "Specialist skills",
+        "text": "Kafka, performance tuning or modernisation experience affects the rate."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time, part-time and extended overlap needs change the arrangement."
+      }
     ]
   },
   "models": [
-    { "title": "Dedicated developer", "text": "A full-time Java engineer working only on your product.", "bestFor": "Ongoing product development", "featured": true },
-    { "title": "Part-time developer", "text": "A Java engineer for a set number of hours each week.", "bestFor": "Maintenance and smaller backlogs", "featured": false },
-    { "title": "Small team", "text": "Java developers with a tech lead and QA.", "bestFor": "Modernisation or new services", "featured": false }
+    {
+      "title": "Dedicated developer",
+      "text": "A full-time Java engineer working only on your product.",
+      "bestFor": "Ongoing product development",
+      "featured": true
+    },
+    {
+      "title": "Part-time developer",
+      "text": "A Java engineer for a set number of hours each week.",
+      "bestFor": "Maintenance and smaller backlogs",
+      "featured": false
+    },
+    {
+      "title": "Small team",
+      "text": "Java developers with a tech lead and QA.",
+      "bestFor": "Modernisation or new services",
+      "featured": false
+    }
   ],
   "faqs": [
-    { "q": "How quickly can a Java developer start?", "a": "As soon as you approve a candidate after interviews. We move fast on profiles once we understand your stack." },
-    { "q": "Which Java versions do your developers know?", "a": "Current LTS releases like Java 17 and 21, plus older codebases on Java 8 and 11." },
-    { "q": "Can I interview the developer?", "a": "Yes, and you can set your own technical task." },
-    { "q": "What if the developer is not a good fit?", "a": "We replace them at no cost, and help the new developer take over the work." },
-    { "q": "Who owns the code?", "a": "You do. All code is written in your repositories under NDA." }
+    {
+      "q": "How quickly can a Java developer start?",
+      "a": "As soon as you approve a candidate after interviews. We move fast on profiles once we understand your stack."
+    },
+    {
+      "q": "Which Java versions do your developers know?",
+      "a": "Current LTS releases like Java 17 and 21, plus older codebases on Java 8 and 11."
+    },
+    {
+      "q": "Can I interview the developer?",
+      "a": "Yes, and you can set your own technical task."
+    },
+    {
+      "q": "What if the developer is not a good fit?",
+      "a": "We replace them at no cost, and help the new developer take over the work."
+    },
+    {
+      "q": "Who owns the code?",
+      "a": "You do. All code is written in your repositories under NDA."
+    }
   ],
-  "relatedSlugs": ["kotlin-developers", "backend-developers", "python-developers", "golang-developers"],
+  "relatedSlugs": [
+    "kotlin-developers",
+    "backend-developers",
+    "python-developers",
+    "golang-developers"
+  ],
   "finalCta": {
     "title": "Add a Java engineer to your team",
     "text": "Tell us your stack and the work ahead, and we will send matching profiles.",
-    "bullets": ["From $23 per hour", "No minimum commitment", "Free replacement guarantee"]
+    "bullets": [
+      "From $23 per hour",
+      "No minimum commitment",
+      "Free replacement guarantee"
+    ]
+  },
+  "matrix": {
+    "title": "Hiring Java developers: the usual route vs Rhinon Labs",
+    "intro": "This compares common ways to add Java capacity with our vetted, replaceable developers.",
+    "columns": [
+      "On",
+      "Staffing agency",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Recruiter fee plus salary, or agency hours that drift",
+        "Dedicated developers from $23 per hour, no minimum commitment"
+      ],
+      [
+        "Vetting",
+        "CV screen and one interview",
+        "Code exercise and review on real Java tasks"
+      ],
+      [
+        "Week one",
+        "Weeks of onboarding and laptop setup",
+        "Build running, tests read and a first small ticket merged"
+      ],
+      [
+        "Time zone",
+        "Whatever the hire's location gives you",
+        "Overlap with US and UK hours agreed up front"
+      ],
+      [
+        "If it is not working",
+        "Notice period and a new search",
+        "Free replacement guarantee"
+      ],
+      [
+        "Ownership",
+        "Contract terms vary",
+        "You own all code, repos and cloud accounts, NDA first"
+      ]
+    ]
   }
 }

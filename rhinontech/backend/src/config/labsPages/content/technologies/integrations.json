@@ -59,8 +59,14 @@
     "title": "Business Tool Integrations That Survive Real Data",
     "paragraphs": [
       "Integrations break on edge cases: a deal with no contact, a refund partly applied, a customer renamed in one system but not the other, an API rate limit hit at month end. We start by pulling sample records from both sides and writing the mapping, including what wins when the two disagree. Then we build with idempotency keys so a retried webhook never creates a second invoice.",
-      "Off-the-shelf connectors like Zapier, Make or n8n fit simple one-way flows, and we use them where they do. Custom code fits when you need two-way sync, high volume or customer-facing settings inside your own product. WhatsApp Business integration is a common example: template approval, opt-in tracking and conversation windows need more care than a generic connector gives."
-    ]
+      "Off-the-shelf connectors like Zapier, Make or n8n fit simple one-way flows, and we use them where they do. Custom code fits when you need two-way sync, high volume or customer-facing settings inside your own product. WhatsApp Business integration is a common example: template approval, opt-in tracking and conversation windows need more care than a generic connector gives.",
+      "Integrations fail quietly. A webhook times out, a field changes from string to number, a rate limit hits during month end, and an invoice never reaches accounting. We build with failure first: idempotency keys so retries cannot double-post, queues that hold work during outages, dead-letter review for bad records and alerts that name the record. Field mappings are written down and signed off before code, so no one is surprised later."
+    ],
+    "callout": {
+      "title": "Syncs failing silently?",
+      "text": "Book a call and list the tools you connect. We will show where each one can break.",
+      "cta": "Check My Syncs"
+    }
   },
   "workflow": {
     "title": "How We Build an Integration",
@@ -266,5 +272,61 @@
       "Retries, replays and a sync log",
       "Code and credentials in your account"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Engineered integrations vs ad hoc scripts and no-code chains",
+    "intro": "What happens when a sync fails at 2am.",
+    "columns": [
+      "On",
+      "Zapier chain or ad hoc script",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Retries",
+        "Run again and hope",
+        "Idempotent retries with backoff"
+      ],
+      [
+        "Failures",
+        "Found when a customer complains",
+        "Dead-letter queue and alerts with the record"
+      ],
+      [
+        "Mappings",
+        "Buried in step settings",
+        "Documented and signed off before build"
+      ],
+      [
+        "Ownership",
+        "Tied to one person's login",
+        "Code in your repo, credentials in your account"
+      ],
+      [
+        "Volume",
+        "Breaks past a rate limit",
+        "Queues and batching sized for peak load"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to list systems, data flows and mappings and test the riskiest connection.",
+      "bestFor": "Teams unsure how many systems to connect.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the connectors, queues, monitoring and docs to a fixed scope.",
+      "bestFor": "Teams with a defined set of systems to connect.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add connectors and fix integration issues as vendors change APIs.",
+      "bestFor": "Teams with a continuing stream of integrations.",
+      "featured": false
+    }
+  ]
 }

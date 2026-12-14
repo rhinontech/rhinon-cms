@@ -15,77 +15,199 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Tenant-safe from day one", "text": "Every table carries an organisation key, and queries are scoped so one customer never sees another's data." },
-      { "title": "Billing that matches pricing", "text": "Stripe plans, seats, usage meters and trials modelled to your pricing page." },
-      { "title": "Weekly shipping", "text": "A staging demo every week and production deploys through CI/CD." }
+      {
+        "title": "Tenant-safe from day one",
+        "text": "Every table carries an organisation key, and queries are scoped so one customer never sees another's data."
+      },
+      {
+        "title": "Billing that matches pricing",
+        "text": "Stripe plans, seats, usage meters and trials modelled to your pricing page."
+      },
+      {
+        "title": "Weekly shipping",
+        "text": "A staging demo every week and production deploys through CI/CD."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A deployed SaaS product with sign-up, workspaces, roles, billing, your core workflow, admin tools and product analytics." },
-    { "title": "Who it is for", "text": "Pre-seed to Series A founders, non-technical founders who need a build team, and B2B software companies adding a new product line." },
-    { "title": "Timeline", "text": "Focused MVPs typically ship in 4 to 10 weeks, depending on the core workflow and integrations." },
-    { "title": "Team", "text": "A tech lead who owns architecture, two full-stack engineers and a product designer, with QA in each sprint." },
-    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts, Stripe account and IP from the first commit." },
-    { "title": "Stack", "text": "Usually Next.js, TypeScript, Node.js, PostgreSQL and AWS, with Python for AI and data work." }
+    {
+      "title": "What you get",
+      "text": "A deployed SaaS product with sign-up, workspaces, roles, billing, your core workflow, admin tools and product analytics."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Pre-seed to Series A founders, non-technical founders who need a build team, and B2B software companies adding a new product line."
+    },
+    {
+      "title": "Timeline",
+      "text": "Focused MVPs typically ship in 4 to 10 weeks, depending on the core workflow and integrations."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who owns architecture, two full-stack engineers and a product designer, with QA in each sprint."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts, Stripe account and IP from the first commit."
+    },
+    {
+      "title": "Stack",
+      "text": "Usually Next.js, TypeScript, Node.js, PostgreSQL and AWS, with Python for AI and data work."
+    }
   ],
   "overview": {
     "title": "Startup Product Development Company That Plans for Year Two",
     "paragraphs": [
       "Early SaaS code is often written to win a demo, then rewritten when the first enterprise customer asks for SSO and audit logs. We avoid that by getting a few decisions right early: tenant isolation in the data layer, a permissions model with roles, event logging, and a billing integration that tracks plan limits. These cost little at the start and a lot to retrofit.",
       "Everything else stays deliberately small. Your first release covers the one workflow customers pay for, with an admin panel for your team to support accounts. SaaS dashboard development, reporting and integrations come next, ordered by what your early customers keep asking for.",
-      "We work in fixed-scope milestones or start with a 2 or 4 week Product and AI Discovery Workshop that ends with scope, architecture and a fixed estimate."
-    ]
+      "We work in fixed-scope milestones or start with a 2 or 4 week Product and AI Discovery Workshop that ends with scope, architecture and a fixed estimate.",
+      "Funded founders often discover too late that a SaaS product needs more than features. Billing, tenant isolation, roles, usage limits and an admin view are what stop a trial customer becoming a paying one. Skipping them for speed means rebuilding the foundations when the first enterprise buyer asks for single sign-on. Our startup SaaS development builds the multi-tenant base alongside the first product loop, so the MVP can take payments and onboard a second customer without a rewrite."
+    ],
+    "callout": {
+      "title": "Can your MVP take a second customer?",
+      "text": "Book a call and we will check your data model for tenant isolation, billing and roles before the next customer arrives.",
+      "cta": "Check my SaaS base"
+    }
   },
   "workflow": {
     "title": "How a SaaS build runs with us",
     "steps": [
-      { "title": "Shape the MVP", "text": "We cut the feature list to the workflow customers will pay for first." },
-      { "title": "Lay the foundations", "text": "Auth, workspaces, roles, billing and CI/CD go in during the first two weeks." },
-      { "title": "Ship the core workflow", "text": "Weekly demos on staging, with your early users testing as features land." },
-      { "title": "Launch and learn", "text": "Production launch, analytics events and a backlog driven by real usage." }
+      {
+        "title": "Shape the MVP",
+        "text": "We cut the feature list to the workflow customers will pay for first."
+      },
+      {
+        "title": "Lay the foundations",
+        "text": "Auth, workspaces, roles, billing and CI/CD go in during the first two weeks."
+      },
+      {
+        "title": "Ship the core workflow",
+        "text": "Weekly demos on staging, with your early users testing as features land."
+      },
+      {
+        "title": "Launch and learn",
+        "text": "Production launch, analytics events and a backlog driven by real usage."
+      }
     ],
-    "banner": { "text": "Bring your pitch deck or customer notes and we will shape the first release together.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Bring your pitch deck or customer notes and we will shape the first release together.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "SaaS Startup Development From MVP to Scale",
     "items": [
-      { "title": "Startup MVP to SaaS Product", "text": "Turn a prototype, no-code build or vibe-coded demo into a maintainable multi-tenant product. We keep what works and rebuild what will break." },
-      { "title": "AI Features for SaaS Products", "text": "Copilots, document extraction, search over customer data with pgvector, and agents that pause for approval before writing. We run evaluation sets before launch and monitor outputs after." },
-      { "title": "Startup Technical Partner for Non-Technical Founders", "text": "We act as your engineering team: architecture choices, hiring advice when you build in-house, and honest trade-offs in plain language." },
-      { "title": "SaaS Dashboards and Reporting", "text": "Customer-facing analytics, usage charts and exports that answer the questions buyers ask in renewals." },
-      { "title": "Billing, Plans and Usage Metering", "text": "Stripe subscriptions, seat counts, metered usage and dunning flows, with plan limits enforced in the backend." },
-      { "title": "Enterprise Readiness", "text": "SSO with SAML or OIDC, audit logs, data export and role management for your first larger customers." }
+      {
+        "title": "Startup MVP to SaaS Product",
+        "text": "Turn a prototype, no-code build or vibe-coded demo into a maintainable multi-tenant product. We keep what works and rebuild what will break."
+      },
+      {
+        "title": "AI Features for SaaS Products",
+        "text": "Copilots, document extraction, search over customer data with pgvector, and agents that pause for approval before writing. We run evaluation sets before launch and monitor outputs after."
+      },
+      {
+        "title": "Startup Technical Partner for Non-Technical Founders",
+        "text": "We act as your engineering team: architecture choices, hiring advice when you build in-house, and honest trade-offs in plain language."
+      },
+      {
+        "title": "SaaS Dashboards and Reporting",
+        "text": "Customer-facing analytics, usage charts and exports that answer the questions buyers ask in renewals."
+      },
+      {
+        "title": "Billing, Plans and Usage Metering",
+        "text": "Stripe subscriptions, seat counts, metered usage and dunning flows, with plan limits enforced in the backend."
+      },
+      {
+        "title": "Enterprise Readiness",
+        "text": "SSO with SAML or OIDC, audit logs, data export and role management for your first larger customers."
+      }
     ]
   },
   "edge": {
     "title": "Why founders pick us",
     "items": [
-      { "title": "We say no to scope creep", "text": "We push back on features that delay the launch without proving demand." },
-      { "title": "You own everything", "text": "Code, cloud, Stripe and domains sit in your accounts from day one." },
-      { "title": "Clean handover", "text": "Documentation and a readable codebase make it easy to hire your own team later." },
-      { "title": "Flexible engagement", "text": "Fixed-scope builds, or dedicated developers from $23 per hour with no minimum commitment." }
+      {
+        "title": "We say no to scope creep",
+        "text": "We push back on features that delay the launch without proving demand."
+      },
+      {
+        "title": "You own everything",
+        "text": "Code, cloud, Stripe and domains sit in your accounts from day one."
+      },
+      {
+        "title": "Clean handover",
+        "text": "Documentation and a readable codebase make it easy to hire your own team later."
+      },
+      {
+        "title": "Flexible engagement",
+        "text": "Fixed-scope builds, or dedicated developers from $23 per hour with no minimum commitment."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Customer problem, pricing, core workflow and technical risks.", "deliverable": "Scope, architecture and fixed estimate" },
-    { "title": "Design", "text": "Key screens and onboarding flow prototyped.", "deliverable": "Clickable prototype" },
-    { "title": "Foundations", "text": "Tenancy, auth, roles, billing and deployment pipeline.", "deliverable": "Deployable skeleton app" },
-    { "title": "Build", "text": "Core workflow in weekly increments with demos.", "deliverable": "Weekly staging releases" },
-    { "title": "Launch", "text": "Production launch, monitoring and post-launch support.", "deliverable": "Live product and backlog" }
+    {
+      "title": "Discovery",
+      "text": "Customer problem, pricing, core workflow and technical risks.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Key screens and onboarding flow prototyped.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Foundations",
+      "text": "Tenancy, auth, roles, billing and deployment pipeline.",
+      "deliverable": "Deployable skeleton app"
+    },
+    {
+      "title": "Build",
+      "text": "Core workflow in weekly increments with demos.",
+      "deliverable": "Weekly staging releases"
+    },
+    {
+      "title": "Launch",
+      "text": "Production launch, monitoring and post-launch support.",
+      "deliverable": "Live product and backlog"
+    }
   ],
   "tech": [
-    { "name": "Next.js" },
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "Stripe" },
-    { "name": "AWS" },
-    { "name": "Python" },
-    { "name": "Claude" },
-    { "name": "PostHog" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "PostHog"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "ConTech"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "ConTech"
+  ],
   "pricing": {
     "title": "How we price a SaaS build",
     "range": "",
@@ -94,23 +216,119 @@
       "The cost of a SaaS MVP depends on the core workflow, the integrations and how much enterprise readiness you need on day one. The discovery fee is credited to the build."
     ],
     "factors": [
-      { "title": "Core workflow complexity", "text": "A form-and-report product is smaller than one with real-time collaboration." },
-      { "title": "Integrations", "text": "Each third-party API, such as a CRM or accounting tool, adds build and test time." },
-      { "title": "AI features", "text": "Model calls, retrieval and evaluation add engineering and running cost." },
-      { "title": "Enterprise needs", "text": "SSO, audit logs and data residency options add scope." }
+      {
+        "title": "Core workflow complexity",
+        "text": "A form-and-report product is smaller than one with real-time collaboration."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each third-party API, such as a CRM or accounting tool, adds build and test time."
+      },
+      {
+        "title": "AI features",
+        "text": "Model calls, retrieval and evaluation add engineering and running cost."
+      },
+      {
+        "title": "Enterprise needs",
+        "text": "SSO, audit logs and data residency options add scope."
+      }
     ]
   },
   "faqs": [
-    { "q": "Can you work with a non-technical founder?", "a": "Yes. We explain every trade-off in plain terms and act as your technical partner until you hire in-house." },
-    { "q": "Can you take over an existing codebase?", "a": "Yes. We start with a code review, list what to keep and fix, and agree a plan before adding features." },
-    { "q": "Do you take equity?", "a": "No. We work on fixed-scope or hourly terms, and you keep full ownership." },
-    { "q": "How do you handle multi-tenancy?", "a": "Each record carries an organisation key and queries are scoped in the data layer, with tests that check one tenant cannot read another's data." },
-    { "q": "What happens after launch?", "a": "We offer ongoing support and maintenance, or a handover to your own team with documentation." }
+    {
+      "q": "Can you work with a non-technical founder?",
+      "a": "Yes. We explain every trade-off in plain terms and act as your technical partner until you hire in-house."
+    },
+    {
+      "q": "Can you take over an existing codebase?",
+      "a": "Yes. We start with a code review, list what to keep and fix, and agree a plan before adding features."
+    },
+    {
+      "q": "Do you take equity?",
+      "a": "No. We work on fixed-scope or hourly terms, and you keep full ownership."
+    },
+    {
+      "q": "How do you handle multi-tenancy?",
+      "a": "Each record carries an organisation key and queries are scoped in the data layer, with tests that check one tenant cannot read another's data."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We offer ongoing support and maintenance, or a handover to your own team with documentation."
+    }
   ],
-  "relatedSlugs": ["marketplace-app-development", "professional-services", "construction-software-development"],
+  "relatedSlugs": [
+    "marketplace-app-development",
+    "professional-services",
+    "construction-software-development"
+  ],
   "finalCta": {
     "title": "Get your SaaS in front of paying customers",
     "text": "Tell us the problem you solve and who pays, and we will scope the first release.",
-    "bullets": ["MVP in 4 to 10 weeks", "Tenant-safe foundations", "You own code, cloud and IP"]
-  }
+    "bullets": [
+      "MVP in 4 to 10 weeks",
+      "Tenant-safe foundations",
+      "You own code, cloud and IP"
+    ]
+  },
+  "matrix": {
+    "title": "Startup SaaS Development: Hourly Agency, Freelancers or Rhinon Labs",
+    "intro": "Founders usually weigh three paths; this compares them on cost certainty and what you own.",
+    "columns": [
+      "On",
+      "Hourly agency or freelancers",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Open hours that drift as scope changes",
+        "Fixed price per milestone after discovery"
+      ],
+      [
+        "Scope",
+        "Features added until the budget runs out",
+        "Cut to the core loop, with later phases listed"
+      ],
+      [
+        "Foundations",
+        "Billing and tenancy postponed",
+        "Multi-tenant data model, roles and billing designed early"
+      ],
+      [
+        "Visibility",
+        "Updates at the end of each month",
+        "Weekly demos on staging and CI/CD from week one"
+      ],
+      [
+        "AI features",
+        "Left out or stitched on",
+        "Agents and automations with approval gates when they fit"
+      ],
+      [
+        "Ownership",
+        "Repos sometimes held by the vendor",
+        "You own all code, cloud accounts and IP"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Product and AI discovery workshop",
+      "text": "Two or four weeks ending in scope, architecture and a fixed estimate, credited to the build.",
+      "bestFor": "Founders before committing a budget",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price SaaS build",
+      "text": "Multi-tenant app, billing, roles, dashboards and a first AI feature in 4 to 10 weeks.",
+      "bestFor": "Funded founders with a defined first release",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to extend the product after launch.",
+      "bestFor": "Startups with a growing roadmap",
+      "featured": false
+    }
+  ]
 }

@@ -15,79 +15,206 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Pharmacist verification", "text": "Prescription orders wait in a queue until a pharmacist checks and approves them." },
-      { "title": "Drug data done right", "text": "Catalogues built on standard drug codes, with OTC and prescription items handled differently." },
-      { "title": "Stock you can trace", "text": "Batch numbers and expiry dates follow each unit from shelf to order." }
+      {
+        "title": "Pharmacist verification",
+        "text": "Prescription orders wait in a queue until a pharmacist checks and approves them."
+      },
+      {
+        "title": "Drug data done right",
+        "text": "Catalogues built on standard drug codes, with OTC and prescription items handled differently."
+      },
+      {
+        "title": "Stock you can trace",
+        "text": "Batch numbers and expiry dates follow each unit from shelf to order."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A patient app and website, a pharmacist verification console, an inventory and dispensing back office, a delivery dashboard and the APIs behind them." },
-    { "title": "Who it is for", "text": "Licensed pharmacy operators going online, pharmacy software vendors, and HealthTech startups partnering with a licensed pharmacy to sell refills or chronic care." },
-    { "title": "Timeline", "text": "The online pharmacy app development timeline for a focused launch, such as refills for one chronic condition in one market, is typically 4 to 10 weeks. E-prescription network access can add lead time." },
-    { "title": "Team", "text": "A tech lead, backend, web and mobile engineers, and a QA engineer who tests every prescription and substitution path." },
-    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and payment provider accounts. The pharmacy licence and its obligations stay with the licensed operator." },
-    { "title": "Drug data", "text": "We integrate drug reference data such as RxNorm and NDC codes in the US, or a licensed drug database in your market, so the catalogue is not maintained by hand." }
+    {
+      "title": "What you get",
+      "text": "A patient app and website, a pharmacist verification console, an inventory and dispensing back office, a delivery dashboard and the APIs behind them."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Licensed pharmacy operators going online, pharmacy software vendors, and HealthTech startups partnering with a licensed pharmacy to sell refills or chronic care."
+    },
+    {
+      "title": "Timeline",
+      "text": "The online pharmacy app development timeline for a focused launch, such as refills for one chronic condition in one market, is typically 4 to 10 weeks. E-prescription network access can add lead time."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, backend, web and mobile engineers, and a QA engineer who tests every prescription and substitution path."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and payment provider accounts. The pharmacy licence and its obligations stay with the licensed operator."
+    },
+    {
+      "title": "Drug data",
+      "text": "We integrate drug reference data such as RxNorm and NDC codes in the US, or a licensed drug database in your market, so the catalogue is not maintained by hand."
+    }
   ],
   "overview": {
     "title": "Custom Online Pharmacy App Development, From Prescription Upload to Doorstep",
     "paragraphs": [
       "A pharmacy order has two lanes. Over-the-counter items go straight to packing. Prescription items stop: the patient uploads a prescription photo or the prescriber sends an e-prescription, a pharmacist checks the drug, dose, quantity and interactions, and only then does the order move. We build both lanes, with the pharmacist's decision and reason logged on every line.",
       "Stock is the other half. Each unit has a batch number and expiry date. Picking should take the batch closest to expiry that will still last the patient's course. Recalled batches must be blocked across every pending order at once. Cold-chain items need a delivery slot and packaging rule. These live in the back office your staff use every day.",
-      "When you look at the best online pharmacy solutions, the difference is rarely the storefront. It is whether the verification queue is fast for pharmacists and whether inventory stays honest. That is where we spend the build. In discovery we time how long your pharmacists take per order today, then design the console to cut the clicks, not the checks."
-    ]
+      "When you look at the best online pharmacy solutions, the difference is rarely the storefront. It is whether the verification queue is fast for pharmacists and whether inventory stays honest. That is where we spend the build. In discovery we time how long your pharmacists take per order today, then design the console to cut the clicks, not the checks.",
+      "An online pharmacy is not an ecommerce store with a different catalogue. A prescription medicine order must be held until a pharmacist reviews the uploaded prescription, controlled items need extra checks, refills need reminders, and substitutions need the patient's consent. Our online pharmacy app development builds those steps into the order flow: prescription upload, a pharmacist review queue, batch and expiry tracking, and delivery handoff, with every decision recorded in an audit log."
+    ],
+    "callout": {
+      "title": "Orders waiting on manual checks?",
+      "text": "Book a call and we will walk through your prescription review steps and where software can queue and record them.",
+      "cta": "Map my pharmacy flow"
+    }
   },
   "workflow": {
     "title": "What happens to a prescription order",
     "steps": [
-      { "title": "Order", "text": "The patient adds items. Prescription items prompt an upload or a link to an e-prescription already sent by the prescriber." },
-      { "title": "Verify", "text": "A pharmacist sees the prescription image, the order and the patient's history side by side, then approves, edits or rejects each line." },
-      { "title": "Pick and pack", "text": "Staff pick by batch and expiry, scan to confirm, and print labels with dosing instructions." },
-      { "title": "Deliver", "text": "Courier booking, tracking for the patient, proof of delivery and refill reminders timed to the supply." }
+      {
+        "title": "Order",
+        "text": "The patient adds items. Prescription items prompt an upload or a link to an e-prescription already sent by the prescriber."
+      },
+      {
+        "title": "Verify",
+        "text": "A pharmacist sees the prescription image, the order and the patient's history side by side, then approves, edits or rejects each line."
+      },
+      {
+        "title": "Pick and pack",
+        "text": "Staff pick by batch and expiry, scan to confirm, and print labels with dosing instructions."
+      },
+      {
+        "title": "Deliver",
+        "text": "Courier booking, tracking for the patient, proof of delivery and refill reminders timed to the supply."
+      }
     ],
-    "banner": { "text": "Tell us your market, your licence setup and your first product line. We will scope the pharmacy around them.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us your market, your licence setup and your first product line. We will scope the pharmacy around them.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Online Pharmacy App for Startups: The Pieces You Cannot Skip",
     "items": [
-      { "title": "Online Pharmacy App Features Patients Use Every Month", "text": "Prescription upload, saved prescriptions, refill reminders based on days of supply, generic substitution offers and order tracking. Repeat orders take two taps." },
-      { "title": "Online Pharmacy App Development Cost", "text": "Cost depends on the number of markets, e-prescription integration, inventory depth and delivery partners. A refill service for one condition costs much less than a full catalogue with multi-warehouse stock." },
-      { "title": "Online Pharmacy App Development in India", "text": "For Indian pharmacies we build prescription checks for Schedule H medicines, UPI and cash-on-delivery payments, GST invoices and courier integrations for metro and tier-2 delivery." },
-      { "title": "Pharmacist Verification Console", "text": "A queue sorted by urgency, with the prescription image, drug interaction flags and patient history on one screen. Optional OCR drafts the prescription fields for the pharmacist to confirm, never to approve alone." },
-      { "title": "Inventory, Batches and Recalls", "text": "Stock by location, batch and expiry, with near-expiry alerts, recall blocking across open orders and stock counts reconciled against dispensing." },
-      { "title": "Delivery and Cold Chain", "text": "Courier integrations, delivery slots, temperature-sensitive item rules and proof of delivery with signature or OTP." }
+      {
+        "title": "Online Pharmacy App Features Patients Use Every Month",
+        "text": "Prescription upload, saved prescriptions, refill reminders based on days of supply, generic substitution offers and order tracking. Repeat orders take two taps."
+      },
+      {
+        "title": "Online Pharmacy App Development Cost",
+        "text": "Cost depends on the number of markets, e-prescription integration, inventory depth and delivery partners. A refill service for one condition costs much less than a full catalogue with multi-warehouse stock."
+      },
+      {
+        "title": "Online Pharmacy App Development in India",
+        "text": "For Indian pharmacies we build prescription checks for Schedule H medicines, UPI and cash-on-delivery payments, GST invoices and courier integrations for metro and tier-2 delivery."
+      },
+      {
+        "title": "Pharmacist Verification Console",
+        "text": "A queue sorted by urgency, with the prescription image, drug interaction flags and patient history on one screen. Optional OCR drafts the prescription fields for the pharmacist to confirm, never to approve alone."
+      },
+      {
+        "title": "Inventory, Batches and Recalls",
+        "text": "Stock by location, batch and expiry, with near-expiry alerts, recall blocking across open orders and stock counts reconciled against dispensing."
+      },
+      {
+        "title": "Delivery and Cold Chain",
+        "text": "Courier integrations, delivery slots, temperature-sensitive item rules and proof of delivery with signature or OTP."
+      }
     ]
   },
   "edge": {
     "title": "Pharmacy details that are easy to get wrong",
     "items": [
-      { "title": "Line-level approvals", "text": "Pharmacists approve or reject each prescription line, with a reason, so partial orders ship correctly." },
-      { "title": "Restricted items blocked in code", "text": "Medicines you cannot sell online in a market are blocked at catalogue level, not by staff memory." },
-      { "title": "Recalls in one action", "text": "A recalled batch is pulled from every unshipped order and the affected patients are listed." },
-      { "title": "AI drafts, pharmacists decide", "text": "Prescription OCR fills fields for review and highlights low-confidence reads. It never approves anything." }
+      {
+        "title": "Line-level approvals",
+        "text": "Pharmacists approve or reject each prescription line, with a reason, so partial orders ship correctly."
+      },
+      {
+        "title": "Restricted items blocked in code",
+        "text": "Medicines you cannot sell online in a market are blocked at catalogue level, not by staff memory."
+      },
+      {
+        "title": "Recalls in one action",
+        "text": "A recalled batch is pulled from every unshipped order and the affected patients are listed."
+      },
+      {
+        "title": "AI drafts, pharmacists decide",
+        "text": "Prescription OCR fills fields for review and highlights low-confidence reads. It never approves anything."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Markets, licence holder, product lines, e-prescription routes and delivery partners agreed.", "deliverable": "Order flow map and fixed estimate" },
-    { "title": "Catalogue and data", "text": "Drug data integration, OTC and prescription rules, pricing and stock model.", "deliverable": "Catalogue service with drug codes" },
-    { "title": "Build", "text": "Patient app, verification console and back office, demoed weekly on staging.", "deliverable": "End-to-end order flow on staging" },
-    { "title": "Pilot", "text": "Live orders in one area with pharmacists using the console daily.", "deliverable": "Pilot feedback and queue timings" },
-    { "title": "Scale and support", "text": "More areas, more products, monitoring and post-launch support.", "deliverable": "Operations dashboard and runbook" }
+    {
+      "title": "Discovery",
+      "text": "Markets, licence holder, product lines, e-prescription routes and delivery partners agreed.",
+      "deliverable": "Order flow map and fixed estimate"
+    },
+    {
+      "title": "Catalogue and data",
+      "text": "Drug data integration, OTC and prescription rules, pricing and stock model.",
+      "deliverable": "Catalogue service with drug codes"
+    },
+    {
+      "title": "Build",
+      "text": "Patient app, verification console and back office, demoed weekly on staging.",
+      "deliverable": "End-to-end order flow on staging"
+    },
+    {
+      "title": "Pilot",
+      "text": "Live orders in one area with pharmacists using the console daily.",
+      "deliverable": "Pilot feedback and queue timings"
+    },
+    {
+      "title": "Scale and support",
+      "text": "More areas, more products, monitoring and post-launch support.",
+      "deliverable": "Operations dashboard and runbook"
+    }
   ],
   "tech": [
-    { "name": "React Native" },
-    { "name": "Flutter" },
-    { "name": "Next.js" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL" },
-    { "name": "RxNorm API" },
-    { "name": "Surescripts" },
-    { "name": "Stripe" },
-    { "name": "Razorpay" },
-    { "name": "Amazon Textract" },
-    { "name": "Google Maps Platform" },
-    { "name": "AWS" }
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "RxNorm API"
+    },
+    {
+      "name": "Surescripts"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Razorpay"
+    },
+    {
+      "name": "Amazon Textract"
+    },
+    {
+      "name": "Google Maps Platform"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["Licensed online pharmacies", "Pharmacy software vendors", "Chronic care startups", "HealthTech SaaS"],
+  "industries": [
+    "Licensed online pharmacies",
+    "Pharmacy software vendors",
+    "Chronic care startups",
+    "HealthTech SaaS"
+  ],
   "pricing": {
     "title": "What an online pharmacy app costs",
     "range": "",
@@ -96,34 +223,150 @@
       "The storefront is the smaller part of the budget. Verification, inventory and integrations with e-prescription networks, drug data and couriers make up most of it. Running costs include drug database licences, payment fees, messaging and hosting, which we list in the estimate."
     ],
     "factors": [
-      { "title": "Markets", "text": "Each country, and in the US each state, can change prescription and shipping rules." },
-      { "title": "E-prescriptions", "text": "Receiving electronic prescriptions needs network onboarding and message handling." },
-      { "title": "Inventory depth", "text": "Multi-warehouse stock, batches and recalls add back office work." },
-      { "title": "Delivery", "text": "Own riders, couriers or cold chain each change the logistics build." }
+      {
+        "title": "Markets",
+        "text": "Each country, and in the US each state, can change prescription and shipping rules."
+      },
+      {
+        "title": "E-prescriptions",
+        "text": "Receiving electronic prescriptions needs network onboarding and message handling."
+      },
+      {
+        "title": "Inventory depth",
+        "text": "Multi-warehouse stock, batches and recalls add back office work."
+      },
+      {
+        "title": "Delivery",
+        "text": "Own riders, couriers or cold chain each change the logistics build."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Rules online pharmacies are built around",
     "intro": "The licensed operator owns regulatory obligations. We build the software controls they need, and the compliance scope is agreed in writing for each project.",
     "rows": [
-      { "rule": "NCPDP SCRIPT (US)", "requirement": "The standard for electronic prescription messages between prescribers and pharmacies.", "whatWeBuild": "Inbound e-prescription handling through a network partner, mapped to orders." },
-      { "rule": "DEA EPCS rules, 21 CFR Part 1311 (US)", "requirement": "Electronic prescriptions for controlled substances need specific identity and signing controls.", "whatWeBuild": "Controlled items excluded or routed only through an EPCS-capable partner." },
-      { "rule": "GPhC and MHRA distance selling (UK)", "requirement": "Online pharmacies must be registered and display the distance selling logo for medicines.", "whatWeBuild": "Registration details and logo placement, and product rules per medicine class." },
-      { "rule": "Drugs and Cosmetics Rules 1945 (India)", "requirement": "Schedule H medicines are sold only against a prescription.", "whatWeBuild": "Prescription upload and pharmacist approval required for Schedule H items." }
+      {
+        "rule": "NCPDP SCRIPT (US)",
+        "requirement": "The standard for electronic prescription messages between prescribers and pharmacies.",
+        "whatWeBuild": "Inbound e-prescription handling through a network partner, mapped to orders."
+      },
+      {
+        "rule": "DEA EPCS rules, 21 CFR Part 1311 (US)",
+        "requirement": "Electronic prescriptions for controlled substances need specific identity and signing controls.",
+        "whatWeBuild": "Controlled items excluded or routed only through an EPCS-capable partner."
+      },
+      {
+        "rule": "GPhC and MHRA distance selling (UK)",
+        "requirement": "Online pharmacies must be registered and display the distance selling logo for medicines.",
+        "whatWeBuild": "Registration details and logo placement, and product rules per medicine class."
+      },
+      {
+        "rule": "Drugs and Cosmetics Rules 1945 (India)",
+        "requirement": "Schedule H medicines are sold only against a prescription.",
+        "whatWeBuild": "Prescription upload and pharmacist approval required for Schedule H items."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a pharmacy licence to launch?", "a": "Yes, dispensing prescription medicines requires a licensed pharmacy in your market. Many startups partner with a licensed operator, and we build the software for that arrangement." },
-    { "q": "Can patients upload a photo of their prescription?", "a": "Yes. The image goes to the pharmacist verification queue, where optional OCR drafts the fields for the pharmacist to confirm. Nothing ships until a pharmacist approves it." },
-    { "q": "Can we receive e-prescriptions from doctors?", "a": "Yes, through a network partner. In the US that usually means NCPDP SCRIPT messages via Surescripts, which has its own onboarding steps." },
-    { "q": "How do you handle recalls?", "a": "A recalled batch is blocked across all unshipped orders in one action, and staff get a list of patients who received it. The action is logged." },
-    { "q": "How long does it take to launch?", "a": "A focused launch typically takes 4 to 10 weeks after discovery. E-prescription onboarding and courier contracts can add lead time outside the build." },
-    { "q": "Can it handle controlled substances?", "a": "We usually exclude them in the first release. If you need them, they route through an EPCS-capable partner with the identity controls the rules require." }
+    {
+      "q": "Do we need a pharmacy licence to launch?",
+      "a": "Yes, dispensing prescription medicines requires a licensed pharmacy in your market. Many startups partner with a licensed operator, and we build the software for that arrangement."
+    },
+    {
+      "q": "Can patients upload a photo of their prescription?",
+      "a": "Yes. The image goes to the pharmacist verification queue, where optional OCR drafts the fields for the pharmacist to confirm. Nothing ships until a pharmacist approves it."
+    },
+    {
+      "q": "Can we receive e-prescriptions from doctors?",
+      "a": "Yes, through a network partner. In the US that usually means NCPDP SCRIPT messages via Surescripts, which has its own onboarding steps."
+    },
+    {
+      "q": "How do you handle recalls?",
+      "a": "A recalled batch is blocked across all unshipped orders in one action, and staff get a list of patients who received it. The action is logged."
+    },
+    {
+      "q": "How long does it take to launch?",
+      "a": "A focused launch typically takes 4 to 10 weeks after discovery. E-prescription onboarding and courier contracts can add lead time outside the build."
+    },
+    {
+      "q": "Can it handle controlled substances?",
+      "a": "We usually exclude them in the first release. If you need them, they route through an EPCS-capable partner with the identity controls the rules require."
+    }
   ],
-  "relatedSlugs": ["telemedicine-app-development", "healthtech-app-development", "health-insurance-software-development", "healthcare-app-development"],
+  "relatedSlugs": [
+    "telemedicine-app-development",
+    "healthtech-app-development",
+    "health-insurance-software-development",
+    "healthcare-app-development"
+  ],
   "finalCta": {
     "title": "Build a pharmacy your pharmacists can run",
     "text": "Bring your market, licence setup and first product line. We will scope the verification queue, inventory and delivery around them.",
-    "bullets": ["Pharmacist approval on every prescription line", "Batch, expiry and recall tracking", "You own the code and accounts"]
-  }
+    "bullets": [
+      "Pharmacist approval on every prescription line",
+      "Batch, expiry and recall tracking",
+      "You own the code and accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Online Pharmacy App: Store Plugin or Pharmacist-in-the-Loop Build",
+    "intro": "A store plugin sells products; a pharmacy build has to hold orders for review and prove it did.",
+    "columns": [
+      "On",
+      "Ecommerce store plugin",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Monthly fee plus add-ons for each missing feature",
+        "Fixed price for the order, review and inventory flow agreed"
+      ],
+      [
+        "Prescriptions",
+        "Upload field that lands in someone's email",
+        "Upload with a pharmacist review queue and approve or reject actions"
+      ],
+      [
+        "Inventory",
+        "Stock count only",
+        "Batch, expiry and supplier tracking with low-stock alerts"
+      ],
+      [
+        "Refills",
+        "Customer reorders manually",
+        "Refill reminders and renewal requests sent to the prescriber workflow"
+      ],
+      [
+        "Audit trail",
+        "Order history without reviewer detail",
+        "Who reviewed what, when and why, logged for every order"
+      ],
+      [
+        "Regulatory scope",
+        "Left to the shop owner",
+        "Rules for your region agreed in writing before build"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Pharmacy flow assessment",
+      "text": "We map prescription, stock and delivery steps and give a fixed-estimate scope.",
+      "bestFor": "Pharmacies and vendors planning a first app",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price pharmacy app",
+      "text": "Catalogue, prescription review queue, inventory, payments and delivery tracking at a fixed scope.",
+      "bestFor": "Operators ready to launch in 4 to 10 weeks",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add supplier feeds, teleconsults and reporting.",
+      "bestFor": "Growing pharmacy platforms",
+      "featured": false
+    }
+  ]
 }

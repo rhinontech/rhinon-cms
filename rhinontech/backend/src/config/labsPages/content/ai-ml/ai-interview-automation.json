@@ -59,8 +59,14 @@
     "title": "AI Interview Automation for Small Business Hiring",
     "paragraphs": [
       "A small recruiting team spends most of its week on phone screens that ask the same eight questions. AI interview automation for small business hiring takes that first conversation off the calendar. The candidate books a slot or starts immediately, answers by voice or chat, and the system produces a transcript, a rubric score per question and a short summary your recruiter can read in a minute.",
-      "The hard part is not the model. It is the rubric, the knock-out rules, the accommodation path for candidates who need a human, and the audit trail that shows why someone advanced. Good AI interview automation implementation starts there, and the best AI interview automation solutions treat the rubric as the product. We write those rules with your hiring managers, test them against past interview notes, and only then wire the flow into your ATS."
-    ]
+      "The hard part is not the model. It is the rubric, the knock-out rules, the accommodation path for candidates who need a human, and the audit trail that shows why someone advanced. Good AI interview automation implementation starts there, and the best AI interview automation solutions treat the rubric as the product. We write those rules with your hiring managers, test them against past interview notes, and only then wire the flow into your ATS.",
+      "Hiring teams with one recruiter and fifty applicants a week know the failure mode: first calls get skipped, notes live in a personal notebook, and strong candidates go cold. We build the interview flow end to end: invite link, question set tied to your rubric, recorded answers, a scorecard per competency and a write-back to your ATS. Recruiters read a summary and decide. The model never rejects anyone alone, and every score links to the answer that produced it."
+    ],
+    "callout": {
+      "title": "Screening calls eating your week?",
+      "text": "Book a call and we will map your first-round rubric to an automated interview flow.",
+      "cta": "Plan My Screen"
+    }
   },
   "workflow": {
     "title": "How a Screening Interview Runs",
@@ -285,5 +291,61 @@
       "Recruiter approval before any rejection",
       "Transcripts and code owned by you"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Automated interview flow vs manual first-round screens",
+    "intro": "Where the recruiter hours go and who owns the scoring.",
+    "columns": [
+      "On",
+      "Manual phone screens",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Candidate scheduling",
+        "Email back and forth to find a slot",
+        "Candidates take the interview from a link, any hour"
+      ],
+      [
+        "Scoring",
+        "Varies by recruiter and mood that day",
+        "Same rubric applied to every answer, with the quote shown"
+      ],
+      [
+        "Records",
+        "Notes in personal documents",
+        "Transcript, scorecard and recording written to your ATS"
+      ],
+      [
+        "Final decision",
+        "Made on whoever got screened first",
+        "Recruiter reviews ranked summaries and decides every outcome"
+      ],
+      [
+        "Rubric changes",
+        "Retrain every recruiter",
+        "Edit the rubric once, applies to new interviews"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define your rubric, question bank, consent wording and ATS fields, ending with a fixed estimate.",
+      "bestFor": "Teams unsure which roles to automate first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the interview flow, scorecards, recruiter review screen and ATS sync against a fixed scope and milestones.",
+      "bestFor": "Recruiting teams with a defined rubric and an ATS.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who extend the flow with new roles, languages and reporting after launch.",
+      "bestFor": "Teams adding roles and question sets every month.",
+      "featured": false
+    }
+  ]
 }

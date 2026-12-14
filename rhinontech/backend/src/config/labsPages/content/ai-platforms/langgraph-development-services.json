@@ -59,8 +59,14 @@
     "title": "LangGraph Consulting: Designing the Graph Before Writing Prompts",
     "paragraphs": [
       "Most failed agents fail on control flow, not on the model. The agent loops, skips a check, or takes an action nobody approved. In LangGraph you define the state the agent carries, the nodes that change it and the edges between them, including conditional edges that route by result. That makes the agent's possible paths visible in code review. We start every project by drawing the graph with your process owner, marking where data is read, where writes happen and where a person must decide.",
-      "Checkpointing is the other big reason to choose LangGraph. Each step's state is saved, so an agent waiting on approval can sit for two days, survive a deploy and resume exactly where it stopped. You can replay a run from any checkpoint to debug it. For LangGraph for startups building agent products, this is the difference between a demo and something you can put in front of paying customers."
-    ]
+      "Checkpointing is the other big reason to choose LangGraph. Each step's state is saved, so an agent waiting on approval can sit for two days, survive a deploy and resume exactly where it stopped. You can replay a run from any checkpoint to debug it. For LangGraph for startups building agent products, this is the difference between a demo and something you can put in front of paying customers.",
+      "A simple chain of prompts is fine until a task takes minutes or days: an agent that waits for a manager's approval, a server restart mid-run, a step that fails and must be retried without redoing the first three. LangGraph treats the agent as a graph of nodes with saved state, so these cases are designed in rather than patched. We build LangGraph agents with checkpointing in PostgreSQL, interrupt points for human review, and traces that show exactly why each branch was taken."
+    ],
+    "callout": {
+      "title": "Agent loses its place mid-run?",
+      "text": "Book a call and we will review your current agent flow and show where state and approvals would sit in a graph.",
+      "cta": "Review my agent flow"
+    }
   },
   "workflow": {
     "title": "How a LangGraph Agent Handles One Case",
@@ -267,5 +273,66 @@
       "Fixed estimate per subgraph",
       "NDA signed before we look at anything"
     ]
-  }
+  },
+  "matrix": {
+    "title": "LangGraph Development: Loose Prompt Chains or Stateful Agent Graphs",
+    "intro": "Plain chains are quicker to start; this compares them with a stateful graph once real workflows appear.",
+    "columns": [
+      "On",
+      "A prompt chain in app code",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Rework each time the flow changes shape",
+        "Fixed price for an agreed graph, with clear nodes to extend"
+      ],
+      [
+        "State",
+        "Held in memory and lost on restart",
+        "Checkpointed to PostgreSQL so runs resume where they stopped"
+      ],
+      [
+        "Human review",
+        "Bolted on with a polling loop",
+        "Interrupt nodes that pause until a person approves or edits"
+      ],
+      [
+        "Failures",
+        "Whole run restarts from the top",
+        "Retries scoped to the failed node with the saved state"
+      ],
+      [
+        "Debugging",
+        "Reading logs line by line",
+        "Step-by-step traces of nodes, tool calls and branch choices"
+      ],
+      [
+        "Ownership",
+        "Framework knowledge sits with one developer",
+        "You own the graph code, tests and deployment scripts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Agent design workshop",
+      "text": "We map the workflow into nodes, state and approval points and give a fixed estimate.",
+      "bestFor": "Teams with an agent idea but no structure",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price LangGraph agent",
+      "text": "A stateful agent with checkpoints, approval gates, tracing and an evaluation set.",
+      "bestFor": "Products needing long-running or multi-step agents",
+      "featured": true
+    },
+    {
+      "title": "Dedicated agent engineers",
+      "text": "Engineers from $23 per hour to add graphs, tools and evaluation over time.",
+      "bestFor": "Teams building a library of agents",
+      "featured": false
+    }
+  ]
 }

@@ -60,8 +60,14 @@
     "paragraphs": [
       "The model you pick today will not be the best value in a year. We treat the generative AI platform as a replaceable part: prompts live in versioned files, calls go through one adapter, and every feature has an evaluation set. When a cheaper or better model ships, you rerun the set and switch if it passes.",
       "The bigger decisions are about your data. A feature that drafts from the user's own records needs retrieval and permission checks. That is where retrieval augmented generation development comes in: indexing your content, filtering by what the user is allowed to see, and citing sources in the draft.",
-      "Then there is the interface. Users need to see what was generated, what it was based on, and how to change it. We spend as much time on that review screen as on the prompt, because it decides whether people use the feature twice."
-    ]
+      "Then there is the interface. Users need to see what was generated, what it was based on, and how to change it. We spend as much time on that review screen as on the prompt, because it decides whether people use the feature twice.",
+      "Most generative AI pilots stall at the same point: the demo is fine, then a user asks about something the model has never seen and it answers anyway. We build around that. Your documents are retrieved and cited, outputs are checked against a test set before each release, and risky actions wait for a human click. The result is a feature a customer can use on real work, with a log that shows what was generated and from which source."
+    ],
+    "callout": {
+      "title": "Demo works, production does not?",
+      "text": "Book a call and bring your prototype. We will tell you what it needs before real users touch it.",
+      "cta": "Review My Prototype"
+    }
   },
   "workflow": {
     "title": "How a generative feature handles one request",
@@ -269,5 +275,61 @@
       "Evaluation set and cost tracking per feature",
       "Code, prompts and model accounts in your name"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Production generative AI app vs a prompt-wrapper prototype",
+    "intro": "What changes between a demo and something users sign off on.",
+    "columns": [
+      "On",
+      "Prompt-wrapper prototype",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Answers",
+        "Model replies from memory, sometimes wrong",
+        "Replies grounded in your documents, with citations"
+      ],
+      [
+        "Testing",
+        "Tried by hand a few times",
+        "Evaluation set run before every release"
+      ],
+      [
+        "Risky actions",
+        "Model acts on its own",
+        "Approval gate before any write or send"
+      ],
+      [
+        "Cost control",
+        "Surprise token bill at month end",
+        "Per-feature budgets, caching and usage dashboards"
+      ],
+      [
+        "Model choice",
+        "Hard-coded to one provider",
+        "Provider behind an interface, swappable by config"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to choose the use case, collect sample inputs, draft the evaluation set and fix a build estimate.",
+      "bestFor": "Teams with several candidate ideas and no ranking.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the generation pipeline, retrieval, review screens and logging against a fixed scope.",
+      "bestFor": "Products ready to ship one generative feature.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who grow the app, add sources and keep the evaluation set current.",
+      "bestFor": "Teams with a roadmap of AI features.",
+      "featured": false
+    }
+  ]
 }

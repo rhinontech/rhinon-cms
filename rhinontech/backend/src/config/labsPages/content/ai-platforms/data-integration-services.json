@@ -15,79 +15,209 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "One source of truth", "text": "Customers, invoices and usage land in modelled tables with agreed definitions." },
-      { "title": "Pipelines you can watch", "text": "Every sync has a run history, row counts and an alert when it breaks." },
-      { "title": "Ready for AI", "text": "Clean, documented tables are what retrieval and agents need before any model is chosen." }
+      {
+        "title": "One source of truth",
+        "text": "Customers, invoices and usage land in modelled tables with agreed definitions."
+      },
+      {
+        "title": "Pipelines you can watch",
+        "text": "Every sync has a run history, row counts and an alert when it breaks."
+      },
+      {
+        "title": "Ready for AI",
+        "text": "Clean, documented tables are what retrieval and agents need before any model is chosen."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Ingestion jobs, a modelled schema, data quality tests, an orchestration schedule and a short data dictionary your analysts can read." },
-    { "title": "Who it is for", "text": "SaaS companies and SMBs whose finance, ops or product teams spend hours each week stitching exports together by hand." },
-    { "title": "Timeline", "text": "A first set of three to five sources into a warehouse usually takes 4 to 10 weeks, depending on how clean the source APIs are." },
-    { "title": "Team", "text": "A data engineer who writes the pipelines and dbt models, with a backend engineer when custom API connectors or webhooks are needed." },
-    { "title": "Ownership", "text": "Pipelines, dbt project, warehouse and connector accounts are all in your name. We document how to run them without us." },
-    { "title": "Sources", "text": "Typical sources are PostgreSQL or MySQL, HubSpot, Salesforce, Stripe, QuickBooks, Xero, Google Sheets and product event streams." }
+    {
+      "title": "What you get",
+      "text": "Ingestion jobs, a modelled schema, data quality tests, an orchestration schedule and a short data dictionary your analysts can read."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies and SMBs whose finance, ops or product teams spend hours each week stitching exports together by hand."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first set of three to five sources into a warehouse usually takes 4 to 10 weeks, depending on how clean the source APIs are."
+    },
+    {
+      "title": "Team",
+      "text": "A data engineer who writes the pipelines and dbt models, with a backend engineer when custom API connectors or webhooks are needed."
+    },
+    {
+      "title": "Ownership",
+      "text": "Pipelines, dbt project, warehouse and connector accounts are all in your name. We document how to run them without us."
+    },
+    {
+      "title": "Sources",
+      "text": "Typical sources are PostgreSQL or MySQL, HubSpot, Salesforce, Stripe, QuickBooks, Xero, Google Sheets and product event streams."
+    }
   ],
   "overview": {
     "title": "Data Integration for Business Teams That Need One Answer",
     "paragraphs": [
       "The usual symptom is two dashboards showing different revenue for the same month. Underneath, a sales export, a Stripe report and a product database each define a customer differently. Integration work starts by agreeing those definitions, then building pipelines that load raw data, transform it into named tables such as customers, subscriptions and invoices, and test the result every run.",
-      "We follow a few data integration best practices on every project. Load raw data first and transform inside the warehouse, so you can always replay history. Make every load idempotent, so a rerun never doubles rows. Track schema changes in sources and alert on them. Keep secrets in a vault, not in pipeline code. And write tests for the numbers people actually argue about, such as active customer counts and monthly recurring revenue."
-    ]
+      "We follow a few data integration best practices on every project. Load raw data first and transform inside the warehouse, so you can always replay history. Make every load idempotent, so a rerun never doubles rows. Track schema changes in sources and alert on them. Keep secrets in a vault, not in pipeline code. And write tests for the numbers people actually argue about, such as active customer counts and monthly recurring revenue.",
+      "Without a managed integration layer, data work gets done by whoever is least busy on a Friday: a CSV from billing, a pivot table, a number pasted into a slide. It works until that person is on leave or the export format changes. We replace that with scheduled pipelines into a warehouse or Postgres, with each source mapped to a shared customer and invoice definition. Row-count and freshness tests run on every load, and failures page a named person instead of leaving a dashboard quietly out of date."
+    ],
+    "callout": {
+      "title": "Two dashboards showing different revenue?",
+      "text": "Book a call and we will trace where the numbers diverge in your sources.",
+      "cta": "Trace the gap"
+    }
   },
   "workflow": {
     "title": "From Scattered Sources to Trusted Tables",
     "steps": [
-      { "title": "Source inventory", "text": "We list every system, its API or database access, record volumes and how often data changes." },
-      { "title": "Definitions", "text": "Your team signs off on what a customer, an order and an active user mean before we model anything." },
-      { "title": "Pipelines and models", "text": "Connectors load raw tables, dbt transforms them, and tests run on every scheduled job." },
-      { "title": "Hand-off", "text": "Dashboards or downstream apps switch to the new tables, and old exports are retired." }
+      {
+        "title": "Source inventory",
+        "text": "We list every system, its API or database access, record volumes and how often data changes."
+      },
+      {
+        "title": "Definitions",
+        "text": "Your team signs off on what a customer, an order and an active user mean before we model anything."
+      },
+      {
+        "title": "Pipelines and models",
+        "text": "Connectors load raw tables, dbt transforms them, and tests run on every scheduled job."
+      },
+      {
+        "title": "Hand-off",
+        "text": "Dashboards or downstream apps switch to the new tables, and old exports are retired."
+      }
     ],
-    "banner": { "text": "If your monthly board numbers depend on one person's spreadsheet, start here.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "If your monthly board numbers depend on one person's spreadsheet, start here.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Data Integration Tools and Custom Pipelines",
     "items": [
-      { "title": "Our Data Integration Process for New Sources", "text": "For each source we pick managed connectors like Fivetran or Airbyte where they exist and write custom extractors where they do not. Each connector gets incremental loading, retry logic and a row count check against the source." },
-      { "title": "Change Data Capture From Production Databases", "text": "We stream inserts and updates from PostgreSQL or MySQL using logical replication and Debezium, so analytics no longer runs heavy queries against your live app database." },
-      { "title": "dbt Models and Data Quality Tests", "text": "Staging, intermediate and mart layers in dbt, with tests for uniqueness, nulls, accepted values and the business rules your team cares about. Docs are generated from the same project." },
-      { "title": "Reverse ETL and Operational Syncs", "text": "Modelled data flows back into the tools people use, for example account health scores into HubSpot or usage tiers into Stripe metadata, on a schedule you control." },
-      { "title": "Data Integration Cost and Vendor Review", "text": "Managed connectors often bill by rows synced, warehouses by compute. We estimate both from your real volumes and show where a self-hosted connector or a lighter schedule saves money." },
-      { "title": "Data Integration for AI Retrieval", "text": "We prepare documents and records for retrieval: chunking, metadata, permissions and embeddings stored in pgvector or your warehouse. Agents then query clean tables instead of raw API dumps." }
+      {
+        "title": "Our Data Integration Process for New Sources",
+        "text": "For each source we pick managed connectors like Fivetran or Airbyte where they exist and write custom extractors where they do not. Each connector gets incremental loading, retry logic and a row count check against the source."
+      },
+      {
+        "title": "Change Data Capture From Production Databases",
+        "text": "We stream inserts and updates from PostgreSQL or MySQL using logical replication and Debezium, so analytics no longer runs heavy queries against your live app database."
+      },
+      {
+        "title": "dbt Models and Data Quality Tests",
+        "text": "Staging, intermediate and mart layers in dbt, with tests for uniqueness, nulls, accepted values and the business rules your team cares about. Docs are generated from the same project."
+      },
+      {
+        "title": "Reverse ETL and Operational Syncs",
+        "text": "Modelled data flows back into the tools people use, for example account health scores into HubSpot or usage tiers into Stripe metadata, on a schedule you control."
+      },
+      {
+        "title": "Data Integration Cost and Vendor Review",
+        "text": "Managed connectors often bill by rows synced, warehouses by compute. We estimate both from your real volumes and show where a self-hosted connector or a lighter schedule saves money."
+      },
+      {
+        "title": "Data Integration for AI Retrieval",
+        "text": "We prepare documents and records for retrieval: chunking, metadata, permissions and embeddings stored in pgvector or your warehouse. Agents then query clean tables instead of raw API dumps."
+      }
     ]
   },
   "edge": {
     "title": "What Makes Our Pipelines Easier to Live With",
     "items": [
-      { "title": "Replayable by design", "text": "Raw data is kept, so a fixed transformation can rebuild history without re-extracting from source." },
-      { "title": "Alerts that mean something", "text": "Freshness and row count checks page the right person, instead of a dashboard quietly going stale." },
-      { "title": "Plain documentation", "text": "Every table has an owner, a description and its source listed, generated from code rather than a wiki page." },
-      { "title": "Tool choice by fit", "text": "We use managed connectors when they are cheaper than engineering time, and custom code when they are not." },
-      { "title": "CI on data code", "text": "dbt changes run in CI against a staging schema before they touch production tables." }
+      {
+        "title": "Replayable by design",
+        "text": "Raw data is kept, so a fixed transformation can rebuild history without re-extracting from source."
+      },
+      {
+        "title": "Alerts that mean something",
+        "text": "Freshness and row count checks page the right person, instead of a dashboard quietly going stale."
+      },
+      {
+        "title": "Plain documentation",
+        "text": "Every table has an owner, a description and its source listed, generated from code rather than a wiki page."
+      },
+      {
+        "title": "Tool choice by fit",
+        "text": "We use managed connectors when they are cheaper than engineering time, and custom code when they are not."
+      },
+      {
+        "title": "CI on data code",
+        "text": "dbt changes run in CI against a staging schema before they touch production tables."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We inventory sources, interview the people who use the numbers, and list the disagreements to resolve.", "deliverable": "Source map, definitions draft and fixed estimate" },
-    { "title": "Foundation", "text": "Warehouse or Postgres schema, secrets management, orchestration and CI are set up in your accounts.", "deliverable": "Configured environment and repository" },
-    { "title": "Ingestion", "text": "Connectors and custom extractors load raw data incrementally with run logs and alerts.", "deliverable": "Raw tables refreshing on schedule" },
-    { "title": "Modelling", "text": "dbt models turn raw tables into documented marts with tests on every run.", "deliverable": "Modelled tables, tests and data docs" },
-    { "title": "Adoption and support", "text": "We repoint dashboards and apps, retire manual exports and stay on for maintenance.", "deliverable": "Runbook and support plan" }
+    {
+      "title": "Discovery",
+      "text": "We inventory sources, interview the people who use the numbers, and list the disagreements to resolve.",
+      "deliverable": "Source map, definitions draft and fixed estimate"
+    },
+    {
+      "title": "Foundation",
+      "text": "Warehouse or Postgres schema, secrets management, orchestration and CI are set up in your accounts.",
+      "deliverable": "Configured environment and repository"
+    },
+    {
+      "title": "Ingestion",
+      "text": "Connectors and custom extractors load raw data incrementally with run logs and alerts.",
+      "deliverable": "Raw tables refreshing on schedule"
+    },
+    {
+      "title": "Modelling",
+      "text": "dbt models turn raw tables into documented marts with tests on every run.",
+      "deliverable": "Modelled tables, tests and data docs"
+    },
+    {
+      "title": "Adoption and support",
+      "text": "We repoint dashboards and apps, retire manual exports and stay on for maintenance.",
+      "deliverable": "Runbook and support plan"
+    }
   ],
   "tech": [
-    { "name": "PostgreSQL" },
-    { "name": "dbt" },
-    { "name": "Airbyte" },
-    { "name": "Fivetran" },
-    { "name": "Debezium" },
-    { "name": "Apache Airflow" },
-    { "name": "Dagster" },
-    { "name": "Snowflake" },
-    { "name": "BigQuery" },
-    { "name": "Python" },
-    { "name": "AWS" },
-    { "name": "pgvector" }
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "dbt"
+    },
+    {
+      "name": "Airbyte"
+    },
+    {
+      "name": "Fivetran"
+    },
+    {
+      "name": "Debezium"
+    },
+    {
+      "name": "Apache Airflow"
+    },
+    {
+      "name": "Dagster"
+    },
+    {
+      "name": "Snowflake"
+    },
+    {
+      "name": "BigQuery"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "pgvector"
+    }
   ],
-  "industries": ["B2B SaaS", "Construction", "HealthTech SaaS", "Ecommerce"],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Ecommerce"
+  ],
   "pricing": {
     "title": "What Drives the Cost of Data Integration",
     "range": "",
@@ -96,24 +226,124 @@
       "After discovery you get a fixed estimate for the build, with the discovery fee credited to it. Running costs for connectors, compute and storage are estimated separately from your real data volumes."
     ],
     "factors": [
-      { "title": "Number of sources", "text": "Each new system adds extraction, testing and monitoring work." },
-      { "title": "API quality", "text": "Sources with rate limits, no incremental endpoints or undocumented fields take longer to load reliably." },
-      { "title": "Business logic", "text": "Revenue recognition, multi-currency and account hierarchies add modelling time." },
-      { "title": "Freshness", "text": "Near real-time sync costs more to build and run than an hourly or nightly schedule." }
+      {
+        "title": "Number of sources",
+        "text": "Each new system adds extraction, testing and monitoring work."
+      },
+      {
+        "title": "API quality",
+        "text": "Sources with rate limits, no incremental endpoints or undocumented fields take longer to load reliably."
+      },
+      {
+        "title": "Business logic",
+        "text": "Revenue recognition, multi-currency and account hierarchies add modelling time."
+      },
+      {
+        "title": "Freshness",
+        "text": "Near real-time sync costs more to build and run than an hourly or nightly schedule."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a data warehouse?", "a": "Not always. For many SMBs a separate PostgreSQL database is enough, and it can hold vector embeddings too. We recommend Snowflake or BigQuery when volume or concurrency calls for it." },
-    { "q": "ETL or ELT?", "a": "We default to ELT: load raw data first, then transform in the warehouse with dbt. It keeps history replayable and makes changes cheaper." },
-    { "q": "Can you connect a system with no API?", "a": "Often yes, through database replicas, scheduled file drops via SFTP or, as a last resort, controlled exports. We will tell you how reliable each option is." },
-    { "q": "How do you handle personal data in pipelines?", "a": "We limit what is extracted, mask or hash sensitive columns, restrict access by role and keep audit logs. The compliance scope is agreed in writing for each project." },
-    { "q": "What happens when a source changes its schema?", "a": "Schema change detection alerts us before models break, and tests stop bad data reaching dashboards. Fixes go through CI like any other code change." },
-    { "q": "Will you maintain the pipelines after launch?", "a": "Yes, through a support and maintenance plan, or we hand over to your team with a runbook and walkthrough sessions." }
+    {
+      "q": "Do we need a data warehouse?",
+      "a": "Not always. For many SMBs a separate PostgreSQL database is enough, and it can hold vector embeddings too. We recommend Snowflake or BigQuery when volume or concurrency calls for it."
+    },
+    {
+      "q": "ETL or ELT?",
+      "a": "We default to ELT: load raw data first, then transform in the warehouse with dbt. It keeps history replayable and makes changes cheaper."
+    },
+    {
+      "q": "Can you connect a system with no API?",
+      "a": "Often yes, through database replicas, scheduled file drops via SFTP or, as a last resort, controlled exports. We will tell you how reliable each option is."
+    },
+    {
+      "q": "How do you handle personal data in pipelines?",
+      "a": "We limit what is extracted, mask or hash sensitive columns, restrict access by role and keep audit logs. The compliance scope is agreed in writing for each project."
+    },
+    {
+      "q": "What happens when a source changes its schema?",
+      "a": "Schema change detection alerts us before models break, and tests stop bad data reaching dashboards. Fixes go through CI like any other code change."
+    },
+    {
+      "q": "Will you maintain the pipelines after launch?",
+      "a": "Yes, through a support and maintenance plan, or we hand over to your team with a runbook and walkthrough sessions."
+    }
   ],
-  "relatedSlugs": ["snowflake-consulting-services", "databricks-consulting-services", "vector-database-services", "workflow-automation-platform"],
+  "relatedSlugs": [
+    "snowflake-consulting-services",
+    "databricks-consulting-services",
+    "vector-database-services",
+    "workflow-automation-platform"
+  ],
   "finalCta": {
     "title": "Get One Version of the Numbers",
     "text": "Send us the list of systems you pull data from today. We will map them and propose a pipeline plan with a fixed estimate.",
-    "bullets": ["Tested, replayable pipelines", "Definitions your team signs off", "All accounts and code in your name"]
-  }
+    "bullets": [
+      "Tested, replayable pipelines",
+      "Definitions your team signs off",
+      "All accounts and code in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Data integration: manual exports vs managed pipelines",
+    "intro": "Compare spreadsheet-based reporting with pipelines built and tested for you.",
+    "columns": [
+      "On",
+      "Manual CSV exports",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Data movement",
+        "Someone downloads files and pastes them into sheets.",
+        "Scheduled loads from each source into one store."
+      ],
+      [
+        "Definitions",
+        "Each report defines a customer its own way.",
+        "One agreed model for customer, invoice and subscription."
+      ],
+      [
+        "Failure handling",
+        "A stale number is found by a manager.",
+        "Freshness and row-count tests alert a named owner."
+      ],
+      [
+        "Change in a source",
+        "A renamed column silently breaks a report.",
+        "Schema checks catch it before dashboards refresh."
+      ],
+      [
+        "Pricing",
+        "Hidden staff hours every month.",
+        "Fixed build per set of sources, then optional support."
+      ],
+      [
+        "Ownership",
+        "Logic lives in one person's spreadsheet.",
+        "Pipelines and models sit in your repository and cloud."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Source audit",
+      "text": "A 2 week audit of your sources, definitions and gaps, ending in a pipeline design and fixed estimate.",
+      "bestFor": "Teams unsure which systems disagree and why.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope pipeline build",
+      "text": "Connectors, warehouse models, tests and alerts for an agreed list of sources.",
+      "bestFor": "Companies with a clear set of systems to unify.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated data engineer",
+      "text": "A data engineer on your board from $23 per hour for new sources and model changes.",
+      "bestFor": "Teams adding systems every quarter.",
+      "featured": false
+    }
+  ]
 }

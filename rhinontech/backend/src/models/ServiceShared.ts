@@ -9,6 +9,8 @@ export interface ServiceSettingsAttributes {
   defaultAfterLaunch: { watch: string[]; ship: string[] };
   offices: { city: string; address: string; phone: string; email: string }[];
   contact: { email: string; phone: string; whatsapp: string };
+  /** Site-wide template blocks edited in admin: hero concepts, hero backgrounds, default engagement models. */
+  blocks: Record<string, unknown>;
 }
 
 export class ServiceSettings extends Model<ServiceSettingsAttributes, Optional<ServiceSettingsAttributes, "id">> implements ServiceSettingsAttributes {
@@ -19,6 +21,7 @@ export class ServiceSettings extends Model<ServiceSettingsAttributes, Optional<S
   declare defaultAfterLaunch: ServiceSettingsAttributes["defaultAfterLaunch"];
   declare offices: ServiceSettingsAttributes["offices"];
   declare contact: ServiceSettingsAttributes["contact"];
+  declare blocks: Record<string, unknown>;
 }
 
 ServiceSettings.init(
@@ -30,6 +33,7 @@ ServiceSettings.init(
     defaultAfterLaunch: { type: DataTypes.JSONB, allowNull: false, defaultValue: { watch: [], ship: [] } },
     offices: { type: DataTypes.JSONB, allowNull: false, defaultValue: [] },
     contact: { type: DataTypes.JSONB, allowNull: false, defaultValue: { email: "hello@rhinonlabs.com", phone: "+91 82492 91789", whatsapp: "918249291789" } },
+    blocks: { type: DataTypes.JSONB, allowNull: false, defaultValue: {} },
   },
   { sequelize, tableName: "service_settings" }
 );
@@ -85,7 +89,12 @@ export interface ServiceTestimonialAttributes {
   referenceUrl?: string;
   projectUrl?: string;
   videoUrl?: string;
-  services: string[]; // service slugs this testimonial belongs to
+  company?: string;
+  companyLogo?: string;
+  linkedinUrl?: string;
+  videoThumb?: string;
+  rating?: number;
+  services: string[]; // page slugs this testimonial belongs to; empty = every page
 }
 
 export class ServiceTestimonial extends Model<ServiceTestimonialAttributes, Optional<ServiceTestimonialAttributes, "id">> implements ServiceTestimonialAttributes {
@@ -97,6 +106,11 @@ export class ServiceTestimonial extends Model<ServiceTestimonialAttributes, Opti
   declare referenceUrl?: string;
   declare projectUrl?: string;
   declare videoUrl?: string;
+  declare company?: string;
+  declare companyLogo?: string;
+  declare linkedinUrl?: string;
+  declare videoThumb?: string;
+  declare rating?: number;
   declare services: string[];
 }
 
@@ -110,6 +124,11 @@ ServiceTestimonial.init(
     referenceUrl: { type: DataTypes.STRING, allowNull: true },
     projectUrl: { type: DataTypes.STRING, allowNull: true },
     videoUrl: { type: DataTypes.STRING, allowNull: true },
+    company: { type: DataTypes.STRING, allowNull: true },
+    companyLogo: { type: DataTypes.TEXT, allowNull: true },
+    linkedinUrl: { type: DataTypes.STRING, allowNull: true },
+    videoThumb: { type: DataTypes.TEXT, allowNull: true },
+    rating: { type: DataTypes.INTEGER, allowNull: true },
     services: { type: DataTypes.JSONB, defaultValue: [] },
   },
   { sequelize, tableName: "service_testimonials" }

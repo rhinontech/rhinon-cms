@@ -60,8 +60,14 @@
     "paragraphs": [
       "The terms get used loosely. An EMR is the digital chart inside one practice. An EHR is built to share that record across providers and systems. In practice, buyers want both: a chart that is fast for the clinician in the room, and a record that can be exported, queried and sent to the next provider through standard APIs. We design the data model for sharing from the start, even if the first release is one practice's chart.",
       "Clinical records have rules most software does not. A signed note cannot be edited, only amended with a new entry that shows who changed what and why. A deleted medication stays in history. Some staff need break-the-glass access with a reason and an alert. We build those rules into the data layer, not the UI, so no screen can bypass them.",
-      "EMR and EHR software development in India is common, and the risk is teams that have never modelled clinical data. Our engineers work against public FHIR sandboxes, synthetic patients and real HL7 v2 samples, and overlap with your US or UK day for design reviews. EMR and EHR software development cost depends on the systems you need to connect, the records you handle and the review workflow you want to support."
-    ]
+      "EMR and EHR software development in India is common, and the risk is teams that have never modelled clinical data. Our engineers work against public FHIR sandboxes, synthetic patients and real HL7 v2 samples, and overlap with your US or UK day for design reviews. EMR and EHR software development cost depends on the systems you need to connect, the records you handle and the review workflow you want to support.",
+      "A specialty clinic rarely needs a general-purpose EHR with hundreds of unused screens. Without a fitted system, clinicians click through templates built for a different specialty and re-enter the same history on every visit. We build EMR and EHR software around your specialty's visit flow: structured notes, orders, scheduling, patient portal and exports using FHIR R4 resources such as Patient, Encounter and Observation. Role-based access and audit logs are built in; compliance scope is agreed in writing for each project."
+    ],
+    "callout": {
+      "title": "Generic EHR slowing your clinicians?",
+      "text": "Book a call and describe one visit from check-in to note; we will sketch the screens.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "A clinical encounter in the system",
@@ -299,5 +305,66 @@
       "Locked notes, amendments and audit trail",
       "FHIR R4 and HL7 v2 interfaces"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Licensing a general EHR vs building specialty EMR software",
+    "intro": "This compares adapting a general EHR with software designed around your specialty.",
+    "columns": [
+      "On",
+      "Licensed general EHR",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-provider license plus customization fees",
+        "Fixed build price for the scoped modules"
+      ],
+      [
+        "Workflow",
+        "Clinicians adapt to generic templates",
+        "Screens follow your specialty's visit flow"
+      ],
+      [
+        "Interoperability",
+        "Extra interfaces billed separately",
+        "FHIR R4 APIs designed in from the start"
+      ],
+      [
+        "Access control",
+        "Standard roles only",
+        "Role-based access and audit logs per your clinic structure"
+      ],
+      [
+        "Roadmap",
+        "Vendor decides what ships",
+        "You decide what is built next"
+      ],
+      [
+        "Compliance scope",
+        "Assumed from the vendor",
+        "Agreed in writing for each project"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "EMR discovery",
+      "text": "A 2 or 4 week workshop mapping visit flows and data, ending in scope and a fixed estimate.",
+      "bestFor": "Teams defining their first EMR scope",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price EMR build",
+      "text": "Charting, scheduling, orders and portal delivered in milestones.",
+      "bestFor": "A defined specialty and module list",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Healthcare engineers from $23 per hour for ongoing modules.",
+      "bestFor": "Live products adding features",
+      "featured": false
+    }
+  ]
 }

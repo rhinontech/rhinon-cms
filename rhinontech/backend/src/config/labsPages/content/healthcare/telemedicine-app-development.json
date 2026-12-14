@@ -60,8 +60,14 @@
     "paragraphs": [
       "A virtual visit has more steps than an in-person one, because the clinic's front desk is now software. The patient picks a reason, fills in history, uploads an insurance card or pays, tests their camera and waits. The clinician sees a queue filtered by licence and specialty, joins, documents and signs. If any step breaks, the visit is lost. We design each step and its failure path.",
       "Telemedicine app development in India works for teams in the US, UK and UAE because the hard testing happens on real phones and real networks, which our QA team runs every week. Engineers keep several hours of overlap with your day and demo on staging each Friday. You also get a call quality report from each test round, so weak spots show up before patients find them.",
-      "Discovery settles the decisions that change the build: which video provider, whether visits are recorded, which states or countries you serve, how payment works and what system receives the note. You get a fixed estimate once those are written down. If a decision changes mid-build, such as adding a second state, we re-estimate that piece in writing before work starts."
-    ]
+      "Discovery settles the decisions that change the build: which video provider, whether visits are recorded, which states or countries you serve, how payment works and what system receives the note. You get a fixed estimate once those are written down. If a decision changes mid-build, such as adding a second state, we re-estimate that piece in writing before work starts.",
+      "A clinic that moves online discovers the missing front desk. Who checks that the patient's insurance card was uploaded, which clinician is licensed in the state where the patient is physically located, and what happens when a video session drops at minute eight? We design the visit as a flow with those handoffs: intake forms, a waiting room with live status, a session that reconnects, a note the clinician signs, and a payment or claim record created at the end. Video itself comes from a provider such as Twilio or Daily."
+    ],
+    "callout": {
+      "title": "Virtual visits dropping or running late?",
+      "text": "Book a call and we will review your intake, waiting-room and reconnect flow.",
+      "cta": "Review the visit flow"
+    }
   },
   "workflow": {
     "title": "What happens between booking and follow-up",
@@ -305,5 +311,66 @@
       "Video with audio and dial-in fallback",
       "You own the code and the accounts"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Telemedicine: video add-on vs full visit workflow",
+    "intro": "Compare adding a video link to your booking system with software built around the whole visit.",
+    "columns": [
+      "On",
+      "Video link plug-in",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Intake",
+        "Patients email forms and photos.",
+        "In-app forms, insurance upload and consent capture."
+      ],
+      [
+        "Clinician matching",
+        "Manual check of licensure by staff.",
+        "Rules matching patient location to eligible clinicians."
+      ],
+      [
+        "Waiting room",
+        "Patient waits with no status.",
+        "Live queue position and clinician-ready notifications."
+      ],
+      [
+        "Dropped calls",
+        "Visit restarts from a new link.",
+        "Session reconnects and falls back to audio or phone."
+      ],
+      [
+        "After the visit",
+        "Notes typed later into another system.",
+        "Signed note and billing record created at close."
+      ],
+      [
+        "Compliance scope",
+        "Assumed from the video vendor.",
+        "Safeguards built in, with scope agreed in writing per project."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Telemedicine discovery",
+      "text": "A 2 or 4 week workshop on visit flow and integrations, ending in architecture and a fixed estimate.",
+      "bestFor": "Founders defining a virtual care product.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope telemedicine build",
+      "text": "Patient app, clinician console, scheduling and notes built to agreed milestones, typically 4 to 10 weeks for an MVP.",
+      "bestFor": "Teams with a defined visit type and launch target.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated telehealth engineers",
+      "text": "Mobile and backend engineers on your board from $23 per hour.",
+      "bestFor": "Live products adding specialties or states.",
+      "featured": false
+    }
+  ]
 }

@@ -15,67 +15,198 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Built for gloves and noise", "text": "Large touch targets, barcode scanning and offline queues for tablets mounted at workstations." },
-      { "title": "Machine data, not guesses", "text": "Signals read over OPC UA or MQTT from PLCs and gateways, timestamped per shift." },
-      { "title": "ERP stays the record", "text": "Work orders and part masters sync from SAP, Odoo or NetSuite instead of being retyped." }
+      {
+        "title": "Built for gloves and noise",
+        "text": "Large touch targets, barcode scanning and offline queues for tablets mounted at workstations."
+      },
+      {
+        "title": "Machine data, not guesses",
+        "text": "Signals read over OPC UA or MQTT from PLCs and gateways, timestamped per shift."
+      },
+      {
+        "title": "ERP stays the record",
+        "text": "Work orders and part masters sync from SAP, Odoo or NetSuite instead of being retyped."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Operator apps, supervisor dashboards and the integration layer to your ERP and machines, deployed on your cloud or an on-premise server." },
-    { "title": "Who it is for", "text": "Discrete and process manufacturers, contract manufacturers and software vendors selling into factories." },
-    { "title": "Timeline", "text": "A pilot on one line or cell typically ships in 4 to 10 weeks, then rolls out line by line." },
-    { "title": "Team", "text": "A tech lead, backend and mobile developers, and an engineer who handles PLC and gateway connectivity with your controls team." },
-    { "title": "Ownership", "text": "You own the code, the servers or cloud accounts and all production data." },
-    { "title": "Integrations", "text": "OPC UA, MQTT, Modbus gateways, SAP, Odoo, NetSuite, barcode and label printers." }
+    {
+      "title": "What you get",
+      "text": "Operator apps, supervisor dashboards and the integration layer to your ERP and machines, deployed on your cloud or an on-premise server."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Discrete and process manufacturers, contract manufacturers and software vendors selling into factories."
+    },
+    {
+      "title": "Timeline",
+      "text": "A pilot on one line or cell typically ships in 4 to 10 weeks, then rolls out line by line."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, backend and mobile developers, and an engineer who handles PLC and gateway connectivity with your controls team."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the servers or cloud accounts and all production data."
+    },
+    {
+      "title": "Integrations",
+      "text": "OPC UA, MQTT, Modbus gateways, SAP, Odoo, NetSuite, barcode and label printers."
+    }
   ],
   "overview": {
     "title": "Manufacturing Mobile App Development for Operators and Supervisors",
     "paragraphs": [
       "The person who knows a machine stopped is the operator standing next to it. Most plants still capture that on paper and enter it at shift end, so downtime reasons are vague and late. A tablet app at the station lets the operator tap a reason code, scan the part, log scrap and call maintenance in seconds. The supervisor sees it immediately, and the data is good enough to act on.",
-      "Mobile also suits roles that move. A quality inspection app lets inspectors walk the floor with a checklist, capture photos of defects, record measurements against tolerances and put a lot on hold. A maintenance technician opens a work order from a QR code on the machine, sees its history and closes the job with parts used. All of it syncs when the Wi-Fi comes back."
-    ]
+      "Mobile also suits roles that move. A quality inspection app lets inspectors walk the floor with a checklist, capture photos of defects, record measurements against tolerances and put a lot on hold. A maintenance technician opens a work order from a QR code on the machine, sees its history and closes the job with parts used. All of it syncs when the Wi-Fi comes back.",
+      "On the shop floor, the best screen is the one an operator can use with gloves in ten seconds. We build tablet apps for shift handover, downtime reasons, quality checks and material issues, with offline mode for the dead Wi-Fi corner. Supervisors see live OEE-style dashboards, and each entry syncs to the ERP or MES you already run. No more reconstructing last night's downtime from a whiteboard photo."
+    ],
+    "callout": {
+      "title": "Downtime still on a whiteboard?",
+      "text": "Book a call and we will map one line's handover and downtime flow.",
+      "cta": "Map My Line"
+    }
   },
   "workflow": {
     "title": "How We Roll Out Software in a Plant",
     "steps": [
-      { "title": "Walk the floor", "text": "We follow a part from raw material to dispatch and note every form, spreadsheet and screen it touches." },
-      { "title": "Connect one line", "text": "Machine signals and ERP work orders flow into a database for a single pilot line." },
-      { "title": "Put tablets on stations", "text": "Operators use the app for two or three weeks while we fix what slows them down." },
-      { "title": "Scale line by line", "text": "Each new line reuses the same data model with its own machines and reason codes." }
+      {
+        "title": "Walk the floor",
+        "text": "We follow a part from raw material to dispatch and note every form, spreadsheet and screen it touches."
+      },
+      {
+        "title": "Connect one line",
+        "text": "Machine signals and ERP work orders flow into a database for a single pilot line."
+      },
+      {
+        "title": "Put tablets on stations",
+        "text": "Operators use the app for two or three weeks while we fix what slows them down."
+      },
+      {
+        "title": "Scale line by line",
+        "text": "Each new line reuses the same data model with its own machines and reason codes."
+      }
     ],
-    "banner": { "text": "Send us a photo of your downtime log or shift report. We will show you what a digital version would capture.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Send us a photo of your downtime log or shift report. We will show you what a digital version would capture.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What a Manufacturing Software Development Company Should Deliver",
     "items": [
-      { "title": "Production Monitoring Software", "text": "Machine states, cycle counts and stoppages captured from PLCs and operator input, shown per line, shift and part number. Alerts go to supervisors when a machine stays down past a threshold." },
-      { "title": "Manufacturing Dashboard Development", "text": "OEE broken into availability, performance and quality, scrap Pareto charts and shift handover views. Dashboards run on TVs on the floor and in a browser for managers." },
-      { "title": "Manufacturing Workflow Automation", "text": "Work order release, material requests, first-article approvals and nonconformance reports routed to the right person, with sign-off recorded." },
-      { "title": "Quality and Traceability", "text": "Lot and serial genealogy that links raw material batches to finished goods, so a customer complaint can be traced to a shift and machine." },
-      { "title": "Maintenance and Asset Records", "text": "Preventive schedules from runtime hours, breakdown tickets and spare parts stock. Good maintenance management software uses the machine data you already collect to trigger jobs." },
-      { "title": "Supplier and Customer Portals", "text": "Portals where suppliers confirm purchase orders and upload certificates, and customers check order status and shipping documents." }
+      {
+        "title": "Production Monitoring Software",
+        "text": "Machine states, cycle counts and stoppages captured from PLCs and operator input, shown per line, shift and part number. Alerts go to supervisors when a machine stays down past a threshold."
+      },
+      {
+        "title": "Manufacturing Dashboard Development",
+        "text": "OEE broken into availability, performance and quality, scrap Pareto charts and shift handover views. Dashboards run on TVs on the floor and in a browser for managers."
+      },
+      {
+        "title": "Manufacturing Workflow Automation",
+        "text": "Work order release, material requests, first-article approvals and nonconformance reports routed to the right person, with sign-off recorded."
+      },
+      {
+        "title": "Quality and Traceability",
+        "text": "Lot and serial genealogy that links raw material batches to finished goods, so a customer complaint can be traced to a shift and machine."
+      },
+      {
+        "title": "Maintenance and Asset Records",
+        "text": "Preventive schedules from runtime hours, breakdown tickets and spare parts stock. Good maintenance management software uses the machine data you already collect to trigger jobs."
+      },
+      {
+        "title": "Supplier and Customer Portals",
+        "text": "Portals where suppliers confirm purchase orders and upload certificates, and customers check order status and shipping documents."
+      }
     ]
   },
   "edge": {
     "title": "Why Plants Work With Us",
     "items": [
-      { "title": "We start on the floor", "text": "Requirements come from operators and supervisors, not only from the ERP export." },
-      { "title": "Offline by default", "text": "Apps keep working when the network drops and sync without duplicates." },
-      { "title": "Pilot before rollout", "text": "One line proves the value before you commit the whole plant." },
-      { "title": "Open data", "text": "Your production data lives in PostgreSQL you can query, not locked in a vendor format." }
+      {
+        "title": "We start on the floor",
+        "text": "Requirements come from operators and supervisors, not only from the ERP export."
+      },
+      {
+        "title": "Offline by default",
+        "text": "Apps keep working when the network drops and sync without duplicates."
+      },
+      {
+        "title": "Pilot before rollout",
+        "text": "One line proves the value before you commit the whole plant."
+      },
+      {
+        "title": "Open data",
+        "text": "Your production data lives in PostgreSQL you can query, not locked in a vendor format."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Gemba walks, interviews with operators, quality and maintenance, and a review of ERP and machine connectivity.", "deliverable": "Current-state process map and data source list" },
-    { "title": "Design", "text": "Tablet screens tested with operators and dashboard layouts with supervisors.", "deliverable": "Prototype tested on the floor" },
-    { "title": "Pilot build", "text": "Integration to one line's machines and ERP, plus the operator app.", "deliverable": "Pilot live on one line" },
-    { "title": "Rollout", "text": "Additional lines, reason codes and reports added in sequence.", "deliverable": "Rollout plan per line" },
-    { "title": "Support", "text": "Monitoring, fixes and new reports after go-live.", "deliverable": "Support and maintenance plan" }
+    {
+      "title": "Discovery",
+      "text": "Gemba walks, interviews with operators, quality and maintenance, and a review of ERP and machine connectivity.",
+      "deliverable": "Current-state process map and data source list"
+    },
+    {
+      "title": "Design",
+      "text": "Tablet screens tested with operators and dashboard layouts with supervisors.",
+      "deliverable": "Prototype tested on the floor"
+    },
+    {
+      "title": "Pilot build",
+      "text": "Integration to one line's machines and ERP, plus the operator app.",
+      "deliverable": "Pilot live on one line"
+    },
+    {
+      "title": "Rollout",
+      "text": "Additional lines, reason codes and reports added in sequence.",
+      "deliverable": "Rollout plan per line"
+    },
+    {
+      "title": "Support",
+      "text": "Monitoring, fixes and new reports after go-live.",
+      "deliverable": "Support and maintenance plan"
+    }
   ],
   "tech": [
-    { "name": "React Native" }, { "name": "Next.js" }, { "name": "Node.js" }, { "name": "Python" }, { "name": "PostgreSQL" }, { "name": "TimescaleDB" }, { "name": "MQTT" }, { "name": "OPC UA" }, { "name": "Grafana" }, { "name": "AWS IoT Core" }
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "TimescaleDB"
+    },
+    {
+      "name": "MQTT"
+    },
+    {
+      "name": "OPC UA"
+    },
+    {
+      "name": "Grafana"
+    },
+    {
+      "name": "AWS IoT Core"
+    }
   ],
-  "industries": ["Manufacturing", "Construction", "Logistics"],
+  "industries": [
+    "Manufacturing",
+    "Construction",
+    "Logistics"
+  ],
   "pricing": {
     "title": "What Drives Cost in Manufacturing Software",
     "range": "",
@@ -84,32 +215,135 @@
       "Connecting to machines is often the biggest unknown. Modern PLCs with OPC UA are quick. Older equipment may need gateways or sensor retrofits, which we scope with your controls team."
     ],
     "factors": [
-      { "title": "Machine connectivity", "text": "Number of machines, controller types and whether gateways are already installed." },
-      { "title": "ERP integration", "text": "Read-only sync is simpler than writing production confirmations back to the ERP." },
-      { "title": "Number of lines and sites", "text": "Each new site adds network setup, reason codes and training." },
-      { "title": "Hosting", "text": "Cloud is quicker to run, while on-premise servers suit plants with restricted internet." }
+      {
+        "title": "Machine connectivity",
+        "text": "Number of machines, controller types and whether gateways are already installed."
+      },
+      {
+        "title": "ERP integration",
+        "text": "Read-only sync is simpler than writing production confirmations back to the ERP."
+      },
+      {
+        "title": "Number of lines and sites",
+        "text": "Each new site adds network setup, reason codes and training."
+      },
+      {
+        "title": "Hosting",
+        "text": "Cloud is quicker to run, while on-premise servers suit plants with restricted internet."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Standards We Design Around",
     "intro": "These are common reference points in manufacturing software. The exact scope is agreed with you in writing.",
     "rows": [
-      { "rule": "ISA-95", "requirement": "Separates enterprise planning (ERP) from manufacturing operations (MES) and defines the data exchanged between them.", "whatWeBuild": "Integration layers that keep work orders in the ERP and execution data in the operations database." },
-      { "rule": "OPC UA", "requirement": "An open standard for reading data from industrial controllers and equipment.", "whatWeBuild": "Collectors that subscribe to machine tags and store them with timestamps." },
-      { "rule": "21 CFR Part 11", "requirement": "US FDA rules for electronic records and signatures in regulated manufacturing.", "whatWeBuild": "Audit trails, signature prompts and access controls, with compliance scope agreed per project." }
+      {
+        "rule": "ISA-95",
+        "requirement": "Separates enterprise planning (ERP) from manufacturing operations (MES) and defines the data exchanged between them.",
+        "whatWeBuild": "Integration layers that keep work orders in the ERP and execution data in the operations database."
+      },
+      {
+        "rule": "OPC UA",
+        "requirement": "An open standard for reading data from industrial controllers and equipment.",
+        "whatWeBuild": "Collectors that subscribe to machine tags and store them with timestamps."
+      },
+      {
+        "rule": "21 CFR Part 11",
+        "requirement": "US FDA rules for electronic records and signatures in regulated manufacturing.",
+        "whatWeBuild": "Audit trails, signature prompts and access controls, with compliance scope agreed per project."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do you replace our ERP?", "a": "No. We build around it. Work orders and part data stay in the ERP, and our apps cover what happens on the floor and send confirmations back where needed." },
-    { "q": "Can you connect to older machines?", "a": "Often, yes. Older controllers can be read through gateways or by adding simple sensors for cycle counts and run status. We assess each machine during discovery." },
-    { "q": "Will operators actually use a tablet app?", "a": "They will if it is faster than paper. We test screens on the floor with real gloves and real noise, and cut any step that does not earn its place." },
-    { "q": "Can it run without internet?", "a": "Yes. Apps queue entries offline, and we can host the server inside the plant network if your IT policy requires it." },
-    { "q": "Do you work with software vendors selling to manufacturers?", "a": "Yes. We build product features such as dashboards, inspection modules and integrations for vendors who sell into plants." }
+    {
+      "q": "Do you replace our ERP?",
+      "a": "No. We build around it. Work orders and part data stay in the ERP, and our apps cover what happens on the floor and send confirmations back where needed."
+    },
+    {
+      "q": "Can you connect to older machines?",
+      "a": "Often, yes. Older controllers can be read through gateways or by adding simple sensors for cycle counts and run status. We assess each machine during discovery."
+    },
+    {
+      "q": "Will operators actually use a tablet app?",
+      "a": "They will if it is faster than paper. We test screens on the floor with real gloves and real noise, and cut any step that does not earn its place."
+    },
+    {
+      "q": "Can it run without internet?",
+      "a": "Yes. Apps queue entries offline, and we can host the server inside the plant network if your IT policy requires it."
+    },
+    {
+      "q": "Do you work with software vendors selling to manufacturers?",
+      "a": "Yes. We build product features such as dashboards, inspection modules and integrations for vendors who sell into plants."
+    }
   ],
-  "relatedSlugs": ["logistics-software-development", "construction-software-development", "agriculture-software-development"],
+  "relatedSlugs": [
+    "logistics-software-development",
+    "construction-software-development",
+    "agriculture-software-development"
+  ],
   "finalCta": {
     "title": "Start With One Line",
     "text": "Tell us which line hurts the most and what data you have today. We will propose a pilot that proves the value before you scale.",
-    "bullets": ["Pilot on a single line first", "Works with your ERP and machines", "Your data in a database you own"]
-  }
+    "bullets": [
+      "Pilot on a single line first",
+      "Works with your ERP and machines",
+      "Your data in a database you own"
+    ]
+  },
+  "matrix": {
+    "title": "Custom shop-floor software vs an ERP add-on module",
+    "intro": "How usable it is on the line and how fast it changes.",
+    "columns": [
+      "On",
+      "ERP add-on module",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Operator screens",
+        "Desktop forms built for office staff",
+        "Tablet screens built for gloves and short tasks"
+      ],
+      [
+        "Offline use",
+        "Needs steady network",
+        "Works offline and syncs when reconnected"
+      ],
+      [
+        "Changes",
+        "Vendor change request and wait",
+        "Your backlog, weekly demos on staging"
+      ],
+      [
+        "Data capture",
+        "Typed in at end of shift",
+        "Captured at the machine as events happen"
+      ],
+      [
+        "Integration",
+        "Locked to the ERP's own data model",
+        "Connectors to ERP, MES and machine data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to walk the floor, list screens and integrations, ending with a fixed estimate.",
+      "bestFor": "Plants unsure where to start.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build operator tablet apps, supervisor dashboards and ERP sync to a fixed scope.",
+      "bestFor": "Plants with one line and a clear pain point.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who extend to more lines, plants and reports.",
+      "bestFor": "Plants rolling out line by line.",
+      "featured": false
+    }
+  ]
 }

@@ -15,67 +15,198 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Supplier APIs wired in", "text": "Amadeus, Duffel, Hotelbeds or Viator connected behind one internal booking model." },
-      { "title": "Price checked at checkout", "text": "Fares and rates are re-quoted before payment so the traveller never pays a stale price." },
-      { "title": "Trips that work offline", "text": "Itineraries, tickets and vouchers cached on the phone for airports with no signal." }
+      {
+        "title": "Supplier APIs wired in",
+        "text": "Amadeus, Duffel, Hotelbeds or Viator connected behind one internal booking model."
+      },
+      {
+        "title": "Price checked at checkout",
+        "text": "Fares and rates are re-quoted before payment so the traveller never pays a stale price."
+      },
+      {
+        "title": "Trips that work offline",
+        "text": "Itineraries, tickets and vouchers cached on the phone for airports with no signal."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A traveller app or web booking flow, an operations back office for your agents, and the supplier integration layer between them." },
-    { "title": "Who it is for", "text": "Travel startups, tour operators, corporate travel tools and agencies replacing manual booking by email and phone." },
-    { "title": "Timeline", "text": "Our travel tech app development timeline for a focused first release is typically 4 to 10 weeks, depending on how many suppliers go live at launch." },
-    { "title": "Team", "text": "A tech lead, mobile and backend developers, a designer and QA who tests booking edge cases across suppliers." },
-    { "title": "Ownership", "text": "You own the code, supplier credentials, payment accounts and customer data." },
-    { "title": "Integrations", "text": "Flight APIs such as Amadeus and Duffel, hotel bedbanks, activity marketplaces, Stripe or Razorpay, and maps." }
+    {
+      "title": "What you get",
+      "text": "A traveller app or web booking flow, an operations back office for your agents, and the supplier integration layer between them."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Travel startups, tour operators, corporate travel tools and agencies replacing manual booking by email and phone."
+    },
+    {
+      "title": "Timeline",
+      "text": "Our travel tech app development timeline for a focused first release is typically 4 to 10 weeks, depending on how many suppliers go live at launch."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, mobile and backend developers, a designer and QA who tests booking edge cases across suppliers."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, supplier credentials, payment accounts and customer data."
+    },
+    {
+      "title": "Integrations",
+      "text": "Flight APIs such as Amadeus and Duffel, hotel bedbanks, activity marketplaces, Stripe or Razorpay, and maps."
+    }
   ],
   "overview": {
     "title": "Travel Tech App Development Services Built Around Supplier Reality",
     "paragraphs": [
       "A booking in travel is a promise made with someone else's inventory. Flight fares expire, hotel rooms sell out between search and checkout, and activity providers confirm hours later. Good travel software models those states explicitly: quoted, held, ticketed, confirmed, cancelled, refunded. Your support team needs to see each booking's state at every supplier, not just whether the card was charged.",
-      "We handle travel tech app development in India with an engineering team that overlaps US and UK hours, so your ops staff can raise a supplier issue and see a fix the same week. Search results are cached with short lifetimes to keep supplier API costs down, and every price is checked again before payment. Webhooks and polling jobs keep booking status in sync after the sale."
-    ]
+      "We handle travel tech app development in India with an engineering team that overlaps US and UK hours, so your ops staff can raise a supplier issue and see a fix the same week. Search results are cached with short lifetimes to keep supplier API costs down, and every price is checked again before payment. Webhooks and polling jobs keep booking status in sync after the sale.",
+      "A booking in travel is a promise made with someone else's inventory. Fares expire, rooms sell out between search and checkout and activities cancel. Without caching rules and price re-checks, customers see offers that disappear at payment. We build search and booking products on supplier APIs and channel managers: cached results, a final price check, booking holds, refund and amendment flows, and a back office for support staff. Itinerary emails and push updates come with it."
+    ],
+    "callout": {
+      "title": "Fares changing at checkout?",
+      "text": "Book a call and name your supplier APIs.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How a Trip Product Comes Together",
     "steps": [
-      { "title": "Pick launch suppliers", "text": "We review API contracts, test environments and certification steps for each supplier you want live." },
-      { "title": "Model the booking", "text": "One internal booking record holds segments from flights, hotels and activities with their own statuses." },
-      { "title": "Build search to checkout", "text": "Search, filters, re-pricing, traveller details, payment and confirmation emails." },
-      { "title": "Back office and after-sale", "text": "Agent screens for changes, cancellations, refunds and supplier messages." }
+      {
+        "title": "Pick launch suppliers",
+        "text": "We review API contracts, test environments and certification steps for each supplier you want live."
+      },
+      {
+        "title": "Model the booking",
+        "text": "One internal booking record holds segments from flights, hotels and activities with their own statuses."
+      },
+      {
+        "title": "Build search to checkout",
+        "text": "Search, filters, re-pricing, traveller details, payment and confirmation emails."
+      },
+      {
+        "title": "Back office and after-sale",
+        "text": "Agent screens for changes, cancellations, refunds and supplier messages."
+      }
     ],
-    "banner": { "text": "List the suppliers you have contracts with. We will map out what a first release can sell.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "List the suppliers you have contracts with. We will map out what a first release can sell.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Custom Travel Tech App Development We Deliver",
     "items": [
-      { "title": "Travel Tech App for Startups", "text": "A first product scoped around one trip type and two or three suppliers, so you can test demand before signing more contracts." },
-      { "title": "Travel Tech App Features Travellers Expect", "text": "Multi-city search, fare calendars, saved travellers, trip sharing, offline itineraries, push alerts for gate and schedule changes, and in-app support chat." },
-      { "title": "Travel Tech App Development Cost Drivers", "text": "Cost follows the number of suppliers, the certification each one requires, and how much after-sale servicing such as changes and refunds you automate." },
-      { "title": "Agent and Operations Back Office", "text": "Screens for agents to search on behalf of customers, apply markups, issue vouchers and handle supplier exceptions." },
-      { "title": "Corporate Travel and Approval Flows", "text": "Travel policy rules, manager approvals, cost centre coding and expense exports for business travel products." },
-      { "title": "Tour and Activity Booking", "text": "Inventory with time slots, capacity, guide assignment and pickup points for operators selling their own tours." }
+      {
+        "title": "Travel Tech App for Startups",
+        "text": "A first product scoped around one trip type and two or three suppliers, so you can test demand before signing more contracts."
+      },
+      {
+        "title": "Travel Tech App Features Travellers Expect",
+        "text": "Multi-city search, fare calendars, saved travellers, trip sharing, offline itineraries, push alerts for gate and schedule changes, and in-app support chat."
+      },
+      {
+        "title": "Travel Tech App Development Cost Drivers",
+        "text": "Cost follows the number of suppliers, the certification each one requires, and how much after-sale servicing such as changes and refunds you automate."
+      },
+      {
+        "title": "Agent and Operations Back Office",
+        "text": "Screens for agents to search on behalf of customers, apply markups, issue vouchers and handle supplier exceptions."
+      },
+      {
+        "title": "Corporate Travel and Approval Flows",
+        "text": "Travel policy rules, manager approvals, cost centre coding and expense exports for business travel products."
+      },
+      {
+        "title": "Tour and Activity Booking",
+        "text": "Inventory with time slots, capacity, guide assignment and pickup points for operators selling their own tours."
+      }
     ]
   },
   "edge": {
     "title": "Why Travel Teams Choose Us",
     "items": [
-      { "title": "Booking states modelled properly", "text": "Each supplier segment carries its own status, so partial failures are visible and fixable." },
-      { "title": "API cost awareness", "text": "Caching and search throttling designed around supplier look-to-book limits." },
-      { "title": "Fixed estimates", "text": "A discovery workshop ends with a scope and fixed price, credited to the build." },
-      { "title": "You keep the contracts", "text": "Supplier credentials and merchant accounts sit in your name, not ours." }
+      {
+        "title": "Booking states modelled properly",
+        "text": "Each supplier segment carries its own status, so partial failures are visible and fixable."
+      },
+      {
+        "title": "API cost awareness",
+        "text": "Caching and search throttling designed around supplier look-to-book limits."
+      },
+      {
+        "title": "Fixed estimates",
+        "text": "A discovery workshop ends with a scope and fixed price, credited to the build."
+      },
+      {
+        "title": "You keep the contracts",
+        "text": "Supplier credentials and merchant accounts sit in your name, not ours."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Trip types, suppliers, revenue model and the support workflows after a sale.", "deliverable": "Supplier map and booking state diagram" },
-    { "title": "Design", "text": "Search, checkout and trip screens tested with target travellers.", "deliverable": "Clickable prototype" },
-    { "title": "Build", "text": "Supplier integrations, booking engine and apps in weekly releases.", "deliverable": "Staging with supplier test environments" },
-    { "title": "Supplier certification", "text": "Test bookings and cancellations run through each supplier's sign-off process.", "deliverable": "Supplier go-live approvals" },
-    { "title": "Launch", "text": "App store release, monitoring of booking failures and support after go-live.", "deliverable": "Launch runbook" }
+    {
+      "title": "Discovery",
+      "text": "Trip types, suppliers, revenue model and the support workflows after a sale.",
+      "deliverable": "Supplier map and booking state diagram"
+    },
+    {
+      "title": "Design",
+      "text": "Search, checkout and trip screens tested with target travellers.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Supplier integrations, booking engine and apps in weekly releases.",
+      "deliverable": "Staging with supplier test environments"
+    },
+    {
+      "title": "Supplier certification",
+      "text": "Test bookings and cancellations run through each supplier's sign-off process.",
+      "deliverable": "Supplier go-live approvals"
+    },
+    {
+      "title": "Launch",
+      "text": "App store release, monitoring of booking failures and support after go-live.",
+      "deliverable": "Launch runbook"
+    }
   ],
   "tech": [
-    { "name": "React Native" }, { "name": "Next.js" }, { "name": "Node.js" }, { "name": "PostgreSQL" }, { "name": "Redis" }, { "name": "Amadeus API" }, { "name": "Duffel API" }, { "name": "Stripe" }, { "name": "Mapbox" }, { "name": "AWS" }
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "Amadeus API"
+    },
+    {
+      "name": "Duffel API"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Mapbox"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["TravelTech", "SaaS", "Marketplaces"],
+  "industries": [
+    "TravelTech",
+    "SaaS",
+    "Marketplaces"
+  ],
   "pricing": {
     "title": "What Affects the Cost of a Travel Product",
     "range": "",
@@ -84,23 +215,119 @@
       "Supplier integrations are the main variable. Some APIs are self-serve with sandbox keys, while others require a certification process with test scripts before production access."
     ],
     "factors": [
-      { "title": "Number of suppliers", "text": "Each supplier adds mapping, error handling and certification." },
-      { "title": "Product types", "text": "Flights, hotels, transfers and activities each have different booking rules." },
-      { "title": "After-sale automation", "text": "Self-serve changes and refunds take more work than agent-handled ones." },
-      { "title": "Platforms", "text": "Web only, mobile only, or both with a shared backend." }
+      {
+        "title": "Number of suppliers",
+        "text": "Each supplier adds mapping, error handling and certification."
+      },
+      {
+        "title": "Product types",
+        "text": "Flights, hotels, transfers and activities each have different booking rules."
+      },
+      {
+        "title": "After-sale automation",
+        "text": "Self-serve changes and refunds take more work than agent-handled ones."
+      },
+      {
+        "title": "Platforms",
+        "text": "Web only, mobile only, or both with a shared backend."
+      }
     ]
   },
   "faqs": [
-    { "q": "Can you connect to a GDS?", "a": "Yes, through modern APIs such as Amadeus Self-Service or Enterprise, or aggregators like Duffel. Access depends on your agreements with them, which we help you work through." },
-    { "q": "How do you handle a price change at checkout?", "a": "We re-price the offer before payment and show the traveller the new price if it changed. The card is only charged against a confirmed price." },
-    { "q": "What happens if one part of a package fails to book?", "a": "The booking record shows which segment failed, and the system either retries, offers an alternative or refunds that part, depending on rules you set." },
-    { "q": "Do you handle payments in multiple currencies?", "a": "Yes. We use Stripe or Razorpay with currency display and settlement rules agreed during discovery." },
-    { "q": "Can the app work offline?", "a": "Yes. Itineraries, vouchers and boarding details are cached on the device once a trip is booked." }
+    {
+      "q": "Can you connect to a GDS?",
+      "a": "Yes, through modern APIs such as Amadeus Self-Service or Enterprise, or aggregators like Duffel. Access depends on your agreements with them, which we help you work through."
+    },
+    {
+      "q": "How do you handle a price change at checkout?",
+      "a": "We re-price the offer before payment and show the traveller the new price if it changed. The card is only charged against a confirmed price."
+    },
+    {
+      "q": "What happens if one part of a package fails to book?",
+      "a": "The booking record shows which segment failed, and the system either retries, offers an alternative or refunds that part, depending on rules you set."
+    },
+    {
+      "q": "Do you handle payments in multiple currencies?",
+      "a": "Yes. We use Stripe or Razorpay with currency display and settlement rules agreed during discovery."
+    },
+    {
+      "q": "Can the app work offline?",
+      "a": "Yes. Itineraries, vouchers and boarding details are cached on the device once a trip is booked."
+    }
   ],
-  "relatedSlugs": ["fintech-software-development", "insurance-software-development", "wearable-app-development"],
+  "relatedSlugs": [
+    "fintech-software-development",
+    "insurance-software-development",
+    "wearable-app-development"
+  ],
   "finalCta": {
     "title": "Tell Us What You Want to Sell",
     "text": "Share your trip types, suppliers and target travellers. We will reply with a first-release scope and the supplier steps to plan for.",
-    "bullets": ["Supplier integration plan", "Fixed estimate after discovery", "You own the code and the contracts"]
-  }
+    "bullets": [
+      "Supplier integration plan",
+      "Fixed estimate after discovery",
+      "You own the code and the contracts"
+    ]
+  },
+  "matrix": {
+    "title": "Reselling a white-label engine vs building your own booking product",
+    "intro": "This compares a white-label booking engine with a travel product built on supplier APIs.",
+    "columns": [
+      "On",
+      "White-label engine",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Revenue share or per-booking fees",
+        "Fixed build price, supplier costs separate"
+      ],
+      [
+        "Search",
+        "Same results as every other reseller",
+        "Your own ranking, filters and packaging"
+      ],
+      [
+        "Price accuracy",
+        "Stale fares until checkout",
+        "Cached search with a final live price check"
+      ],
+      [
+        "Changes",
+        "Support emails the vendor",
+        "Amend and cancel flows in your back office"
+      ],
+      [
+        "Suppliers",
+        "Vendor chooses connections",
+        "APIs and channel managers you choose"
+      ],
+      [
+        "Ownership",
+        "Vendor owns the engine",
+        "You own code, data and customer list"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Travel discovery",
+      "text": "A 2 or 4 week workshop on suppliers, flows and pricing rules, with a fixed estimate.",
+      "bestFor": "Teams choosing suppliers and scope",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price booking product",
+      "text": "Search, booking, payments and back office delivered in milestones.",
+      "bestFor": "A defined vertical such as hotels or tours",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Developers from $23 per hour to add suppliers and features.",
+      "bestFor": "Products growing coverage",
+      "featured": false
+    }
+  ]
 }

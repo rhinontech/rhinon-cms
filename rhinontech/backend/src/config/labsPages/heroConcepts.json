@@ -1,0 +1,326 @@
+[
+  {
+    "image": "/images/concepts/services-1.webp",
+    "name": "Hatchly",
+    "caption": "MVP booking app",
+    "families": [
+      "services"
+    ],
+    "headline": "A class-booking app where a new member goes from sign-up to a paid spot in one flow.",
+    "facts": [
+      {
+        "value": "iOS + Android",
+        "label": "Platforms"
+      },
+      {
+        "value": "Sign-up to booking",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/services-2.webp",
+    "name": "Forgeline",
+    "caption": "DevOps dashboard",
+    "families": [
+      "services",
+      "dev"
+    ],
+    "headline": "A DevOps dashboard that shows every pipeline, failing build and cloud bill on one screen.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Deploys + cost",
+        "label": "Core view"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/services-3.webp",
+    "name": "Quillstack",
+    "caption": "internal admin panel",
+    "families": [
+      "services"
+    ],
+    "headline": "An internal admin panel that replaces the spreadsheet an ops team runs orders from.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Orders + roles",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/solutions-1.webp",
+    "name": "Relay",
+    "caption": "AI email assistant",
+    "families": [
+      "solutions"
+    ],
+    "headline": "An AI email assistant that drafts replies and waits for a person to approve them.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Draft, approve, send",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/solutions-2.webp",
+    "name": "Ledgerly",
+    "caption": "invoice automation",
+    "families": [
+      "solutions"
+    ],
+    "headline": "Invoice automation that reads a supplier bill and matches it before anyone pays it.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Read, match, approve",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/solutions-3.webp",
+    "name": "Fieldbook",
+    "caption": "field operations app",
+    "families": [
+      "solutions"
+    ],
+    "headline": "A field operations app for crews: jobs on a map, photo checklists and signatures.",
+    "facts": [
+      {
+        "value": "iOS + Android",
+        "label": "Platforms"
+      },
+      {
+        "value": "Offline-first",
+        "label": "Works without signal"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/industries-1.webp",
+    "name": "SiteMark",
+    "caption": "construction site app",
+    "families": [
+      "industries"
+    ],
+    "headline": "A construction site app that pins snags to the floor plan and logs daily progress.",
+    "facts": [
+      {
+        "value": "Tablet + phone",
+        "label": "Platforms"
+      },
+      {
+        "value": "Plans + photos",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/industries-2.webp",
+    "name": "Shelfwise",
+    "caption": "retail shopping app",
+    "families": [
+      "industries"
+    ],
+    "headline": "A grocery shopping app built around repeat baskets and a delivery slot picker.",
+    "facts": [
+      {
+        "value": "iOS + Android",
+        "label": "Platforms"
+      },
+      {
+        "value": "Basket to slot",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/industries-3.webp",
+    "name": "Haulroute",
+    "caption": "logistics dispatch",
+    "families": [
+      "industries"
+    ],
+    "headline": "A logistics dispatch board with live trucks, ETAs and driver status in one place.",
+    "facts": [
+      {
+        "value": "Web + driver app",
+        "label": "Platforms"
+      },
+      {
+        "value": "Dispatch + tracking",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/healthcare-1.webp",
+    "name": "CareLoop",
+    "caption": "telemedicine app",
+    "families": [
+      "healthcare"
+    ],
+    "headline": "A telemedicine app: find a doctor, join a video consult and get the prescription.",
+    "facts": [
+      {
+        "value": "iOS + Android",
+        "label": "Platforms"
+      },
+      {
+        "value": "Book, consult, Rx",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/healthcare-2.webp",
+    "name": "ChartNote",
+    "caption": "AI scribe",
+    "families": [
+      "healthcare"
+    ],
+    "headline": "An ambient AI scribe that turns a visit transcript into a draft note for the clinician.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Clinician signs off",
+        "label": "Human step"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/healthcare-3.webp",
+    "name": "PriorPass",
+    "caption": "prior authorization",
+    "families": [
+      "healthcare"
+    ],
+    "headline": "A prior authorization tracker that keeps every payer request, document and deadline visible.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Request to decision",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/ai-1.webp",
+    "name": "Orbit",
+    "caption": "AI agent console",
+    "families": [
+      "ai"
+    ],
+    "headline": "An AI agent console that shows each tool call and pauses for human approval.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Approval gates",
+        "label": "Human step"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/ai-2.webp",
+    "name": "DocSift",
+    "caption": "document intelligence",
+    "families": [
+      "ai"
+    ],
+    "headline": "Document extraction that pulls fields from PDFs and flags low-confidence values.",
+    "facts": [
+      {
+        "value": "Web + API",
+        "label": "Platform"
+      },
+      {
+        "value": "Extract, review",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/ai-3.webp",
+    "name": "VoiceDesk",
+    "caption": "AI voice agent",
+    "families": [
+      "ai"
+    ],
+    "headline": "A voice agent that answers calls, books appointments and hands off to staff.",
+    "facts": [
+      {
+        "value": "Phone + web",
+        "label": "Channels"
+      },
+      {
+        "value": "Call to booking",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/dev-1.webp",
+    "name": "Pod",
+    "caption": "code review workspace",
+    "families": [
+      "dev"
+    ],
+    "headline": "A code-review workspace for a dedicated pod: pull requests, checks and sprint board.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Review + CI",
+        "label": "Core flow"
+      }
+    ]
+  },
+  {
+    "image": "/images/concepts/dev-2.webp",
+    "name": "Cadence",
+    "caption": "sprint planning",
+    "families": [
+      "dev"
+    ],
+    "headline": "A sprint planning board with burndown and capacity for a small product team.",
+    "facts": [
+      {
+        "value": "Web",
+        "label": "Platform"
+      },
+      {
+        "value": "Plan + track",
+        "label": "Core flow"
+      }
+    ]
+  }
+]

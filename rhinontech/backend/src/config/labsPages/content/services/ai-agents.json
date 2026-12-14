@@ -15,79 +15,209 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Tools, not just chat", "text": "Agents act through defined tools: your APIs, database queries and documents." },
-      { "title": "Approval before writes", "text": "Refunds, customer emails, record updates and other important actions wait for a person." },
-      { "title": "Measured, then monitored", "text": "Evaluation sets gate the launch, and sampled reviews track quality after it." }
+      {
+        "title": "Tools, not just chat",
+        "text": "Agents act through defined tools: your APIs, database queries and documents."
+      },
+      {
+        "title": "Approval before writes",
+        "text": "Refunds, customer emails, record updates and other important actions wait for a person."
+      },
+      {
+        "title": "Measured, then monitored",
+        "text": "Evaluation sets gate the launch, and sampled reviews track quality after it."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A working agent in your environment: its tools, prompts, orchestration graph, approval screen, run logs and evaluation suite." },
-    { "title": "Who it is for", "text": "SaaS companies adding custom ai agents for business users inside their product, and SMB operations teams automating multi-step back-office tasks." },
-    { "title": "Timeline", "text": "A single-task agent usually reaches a supervised pilot in a few weeks. Multi-agent systems are delivered in milestones." },
-    { "title": "Team", "text": "An AI engineer for orchestration and evaluation, a backend engineer for tools and integrations, and a product lead who owns the test cases." },
-    { "title": "Ownership", "text": "You own the code, prompts, evaluation data and logs, and model usage runs on your own API accounts." },
-    { "title": "Models and frameworks", "text": "Claude, OpenAI and Gemini models, orchestrated with LangGraph or plain code, with LlamaIndex or pgvector for retrieval." }
+    {
+      "title": "What you get",
+      "text": "A working agent in your environment: its tools, prompts, orchestration graph, approval screen, run logs and evaluation suite."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies adding custom ai agents for business users inside their product, and SMB operations teams automating multi-step back-office tasks."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single-task agent usually reaches a supervised pilot in a few weeks. Multi-agent systems are delivered in milestones."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for orchestration and evaluation, a backend engineer for tools and integrations, and a product lead who owns the test cases."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation data and logs, and model usage runs on your own API accounts."
+    },
+    {
+      "title": "Models and frameworks",
+      "text": "Claude, OpenAI and Gemini models, orchestrated with LangGraph or plain code, with LlamaIndex or pgvector for retrieval."
+    }
   ],
   "overview": {
     "title": "Agent Evaluation Comes Before Launch, Not After the First Complaint",
     "paragraphs": [
       "The hard part of agent work is not getting a demo to run once. It is knowing how often it does the right thing on the hundredth input. So before we tune prompts, we build a test set from your real cases: support tickets, purchase requests, lead records, each with the correct outcome written down. Every change to a prompt, tool or model is scored against it, and we show you the failures, not just a headline number.",
-      "As an agentic ai development company we also design for the failures that remain. Each tool has narrow permissions. Each important write goes through an approval queue. Each run stores the inputs, the model's reasoning steps, the tool calls and the final action. When something goes wrong in production, you can open the run, see exactly why, and add that case to the test set."
-    ]
+      "As an agentic ai development company we also design for the failures that remain. Each tool has narrow permissions. Each important write goes through an approval queue. Each run stores the inputs, the model's reasoning steps, the tool calls and the final action. When something goes wrong in production, you can open the run, see exactly why, and add that case to the test set.",
+      "Without a clear boundary, an agent that can read your CRM and send email will eventually send the wrong email. We build multi-agent systems where each agent has a narrow job, a short list of tools and a place where it must stop and ask. A triage agent reads the request, a research agent gathers records, a drafting agent writes, and a person approves before any write. Everything is logged, and an evaluation set we write with you runs before each release."
+    ],
+    "callout": {
+      "title": "Agent demo working, production not?",
+      "text": "Book a call and describe the task; we will show where approval gates belong.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "Inside a Single Agent Run",
     "steps": [
-      { "title": "Receive the task", "text": "A ticket, email, form or scheduled job hands the agent a goal and its context." },
-      { "title": "Plan and gather", "text": "The agent calls read-only tools to look up records, policies and history." },
-      { "title": "Propose the action", "text": "It drafts the reply, update or decision and explains why, in a structured format." },
-      { "title": "Approve and execute", "text": "A person approves or edits it, then the write happens and the full run is logged." }
+      {
+        "title": "Receive the task",
+        "text": "A ticket, email, form or scheduled job hands the agent a goal and its context."
+      },
+      {
+        "title": "Plan and gather",
+        "text": "The agent calls read-only tools to look up records, policies and history."
+      },
+      {
+        "title": "Propose the action",
+        "text": "It drafts the reply, update or decision and explains why, in a structured format."
+      },
+      {
+        "title": "Approve and execute",
+        "text": "A person approves or edits it, then the write happens and the full run is logged."
+      }
     ],
-    "banner": { "text": "Have a task you think an agent could do? Send three real examples and we will tell you how we would test it.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Have a task you think an agent could do? Send three real examples and we will tell you how we would test it.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What We Build, and Our Approach to Evaluating AI Agents",
     "items": [
-      { "title": "AI Chatbot vs AI Agent: Choosing the Right One", "text": "A chatbot answers questions. An agent takes actions through tools. We look at your use case and tell you which you need, because many teams only need a good retrieval chatbot and save the cost of an agent." },
-      { "title": "What Is an Agentic AI Workflow for Your Team", "text": "We map one of your multi-step processes into agent terms: the goal, the tools it needs, the decisions it can make alone and the ones that need a person. You get a written design before any build." },
-      { "title": "AI Agent Development Services for Operations", "text": "Agents that triage tickets, reconcile invoices against purchase orders, update CRM records from emails or prepare weekly reports, each built with scoped tools and approval steps." },
-      { "title": "Multi-Agent Orchestration", "text": "When one agent would need too many tools, we split the work: a router, specialist agents and a reviewer step, orchestrated in LangGraph with shared state and checkpoints." },
-      { "title": "Agents Inside Your SaaS Product", "text": "In-app assistants that act on your customers' data with their permissions, scoped per tenant, with an activity log your customers can see." },
-      { "title": "Evaluation and Monitoring Setup", "text": "Test sets, scoring scripts and a review dashboard for agents you already run, so you can change models or prompts without guessing." }
+      {
+        "title": "AI Chatbot vs AI Agent: Choosing the Right One",
+        "text": "A chatbot answers questions. An agent takes actions through tools. We look at your use case and tell you which you need, because many teams only need a good retrieval chatbot and save the cost of an agent."
+      },
+      {
+        "title": "What Is an Agentic AI Workflow for Your Team",
+        "text": "We map one of your multi-step processes into agent terms: the goal, the tools it needs, the decisions it can make alone and the ones that need a person. You get a written design before any build."
+      },
+      {
+        "title": "AI Agent Development Services for Operations",
+        "text": "Agents that triage tickets, reconcile invoices against purchase orders, update CRM records from emails or prepare weekly reports, each built with scoped tools and approval steps."
+      },
+      {
+        "title": "Multi-Agent Orchestration",
+        "text": "When one agent would need too many tools, we split the work: a router, specialist agents and a reviewer step, orchestrated in LangGraph with shared state and checkpoints."
+      },
+      {
+        "title": "Agents Inside Your SaaS Product",
+        "text": "In-app assistants that act on your customers' data with their permissions, scoped per tenant, with an activity log your customers can see."
+      },
+      {
+        "title": "Evaluation and Monitoring Setup",
+        "text": "Test sets, scoring scripts and a review dashboard for agents you already run, so you can change models or prompts without guessing."
+      }
     ]
   },
   "edge": {
     "title": "How We Keep Agents Under Control",
     "items": [
-      { "title": "Least-privilege tools", "text": "Each tool does one thing, with only the permissions that task needs." },
-      { "title": "Human approval on writes", "text": "Agents propose, people confirm, until the evidence says a step can run alone." },
-      { "title": "Step-level logs", "text": "Every model call, tool call and decision is stored and searchable." },
-      { "title": "Regression testing", "text": "The evaluation set runs on every prompt or model change, like unit tests for behaviour." },
-      { "title": "Cost visibility", "text": "Token usage per run is tracked, so you know the cost of each completed task." }
+      {
+        "title": "Least-privilege tools",
+        "text": "Each tool does one thing, with only the permissions that task needs."
+      },
+      {
+        "title": "Human approval on writes",
+        "text": "Agents propose, people confirm, until the evidence says a step can run alone."
+      },
+      {
+        "title": "Step-level logs",
+        "text": "Every model call, tool call and decision is stored and searchable."
+      },
+      {
+        "title": "Regression testing",
+        "text": "The evaluation set runs on every prompt or model change, like unit tests for behaviour."
+      },
+      {
+        "title": "Cost visibility",
+        "text": "Token usage per run is tracked, so you know the cost of each completed task."
+      }
     ]
   },
   "process": [
-    { "title": "Task selection", "text": "We review candidate tasks by volume, risk and how clear the rules are.", "deliverable": "Ranked task list and a recommended first agent" },
-    { "title": "Agent design", "text": "Goal, tools, permissions, approval points and failure handling are written down.", "deliverable": "Agent design document and tool specifications" },
-    { "title": "Test set", "text": "We collect real examples with correct outcomes, including the awkward edge cases.", "deliverable": "Evaluation set and scoring method" },
-    { "title": "Build and tune", "text": "Tools, orchestration and prompts are built and scored against the test set each week.", "deliverable": "Agent on staging with evaluation results" },
-    { "title": "Supervised launch", "text": "Go-live with every write approved by a person, then monitoring and review.", "deliverable": "Live agent, review dashboard and runbook" }
+    {
+      "title": "Task selection",
+      "text": "We review candidate tasks by volume, risk and how clear the rules are.",
+      "deliverable": "Ranked task list and a recommended first agent"
+    },
+    {
+      "title": "Agent design",
+      "text": "Goal, tools, permissions, approval points and failure handling are written down.",
+      "deliverable": "Agent design document and tool specifications"
+    },
+    {
+      "title": "Test set",
+      "text": "We collect real examples with correct outcomes, including the awkward edge cases.",
+      "deliverable": "Evaluation set and scoring method"
+    },
+    {
+      "title": "Build and tune",
+      "text": "Tools, orchestration and prompts are built and scored against the test set each week.",
+      "deliverable": "Agent on staging with evaluation results"
+    },
+    {
+      "title": "Supervised launch",
+      "text": "Go-live with every write approved by a person, then monitoring and review.",
+      "deliverable": "Live agent, review dashboard and runbook"
+    }
   ],
   "tech": [
-    { "name": "Claude" },
-    { "name": "OpenAI" },
-    { "name": "Gemini" },
-    { "name": "LangGraph" },
-    { "name": "LangChain" },
-    { "name": "LlamaIndex" },
-    { "name": "Model Context Protocol" },
-    { "name": "Python" },
-    { "name": "TypeScript" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "Langfuse" }
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "Model Context Protocol"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Langfuse"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction and ConTech", "Professional services"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Professional services"
+  ],
   "pricing": {
     "title": "What an AI Agent Costs to Build and Run",
     "range": "",
@@ -97,24 +227,124 @@
       "Running cost is mostly tokens. Long context, many tool calls per run and large models raise it. We report cost per completed task so you can compare it with the manual cost."
     ],
     "factors": [
-      { "title": "Number of tools", "text": "Each tool is an integration to build, permission to scope and behaviour to test." },
-      { "title": "Steps per task", "text": "Longer plans mean more model calls, more tokens and more places to fail." },
-      { "title": "Risk of the actions", "text": "Writes involving money or customers need more approval design and testing." },
-      { "title": "Model and hosting", "text": "Larger models and private hosting cost more per run than smaller hosted models." }
+      {
+        "title": "Number of tools",
+        "text": "Each tool is an integration to build, permission to scope and behaviour to test."
+      },
+      {
+        "title": "Steps per task",
+        "text": "Longer plans mean more model calls, more tokens and more places to fail."
+      },
+      {
+        "title": "Risk of the actions",
+        "text": "Writes involving money or customers need more approval design and testing."
+      },
+      {
+        "title": "Model and hosting",
+        "text": "Larger models and private hosting cost more per run than smaller hosted models."
+      }
     ]
   },
   "faqs": [
-    { "q": "What is the difference between an AI chatbot and an AI agent?", "a": "A chatbot answers questions in conversation. An agent works toward a goal by calling tools such as your APIs and database, and can complete multi-step tasks. Many use cases need only the chatbot." },
-    { "q": "Can an agent act without human approval?", "a": "It can, but we do not start that way. Important writes go through an approval gate first, and a step is only made automatic once the logs and evaluation results show it is reliable." },
-    { "q": "How do you measure agent quality?", "a": "We build a test set from your real cases with correct outcomes, score every version of the agent against it, and sample live runs for review after launch." },
-    { "q": "Which framework do you use?", "a": "Usually LangGraph for multi-step orchestration, or plain code when the flow is simple. The choice is about debugging and control, not fashion." },
-    { "q": "Can agents work with our internal data securely?", "a": "Yes. Tools run with scoped credentials, data stays in your cloud region, and every access is logged. The data handling scope is agreed in writing for each project." },
-    { "q": "Do you guarantee a certain accuracy?", "a": "No. We show you measured results on your own test set before launch, and you decide whether they are good enough for the task and the approval level." }
+    {
+      "q": "What is the difference between an AI chatbot and an AI agent?",
+      "a": "A chatbot answers questions in conversation. An agent works toward a goal by calling tools such as your APIs and database, and can complete multi-step tasks. Many use cases need only the chatbot."
+    },
+    {
+      "q": "Can an agent act without human approval?",
+      "a": "It can, but we do not start that way. Important writes go through an approval gate first, and a step is only made automatic once the logs and evaluation results show it is reliable."
+    },
+    {
+      "q": "How do you measure agent quality?",
+      "a": "We build a test set from your real cases with correct outcomes, score every version of the agent against it, and sample live runs for review after launch."
+    },
+    {
+      "q": "Which framework do you use?",
+      "a": "Usually LangGraph for multi-step orchestration, or plain code when the flow is simple. The choice is about debugging and control, not fashion."
+    },
+    {
+      "q": "Can agents work with our internal data securely?",
+      "a": "Yes. Tools run with scoped credentials, data stays in your cloud region, and every access is logged. The data handling scope is agreed in writing for each project."
+    },
+    {
+      "q": "Do you guarantee a certain accuracy?",
+      "a": "No. We show you measured results on your own test set before launch, and you decide whether they are good enough for the task and the approval level."
+    }
   ],
-  "relatedSlugs": ["ai-chatbot-development", "enterprise-rag-development", "ai-integration", "ai-consulting-services"],
+  "relatedSlugs": [
+    "ai-chatbot-development",
+    "enterprise-rag-development",
+    "ai-integration",
+    "ai-consulting-services"
+  ],
   "finalCta": {
     "title": "Send Us a Task Worth Delegating",
     "text": "Share a few real examples of the task and where its result ends up. We will tell you whether an agent fits and how we would test it.",
-    "bullets": ["NDA signed before we look at anything", "Approval gates on every important write", "Evaluation set before launch, monitoring after"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Approval gates on every important write",
+      "Evaluation set before launch, monitoring after"
+    ]
+  },
+  "matrix": {
+    "title": "Agent framework prototype vs a production multi-agent platform",
+    "intro": "This compares a quick agent prototype with a platform built to run unattended and stay checkable.",
+    "columns": [
+      "On",
+      "Prototype agent",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Open-ended hours tweaking prompts",
+        "Fixed price per agent workflow, scoped with you"
+      ],
+      [
+        "Permissions",
+        "Agent holds broad API keys",
+        "Narrow tools per agent, writes behind approval gates"
+      ],
+      [
+        "Logging",
+        "Chat transcript at best",
+        "Every step, tool call and decision logged"
+      ],
+      [
+        "Testing",
+        "Tried a few times by hand",
+        "Evaluation set before launch, monitoring after"
+      ],
+      [
+        "Cost control",
+        "Surprise token bills",
+        "Step limits and spend caps per run"
+      ],
+      [
+        "Ownership",
+        "Tied to one framework account",
+        "Your repos, cloud and model keys"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Agent discovery",
+      "text": "A 2 or 4 week workshop choosing tasks, tools and approval points, with a fixed estimate.",
+      "bestFor": "Teams unsure which tasks suit agents",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price agent build",
+      "text": "Agents, tools, approval gates and logging in milestones, indicative $4,000 to $39,000 per automation.",
+      "bestFor": "A defined workflow with clear inputs",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour to add agents and tune them.",
+      "bestFor": "Programs with many workflows",
+      "featured": false
+    }
+  ]
 }

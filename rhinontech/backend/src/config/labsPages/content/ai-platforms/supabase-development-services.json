@@ -15,77 +15,202 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Policies that are tested", "text": "Row Level Security rules covered by automated tests, not just written in the dashboard." },
-      { "title": "Migrations in Git", "text": "Schema changes go through the Supabase CLI and CI, never by hand in production." },
-      { "title": "Plain Postgres underneath", "text": "Your data stays in standard Postgres, so you are never locked in." }
+      {
+        "title": "Policies that are tested",
+        "text": "Row Level Security rules covered by automated tests, not just written in the dashboard."
+      },
+      {
+        "title": "Migrations in Git",
+        "text": "Schema changes go through the Supabase CLI and CI, never by hand in production."
+      },
+      {
+        "title": "Plain Postgres underneath",
+        "text": "Your data stays in standard Postgres, so you are never locked in."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A Supabase-backed app or backend with schema, policies, auth flows, Edge Functions, storage rules and CI-driven migrations." },
-    { "title": "Who it is for", "text": "Startups building an MVP or first SaaS version, and teams whose early Supabase project needs hardening before more customers arrive." },
-    { "title": "Timeline", "text": "A focused MVP on Supabase typically ships in 4 to 10 weeks. A security and performance review of an existing project is shorter." },
-    { "title": "Team", "text": "A full-stack engineer strong in Postgres and TypeScript, with a frontend or mobile developer for the client app." },
-    { "title": "Ownership", "text": "The Supabase organisation, projects, repositories and migration history are in your name." },
-    { "title": "Frontends", "text": "We pair Supabase with Next.js on the web and React Native with Expo or Flutter on mobile." }
+    {
+      "title": "What you get",
+      "text": "A Supabase-backed app or backend with schema, policies, auth flows, Edge Functions, storage rules and CI-driven migrations."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups building an MVP or first SaaS version, and teams whose early Supabase project needs hardening before more customers arrive."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused MVP on Supabase typically ships in 4 to 10 weeks. A security and performance review of an existing project is shorter."
+    },
+    {
+      "title": "Team",
+      "text": "A full-stack engineer strong in Postgres and TypeScript, with a frontend or mobile developer for the client app."
+    },
+    {
+      "title": "Ownership",
+      "text": "The Supabase organisation, projects, repositories and migration history are in your name."
+    },
+    {
+      "title": "Frontends",
+      "text": "We pair Supabase with Next.js on the web and React Native with Expo or Flutter on mobile."
+    }
   ],
   "overview": {
     "title": "Supabase Consulting for Security, Schema and Scale",
     "paragraphs": [
       "A common Supabase problem is a table exposed through the public API with Row Level Security disabled or with a policy that checks the wrong column. Because the anon key ships in your frontend, that mistake is visible to anyone who opens the browser console. We design policies around your tenant and role model, write tests that try to read other tenants' rows, and run them in CI on every change.",
-      "Supabase for startups is a strong choice when you want Postgres, auth and file storage without running servers, and when your team is comfortable in SQL. It is less suited when you need complex long-running background jobs or heavy compute next to the data. For those, we add a small Node.js or Python worker service and keep Supabase as the system of record."
-    ]
+      "Supabase for startups is a strong choice when you want Postgres, auth and file storage without running servers, and when your team is comfortable in SQL. It is less suited when you need complex long-running background jobs or heavy compute next to the data. For those, we add a small Node.js or Python worker service and keep Supabase as the system of record.",
+      "Supabase makes the first week easy and the sixth week risky. A table created in the dashboard without Row Level Security is readable by anyone with the anon key. Edge functions grow into a second backend. Migrations live only in someone's browser history. We move your schema into versioned migrations, write and test RLS policies per role, and decide what belongs in Postgres functions, edge functions or a separate service."
+    ],
+    "callout": {
+      "title": "Is your RLS actually tight?",
+      "text": "Book a call and we will test your policies with a user who should not see the data.",
+      "cta": "Test My Policies"
+    }
   },
   "workflow": {
     "title": "How We Build on Supabase",
     "steps": [
-      { "title": "Model the data", "text": "Tables, relations, tenant keys and roles are designed in SQL before any screens." },
-      { "title": "Write and test policies", "text": "Row Level Security policies get tests that log in as different users and try to cross boundaries." },
-      { "title": "Build features", "text": "Screens, Edge Functions and storage flows ship weekly to a staging project." },
-      { "title": "Prepare for load", "text": "Indexes, query plans, connection pooling and backups are checked before launch." }
+      {
+        "title": "Model the data",
+        "text": "Tables, relations, tenant keys and roles are designed in SQL before any screens."
+      },
+      {
+        "title": "Write and test policies",
+        "text": "Row Level Security policies get tests that log in as different users and try to cross boundaries."
+      },
+      {
+        "title": "Build features",
+        "text": "Screens, Edge Functions and storage flows ship weekly to a staging project."
+      },
+      {
+        "title": "Prepare for load",
+        "text": "Indexes, query plans, connection pooling and backups are checked before launch."
+      }
     ],
-    "banner": { "text": "Built your MVP on Supabase and not sure your policies are tight? Ask for a review.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Built your MVP on Supabase and not sure your policies are tight? Ask for a review.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Supabase for Business Apps and SaaS Products",
     "items": [
-      { "title": "Supabase Use Cases We Build", "text": "Multi-tenant SaaS dashboards, client portals with file sharing, field and mobile apps that sync job data, internal tools on top of existing Postgres data, and AI features that search documents with pgvector." },
-      { "title": "Supabase Architecture for Multi-Tenant SaaS", "text": "Tenant IDs on every table, policies that read claims from the user's JWT, separate staging and production projects, and Edge Functions for logic that must not run in the browser." },
-      { "title": "Supabase Development Cost Drivers", "text": "Cost depends on the number of roles and tenants, how many third-party integrations you need, mobile versus web, and whether you need Realtime or AI search." },
-      { "title": "Auth, Roles and SSO", "text": "Email, magic link, OAuth and SAML SSO where your plan supports it, with custom claims for roles and invitation flows for teams." },
-      { "title": "AI Search With pgvector", "text": "Embeddings stored next to your data in Postgres, filtered by the same Row Level Security policies, so users only retrieve documents they are allowed to see." },
-      { "title": "Security and Performance Review", "text": "We audit policies, exposed tables, storage buckets, function secrets, indexes and slow queries in an existing project, then fix the issues in priority order." }
+      {
+        "title": "Supabase Use Cases We Build",
+        "text": "Multi-tenant SaaS dashboards, client portals with file sharing, field and mobile apps that sync job data, internal tools on top of existing Postgres data, and AI features that search documents with pgvector."
+      },
+      {
+        "title": "Supabase Architecture for Multi-Tenant SaaS",
+        "text": "Tenant IDs on every table, policies that read claims from the user's JWT, separate staging and production projects, and Edge Functions for logic that must not run in the browser."
+      },
+      {
+        "title": "Supabase Development Cost Drivers",
+        "text": "Cost depends on the number of roles and tenants, how many third-party integrations you need, mobile versus web, and whether you need Realtime or AI search."
+      },
+      {
+        "title": "Auth, Roles and SSO",
+        "text": "Email, magic link, OAuth and SAML SSO where your plan supports it, with custom claims for roles and invitation flows for teams."
+      },
+      {
+        "title": "AI Search With pgvector",
+        "text": "Embeddings stored next to your data in Postgres, filtered by the same Row Level Security policies, so users only retrieve documents they are allowed to see."
+      },
+      {
+        "title": "Security and Performance Review",
+        "text": "We audit policies, exposed tables, storage buckets, function secrets, indexes and slow queries in an existing project, then fix the issues in priority order."
+      }
     ]
   },
   "edge": {
     "title": "Why Founders Bring Their Supabase Projects to Us",
     "items": [
-      { "title": "Postgres first", "text": "We treat Supabase as Postgres with services around it, so schema design and SQL get proper attention." },
-      { "title": "Tests on access rules", "text": "Cross-tenant reads are tested automatically, which catches the mistakes that leak data." },
-      { "title": "CI from week one", "text": "Migrations, type generation and tests run on every pull request." },
-      { "title": "Exit path kept open", "text": "Standard Postgres and clear code mean you can self-host or move later if you choose." }
+      {
+        "title": "Postgres first",
+        "text": "We treat Supabase as Postgres with services around it, so schema design and SQL get proper attention."
+      },
+      {
+        "title": "Tests on access rules",
+        "text": "Cross-tenant reads are tested automatically, which catches the mistakes that leak data."
+      },
+      {
+        "title": "CI from week one",
+        "text": "Migrations, type generation and tests run on every pull request."
+      },
+      {
+        "title": "Exit path kept open",
+        "text": "Standard Postgres and clear code mean you can self-host or move later if you choose."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We map users, roles, tenants, data and integrations, or review your existing project.", "deliverable": "Data model, policy plan and fixed estimate" },
-    { "title": "Foundation", "text": "Staging and production projects, migrations, CI and auth are set up.", "deliverable": "Configured projects and repository" },
-    { "title": "Build", "text": "Features ship weekly to staging with demos and tested policies.", "deliverable": "Working app on staging" },
-    { "title": "Hardening", "text": "Security review, indexes, backups and load checks are completed.", "deliverable": "Launch checklist and review notes" },
-    { "title": "Launch and support", "text": "We release, monitor errors and performance, and keep maintaining the app.", "deliverable": "Runbook and support plan" }
+    {
+      "title": "Discovery",
+      "text": "We map users, roles, tenants, data and integrations, or review your existing project.",
+      "deliverable": "Data model, policy plan and fixed estimate"
+    },
+    {
+      "title": "Foundation",
+      "text": "Staging and production projects, migrations, CI and auth are set up.",
+      "deliverable": "Configured projects and repository"
+    },
+    {
+      "title": "Build",
+      "text": "Features ship weekly to staging with demos and tested policies.",
+      "deliverable": "Working app on staging"
+    },
+    {
+      "title": "Hardening",
+      "text": "Security review, indexes, backups and load checks are completed.",
+      "deliverable": "Launch checklist and review notes"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We release, monitor errors and performance, and keep maintaining the app.",
+      "deliverable": "Runbook and support plan"
+    }
   ],
   "tech": [
-    { "name": "Supabase" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "Supabase Edge Functions" },
-    { "name": "Supabase CLI" },
-    { "name": "Next.js" },
-    { "name": "React Native" },
-    { "name": "Expo" },
-    { "name": "Flutter" },
-    { "name": "TypeScript" },
-    { "name": "GitHub Actions" }
+    {
+      "name": "Supabase"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Supabase Edge Functions"
+    },
+    {
+      "name": "Supabase CLI"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "GitHub Actions"
+    }
   ],
-  "industries": ["B2B SaaS", "Construction", "HealthTech SaaS", "Marketplaces"],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Marketplaces"
+  ],
   "pricing": {
     "title": "What a Supabase Build Costs",
     "range": "",
@@ -94,23 +219,115 @@
       "We provide a fixed estimate after discovery, with the discovery fee credited to the build. Supabase plan costs depend on database size, compute and add-ons, and we recommend the tier that fits your launch."
     ],
     "factors": [
-      { "title": "Access model", "text": "Single-tenant apps with two roles are simpler than multi-tenant SaaS with custom permissions." },
-      { "title": "Clients", "text": "Web only is faster than web plus iOS and Android apps." },
-      { "title": "Integrations", "text": "Payments, email, CRM or accounting connections each add Edge Function and testing work." },
-      { "title": "Existing project state", "text": "Hardening a live project with real data needs careful migrations and more testing." }
+      {
+        "title": "Access model",
+        "text": "Single-tenant apps with two roles are simpler than multi-tenant SaaS with custom permissions."
+      },
+      {
+        "title": "Clients",
+        "text": "Web only is faster than web plus iOS and Android apps."
+      },
+      {
+        "title": "Integrations",
+        "text": "Payments, email, CRM or accounting connections each add Edge Function and testing work."
+      },
+      {
+        "title": "Existing project state",
+        "text": "Hardening a live project with real data needs careful migrations and more testing."
+      }
     ]
   },
   "faqs": [
-    { "q": "Is Supabase production-ready for a SaaS product?", "a": "Yes, for many products, as long as Row Level Security, backups, indexes and migrations are handled properly. Most production problems come from how a project is set up, not from Supabase itself." },
-    { "q": "Can we move off Supabase later?", "a": "Yes. Your data is standard Postgres, so it can move to RDS or your own servers. Auth and storage need migration work, which we plan for if it matters to you." },
-    { "q": "Can you fix our existing Supabase app?", "a": "Yes. We start with a review of policies, exposed tables, storage and performance, then fix issues in order of risk." },
-    { "q": "Do you use Supabase for AI features?", "a": "Often. pgvector lets you store embeddings next to your data and apply the same access policies, which keeps retrieval simple and secure." },
-    { "q": "Should we self-host Supabase?", "a": "Usually not at the start. The hosted service removes a lot of operations work. Self-hosting makes sense later for strict data residency or cost reasons." }
+    {
+      "q": "Is Supabase production-ready for a SaaS product?",
+      "a": "Yes, for many products, as long as Row Level Security, backups, indexes and migrations are handled properly. Most production problems come from how a project is set up, not from Supabase itself."
+    },
+    {
+      "q": "Can we move off Supabase later?",
+      "a": "Yes. Your data is standard Postgres, so it can move to RDS or your own servers. Auth and storage need migration work, which we plan for if it matters to you."
+    },
+    {
+      "q": "Can you fix our existing Supabase app?",
+      "a": "Yes. We start with a review of policies, exposed tables, storage and performance, then fix issues in order of risk."
+    },
+    {
+      "q": "Do you use Supabase for AI features?",
+      "a": "Often. pgvector lets you store embeddings next to your data and apply the same access policies, which keeps retrieval simple and secure."
+    },
+    {
+      "q": "Should we self-host Supabase?",
+      "a": "Usually not at the start. The hosted service removes a lot of operations work. Self-hosting makes sense later for strict data residency or cost reasons."
+    }
   ],
-  "relatedSlugs": ["vector-database-services", "data-integration-services", "workflow-automation-platform", "llmops-services"],
+  "relatedSlugs": [
+    "vector-database-services",
+    "data-integration-services",
+    "workflow-automation-platform",
+    "llmops-services"
+  ],
   "finalCta": {
     "title": "Build on Supabase Without the Late Surprises",
     "text": "Tell us what you are building or share your existing project. We will review the plan and come back with a fixed estimate.",
-    "bullets": ["Row Level Security with automated tests", "Migrations and CI from week one", "Everything in your own Supabase organisation"]
-  }
+    "bullets": [
+      "Row Level Security with automated tests",
+      "Migrations and CI from week one",
+      "Everything in your own Supabase organisation"
+    ]
+  },
+  "matrix": {
+    "title": "Production Supabase setup vs a dashboard-built prototype",
+    "intro": "What a customer can read when something is misconfigured.",
+    "columns": [
+      "On",
+      "Dashboard-built prototype",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Schema changes",
+        "Clicked in the dashboard, no history",
+        "Versioned migrations reviewed in pull requests"
+      ],
+      [
+        "Row access",
+        "Tables open or rules guessed",
+        "RLS policies per role, tested with real users"
+      ],
+      [
+        "Backend logic",
+        "Everything in client code",
+        "Postgres functions and edge functions with clear limits"
+      ],
+      [
+        "Environments",
+        "One project for everything",
+        "Separate dev, staging and production projects"
+      ],
+      [
+        "Growth path",
+        "Stuck when load rises",
+        "Indexes, pooling and a plan to move services out"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to audit schema, policies and functions, ending with a fix list and estimate.",
+      "bestFor": "Teams with a prototype already live.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the schema, RLS policies, auth flows and migrations against a fixed scope.",
+      "bestFor": "Teams with a defined rebuild or hardening scope.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who own your Supabase backlog and review policy changes.",
+      "bestFor": "Teams adding features each sprint.",
+      "featured": false
+    }
+  ]
 }

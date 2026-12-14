@@ -15,78 +15,205 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "OCPP-native", "text": "Remote start and stop, status notifications and meter values from chargers speaking OCPP 1.6J or 2.0.1." },
-      { "title": "Payment that matches energy", "text": "Pricing by kWh, time and idle fees, settled from the final meter reading, not a guess." },
-      { "title": "Roaming ready", "text": "OCPI endpoints so your drivers can charge on partner networks and theirs on yours." }
+      {
+        "title": "OCPP-native",
+        "text": "Remote start and stop, status notifications and meter values from chargers speaking OCPP 1.6J or 2.0.1."
+      },
+      {
+        "title": "Payment that matches energy",
+        "text": "Pricing by kWh, time and idle fees, settled from the final meter reading, not a guess."
+      },
+      {
+        "title": "Roaming ready",
+        "text": "OCPI endpoints so your drivers can charge on partner networks and theirs on yours."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A driver app for iOS and Android, a web back office for your operations team and the services between them and your chargers, all in your repositories." },
-    { "title": "Who it is for", "text": "Charge point operators, eMobility service providers, fleet operators, property owners adding chargers and hardware makers who need software for their units." },
-    { "title": "Timeline", "text": "A focused MVP with a map, live status, start and stop and card payment typically ships in 4 to 10 weeks. The full ev charging app development timeline depends on how many charger models we must test against." },
-    { "title": "Team", "text": "Mobile and backend engineers plus QA who script OCPP simulators before touching real chargers, led by a product lead who runs weekly demos." },
-    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and IP, including session, tariff and driver data." },
-    { "title": "Protocols", "text": "OCPP 1.6J and 2.0.1 for chargers, OCPI 2.2.1 for roaming, and Stripe or Adyen for payments." }
+    {
+      "title": "What you get",
+      "text": "A driver app for iOS and Android, a web back office for your operations team and the services between them and your chargers, all in your repositories."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Charge point operators, eMobility service providers, fleet operators, property owners adding chargers and hardware makers who need software for their units."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused MVP with a map, live status, start and stop and card payment typically ships in 4 to 10 weeks. The full ev charging app development timeline depends on how many charger models we must test against."
+    },
+    {
+      "title": "Team",
+      "text": "Mobile and backend engineers plus QA who script OCPP simulators before touching real chargers, led by a product lead who runs weekly demos."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and IP, including session, tariff and driver data."
+    },
+    {
+      "title": "Protocols",
+      "text": "OCPP 1.6J and 2.0.1 for chargers, OCPI 2.2.1 for roaming, and Stripe or Adyen for payments."
+    }
   ],
   "overview": {
     "title": "Custom EV Charging App Development: Driver App, Back Office and Chargers",
     "paragraphs": [
       "Drivers judge your network by the app. If the map says a charger is free and it is not, or a session starts but the app shows nothing, they leave a one-star review and drive to a competitor. Most of those failures are not screen problems. They come from status messages that arrive late, sessions lost when a charger reconnects, or payments captured before the charger accepted the start. We fix them at the protocol and data level, not only in the UI.",
-      "We separate three layers: the driver app, the charge point management system (CPMS) that speaks OCPP to your hardware, and the billing and roaming layer. You may already license a CPMS; if so, we integrate with its API. If not, we build a lean one. The best ev charging solutions for a small network rarely mean building every layer in-house, so we tell you which layer to build and which to license."
-    ]
+      "We separate three layers: the driver app, the charge point management system (CPMS) that speaks OCPP to your hardware, and the billing and roaming layer. You may already license a CPMS; if so, we integrate with its API. If not, we build a lean one. The best ev charging solutions for a small network rarely mean building every layer in-house, so we tell you which layer to build and which to license.",
+      "A charge point operator earns nothing from a charger that is online but cannot start a session. Failures come from stations that speak different OCPP versions, roaming partners with their own OCPI quirks and payments that settle after the driver has left. Our EV charging app development builds the driver app with map, availability and payments, plus the back office that handles OCPP 1.6 and 2.0.1 messages, tariffs, faults and partner roaming through OCPI."
+    ],
+    "callout": {
+      "title": "Chargers online but sessions failing?",
+      "text": "Book a call and share your charger models and CSMS; we will review the OCPP and payment flow and scope the fix.",
+      "cta": "Review my charging stack"
+    }
   },
   "workflow": {
     "title": "What Happens When a Driver Taps Start",
     "steps": [
-      { "title": "Authorise", "text": "The app checks the driver's payment method and places a pre-authorisation hold before asking the charger to start." },
-      { "title": "Start over OCPP", "text": "The CPMS sends RemoteStartTransaction, or RequestStartTransaction in OCPP 2.0.1, and waits for the charger to accept." },
-      { "title": "Meter and display", "text": "MeterValues messages arrive during the session. The app shows energy delivered, cost so far and an estimated finish time." },
-      { "title": "Stop and settle", "text": "When the session ends, the final meter reading sets the price, the hold is captured for the right amount and a receipt is sent." }
+      {
+        "title": "Authorise",
+        "text": "The app checks the driver's payment method and places a pre-authorisation hold before asking the charger to start."
+      },
+      {
+        "title": "Start over OCPP",
+        "text": "The CPMS sends RemoteStartTransaction, or RequestStartTransaction in OCPP 2.0.1, and waits for the charger to accept."
+      },
+      {
+        "title": "Meter and display",
+        "text": "MeterValues messages arrive during the session. The app shows energy delivered, cost so far and an estimated finish time."
+      },
+      {
+        "title": "Stop and settle",
+        "text": "When the session ends, the final meter reading sets the price, the hold is captured for the right amount and a receipt is sent."
+      }
     ],
-    "banner": { "text": "Tell us which chargers and CPMS you run today. We will map what the driver app needs from them.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us which chargers and CPMS you run today. We will map what the driver app needs from them.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Building an EV Charging App for Startups and Growing Networks",
     "items": [
-      { "title": "EV Charging App Features Drivers Expect", "text": "A map with live availability by connector type and power, filters, QR code start, session history and receipts. Push alerts tell drivers when charging finishes or idle fees are about to begin." },
-      { "title": "Charge Point Management Back Office", "text": "Charger onboarding, configuration and firmware commands, fault alerts and tariffs by site and time of day. Uptime reports per location show your ops team where to send an engineer." },
-      { "title": "OCPI Roaming and Partner Networks", "text": "OCPI 2.2.1 modules for locations, sessions, CDRs, tariffs and tokens. Your drivers can roam, and partners' drivers can use your chargers with correct billing on both sides." },
-      { "title": "Fleet and Workplace Charging", "text": "Company accounts, driver RFID cards, cost centres, home charging reimbursement and monthly invoices for fleet managers. Limits by driver or vehicle stop surprise bills." },
-      { "title": "EV Charging App Development Cost and What Moves It", "text": "Charger model count, build or license for the CPMS, roaming and payment providers move cost the most. We estimate each layer separately so you can phase them." },
-      { "title": "EV Charging App Development in India for Global Networks", "text": "Our India-based team builds for networks in the US, UK, UAE and India, overlapping your working hours. We add local payment methods such as UPI where your market needs them." }
+      {
+        "title": "EV Charging App Features Drivers Expect",
+        "text": "A map with live availability by connector type and power, filters, QR code start, session history and receipts. Push alerts tell drivers when charging finishes or idle fees are about to begin."
+      },
+      {
+        "title": "Charge Point Management Back Office",
+        "text": "Charger onboarding, configuration and firmware commands, fault alerts and tariffs by site and time of day. Uptime reports per location show your ops team where to send an engineer."
+      },
+      {
+        "title": "OCPI Roaming and Partner Networks",
+        "text": "OCPI 2.2.1 modules for locations, sessions, CDRs, tariffs and tokens. Your drivers can roam, and partners' drivers can use your chargers with correct billing on both sides."
+      },
+      {
+        "title": "Fleet and Workplace Charging",
+        "text": "Company accounts, driver RFID cards, cost centres, home charging reimbursement and monthly invoices for fleet managers. Limits by driver or vehicle stop surprise bills."
+      },
+      {
+        "title": "EV Charging App Development Cost and What Moves It",
+        "text": "Charger model count, build or license for the CPMS, roaming and payment providers move cost the most. We estimate each layer separately so you can phase them."
+      },
+      {
+        "title": "EV Charging App Development in India for Global Networks",
+        "text": "Our India-based team builds for networks in the US, UK, UAE and India, overlapping your working hours. We add local payment methods such as UPI where your market needs them."
+      }
     ]
   },
   "edge": {
     "title": "Why Our Builds Hold Up at the Charger",
     "items": [
-      { "title": "Simulator first, hardware second", "text": "We script OCPP simulators for faults, disconnects and odd meter readings, then repeat the tests on your real chargers." },
-      { "title": "Payments tied to protocol events", "text": "Settlement reads the final meter value, so a driver is never charged for energy the charger did not deliver." },
-      { "title": "Reconnect handling", "text": "Chargers drop offline. We queue commands, reconcile sessions on reconnect and flag gaps for your ops team." },
-      { "title": "Support tooling included", "text": "Your support team gets one screen with a driver's session, the charger's message log and a refund button." }
+      {
+        "title": "Simulator first, hardware second",
+        "text": "We script OCPP simulators for faults, disconnects and odd meter readings, then repeat the tests on your real chargers."
+      },
+      {
+        "title": "Payments tied to protocol events",
+        "text": "Settlement reads the final meter value, so a driver is never charged for energy the charger did not deliver."
+      },
+      {
+        "title": "Reconnect handling",
+        "text": "Chargers drop offline. We queue commands, reconcile sessions on reconnect and flag gaps for your ops team."
+      },
+      {
+        "title": "Support tooling included",
+        "text": "Your support team gets one screen with a driver's session, the charger's message log and a refund button."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We list your charger models, OCPP versions, CPMS, payment providers and markets, and decide which layers to build.", "deliverable": "Layer map, integration list and fixed estimate" },
-    { "title": "Protocol spike", "text": "We connect to your CPMS or a simulator and prove start, stop and metering end to end before building screens.", "deliverable": "Working start-to-receipt prototype" },
-    { "title": "Build", "text": "Weekly demos on staging and CI/CD from week one, with simulator tests running on every change.", "deliverable": "Staging driver app and back office" },
-    { "title": "Hardware testing", "text": "We run the test suite against your real charger models on site or through your lab.", "deliverable": "Hardware test report per model" },
-    { "title": "Launch and support", "text": "Store releases, ops team training and post-launch maintenance as your network grows.", "deliverable": "Production release and runbook" }
+    {
+      "title": "Discovery",
+      "text": "We list your charger models, OCPP versions, CPMS, payment providers and markets, and decide which layers to build.",
+      "deliverable": "Layer map, integration list and fixed estimate"
+    },
+    {
+      "title": "Protocol spike",
+      "text": "We connect to your CPMS or a simulator and prove start, stop and metering end to end before building screens.",
+      "deliverable": "Working start-to-receipt prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly demos on staging and CI/CD from week one, with simulator tests running on every change.",
+      "deliverable": "Staging driver app and back office"
+    },
+    {
+      "title": "Hardware testing",
+      "text": "We run the test suite against your real charger models on site or through your lab.",
+      "deliverable": "Hardware test report per model"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Store releases, ops team training and post-launch maintenance as your network grows.",
+      "deliverable": "Production release and runbook"
+    }
   ],
   "tech": [
-    { "name": "React Native" },
-    { "name": "Flutter" },
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL" },
-    { "name": "Redis" },
-    { "name": "WebSockets" },
-    { "name": "Mapbox" },
-    { "name": "Google Maps Platform" },
-    { "name": "Stripe" },
-    { "name": "Adyen" },
-    { "name": "AWS" }
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "WebSockets"
+    },
+    {
+      "name": "Mapbox"
+    },
+    {
+      "name": "Google Maps Platform"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Adyen"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["EV Charging", "Fleet and Logistics", "Real Estate and Parking", "Energy"],
+  "industries": [
+    "EV Charging",
+    "Fleet and Logistics",
+    "Real Estate and Parking",
+    "Energy"
+  ],
   "pricing": {
     "title": "What an EV Charging Platform Costs to Build",
     "range": "",
@@ -95,33 +222,145 @@
       "We give a fixed estimate after a 2 or 4 week discovery workshop, credited to the build. Networks that already license a CPMS often start with only the driver app and support tools, which is the smallest first project."
     ],
     "factors": [
-      { "title": "CPMS: build or integrate", "text": "Integrating with a licensed CPMS is smaller than building your own OCPP server, but ties you to its API." },
-      { "title": "Charger models", "text": "Every model behaves a little differently under OCPP, so each one needs its own test pass." },
-      { "title": "Roaming", "text": "OCPI adds partner onboarding, CDR exchange and settlement reporting." },
-      { "title": "Payments and markets", "text": "Each payment provider, currency and local method such as UPI adds integration and testing." }
+      {
+        "title": "CPMS: build or integrate",
+        "text": "Integrating with a licensed CPMS is smaller than building your own OCPP server, but ties you to its API."
+      },
+      {
+        "title": "Charger models",
+        "text": "Every model behaves a little differently under OCPP, so each one needs its own test pass."
+      },
+      {
+        "title": "Roaming",
+        "text": "OCPI adds partner onboarding, CDR exchange and settlement reporting."
+      },
+      {
+        "title": "Payments and markets",
+        "text": "Each payment provider, currency and local method such as UPI adds integration and testing."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Protocols and Rules We Build Around",
     "intro": "These come up often in EV charging projects. Which ones are in scope for your network is agreed in writing during discovery.",
     "rows": [
-      { "rule": "OCPP 1.6J and 2.0.1 (Open Charge Alliance)", "requirement": "Open protocol for communication between chargers and a central management system over WebSockets.", "whatWeBuild": "CPMS endpoints and message handling for boot, status, authorisation, transactions and meter values." },
-      { "rule": "OCPI 2.2.1", "requirement": "Open protocol for roaming between charge point operators and eMobility service providers.", "whatWeBuild": "Locations, sessions, CDRs, tariffs and tokens modules, with credentials management for each partner." },
-      { "rule": "Public Charge Point Regulations 2023 (UK)", "requirement": "Operators of public chargers must show prices in pence per kWh, run a free 24/7 helpline, publish open data on their chargers and offer contactless payment on rapid chargers and new chargers of 8 kW and above.", "whatWeBuild": "Tariff display in pence per kWh, an open data feed of charger status and pricing, and payment flows that work alongside contactless terminals." },
-      { "rule": "PCI DSS", "requirement": "Security standard for any system that stores, processes or transmits payment card data.", "whatWeBuild": "Tokenised payments through Stripe or Adyen so card numbers never touch your servers, which keeps your card data scope small." }
+      {
+        "rule": "OCPP 1.6J and 2.0.1 (Open Charge Alliance)",
+        "requirement": "Open protocol for communication between chargers and a central management system over WebSockets.",
+        "whatWeBuild": "CPMS endpoints and message handling for boot, status, authorisation, transactions and meter values."
+      },
+      {
+        "rule": "OCPI 2.2.1",
+        "requirement": "Open protocol for roaming between charge point operators and eMobility service providers.",
+        "whatWeBuild": "Locations, sessions, CDRs, tariffs and tokens modules, with credentials management for each partner."
+      },
+      {
+        "rule": "Public Charge Point Regulations 2023 (UK)",
+        "requirement": "Operators of public chargers must show prices in pence per kWh, run a free 24/7 helpline, publish open data on their chargers and offer contactless payment on rapid chargers and new chargers of 8 kW and above.",
+        "whatWeBuild": "Tariff display in pence per kWh, an open data feed of charger status and pricing, and payment flows that work alongside contactless terminals."
+      },
+      {
+        "rule": "PCI DSS",
+        "requirement": "Security standard for any system that stores, processes or transmits payment card data.",
+        "whatWeBuild": "Tokenised payments through Stripe or Adyen so card numbers never touch your servers, which keeps your card data scope small."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need our own CPMS?", "a": "Not at first, in most cases. If a licensed CPMS covers your chargers and has a good API, we build the driver app and tools on top of it and revisit the question as you grow." },
-    { "q": "Which OCPP versions do you support?", "a": "We build for OCPP 1.6J, which most installed chargers still run, and OCPP 2.0.1 for newer hardware. We confirm what your models support from their documentation and test units." },
-    { "q": "Can drivers pay without an account?", "a": "Yes, through a QR code web payment or a contactless terminal on the charger. Account-based payment gives you repeat drivers and history, so most networks offer both." },
-    { "q": "How do you test without our chargers?", "a": "With OCPP simulators we script to reproduce faults, disconnects and odd meter readings. We then run the same tests on your hardware before launch." },
-    { "q": "Can we add roaming later?", "a": "Yes. We shape the data model around OCPI concepts from the start, so adding roaming later does not mean reworking sessions and tariffs." }
+    {
+      "q": "Do we need our own CPMS?",
+      "a": "Not at first, in most cases. If a licensed CPMS covers your chargers and has a good API, we build the driver app and tools on top of it and revisit the question as you grow."
+    },
+    {
+      "q": "Which OCPP versions do you support?",
+      "a": "We build for OCPP 1.6J, which most installed chargers still run, and OCPP 2.0.1 for newer hardware. We confirm what your models support from their documentation and test units."
+    },
+    {
+      "q": "Can drivers pay without an account?",
+      "a": "Yes, through a QR code web payment or a contactless terminal on the charger. Account-based payment gives you repeat drivers and history, so most networks offer both."
+    },
+    {
+      "q": "How do you test without our chargers?",
+      "a": "With OCPP simulators we script to reproduce faults, disconnects and odd meter readings. We then run the same tests on your hardware before launch."
+    },
+    {
+      "q": "Can we add roaming later?",
+      "a": "Yes. We shape the data model around OCPI concepts from the start, so adding roaming later does not mean reworking sessions and tariffs."
+    }
   ],
-  "relatedSlugs": ["logistics-software-development", "real-estate-app-development", "marketplace-app-development"],
+  "relatedSlugs": [
+    "logistics-software-development",
+    "real-estate-app-development",
+    "marketplace-app-development"
+  ],
   "finalCta": {
     "title": "Make Every Tap on Start Work",
     "text": "Share your charger models, your CPMS and the complaints in your app reviews. We will tell you which layer to fix first.",
-    "bullets": ["NDA signed before we look at anything", "Simulator-tested before it reaches your chargers", "Code, sessions and driver data stay yours"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Simulator-tested before it reaches your chargers",
+      "Code, sessions and driver data stay yours"
+    ]
+  },
+  "matrix": {
+    "title": "EV Charging App: White-Label Platform or Custom CPO Build",
+    "intro": "White-label tools launch quickly; a custom build gives you control of tariffs, hardware and roaming.",
+    "columns": [
+      "On",
+      "White-label charging platform",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-charger fee plus a cut of each session",
+        "Fixed build price, then your own hosting costs"
+      ],
+      [
+        "Charger support",
+        "Vendor's approved hardware list",
+        "Your chargers integrated over OCPP 1.6 or 2.0.1"
+      ],
+      [
+        "Roaming",
+        "Whatever the platform has contracted",
+        "OCPI links to the roaming hubs and partners you choose"
+      ],
+      [
+        "Tariffs",
+        "Preset models with few options",
+        "Time, energy, idle and parking fees as you define them"
+      ],
+      [
+        "Driver app",
+        "Generic app with the platform's brand",
+        "Your brand, map, session flow and receipts"
+      ],
+      [
+        "Ownership",
+        "Customer data held by the platform",
+        "You own code, driver data and cloud accounts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Charging stack assessment",
+      "text": "We review chargers, backend and payments and write a scope with a fixed estimate.",
+      "bestFor": "Operators with a patchy existing setup",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price CPO platform",
+      "text": "Driver app, OCPP back office, tariffs, payments and fault alerts at a fixed scope.",
+      "bestFor": "Operators or startups launching a network",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour for OCPI roaming, new hardware and reporting.",
+      "bestFor": "Growing networks with an expanding feature list",
+      "featured": false
+    }
+  ]
 }

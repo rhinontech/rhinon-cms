@@ -15,76 +15,199 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Your ICP, written down", "text": "The scoring rules come from your won and lost deals, not a generic template." },
-      { "title": "Reasons, not just numbers", "text": "Each score comes with the evidence the agent found and where it found it." },
-      { "title": "Rep approves outreach", "text": "First replies are drafted, then sent only when a rep confirms." }
+      {
+        "title": "Your ICP, written down",
+        "text": "The scoring rules come from your won and lost deals, not a generic template."
+      },
+      {
+        "title": "Reasons, not just numbers",
+        "text": "Each score comes with the evidence the agent found and where it found it."
+      },
+      {
+        "title": "Rep approves outreach",
+        "text": "First replies are drafted, then sent only when a rep confirms."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "An agent that enriches, researches, scores and routes inbound leads, writes a brief into the CRM and drafts the first reply, with a log of every step." },
-    { "title": "Who it is for", "text": "B2B companies and service firms with more inbound leads than reps can research properly, or with too many poor-fit leads clogging the pipeline." },
-    { "title": "Timeline", "text": "A first version covering enrichment, scoring and routing usually takes 3 to 6 weeks, including testing on your historical leads." },
-    { "title": "Team", "text": "An AI engineer for the agent and evaluation, a backend engineer for CRM and enrichment integrations, and a lead who works with your head of sales." },
-    { "title": "Ownership", "text": "You own the agent code, scoring rules, prompts and evaluation data. Enrichment and model accounts are in your name." },
-    { "title": "Data sources", "text": "Your CRM, company websites, LinkedIn data through approved providers, Apollo, Clearbit or Clay, and your own product sign-up data." }
+    {
+      "title": "What you get",
+      "text": "An agent that enriches, researches, scores and routes inbound leads, writes a brief into the CRM and drafts the first reply, with a log of every step."
+    },
+    {
+      "title": "Who it is for",
+      "text": "B2B companies and service firms with more inbound leads than reps can research properly, or with too many poor-fit leads clogging the pipeline."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first version covering enrichment, scoring and routing usually takes 3 to 6 weeks, including testing on your historical leads."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for the agent and evaluation, a backend engineer for CRM and enrichment integrations, and a lead who works with your head of sales."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the agent code, scoring rules, prompts and evaluation data. Enrichment and model accounts are in your name."
+    },
+    {
+      "title": "Data sources",
+      "text": "Your CRM, company websites, LinkedIn data through approved providers, Apollo, Clearbit or Clay, and your own product sign-up data."
+    }
   ],
   "overview": {
     "title": "AI Lead Scoring Software That Shows Its Reasoning",
     "paragraphs": [
       "Classic lead scoring adds points for job title and page views. It cannot tell that a \"Director of Operations\" at a 12-person firm is a different buyer from one at a 2,000-person firm, or that the message \"we need a vendor for a portal by Q3\" matters more than five blog visits. A language model can read that context, but only if you give it clear rules.",
-      "So we start with your closed deals. We pull a sample of won and lost opportunities, write down what separated them, and turn that into an explicit ICP rubric: industry, size, region, use case, budget signals, timing. Lead research automation then gathers evidence for each criterion from the company site, enrichment data and the lead's own message. The agent fills the rubric, cites its evidence and proposes a score. Your reps can see exactly why."
-    ]
+      "So we start with your closed deals. We pull a sample of won and lost opportunities, write down what separated them, and turn that into an explicit ICP rubric: industry, size, region, use case, budget signals, timing. Lead research automation then gathers evidence for each criterion from the company site, enrichment data and the lead's own message. The agent fills the rubric, cites its evidence and proposes a score. Your reps can see exactly why.",
+      "An inbound form fill gets a response when someone sees it, which can be hours later. The agent reads the submission, looks up the company, compares it with your ideal customer profile and writes a short brief for the rep: score, evidence and a suggested first reply. High-fit leads go to the right rep with the brief attached, low-fit leads get a polite automated answer. Every score links to the evidence that produced it."
+    ],
+    "callout": {
+      "title": "Good leads going cold?",
+      "text": "Book a call and send ten recent leads. We will show how the agent would have scored them.",
+      "cta": "Score My Leads"
+    }
   },
   "workflow": {
     "title": "What the agent does with a new lead",
     "steps": [
-      { "title": "Enrich", "text": "Company size, industry, location and tech stack are added from your enrichment provider." },
-      { "title": "Research", "text": "The agent reads the company website and the lead's message and notes evidence for each ICP criterion." },
-      { "title": "Score and route", "text": "It proposes a fit score and tier, assigns the owner and writes a five-line brief on the CRM record." },
-      { "title": "Draft follow-up", "text": "For good-fit leads it drafts a first reply with a meeting link, which the rep approves or edits." }
+      {
+        "title": "Enrich",
+        "text": "Company size, industry, location and tech stack are added from your enrichment provider."
+      },
+      {
+        "title": "Research",
+        "text": "The agent reads the company website and the lead's message and notes evidence for each ICP criterion."
+      },
+      {
+        "title": "Score and route",
+        "text": "It proposes a fit score and tier, assigns the owner and writes a five-line brief on the CRM record."
+      },
+      {
+        "title": "Draft follow-up",
+        "text": "For good-fit leads it drafts a first reply with a meeting link, which the rep approves or edits."
+      }
     ],
-    "banner": { "text": "Export your last few months of leads and outcomes. We will show you how the agent would have scored them.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Export your last few months of leads and outcomes. We will show you how the agent would have scored them.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Lead Qualification Automation, Step by Step",
     "items": [
-      { "title": "AI SDR Agent for Inbound Research and First Replies", "text": "The agent does the research an SDR would do before replying, then drafts a personal first message for approval. It never invents facts about the prospect and links every claim to a source." },
-      { "title": "Automated Lead Follow Up Until a Meeting or a No", "text": "Good-fit leads that do not book get a short, approved follow-up sequence. Replies are classified as interested, not now, wrong person or unsubscribe, and the CRM is updated accordingly." },
-      { "title": "AI Lead Routing by Fit and Expertise", "text": "Routing considers what the lead needs, not just territory. A healthcare software lead goes to the rep who knows that space, and enterprise leads go to the senior account executive." },
-      { "title": "CRM Lead Enrichment and Deduplication", "text": "Our CRM lead enrichment step fills missing company fields, merges duplicates and links contacts to existing accounts. Reps stop working the same company twice." },
-      { "title": "ICP Rubric and Scoring Model", "text": "We write your ICP as an explicit rubric with weights, test it on past deals and adjust it with your sales lead. You can change weights without redeploying." },
-      { "title": "Disqualification With a Polite Reply", "text": "Poor-fit leads, students and vendors pitching you get tagged and, if you choose, a courteous drafted reply pointing to self-serve resources." }
+      {
+        "title": "AI SDR Agent for Inbound Research and First Replies",
+        "text": "The agent does the research an SDR would do before replying, then drafts a personal first message for approval. It never invents facts about the prospect and links every claim to a source."
+      },
+      {
+        "title": "Automated Lead Follow Up Until a Meeting or a No",
+        "text": "Good-fit leads that do not book get a short, approved follow-up sequence. Replies are classified as interested, not now, wrong person or unsubscribe, and the CRM is updated accordingly."
+      },
+      {
+        "title": "AI Lead Routing by Fit and Expertise",
+        "text": "Routing considers what the lead needs, not just territory. A healthcare software lead goes to the rep who knows that space, and enterprise leads go to the senior account executive."
+      },
+      {
+        "title": "CRM Lead Enrichment and Deduplication",
+        "text": "Our CRM lead enrichment step fills missing company fields, merges duplicates and links contacts to existing accounts. Reps stop working the same company twice."
+      },
+      {
+        "title": "ICP Rubric and Scoring Model",
+        "text": "We write your ICP as an explicit rubric with weights, test it on past deals and adjust it with your sales lead. You can change weights without redeploying."
+      },
+      {
+        "title": "Disqualification With a Polite Reply",
+        "text": "Poor-fit leads, students and vendors pitching you get tagged and, if you choose, a courteous drafted reply pointing to self-serve resources."
+      }
     ]
   },
   "edge": {
     "title": "Why reps trust the scores",
     "items": [
-      { "title": "Evidence on every score", "text": "Each criterion shows the source the agent used, from the website page to the enrichment field." },
-      { "title": "Backtested on your deals", "text": "We compare the agent's scores with real outcomes on your historical leads before launch." },
-      { "title": "Approval on outreach", "text": "Nothing goes to a prospect without a rep confirming it, unless you change that rule." },
-      { "title": "Monitored after launch", "text": "Reps can flag a wrong score in one click, and we review flags with you regularly." }
+      {
+        "title": "Evidence on every score",
+        "text": "Each criterion shows the source the agent used, from the website page to the enrichment field."
+      },
+      {
+        "title": "Backtested on your deals",
+        "text": "We compare the agent's scores with real outcomes on your historical leads before launch."
+      },
+      {
+        "title": "Approval on outreach",
+        "text": "Nothing goes to a prospect without a rep confirming it, unless you change that rule."
+      },
+      {
+        "title": "Monitored after launch",
+        "text": "Reps can flag a wrong score in one click, and we review flags with you regularly."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Review won and lost deals with your sales lead and draft the ICP rubric.", "deliverable": "Written ICP rubric" },
-    { "title": "Backtest", "text": "Score a sample of historical leads and compare with what actually closed.", "deliverable": "Backtest report" },
-    { "title": "Build", "text": "Enrichment, research, scoring, routing and drafting, connected to your CRM in a sandbox.", "deliverable": "Working agent in staging" },
-    { "title": "Shadow mode", "text": "The agent scores live leads without routing, and reps compare its briefs with their own judgment.", "deliverable": "Shadow-mode review and fixes" },
-    { "title": "Launch", "text": "Switch on routing and drafting with monitoring and a monthly rubric review.", "deliverable": "Live agent and runbook" }
+    {
+      "title": "Discovery",
+      "text": "Review won and lost deals with your sales lead and draft the ICP rubric.",
+      "deliverable": "Written ICP rubric"
+    },
+    {
+      "title": "Backtest",
+      "text": "Score a sample of historical leads and compare with what actually closed.",
+      "deliverable": "Backtest report"
+    },
+    {
+      "title": "Build",
+      "text": "Enrichment, research, scoring, routing and drafting, connected to your CRM in a sandbox.",
+      "deliverable": "Working agent in staging"
+    },
+    {
+      "title": "Shadow mode",
+      "text": "The agent scores live leads without routing, and reps compare its briefs with their own judgment.",
+      "deliverable": "Shadow-mode review and fixes"
+    },
+    {
+      "title": "Launch",
+      "text": "Switch on routing and drafting with monitoring and a monthly rubric review.",
+      "deliverable": "Live agent and runbook"
+    }
   ],
   "tech": [
-    { "name": "LangGraph" },
-    { "name": "Claude" },
-    { "name": "OpenAI" },
-    { "name": "Python" },
-    { "name": "HubSpot API" },
-    { "name": "Salesforce API" },
-    { "name": "Apollo API" },
-    { "name": "Clay" },
-    { "name": "PostgreSQL" },
-    { "name": "Slack API" }
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "Salesforce API"
+    },
+    {
+      "name": "Apollo API"
+    },
+    {
+      "name": "Clay"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Slack API"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction and ConTech", "Professional services"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Professional services"
+  ],
   "pricing": {
     "title": "Lead qualification agent pricing",
     "range": "$4,000 to $39,000 per automation",
@@ -93,23 +216,114 @@
       "Enrichment and scoring on one CRM with a simple rubric sits at the lower end. Deep web research, several enrichment providers, multi-language drafting and complex routing sit higher. Enrichment credits and model usage are billed to your own accounts."
     ],
     "factors": [
-      { "title": "Lead volume", "text": "More leads mean more research calls, which affects model and enrichment costs." },
-      { "title": "Research depth", "text": "Reading the company site is quick. Researching news, hiring and tech stack takes more steps." },
-      { "title": "CRM complexity", "text": "Custom objects and strict validation rules add integration work." },
-      { "title": "Drafting", "text": "Outbound drafting needs tone review and evaluation that scoring alone does not." }
+      {
+        "title": "Lead volume",
+        "text": "More leads mean more research calls, which affects model and enrichment costs."
+      },
+      {
+        "title": "Research depth",
+        "text": "Reading the company site is quick. Researching news, hiring and tech stack takes more steps."
+      },
+      {
+        "title": "CRM complexity",
+        "text": "Custom objects and strict validation rules add integration work."
+      },
+      {
+        "title": "Drafting",
+        "text": "Outbound drafting needs tone review and evaluation that scoring alone does not."
+      }
     ]
   },
   "faqs": [
-    { "q": "Will the agent email leads without a person checking?", "a": "No, not by default. Drafts wait for a rep to approve them, and you decide whether any step can send on its own." },
-    { "q": "How do you know the scores are any good?", "a": "We backtest on your historical leads before launch and run a shadow period where reps compare the agent's view with their own. Flags after launch feed into rubric reviews." },
-    { "q": "Which CRMs do you support?", "a": "HubSpot and Salesforce most often, plus Pipedrive and Zoho. Custom CRMs work if they have an API." },
-    { "q": "Where does the enrichment data come from?", "a": "From providers you choose, such as Apollo, Clearbit or Clay, plus public company websites. We do not scrape sources whose terms forbid it." },
-    { "q": "Can it qualify leads from chat or phone, not only forms?", "a": "Yes. Chat transcripts and call notes go through the same research and scoring steps once they reach the CRM." }
+    {
+      "q": "Will the agent email leads without a person checking?",
+      "a": "No, not by default. Drafts wait for a rep to approve them, and you decide whether any step can send on its own."
+    },
+    {
+      "q": "How do you know the scores are any good?",
+      "a": "We backtest on your historical leads before launch and run a shadow period where reps compare the agent's view with their own. Flags after launch feed into rubric reviews."
+    },
+    {
+      "q": "Which CRMs do you support?",
+      "a": "HubSpot and Salesforce most often, plus Pipedrive and Zoho. Custom CRMs work if they have an API."
+    },
+    {
+      "q": "Where does the enrichment data come from?",
+      "a": "From providers you choose, such as Apollo, Clearbit or Clay, plus public company websites. We do not scrape sources whose terms forbid it."
+    },
+    {
+      "q": "Can it qualify leads from chat or phone, not only forms?",
+      "a": "Yes. Chat transcripts and call notes go through the same research and scoring steps once they reach the CRM."
+    }
   ],
-  "relatedSlugs": ["sales-automation", "customer-support-automation", "ai-recruitment-automation"],
+  "relatedSlugs": [
+    "sales-automation",
+    "customer-support-automation",
+    "ai-recruitment-automation"
+  ],
   "finalCta": {
     "title": "Put every inbound lead through the same careful research",
     "text": "Share a sample of past leads and outcomes. We will backtest a scoring rubric and show you the results.",
-    "bullets": ["ICP rubric built from your own deals", "Evidence attached to every score", "Rep approval on all outreach"]
-  }
+    "bullets": [
+      "ICP rubric built from your own deals",
+      "Evidence attached to every score",
+      "Rep approval on all outreach"
+    ]
+  },
+  "matrix": {
+    "title": "Reasoned lead qualification vs form-field scoring",
+    "intro": "Whether the score can be explained to a rep.",
+    "columns": [
+      "On",
+      "Form-field scoring rules",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Inputs",
+        "Only what the visitor typed",
+        "Form plus company research and enrichment"
+      ],
+      [
+        "Score",
+        "Points for job title and company size",
+        "Fit against your profile, reasons listed"
+      ],
+      [
+        "Speed",
+        "Waits for a rep to open the CRM",
+        "Brief ready before the rep sees the lead"
+      ],
+      [
+        "Routing",
+        "Round robin",
+        "Routed by territory, segment or product fit"
+      ],
+      [
+        "Control",
+        "Rules edited by a developer",
+        "You edit the profile and thresholds yourself"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define your ideal customer profile and score past leads against it.",
+      "bestFor": "Teams without a written profile.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the agent, CRM sync and rep review screen to a fixed scope.",
+      "bestFor": "Sales teams with a clear profile and a CRM.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who tune scoring, add data sources and monitor results.",
+      "bestFor": "Teams extending to routing and follow-up.",
+      "featured": false
+    }
+  ]
 }

@@ -15,77 +15,202 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "SQL all the way", "text": "Pipelines, models and AI calls your analysts can read and change." },
-      { "title": "Policies on the data", "text": "Masking and row access rules travel with the table, whatever tool queries it." },
-      { "title": "Credits under watch", "text": "Right-sized warehouses with auto-suspend and resource monitors on every one." }
+      {
+        "title": "SQL all the way",
+        "text": "Pipelines, models and AI calls your analysts can read and change."
+      },
+      {
+        "title": "Policies on the data",
+        "text": "Masking and row access rules travel with the table, whatever tool queries it."
+      },
+      {
+        "title": "Credits under watch",
+        "text": "Right-sized warehouses with auto-suspend and resource monitors on every one."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Ingestion into Snowflake, a dbt project with tests, role-based access with masking policies, and at least one working AI or reporting use case." },
-    { "title": "Who it is for", "text": "SaaS and SMB teams whose reporting has outgrown spreadsheets or a read replica, and who want AI over data already in Snowflake." },
-    { "title": "Timeline", "text": "A first production setup with core sources, models and one use case usually ships in 4 to 10 weeks." },
-    { "title": "Team", "text": "An analytics engineer for dbt and SQL modelling, plus a Python or AI engineer for Snowpark and Cortex work." },
-    { "title": "Ownership", "text": "The Snowflake account, roles, dbt repository and connector accounts are yours. We work under roles you can revoke." },
-    { "title": "Sharing", "text": "We set up Secure Data Sharing when you need to give customers or partners live access to their own slice of data." }
+    {
+      "title": "What you get",
+      "text": "Ingestion into Snowflake, a dbt project with tests, role-based access with masking policies, and at least one working AI or reporting use case."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS and SMB teams whose reporting has outgrown spreadsheets or a read replica, and who want AI over data already in Snowflake."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first production setup with core sources, models and one use case usually ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An analytics engineer for dbt and SQL modelling, plus a Python or AI engineer for Snowpark and Cortex work."
+    },
+    {
+      "title": "Ownership",
+      "text": "The Snowflake account, roles, dbt repository and connector accounts are yours. We work under roles you can revoke."
+    },
+    {
+      "title": "Sharing",
+      "text": "We set up Secure Data Sharing when you need to give customers or partners live access to their own slice of data."
+    }
   ],
   "overview": {
     "title": "Snowflake Integration for Business Reporting and AI",
     "paragraphs": [
       "A typical Snowflake setup we build has three parts. Raw data lands from your app database, CRM, billing and ad platforms through Snowpipe, Fivetran or Airbyte. dbt turns it into tested tables such as accounts, subscriptions and usage. Roles map to real teams, so finance sees revenue and support sees tickets without anyone sharing a login. Time Travel and zero-copy clones give you safe ways to test changes against production data.",
-      "On Snowflake vs alternatives: it is strong when the work is mostly SQL, concurrency is high and you want very little infrastructure to manage. Databricks is often the better fit for heavy Spark processing or training models next to the data. A single PostgreSQL instance can be enough for smaller teams. We compare cost and effort for your workloads before recommending a move."
-    ]
+      "On Snowflake vs alternatives: it is strong when the work is mostly SQL, concurrency is high and you want very little infrastructure to manage. Databricks is often the better fit for heavy Spark processing or training models next to the data. A single PostgreSQL instance can be enough for smaller teams. We compare cost and effort for your workloads before recommending a move.",
+      "The Snowflake bill is where most first projects go wrong: a warehouse left running, a model that rebuilds every table nightly, a dashboard that scans a year of history on each refresh. We design the account with that in mind. Separate warehouses for loading, transforming and BI, auto-suspend tuned to usage, incremental dbt models, resource monitors with credit limits, and masking and row access policies on the tables that hold personal data. Analysts get fast SQL, and finance gets a number they can predict."
+    ],
+    "callout": {
+      "title": "Snowflake credits climbing faster than usage?",
+      "text": "Book a call and we will look at warehouse sizing, schedules and query patterns with you.",
+      "cta": "Review your credits"
+    }
   },
   "workflow": {
     "title": "How a Snowflake Build Comes Together",
     "steps": [
-      { "title": "Account design", "text": "Databases, schemas, roles and warehouses are planned around teams and workloads." },
-      { "title": "Load and model", "text": "Sources land in raw schemas and dbt models build tested marts on a schedule." },
-      { "title": "Protect", "text": "Tags, masking policies and row access policies are applied to sensitive columns and tenants." },
-      { "title": "Use", "text": "Dashboards, Cortex AI features or data shares go live on the governed marts." }
+      {
+        "title": "Account design",
+        "text": "Databases, schemas, roles and warehouses are planned around teams and workloads."
+      },
+      {
+        "title": "Load and model",
+        "text": "Sources land in raw schemas and dbt models build tested marts on a schedule."
+      },
+      {
+        "title": "Protect",
+        "text": "Tags, masking policies and row access policies are applied to sensitive columns and tenants."
+      },
+      {
+        "title": "Use",
+        "text": "Dashboards, Cortex AI features or data shares go live on the governed marts."
+      }
     ],
-    "banner": { "text": "Credits climbing every month with no clear reason? We start with a warehouse and query review.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Credits climbing every month with no clear reason? We start with a warehouse and query review.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Snowflake AI Agents, Search and Text-to-SQL",
     "items": [
-      { "title": "Snowflake Use Cases for SaaS and SMB Teams", "text": "Customer usage and churn reporting, finance close data from billing and accounting tools, support ticket summaries with Cortex functions, and per-customer analytics shared through Secure Data Sharing." },
-      { "title": "Cortex Search and Cortex Analyst", "text": "Cortex Search answers questions over documents and long text columns, while Cortex Analyst turns plain questions into SQL against a semantic model we define. Both run inside your Snowflake account." },
-      { "title": "Agents That Query Governed Tables", "text": "Agents call Cortex or an external model, query marts through roles with limited grants, and pause for human approval before any write to your CRM or billing tool." },
-      { "title": "Snowflake Consulting Cost and Credit Tuning", "text": "We review query history and warehouse metering, then right-size warehouses, set auto-suspend, add resource monitors and fix the handful of queries that burn most of the credits." },
-      { "title": "Snowflake Data Privacy Policies", "text": "Object tagging for sensitive data, dynamic masking policies, row access policies for multi-tenant tables, network policies and access history review. The compliance scope is agreed in writing for each project." },
-      { "title": "Snowpark and Streamlit Apps", "text": "Python transformations and small internal apps that run inside Snowflake, so data does not need to be exported to a separate server to be used." }
+      {
+        "title": "Snowflake Use Cases for SaaS and SMB Teams",
+        "text": "Customer usage and churn reporting, finance close data from billing and accounting tools, support ticket summaries with Cortex functions, and per-customer analytics shared through Secure Data Sharing."
+      },
+      {
+        "title": "Cortex Search and Cortex Analyst",
+        "text": "Cortex Search answers questions over documents and long text columns, while Cortex Analyst turns plain questions into SQL against a semantic model we define. Both run inside your Snowflake account."
+      },
+      {
+        "title": "Agents That Query Governed Tables",
+        "text": "Agents call Cortex or an external model, query marts through roles with limited grants, and pause for human approval before any write to your CRM or billing tool."
+      },
+      {
+        "title": "Snowflake Consulting Cost and Credit Tuning",
+        "text": "We review query history and warehouse metering, then right-size warehouses, set auto-suspend, add resource monitors and fix the handful of queries that burn most of the credits."
+      },
+      {
+        "title": "Snowflake Data Privacy Policies",
+        "text": "Object tagging for sensitive data, dynamic masking policies, row access policies for multi-tenant tables, network policies and access history review. The compliance scope is agreed in writing for each project."
+      },
+      {
+        "title": "Snowpark and Streamlit Apps",
+        "text": "Python transformations and small internal apps that run inside Snowflake, so data does not need to be exported to a separate server to be used."
+      }
     ]
   },
   "edge": {
     "title": "Why Teams Bring Us In on Snowflake",
     "items": [
-      { "title": "dbt with tests", "text": "Every model ships with tests and docs, and runs in CI against a cloned database before production." },
-      { "title": "Multi-tenant aware", "text": "We design row access patterns for SaaS products that serve many customers from shared tables." },
-      { "title": "Measured AI", "text": "Cortex and agent features are scored on evaluation questions before release and monitored after." },
-      { "title": "Cost as a feature", "text": "Resource monitors and a credit dashboard ship with the build, not as an afterthought." }
+      {
+        "title": "dbt with tests",
+        "text": "Every model ships with tests and docs, and runs in CI against a cloned database before production."
+      },
+      {
+        "title": "Multi-tenant aware",
+        "text": "We design row access patterns for SaaS products that serve many customers from shared tables."
+      },
+      {
+        "title": "Measured AI",
+        "text": "Cortex and agent features are scored on evaluation questions before release and monitored after."
+      },
+      {
+        "title": "Cost as a feature",
+        "text": "Resource monitors and a credit dashboard ship with the build, not as an afterthought."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We review sources, users, current reports and any existing Snowflake account and spend.", "deliverable": "Architecture, role design and fixed estimate" },
-    { "title": "Setup", "text": "Databases, roles, warehouses, network policies and Terraform are put in place.", "deliverable": "Account configured as code" },
-    { "title": "Ingestion and models", "text": "Connectors and Snowpipe load raw data, and dbt builds tested marts with weekly demos.", "deliverable": "Production marts with documentation" },
-    { "title": "Use case", "text": "We build the dashboard, data share or Cortex feature agreed in discovery and evaluate it.", "deliverable": "Live use case and evaluation notes" },
-    { "title": "Support", "text": "Credit monitoring, model maintenance and new sources are handled under a support plan.", "deliverable": "Runbook and support schedule" }
+    {
+      "title": "Discovery",
+      "text": "We review sources, users, current reports and any existing Snowflake account and spend.",
+      "deliverable": "Architecture, role design and fixed estimate"
+    },
+    {
+      "title": "Setup",
+      "text": "Databases, roles, warehouses, network policies and Terraform are put in place.",
+      "deliverable": "Account configured as code"
+    },
+    {
+      "title": "Ingestion and models",
+      "text": "Connectors and Snowpipe load raw data, and dbt builds tested marts with weekly demos.",
+      "deliverable": "Production marts with documentation"
+    },
+    {
+      "title": "Use case",
+      "text": "We build the dashboard, data share or Cortex feature agreed in discovery and evaluate it.",
+      "deliverable": "Live use case and evaluation notes"
+    },
+    {
+      "title": "Support",
+      "text": "Credit monitoring, model maintenance and new sources are handled under a support plan.",
+      "deliverable": "Runbook and support schedule"
+    }
   ],
   "tech": [
-    { "name": "Snowflake" },
-    { "name": "Snowflake Cortex" },
-    { "name": "Snowpark" },
-    { "name": "Snowpipe" },
-    { "name": "dbt" },
-    { "name": "Fivetran" },
-    { "name": "Airbyte" },
-    { "name": "Terraform" },
-    { "name": "Streamlit" },
-    { "name": "Python" },
-    { "name": "Metabase" }
+    {
+      "name": "Snowflake"
+    },
+    {
+      "name": "Snowflake Cortex"
+    },
+    {
+      "name": "Snowpark"
+    },
+    {
+      "name": "Snowpipe"
+    },
+    {
+      "name": "dbt"
+    },
+    {
+      "name": "Fivetran"
+    },
+    {
+      "name": "Airbyte"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "Streamlit"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Metabase"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction", "Ecommerce"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Ecommerce"
+  ],
   "pricing": {
     "title": "What Drives the Cost of Snowflake Work",
     "range": "",
@@ -94,23 +219,120 @@
       "The discovery fee is credited to the build. For running costs, we estimate credits per warehouse from your expected query load and show how auto-suspend and sizing change the number."
     ],
     "factors": [
-      { "title": "Sources and volume", "text": "More systems and higher change rates mean more connector work and more compute." },
-      { "title": "Modelling complexity", "text": "Subscription revenue, multi-currency and account hierarchies take longer to get right." },
-      { "title": "Access rules", "text": "Per-tenant row access and many masked columns need careful design and testing." },
-      { "title": "AI features", "text": "Cortex calls are billed by usage, so volume of documents and questions affects cost." }
+      {
+        "title": "Sources and volume",
+        "text": "More systems and higher change rates mean more connector work and more compute."
+      },
+      {
+        "title": "Modelling complexity",
+        "text": "Subscription revenue, multi-currency and account hierarchies take longer to get right."
+      },
+      {
+        "title": "Access rules",
+        "text": "Per-tenant row access and many masked columns need careful design and testing."
+      },
+      {
+        "title": "AI features",
+        "text": "Cortex calls are billed by usage, so volume of documents and questions affects cost."
+      }
     ]
   },
   "faqs": [
-    { "q": "Is Snowflake overkill for a small team?", "a": "It can be. If you have a few sources and modest data, PostgreSQL may do the job for less, and we will tell you so. Snowflake pays off when many people query a lot of data at once." },
-    { "q": "Can we use Claude or GPT with data in Snowflake?", "a": "Yes. Cortex offers a set of hosted models inside Snowflake, and we can also call external APIs from your app with only the data a query returns. We compare both on quality and data handling." },
-    { "q": "How do you stop one customer seeing another's data?", "a": "Row access policies filter rows by the querying role or a mapping table, so the rule applies regardless of the tool used. We test it with dedicated test roles per tenant." },
-    { "q": "Do you work with an existing dbt project?", "a": "Yes. We review it, add missing tests and fix slow models before adding new ones." },
-    { "q": "Why is our Snowflake bill so high?", "a": "Usually a few warehouses that never suspend, oversized warehouses for small queries, or dashboards refreshing too often. Query history shows which, and we fix those first." }
+    {
+      "q": "Is Snowflake overkill for a small team?",
+      "a": "It can be. If you have a few sources and modest data, PostgreSQL may do the job for less, and we will tell you so. Snowflake pays off when many people query a lot of data at once."
+    },
+    {
+      "q": "Can we use Claude or GPT with data in Snowflake?",
+      "a": "Yes. Cortex offers a set of hosted models inside Snowflake, and we can also call external APIs from your app with only the data a query returns. We compare both on quality and data handling."
+    },
+    {
+      "q": "How do you stop one customer seeing another's data?",
+      "a": "Row access policies filter rows by the querying role or a mapping table, so the rule applies regardless of the tool used. We test it with dedicated test roles per tenant."
+    },
+    {
+      "q": "Do you work with an existing dbt project?",
+      "a": "Yes. We review it, add missing tests and fix slow models before adding new ones."
+    },
+    {
+      "q": "Why is our Snowflake bill so high?",
+      "a": "Usually a few warehouses that never suspend, oversized warehouses for small queries, or dashboards refreshing too often. Query history shows which, and we fix those first."
+    }
   ],
-  "relatedSlugs": ["databricks-consulting-services", "data-integration-services", "llmops-services", "workflow-automation-platform"],
+  "relatedSlugs": [
+    "databricks-consulting-services",
+    "data-integration-services",
+    "llmops-services",
+    "workflow-automation-platform"
+  ],
   "finalCta": {
     "title": "Get Snowflake Answering the Questions You Bought It For",
     "text": "Tell us your sources, your users and the questions they keep asking. We will propose a build with a fixed estimate.",
-    "bullets": ["Tested dbt models and clear roles", "Masking and row access on sensitive data", "Credit monitors on every warehouse"]
-  }
+    "bullets": [
+      "Tested dbt models and clear roles",
+      "Masking and row access on sensitive data",
+      "Credit monitors on every warehouse"
+    ]
+  },
+  "matrix": {
+    "title": "Snowflake setup: default account vs designed account",
+    "intro": "Compare an account that grew organically with one planned around cost and governance.",
+    "columns": [
+      "On",
+      "Default configuration",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Warehouses",
+        "One large warehouse shared by every workload.",
+        "Separate sized warehouses for load, transform and BI."
+      ],
+      [
+        "Transformations",
+        "Full rebuilds on a fixed schedule.",
+        "Incremental dbt models with tests on key tables."
+      ],
+      [
+        "Cost guardrails",
+        "Found on the monthly invoice.",
+        "Resource monitors and auto-suspend tuned to actual use."
+      ],
+      [
+        "Sensitive data",
+        "Broad role access to raw tables.",
+        "Masking and row access policies on protected columns."
+      ],
+      [
+        "Ingestion",
+        "Ad hoc scripts loading files.",
+        "Snowpipe or managed connectors with load monitoring."
+      ],
+      [
+        "Handover",
+        "Knowledge sits with one analyst.",
+        "Documented models, lineage and runbooks in your repo."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Snowflake review",
+      "text": "A short review of cost, modelling and access, ending in a remediation plan and fixed estimate.",
+      "bestFor": "Teams with a live account and a rising bill.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope Snowflake build",
+      "text": "Ingestion, dbt models, governance policies and BI feeds built to agreed milestones.",
+      "bestFor": "New warehouse projects with defined sources.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated analytics engineer",
+      "text": "An engineer maintaining models and pipelines on your board from $23 per hour.",
+      "bestFor": "Teams adding sources and metrics every month.",
+      "featured": false
+    }
+  ]
 }

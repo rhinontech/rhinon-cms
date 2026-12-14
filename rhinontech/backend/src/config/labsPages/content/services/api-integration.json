@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most integrations work on day one. The trouble starts months later, when a vendor changes a field, a token expires over a weekend, or two systems update the same customer at once. Silent failures are the expensive kind, because nobody notices until the month-end close does not match. We design for those days: idempotent writes, retries with backoff, dead-letter queues, and an alert to a named person.",
       "Before writing a connector, we decide which system owns each piece of data. The CRM might own the customer, the ERP owns the item master and prices, and the accounting system owns payments. That ownership map settles most conflicts before they happen and makes the rest easy to explain to your finance team.",
-      "Your api integration cost depends mainly on how many systems are involved, the quality of their APIs, and how much historical data needs to be backfilled. A modern REST API with webhooks is quicker to connect than an on-premise ERP that only exports CSV files at night. We quote each flow separately, so you can fund the most painful one first."
-    ]
+      "Your api integration cost depends mainly on how many systems are involved, the quality of their APIs, and how much historical data needs to be backfilled. A modern REST API with webhooks is quicker to connect than an on-premise ERP that only exports CSV files at night. We quote each flow separately, so you can fund the most painful one first.",
+      "Most integrations work on day one. Months later a vendor renames a field, a token expires over a weekend or two systems update the same customer record, and finance finds the mismatch at month end. We build ERP and API integrations with queues, retries, idempotent writes, a dead-letter list and a dashboard showing what synced and what failed. Field mappings are documented, so the next person can change one without breaking five others."
+    ],
+    "callout": {
+      "title": "Syncs failing without anyone noticing?",
+      "text": "Book a call and name the two systems; we will outline the integration.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How an Order Moves Once Systems Are Connected",
@@ -277,5 +283,66 @@
       "Reconciliation reports so finance can trust the sync",
       "You own the code, hosting and credentials"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Point-to-point scripts vs an engineered integration layer",
+    "intro": "Direct scripts connect systems quickly; this shows how a managed integration layer differs.",
+    "columns": [
+      "On",
+      "Point-to-point scripts",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Developer time whenever something breaks",
+        "Fixed build price with monitoring included"
+      ],
+      [
+        "Failures",
+        "Silent until someone complains",
+        "Retries, dead-letter queue and alerts"
+      ],
+      [
+        "Duplicates",
+        "Records created twice on retry",
+        "Idempotent writes keyed per record"
+      ],
+      [
+        "Mapping",
+        "Logic buried in script code",
+        "Documented field mappings you can read"
+      ],
+      [
+        "Visibility",
+        "Server logs only",
+        "Sync dashboard of successes and failures"
+      ],
+      [
+        "Ownership",
+        "Scripts on one person's machine",
+        "Repos and infrastructure in your accounts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Integration discovery",
+      "text": "A 2 or 4 week workshop mapping systems, fields and failure cases, with a fixed estimate.",
+      "bestFor": "Teams unsure of the integration scope",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price integration build",
+      "text": "Connectors, queues, mappings and dashboard delivered in milestones.",
+      "bestFor": "Two or three systems with clear data flows",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Integration engineers from $23 per hour for new connectors.",
+      "bestFor": "Companies adding systems regularly",
+      "featured": false
+    }
+  ]
 }

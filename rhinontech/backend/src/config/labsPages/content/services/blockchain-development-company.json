@@ -59,8 +59,14 @@
     "title": "A Blockchain App Development Company That Writes the Boring Parts Too",
     "paragraphs": [
       "The contract is often the smallest part of the system. Users still need sign-in, a wallet that does not scare them, gas sponsorship or a relayer, a way to see their transaction history, and support staff who can answer questions. As a blockchain app development company we build the whole thing: the contract, the indexer that turns events into queryable tables, the API, and the screens.",
-      "We are a blockchain development agency in India working with founders in the US, UK and UAE. Blockchain development outsourcing works when the spec is written down: contract invariants, roles, upgrade policy and what happens if a key is lost. We write that spec in discovery so the code, the tests and the auditor all check against the same document."
-    ]
+      "We are a blockchain development agency in India working with founders in the US, UK and UAE. Blockchain development outsourcing works when the spec is written down: contract invariants, roles, upgrade policy and what happens if a key is lost. We write that spec in discovery so the code, the tests and the auditor all check against the same document.",
+      "The contract is often the smallest part of a blockchain product. Users still need sign-in, a wallet that does not scare them, gas handling, a way to read chain data and an admin tool. Without a clear reason for a chain, you carry audit costs and slow releases for no gain. We begin by testing whether a database would do. If a chain is justified, we write the contracts, tests and indexers, and build the app around them. An independent audit is recommended before mainnet launch."
+    ],
+    "callout": {
+      "title": "Not sure you need a blockchain?",
+      "text": "Book a call and describe the product; we will tell you honestly if a database is enough.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "From Idea to Mainnet",
@@ -269,5 +275,66 @@
       "Test-first contracts ready for audit",
       "Keys and code handed over to you"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Contract-only freelancer vs a full blockchain product build",
+    "intro": "Many hires stop at the smart contract; this compares that with building everything around it.",
+    "columns": [
+      "On",
+      "Contract-only developer",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hourly for the contract, then new bills for the rest",
+        "Fixed price covering contracts, app and indexing"
+      ],
+      [
+        "Need for a chain",
+        "Assumed from the start",
+        "Tested first against a plain database"
+      ],
+      [
+        "Wallets and sign-in",
+        "Left for your team",
+        "Wallet connect, email sign-in and gas handling built"
+      ],
+      [
+        "Chain data",
+        "Slow direct node queries",
+        "Indexer feeding a fast API"
+      ],
+      [
+        "Testing",
+        "A few unit tests",
+        "Contract tests on a local fork before deployment"
+      ],
+      [
+        "Security",
+        "Audit left out",
+        "Independent audit recommended before launch"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Chain feasibility",
+      "text": "A 2 or 4 week workshop testing whether you need a chain, ending in a fixed estimate.",
+      "bestFor": "Teams unsure a blockchain fits",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price product build",
+      "text": "Contracts, indexer, app and admin tools delivered in milestones.",
+      "bestFor": "A defined on-chain use case",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Solidity and full-stack engineers from $23 per hour.",
+      "bestFor": "Live protocols adding features",
+      "featured": false
+    }
+  ]
 }

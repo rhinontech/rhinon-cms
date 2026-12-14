@@ -59,8 +59,14 @@
     "title": "OpenAI Integration for Business: Where It Fits Best",
     "paragraphs": [
       "OpenAI is the practical default when one feature needs several capabilities at once. A support assistant might transcribe a call, search your help center with embeddings, extract a structured case record and draft a reply. With OpenAI that is one vendor, one bill and one set of SDKs. Structured Outputs are a real strength for extraction work: you define a JSON Schema and the response conforms to it, which removes a whole class of parsing bugs in invoice, form and email processing.",
-      "On OpenAI vs alternatives: Claude often handles very long documents and long tool-calling chains well, Gemini is strong with video and large mixed-media inputs, and open-weight models suit strict on-premise needs. If your company runs on Azure, Azure OpenAI gives you similar models inside your Azure tenant. We benchmark the candidates on twenty or thirty of your real tasks and pick on quality, latency and cost per task, then keep the code portable."
-    ]
+      "On OpenAI vs alternatives: Claude often handles very long documents and long tool-calling chains well, Gemini is strong with video and large mixed-media inputs, and open-weight models suit strict on-premise needs. If your company runs on Azure, Azure OpenAI gives you similar models inside your Azure tenant. We benchmark the candidates on twenty or thirty of your real tasks and pick on quality, latency and cost per task, then keep the code portable.",
+      "Teams often start with one chat prompt, then add transcription, then search, then extraction, and end up with four loosely tied scripts. A failed step gets noticed by a customer. We build on OpenAI as one pipeline: speech to text, retrieval, structured extraction and, where it helps, a voice reply, all with schemas, retries and logs. Actions that change data pause for confirmation. You see token spend per step, so the cost of each feature is not a surprise."
+    ],
+    "callout": {
+      "title": "Prototype scripts need to become a product?",
+      "text": "Book a call and we will map your steps into one reliable pipeline.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How an OpenAI Feature Moves From Idea to Production",
@@ -270,5 +276,66 @@
       "Monthly cost forecast before the build",
       "NDA signed before we look at anything"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Stitching OpenAI scripts together vs one engineered pipeline",
+    "intro": "This shows how loosely connected scripts differ from a single designed OpenAI pipeline.",
+    "columns": [
+      "On",
+      "Loose scripts",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Surprise token bills per feature",
+        "Cost per step measured and reported weekly"
+      ],
+      [
+        "Output",
+        "Free text parsed with regexes",
+        "Schema-validated structured output"
+      ],
+      [
+        "Actions",
+        "Model writes straight to systems",
+        "Confirmation step before important writes"
+      ],
+      [
+        "Failures",
+        "Silent errors until a user complains",
+        "Retries, alerts and per-run logs"
+      ],
+      [
+        "Quality",
+        "Judged by feel",
+        "Evaluation set before launch, monitoring after"
+      ],
+      [
+        "Ownership",
+        "Personal API keys in a repo",
+        "Your org account, keys and prompts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "OpenAI discovery",
+      "text": "A 2 or 4 week workshop on use cases, data flow and cost, with a fixed estimate.",
+      "bestFor": "Teams choosing between models and approaches",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price pipeline build",
+      "text": "Agents, extraction or voice features delivered in milestones with weekly staging demos.",
+      "bestFor": "A defined feature set on OpenAI",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour for ongoing features and tuning.",
+      "bestFor": "Products with a steady AI roadmap",
+      "featured": false
+    }
+  ]
 }

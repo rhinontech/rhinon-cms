@@ -1,6 +1,6 @@
+import LabsPageTemplate from "@/components/labs/LabsPageTemplate";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import IndustryPageTemplate from "@/components/IndustryPageTemplate";
 import { fetchIndustryPage } from "@/lib/servicePages";
 
 export const revalidate = 60;
@@ -20,5 +20,5 @@ export default async function IndustrySlugPage({ params }: { params: Promise<{ s
   const { slug } = await params;
   const data = await fetchIndustryPage(slug);
   if (!data) notFound();
-  return <IndustryPageTemplate s={data.industry} shared={data.shared} />;
+  return <LabsPageTemplate page={data.industry} shared={data.shared} family="industries" />;
 }

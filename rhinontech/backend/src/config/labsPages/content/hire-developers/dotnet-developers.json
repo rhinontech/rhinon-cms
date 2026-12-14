@@ -59,8 +59,14 @@
     "title": "Dedicated .NET Developers Who Ship in Your Codebase",
     "paragraphs": [
       "In week one a dedicated .NET developer clones your solution, gets the build and tests running locally, reads the EF Core migrations to learn your data model, and picks up a small ticket so the first pull request lands early. By week two they are working on real backlog items: an API endpoint, a background job in a hosted service, or a query that needs fixing in a slow LINQ chain.",
-      "Teams compare .NET developers vs freelancers mostly on continuity. A freelancer may juggle clients and disappear mid-migration. Our developers work full days on your product, sit in your Slack or Teams, and are covered by a replacement guarantee. You also get a contract that assigns all IP to you from the first commit. Buyers searching for the best .NET developers solutions usually want exactly that: one engineer, accountable, in their repo."
-    ]
+      "Teams compare .NET developers vs freelancers mostly on continuity. A freelancer may juggle clients and disappear mid-migration. Our developers work full days on your product, sit in your Slack or Teams, and are covered by a replacement guarantee. You also get a contract that assigns all IP to you from the first commit. Buyers searching for the best .NET developers solutions usually want exactly that: one engineer, accountable, in their repo.",
+      "Many .NET systems are ten years old, run the business, and have nobody left who understands them. Hiring a developer who only knows new greenfield templates is risky, because the real work is reading a large ASP.NET codebase, finding the unsafe EF Core query and moving it to .NET 8 without a day of downtime. Our .NET developers for hire are vetted on C#, ASP.NET Core, EF Core, SQL Server and Azure, and start with a codebase tour and a first pull request."
+    ],
+    "callout": {
+      "title": "Legacy .NET app needs hands?",
+      "text": "Book a call and describe your solution; we will match a .NET developer who has handled similar upgrades.",
+      "cta": "Match a .NET developer"
+    }
   },
   "workflow": {
     "title": "How Hiring Works",
@@ -282,6 +288,47 @@
       "From $23 per hour, no minimum",
       "US and UK hours overlap",
       "Free replacement guarantee"
+    ]
+  },
+  "matrix": {
+    "title": "Hire .NET Developers: Local Recruiter, Consultancy or Rhinon Labs",
+    "intro": "Rate, speed and risk differ a lot between these routes; this lays out the practical differences.",
+    "columns": [
+      "On",
+      "Local recruiter or consultancy",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Salary plus fees, or day rates with long minimums",
+        "Rate from $23 per hour, no minimum commitment"
+      ],
+      [
+        "Vetting",
+        "CV screens and a general interview",
+        "C#, ASP.NET Core, EF Core and SQL tests, then a code review"
+      ],
+      [
+        "Time to start",
+        "Weeks of notice periods",
+        "Interview a vetted developer within days"
+      ],
+      [
+        "Replacement",
+        "Rehire cost if they quit",
+        "Free replacement guarantee"
+      ],
+      [
+        "Overlap",
+        "Local hours only",
+        "US and UK overlap agreed before the first day"
+      ],
+      [
+        "Ownership",
+        "Knowledge stays with the person",
+        "You own code, repos and cloud accounts, with handover notes kept current"
+      ]
     ]
   }
 }

@@ -15,79 +15,210 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "One job per automation", "text": "Each build targets a named task with a clear input, output and owner." },
-      { "title": "People confirm the writes", "text": "Approval gates sit before payments, CRM updates, emails to customers and other changes that matter." },
-      { "title": "Tested before launch", "text": "An evaluation set of real examples is run before go-live, and outputs are monitored after." }
+      {
+        "title": "One job per automation",
+        "text": "Each build targets a named task with a clear input, output and owner."
+      },
+      {
+        "title": "People confirm the writes",
+        "text": "Approval gates sit before payments, CRM updates, emails to customers and other changes that matter."
+      },
+      {
+        "title": "Tested before launch",
+        "text": "An evaluation set of real examples is run before go-live, and outputs are monitored after."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A running automation in your environment, with its prompts, evaluation set, approval screens, logs and a runbook for your team." },
-    { "title": "Who it is for", "text": "Ops, finance, sales and support leads at SMBs and SaaS companies who want an ai automation development company to take a repeated task off their team's plate." },
-    { "title": "Timeline", "text": "A single automation usually goes from scoping to a supervised pilot in a few weeks. Agents that touch several systems take longer." },
-    { "title": "Team", "text": "An AI engineer and a backend engineer from our India-based team, with a product lead who owns the scope and the evaluation set." },
-    { "title": "Ownership", "text": "You own the code, prompts, evaluation data and cloud accounts. Model API keys are yours, billed to you directly." },
-    { "title": "Models", "text": "We build on Claude, OpenAI and Gemini, chosen per task on accuracy, latency and cost, using LangChain, LangGraph or LlamaIndex where they help." }
+    {
+      "title": "What you get",
+      "text": "A running automation in your environment, with its prompts, evaluation set, approval screens, logs and a runbook for your team."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Ops, finance, sales and support leads at SMBs and SaaS companies who want an ai automation development company to take a repeated task off their team's plate."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single automation usually goes from scoping to a supervised pilot in a few weeks. Agents that touch several systems take longer."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer and a backend engineer from our India-based team, with a product lead who owns the scope and the evaluation set."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, evaluation data and cloud accounts. Model API keys are yours, billed to you directly."
+    },
+    {
+      "title": "Models",
+      "text": "We build on Claude, OpenAI and Gemini, chosen per task on accuracy, latency and cost, using LangChain, LangGraph or LlamaIndex where they help."
+    }
   ],
   "overview": {
     "title": "An AI and Workflow Automation Company That Starts With the Task",
     "paragraphs": [
       "Most AI projects stall because they start with the model instead of the work. We start by sitting with the person who does the task today. What arrives, from where, in what format? Which decisions do they make, and which ones are judgment calls? Where does the result get written? That gives us the inputs, the rules, the edge cases and the system of record before we write a prompt.",
-      "Then we decide what needs AI and what does not. A lot of what people call AI is plain workflow: move a row, send an email, update a status. We build that with code or with n8n, Make or Zapier where they fit, and save the model for reading unstructured text, classifying, extracting and drafting. Combining ai agents and workflow automation this way keeps cost down and makes failures easier to trace."
-    ]
+      "Then we decide what needs AI and what does not. A lot of what people call AI is plain workflow: move a row, send an email, update a status. We build that with code or with n8n, Make or Zapier where they fit, and save the model for reading unstructured text, classifying, extracting and drafting. Combining ai agents and workflow automation this way keeps cost down and makes failures easier to trace.",
+      "The question buyers should ask about AI automation is not which model it uses but what happens when it is wrong. A system that reads invoices and posts them straight to the ledger is a risk. One that extracts the fields, shows the biller the original PDF beside them, and posts only after a click is a tool. We build the second kind. Each automation has a defined input, a set of actions it may take, a confidence threshold below which it asks a person, and a log you can search. Scope and price are set per use case."
+    ],
+    "callout": {
+      "title": "Which task should you automate first?",
+      "text": "Book a call and describe the task; we will say whether it suits automation and what it would take.",
+      "cta": "Scope one task"
+    }
   },
   "workflow": {
     "title": "What an Automation Looks Like Once It Is Running",
     "steps": [
-      { "title": "Trigger", "text": "An email lands, a form is submitted, a file hits a folder or a record changes in your CRM." },
-      { "title": "Read and decide", "text": "The model extracts fields, classifies the item and proposes an action, with its reasoning logged." },
-      { "title": "Approval gate", "text": "A person reviews the proposed write in a simple queue and approves, edits or rejects it." },
-      { "title": "Write and record", "text": "The approved action is written to your system, and the full trail is stored for audit and evaluation." }
+      {
+        "title": "Trigger",
+        "text": "An email lands, a form is submitted, a file hits a folder or a record changes in your CRM."
+      },
+      {
+        "title": "Read and decide",
+        "text": "The model extracts fields, classifies the item and proposes an action, with its reasoning logged."
+      },
+      {
+        "title": "Approval gate",
+        "text": "A person reviews the proposed write in a simple queue and approves, edits or rejects it."
+      },
+      {
+        "title": "Write and record",
+        "text": "The approved action is written to your system, and the full trail is stored for audit and evaluation."
+      }
     ],
-    "banner": { "text": "Bring one task your team does more than twenty times a week. We will tell you whether it is worth automating and roughly what it costs.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Bring one task your team does more than twenty times a week. We will tell you whether it is worth automating and roughly what it costs.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Automation and AI Software Services We Build",
     "items": [
-      { "title": "AI Powered Automation Services for Documents", "text": "Invoices, purchase orders, contracts and intake forms are read, fields are extracted into a structured record, and low-confidence fields are flagged for a person to check before anything is posted." },
-      { "title": "Business AI Automation for Sales and Support", "text": "Inbound leads are enriched and scored, support tickets are tagged and routed, and draft replies are prepared for an agent to send. Your CRM and helpdesk stay the system of record." },
-      { "title": "AI Automation Consulting and Use-Case Scoping", "text": "If you have a list of ideas and no clear first project, we rank them by volume, error cost and data availability, and write a scope for the one worth doing first." },
-      { "title": "AI Agents That Act Across Systems", "text": "Multi-step agents built with LangGraph that look up records, call your APIs and complete a task, pausing for approval at each write that matters." },
-      { "title": "Retrieval Over Your Own Knowledge", "text": "Search and question answering over your docs, tickets and SOPs, using PostgreSQL with pgvector, with answers that cite the source passage." },
-      { "title": "Rule-Based Workflow Automation", "text": "Where no AI is needed, we build plain automations in code or in n8n, Make or Zapier, with error alerts and retries so failures do not go unnoticed." }
+      {
+        "title": "AI Powered Automation Services for Documents",
+        "text": "Invoices, purchase orders, contracts and intake forms are read, fields are extracted into a structured record, and low-confidence fields are flagged for a person to check before anything is posted."
+      },
+      {
+        "title": "Business AI Automation for Sales and Support",
+        "text": "Inbound leads are enriched and scored, support tickets are tagged and routed, and draft replies are prepared for an agent to send. Your CRM and helpdesk stay the system of record."
+      },
+      {
+        "title": "AI Automation Consulting and Use-Case Scoping",
+        "text": "If you have a list of ideas and no clear first project, we rank them by volume, error cost and data availability, and write a scope for the one worth doing first."
+      },
+      {
+        "title": "AI Agents That Act Across Systems",
+        "text": "Multi-step agents built with LangGraph that look up records, call your APIs and complete a task, pausing for approval at each write that matters."
+      },
+      {
+        "title": "Retrieval Over Your Own Knowledge",
+        "text": "Search and question answering over your docs, tickets and SOPs, using PostgreSQL with pgvector, with answers that cite the source passage."
+      },
+      {
+        "title": "Rule-Based Workflow Automation",
+        "text": "Where no AI is needed, we build plain automations in code or in n8n, Make or Zapier, with error alerts and retries so failures do not go unnoticed."
+      }
     ]
   },
   "edge": {
     "title": "How We Keep AI Automation Safe to Run",
     "items": [
-      { "title": "Approval gates by default", "text": "Anything that sends money, emails a customer or changes a record of truth waits for a person until you decide otherwise." },
-      { "title": "Everything is logged", "text": "Inputs, model outputs, approvals and final writes are stored so you can trace any result." },
-      { "title": "Evaluation before launch", "text": "We build a test set from your real examples and measure the automation against it before go-live." },
-      { "title": "Monitored after launch", "text": "Outputs are sampled and reviewed, and drift or new failure patterns get added to the evaluation set." },
-      { "title": "No model lock-in", "text": "Prompts and pipelines are written so the model can be swapped when pricing or quality changes." }
+      {
+        "title": "Approval gates by default",
+        "text": "Anything that sends money, emails a customer or changes a record of truth waits for a person until you decide otherwise."
+      },
+      {
+        "title": "Everything is logged",
+        "text": "Inputs, model outputs, approvals and final writes are stored so you can trace any result."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "We build a test set from your real examples and measure the automation against it before go-live."
+      },
+      {
+        "title": "Monitored after launch",
+        "text": "Outputs are sampled and reviewed, and drift or new failure patterns get added to the evaluation set."
+      },
+      {
+        "title": "No model lock-in",
+        "text": "Prompts and pipelines are written so the model can be swapped when pricing or quality changes."
+      }
     ]
   },
   "process": [
-    { "title": "Task audit", "text": "We watch the task being done, collect sample inputs and note every decision and exception.", "deliverable": "Task map with inputs, rules, exceptions and the target system" },
-    { "title": "Scope and estimate", "text": "We decide which steps need a model and which are plain workflow, and agree the approval points.", "deliverable": "Written scope, approval design and fixed price" },
-    { "title": "Build", "text": "Pipeline, prompts, approval queue and integrations are built and demoed weekly on staging.", "deliverable": "Working automation on staging with logs" },
-    { "title": "Evaluate", "text": "The automation runs against the evaluation set and a batch of live items in shadow mode.", "deliverable": "Evaluation report with failure cases and fixes" },
-    { "title": "Pilot and handover", "text": "Supervised go-live with your team approving actions, then monitoring and support.", "deliverable": "Live automation, runbook and monitoring dashboard" }
+    {
+      "title": "Task audit",
+      "text": "We watch the task being done, collect sample inputs and note every decision and exception.",
+      "deliverable": "Task map with inputs, rules, exceptions and the target system"
+    },
+    {
+      "title": "Scope and estimate",
+      "text": "We decide which steps need a model and which are plain workflow, and agree the approval points.",
+      "deliverable": "Written scope, approval design and fixed price"
+    },
+    {
+      "title": "Build",
+      "text": "Pipeline, prompts, approval queue and integrations are built and demoed weekly on staging.",
+      "deliverable": "Working automation on staging with logs"
+    },
+    {
+      "title": "Evaluate",
+      "text": "The automation runs against the evaluation set and a batch of live items in shadow mode.",
+      "deliverable": "Evaluation report with failure cases and fixes"
+    },
+    {
+      "title": "Pilot and handover",
+      "text": "Supervised go-live with your team approving actions, then monitoring and support.",
+      "deliverable": "Live automation, runbook and monitoring dashboard"
+    }
   ],
   "tech": [
-    { "name": "Claude" },
-    { "name": "OpenAI" },
-    { "name": "Gemini" },
-    { "name": "LangChain" },
-    { "name": "LangGraph" },
-    { "name": "LlamaIndex" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "Python" },
-    { "name": "n8n" },
-    { "name": "Make" },
-    { "name": "Zapier" }
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    }
   ],
-  "industries": ["B2B SaaS", "Construction and ConTech", "HealthTech SaaS", "Professional services", "Ecommerce"],
+  "industries": [
+    "B2B SaaS",
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "Professional services",
+    "Ecommerce"
+  ],
   "pricing": {
     "title": "What AI Automation Costs",
     "range": "$4,000 to $39,000 per automation",
@@ -97,24 +228,123 @@
       "If you are not sure which task to start with, a discovery workshop ranks the options and ends with a fixed estimate. Its fee is credited to the build."
     ],
     "factors": [
-      { "title": "Number of systems", "text": "Each system the automation reads from or writes to adds mapping, auth and failure handling." },
-      { "title": "Input variety", "text": "Ten invoice layouts take less work than five hundred. Messy inputs need a bigger evaluation set." },
-      { "title": "Cost of a wrong answer", "text": "Higher-stakes writes need more approval design, more testing and tighter monitoring." },
-      { "title": "Volume and model choice", "text": "Token usage grows with volume and document length. Smaller models cost less where accuracy allows." }
+      {
+        "title": "Number of systems",
+        "text": "Each system the automation reads from or writes to adds mapping, auth and failure handling."
+      },
+      {
+        "title": "Input variety",
+        "text": "Ten invoice layouts take less work than five hundred. Messy inputs need a bigger evaluation set."
+      },
+      {
+        "title": "Cost of a wrong answer",
+        "text": "Higher-stakes writes need more approval design, more testing and tighter monitoring."
+      },
+      {
+        "title": "Volume and model choice",
+        "text": "Token usage grows with volume and document length. Smaller models cost less where accuracy allows."
+      }
     ]
   },
   "faqs": [
-    { "q": "Will the automation make decisions on its own?", "a": "Only where you allow it. By default, important writes such as payments, customer emails and record changes wait at an approval gate for a person to confirm." },
-    { "q": "Which AI model do you use?", "a": "It depends on the task. We test Claude, OpenAI and Gemini models against your evaluation set and pick on accuracy, speed and cost, and the choice can change later." },
-    { "q": "Do we need clean data first?", "a": "Not usually. We need real examples of the inputs and the correct outputs. Part of the build is handling the messy cases your team already deals with." },
-    { "q": "Can you work with Zapier or n8n flows we already have?", "a": "Yes. We often keep existing flows and add AI steps or custom code where the no-code tool runs out of road." },
-    { "q": "How do we know it is working after launch?", "a": "Every run is logged, outputs are sampled for review, and a dashboard shows volumes, approval rates and failures. New failure patterns are added to the evaluation set." },
-    { "q": "Is our data used to train the models?", "a": "We use API terms where your data is not used for model training, and we keep data in the cloud region you choose. The data handling scope is agreed in writing for each project." }
+    {
+      "q": "Will the automation make decisions on its own?",
+      "a": "Only where you allow it. By default, important writes such as payments, customer emails and record changes wait at an approval gate for a person to confirm."
+    },
+    {
+      "q": "Which AI model do you use?",
+      "a": "It depends on the task. We test Claude, OpenAI and Gemini models against your evaluation set and pick on accuracy, speed and cost, and the choice can change later."
+    },
+    {
+      "q": "Do we need clean data first?",
+      "a": "Not usually. We need real examples of the inputs and the correct outputs. Part of the build is handling the messy cases your team already deals with."
+    },
+    {
+      "q": "Can you work with Zapier or n8n flows we already have?",
+      "a": "Yes. We often keep existing flows and add AI steps or custom code where the no-code tool runs out of road."
+    },
+    {
+      "q": "How do we know it is working after launch?",
+      "a": "Every run is logged, outputs are sampled for review, and a dashboard shows volumes, approval rates and failures. New failure patterns are added to the evaluation set."
+    },
+    {
+      "q": "Is our data used to train the models?",
+      "a": "We use API terms where your data is not used for model training, and we keep data in the cloud region you choose. The data handling scope is agreed in writing for each project."
+    }
   ],
-  "relatedSlugs": ["automation-integration", "internal-systems", "product-development"],
+  "relatedSlugs": [
+    "automation-integration",
+    "internal-systems",
+    "product-development"
+  ],
   "finalCta": {
     "title": "Pick One Task and We Will Scope It",
     "text": "Tell us what the task is, how often it happens and where the result ends up. We will reply with whether AI belongs in it.",
-    "bullets": ["NDA signed before we look at anything", "Approval gates and full logging built in", "$4,000 to $39,000 per automation, scoped to the use case"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Approval gates and full logging built in",
+      "$4,000 to $39,000 per automation, scoped to the use case"
+    ]
+  },
+  "matrix": {
+    "title": "AI automation: do-it-yourself tools vs scoped build",
+    "intro": "Compare stitching together no-code AI steps with an automation built and tested for one job.",
+    "columns": [
+      "On",
+      "DIY no-code AI steps",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Scope",
+        "Whatever the first flow does.",
+        "One job with defined inputs, actions and exceptions."
+      ],
+      [
+        "Safety",
+        "Writes happen automatically.",
+        "Approval gates on important writes."
+      ],
+      [
+        "Quality checks",
+        "Tried on a few examples.",
+        "Evaluation set run before launch and monitored after."
+      ],
+      [
+        "Visibility",
+        "Run history in a tool you may not open.",
+        "Searchable logs of each decision and action."
+      ],
+      [
+        "Pricing",
+        "Subscription plus staff time.",
+        "Indicative $4,000 to $39,000 per automation, scoped to the use case."
+      ],
+      [
+        "Ownership",
+        "Flows live in a vendor account.",
+        "You own code, prompts and cloud accounts."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Automation discovery",
+      "text": "A 2 or 4 week workshop that ranks candidate tasks and ends in a fixed estimate, credited to the build.",
+      "bestFor": "Teams with many repetitive tasks and no clear order.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope automation",
+      "text": "One automation built with approval gates, logging and evaluation to agreed milestones.",
+      "bestFor": "A single task chosen and ready to ship.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated automation engineer",
+      "text": "An engineer on your board from $23 per hour, building and tuning automations over time.",
+      "bestFor": "Operations teams with a long list of tasks.",
+      "featured": false
+    }
+  ]
 }

@@ -15,68 +15,203 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Real accounts and roles", "text": "Sign-up, login, password reset, teams and permissions are built before the feature screens." },
-      { "title": "Data you can query", "text": "A PostgreSQL schema with migrations in the repo, so reports never depend on spreadsheets exported by hand." },
-      { "title": "Shippable every week", "text": "A CI pipeline deploys each merged pull request to a staging URL you can click through." }
+      {
+        "title": "Real accounts and roles",
+        "text": "Sign-up, login, password reset, teams and permissions are built before the feature screens."
+      },
+      {
+        "title": "Data you can query",
+        "text": "A PostgreSQL schema with migrations in the repo, so reports never depend on spreadsheets exported by hand."
+      },
+      {
+        "title": "Shippable every week",
+        "text": "A CI pipeline deploys each merged pull request to a staging URL you can click through."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A working web application with authentication, role-based screens, an admin panel, a documented API and a production deployment on your cloud account. This is custom web application development, not a theme with plugins." },
-    { "title": "Who it is for", "text": "Founders replacing a spreadsheet-and-email process, SaaS teams adding a customer portal, and operations leads who need an internal tool their staff will actually open." },
-    { "title": "Timeline", "text": "A focused first release typically ships in 4 to 10 weeks. Larger platforms are split into releases, each one usable on its own." },
-    { "title": "Team", "text": "A tech lead, one or two full-stack developers and a designer for screen flows, with QA on every release." },
-    { "title": "Ownership", "text": "You own the code, the GitHub repository, the AWS or Vercel account and the database from day one." },
-    { "title": "Stack", "text": "Next.js and React with TypeScript on the front end, Node.js or Python on the server, PostgreSQL for data and AWS for hosting." }
+    {
+      "title": "What you get",
+      "text": "A working web application with authentication, role-based screens, an admin panel, a documented API and a production deployment on your cloud account. This is custom web application development, not a theme with plugins."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders replacing a spreadsheet-and-email process, SaaS teams adding a customer portal, and operations leads who need an internal tool their staff will actually open."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release typically ships in 4 to 10 weeks. Larger platforms are split into releases, each one usable on its own."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, one or two full-stack developers and a designer for screen flows, with QA on every release."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the GitHub repository, the AWS or Vercel account and the database from day one."
+    },
+    {
+      "title": "Stack",
+      "text": "Next.js and React with TypeScript on the front end, Node.js or Python on the server, PostgreSQL for data and AWS for hosting."
+    }
   ],
   "overview": {
     "title": "What a Website Application Development Company Builds Beyond Marketing Pages",
     "paragraphs": [
       "A marketing site shows information. A web application lets a user do work: create a quote, approve an invoice, assign a job, upload a document, see a live status. That changes the engineering. You need sessions and tokens, per-user permissions, form validation on both client and server, background jobs for email and exports, and an audit trail of who changed what. Most of the effort sits in the data model and the edge cases, not the home page.",
       "We start by listing the records your users touch, the states each one moves through and who is allowed to move it. That becomes the PostgreSQL schema and the API routes. Screens come after. This order keeps the build honest: when a COO asks why an order sits in 'pending', the answer lives in a table with a timestamp, not in someone's memory.",
-      "Nonprofit teams sometimes come to us asking for web design services for nonprofits when what they need is a donor or volunteer portal with logins and records. We will tell you plainly which one you need, and we do not sell an application where a simple site would do."
-    ]
+      "Nonprofit teams sometimes come to us asking for web design services for nonprofits when what they need is a donor or volunteer portal with logins and records. We will tell you plainly which one you need, and we do not sell an application where a simple site would do.",
+      "A web application that starts well can become painful within a year. Pages that loaded fast now take six seconds, a permissions rule lives in three places and every release needs a weekend. Teams in this position rarely need a rewrite; they need clearer structure and tests. Our web application development company in India builds React and Next.js front ends over Node.js and PostgreSQL back ends with typed APIs, so features can be added and old ones changed without fear."
+    ],
+    "callout": {
+      "title": "Releases feel risky?",
+      "text": "Book a call and describe your app's slowest or scariest part; we will say whether to refactor or rebuild.",
+      "cta": "Review my web app"
+    }
   },
   "workflow": {
     "title": "How a Web App Moves From Brief to Production",
     "steps": [
-      { "title": "Map records and roles", "text": "We list every entity, its states and the roles that can read or change it, and agree on it in a short document." },
-      { "title": "Click-through screens", "text": "Figma flows for the main tasks, reviewed with the people who will use them, before any component is coded." },
-      { "title": "Build in vertical slices", "text": "Each slice ships a table, an API route and its screens together, so staging always shows finished features." },
-      { "title": "Harden and launch", "text": "Load checks on the heavy queries, error tracking, backups and a cutover plan for any data you are importing." }
+      {
+        "title": "Map records and roles",
+        "text": "We list every entity, its states and the roles that can read or change it, and agree on it in a short document."
+      },
+      {
+        "title": "Click-through screens",
+        "text": "Figma flows for the main tasks, reviewed with the people who will use them, before any component is coded."
+      },
+      {
+        "title": "Build in vertical slices",
+        "text": "Each slice ships a table, an API route and its screens together, so staging always shows finished features."
+      },
+      {
+        "title": "Harden and launch",
+        "text": "Load checks on the heavy queries, error tracking, backups and a cutover plan for any data you are importing."
+      }
     ],
-    "banner": { "text": "Bring the spreadsheet or tool your team works around today. We will show you how it maps to screens and tables.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Bring the spreadsheet or tool your team works around today. We will show you how it maps to screens and tables.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Website App Development: What We Take On",
     "items": [
-      { "title": "Web Application Development Services for SaaS Products", "text": "Multi-user products with workspaces, plans, Stripe billing and usage limits. We build the tenant boundary into the schema so one customer never sees another customer's rows." },
-      { "title": "Customer and Partner Portals", "text": "Logged-in areas where clients track orders, download invoices, raise requests or sign documents. Portals usually read from an existing CRM or ERP, so we build the sync layer too." },
-      { "title": "Internal Tools and Admin Panels", "text": "Back-office screens for approvals, scheduling, inventory or support queues. Bulk actions, CSV import and export, filters that remember your last view." },
-      { "title": "Front-End Web Development Technologies We Use", "text": "React with Next.js for routing and server rendering, TypeScript throughout, Tailwind CSS and shadcn/ui for components, TanStack Query for data fetching. We pick server or client rendering per screen based on how often the data changes." },
-      { "title": "Cost of Developing a Web Site Versus a Web App", "text": "A content site is priced by page templates and CMS setup. A web application is priced by roles, workflows, integrations and data migration, which is why two projects with the same page count can differ widely in effort." },
-      { "title": "Rebuilds of Legacy Web Apps", "text": "Moving an old PHP, .NET WebForms or Access-backed tool onto a modern stack, with a data migration script you can run and rerun until the numbers match." }
+      {
+        "title": "Web Application Development Services for SaaS Products",
+        "text": "Multi-user products with workspaces, plans, Stripe billing and usage limits. We build the tenant boundary into the schema so one customer never sees another customer's rows."
+      },
+      {
+        "title": "Customer and Partner Portals",
+        "text": "Logged-in areas where clients track orders, download invoices, raise requests or sign documents. Portals usually read from an existing CRM or ERP, so we build the sync layer too."
+      },
+      {
+        "title": "Internal Tools and Admin Panels",
+        "text": "Back-office screens for approvals, scheduling, inventory or support queues. Bulk actions, CSV import and export, filters that remember your last view."
+      },
+      {
+        "title": "Front-End Web Development Technologies We Use",
+        "text": "React with Next.js for routing and server rendering, TypeScript throughout, Tailwind CSS and shadcn/ui for components, TanStack Query for data fetching. We pick server or client rendering per screen based on how often the data changes."
+      },
+      {
+        "title": "Cost of Developing a Web Site Versus a Web App",
+        "text": "A content site is priced by page templates and CMS setup. A web application is priced by roles, workflows, integrations and data migration, which is why two projects with the same page count can differ widely in effort."
+      },
+      {
+        "title": "Rebuilds of Legacy Web Apps",
+        "text": "Moving an old PHP, .NET WebForms or Access-backed tool onto a modern stack, with a data migration script you can run and rerun until the numbers match."
+      }
     ]
   },
   "edge": {
     "title": "Why Teams Pick Rhinon Labs for Web Applications",
     "items": [
-      { "title": "Schema before screens", "text": "We design tables and permissions first, which avoids the rewrite that happens when roles are bolted on late." },
-      { "title": "Staging you can test", "text": "Every week you get a URL with seeded data and test logins for each role." },
-      { "title": "Fixed estimates after discovery", "text": "A 2 or 4 week discovery workshop ends with scope, architecture and a fixed price, and its fee is credited to the build." },
-      { "title": "Hand-off ready", "text": "README, environment setup, seed scripts and architecture notes live in your repository, so another team could pick it up." }
+      {
+        "title": "Schema before screens",
+        "text": "We design tables and permissions first, which avoids the rewrite that happens when roles are bolted on late."
+      },
+      {
+        "title": "Staging you can test",
+        "text": "Every week you get a URL with seeded data and test logins for each role."
+      },
+      {
+        "title": "Fixed estimates after discovery",
+        "text": "A 2 or 4 week discovery workshop ends with scope, architecture and a fixed price, and its fee is credited to the build."
+      },
+      {
+        "title": "Hand-off ready",
+        "text": "README, environment setup, seed scripts and architecture notes live in your repository, so another team could pick it up."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Interviews with users, a review of current tools and a list of the records and roles involved.", "deliverable": "Scope document with entity list and role matrix" },
-    { "title": "Design", "text": "Wireframes, then high-fidelity Figma screens for the main task flows.", "deliverable": "Clickable Figma prototype" },
-    { "title": "Build", "text": "Weekly slices of API, database and UI with pull requests you can read.", "deliverable": "Weekly staging release notes" },
-    { "title": "Test", "text": "Automated tests on core flows, manual QA per role, and a check of slow queries.", "deliverable": "Test report and fixed defect list" },
-    { "title": "Launch and support", "text": "Production deploy, monitoring, backups and a support window after go-live.", "deliverable": "Runbook and support plan" }
+    {
+      "title": "Discovery",
+      "text": "Interviews with users, a review of current tools and a list of the records and roles involved.",
+      "deliverable": "Scope document with entity list and role matrix"
+    },
+    {
+      "title": "Design",
+      "text": "Wireframes, then high-fidelity Figma screens for the main task flows.",
+      "deliverable": "Clickable Figma prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly slices of API, database and UI with pull requests you can read.",
+      "deliverable": "Weekly staging release notes"
+    },
+    {
+      "title": "Test",
+      "text": "Automated tests on core flows, manual QA per role, and a check of slow queries.",
+      "deliverable": "Test report and fixed defect list"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Production deploy, monitoring, backups and a support window after go-live.",
+      "deliverable": "Runbook and support plan"
+    }
   ],
   "tech": [
-    { "name": "Next.js" }, { "name": "React" }, { "name": "TypeScript" }, { "name": "Node.js" }, { "name": "PostgreSQL" }, { "name": "Tailwind CSS" }, { "name": "Prisma" }, { "name": "Stripe" }, { "name": "AWS" }, { "name": "Vercel" }, { "name": "Playwright" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Tailwind CSS"
+    },
+    {
+      "name": "Prisma"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Vercel"
+    },
+    {
+      "name": "Playwright"
+    }
   ],
-  "industries": ["Construction", "HealthTech SaaS", "SaaS", "Professional Services"],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "SaaS",
+    "Professional Services"
+  ],
   "pricing": {
     "title": "What Drives the Price of a Web Application",
     "range": "",
@@ -85,24 +220,120 @@
       "Page count is a poor guide. Effort follows the number of roles, the number of state changes each record goes through, and how many outside systems the app must read from or write to."
     ],
     "factors": [
-      { "title": "Roles and permissions", "text": "Three roles with simple rules cost far less than per-field permissions across many teams." },
-      { "title": "Integrations", "text": "Each CRM, ERP, payment or email provider adds auth, mapping, retries and error screens." },
-      { "title": "Data migration", "text": "Importing years of messy records needs cleaning scripts and reconciliation reports." },
-      { "title": "Real-time features", "text": "Live updates, chat or collaborative editing add WebSocket infrastructure and testing." }
+      {
+        "title": "Roles and permissions",
+        "text": "Three roles with simple rules cost far less than per-field permissions across many teams."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each CRM, ERP, payment or email provider adds auth, mapping, retries and error screens."
+      },
+      {
+        "title": "Data migration",
+        "text": "Importing years of messy records needs cleaning scripts and reconciliation reports."
+      },
+      {
+        "title": "Real-time features",
+        "text": "Live updates, chat or collaborative editing add WebSocket infrastructure and testing."
+      }
     ]
   },
-  "models": [],
-  "faqs": [
-    { "q": "What is the difference between a website and a web application?", "a": "A website mostly publishes information, while a web application lets logged-in users create and change records. Applications need authentication, permissions, a database and background jobs. That is where most of the cost and effort sits." },
-    { "q": "Do you build with Next.js or a separate front end and API?", "a": "Usually Next.js with a separate Node.js or Python API when the API will also serve a mobile app or partners. For a single internal tool, Next.js route handlers are often enough. We decide during discovery." },
-    { "q": "Can you take over an app another team started?", "a": "Yes, after a code review. We read the repository, run it locally, list the risks and tell you whether to continue or rebuild parts of it." },
-    { "q": "How do you handle hosting?", "a": "We deploy to your AWS or Vercel account with infrastructure scripts in the repo. You hold the billing and the root credentials." },
-    { "q": "Will the app work on phones?", "a": "Yes, screens are responsive and tested on mobile browsers. If you need offline use, push notifications or camera access, we will discuss a React Native app alongside it." }
+  "models": [
+    {
+      "title": "Technical assessment",
+      "text": "We read your codebase or concept and recommend refactor or rebuild, with a fixed estimate.",
+      "bestFor": "Teams with an app that has outgrown its first design",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price web app build",
+      "text": "React or Next.js front end, Node.js API, PostgreSQL and CI/CD at a fixed scope.",
+      "bestFor": "Startups and SaaS teams with defined requirements",
+      "featured": true
+    },
+    {
+      "title": "Dedicated web engineers",
+      "text": "Engineers from $23 per hour embedded in your sprints.",
+      "bestFor": "Teams with a steady stream of features",
+      "featured": false
+    }
   ],
-  "relatedSlugs": ["mvp-development", "ui-ux-design", "custom-software-development", "discovery-workshop"],
+  "faqs": [
+    {
+      "q": "What is the difference between a website and a web application?",
+      "a": "A website mostly publishes information, while a web application lets logged-in users create and change records. Applications need authentication, permissions, a database and background jobs. That is where most of the cost and effort sits."
+    },
+    {
+      "q": "Do you build with Next.js or a separate front end and API?",
+      "a": "Usually Next.js with a separate Node.js or Python API when the API will also serve a mobile app or partners. For a single internal tool, Next.js route handlers are often enough. We decide during discovery."
+    },
+    {
+      "q": "Can you take over an app another team started?",
+      "a": "Yes, after a code review. We read the repository, run it locally, list the risks and tell you whether to continue or rebuild parts of it."
+    },
+    {
+      "q": "How do you handle hosting?",
+      "a": "We deploy to your AWS or Vercel account with infrastructure scripts in the repo. You hold the billing and the root credentials."
+    },
+    {
+      "q": "Will the app work on phones?",
+      "a": "Yes, screens are responsive and tested on mobile browsers. If you need offline use, push notifications or camera access, we will discuss a React Native app alongside it."
+    }
+  ],
+  "relatedSlugs": [
+    "mvp-development",
+    "ui-ux-design",
+    "custom-software-development",
+    "discovery-workshop"
+  ],
   "finalCta": {
     "title": "Show Us the Process Your Web App Should Run",
     "text": "Send a screen recording or a spreadsheet of how the work happens now. We will reply with the records, roles and first release we would build.",
-    "bullets": ["NDA before any files are shared", "Fixed estimate after discovery", "Your code, your cloud account"]
+    "bullets": [
+      "NDA before any files are shared",
+      "Fixed estimate after discovery",
+      "Your code, your cloud account"
+    ]
+  },
+  "matrix": {
+    "title": "Web Application Development: Template-Based Build or Engineered Product",
+    "intro": "Both produce a working site; the difference appears at the second year of changes.",
+    "columns": [
+      "On",
+      "Template or no-code build",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Low start, rising costs for every custom need",
+        "Fixed price per milestone, scope set after discovery"
+      ],
+      [
+        "Performance",
+        "Slows as data and users grow",
+        "Indexed PostgreSQL queries and cached Next.js pages"
+      ],
+      [
+        "Code quality",
+        "Hard to change without side effects",
+        "Typed APIs and tests around the critical flows"
+      ],
+      [
+        "Releases",
+        "Manual uploads",
+        "CI/CD with staging previews and one-click rollbacks"
+      ],
+      [
+        "Integrations",
+        "Plugins that may break on upgrade",
+        "Direct API integrations with retries and logging"
+      ],
+      [
+        "Ownership",
+        "Platform terms limit what you can move",
+        "You own the code, repositories and cloud accounts"
+      ]
+    ]
   }
 }

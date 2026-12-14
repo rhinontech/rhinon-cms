@@ -15,77 +15,200 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Modern Angular patterns", "text": "Standalone components, signals for local state and typed reactive forms in new code." },
-      { "title": "Upgrades without freezes", "text": "Major versions moved one at a time with ng update, so features keep shipping during the upgrade." },
-      { "title": "Form-heavy screens done well", "text": "Validation, dynamic fields and autosave on screens where users spend their whole day." }
+      {
+        "title": "Modern Angular patterns",
+        "text": "Standalone components, signals for local state and typed reactive forms in new code."
+      },
+      {
+        "title": "Upgrades without freezes",
+        "text": "Major versions moved one at a time with ng update, so features keep shipping during the upgrade."
+      },
+      {
+        "title": "Form-heavy screens done well",
+        "text": "Validation, dynamic fields and autosave on screens where users spend their whole day."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Angular engineers who add to your team or deliver a scoped project, with code reviewed by a Rhinon lead and CI running lint, unit and end-to-end tests." },
-    { "title": "Who it is for", "text": "Software companies and enterprise teams with large Angular codebases, and anyone still running AngularJS in production." },
-    { "title": "Timeline", "text": "Developers can start within a week or two; upgrade and migration timelines are set after we audit the codebase." },
-    { "title": "Team", "text": "Individual developers, or an Angular team with a lead and QA for migrations and larger builds." },
-    { "title": "Ownership", "text": "All code, libraries, repositories and build pipelines stay in your accounts and belong to you." },
-    { "title": "Upgrade path", "text": "We audit the current Angular version, third-party libraries and test coverage before proposing any upgrade plan." }
+    {
+      "title": "What you get",
+      "text": "Angular engineers who add to your team or deliver a scoped project, with code reviewed by a Rhinon lead and CI running lint, unit and end-to-end tests."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Software companies and enterprise teams with large Angular codebases, and anyone still running AngularJS in production."
+    },
+    {
+      "title": "Timeline",
+      "text": "Developers can start within a week or two; upgrade and migration timelines are set after we audit the codebase."
+    },
+    {
+      "title": "Team",
+      "text": "Individual developers, or an Angular team with a lead and QA for migrations and larger builds."
+    },
+    {
+      "title": "Ownership",
+      "text": "All code, libraries, repositories and build pipelines stay in your accounts and belong to you."
+    },
+    {
+      "title": "Upgrade path",
+      "text": "We audit the current Angular version, third-party libraries and test coverage before proposing any upgrade plan."
+    }
   ],
   "overview": {
     "title": "What a Top Angular Development Company Should Show You",
     "paragraphs": [
       "Every agency lists Angular. Fewer can explain how they would take a 400-component app from Angular 12 to the current release without breaking the claims form your operations team uses all day. Ask any vendor for their upgrade plan, how they handle RxJS subscriptions that leak, and how they would introduce signals into a codebase built on NgRx. The answers will sort them quickly.",
       "Our dedicated Angular developers are vetted on that kind of work. Candidates refactor a component with nested subscriptions and manual change detection, and explain what they would change first and why. Once hired, they spend their first week reading your module structure and shared libraries, writing down the patterns in use, and shipping a small fix through your review.",
-      "Our Angular developers in India keep a planned overlap with US and UK hours, so design reviews and release calls happen during your day. Rates start at $23 per hour with no minimum term and a free replacement guarantee. If your team works in Azure DevOps or a self-hosted GitLab rather than GitHub, the developer works there too, inside your access policies and VPN."
-    ]
+      "Our Angular developers in India keep a planned overlap with US and UK hours, so design reviews and release calls happen during your day. Rates start at $23 per hour with no minimum term and a free replacement guarantee. If your team works in Azure DevOps or a self-hosted GitLab rather than GitHub, the developer works there too, inside your access policies and VPN.",
+      "If your Angular app has grown to hundreds of components, upgrades get put off until a security advisory forces one. Without an owner, version 12 turns into a rewrite. A dedicated Angular developer maintains the migration path: strict typing, standalone components, signals where they help, and test coverage on the forms and tables your users depend on. You get weekly demos on staging and a pull request history your own team can review at any time."
+    ],
+    "callout": {
+      "title": "Angular app stuck on an old version?",
+      "text": "Book a call and we will outline the upgrade path for your app.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How We Approach an Existing Angular Codebase",
     "steps": [
-      { "title": "Codebase audit", "text": "Angular and library versions, module structure, state management, test coverage and build times." },
-      { "title": "Upgrade or feature plan", "text": "A written plan that sequences upgrades and feature work so neither blocks the other." },
-      { "title": "Incremental delivery", "text": "Changes land in small pull requests with tests, and every sprint ends with a demo on staging." }
+      {
+        "title": "Codebase audit",
+        "text": "Angular and library versions, module structure, state management, test coverage and build times."
+      },
+      {
+        "title": "Upgrade or feature plan",
+        "text": "A written plan that sequences upgrades and feature work so neither blocks the other."
+      },
+      {
+        "title": "Incremental delivery",
+        "text": "Changes land in small pull requests with tests, and every sprint ends with a demo on staging."
+      }
     ],
-    "banner": { "text": "Running an old Angular or AngularJS app? Send us the package.json and we will tell you what the upgrade involves.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Running an old Angular or AngularJS app? Send us the package.json and we will tell you what the upgrade involves.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Angular Software Development Company Services",
     "items": [
-      { "title": "Angular Development Team for Large Front Ends", "text": "A lead, Angular engineers and QA working in an Nx monorepo or your existing workspace, splitting the app into libraries with clear ownership and enforced boundaries." },
-      { "title": "Hire Angular Developers Into Your Sprint", "text": "A developer who joins your standups and works your Jira or Azure DevOps board. They follow your style guide and add the tests your CI expects." },
-      { "title": "Angular Developers for Hire, Part-Time", "text": "Set weekly hours for a mature app: dependency updates, small features, accessibility fixes and the yearly major version upgrade." },
-      { "title": "AngularJS to Angular Migration", "text": "Running both frameworks side by side with the upgrade module or a route-based split, moving screens one at a time until AngularJS can be removed." },
-      { "title": "Version Upgrades and Modernisation", "text": "Stepping through major versions, replacing deprecated libraries, moving to standalone components and the new control flow syntax, and cutting build times with the esbuild-based builder." },
-      { "title": "Enterprise Forms and Data Grids", "text": "Typed reactive forms with cross-field validation, dynamic form builders driven by JSON schemas, and data grids with AG Grid or Angular Material tables for large record sets." }
+      {
+        "title": "Angular Development Team for Large Front Ends",
+        "text": "A lead, Angular engineers and QA working in an Nx monorepo or your existing workspace, splitting the app into libraries with clear ownership and enforced boundaries."
+      },
+      {
+        "title": "Hire Angular Developers Into Your Sprint",
+        "text": "A developer who joins your standups and works your Jira or Azure DevOps board. They follow your style guide and add the tests your CI expects."
+      },
+      {
+        "title": "Angular Developers for Hire, Part-Time",
+        "text": "Set weekly hours for a mature app: dependency updates, small features, accessibility fixes and the yearly major version upgrade."
+      },
+      {
+        "title": "AngularJS to Angular Migration",
+        "text": "Running both frameworks side by side with the upgrade module or a route-based split, moving screens one at a time until AngularJS can be removed."
+      },
+      {
+        "title": "Version Upgrades and Modernisation",
+        "text": "Stepping through major versions, replacing deprecated libraries, moving to standalone components and the new control flow syntax, and cutting build times with the esbuild-based builder."
+      },
+      {
+        "title": "Enterprise Forms and Data Grids",
+        "text": "Typed reactive forms with cross-field validation, dynamic form builders driven by JSON schemas, and data grids with AG Grid or Angular Material tables for large record sets."
+      }
     ]
   },
   "edge": {
     "title": "Why Teams Choose Us for Angular",
     "items": [
-      { "title": "Upgrade experience", "text": "We plan major version moves as a sequence of small, shippable steps." },
-      { "title": "RxJS discipline", "text": "Subscriptions cleaned up, async pipe or signals preferred, no nested subscribes." },
-      { "title": "Lead review", "text": "A Rhinon tech lead reviews pull requests before your team sees them." },
-      { "title": "Free replacement", "text": "If a developer is not right, we replace them at no cost with a handover." }
+      {
+        "title": "Upgrade experience",
+        "text": "We plan major version moves as a sequence of small, shippable steps."
+      },
+      {
+        "title": "RxJS discipline",
+        "text": "Subscriptions cleaned up, async pipe or signals preferred, no nested subscribes."
+      },
+      {
+        "title": "Lead review",
+        "text": "A Rhinon tech lead reviews pull requests before your team sees them."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If a developer is not right, we replace them at no cost with a handover."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Codebase walk-through, roadmap and any upgrade deadlines.", "deliverable": "Audit notes and role brief" },
-    { "title": "Plan", "text": "Upgrade sequence, feature plan or team proposal with costs.", "deliverable": "Written plan" },
-    { "title": "Onboarding", "text": "Access, local build, module map and first merged change.", "deliverable": "Module map and first PR" },
-    { "title": "Delivery", "text": "Sprints with weekly demos on staging and tests in CI.", "deliverable": "Weekly staging demo" },
-    { "title": "Upkeep", "text": "Yearly upgrades, dependency updates and bug fixes after launch.", "deliverable": "Maintenance log" }
+    {
+      "title": "Discovery",
+      "text": "Codebase walk-through, roadmap and any upgrade deadlines.",
+      "deliverable": "Audit notes and role brief"
+    },
+    {
+      "title": "Plan",
+      "text": "Upgrade sequence, feature plan or team proposal with costs.",
+      "deliverable": "Written plan"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access, local build, module map and first merged change.",
+      "deliverable": "Module map and first PR"
+    },
+    {
+      "title": "Delivery",
+      "text": "Sprints with weekly demos on staging and tests in CI.",
+      "deliverable": "Weekly staging demo"
+    },
+    {
+      "title": "Upkeep",
+      "text": "Yearly upgrades, dependency updates and bug fixes after launch.",
+      "deliverable": "Maintenance log"
+    }
   ],
   "tech": [
-    { "name": "Angular" },
-    { "name": "TypeScript" },
-    { "name": "RxJS" },
-    { "name": "NgRx" },
-    { "name": "Angular Material" },
-    { "name": "Nx" },
-    { "name": "AG Grid" },
-    { "name": "Jest" },
-    { "name": "Playwright" },
-    { "name": "Cypress" },
-    { "name": "Azure DevOps" }
+    {
+      "name": "Angular"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "RxJS"
+    },
+    {
+      "name": "NgRx"
+    },
+    {
+      "name": "Angular Material"
+    },
+    {
+      "name": "Nx"
+    },
+    {
+      "name": "AG Grid"
+    },
+    {
+      "name": "Jest"
+    },
+    {
+      "name": "Playwright"
+    },
+    {
+      "name": "Cypress"
+    },
+    {
+      "name": "Azure DevOps"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction and ConTech", "Insurance", "Logistics"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Insurance",
+    "Logistics"
+  ],
   "pricing": {
     "title": "What Angular Work Costs",
     "range": "From $23 per hour",
@@ -95,29 +218,124 @@
       "For upgrades, the audit tells us how many versions you are behind, which libraries block the move and how much test coverage exists, which together set the effort."
     ],
     "factors": [
-      { "title": "Version gap", "text": "Each major version behind adds breaking changes to work through." },
-      { "title": "Third-party libraries", "text": "Abandoned UI or charting libraries may need replacing before an upgrade can finish." },
-      { "title": "Test coverage", "text": "Low coverage means writing tests first so regressions are caught." },
-      { "title": "AngularJS share", "text": "The more screens still on AngularJS, the longer a hybrid period runs." }
+      {
+        "title": "Version gap",
+        "text": "Each major version behind adds breaking changes to work through."
+      },
+      {
+        "title": "Third-party libraries",
+        "text": "Abandoned UI or charting libraries may need replacing before an upgrade can finish."
+      },
+      {
+        "title": "Test coverage",
+        "text": "Low coverage means writing tests first so regressions are caught."
+      },
+      {
+        "title": "AngularJS share",
+        "text": "The more screens still on AngularJS, the longer a hybrid period runs."
+      }
     ]
   },
   "models": [
-    { "title": "Dedicated Angular developer", "text": "Full-time on your app inside your team and process.", "bestFor": "Large apps with a steady roadmap", "featured": true },
-    { "title": "Part-time Angular developer", "text": "Weekly hours for upkeep, upgrades and small features.", "bestFor": "Mature internal tools", "featured": false },
-    { "title": "Migration team", "text": "Lead, Angular engineers and QA running an upgrade or AngularJS migration.", "bestFor": "Version upgrades and AngularJS retirement", "featured": false }
+    {
+      "title": "Dedicated Angular developer",
+      "text": "Full-time on your app inside your team and process.",
+      "bestFor": "Large apps with a steady roadmap",
+      "featured": true
+    },
+    {
+      "title": "Part-time Angular developer",
+      "text": "Weekly hours for upkeep, upgrades and small features.",
+      "bestFor": "Mature internal tools",
+      "featured": false
+    },
+    {
+      "title": "Migration team",
+      "text": "Lead, Angular engineers and QA running an upgrade or AngularJS migration.",
+      "bestFor": "Version upgrades and AngularJS retirement",
+      "featured": false
+    }
   ],
   "faqs": [
-    { "q": "What should we look for in Angular development companies?", "a": "Look for a concrete upgrade plan, not a generic Angular skills list. Ask how they would sequence your next major version move, how they test forms, and whether code lives in your repos. Real Angular experience shows up in those answers." },
-    { "q": "Can you migrate our AngularJS app without a full rewrite?", "a": "Usually, yes. We run AngularJS and Angular side by side and move screens one at a time. A rewrite only makes sense if the old app is small or its logic needs replacing anyway." },
-    { "q": "Should we adopt signals in an existing app?", "a": "Yes, gradually. Use signals for new component state and keep RxJS where it suits event streams. There is no need to rewrite working NgRx stores in one go." },
-    { "q": "Do you work with Nx monorepos?", "a": "Yes. We set up or work within Nx workspaces, with library boundaries and affected-only builds and tests in CI." },
-    { "q": "Is Angular still a good choice for a new project?", "a": "For large, form-heavy business apps with several teams, yes. Its structure and built-in tooling help. For a marketing site or a small product, React or Next.js is usually lighter." },
-    { "q": "Who owns the code and the build pipeline?", "a": "You do. Repositories, CI pipelines and any packages we publish sit in your accounts." }
+    {
+      "q": "What should we look for in Angular development companies?",
+      "a": "Look for a concrete upgrade plan, not a generic Angular skills list. Ask how they would sequence your next major version move, how they test forms, and whether code lives in your repos. Real Angular experience shows up in those answers."
+    },
+    {
+      "q": "Can you migrate our AngularJS app without a full rewrite?",
+      "a": "Usually, yes. We run AngularJS and Angular side by side and move screens one at a time. A rewrite only makes sense if the old app is small or its logic needs replacing anyway."
+    },
+    {
+      "q": "Should we adopt signals in an existing app?",
+      "a": "Yes, gradually. Use signals for new component state and keep RxJS where it suits event streams. There is no need to rewrite working NgRx stores in one go."
+    },
+    {
+      "q": "Do you work with Nx monorepos?",
+      "a": "Yes. We set up or work within Nx workspaces, with library boundaries and affected-only builds and tests in CI."
+    },
+    {
+      "q": "Is Angular still a good choice for a new project?",
+      "a": "For large, form-heavy business apps with several teams, yes. Its structure and built-in tooling help. For a marketing site or a small product, React or Next.js is usually lighter."
+    },
+    {
+      "q": "Who owns the code and the build pipeline?",
+      "a": "You do. Repositories, CI pipelines and any packages we publish sit in your accounts."
+    }
   ],
-  "relatedSlugs": ["reactjs-developers", "frontend-developers", "javascript-developers", "vuejs-developers"],
+  "relatedSlugs": [
+    "reactjs-developers",
+    "frontend-developers",
+    "javascript-developers",
+    "vuejs-developers"
+  ],
   "finalCta": {
     "title": "Get a Plan for Your Angular App",
     "text": "Share your Angular version, team size and the next release you care about. We will send a plan or matched developer profiles.",
-    "bullets": ["Upgrades sequenced so features keep shipping", "Developers from $23 per hour", "Free replacement, no minimum term"]
+    "bullets": [
+      "Upgrades sequenced so features keep shipping",
+      "Developers from $23 per hour",
+      "Free replacement, no minimum term"
+    ]
+  },
+  "matrix": {
+    "title": "Hiring Angular developers: the usual route vs Rhinon Labs",
+    "intro": "This compares common ways to add Angular capacity with our vetted, replaceable developers.",
+    "columns": [
+      "On",
+      "In-house hire",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Recruiter fee plus salary, or agency hours that drift",
+        "Dedicated developers from $23 per hour, no minimum commitment"
+      ],
+      [
+        "Vetting",
+        "CV screen and one interview",
+        "Code exercise and review on real Angular tasks"
+      ],
+      [
+        "Week one",
+        "Weeks of onboarding and laptop setup",
+        "Build running, tests read and a first small ticket merged"
+      ],
+      [
+        "Time zone",
+        "Whatever the hire's location gives you",
+        "Overlap with US and UK hours agreed up front"
+      ],
+      [
+        "If it is not working",
+        "Notice period and a new search",
+        "Free replacement guarantee"
+      ],
+      [
+        "Ownership",
+        "Contract terms vary",
+        "You own all code, repos and cloud accounts, NDA first"
+      ]
+    ]
   }
 }

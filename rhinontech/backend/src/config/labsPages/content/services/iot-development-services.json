@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most connected products fail in the gap between firmware and cloud. The device team assumes the backend will handle duplicates and out-of-order readings; the backend team assumes the device will. We close that gap by writing a device contract first: topic structure, payload schema, timestamps, retry behaviour and what happens when a firmware version is out of date.",
       "From there we build the parts that are pure software: certificate-based provisioning, ingest through AWS IoT Core or a managed MQTT broker, a time-series store such as TimescaleDB, and the rules engine that turns readings into alerts and work orders. Your users see a dashboard and a mobile app, not a pile of raw numbers.",
-      "If you are comparing an iot development agency in india with local firms, judge both on the same evidence: ask how they test with a thousand simulated devices, how they roll back a bad OTA update, and who holds the signing keys. Then compare iot development cost on the same basis, including the monthly cloud bill per device, not just the build quote."
-    ]
+      "If you are comparing an iot development agency in india with local firms, judge both on the same evidence: ask how they test with a thousand simulated devices, how they roll back a bad OTA update, and who holds the signing keys. Then compare iot development cost on the same basis, including the monthly cloud bill per device, not just the build quote.",
+      "Most connected products fail between firmware and cloud. The device team assumes the backend handles duplicates and out-of-order readings; the backend team assumes the device sends clean data. We build the whole path: MQTT or HTTP ingestion, a time-series store, device registry, over-the-air update flow, alert rules and dashboards. Readings carry timestamps and sequence numbers, so duplicates and gaps are handled. Lost connectivity queues on the device and replays later."
+    ],
+    "callout": {
+      "title": "Device data arriving messy or late?",
+      "text": "Book a call and describe your device and its connection; we will outline the ingestion path.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "From Sensor Reading to Action on Site",
@@ -278,5 +284,66 @@
       "Load tested with simulated devices before your first batch",
       "You own the code, certificates, cloud account and data"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Generic IoT cloud service vs custom IoT software",
+    "intro": "This compares a generic device cloud with software built around your devices and users.",
+    "columns": [
+      "On",
+      "Generic IoT platform",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-device and per-message fees that scale up",
+        "Fixed build price, cloud costs you control"
+      ],
+      [
+        "Ingestion",
+        "Basic message storage",
+        "Dedup, ordering and gap handling built in"
+      ],
+      [
+        "Device updates",
+        "Often a separate tool",
+        "OTA update flow with staged rollout and rollback"
+      ],
+      [
+        "Alerts",
+        "Simple thresholds",
+        "Rules per device type with escalation to people"
+      ],
+      [
+        "Dashboards",
+        "Generic charts",
+        "Views for operators, support and customers"
+      ],
+      [
+        "Ownership",
+        "Data held in vendor cloud",
+        "Your cloud account, your data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "IoT discovery",
+      "text": "A 2 or 4 week workshop on devices, data rates and users, ending in a fixed estimate.",
+      "bestFor": "Teams with prototype hardware",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price IoT build",
+      "text": "Ingestion, registry, alerts and dashboards delivered in milestones.",
+      "bestFor": "A defined device fleet and use case",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Backend and mobile engineers from $23 per hour to scale the fleet.",
+      "bestFor": "Fleets growing in size and variety",
+      "featured": false
+    }
+  ]
 }

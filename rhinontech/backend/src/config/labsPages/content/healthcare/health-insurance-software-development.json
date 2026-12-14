@@ -59,8 +59,14 @@
     "title": "Custom Health Insurance Software for Claims, Eligibility and Members",
     "paragraphs": [
       "Payer workflows run on old formats. A claim arrives as an 837, eligibility is asked as a 270 and answered as a 271, payment goes out as an 835. Newer rules add FHIR R4 APIs for member data access and prior authorization. Custom health insurance software has to speak both, map between them, and keep a clean record of every transaction so disputes can be traced.",
-      "Lists of the best health insurance solutions tend to describe large core admin platforms. Vendors usually need something narrower: a prior auth portal, a claims edit engine, a broker quoting tool or a member app that sits beside the core system. We build those modules with encryption at rest and in transit, role-based access, audit logs and region choices. The compliance scope is agreed in writing for each project."
-    ]
+      "Lists of the best health insurance solutions tend to describe large core admin platforms. Vendors usually need something narrower: a prior auth portal, a claims edit engine, a broker quoting tool or a member app that sits beside the core system. We build those modules with encryption at rest and in transit, role-based access, audit logs and region choices. The compliance scope is agreed in writing for each project.",
+      "Payer-tech buyers ask pointed questions in a sales cycle: can your product accept an 837 batch, answer a 270 inquiry within the expected window, expose member data over FHIR R4 and explain why a claim pended? If the answer is a spreadsheet and a promise, the deal slows. We build the transaction layer properly: EDI parsing and validation, a rules engine your analysts can edit without a deploy, a prior-auth workflow with a status history, and a member portal that reads from the same source of truth."
+    ],
+    "callout": {
+      "title": "Selling to health plans and TPAs?",
+      "text": "Book a call and we will review which X12 and FHIR capabilities your buyers will test.",
+      "cta": "Review your roadmap"
+    }
   },
   "workflow": {
     "title": "How a Prior Authorization Request Moves",
@@ -288,5 +294,66 @@
       "Reviewer approval on adverse decisions",
       "Code, rules and mappings owned by you"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Payer software: patched legacy flow vs purpose-built platform",
+    "intro": "Compare extending a legacy claims tool with a product built for modern payer workflows.",
+    "columns": [
+      "On",
+      "Patched legacy system",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "EDI handling",
+        "Batch files processed overnight through scripts.",
+        "Validated 837, 270/271 and 835 handling with clear error reports."
+      ],
+      [
+        "Business rules",
+        "Hard-coded and changed by developers.",
+        "A rules engine configurable by claims analysts."
+      ],
+      [
+        "Prior authorization",
+        "Faxes and email threads tracked in sheets.",
+        "Workflow with status history and reviewer assignment."
+      ],
+      [
+        "Member access",
+        "A portal bolted onto a separate database.",
+        "Portal and FHIR R4 API reading from one record."
+      ],
+      [
+        "Delivery",
+        "One large release with long testing.",
+        "Weekly demos on staging with CI/CD from week one."
+      ],
+      [
+        "Compliance scope",
+        "Assumed and rarely documented.",
+        "Safeguards built in, with scope agreed in writing per project."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Payer discovery workshop",
+      "text": "A 2 or 4 week workshop on transactions and rules, ending in architecture and a fixed estimate.",
+      "bestFor": "Vendors defining a product for health plans or TPAs.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope payer build",
+      "text": "Claims intake, eligibility, prior auth or portal modules built to agreed milestones.",
+      "bestFor": "Teams with defined modules and a launch target.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated payer-tech engineers",
+      "text": "Engineers who know EDI and FHIR on your board from $23 per hour.",
+      "bestFor": "Vendors scaling an existing payer platform.",
+      "featured": false
+    }
+  ]
 }

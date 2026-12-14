@@ -60,8 +60,14 @@
     "paragraphs": [
       "White-label OTT platforms get you live quickly, then box you in. You pay per subscriber, the player looks like everyone else's, and you cannot change how trials, bundles or regional pricing work. A custom build means your catalog schema, your entitlement rules and your analytics belong to you, and you can change any of them in a sprint instead of filing a ticket with a vendor.",
       "The hard parts are rarely the screens. They are the encoding ladder that decides how video looks on a 4G phone, the DRM license flow that must work on Safari and a Samsung TV, the CDN bill that grows with every viewer, and the entitlement check that has to answer in milliseconds before playback starts. We design those first and make the apps thin clients on top of them.",
-      "If you are weighing ott app development outsourcing against hiring in-house, the useful split is this: we build the pipeline, apps and billing to a production standard, then hand over runbooks so your own team can run releases and content operations after launch. You can also keep us on for TV platforms and player upgrades while your own staff handle the catalog and marketing."
-    ]
+      "If you are weighing ott app development outsourcing against hiring in-house, the useful split is this: we build the pipeline, apps and billing to a production standard, then hand over runbooks so your own team can run releases and content operations after launch. You can also keep us on for TV platforms and player upgrades while your own staff handle the catalog and marketing.",
+      "The sharpest edge in streaming is not the player, it is the entitlement check. A viewer pays on the web, opens the TV app and expects it to know. A promo expires at midnight in one time zone, and a child profile should not see a title with a mature rating. We build the entitlement service as its own component that every client asks: web, iOS, Android, Roku, Apple TV and Fire TV. Billing events from Stripe or app stores update it, so access always matches payment."
+    ],
+    "callout": {
+      "title": "Subscribers paying but locked out?",
+      "text": "Book a call and we will review how your billing, accounts and entitlements connect.",
+      "cta": "Review entitlements"
+    }
   },
   "workflow": {
     "title": "How a Title Goes From Upload to Playback",
@@ -285,5 +291,66 @@
       "Fixed estimate after a 2 or 4 week discovery, credited to the build",
       "You own the code, the cloud account and the store listings"
     ]
-  }
+  },
+  "matrix": {
+    "title": "OTT apps: white-label platform vs custom streaming product",
+    "intro": "Compare renting a video platform with owning the product around your catalog.",
+    "columns": [
+      "On",
+      "White-label OTT platform",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Cost model",
+        "Per-subscriber fees that rise with growth.",
+        "Fixed build, then infrastructure costs you control."
+      ],
+      [
+        "Player and screens",
+        "Shared template with your logo.",
+        "Custom player and TV-first interfaces."
+      ],
+      [
+        "Pricing logic",
+        "Fixed plans.",
+        "Trials, bundles and regional prices as rules."
+      ],
+      [
+        "Access control",
+        "Per-platform checks.",
+        "One entitlement service for web, mobile and TV."
+      ],
+      [
+        "Content pipeline",
+        "Upload then wait.",
+        "Encoding with adaptive bitrate ladders and DRM options."
+      ],
+      [
+        "Data",
+        "Locked in the vendor dashboard.",
+        "Viewer and revenue data in your own database."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "OTT discovery",
+      "text": "A 2 or 4 week workshop on catalog, billing and devices, ending in architecture and a fixed estimate.",
+      "bestFor": "Media owners scoping a streaming product.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope OTT build",
+      "text": "Ingest, catalog, entitlements and first client apps built to agreed milestones.",
+      "bestFor": "Teams with content ready and a target device list.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated streaming engineers",
+      "text": "Backend and client engineers on your board from $23 per hour.",
+      "bestFor": "Platforms adding devices and regions.",
+      "featured": false
+    }
+  ]
 }

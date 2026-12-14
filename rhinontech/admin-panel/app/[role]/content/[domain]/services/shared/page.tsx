@@ -25,8 +25,23 @@ interface TestimonialItem {
   referenceUrl?: string;
   projectUrl?: string;
   videoUrl?: string;
+  company?: string;
+  companyLogo?: string;
+  linkedinUrl?: string;
+  videoThumb?: string;
+  rating?: number;
   services: string[];
 }
+
+type TestimonialExtra = Pick<TestimonialItem, "company" | "companyLogo" | "linkedinUrl" | "referenceUrl" | "projectUrl" | "videoUrl" | "videoThumb" | "rating">;
+const EMPTY_EXTRA: TestimonialExtra = { company: "", companyLogo: "", linkedinUrl: "", referenceUrl: "", projectUrl: "", videoUrl: "", videoThumb: "", rating: 5 };
+
+type Concept = { image: string; name: string; caption: string; families: string[]; headline?: string; facts?: { value: string; label: string }[] };
+type Blocks = { heroConcepts?: Concept[]; heroBackgrounds?: Record<string, string>; [k: string]: unknown };
+const FAMILIES = [
+  { key: "services", label: "Services" }, { key: "solutions", label: "Solutions" }, { key: "industries", label: "Industries" },
+  { key: "healthcare", label: "Healthcare" }, { key: "ai", label: "AI / AI platforms" }, { key: "dev", label: "Hire developers" },
+];
 
 export default function ServiceSharedPage() {
   const pathname = usePathname();
@@ -35,7 +50,8 @@ export default function ServiceSharedPage() {
   const domain = params.domain as string;
   const backPath = `/${roleSlug}/content/${domain}/services`;
 
-  const [tab, setTab] = useState<"settings" | "testimonials">("settings");
+  const [tab, setTab] = useState<"settings" | "testimonials" | "hero">("settings");
+  const [blocks, setBlocks] = useState<Blocks>({});
   const [settingsJson, setSettingsJson] = useState("");
   const [saving, setSaving] = useState(false);
   const [settingsError, setSettingsError] = useState("");
@@ -45,6 +61,8 @@ export default function ServiceSharedPage() {
   const [testimonials, setTestimonials] = useState<TestimonialItem[]>([]);
   const [editingTestimonial, setEditingTestimonial] = useState<string | null>(null);
   const [tPhoto, setTPhoto] = useState("");
+  const [tExtra, setTExtra] = useState<TestimonialExtra>(EMPTY_EXTRA);
+  const setExtra = (patch: Partial<TestimonialExtra>) => setTExtra((x) => ({ ...x, ...patch }));
 
   // New testimonial form
   const [tName, setTName] = useState("");
@@ -61,7 +79,9 @@ export default function ServiceSharedPage() {
       apiFetch<{ industries: SlugOption[] }>("/content/industries/admin/list").catch(() => ({ industries: [] })),
     ]);
 
-    setSettingsJson(JSON.stringify(settingsRes.settings, null, 2));
+    const { blocks: loadedBlocks, ...restSettings } = (settingsRes.settings || {}) as { blocks?: Blocks };
+    setBlocks(loadedBlocks || {});
+    setSettingsJson(JSON.stringify(restSettings, null, 2));
     setTestimonials(testRes.testimonials || []);
     const allOptions = [
       ...(svcRes.services || []),
@@ -86,7 +106,7 @@ export default function ServiceSharedPage() {
   const saveSettings = async () => {
     let body: string;
     try {
-      body = JSON.stringify(JSON.parse(settingsJson));
+      body = JSON.stringify({ ...JSON.parse(settingsJson), blocks });
     } catch {
       setSettingsError("Invalid JSON. Fix it before saving.");
       return;
@@ -118,6 +138,7 @@ export default function ServiceSharedPage() {
         role: tRole.trim(),
         quote: tQuote.trim(),
         photo: tPhoto || undefined,
+        ...tExtra,
         services: tSlugs,
       }),
     });
@@ -126,6 +147,7 @@ export default function ServiceSharedPage() {
     setTQuote("");
     setTSlugs([]);
     setTPhoto("");
+    setTExtra(EMPTY_EXTRA);
     loadAll();
   };
 
@@ -133,6 +155,11 @@ export default function ServiceSharedPage() {
     setEditingTestimonial(testimonial.id);
     setTName(testimonial.name); setTRole(testimonial.role); setTQuote(testimonial.quote);
     setTPhoto(testimonial.photo || ""); setTSlugs(testimonial.services || []);
+    setTExtra({
+      company: testimonial.company || "", companyLogo: testimonial.companyLogo || "", linkedinUrl: testimonial.linkedinUrl || "",
+      referenceUrl: testimonial.referenceUrl || "", projectUrl: testimonial.projectUrl || "", videoUrl: testimonial.videoUrl || "",
+      videoThumb: testimonial.videoThumb || "", rating: testimonial.rating ?? 5,
+    });
   };
 
   const saveTestimonialEdit = async (e: React.FormEvent) => {
@@ -140,10 +167,10 @@ export default function ServiceSharedPage() {
     if (!editingTestimonial || !tName.trim() || !tQuote.trim()) return;
     await apiFetch(`/content/services/shared/testimonials/${editingTestimonial}`, {
       method: "PUT",
-      body: JSON.stringify({ name: tName.trim(), role: tRole.trim(), quote: tQuote.trim(), photo: tPhoto, services: tSlugs }),
+      body: JSON.stringify({ name: tName.trim(), role: tRole.trim(), quote: tQuote.trim(), photo: tPhoto, ...tExtra, services: tSlugs }),
     });
     setEditingTestimonial(null);
-    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]);
+    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]); setTExtra(EMPTY_EXTRA);
     await loadAll();
   };
 
@@ -159,7 +186,7 @@ export default function ServiceSharedPage() {
 
   const resetForm = () => {
     setEditingTestimonial(null);
-    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]);
+    setTName(""); setTRole(""); setTQuote(""); setTPhoto(""); setTSlugs([]); setTExtra(EMPTY_EXTRA);
   };
 
   const allSelected = slugOptions.length > 0 && slugOptions.every((o) => tSlugs.includes(o.slug));
@@ -177,7 +204,7 @@ export default function ServiceSharedPage() {
             <p className="truncate text-xs text-muted-foreground">Founder, contact details and testimonials used across Services, Solutions and Industries pages.</p>
           </div>
         </div>
-        {tab === "settings" && (
+        {tab !== "testimonials" && (
           <button
             onClick={saveSettings}
             disabled={saving}
@@ -188,16 +215,16 @@ export default function ServiceSharedPage() {
         )}
       </div>
 
-      {settingsError && tab === "settings" && (
+      {settingsError && tab !== "testimonials" && (
         <div className="border-b border-red-100 bg-red-50 px-4 py-2 text-xs font-medium text-red-600 dark:border-red-400/20 dark:bg-red-400/10 dark:text-red-300">
           {settingsError}
         </div>
       )}
 
       <EditorBody
-        sections={["Founder & contact", `Testimonials (${testimonials.length})`]}
-        active={tab === "settings" ? 0 : 1}
-        onSelect={(i) => setTab(i === 0 ? "settings" : "testimonials")}
+        sections={["Founder & contact", `Testimonials (${testimonials.length})`, "Hero images"]}
+        active={tab === "settings" ? 0 : tab === "testimonials" ? 1 : 2}
+        onSelect={(i) => setTab(i === 0 ? "settings" : i === 1 ? "testimonials" : "hero")}
       >
             {tab === "settings" && (
               <EditorCard
@@ -213,9 +240,88 @@ export default function ServiceSharedPage() {
               </EditorCard>
             )}
 
+            {tab === "hero" && (
+              <>
+                <EditorCard
+                  title="Product concepts"
+                  description="Concept screens shown as tilted cards in the hero and as Concept cards in the delivered-work carousel of every keyword page. Pick which page families each one appears on (none = all). Each family needs at least 2, otherwise the built-in set is used. Click Save settings when done."
+                >
+                  <div className="space-y-4">
+                    {(blocks.heroConcepts || []).map((c, i) => {
+                      const update = (patch: Partial<Concept>) =>
+                        setBlocks((b) => ({ ...b, heroConcepts: (b.heroConcepts || []).map((x, j) => (j === i ? { ...x, ...patch } : x)) }));
+                      return (
+                        <div key={i} className="space-y-3 rounded-xl border border-border p-4">
+                          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+                            <Field label="Product name">
+                              <input value={c.name} onChange={(e) => update({ name: e.target.value })} placeholder="CareLoop" className={inputClass} />
+                            </Field>
+                            <Field label="Caption">
+                              <input value={c.caption} onChange={(e) => update({ caption: e.target.value })} placeholder="telemedicine app" className={inputClass} />
+                            </Field>
+                          </div>
+                          <Field label="Card headline (case-study carousel)">
+                            <input value={c.headline || ""} onChange={(e) => update({ headline: e.target.value })} placeholder="A telemedicine app: find a doctor, join a video consult…" className={inputClass} />
+                          </Field>
+                          <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+                            {[0, 1].flatMap((k) => {
+                              const f = c.facts?.[k] || { value: "", label: "" };
+                              const setFact = (patch: Partial<typeof f>) => {
+                                const facts = [...(c.facts || [])];
+                                facts[k] = { ...f, ...patch };
+                                update({ facts: facts.filter((x) => x && (x.value || x.label)) });
+                              };
+                              return [
+                                <Field key={`v${k}`} label={`Fact ${k + 1}`}>
+                                  <input value={f.value} onChange={(e) => setFact({ value: e.target.value })} placeholder="iOS + Android" className={inputClass} />
+                                </Field>,
+                                <Field key={`l${k}`} label="Label">
+                                  <input value={f.label} onChange={(e) => setFact({ label: e.target.value })} placeholder="Platforms" className={inputClass} />
+                                </Field>,
+                              ];
+                            })}
+                          </div>
+                          <ContentImageInput label="Screens image (4:3)" value={c.image} onChange={(v) => update({ image: v })} />
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            {FAMILIES.map((f) => {
+                              const on = c.families?.includes(f.key);
+                              return (
+                                <button key={f.key} type="button"
+                                  onClick={() => update({ families: on ? c.families.filter((x) => x !== f.key) : [...(c.families || []), f.key] })}
+                                  className={`rounded-full border px-2.5 py-1 text-xs ${on ? "border-primary bg-primary text-primary-foreground" : "border-border hover:bg-muted"}`}>
+                                  {f.label}
+                                </button>
+                              );
+                            })}
+                            <button type="button" onClick={() => setBlocks((b) => ({ ...b, heroConcepts: (b.heroConcepts || []).filter((_, j) => j !== i) }))}
+                              className="ml-auto inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs text-red-600 hover:bg-red-50">
+                              <TbTrash className="h-3.5 w-3.5" /> Remove
+                            </button>
+                          </div>
+                        </div>
+                      );
+                    })}
+                    <button type="button"
+                      onClick={() => setBlocks((b) => ({ ...b, heroConcepts: [...(b.heroConcepts || []), { image: "", name: "", caption: "", families: [] }] }))}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-border px-3 py-2 text-xs font-medium hover:bg-muted">
+                      <TbPlus className="h-3.5 w-3.5" /> Add concept
+                    </button>
+                  </div>
+                </EditorCard>
+                <EditorCard title="Hero backgrounds" description="Wide landscape image behind each page family's hero (21:9, keep the top light so text stays readable). Empty = built-in image.">
+                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                    {FAMILIES.map((f) => (
+                      <ContentImageInput key={f.key} label={f.label} value={blocks.heroBackgrounds?.[f.key] || ""}
+                        onChange={(v) => setBlocks((b) => ({ ...b, heroBackgrounds: { ...(b.heroBackgrounds || {}), [f.key]: v } }))} />
+                    ))}
+                  </div>
+                </EditorCard>
+              </>
+            )}
+
             {tab === "testimonials" && (
               <>
-                <EditorCard title={editingTestimonial ? "Edit testimonial" : "Add testimonial"} description="Only add quotes the client has approved for publication.">
+                <EditorCard title={editingTestimonial ? "Edit testimonial" : "Add testimonial"} description="Only add quotes the client has approved for publication. Leave pages unselected to show it on every page.">
                   <form onSubmit={editingTestimonial ? saveTestimonialEdit : addTestimonial} className="space-y-4">
                     <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                       <Field label="Client name *">
@@ -228,7 +334,31 @@ export default function ServiceSharedPage() {
                     <Field label="Quote *">
                       <textarea required rows={3} value={tQuote} onChange={(e) => setTQuote(e.target.value)} placeholder="What the client said, word for word" className={inputClass} />
                     </Field>
-                    <ContentImageInput label="Client photo" value={tPhoto} onChange={setTPhoto} />
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                      <ContentImageInput label="Client photo" value={tPhoto} onChange={setTPhoto} />
+                      <ContentImageInput label="Company logo" value={tExtra.companyLogo || ""} onChange={(v) => setExtra({ companyLogo: v })} />
+                    </div>
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                      <Field label="Company name">
+                        <input value={tExtra.company} onChange={(e) => setExtra({ company: e.target.value })} placeholder="Shown when there is no logo" className={inputClass} />
+                      </Field>
+                      <Field label="LinkedIn profile URL">
+                        <input value={tExtra.linkedinUrl} onChange={(e) => setExtra({ linkedinUrl: e.target.value })} placeholder="https://linkedin.com/in/…" className={inputClass} />
+                      </Field>
+                      <Field label="Rating (1-5)">
+                        <input type="number" min={1} max={5} value={tExtra.rating ?? 5} onChange={(e) => setExtra({ rating: Number(e.target.value) || undefined })} className={inputClass} />
+                      </Field>
+                      <Field label="Signed reference URL (PDF or page)">
+                        <input value={tExtra.referenceUrl} onChange={(e) => setExtra({ referenceUrl: e.target.value })} placeholder="https://…" className={inputClass} />
+                      </Field>
+                      <Field label="Project / case study URL">
+                        <input value={tExtra.projectUrl} onChange={(e) => setExtra({ projectUrl: e.target.value })} placeholder="/case-studies/…" className={inputClass} />
+                      </Field>
+                      <Field label="Video story URL">
+                        <input value={tExtra.videoUrl} onChange={(e) => setExtra({ videoUrl: e.target.value })} placeholder="YouTube / Loom / S3 link" className={inputClass} />
+                      </Field>
+                    </div>
+                    {tExtra.videoUrl && <ContentImageInput label="Video thumbnail" value={tExtra.videoThumb || ""} onChange={(v) => setExtra({ videoThumb: v })} />}
 
                     <div className="space-y-1.5">
                       <div className="flex items-center justify-between gap-3">

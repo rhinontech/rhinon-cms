@@ -97,7 +97,7 @@ def check(path: str) -> list:
 
     count("hero.pillars", g("hero", "pillars"), 3, 3)
     count("answers", d.get("answers"), 6, 6)
-    count("overview.paragraphs", g("overview", "paragraphs"), 2, 3)
+    count("overview.paragraphs", g("overview", "paragraphs"), 2, 4)
     count("workflow.steps", g("workflow", "steps"), 3, 4)
     count("offerings.items", g("offerings", "items"), 6, 6)
     count("edge.items", g("edge", "items"), 4, 6)
@@ -107,8 +107,16 @@ def check(path: str) -> list:
     count("faqs", d.get("faqs"), 5, 7)
     count("relatedSlugs", d.get("relatedSlugs"), 3, 4)
     count("finalCta.bullets", g("finalCta", "bullets"), 3, 3)
-    if p["category"] == "hire-developers":
-        count("models", d.get("models"), 3, 3)
+    count("models", d.get("models"), 3, 3)
+    count("matrix.rows", g("matrix", "rows"), 5, 6)
+    for r in g("matrix", "rows") or []:
+        if len(r) != 3:
+            errs.append("matrix row must be [label, them, us]")
+            break
+    if sum(1 for m in d.get("models") or [] if m.get("featured")) != 1:
+        errs.append("models need exactly one featured")
+    if not g("overview", "callout", "title"):
+        errs.append("overview.callout missing")
     for k in ("title", "intro", "ctaLabel"):
         if not g("hero", k):
             errs.append(f"hero.{k} empty")

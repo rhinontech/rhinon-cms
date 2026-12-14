@@ -60,8 +60,14 @@
     "paragraphs": [
       "Django gives a team a lot for free: an ORM, migrations, auth, forms and an admin panel. The trouble starts when the free parts are used carelessly. N+1 queries in serializers slow every list endpoint. A migration that adds a column with a default locks a busy table. Signals hide business logic where nobody looks. Our developers are vetted on exactly these problems.",
       "In their first week, a developer sets up the project locally, reads your models and URL routes, and fixes a real bug or ships a small endpoint. They run the Django Debug Toolbar or query logs on slow views early, so you get a list of performance fixes as a side effect of onboarding.",
-      "Teams weighing django developers vs freelancers usually care about continuity. A dedicated developer through us comes with code review from a senior, a free replacement if the fit is wrong, and no competing client deadlines. For a small product team, the best django developers solutions tend to be one senior owner of the backend rather than several part-timers making separate decisions about models."
-    ]
+      "Teams weighing django developers vs freelancers usually care about continuity. A dedicated developer through us comes with code review from a senior, a free replacement if the fit is wrong, and no competing client deadlines. For a small product team, the best django developers solutions tend to be one senior owner of the backend rather than several part-timers making separate decisions about models.",
+      "A Django app tends to slow down in the same places: N+1 queries in the admin, migrations that lock a big table, and Celery tasks that retry forever. Our Django developers look there first. In week one they read your models, run the query profiler on the slowest pages, tighten permissions in the admin and fix the first batch of slow views. You see the changes as small pull requests with tests, not a rewrite."
+    ],
+    "callout": {
+      "title": "Django app getting slow?",
+      "text": "Book a call and we will profile your slowest pages before proposing anything.",
+      "cta": "Profile My App"
+    }
   },
   "workflow": {
     "title": "How You Hire a Django Developer With Us",
@@ -275,6 +281,42 @@
       "From $23 per hour",
       "No minimum commitment",
       "Free replacement guarantee"
+    ]
+  },
+  "matrix": {
+    "title": "Dedicated Django developers vs a freelance contractor",
+    "intro": "What happens when your one contractor disappears.",
+    "columns": [
+      "On",
+      "Freelance Django contractor",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Continuity",
+        "Single person, gone when busy",
+        "Replacement guarantee and a team behind the engineer"
+      ],
+      [
+        "Cost",
+        "Quoted per project, scope arguments",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Code quality",
+        "Varies, rarely reviewed",
+        "Pull requests with tests and review notes"
+      ],
+      [
+        "Onboarding",
+        "Weeks to learn your models",
+        "Reads models and runs a profiler in week one"
+      ],
+      [
+        "Overlap",
+        "Often an awkward timezone",
+        "Hours that overlap US and UK teams"
+      ]
     ]
   }
 }

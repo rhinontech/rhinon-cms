@@ -1,6 +1,6 @@
+import LabsPageTemplate from "@/components/labs/LabsPageTemplate";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import SolutionPageTemplate from "@/components/SolutionPageTemplate";
 import { fetchSolutionPage } from "@/lib/servicePages";
 
 export const revalidate = 60;
@@ -21,6 +21,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function HealthcareSlugPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const sol = await fetchSolutionPage("healthcare", slug);
-  if (sol) return <SolutionPageTemplate s={sol.solution} shared={sol.shared} />;
+  if (sol) return <LabsPageTemplate page={sol.solution} shared={sol.shared} family={sol.solution.category} />;
   notFound();
 }

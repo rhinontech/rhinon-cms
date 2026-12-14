@@ -15,79 +15,207 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Native checkout", "text": "Apple Pay, Google Pay and saved cards in a React Native app that loads the catalog fast on a weak signal." },
-      { "title": "Stock you can trust", "text": "One inventory count across Shopify, marketplaces and stores, updated by webhook rather than nightly CSV." },
-      { "title": "Ops on one screen", "text": "Orders, returns, low-stock alerts and refunds in a single admin view your team actually opens." }
+      {
+        "title": "Native checkout",
+        "text": "Apple Pay, Google Pay and saved cards in a React Native app that loads the catalog fast on a weak signal."
+      },
+      {
+        "title": "Stock you can trust",
+        "text": "One inventory count across Shopify, marketplaces and stores, updated by webhook rather than nightly CSV."
+      },
+      {
+        "title": "Ops on one screen",
+        "text": "Orders, returns, low-stock alerts and refunds in a single admin view your team actually opens."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A shopping app on iOS and Android, the admin and integration work behind it, and an ecommerce operations dashboard for your ops team." },
-    { "title": "Who it is for", "text": "D2C brands, multi-store retailers and commerce startups that have outgrown themes and plugins but do not want to replatform." },
-    { "title": "Timeline", "text": "A focused shopping app or Shopify app ships in 4 to 10 weeks. Inventory and order integrations across several channels take longer and are scoped in discovery." },
-    { "title": "Team", "text": "A tech lead, a React Native engineer, a backend engineer for integrations, a designer for the first weeks, and QA on real devices." },
-    { "title": "Ownership", "text": "App store listings, Shopify Partner app, repositories and cloud accounts are created in your name from day one." },
-    { "title": "Platforms", "text": "Shopify, Shopify Plus, WooCommerce, BigCommerce and headless setups, plus Stripe, Razorpay, Klaviyo and common 3PL APIs." }
+    {
+      "title": "What you get",
+      "text": "A shopping app on iOS and Android, the admin and integration work behind it, and an ecommerce operations dashboard for your ops team."
+    },
+    {
+      "title": "Who it is for",
+      "text": "D2C brands, multi-store retailers and commerce startups that have outgrown themes and plugins but do not want to replatform."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused shopping app or Shopify app ships in 4 to 10 weeks. Inventory and order integrations across several channels take longer and are scoped in discovery."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a React Native engineer, a backend engineer for integrations, a designer for the first weeks, and QA on real devices."
+    },
+    {
+      "title": "Ownership",
+      "text": "App store listings, Shopify Partner app, repositories and cloud accounts are created in your name from day one."
+    },
+    {
+      "title": "Platforms",
+      "text": "Shopify, Shopify Plus, WooCommerce, BigCommerce and headless setups, plus Stripe, Razorpay, Klaviyo and common 3PL APIs."
+    }
   ],
   "overview": {
     "title": "Ecommerce App Development Services That Start Behind the Storefront",
     "paragraphs": [
       "Most retail software problems show up at the checkout but start in the warehouse. A customer buys the last pair in size 9 on your app while a store associate sells the same pair at the till. The fix is not a nicer product page. It is an inventory service that takes stock movements from your POS, your 3PL and every sales channel, and publishes one available-to-sell number per SKU per location.",
       "So our ecommerce app development services cover both halves. On the front, a React Native or Flutter app with fast catalog search, wishlists, push notifications for back-in-stock, and native wallet payments. On the back, Shopify app development for the admin features your theme cannot do, webhooks into your ERP or 3PL, and a returns flow that issues refunds or store credit without someone copying order numbers.",
-      "Then your ops lead gets an ecommerce operations dashboard: orders by status, late shipments, return reasons by product, and stock that will run out this week at the current sales rate. It reads from the same tables the app writes to, so the numbers match."
-    ]
+      "Then your ops lead gets an ecommerce operations dashboard: orders by status, late shipments, return reasons by product, and stock that will run out this week at the current sales rate. It reads from the same tables the app writes to, so the numbers match.",
+      "A retailer's mobile app is often a wrapped website that cannot scan a barcode, load a past order in two seconds or show store stock. We build native apps with what shoppers use in practice: saved sizes, wishlists, push notifications tied to restocks, in-store pickup with a check-in code, and Apple Pay or Google Pay at checkout. Behind the app, a single inventory service stops the last size 9 being sold twice, and returns run from a screen instead of a spreadsheet."
+    ],
+    "callout": {
+      "title": "Overselling stock across web, app and store?",
+      "text": "Book a call and we will trace how inventory flows between your channels.",
+      "cta": "Trace your stock"
+    }
   },
   "workflow": {
     "title": "From Order to Restock",
     "steps": [
-      { "title": "Order placed", "text": "The app or storefront creates the order, and the inventory service reserves stock at the fulfilling location." },
-      { "title": "Fulfilment", "text": "The order routes to a store or your 3PL by rules you set, and tracking flows back to the customer." },
-      { "title": "Returns", "text": "Customers start a return in the app, pick refund or credit, and your team approves it on one screen." },
-      { "title": "Reorder", "text": "Sell-through and low-stock alerts feed a reorder suggestion your buyer reviews before any purchase order is drafted." }
+      {
+        "title": "Order placed",
+        "text": "The app or storefront creates the order, and the inventory service reserves stock at the fulfilling location."
+      },
+      {
+        "title": "Fulfilment",
+        "text": "The order routes to a store or your 3PL by rules you set, and tracking flows back to the customer."
+      },
+      {
+        "title": "Returns",
+        "text": "Customers start a return in the app, pick refund or credit, and your team approves it on one screen."
+      },
+      {
+        "title": "Reorder",
+        "text": "Sell-through and low-stock alerts feed a reorder suggestion your buyer reviews before any purchase order is drafted."
+      }
     ],
-    "banner": { "text": "Show us where your stock numbers disagree today. We will trace the cause with you on the first call.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Show us where your stock numbers disagree today. We will trace the cause with you on the first call.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What We Build: Store Apps, Back Office and AI for Retailers",
     "items": [
-      { "title": "Native Shopping Apps", "text": "React Native apps on the Shopify Storefront API or your own catalog service, with offline-friendly browsing, saved carts and native payments. Push notifications are segmented, not blasted." },
-      { "title": "Shopify Apps and Extensions", "text": "Public or custom Shopify apps built on the Admin GraphQL API, checkout UI extensions and Shopify Functions for discounts and delivery rules. We handle app review submission for public apps." },
-      { "title": "AI in Retail: Search, Support and Merchandising", "text": "Semantic product search over pgvector, a support assistant that answers order status from your real data, and product copy drafts your merchandiser edits before publishing. Nothing goes live without a person approving it." },
-      { "title": "Retail Inventory Management Software", "text": "A stock service that reconciles POS, 3PL and channel counts per location, with transfer requests between stores and cycle-count screens for store staff on a phone." },
-      { "title": "Ecommerce Automation for Orders and Returns", "text": "Order routing, fraud holds, return approvals and refund triggers run as rules with a log for each decision. High-value refunds wait for a manager to confirm." },
-      { "title": "Loyalty and Clienteling Tools", "text": "Points, tiers and store-associate apps that show a customer's purchase history at the counter, synced with your CRM and email platform." }
+      {
+        "title": "Native Shopping Apps",
+        "text": "React Native apps on the Shopify Storefront API or your own catalog service, with offline-friendly browsing, saved carts and native payments. Push notifications are segmented, not blasted."
+      },
+      {
+        "title": "Shopify Apps and Extensions",
+        "text": "Public or custom Shopify apps built on the Admin GraphQL API, checkout UI extensions and Shopify Functions for discounts and delivery rules. We handle app review submission for public apps."
+      },
+      {
+        "title": "AI in Retail: Search, Support and Merchandising",
+        "text": "Semantic product search over pgvector, a support assistant that answers order status from your real data, and product copy drafts your merchandiser edits before publishing. Nothing goes live without a person approving it."
+      },
+      {
+        "title": "Retail Inventory Management Software",
+        "text": "A stock service that reconciles POS, 3PL and channel counts per location, with transfer requests between stores and cycle-count screens for store staff on a phone."
+      },
+      {
+        "title": "Ecommerce Automation for Orders and Returns",
+        "text": "Order routing, fraud holds, return approvals and refund triggers run as rules with a log for each decision. High-value refunds wait for a manager to confirm."
+      },
+      {
+        "title": "Loyalty and Clienteling Tools",
+        "text": "Points, tiers and store-associate apps that show a customer's purchase history at the counter, synced with your CRM and email platform."
+      }
     ]
   },
   "edge": {
     "title": "Why Retail Teams Work With Us",
     "items": [
-      { "title": "Inventory first", "text": "We map how stock moves before designing screens, because that is where retail apps break." },
-      { "title": "No replatform required", "text": "We extend Shopify, WooCommerce or your existing stack instead of asking you to move." },
-      { "title": "Peak-tested", "text": "We load test checkout and inventory endpoints at your expected sale-day traffic before launch." },
-      { "title": "Weekly demos on staging", "text": "You see the app on your phone every week, with your own catalog loaded." },
-      { "title": "AI with approval gates", "text": "Generated copy, recommendations and refund suggestions are logged and reviewed before they reach customers." }
+      {
+        "title": "Inventory first",
+        "text": "We map how stock moves before designing screens, because that is where retail apps break."
+      },
+      {
+        "title": "No replatform required",
+        "text": "We extend Shopify, WooCommerce or your existing stack instead of asking you to move."
+      },
+      {
+        "title": "Peak-tested",
+        "text": "We load test checkout and inventory endpoints at your expected sale-day traffic before launch."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You see the app on your phone every week, with your own catalog loaded."
+      },
+      {
+        "title": "AI with approval gates",
+        "text": "Generated copy, recommendations and refund suggestions are logged and reviewed before they reach customers."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We walk through order, stock and return flows with your ops lead and look at channel data.", "deliverable": "System map and prioritized feature list" },
-    { "title": "Design", "text": "We design the shopping flow and admin screens in Figma using your brand and real products.", "deliverable": "Clickable prototype" },
-    { "title": "Build", "text": "We build the app and integrations in two-week cycles with weekly demos on staging.", "deliverable": "TestFlight and Play internal builds" },
-    { "title": "Launch", "text": "We load test, submit to the app stores, and run a soft launch with a customer segment.", "deliverable": "Store listings live and launch checklist" },
-    { "title": "Support", "text": "We monitor crashes, sync failures and checkout errors and ship fixes on a release schedule.", "deliverable": "Monthly release notes and health report" }
+    {
+      "title": "Discovery",
+      "text": "We walk through order, stock and return flows with your ops lead and look at channel data.",
+      "deliverable": "System map and prioritized feature list"
+    },
+    {
+      "title": "Design",
+      "text": "We design the shopping flow and admin screens in Figma using your brand and real products.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "We build the app and integrations in two-week cycles with weekly demos on staging.",
+      "deliverable": "TestFlight and Play internal builds"
+    },
+    {
+      "title": "Launch",
+      "text": "We load test, submit to the app stores, and run a soft launch with a customer segment.",
+      "deliverable": "Store listings live and launch checklist"
+    },
+    {
+      "title": "Support",
+      "text": "We monitor crashes, sync failures and checkout errors and ship fixes on a release schedule.",
+      "deliverable": "Monthly release notes and health report"
+    }
   ],
   "tech": [
-    { "name": "Shopify Admin GraphQL API" },
-    { "name": "Shopify Storefront API" },
-    { "name": "React Native" },
-    { "name": "Expo" },
-    { "name": "Next.js" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL with pgvector" },
-    { "name": "Stripe" },
-    { "name": "Klaviyo" },
-    { "name": "Algolia" },
-    { "name": "AWS" }
+    {
+      "name": "Shopify Admin GraphQL API"
+    },
+    {
+      "name": "Shopify Storefront API"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Klaviyo"
+    },
+    {
+      "name": "Algolia"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["D2C fashion and apparel", "Multi-store retail", "Specialty and home goods", "Commerce SaaS"],
+  "industries": [
+    "D2C fashion and apparel",
+    "Multi-store retail",
+    "Specialty and home goods",
+    "Commerce SaaS"
+  ],
   "pricing": {
     "title": "What Drives the Cost of a Retail App",
     "range": "",
@@ -96,33 +224,145 @@
       "A branded shopping app on Shopify with standard checkout is the smaller end of the range. Cost grows with each system the app must talk to: a POS, an ERP, a 3PL, a loyalty provider. Store-level inventory and returns automation add more, because they need reconciliation logic and admin screens, not just API calls."
     ],
     "factors": [
-      { "title": "Channels and locations", "text": "Each extra marketplace, store or warehouse adds stock sync and routing rules." },
-      { "title": "Backend systems", "text": "ERP and POS integrations vary widely in API quality, and some need middleware." },
-      { "title": "Custom checkout", "text": "Subscriptions, bundles, split payments and BNPL add checkout logic and testing." },
-      { "title": "AI features", "text": "Search and support assistants need evaluation sets built from your catalog and tickets." }
+      {
+        "title": "Channels and locations",
+        "text": "Each extra marketplace, store or warehouse adds stock sync and routing rules."
+      },
+      {
+        "title": "Backend systems",
+        "text": "ERP and POS integrations vary widely in API quality, and some need middleware."
+      },
+      {
+        "title": "Custom checkout",
+        "text": "Subscriptions, bundles, split payments and BNPL add checkout logic and testing."
+      },
+      {
+        "title": "AI features",
+        "text": "Search and support assistants need evaluation sets built from your catalog and tickets."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Rules Retail Apps Have to Respect",
     "intro": "These apply to most stores selling online. The exact scope for your project is agreed in writing.",
     "rows": [
-      { "rule": "PCI DSS", "requirement": "Protect cardholder data wherever it is stored, processed or transmitted.", "whatWeBuild": "Hosted payment fields and tokenized cards from Stripe or Razorpay, so raw card numbers never touch your servers." },
-      { "rule": "GDPR and UK GDPR", "requirement": "Lawful basis and consent for marketing, plus access and deletion rights for EU and UK shoppers.", "whatWeBuild": "Consent capture at signup, preference screens, and an export and delete flow in the admin." },
-      { "rule": "WCAG 2.2 AA", "requirement": "Accessibility guidelines commonly used to judge whether a store is usable by people with disabilities.", "whatWeBuild": "Screen reader labels, contrast checks, focus order and dynamic type support tested on real devices." }
+      {
+        "rule": "PCI DSS",
+        "requirement": "Protect cardholder data wherever it is stored, processed or transmitted.",
+        "whatWeBuild": "Hosted payment fields and tokenized cards from Stripe or Razorpay, so raw card numbers never touch your servers."
+      },
+      {
+        "rule": "GDPR and UK GDPR",
+        "requirement": "Lawful basis and consent for marketing, plus access and deletion rights for EU and UK shoppers.",
+        "whatWeBuild": "Consent capture at signup, preference screens, and an export and delete flow in the admin."
+      },
+      {
+        "rule": "WCAG 2.2 AA",
+        "requirement": "Accessibility guidelines commonly used to judge whether a store is usable by people with disabilities.",
+        "whatWeBuild": "Screen reader labels, contrast checks, focus order and dynamic type support tested on real devices."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a native app if we already have a Shopify store?", "a": "Only if repeat customers buy often enough to install it. Apps pay off through push notifications, saved payment and faster reorder. If most of your buyers are one-time, a faster web store is the better spend." },
-    { "q": "Can you build on Shopify without replacing our theme?", "a": "Yes. The app reads from the Storefront API and your theme stays as it is. Admin features are added as a Shopify app or extension." },
-    { "q": "How do you keep stock in sync across channels?", "a": "We use webhooks from each channel and your POS into one inventory service, which publishes available-to-sell back out. A reconciliation job catches anything a webhook missed." },
-    { "q": "What AI in retail is worth building first?", "a": "Usually product search and order-status support, because they use data you already have. Recommendations need enough purchase history to beat a simple bestsellers list." },
-    { "q": "Who owns the app store accounts?", "a": "You do. We publish under your Apple and Google developer accounts and your Shopify Partner organization." },
-    { "q": "Can you work with our 3PL?", "a": "Usually, yes. Most 3PLs offer an API or EDI feed. We check its documentation in discovery and flag gaps before quoting." }
+    {
+      "q": "Do we need a native app if we already have a Shopify store?",
+      "a": "Only if repeat customers buy often enough to install it. Apps pay off through push notifications, saved payment and faster reorder. If most of your buyers are one-time, a faster web store is the better spend."
+    },
+    {
+      "q": "Can you build on Shopify without replacing our theme?",
+      "a": "Yes. The app reads from the Storefront API and your theme stays as it is. Admin features are added as a Shopify app or extension."
+    },
+    {
+      "q": "How do you keep stock in sync across channels?",
+      "a": "We use webhooks from each channel and your POS into one inventory service, which publishes available-to-sell back out. A reconciliation job catches anything a webhook missed."
+    },
+    {
+      "q": "What AI in retail is worth building first?",
+      "a": "Usually product search and order-status support, because they use data you already have. Recommendations need enough purchase history to beat a simple bestsellers list."
+    },
+    {
+      "q": "Who owns the app store accounts?",
+      "a": "You do. We publish under your Apple and Google developer accounts and your Shopify Partner organization."
+    },
+    {
+      "q": "Can you work with our 3PL?",
+      "a": "Usually, yes. Most 3PLs offer an API or EDI feed. We check its documentation in discovery and flag gaps before quoting."
+    }
   ],
-  "relatedSlugs": ["marketplace-app-development", "logistics-software-development", "food-delivery-app-development", "startups-saas"],
+  "relatedSlugs": [
+    "marketplace-app-development",
+    "logistics-software-development",
+    "food-delivery-app-development",
+    "startups-saas"
+  ],
   "finalCta": {
     "title": "Get Your Store, Stock and App Telling the Same Story",
     "text": "Bring your channel list and your messiest ops spreadsheet. We will show you which piece to build first.",
-    "bullets": ["Fixed quote after discovery", "Apps and code in your accounts", "Weekly demos with your real catalog"]
-  }
+    "bullets": [
+      "Fixed quote after discovery",
+      "Apps and code in your accounts",
+      "Weekly demos with your real catalog"
+    ]
+  },
+  "matrix": {
+    "title": "Retail apps: website wrapper vs native commerce app",
+    "intro": "Compare a wrapped storefront with an app built around how shoppers and staff work.",
+    "columns": [
+      "On",
+      "Wrapped website app",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Speed and feel",
+        "Web pages in a shell.",
+        "Native navigation, fast order history and offline browsing."
+      ],
+      [
+        "Stock accuracy",
+        "Updated nightly per channel.",
+        "One inventory service shared by web, app and store."
+      ],
+      [
+        "Checkout",
+        "Card forms typed by hand.",
+        "Apple Pay, Google Pay and saved methods."
+      ],
+      [
+        "Returns",
+        "Emails and spreadsheets.",
+        "Return request, label and refund tracked in one screen."
+      ],
+      [
+        "Re-engagement",
+        "Generic email blasts.",
+        "Push alerts on restock, price drops and order events."
+      ],
+      [
+        "Pricing",
+        "Per-order or per-app platform fees.",
+        "Fixed build, then hosting you control."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Retail discovery",
+      "text": "A 2 or 4 week workshop on catalog, inventory and returns, ending in architecture and a fixed estimate.",
+      "bestFor": "Brands unsure how app and store systems fit together.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope commerce app",
+      "text": "Native shopping app, inventory sync and returns tooling built to agreed milestones.",
+      "bestFor": "D2C brands with an existing storefront and a launch date.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Mobile and backend developers on your board from $23 per hour.",
+      "bestFor": "Retailers shipping a feature every sprint.",
+      "featured": false
+    }
+  ]
 }

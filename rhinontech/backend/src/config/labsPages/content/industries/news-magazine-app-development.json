@@ -15,78 +15,205 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Your CMS stays the source", "text": "WordPress, Ghost, Sanity or Contentful feed web and app through their APIs." },
-      { "title": "Subscriptions that convert", "text": "Metered and hard paywalls, trials and gift links, with Apple, Google and Stripe billing reconciled." },
-      { "title": "Fast on slow phones", "text": "Server-rendered articles, lazy-loaded ads and images sized for each device." }
+      {
+        "title": "Your CMS stays the source",
+        "text": "WordPress, Ghost, Sanity or Contentful feed web and app through their APIs."
+      },
+      {
+        "title": "Subscriptions that convert",
+        "text": "Metered and hard paywalls, trials and gift links, with Apple, Google and Stripe billing reconciled."
+      },
+      {
+        "title": "Fast on slow phones",
+        "text": "Server-rendered articles, lazy-loaded ads and images sized for each device."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A reader app for iOS and Android, a fast web front end or both, plus a push console and paywall settings for your audience team." },
-    { "title": "Who it is for", "text": "Newspapers, magazines, trade titles, newsletter businesses and independent newsrooms that want a direct relationship with readers." },
-    { "title": "Timeline", "text": "The news and magazine app development timeline for a focused MVP, with articles from your CMS, sections, push alerts and a paywall, is typically 4 to 10 weeks." },
-    { "title": "Team", "text": "Web and mobile engineers with QA from our India-based team, overlapping your newsroom's hours so a fix before a big news day does not wait overnight." },
-    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and IP, plus every subscriber and reader record." },
-    { "title": "CMS and ad stack", "text": "WordPress REST API or WPGraphQL, Ghost, Sanity and Contentful, with Google Ad Manager and analytics such as GA4 or Chartbeat." }
+    {
+      "title": "What you get",
+      "text": "A reader app for iOS and Android, a fast web front end or both, plus a push console and paywall settings for your audience team."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Newspapers, magazines, trade titles, newsletter businesses and independent newsrooms that want a direct relationship with readers."
+    },
+    {
+      "title": "Timeline",
+      "text": "The news and magazine app development timeline for a focused MVP, with articles from your CMS, sections, push alerts and a paywall, is typically 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "Web and mobile engineers with QA from our India-based team, overlapping your newsroom's hours so a fix before a big news day does not wait overnight."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and IP, plus every subscriber and reader record."
+    },
+    {
+      "title": "CMS and ad stack",
+      "text": "WordPress REST API or WPGraphQL, Ghost, Sanity and Contentful, with Google Ad Manager and analytics such as GA4 or Chartbeat."
+    }
   ],
   "overview": {
     "title": "Custom News and Magazine App Development That Editors Do Not Fight",
     "paragraphs": [
       "A news app fails in two ways. Readers leave because articles load slowly, ads shove the text around and the paywall appears on the wrong story. Editors give up because publishing to the app is a separate job from publishing to the site. We design against both: one CMS feeding web and app, rendering that stays fast with ads switched on, and paywall rules your audience team can change without an app release.",
-      "The best news and magazine solutions for a small title are often a well-built web experience plus newsletters, not a native app. Native apps pay off when you have a loyal daily audience, push alerts that readers actually want, or a print edition people like to read offline. We help you decide which fits, then build that version properly."
-    ]
+      "The best news and magazine solutions for a small title are often a well-built web experience plus newsletters, not a native app. Native apps pay off when you have a loyal daily audience, push alerts that readers actually want, or a print edition people like to read offline. We help you decide which fits, then build that version properly.",
+      "A news app fails in two ways. Readers leave because pages load slowly and ads push the text around. Editors leave because publishing a story needs three tools and a developer. We build the reader app and site with fast article pages, push alerts and a metered or subscriber paywall, plus an editorial CMS with drafts, scheduling, bylines and media handling. Ad slots reserve space, so the layout does not jump. You get analytics on reads and subscriptions."
+    ],
+    "callout": {
+      "title": "Slow pages and clumsy publishing?",
+      "text": "Book a call and share your slowest article page.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "From Published Story to Reader's Lock Screen",
     "steps": [
-      { "title": "Editor publishes", "text": "The story goes live in your CMS as usual, with section, tags and an app-only push priority field." },
-      { "title": "Cache refreshes", "text": "A webhook clears the CDN cache for the article and the affected section pages within seconds." },
-      { "title": "Push goes to the right readers", "text": "If flagged as breaking, the push console previews the alert and sends it only to readers following that topic." },
-      { "title": "Paywall decides access", "text": "The entitlement service checks the reader's plan and meter count, then shows the story, a teaser or a sign-in prompt." }
+      {
+        "title": "Editor publishes",
+        "text": "The story goes live in your CMS as usual, with section, tags and an app-only push priority field."
+      },
+      {
+        "title": "Cache refreshes",
+        "text": "A webhook clears the CDN cache for the article and the affected section pages within seconds."
+      },
+      {
+        "title": "Push goes to the right readers",
+        "text": "If flagged as breaking, the push console previews the alert and sends it only to readers following that topic."
+      },
+      {
+        "title": "Paywall decides access",
+        "text": "The entitlement service checks the reader's plan and meter count, then shows the story, a teaser or a sign-in prompt."
+      }
     ],
-    "banner": { "text": "Send us your site and your CMS. We will show you where the time goes on an article page and what the app needs from your feed.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Send us your site and your CMS. We will show you where the time goes on an article page and what the app needs from your feed.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Building a News and Magazine App for Startups and Established Titles",
     "items": [
-      { "title": "News and Magazine App Features Readers Use Daily", "text": "Topic follows, saved articles, breaking-news alerts with per-topic opt-in, dark mode, text size controls and audio versions of articles. Search ranks recent stories first." },
-      { "title": "Paywalls and Subscription Management", "text": "Metered, freemium and hard paywalls, registration walls, trials, gift links and a subscriber account area. Entitlements stay in sync across web, iOS and Android." },
-      { "title": "Digital Editions and Offline Reading", "text": "Downloadable issues for magazines in page-turn or reflowable layouts. Background downloads let commuters read underground or on a flight." },
-      { "title": "Newsroom Tools and Push Console", "text": "A push console with audience segments and previews, scheduled homepage modules and live blogs that editors update from the CMS without touching code." },
-      { "title": "News and Magazine App Development Cost by Scope", "text": "Cost depends on platforms, how many CMS content types the app has to render, paywall rules and whether you need digital editions. A web-first launch with a native app later usually costs less up front." },
-      { "title": "News and Magazine App Development in India for International Titles", "text": "We work with publishers in the US, UK, UAE and India from our India-based team. Release windows are planned around your news calendar, not ours." }
+      {
+        "title": "News and Magazine App Features Readers Use Daily",
+        "text": "Topic follows, saved articles, breaking-news alerts with per-topic opt-in, dark mode, text size controls and audio versions of articles. Search ranks recent stories first."
+      },
+      {
+        "title": "Paywalls and Subscription Management",
+        "text": "Metered, freemium and hard paywalls, registration walls, trials, gift links and a subscriber account area. Entitlements stay in sync across web, iOS and Android."
+      },
+      {
+        "title": "Digital Editions and Offline Reading",
+        "text": "Downloadable issues for magazines in page-turn or reflowable layouts. Background downloads let commuters read underground or on a flight."
+      },
+      {
+        "title": "Newsroom Tools and Push Console",
+        "text": "A push console with audience segments and previews, scheduled homepage modules and live blogs that editors update from the CMS without touching code."
+      },
+      {
+        "title": "News and Magazine App Development Cost by Scope",
+        "text": "Cost depends on platforms, how many CMS content types the app has to render, paywall rules and whether you need digital editions. A web-first launch with a native app later usually costs less up front."
+      },
+      {
+        "title": "News and Magazine App Development in India for International Titles",
+        "text": "We work with publishers in the US, UK, UAE and India from our India-based team. Release windows are planned around your news calendar, not ours."
+      }
     ]
   },
   "edge": {
     "title": "Built for How Newsrooms Work",
     "items": [
-      { "title": "We do not replace your CMS", "text": "Editors keep their workflow. We read from the CMS API and add only the fields the app needs." },
-      { "title": "Speed measured with ads on", "text": "We track Core Web Vitals on real article pages with ads loaded and agree an ad loading plan with your ad ops team." },
-      { "title": "Traffic spikes expected", "text": "Breaking news can swamp an origin server, so article pages are cached at the CDN and load-tested before launch." },
-      { "title": "Accessible by default", "text": "Readable type, scalable text, screen-reader labels, alt text from the CMS and captions on video." }
+      {
+        "title": "We do not replace your CMS",
+        "text": "Editors keep their workflow. We read from the CMS API and add only the fields the app needs."
+      },
+      {
+        "title": "Speed measured with ads on",
+        "text": "We track Core Web Vitals on real article pages with ads loaded and agree an ad loading plan with your ad ops team."
+      },
+      {
+        "title": "Traffic spikes expected",
+        "text": "Breaking news can swamp an origin server, so article pages are cached at the CDN and load-tested before launch."
+      },
+      {
+        "title": "Accessible by default",
+        "text": "Readable type, scalable text, screen-reader labels, alt text from the CMS and captions on video."
+      }
     ]
   },
   "process": [
-    { "title": "Audience and CMS review", "text": "We look at your traffic sources, subscriber model, CMS content types and ad setup.", "deliverable": "Web versus app recommendation and fixed estimate" },
-    { "title": "Article template first", "text": "We build the article page and paywall check before anything else, because that is where readers spend their time.", "deliverable": "Article page with paywall on staging" },
-    { "title": "Build", "text": "Sections, search, push, account area and editions, with weekly demos and CI/CD from week one.", "deliverable": "Full reader app on staging" },
-    { "title": "Newsroom training", "text": "Editors and the audience team learn the push console and paywall settings on staging with real stories.", "deliverable": "Trained newsroom and playbook" },
-    { "title": "Launch and support", "text": "Store releases, monitoring on article speed and crash rates, and post-launch maintenance.", "deliverable": "Production release and support plan" }
+    {
+      "title": "Audience and CMS review",
+      "text": "We look at your traffic sources, subscriber model, CMS content types and ad setup.",
+      "deliverable": "Web versus app recommendation and fixed estimate"
+    },
+    {
+      "title": "Article template first",
+      "text": "We build the article page and paywall check before anything else, because that is where readers spend their time.",
+      "deliverable": "Article page with paywall on staging"
+    },
+    {
+      "title": "Build",
+      "text": "Sections, search, push, account area and editions, with weekly demos and CI/CD from week one.",
+      "deliverable": "Full reader app on staging"
+    },
+    {
+      "title": "Newsroom training",
+      "text": "Editors and the audience team learn the push console and paywall settings on staging with real stories.",
+      "deliverable": "Trained newsroom and playbook"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Store releases, monitoring on article speed and crash rates, and post-launch maintenance.",
+      "deliverable": "Production release and support plan"
+    }
   ],
   "tech": [
-    { "name": "Next.js" },
-    { "name": "React Native" },
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "WordPress REST API" },
-    { "name": "Sanity" },
-    { "name": "Contentful" },
-    { "name": "Google Ad Manager" },
-    { "name": "Firebase Cloud Messaging" },
-    { "name": "RevenueCat" },
-    { "name": "Stripe" },
-    { "name": "Cloudflare" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "WordPress REST API"
+    },
+    {
+      "name": "Sanity"
+    },
+    {
+      "name": "Contentful"
+    },
+    {
+      "name": "Google Ad Manager"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    },
+    {
+      "name": "RevenueCat"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Cloudflare"
+    }
   ],
-  "industries": ["News Publishing", "Magazines", "Newsletters and Independent Media", "Trade Media"],
+  "industries": [
+    "News Publishing",
+    "Magazines",
+    "Newsletters and Independent Media",
+    "Trade Media"
+  ],
   "pricing": {
     "title": "How We Price a Publisher App",
     "range": "",
@@ -95,23 +222,119 @@
       "We give a fixed estimate after a 2 or 4 week discovery workshop, with the fee credited to the build. Running costs such as push notifications, CDN traffic and app store fees scale with your audience, so we model them with you before launch."
     ],
     "factors": [
-      { "title": "Content types", "text": "Articles are simple. Live blogs, galleries, podcasts, video and interactive graphics each need their own template." },
-      { "title": "Paywall model", "text": "A single subscription is straightforward. Metering, bundles, corporate licences and gift links add rules and testing." },
-      { "title": "Platforms", "text": "Web only, native apps, or both, plus tablet layouts for digital editions." },
-      { "title": "Ad integration", "text": "Header bidding, ad refresh and consent management add work with your ad ops team." }
+      {
+        "title": "Content types",
+        "text": "Articles are simple. Live blogs, galleries, podcasts, video and interactive graphics each need their own template."
+      },
+      {
+        "title": "Paywall model",
+        "text": "A single subscription is straightforward. Metering, bundles, corporate licences and gift links add rules and testing."
+      },
+      {
+        "title": "Platforms",
+        "text": "Web only, native apps, or both, plus tablet layouts for digital editions."
+      },
+      {
+        "title": "Ad integration",
+        "text": "Header bidding, ad refresh and consent management add work with your ad ops team."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a native app or is the web enough?", "a": "For many titles the web plus newsletters is enough. A native app pays off when you have a daily habit to build, push alerts readers value or offline editions to deliver." },
-    { "q": "Can the app use our existing WordPress site?", "a": "Yes. We read posts, categories, authors and media through the WordPress REST API or WPGraphQL, and add custom fields for app-only settings such as push priority." },
-    { "q": "How does a paywall work across web and app?", "a": "One entitlement service decides access everywhere. A reader who subscribes on the web is recognised in the app after sign-in, and app store purchases are verified on the server and linked to the same account." },
-    { "q": "Can you help us appear in Google News and Apple News?", "a": "We can make sure your feeds and structured data meet their publisher requirements. Acceptance into those programs is their decision, so we cannot promise it." },
-    { "q": "Who owns the subscriber data?", "a": "You do. Subscriber records live in your database and payment accounts, and the code and cloud accounts are yours." }
+    {
+      "q": "Do we need a native app or is the web enough?",
+      "a": "For many titles the web plus newsletters is enough. A native app pays off when you have a daily habit to build, push alerts readers value or offline editions to deliver."
+    },
+    {
+      "q": "Can the app use our existing WordPress site?",
+      "a": "Yes. We read posts, categories, authors and media through the WordPress REST API or WPGraphQL, and add custom fields for app-only settings such as push priority."
+    },
+    {
+      "q": "How does a paywall work across web and app?",
+      "a": "One entitlement service decides access everywhere. A reader who subscribes on the web is recognised in the app after sign-in, and app store purchases are verified on the server and linked to the same account."
+    },
+    {
+      "q": "Can you help us appear in Google News and Apple News?",
+      "a": "We can make sure your feeds and structured data meet their publisher requirements. Acceptance into those programs is their decision, so we cannot promise it."
+    },
+    {
+      "q": "Who owns the subscriber data?",
+      "a": "You do. Subscriber records live in your database and payment accounts, and the code and cloud accounts are yours."
+    }
   ],
-  "relatedSlugs": ["entertainment-app-development", "social-media-app-development", "elearning-app-development"],
+  "relatedSlugs": [
+    "entertainment-app-development",
+    "social-media-app-development",
+    "elearning-app-development"
+  ],
   "finalCta": {
     "title": "Give Your Readers a Reason to Open the App Tomorrow",
     "text": "Show us your site, your CMS and your subscription numbers. We will tell you whether an app, a faster web experience or both will move them.",
-    "bullets": ["NDA signed before we look at anything", "Your CMS and editorial workflow stay in place", "Subscriber data and code stay yours"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Your CMS and editorial workflow stay in place",
+      "Subscriber data and code stay yours"
+    ]
+  },
+  "matrix": {
+    "title": "Stock publishing theme vs a custom news product",
+    "intro": "This compares a stock publishing theme with an app and CMS built for your newsroom.",
+    "columns": [
+      "On",
+      "Stock theme and plugins",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Plugin licenses plus developer fixes",
+        "Fixed build price for reader app and CMS"
+      ],
+      [
+        "Page speed",
+        "Heavy themes and ad scripts",
+        "Fast templates with reserved ad space"
+      ],
+      [
+        "Paywall",
+        "Plugin rules that misfire",
+        "Metered or subscriber logic tested per story type"
+      ],
+      [
+        "Editorial flow",
+        "Several tools per story",
+        "Drafts, review, scheduling and bylines in one CMS"
+      ],
+      [
+        "Reader app",
+        "Wrapped website",
+        "Native feel with push alerts and offline reading"
+      ],
+      [
+        "Ownership",
+        "Plugin vendors set limits",
+        "You own code, content and subscriber data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Publisher discovery",
+      "text": "A 2 or 4 week workshop covering readers, editors and revenue model, with a fixed estimate.",
+      "bestFor": "Publishers choosing a paywall approach",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price news platform",
+      "text": "Reader app, CMS and paywall delivered in milestones.",
+      "bestFor": "A defined audience and content model",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Developers from $23 per hour for features after launch.",
+      "bestFor": "Publishers with a steady backlog",
+      "featured": false
+    }
+  ]
 }

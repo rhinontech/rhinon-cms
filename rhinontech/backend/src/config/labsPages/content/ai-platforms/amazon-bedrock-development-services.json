@@ -59,8 +59,14 @@
     "title": "Amazon Bedrock Consulting: When It Is the Right Platform",
     "paragraphs": [
       "Bedrock is a good fit when procurement, data residency or an existing AWS Enterprise agreement makes a direct OpenAI or Anthropic contract slow. You get several model families behind one SDK, regional endpoints, and IAM instead of loose API keys. Our Amazon Bedrock consulting starts by checking which models are enabled in your regions, what quotas you have, and whether provisioned throughput is worth it.",
-      "The limits are real. New model versions sometimes reach Bedrock after the vendor's own API, some features differ from the native API, and on-demand quotas can throttle a busy launch. Knowledge Bases are quick to stand up but give you less control over chunking than a custom pipeline. We tell you which parts to use as managed services and which to build yourself, and we document those Amazon Bedrock solutions as an architecture decision record."
-    ]
+      "The limits are real. New model versions sometimes reach Bedrock after the vendor's own API, some features differ from the native API, and on-demand quotas can throttle a busy launch. Knowledge Bases are quick to stand up but give you less control over chunking than a custom pipeline. We tell you which parts to use as managed services and which to build yourself, and we document those Amazon Bedrock solutions as an architecture decision record.",
+      "A Bedrock project usually begins with a security review rather than a model choice. Which VPC endpoints are allowed, which IAM role may invoke which model, where prompts and responses are logged, and which regions the data may touch. We settle those first, then build the feature: an agent with action groups, a knowledge base over S3, or a Guardrails policy in front of a customer-facing chat. Cost drivers, mostly input and output tokens and any provisioned throughput, are estimated before the first sprint."
+    ],
+    "callout": {
+      "title": "Need Bedrock to pass your cloud review?",
+      "text": "Book a call and we will walk through IAM, VPC and logging choices for your account.",
+      "cta": "Plan the AWS setup"
+    }
   },
   "workflow": {
     "title": "How a Bedrock Request Flows",
@@ -269,5 +275,66 @@
       "Infrastructure as code in your repo",
       "Monthly running cost projected before build"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Bedrock in your account vs a direct model API",
+    "intro": "Compare calling a model vendor directly with building inside AWS Bedrock.",
+    "columns": [
+      "On",
+      "Direct model API",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Network path",
+        "Traffic leaves your cloud to a third-party endpoint.",
+        "Calls stay inside AWS through VPC endpoints."
+      ],
+      [
+        "Access control",
+        "API keys stored and rotated by hand.",
+        "IAM roles scoped per service and per model."
+      ],
+      [
+        "Model choice",
+        "One vendor's family.",
+        "Claude, Llama, Mistral, Cohere and Amazon Nova behind one SDK."
+      ],
+      [
+        "Data controls",
+        "Redaction handled in application code only.",
+        "Guardrails policies plus logging to CloudWatch or S3."
+      ],
+      [
+        "Billing",
+        "Separate vendor contract and invoice.",
+        "Usage appears on your existing AWS bill."
+      ],
+      [
+        "Limits",
+        "Fewer AWS integrations to wire.",
+        "Model availability varies by region and quotas need requests."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Bedrock readiness review",
+      "text": "A short review of IAM, networking, logging and model quotas ending in architecture and a fixed estimate.",
+      "bestFor": "AWS-native teams facing a security or procurement gate.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope Bedrock build",
+      "text": "Agent, knowledge base or guarded chat feature built in your AWS account to agreed milestones.",
+      "bestFor": "A defined feature with an AWS-first mandate.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated AWS AI engineer",
+      "text": "An engineer on your board from $23 per hour for Bedrock features and infrastructure.",
+      "bestFor": "Teams adding several AI features on AWS over time.",
+      "featured": false
+    }
+  ]
 }

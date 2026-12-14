@@ -60,8 +60,14 @@
     "paragraphs": [
       "Calling a model is one line of code. Making it dependable inside a product takes more: a service layer that handles retries, timeouts and provider fallbacks; retrieval that pulls the right records under the user's permissions; structured outputs validated against a schema; and a log of every prompt, response and cost. We add that layer once, so each new AI feature reuses it.",
       "The first decision is what to build. We look for tasks where your users already read, summarise or retype text, and where a wrong answer can be caught before it does harm. Ticket triage, call note summaries and drafted follow-ups are common first features. An ai crm integration that drafts the next email from deal history, then waits for the rep to approve it, is a good example of both.",
-      "Your ai integration cost depends on the number of features, the data you need to retrieve from, and how strict the review flow must be. Model usage is billed by the provider to your own account, and we set spend alerts before it surprises anyone. Caching repeat requests and routing simple tasks to smaller models usually keeps that running cost modest."
-    ]
+      "Your ai integration cost depends on the number of features, the data you need to retrieve from, and how strict the review flow must be. Model usage is billed by the provider to your own account, and we set spend alerts before it surprises anyone. Caching repeat requests and routing simple tasks to smaller models usually keeps that running cost modest.",
+      "The usual starting point is a feature request: search the knowledge base, summarize this ticket, draft this reply. Touching production code for that feels risky, so teams stall. We add AI behind a service boundary: a small API that your existing app calls, with retrieval over your documents, a logged prompt, a timeout and a fallback to the old behavior. If the model is down or wrong, your product keeps working. Rollout starts with an internal flag."
+    ],
+    "callout": {
+      "title": "AI feature stuck in planning?",
+      "text": "Book a call and we will find the safest first place to add AI in your codebase.",
+      "cta": "Find My First Feature"
+    }
   },
   "workflow": {
     "title": "How One AI Feature Moves From Idea to Production",
@@ -273,5 +279,61 @@
       "Evaluation sets built from your own data before launch",
       "You own the code, prompts and provider accounts"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Adding AI to your existing app vs rebuilding on a new platform",
+    "intro": "How much of your working product you put at risk.",
+    "columns": [
+      "On",
+      "Platform rewrite",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Scope",
+        "New platform, months before any value",
+        "One feature added behind a service boundary"
+      ],
+      [
+        "Risk",
+        "Whole product in flux",
+        "Feature flag and fallback to current behavior"
+      ],
+      [
+        "Data",
+        "Migrated into a new system",
+        "Read from your existing database and documents"
+      ],
+      [
+        "Quality",
+        "Judged by demo",
+        "Evaluation set run before each release"
+      ],
+      [
+        "Cost",
+        "Large upfront commitment",
+        "Per-feature scope, token spend monitored"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map where AI fits in your codebase, test sample inputs and fix an estimate.",
+      "bestFor": "Teams with several candidate features.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the AI service, retrieval, integration points and logging to a fixed scope.",
+      "bestFor": "Teams ready to ship a first AI feature.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add AI features one by one and keep the evaluation set current.",
+      "bestFor": "Products with a roadmap of AI additions.",
+      "featured": false
+    }
+  ]
 }

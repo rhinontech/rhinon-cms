@@ -60,8 +60,14 @@
     "paragraphs": [
       "Native iOS work is half code and half platform rules. Background modes, permission prompts, privacy manifests, in-app purchase rules and App Review guidelines all shape what you can ship. A Swift developer who knows them saves you rejected builds and rework. We screen for that as well as for Swift itself.",
       "The swift developers hiring process is short. You tell us the app and the backlog, we shortlist engineers who have shipped apps like yours, you interview them, and they start on a real ticket. Our vetting covers SwiftUI state management, concurrency, memory issues found with Instruments, and how the candidate structures a feature for testing.",
-      "Work we often see includes field and inspection apps for construction teams with offline storage and photo capture, patient-facing apps for HealthTech SaaS vendors that read HealthKit data with user consent, and B2B SaaS companion apps with push notifications, widgets and sign in with Apple. Each one stores sensitive data in the Keychain, encrypts local files, and talks only to your API over TLS."
-    ]
+      "Work we often see includes field and inspection apps for construction teams with offline storage and photo capture, patient-facing apps for HealthTech SaaS vendors that read HealthKit data with user consent, and B2B SaaS companion apps with push notifications, widgets and sign in with Apple. Each one stores sensitive data in the Keychain, encrypts local files, and talks only to your API over TLS.",
+      "Swift apps carry a hidden cost when they began as Objective-C: mixed codebases with half-finished SwiftUI screens, retain cycles nobody can trace and a build time that grows every month. Hiring a Swift developer who only writes new features misses that cleanup. Our Swift developers are vetted on SwiftUI, Combine, async/await and Objective-C interop, and can ship native features on iOS, iPadOS and watchOS while moving old modules over in small, testable steps."
+    ],
+    "callout": {
+      "title": "Objective-C code holding you back?",
+      "text": "Book a call and describe your app; we will outline how to migrate modules to Swift without freezing releases.",
+      "cta": "Plan my Swift migration"
+    }
   },
   "workflow": {
     "title": "How a Swift Developer Ships Their First Build",
@@ -286,6 +292,47 @@
       "From $23 an hour, no minimum term",
       "SwiftUI, UIKit and App Store releases",
       "No-cost replacement with handover notes"
+    ]
+  },
+  "matrix": {
+    "title": "Swift Application Development: Rewrite Everything or Migrate Step by Step",
+    "intro": "Two common paths to a modern Swift app lead to very different risks and costs.",
+    "columns": [
+      "On",
+      "Full rewrite from scratch",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Large upfront budget before anything ships",
+        "Rate from $23 per hour, or fixed price per module"
+      ],
+      [
+        "Release risk",
+        "Big-bang cutover with new bugs everywhere",
+        "Module-by-module migration shipped through TestFlight"
+      ],
+      [
+        "Old code",
+        "Thrown away, including hard-won fixes",
+        "Objective-C kept where it works, wrapped in Swift interfaces"
+      ],
+      [
+        "Testing",
+        "Written at the end, if ever",
+        "Tests added around each module before it moves"
+      ],
+      [
+        "Devices",
+        "iPhone only unless asked",
+        "iPadOS and watchOS targets considered during design"
+      ],
+      [
+        "Ownership",
+        "Repos handed over at the end",
+        "You own code and Apple developer account from day one"
+      ]
     ]
   }
 }

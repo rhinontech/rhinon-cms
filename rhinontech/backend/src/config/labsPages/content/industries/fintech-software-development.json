@@ -15,79 +15,207 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Ledger before UI", "text": "Every balance comes from a double-entry ledger, not a number stored on a user row." },
-      { "title": "Idempotent money movement", "text": "Payments, payouts and webhooks carry idempotency keys so retries never duplicate a transfer." },
-      { "title": "Evidence on file", "text": "KYC results, consent records and admin actions are stored with timestamps for audits and partner reviews." }
+      {
+        "title": "Ledger before UI",
+        "text": "Every balance comes from a double-entry ledger, not a number stored on a user row."
+      },
+      {
+        "title": "Idempotent money movement",
+        "text": "Payments, payouts and webhooks carry idempotency keys so retries never duplicate a transfer."
+      },
+      {
+        "title": "Evidence on file",
+        "text": "KYC results, consent records and admin actions are stored with timestamps for audits and partner reviews."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A customer-facing web or mobile app, the ledger and payment services behind it, KYC and onboarding flows, and an operations console for your support and risk teams." },
-    { "title": "Who it is for", "text": "Fintech founders building on payment and banking partners, and finance teams at SaaS companies adding payments, payouts or lending to their product." },
-    { "title": "Timeline", "text": "A focused MVP on top of licensed partners usually ships in 6 to 10 weeks. Partner onboarding and their reviews often set the real launch date, so we start those early." },
-    { "title": "Team", "text": "A tech lead who owns the ledger and payment design, backend and mobile engineers, and a QA engineer who writes reconciliation tests." },
-    { "title": "Ownership", "text": "Code, cloud accounts, partner API keys and ledger data stay in your name. Secrets are stored encrypted in your cloud key management service." },
-    { "title": "Partners", "text": "Stripe, Razorpay, Plaid, Modern Treasury, UPI through Indian payment gateways, and KYC providers such as Onfido, Persona or Digio." }
+    {
+      "title": "What you get",
+      "text": "A customer-facing web or mobile app, the ledger and payment services behind it, KYC and onboarding flows, and an operations console for your support and risk teams."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Fintech founders building on payment and banking partners, and finance teams at SaaS companies adding payments, payouts or lending to their product."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused MVP on top of licensed partners usually ships in 6 to 10 weeks. Partner onboarding and their reviews often set the real launch date, so we start those early."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who owns the ledger and payment design, backend and mobile engineers, and a QA engineer who writes reconciliation tests."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, cloud accounts, partner API keys and ledger data stay in your name. Secrets are stored encrypted in your cloud key management service."
+    },
+    {
+      "title": "Partners",
+      "text": "Stripe, Razorpay, Plaid, Modern Treasury, UPI through Indian payment gateways, and KYC providers such as Onfido, Persona or Digio."
+    }
   ],
   "overview": {
     "title": "What Fintech App Development Companies Get Wrong About Money",
     "paragraphs": [
       "Many fintech app development companies treat money as a number in a column. Then a webhook arrives twice, a refund lands after a chargeback, and the balance on screen no longer matches the bank. Fixing that after launch means replaying months of events by hand.",
       "The best fintech companies treat the ledger as the product. Every movement is a journal entry with a debit and a credit, linked to the external event that caused it: a card authorization, an ACH return, a UPI collect request. Balances are derived, not stored. Reconciliation jobs compare the ledger to the provider's settlement files each day and flag breaks for a person to resolve.",
-      "We build that way from the first sprint. It costs slightly more up front and saves the rewrite that most early fintech products need once a partner bank or auditor asks how a number was calculated. The rest of the stack is ordinary: Next.js or React Native for the app, Node.js or Python services, PostgreSQL with strict constraints, all deployed to your AWS account."
-    ]
+      "We build that way from the first sprint. It costs slightly more up front and saves the rewrite that most early fintech products need once a partner bank or auditor asks how a number was calculated. The rest of the stack is ordinary: Next.js or React Native for the app, Node.js or Python services, PostgreSQL with strict constraints, all deployed to your AWS account.",
+      "Money is not just a number in a column. A webhook arrives twice, a refund lands after a chargeback, and the balances stop matching the bank. We build fintech software on a ledger with double-entry records, idempotent payment handlers and reconciliation jobs that compare your books with provider statements each day. Payments, lending and wealth products get the screens, KYC flow and admin tools they need. Compliance scope is agreed in writing for each project."
+    ],
+    "callout": {
+      "title": "Balances not matching the bank?",
+      "text": "Book a call and describe one payment flow; we will point to where mismatches start.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How a Payment Moves Through the System",
     "steps": [
-      { "title": "Intent", "text": "The app creates a payment intent with an idempotency key and checks limits and risk rules." },
-      { "title": "Execute", "text": "The payment partner processes the transfer and sends status by webhook." },
-      { "title": "Record", "text": "Each status change posts balanced ledger entries tied to the partner's reference ID." },
-      { "title": "Reconcile", "text": "A daily job matches ledger entries to settlement files and queues any break for review." }
+      {
+        "title": "Intent",
+        "text": "The app creates a payment intent with an idempotency key and checks limits and risk rules."
+      },
+      {
+        "title": "Execute",
+        "text": "The payment partner processes the transfer and sends status by webhook."
+      },
+      {
+        "title": "Record",
+        "text": "Each status change posts balanced ledger entries tied to the partner's reference ID."
+      },
+      {
+        "title": "Reconcile",
+        "text": "A daily job matches ledger entries to settlement files and queues any break for review."
+      }
     ],
-    "banner": { "text": "Walk us through how money enters and leaves your product. We will sketch the ledger with you on the first call.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Walk us through how money enters and leaves your product. We will sketch the ledger with you on the first call.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What We Build, and Where We Fit Among Fintech Software Development Companies",
     "items": [
-      { "title": "Finance Software Development Services for Back-Office Teams", "text": "Reconciliation tools, payout approval queues, invoice and collections workflows, and reporting for finance teams who currently close the month in spreadsheets." },
-      { "title": "Finance Mobile App Development", "text": "React Native or Flutter apps for wallets, budgeting, investing or lending, with biometric login, device binding and transaction push notifications. Sensitive screens block screenshots where the platform allows it." },
-      { "title": "AI Features Finance AI Companies Are Shipping", "text": "Document extraction for bank statements and payslips, transaction categorization, and support assistants that answer from your policy docs. Outputs are checked against evaluation sets before launch, and credit decisions stay with a person." },
-      { "title": "Payments and Payouts", "text": "Card, ACH, UPI and bank transfer flows through your chosen processors, with retries, refunds, disputes and scheduled payouts mapped to ledger entries." },
-      { "title": "KYC and Onboarding", "text": "Identity and document checks through providers such as Onfido, Persona or Digio, with manual review queues for edge cases and a record of every decision." },
-      { "title": "Lending and Credit Workflows", "text": "Application forms, bank data pulls through Plaid or India's Account Aggregator network, rule-based eligibility, repayment schedules and collections reminders." }
+      {
+        "title": "Finance Software Development Services for Back-Office Teams",
+        "text": "Reconciliation tools, payout approval queues, invoice and collections workflows, and reporting for finance teams who currently close the month in spreadsheets."
+      },
+      {
+        "title": "Finance Mobile App Development",
+        "text": "React Native or Flutter apps for wallets, budgeting, investing or lending, with biometric login, device binding and transaction push notifications. Sensitive screens block screenshots where the platform allows it."
+      },
+      {
+        "title": "AI Features Finance AI Companies Are Shipping",
+        "text": "Document extraction for bank statements and payslips, transaction categorization, and support assistants that answer from your policy docs. Outputs are checked against evaluation sets before launch, and credit decisions stay with a person."
+      },
+      {
+        "title": "Payments and Payouts",
+        "text": "Card, ACH, UPI and bank transfer flows through your chosen processors, with retries, refunds, disputes and scheduled payouts mapped to ledger entries."
+      },
+      {
+        "title": "KYC and Onboarding",
+        "text": "Identity and document checks through providers such as Onfido, Persona or Digio, with manual review queues for edge cases and a record of every decision."
+      },
+      {
+        "title": "Lending and Credit Workflows",
+        "text": "Application forms, bank data pulls through Plaid or India's Account Aggregator network, rule-based eligibility, repayment schedules and collections reminders."
+      }
     ]
   },
   "edge": {
     "title": "Why Fintech Teams Work With Us",
     "items": [
-      { "title": "Double-entry from day one", "text": "Your ledger balances from the first transaction, which makes partner and audit reviews simpler." },
-      { "title": "Partner-ready documentation", "text": "We write the architecture and data flow documents partner banks and processors usually ask for." },
-      { "title": "Approval gates on money", "text": "Manual payouts, limit changes and refunds above a threshold require a second person." },
-      { "title": "Security basics done properly", "text": "Encryption in transit and at rest, role-based access, audit logs and secrets in a managed vault." },
-      { "title": "AI that does not decide credit", "text": "AI extracts and summarizes. Rules and people decide." }
+      {
+        "title": "Double-entry from day one",
+        "text": "Your ledger balances from the first transaction, which makes partner and audit reviews simpler."
+      },
+      {
+        "title": "Partner-ready documentation",
+        "text": "We write the architecture and data flow documents partner banks and processors usually ask for."
+      },
+      {
+        "title": "Approval gates on money",
+        "text": "Manual payouts, limit changes and refunds above a threshold require a second person."
+      },
+      {
+        "title": "Security basics done properly",
+        "text": "Encryption in transit and at rest, role-based access, audit logs and secrets in a managed vault."
+      },
+      {
+        "title": "AI that does not decide credit",
+        "text": "AI extracts and summarizes. Rules and people decide."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We map your money flows, partners, licenses and compliance scope in a 2 or 4 week workshop.", "deliverable": "Ledger design, architecture and fixed estimate" },
-    { "title": "Partner setup", "text": "We help you open sandbox accounts with processors, banking and KYC partners.", "deliverable": "Working sandbox integrations" },
-    { "title": "Build", "text": "We build in two-week cycles with weekly demos, reconciliation tests and security reviews.", "deliverable": "Staging environment with test transactions" },
-    { "title": "Launch", "text": "We support partner reviews, run a closed beta with limits, then raise limits as data comes in.", "deliverable": "Launch checklist and monitoring dashboards" },
-    { "title": "Operate", "text": "We monitor reconciliation breaks, failed payments and alerts, and ship fixes and features.", "deliverable": "Monthly operations report" }
+    {
+      "title": "Discovery",
+      "text": "We map your money flows, partners, licenses and compliance scope in a 2 or 4 week workshop.",
+      "deliverable": "Ledger design, architecture and fixed estimate"
+    },
+    {
+      "title": "Partner setup",
+      "text": "We help you open sandbox accounts with processors, banking and KYC partners.",
+      "deliverable": "Working sandbox integrations"
+    },
+    {
+      "title": "Build",
+      "text": "We build in two-week cycles with weekly demos, reconciliation tests and security reviews.",
+      "deliverable": "Staging environment with test transactions"
+    },
+    {
+      "title": "Launch",
+      "text": "We support partner reviews, run a closed beta with limits, then raise limits as data comes in.",
+      "deliverable": "Launch checklist and monitoring dashboards"
+    },
+    {
+      "title": "Operate",
+      "text": "We monitor reconciliation breaks, failed payments and alerts, and ship fixes and features.",
+      "deliverable": "Monthly operations report"
+    }
   ],
   "tech": [
-    { "name": "Node.js" },
-    { "name": "TypeScript" },
-    { "name": "Python" },
-    { "name": "PostgreSQL" },
-    { "name": "React Native" },
-    { "name": "Stripe" },
-    { "name": "Razorpay" },
-    { "name": "Plaid" },
-    { "name": "Modern Treasury" },
-    { "name": "AWS KMS" },
-    { "name": "Temporal" }
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Razorpay"
+    },
+    {
+      "name": "Plaid"
+    },
+    {
+      "name": "Modern Treasury"
+    },
+    {
+      "name": "AWS KMS"
+    },
+    {
+      "name": "Temporal"
+    }
   ],
-  "industries": ["Payments and payouts", "Lending and BNPL", "Wealth and investing", "Finance features inside B2B SaaS"],
+  "industries": [
+    "Payments and payouts",
+    "Lending and BNPL",
+    "Wealth and investing",
+    "Finance features inside B2B SaaS"
+  ],
   "pricing": {
     "title": "What Fintech Builds Cost",
     "range": "",
@@ -96,34 +224,149 @@
       "A single payment or payout flow on one processor, with a ledger and admin console, is the smaller end. Adding KYC, multiple payment rails, lending logic or a card program adds integrations, review queues and reconciliation work. The discovery workshop produces a fixed estimate, and its fee is credited to the build."
     ],
     "factors": [
-      { "title": "Number of rails", "text": "Cards, ACH, UPI, wires and wallets each have their own failure and return cases." },
-      { "title": "Partner requirements", "text": "Banks and processors may require specific controls, documents and test cases." },
-      { "title": "Risk and KYC depth", "text": "Manual review queues, sanctions screening and transaction monitoring add workflows." },
-      { "title": "Reporting", "text": "Regulatory, partner and finance reports each need their own queries and checks." }
+      {
+        "title": "Number of rails",
+        "text": "Cards, ACH, UPI, wires and wallets each have their own failure and return cases."
+      },
+      {
+        "title": "Partner requirements",
+        "text": "Banks and processors may require specific controls, documents and test cases."
+      },
+      {
+        "title": "Risk and KYC depth",
+        "text": "Manual review queues, sanctions screening and transaction monitoring add workflows."
+      },
+      {
+        "title": "Reporting",
+        "text": "Regulatory, partner and finance reports each need their own queries and checks."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Rules Fintech Products Commonly Face",
     "intro": "Which rules apply depends on your license, partners and markets. We agree the compliance scope in writing and build the safeguards to match.",
     "rows": [
-      { "rule": "PCI DSS", "requirement": "Protect cardholder data that is stored, processed or transmitted.", "whatWeBuild": "Tokenized card handling through your processor so raw card numbers stay out of your systems." },
-      { "rule": "PSD2 Strong Customer Authentication (EU and UK)", "requirement": "Many electronic payments need two independent authentication factors.", "whatWeBuild": "3-D Secure flows through your processor and in-app step-up authentication with biometrics." },
-      { "rule": "RBI card-on-file tokenization (India)", "requirement": "Merchants may not store customers' actual card numbers and must use network or issuer tokens.", "whatWeBuild": "Saved-card flows that rely on tokens from your Indian payment gateway." },
-      { "rule": "KYC and AML programs", "requirement": "Regulated providers must verify customers and monitor for suspicious activity under local AML rules.", "whatWeBuild": "Onboarding with identity checks, review queues, decision logs and data exports for your compliance team." }
+      {
+        "rule": "PCI DSS",
+        "requirement": "Protect cardholder data that is stored, processed or transmitted.",
+        "whatWeBuild": "Tokenized card handling through your processor so raw card numbers stay out of your systems."
+      },
+      {
+        "rule": "PSD2 Strong Customer Authentication (EU and UK)",
+        "requirement": "Many electronic payments need two independent authentication factors.",
+        "whatWeBuild": "3-D Secure flows through your processor and in-app step-up authentication with biometrics."
+      },
+      {
+        "rule": "RBI card-on-file tokenization (India)",
+        "requirement": "Merchants may not store customers' actual card numbers and must use network or issuer tokens.",
+        "whatWeBuild": "Saved-card flows that rely on tokens from your Indian payment gateway."
+      },
+      {
+        "rule": "KYC and AML programs",
+        "requirement": "Regulated providers must verify customers and monitor for suspicious activity under local AML rules.",
+        "whatWeBuild": "Onboarding with identity checks, review queues, decision logs and data exports for your compliance team."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a license to launch?", "a": "That depends on what you do with funds and where. Many startups launch on a licensed partner's rails. We are engineers, not lawyers, so we work alongside your counsel on that question." },
-    { "q": "Why build a ledger instead of using our processor's balances?", "a": "Because you will have more than one source of money movement sooner than you expect. A ledger lets you reconcile all of them and explain every balance." },
-    { "q": "Can you integrate with Indian payment rails?", "a": "Yes. We build UPI, cards, net banking and payouts through gateways such as Razorpay, Cashfree or PayU, and Account Aggregator data pulls through licensed providers." },
-    { "q": "How do you handle security?", "a": "Encryption in transit and at rest, role-based access, audit logs, secrets in a managed vault and dependency scanning in CI. Formal certification scope, if needed, is agreed in writing." },
-    { "q": "Will AI make lending decisions?", "a": "No. AI extracts data from documents and flags patterns. Eligibility rules and credit officers make the decision, and every step is logged." },
-    { "q": "Can you add payments to our existing SaaS product?", "a": "Yes. Embedded payments and payouts inside B2B SaaS are a common project, usually through Stripe Connect or a similar platform." }
+    {
+      "q": "Do we need a license to launch?",
+      "a": "That depends on what you do with funds and where. Many startups launch on a licensed partner's rails. We are engineers, not lawyers, so we work alongside your counsel on that question."
+    },
+    {
+      "q": "Why build a ledger instead of using our processor's balances?",
+      "a": "Because you will have more than one source of money movement sooner than you expect. A ledger lets you reconcile all of them and explain every balance."
+    },
+    {
+      "q": "Can you integrate with Indian payment rails?",
+      "a": "Yes. We build UPI, cards, net banking and payouts through gateways such as Razorpay, Cashfree or PayU, and Account Aggregator data pulls through licensed providers."
+    },
+    {
+      "q": "How do you handle security?",
+      "a": "Encryption in transit and at rest, role-based access, audit logs, secrets in a managed vault and dependency scanning in CI. Formal certification scope, if needed, is agreed in writing."
+    },
+    {
+      "q": "Will AI make lending decisions?",
+      "a": "No. AI extracts data from documents and flags patterns. Eligibility rules and credit officers make the decision, and every step is logged."
+    },
+    {
+      "q": "Can you add payments to our existing SaaS product?",
+      "a": "Yes. Embedded payments and payouts inside B2B SaaS are a common project, usually through Stripe Connect or a similar platform."
+    }
   ],
-  "relatedSlugs": ["banking-software-development", "insurance-software-development", "traveltech-app-development"],
+  "relatedSlugs": [
+    "banking-software-development",
+    "insurance-software-development",
+    "traveltech-app-development"
+  ],
   "finalCta": {
     "title": "Build the Ledger Right, Then the App",
     "text": "Tell us how money moves in your product today, even if it is a spreadsheet. We will show you the first flow to build.",
-    "bullets": ["Double-entry ledger from the first sprint", "Partner documentation included", "Keys, code and data in your name"]
-  }
+    "bullets": [
+      "Double-entry ledger from the first sprint",
+      "Partner documentation included",
+      "Keys, code and data in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Bolting payments on vs a ledger-first fintech build",
+    "intro": "This compares adding a payment plug-in with designing the product around a proper ledger.",
+    "columns": [
+      "On",
+      "Payment plug-in only",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Transaction fees plus workarounds for gaps",
+        "Fixed build price, provider fees separate"
+      ],
+      [
+        "Money records",
+        "Balance fields updated in place",
+        "Immutable double-entry ledger entries"
+      ],
+      [
+        "Duplicates",
+        "Webhooks processed twice",
+        "Idempotency keys on every handler"
+      ],
+      [
+        "Reconciliation",
+        "Monthly spreadsheet chase",
+        "Daily automated match against provider statements"
+      ],
+      [
+        "Onboarding",
+        "Redirect to a vendor form",
+        "KYC flow inside your own product"
+      ],
+      [
+        "Compliance scope",
+        "Assumed",
+        "Agreed in writing for each project"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Fintech discovery",
+      "text": "A 2 or 4 week workshop covering money flows and providers, ending in a fixed estimate.",
+      "bestFor": "Teams choosing providers and flows",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price fintech build",
+      "text": "Ledger, payment flows, KYC and admin tools delivered in milestones.",
+      "bestFor": "A defined first product such as lending or wallet",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Backend engineers from $23 per hour to extend the product.",
+      "bestFor": "Live products adding rails or markets",
+      "featured": false
+    }
+  ]
 }

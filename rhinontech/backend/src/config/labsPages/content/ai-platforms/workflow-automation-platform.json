@@ -15,90 +15,319 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Right engine for the job", "text": "Zapier or Make for simple glue, n8n for self-hosted flows, Temporal or custom code for long-running processes." },
-      { "title": "Gates on important writes", "text": "Steps that file, send or update a system of record pause for a named approver." },
-      { "title": "A full run history", "text": "Every run, input, output, retry and approval is stored and searchable." }
+      {
+        "title": "Right engine for the job",
+        "text": "Zapier or Make for simple glue, n8n for self-hosted flows, Temporal or custom code for long-running processes."
+      },
+      {
+        "title": "Gates on important writes",
+        "text": "Steps that file, send or update a system of record pause for a named approver."
+      },
+      {
+        "title": "A full run history",
+        "text": "Every run, input, output, retry and approval is stored and searchable."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Running workflows, an admin to edit rules and templates, approval inboxes, run logs and alerts on failures." },
-    { "title": "Who it is for", "text": "Law firms and legal ops teams, operations-heavy SMBs, and SaaS companies adding workflow features to their product, including a workflow automation platform for small business teams with no in-house developers." },
-    { "title": "Timeline", "text": "A first production workflow usually goes live within a few weeks; a platform with a builder UI is a larger fixed-scope project." },
-    { "title": "Team", "text": "An automation engineer, a backend engineer for integrations and an AI engineer when model steps are involved." },
-    { "title": "Ownership", "text": "Workflows, code, credentials and hosting live in your accounts; self-hosted n8n runs on your servers." },
-    { "title": "Platforms", "text": "n8n, Make, Zapier, Temporal, AWS Step Functions and custom Node.js or Python workers." }
+    {
+      "title": "What you get",
+      "text": "Running workflows, an admin to edit rules and templates, approval inboxes, run logs and alerts on failures."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Law firms and legal ops teams, operations-heavy SMBs, and SaaS companies adding workflow features to their product, including a workflow automation platform for small business teams with no in-house developers."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first production workflow usually goes live within a few weeks; a platform with a builder UI is a larger fixed-scope project."
+    },
+    {
+      "title": "Team",
+      "text": "An automation engineer, a backend engineer for integrations and an AI engineer when model steps are involved."
+    },
+    {
+      "title": "Ownership",
+      "text": "Workflows, code, credentials and hosting live in your accounts; self-hosted n8n runs on your servers."
+    },
+    {
+      "title": "Platforms",
+      "text": "n8n, Make, Zapier, Temporal, AWS Step Functions and custom Node.js or Python workers."
+    }
   ],
   "overview": {
     "title": "Workflow Automation Platform Development: Which Engine When",
     "paragraphs": [
       "Zapier and Make are quick for linking SaaS tools, but per-task pricing climbs with volume and data passes through their cloud. n8n can be self-hosted, handles branching and code nodes well, and suits teams that want to keep client data inside their own network. Its limits show with long waits, heavy parallel work or strict versioning needs.",
-      "For processes that run for days, such as a contract that waits for three signatures, Temporal or Step Functions keep durable state and retry safely. When you want customers to design their own flows inside your product, you need an embedded builder, which is a product in its own right. We help you pick before anything is built."
-    ]
+      "For processes that run for days, such as a contract that waits for three signatures, Temporal or Step Functions keep durable state and retry safely. When you want customers to design their own flows inside your product, you need an embedded builder, which is a product in its own right. We help you pick before anything is built.",
+      "A legal team receives a contract, checks it against a checklist, asks for a partner's approval and files it in the document system. Done by email, steps get skipped and nobody can show who approved what. We build these flows on n8n, Make or custom code, whichever suits your volume and data rules, with approval steps, an audit log and self-hosting when documents cannot leave your cloud. Compliance scope is agreed in writing for each project, and we do not claim certifications."
+    ],
+    "callout": {
+      "title": "Approvals living in email threads?",
+      "text": "Book a call and walk us through one process; we will sketch the audited version.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How a Legal Intake Flow Runs",
     "steps": [
-      { "title": "Intake received", "text": "A web form or email creates a matter request with parties, type and documents." },
-      { "title": "Checks and extraction", "text": "Conflict search runs against your practice management system, and AI extracts key dates and parties from attachments." },
-      { "title": "Lawyer approval", "text": "A fee earner reviews the summary and conflict result and approves or declines." },
-      { "title": "Matter opened", "text": "The matter, engagement letter draft and deadlines are created in Clio or your own system." }
+      {
+        "title": "Intake received",
+        "text": "A web form or email creates a matter request with parties, type and documents."
+      },
+      {
+        "title": "Checks and extraction",
+        "text": "Conflict search runs against your practice management system, and AI extracts key dates and parties from attachments."
+      },
+      {
+        "title": "Lawyer approval",
+        "text": "A fee earner reviews the summary and conflict result and approves or declines."
+      },
+      {
+        "title": "Matter opened",
+        "text": "The matter, engagement letter draft and deadlines are created in Clio or your own system."
+      }
     ],
-    "banner": { "text": "Describe one process your team runs by email today. We will map it as a workflow with its gates.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Describe one process your team runs by email today. We will map it as a workflow with its gates.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What We Build on an AI Workflow Automation Platform",
     "items": [
-      { "title": "Custom Workflow Automation Platform for Your Product", "text": "An embedded engine with versioned workflow definitions, triggers, conditions and actions that your customers configure. Built on Temporal or a Postgres-backed job queue with a React canvas." },
-      { "title": "Workflow Automation Platform Integration With Your Systems", "text": "Connectors for Clio, NetDocuments, iManage, Salesforce, HubSpot, Xero and Google Workspace, with OAuth tokens encrypted at rest and refreshed automatically." },
-      { "title": "AI Steps Inside Workflows", "text": "Classification, extraction and drafting steps using Claude or OpenAI, with evaluation sets run before launch and outputs held for review when confidence is low." },
-      { "title": "An AI Workflow Builder for Ops Teams", "text": "Users describe a process in plain language, the system drafts the flow, and an admin reviews and publishes it. Drafts from the ai workflow builder never run until approved." },
-      { "title": "Self-Hosted n8n Setup and Hardening", "text": "n8n on your AWS or on-prem servers with queue mode, Postgres, SSO, secrets management and backups, plus custom nodes for in-house systems." },
-      { "title": "Workflow Automation Platform Cost and Running Costs", "text": "Build cost depends on the number of flows and integrations. Running cost depends on hosting, per-task fees on Zapier or Make, and AI token usage per run." }
+      {
+        "title": "Custom Workflow Automation Platform for Your Product",
+        "text": "An embedded engine with versioned workflow definitions, triggers, conditions and actions that your customers configure. Built on Temporal or a Postgres-backed job queue with a React canvas."
+      },
+      {
+        "title": "Workflow Automation Platform Integration With Your Systems",
+        "text": "Connectors for Clio, NetDocuments, iManage, Salesforce, HubSpot, Xero and Google Workspace, with OAuth tokens encrypted at rest and refreshed automatically."
+      },
+      {
+        "title": "AI Steps Inside Workflows",
+        "text": "Classification, extraction and drafting steps using Claude or OpenAI, with evaluation sets run before launch and outputs held for review when confidence is low."
+      },
+      {
+        "title": "An AI Workflow Builder for Ops Teams",
+        "text": "Users describe a process in plain language, the system drafts the flow, and an admin reviews and publishes it. Drafts from the ai workflow builder never run until approved."
+      },
+      {
+        "title": "Self-Hosted n8n Setup and Hardening",
+        "text": "n8n on your AWS or on-prem servers with queue mode, Postgres, SSO, secrets management and backups, plus custom nodes for in-house systems."
+      },
+      {
+        "title": "Workflow Automation Platform Cost and Running Costs",
+        "text": "Build cost depends on the number of flows and integrations. Running cost depends on hosting, per-task fees on Zapier or Make, and AI token usage per run."
+      }
     ]
   },
   "edge": {
     "title": "How We Keep Automations Trustworthy",
     "items": [
-      { "title": "Approval gates", "text": "Writes to systems of record and outgoing documents wait for a person." },
-      { "title": "Idempotent steps", "text": "Retries never create duplicate matters, invoices or emails." },
-      { "title": "Run logs and alerts", "text": "Failures notify the owner in Slack or Teams with the run link." },
-      { "title": "Honest tool choice", "text": "If a Zapier zap solves it, we tell you instead of building a platform." }
+      {
+        "title": "Approval gates",
+        "text": "Writes to systems of record and outgoing documents wait for a person."
+      },
+      {
+        "title": "Idempotent steps",
+        "text": "Retries never create duplicate matters, invoices or emails."
+      },
+      {
+        "title": "Run logs and alerts",
+        "text": "Failures notify the owner in Slack or Teams with the run link."
+      },
+      {
+        "title": "Honest tool choice",
+        "text": "If a Zapier zap solves it, we tell you instead of building a platform."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Map processes, systems, approvers and volumes.", "deliverable": "Workflow inventory and engine choice" },
-    { "title": "Design", "text": "Define steps, gates, error paths and data flows.", "deliverable": "Workflow specs with approval points" },
-    { "title": "Build", "text": "Implement flows and connectors with weekly demos.", "deliverable": "Running flows on staging" },
-    { "title": "Evaluate", "text": "Test AI steps and edge cases with real samples.", "deliverable": "Evaluation report" },
-    { "title": "Launch", "text": "Go live with monitoring and an owner per flow.", "deliverable": "Production workflows and runbook" }
+    {
+      "title": "Discovery",
+      "text": "Map processes, systems, approvers and volumes.",
+      "deliverable": "Workflow inventory and engine choice"
+    },
+    {
+      "title": "Design",
+      "text": "Define steps, gates, error paths and data flows.",
+      "deliverable": "Workflow specs with approval points"
+    },
+    {
+      "title": "Build",
+      "text": "Implement flows and connectors with weekly demos.",
+      "deliverable": "Running flows on staging"
+    },
+    {
+      "title": "Evaluate",
+      "text": "Test AI steps and edge cases with real samples.",
+      "deliverable": "Evaluation report"
+    },
+    {
+      "title": "Launch",
+      "text": "Go live with monitoring and an owner per flow.",
+      "deliverable": "Production workflows and runbook"
+    }
   ],
   "tech": [
-    { "name": "n8n" }, { "name": "Temporal" }, { "name": "Make" }, { "name": "Zapier" }, { "name": "AWS Step Functions" }, { "name": "Node.js" }, { "name": "Python" }, { "name": "PostgreSQL" }, { "name": "LangGraph" }, { "name": "Claude" }
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Temporal"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "AWS Step Functions"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Claude"
+    }
   ],
-  "industries": ["Legal", "B2B SaaS", "Construction"],
+  "industries": [
+    "Legal",
+    "B2B SaaS",
+    "Construction"
+  ],
   "pricing": {
     "title": "Pricing for Workflow Automations",
     "range": "$4,000 to $39,000 per automation",
     "intro": "Each automation is scoped and priced on its own; an embedded platform is quoted as a fixed-scope build.",
-    "paragraphs": ["Tokens, hosting and per-task fees are paid directly to providers from your accounts, so you see running costs clearly."],
+    "paragraphs": [
+      "Tokens, hosting and per-task fees are paid directly to providers from your accounts, so you see running costs clearly."
+    ],
     "factors": [
-      { "title": "Integrations", "text": "Each system with its own auth and data model adds build and test time." },
-      { "title": "Run duration", "text": "Long-running, multi-day flows need durable state and timers." },
-      { "title": "AI steps", "text": "Model calls add evaluation work and token cost per run." },
-      { "title": "Hosting choice", "text": "Self-hosting saves per-task fees but adds setup and maintenance." }
+      {
+        "title": "Integrations",
+        "text": "Each system with its own auth and data model adds build and test time."
+      },
+      {
+        "title": "Run duration",
+        "text": "Long-running, multi-day flows need durable state and timers."
+      },
+      {
+        "title": "AI steps",
+        "text": "Model calls add evaluation work and token cost per run."
+      },
+      {
+        "title": "Hosting choice",
+        "text": "Self-hosting saves per-task fees but adds setup and maintenance."
+      }
     ]
   },
   "faqs": [
-    { "q": "Should we use n8n or Zapier?", "a": "Zapier for a few simple links between SaaS apps; n8n when volume is high, logic branches, or data must stay on your servers." },
-    { "q": "Can AI make decisions in our legal workflows?", "a": "AI can classify, extract and draft. A lawyer or staff member approves anything that opens a matter, sends a document or changes a record." },
-    { "q": "Do you integrate with Clio?", "a": "Yes, through the Clio API, along with other practice and document management systems that expose APIs." },
-    { "q": "What happens when a step fails?", "a": "It retries safely, and if it still fails the owner gets an alert with the run details." },
-    { "q": "Can our customers build their own workflows?", "a": "Yes, with an embedded builder. That is a larger project and we scope it separately." }
+    {
+      "q": "Should we use n8n or Zapier?",
+      "a": "Zapier for a few simple links between SaaS apps; n8n when volume is high, logic branches, or data must stay on your servers."
+    },
+    {
+      "q": "Can AI make decisions in our legal workflows?",
+      "a": "AI can classify, extract and draft. A lawyer or staff member approves anything that opens a matter, sends a document or changes a record."
+    },
+    {
+      "q": "Do you integrate with Clio?",
+      "a": "Yes, through the Clio API, along with other practice and document management systems that expose APIs."
+    },
+    {
+      "q": "What happens when a step fails?",
+      "a": "It retries safely, and if it still fails the owner gets an alert with the run details."
+    },
+    {
+      "q": "Can our customers build their own workflows?",
+      "a": "Yes, with an embedded builder. That is a larger project and we scope it separately."
+    }
   ],
-  "relatedSlugs": ["data-integration-services", "llmops-services", "supabase-development-services"],
+  "relatedSlugs": [
+    "data-integration-services",
+    "llmops-services",
+    "supabase-development-services"
+  ],
   "finalCta": {
     "title": "Automate the Process, Keep the Sign-Off",
     "text": "Pick one process your team runs by hand. We will map it, choose the engine and price the build.",
-    "bullets": ["Approval gates on important writes", "Full run history", "Engine chosen for your volume"]
-  }
+    "bullets": [
+      "Approval gates on important writes",
+      "Full run history",
+      "Engine chosen for your volume"
+    ]
+  },
+  "matrix": {
+    "title": "No-code task chains vs an audited workflow platform",
+    "intro": "Quick task chains work for simple links; this compares them with a platform built to be audited.",
+    "columns": [
+      "On",
+      "Task-based automation tools",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-task pricing that rises with volume",
+        "Fixed build price, hosting costs you control"
+      ],
+      [
+        "Data location",
+        "Passes through the vendor cloud",
+        "Self-hosted in your cloud account when required"
+      ],
+      [
+        "Approvals",
+        "Email links with no record",
+        "In-flow approval steps with named approvers"
+      ],
+      [
+        "Audit trail",
+        "Run history that expires",
+        "Permanent log of inputs, decisions and outputs"
+      ],
+      [
+        "Error handling",
+        "Failed runs go unnoticed",
+        "Alerts, retries and a review queue"
+      ],
+      [
+        "Changes",
+        "Editable by anyone with access",
+        "Versioned flows with review before release"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Workflow discovery",
+      "text": "A 2 or 4 week workshop mapping steps, approvers and systems, with a fixed estimate.",
+      "bestFor": "Teams unsure which process to automate first",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price automation build",
+      "text": "Flows, approval steps and audit log delivered in milestones.",
+      "bestFor": "One high-volume process with clear rules",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Automation engineers from $23 per hour to add flows over time.",
+      "bestFor": "Many processes waiting in a backlog",
+      "featured": false
+    }
+  ]
 }

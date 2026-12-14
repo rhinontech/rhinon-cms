@@ -60,8 +60,14 @@
     "paragraphs": [
       "Before training anything, we ask what you do today. If the sales team calls leads in order of deal size, that is the baseline. If project managers flag late jobs by gut feel, we write that rule down and score it. A model has to beat that baseline on held-out data by a margin that matters to you, or it does not ship.",
       "Most of the work is in the data. We trace each field to its source, find where it is filled in after the fact and would leak the answer, and build features that will exist at prediction time. For tabular problems, gradient-boosted trees are usually the right tool, and we explain why when they are not.",
-      "As a machine learning service provider we also own what happens after training: a prediction API, a scheduled retrain, monitoring for drift, and a screen or CRM field where the prediction actually reaches the person making the call."
-    ]
+      "As a machine learning service provider we also own what happens after training: a prediction API, a scheduled retrain, monitoring for drift, and a screen or CRM field where the prediction actually reaches the person making the call.",
+      "A churn model that nobody trusts is worse than a spreadsheet. We start by pulling a baseline from your own data: last quarter's average, a simple rule, a linear fit. Then we train the real model and show where it beats that baseline and where it does not. If it does not, we say so before you pay for a deployment. When it does, we ship it behind an API with monitoring for drift and a retraining job."
+    ],
+    "callout": {
+      "title": "Not sure your data can support a model?",
+      "text": "Book a call and we will check the data and name a baseline before any training starts.",
+      "cta": "Assess My Data"
+    }
   },
   "workflow": {
     "title": "How a prediction reaches a decision",
@@ -268,5 +274,61 @@
       "Models shipped behind a monitored API",
       "Data, models and pipelines in your accounts"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Production ML delivery vs notebook-only data science",
+    "intro": "Whether the model ever reaches a decision.",
+    "columns": [
+      "On",
+      "Notebook-only data science",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Starting point",
+        "Straight to a complex model",
+        "A simple baseline the model must beat"
+      ],
+      [
+        "Deliverable",
+        "Notebook and a slide deck",
+        "Versioned model behind an API with tests"
+      ],
+      [
+        "Data checks",
+        "Assumed clean",
+        "Missing values, leakage and drift checked up front"
+      ],
+      [
+        "After launch",
+        "Nobody watches accuracy",
+        "Monitoring and a scheduled retraining job"
+      ],
+      [
+        "Explainability",
+        "Score with no reasons",
+        "Top drivers shown next to each prediction"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two to four weeks to audit your data, set a baseline and estimate what a model could add.",
+      "bestFor": "Teams unsure the data is usable.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the pipeline, model, API and monitoring against a fixed scope once the baseline is proven.",
+      "bestFor": "Teams with a proven baseline and a clear decision to improve.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who retrain, add features and respond to drift alerts.",
+      "bestFor": "Teams running several models in production.",
+      "featured": false
+    }
+  ]
 }

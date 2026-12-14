@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most companies do not need everything in Rust. They need the parser, the pricing engine, the ingestion worker or the image pipeline in Rust, and the rest left alone. A dedicated developer learns where your bottleneck is, rewrites that piece behind a stable interface, and proves the change with benchmarks on your real data.",
       "On the question of Rust developers vs freelancers: Rust talent is scarce and freelancers are often booked out or between contracts. A dedicated developer from Rhinon Labs works fixed hours that overlap yours, has a tech lead reviewing the riskier code, and is replaced at no cost if the fit is wrong. That continuity matters when a crate becomes part of your production path.",
-      "Typical work includes async APIs on Axum or Actix Web, Kafka or SQS consumers, CLI tools with clap, PostgreSQL access with SQLx, and Python extensions with PyO3 for data and AI pipelines where pure Python is too slow. Each crate gets a README, doc comments on public types, and release builds for the targets you deploy to, so your own team can maintain it later."
-    ]
+      "Typical work includes async APIs on Axum or Actix Web, Kafka or SQS consumers, CLI tools with clap, PostgreSQL access with SQLx, and Python extensions with PyO3 for data and AI pipelines where pure Python is too slow. Each crate gets a README, doc comments on public types, and release builds for the targets you deploy to, so your own team can maintain it later.",
+      "Rust projects go wrong when the whole company tries to learn it at once. The better pattern is a small, sharp boundary: a pricing engine called from your existing service over gRPC, or an image pipeline exposed as a worker. Our Rust developers set that boundary first, write a benchmark in Criterion against the current implementation, and only then rewrite. You get a measured result and a service your other engineers can deploy and read, with unsafe blocks kept rare and documented."
+    ],
+    "callout": {
+      "title": "Hot path too slow or memory hungry?",
+      "text": "Book a call and tell us which service struggles; we will say whether Rust is worth it.",
+      "cta": "Assess a rewrite"
+    }
   },
   "workflow": {
     "title": "How a Rust Engagement Starts",
@@ -290,6 +296,47 @@
       "From $23 an hour, no minimum term",
       "Benchmarks before and after every change",
       "A new engineer at no cost if it is not working"
+    ]
+  },
+  "matrix": {
+    "title": "Rust hiring: do-it-yourself rewrite vs scoped Rust pod",
+    "intro": "Compare a full in-house rewrite with a measured rewrite of a single component.",
+    "columns": [
+      "On",
+      "Whole-system rewrite",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Scope",
+        "Everything moves to Rust at once.",
+        "One hot path or service behind a clear interface."
+      ],
+      [
+        "Proof",
+        "Gains assumed.",
+        "Criterion benchmarks against the current implementation."
+      ],
+      [
+        "Team learning",
+        "The whole team learns under deadline.",
+        "Pairing and code review so your engineers can maintain it."
+      ],
+      [
+        "Risk",
+        "Long freeze on feature work.",
+        "Old and new run side by side until results match."
+      ],
+      [
+        "Rate",
+        "Hard to find, priced as scarce.",
+        "From $23 per hour, with no minimum commitment."
+      ],
+      [
+        "If it does not fit",
+        "Months lost.",
+        "Free replacement guarantee."
+      ]
     ]
   }
 }

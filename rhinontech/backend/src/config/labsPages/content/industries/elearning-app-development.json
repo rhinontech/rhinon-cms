@@ -15,79 +15,207 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Progress you can trust", "text": "Every lesson, quiz attempt and video watch is recorded as a learning event, not a single percent-complete number." },
-      { "title": "Video that plays", "text": "Adaptive streaming and downloads for offline viewing on mobile." },
-      { "title": "Instructors in the loop", "text": "Dashboards show who is stuck, and AI feedback drafts wait for an instructor where grades matter." }
+      {
+        "title": "Progress you can trust",
+        "text": "Every lesson, quiz attempt and video watch is recorded as a learning event, not a single percent-complete number."
+      },
+      {
+        "title": "Video that plays",
+        "text": "Adaptive streaming and downloads for offline viewing on mobile."
+      },
+      {
+        "title": "Instructors in the loop",
+        "text": "Dashboards show who is stuck, and AI feedback drafts wait for an instructor where grades matter."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Learner web and mobile apps, an admin and instructor console, content and video pipelines, and reporting for your learners, managers or parents." },
-    { "title": "Who it is for", "text": "EdTech startups building a course, test-prep or tutoring product, and companies running employee or partner training that has outgrown their current LMS." },
-    { "title": "Timeline", "text": "A focused course app or training portal usually ships in 6 to 10 weeks. Live classes, AI tutoring and complex certification paths add phases." },
-    { "title": "Team", "text": "A tech lead, full-stack and mobile engineers, a designer who tests flows with real learners, and QA across devices." },
-    { "title": "Ownership", "text": "Your code, course content, learner data, video storage and app store accounts are in your name." },
-    { "title": "Standards", "text": "SCORM 1.2 and 2004 packages, xAPI statements to a learning record store, and LTI 1.3 for embedding in Canvas, Moodle or Blackboard." }
+    {
+      "title": "What you get",
+      "text": "Learner web and mobile apps, an admin and instructor console, content and video pipelines, and reporting for your learners, managers or parents."
+    },
+    {
+      "title": "Who it is for",
+      "text": "EdTech startups building a course, test-prep or tutoring product, and companies running employee or partner training that has outgrown their current LMS."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused course app or training portal usually ships in 6 to 10 weeks. Live classes, AI tutoring and complex certification paths add phases."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, full-stack and mobile engineers, a designer who tests flows with real learners, and QA across devices."
+    },
+    {
+      "title": "Ownership",
+      "text": "Your code, course content, learner data, video storage and app store accounts are in your name."
+    },
+    {
+      "title": "Standards",
+      "text": "SCORM 1.2 and 2004 packages, xAPI statements to a learning record store, and LTI 1.3 for embedding in Canvas, Moodle or Blackboard."
+    }
   ],
   "overview": {
     "title": "What an E-Learning App Development Company Should Ask First",
     "paragraphs": [
       "Before an e-learning app development company talks about features, it should ask who pays and who learns. In corporate training, the buyer is HR and the learner is an employee squeezed for time, so completion tracking, reminders and manager reports matter most. In consumer EdTech, the learner pays and churns, so onboarding, streaks and the first lesson's quality matter most. The same LMS feature list serves these two very differently.",
       "Once that is clear, the data model follows. Courses, modules, lessons and assessments, with every interaction recorded as an event: started, watched to minute 6, answered question 3 wrong, retried, passed. That event history drives everything else, from resume-where-you-left-off to instructor alerts to the evaluation data an AI tutor needs.",
-      "For AI tutoring app development, we ground the tutor in your own course material using retrieval over pgvector, so answers cite the lesson they came from. The tutor explains and asks questions back. Where a grade counts, its feedback is a draft an instructor approves, and every conversation is logged for review."
-    ]
+      "For AI tutoring app development, we ground the tutor in your own course material using retrieval over pgvector, so answers cite the lesson they came from. The tutor explains and asks questions back. Where a grade counts, its feedback is a draft an instructor approves, and every conversation is logged for review.",
+      "In corporate training the buyer is HR and the learner is a tired employee; in a school product the buyer is a parent. Without that distinction, an app ships with great video and no completion tracking, or with progress reports nobody asked for. We build the learner app, the authoring tools for course creators, assessments, certificates and the reporting admins use, with SCORM or xAPI export where your customers need it. You see working screens in weekly demos."
+    ],
+    "callout": {
+      "title": "Course platform not getting completed?",
+      "text": "Book a call and tell us who pays and who learns.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "A Learner's Week on the Platform",
     "steps": [
-      { "title": "Enroll", "text": "The learner joins through a signup, an invite from HR, or an LTI link from their school's LMS." },
-      { "title": "Learn", "text": "Lessons, videos and practice questions record progress as events, online or offline." },
-      { "title": "Get help", "text": "The AI tutor answers from course content, and hard questions route to an instructor." },
-      { "title": "Report", "text": "Managers, parents or instructors see progress and who has stalled, with reminders sent automatically." }
+      {
+        "title": "Enroll",
+        "text": "The learner joins through a signup, an invite from HR, or an LTI link from their school's LMS."
+      },
+      {
+        "title": "Learn",
+        "text": "Lessons, videos and practice questions record progress as events, online or offline."
+      },
+      {
+        "title": "Get help",
+        "text": "The AI tutor answers from course content, and hard questions route to an instructor."
+      },
+      {
+        "title": "Report",
+        "text": "Managers, parents or instructors see progress and who has stalled, with reminders sent automatically."
+      }
     ],
-    "banner": { "text": "Tell us who your learners are and where they drop off. We will sketch the first release around that point.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us who your learners are and where they drop off. We will sketch the first release around that point.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "From E-Learning Portal to Mobile Classroom",
     "items": [
-      { "title": "Education Website Developers for Catalogs and Enrollment", "text": "Course catalog sites in Next.js with search, landing pages per course, checkout with Stripe or Razorpay, and coupons. Pages are fast and indexable, which matters for course discovery." },
-      { "title": "Custom Builds From an LMS Development Company", "text": "Course authoring, cohorts, assignments, quizzes with question banks, certificates of completion and grade books. We build custom when Moodle, Canvas or a hosted LMS forces too many workarounds." },
-      { "title": "Training Management Software for Corporate Teams", "text": "Role-based learning paths, compliance training due dates, manager dashboards, HRIS sync for joiners and leavers, and SCORM support for content you already own." },
-      { "title": "Mobile Learning Apps", "text": "React Native or Flutter apps with offline video downloads, push reminders, streaks and bite-sized lessons designed for a commute." },
-      { "title": "AI Tutors and Practice Generators", "text": "Course-grounded tutors, practice question generation reviewed by instructors, and written-answer feedback drafts. Evaluation sets are built from your content before launch." },
-      { "title": "Live Classes and Cohorts", "text": "Scheduled sessions through Zoom or a WebRTC provider, attendance tracking, recordings attached to lessons, and cohort discussion threads." }
+      {
+        "title": "Education Website Developers for Catalogs and Enrollment",
+        "text": "Course catalog sites in Next.js with search, landing pages per course, checkout with Stripe or Razorpay, and coupons. Pages are fast and indexable, which matters for course discovery."
+      },
+      {
+        "title": "Custom Builds From an LMS Development Company",
+        "text": "Course authoring, cohorts, assignments, quizzes with question banks, certificates of completion and grade books. We build custom when Moodle, Canvas or a hosted LMS forces too many workarounds."
+      },
+      {
+        "title": "Training Management Software for Corporate Teams",
+        "text": "Role-based learning paths, compliance training due dates, manager dashboards, HRIS sync for joiners and leavers, and SCORM support for content you already own."
+      },
+      {
+        "title": "Mobile Learning Apps",
+        "text": "React Native or Flutter apps with offline video downloads, push reminders, streaks and bite-sized lessons designed for a commute."
+      },
+      {
+        "title": "AI Tutors and Practice Generators",
+        "text": "Course-grounded tutors, practice question generation reviewed by instructors, and written-answer feedback drafts. Evaluation sets are built from your content before launch."
+      },
+      {
+        "title": "Live Classes and Cohorts",
+        "text": "Scheduled sessions through Zoom or a WebRTC provider, attendance tracking, recordings attached to lessons, and cohort discussion threads."
+      }
     ]
   },
   "edge": {
     "title": "Why Education Teams Work With Us",
     "items": [
-      { "title": "Event-level progress", "text": "We record learning events, so reports answer real questions instead of showing one percentage." },
-      { "title": "Standards support", "text": "SCORM, xAPI and LTI 1.3 mean your content and integrations are not trapped in our build." },
-      { "title": "Grounded AI", "text": "Tutors answer from your material and cite it, with instructor review where grades count." },
-      { "title": "Tested with learners", "text": "We put prototypes in front of real learners before building, not after launch." },
-      { "title": "Weekly demos on staging", "text": "You see a working build with your own course content every week." }
+      {
+        "title": "Event-level progress",
+        "text": "We record learning events, so reports answer real questions instead of showing one percentage."
+      },
+      {
+        "title": "Standards support",
+        "text": "SCORM, xAPI and LTI 1.3 mean your content and integrations are not trapped in our build."
+      },
+      {
+        "title": "Grounded AI",
+        "text": "Tutors answer from your material and cite it, with instructor review where grades count."
+      },
+      {
+        "title": "Tested with learners",
+        "text": "We put prototypes in front of real learners before building, not after launch."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You see a working build with your own course content every week."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We map learners, buyers, content types and integrations in a 2 or 4 week workshop.", "deliverable": "Scope, architecture and fixed estimate" },
-    { "title": "Design", "text": "We design the learner flow and instructor console and test them with a few real learners.", "deliverable": "Tested prototype" },
-    { "title": "Build", "text": "We build in two-week cycles with your content loaded on staging.", "deliverable": "Staging platform with sample courses" },
-    { "title": "Pilot", "text": "We run a pilot cohort, watch progress data and fix friction points.", "deliverable": "Pilot findings and fixes" },
-    { "title": "Launch and support", "text": "We launch to all learners and support releases, content imports and new features.", "deliverable": "Release plan and support runbook" }
+    {
+      "title": "Discovery",
+      "text": "We map learners, buyers, content types and integrations in a 2 or 4 week workshop.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "We design the learner flow and instructor console and test them with a few real learners.",
+      "deliverable": "Tested prototype"
+    },
+    {
+      "title": "Build",
+      "text": "We build in two-week cycles with your content loaded on staging.",
+      "deliverable": "Staging platform with sample courses"
+    },
+    {
+      "title": "Pilot",
+      "text": "We run a pilot cohort, watch progress data and fix friction points.",
+      "deliverable": "Pilot findings and fixes"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We launch to all learners and support releases, content imports and new features.",
+      "deliverable": "Release plan and support runbook"
+    }
   ],
   "tech": [
-    { "name": "Next.js" },
-    { "name": "React Native" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL with pgvector" },
-    { "name": "Mux" },
-    { "name": "LTI 1.3" },
-    { "name": "xAPI" },
-    { "name": "SCORM" },
-    { "name": "OpenAI" },
-    { "name": "LangGraph" },
-    { "name": "Stripe" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Mux"
+    },
+    {
+      "name": "LTI 1.3"
+    },
+    {
+      "name": "xAPI"
+    },
+    {
+      "name": "SCORM"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Stripe"
+    }
   ],
-  "industries": ["K-12 and test prep", "Higher education", "Corporate training", "Professional upskilling"],
+  "industries": [
+    "K-12 and test prep",
+    "Higher education",
+    "Corporate training",
+    "Professional upskilling"
+  ],
   "pricing": {
     "title": "What an Education Platform Costs",
     "range": "",
@@ -96,33 +224,145 @@
       "A course app with video lessons, quizzes, payments and basic progress is the smaller build. Adding cohorts, live classes, SCORM or LTI support, HRIS sync, AI tutoring or detailed compliance reporting adds scope. We give a fixed estimate after discovery, and the discovery fee is credited to the build."
     ],
     "factors": [
-      { "title": "Content types", "text": "Video, SCORM packages, coding exercises and live sessions each need their own handling." },
-      { "title": "Reporting depth", "text": "Compliance and manager reports need event-level data and careful queries." },
-      { "title": "Integrations", "text": "HRIS, SSO, school LMS and payment integrations add setup and testing." },
-      { "title": "AI features", "text": "Tutors and graders need evaluation sets built from your content, and ongoing monitoring." }
+      {
+        "title": "Content types",
+        "text": "Video, SCORM packages, coding exercises and live sessions each need their own handling."
+      },
+      {
+        "title": "Reporting depth",
+        "text": "Compliance and manager reports need event-level data and careful queries."
+      },
+      {
+        "title": "Integrations",
+        "text": "HRIS, SSO, school LMS and payment integrations add setup and testing."
+      },
+      {
+        "title": "AI features",
+        "text": "Tutors and graders need evaluation sets built from your content, and ongoing monitoring."
+      }
     ]
   },
   "rulesAndStandards": {
     "title": "Rules and Standards Education Software Meets",
     "intro": "Which apply depends on your learners' ages and location. We agree the scope in writing for each project.",
     "rows": [
-      { "rule": "COPPA (US)", "requirement": "Online services directed to children under 13 need verifiable parental consent before collecting their personal information.", "whatWeBuild": "Age gates, parent accounts and consent flows, with data collection limited for child accounts." },
-      { "rule": "FERPA (US)", "requirement": "Schools must protect education records, and vendors acting for schools are bound by how the school may share them.", "whatWeBuild": "Role-based access to student records, audit logs and data export and deletion tools for schools." },
-      { "rule": "LTI 1.3 (1EdTech)", "requirement": "The standard way to launch external tools securely inside an LMS such as Canvas or Moodle.", "whatWeBuild": "LTI 1.3 launches, deep linking and grade passback to the host LMS." },
-      { "rule": "WCAG 2.2 AA", "requirement": "Accessibility guidelines widely required by schools and public bodies.", "whatWeBuild": "Captions, keyboard navigation, contrast checks and screen reader testing." }
+      {
+        "rule": "COPPA (US)",
+        "requirement": "Online services directed to children under 13 need verifiable parental consent before collecting their personal information.",
+        "whatWeBuild": "Age gates, parent accounts and consent flows, with data collection limited for child accounts."
+      },
+      {
+        "rule": "FERPA (US)",
+        "requirement": "Schools must protect education records, and vendors acting for schools are bound by how the school may share them.",
+        "whatWeBuild": "Role-based access to student records, audit logs and data export and deletion tools for schools."
+      },
+      {
+        "rule": "LTI 1.3 (1EdTech)",
+        "requirement": "The standard way to launch external tools securely inside an LMS such as Canvas or Moodle.",
+        "whatWeBuild": "LTI 1.3 launches, deep linking and grade passback to the host LMS."
+      },
+      {
+        "rule": "WCAG 2.2 AA",
+        "requirement": "Accessibility guidelines widely required by schools and public bodies.",
+        "whatWeBuild": "Captions, keyboard navigation, contrast checks and screen reader testing."
+      }
     ]
   },
   "faqs": [
-    { "q": "Should we build a custom LMS or use Moodle or a hosted LMS?", "a": "Use an existing LMS if your courses fit its model. Build custom when the learning experience is your product, or when your reporting and integrations need more than plugins can give." },
-    { "q": "Can we import our existing SCORM courses?", "a": "Yes. We support SCORM 1.2 and 2004 playback and track completion and scores from them." },
-    { "q": "How does the AI tutor avoid making things up?", "a": "It retrieves answers from your course material and cites the lesson. If nothing relevant is found, it says so and suggests asking an instructor. We test it on an evaluation set before launch." },
-    { "q": "Can learners study offline?", "a": "Yes, in the mobile apps. Videos and lessons download, and progress syncs when the device reconnects." },
-    { "q": "Do you build for children?", "a": "Yes, with age-appropriate consent and data limits. The specific obligations for your product are agreed in writing during discovery." }
+    {
+      "q": "Should we build a custom LMS or use Moodle or a hosted LMS?",
+      "a": "Use an existing LMS if your courses fit its model. Build custom when the learning experience is your product, or when your reporting and integrations need more than plugins can give."
+    },
+    {
+      "q": "Can we import our existing SCORM courses?",
+      "a": "Yes. We support SCORM 1.2 and 2004 playback and track completion and scores from them."
+    },
+    {
+      "q": "How does the AI tutor avoid making things up?",
+      "a": "It retrieves answers from your course material and cites the lesson. If nothing relevant is found, it says so and suggests asking an instructor. We test it on an evaluation set before launch."
+    },
+    {
+      "q": "Can learners study offline?",
+      "a": "Yes, in the mobile apps. Videos and lessons download, and progress syncs when the device reconnects."
+    },
+    {
+      "q": "Do you build for children?",
+      "a": "Yes, with age-appropriate consent and data limits. The specific obligations for your product are agreed in writing during discovery."
+    }
   ],
-  "relatedSlugs": ["fitness-app-development", "social-media-app-development", "news-magazine-app-development"],
+  "relatedSlugs": [
+    "fitness-app-development",
+    "social-media-app-development",
+    "news-magazine-app-development"
+  ],
   "finalCta": {
     "title": "Build the Learning Product People Finish",
     "text": "Tell us who learns, who pays, and where learners drop off today. We will scope the first release around it.",
-    "bullets": ["Event-level progress tracking", "SCORM, xAPI and LTI support", "Content, data and code in your name"]
-  }
+    "bullets": [
+      "Event-level progress tracking",
+      "SCORM, xAPI and LTI support",
+      "Content, data and code in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Template LMS vs a custom e-learning app",
+    "intro": "This compares renting a template LMS with building e-learning software around your audience.",
+    "columns": [
+      "On",
+      "Template LMS",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-learner monthly fees that scale with enrollment",
+        "Fixed build price, then hosting you control"
+      ],
+      [
+        "Course format",
+        "Whatever the template supports",
+        "Video, quizzes, live sessions and assignments as your teaching needs"
+      ],
+      [
+        "Reporting",
+        "Fixed reports",
+        "Completion, scores and cohort views your buyers ask for"
+      ],
+      [
+        "Branding",
+        "Logo swap on a shared layout",
+        "Your own design, domain and app store listings"
+      ],
+      [
+        "Integrations",
+        "Plugins with limited depth",
+        "HR, payment and calendar integrations built to spec"
+      ],
+      [
+        "Ownership",
+        "Content locked in vendor format",
+        "You own code, content and learner data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "EdTech discovery",
+      "text": "A 2 or 4 week workshop on learners, buyers and content flow, ending in a fixed estimate.",
+      "bestFor": "Teams still defining audience and scope",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price LMS build",
+      "text": "Learner app, authoring tools, assessments and reports in milestones.",
+      "bestFor": "A clear first course format",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Developers from $23 per hour to add course features over time.",
+      "bestFor": "Live platforms with a steady roadmap",
+      "featured": false
+    }
+  ]
 }

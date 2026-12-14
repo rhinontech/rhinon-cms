@@ -15,78 +15,204 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Decisions on paper", "text": "Every major choice lands in an architecture decision record with the options we rejected and why." },
-      { "title": "Sized to your stage", "text": "A pre-revenue product gets a modular monolith, not twelve microservices and a Kubernetes bill." },
-      { "title": "Builders, not slide makers", "text": "The engineers who draw the diagrams write production code every week." }
+      {
+        "title": "Decisions on paper",
+        "text": "Every major choice lands in an architecture decision record with the options we rejected and why."
+      },
+      {
+        "title": "Sized to your stage",
+        "text": "A pre-revenue product gets a modular monolith, not twelve microservices and a Kubernetes bill."
+      },
+      {
+        "title": "Builders, not slide makers",
+        "text": "The engineers who draw the diagrams write production code every week."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A system context diagram, data model, service map, cloud and environment plan, integration list, a set of decision records and a phased build estimate." },
-    { "title": "Who it is for", "text": "Founders about to commission a build, SaaS teams whose codebase has outgrown its first design, and companies picking between rebuild and refactor." },
-    { "title": "Timeline", "text": "A new-product architecture usually fits a 2-week discovery workshop. Reviewing and re-planning an existing system with live traffic fits the 4-week version." },
-    { "title": "Team", "text": "A lead architect plus a senior engineer from the relevant stack, with a cloud or data specialist pulled in when the design depends on them." },
-    { "title": "Ownership", "text": "You own every diagram, document and proof-of-concept repository. Nothing is locked to our tooling or accounts." },
-    { "title": "Stack", "text": "We design mostly for TypeScript, Node.js, Python, PostgreSQL and AWS, and we will say plainly when another choice suits your team better." }
+    {
+      "title": "What you get",
+      "text": "A system context diagram, data model, service map, cloud and environment plan, integration list, a set of decision records and a phased build estimate."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders about to commission a build, SaaS teams whose codebase has outgrown its first design, and companies picking between rebuild and refactor."
+    },
+    {
+      "title": "Timeline",
+      "text": "A new-product architecture usually fits a 2-week discovery workshop. Reviewing and re-planning an existing system with live traffic fits the 4-week version."
+    },
+    {
+      "title": "Team",
+      "text": "A lead architect plus a senior engineer from the relevant stack, with a cloud or data specialist pulled in when the design depends on them."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own every diagram, document and proof-of-concept repository. Nothing is locked to our tooling or accounts."
+    },
+    {
+      "title": "Stack",
+      "text": "We design mostly for TypeScript, Node.js, Python, PostgreSQL and AWS, and we will say plainly when another choice suits your team better."
+    }
   ],
   "overview": {
     "title": "Web App Architecture That Holds Up for the Next Two Years",
     "paragraphs": [
       "Most early architecture problems are not exotic. A tenant ID missing from half the tables. Background jobs running inside web requests. A single admin role that later has to be split into six. Files stored on the app server. These are cheap to fix on a whiteboard and expensive to fix after launch, when customers depend on the data shape you picked in week two.",
       "Good software architecture for business work starts from the operations you need to support: who signs in, what they create, what has to be audited, which systems you sync with and what happens when one of them is down. We trace those flows first, then choose the boundaries, storage and hosting that make them simple. The output is a design your team can reason about, not a poster.",
-      "We also write down what we are not building yet. A clear list of deferred decisions, with the trigger that would bring each one back, stops a small team from building for a scale it will not see for years."
-    ]
+      "We also write down what we are not building yet. A clear list of deferred decisions, with the trigger that would bring each one back, stops a small team from building for a scale it will not see for years.",
+      "The cheapest bug to fix is one that is still a diagram. Before sprint one, our architects write the document your developers will build from: data model, service boundaries, integration contracts, cloud layout and the places that will hurt at ten times the traffic. You get decision records explaining each choice and its alternatives, so a new hire can read why the system looks the way it does."
+    ],
+    "callout": {
+      "title": "Build starting without a plan?",
+      "text": "Book a call and we will review your current design or help sketch one.",
+      "cta": "Review My Design"
+    }
   },
   "workflow": {
     "title": "How an architecture engagement runs",
     "steps": [
-      { "title": "Map the domain", "text": "We interview the people who own the product and operations, then list entities, roles, events and external systems." },
-      { "title": "Draft and challenge", "text": "We sketch two or three candidate designs and stress them against your growth, security and budget limits." },
-      { "title": "Prove the risky part", "text": "Where a choice is uncertain, such as a vector search or a sync with a slow partner API, we build a small spike to test it." },
-      { "title": "Hand over", "text": "You receive the documents, the spike code and a fixed build estimate tied to the design." }
+      {
+        "title": "Map the domain",
+        "text": "We interview the people who own the product and operations, then list entities, roles, events and external systems."
+      },
+      {
+        "title": "Draft and challenge",
+        "text": "We sketch two or three candidate designs and stress them against your growth, security and budget limits."
+      },
+      {
+        "title": "Prove the risky part",
+        "text": "Where a choice is uncertain, such as a vector search or a sync with a slow partner API, we build a small spike to test it."
+      },
+      {
+        "title": "Hand over",
+        "text": "You receive the documents, the spike code and a fixed build estimate tied to the design."
+      }
     ],
-    "banner": { "text": "Bring the product brief or the existing repo. We will tell you in the first call what we would look at first.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Bring the product brief or the existing repo. We will tell you in the first call what we would look at first.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Cloud Architecture Consulting and Software Design Work",
     "items": [
-      { "title": "A Software Architecture Company That Also Ships the Code", "text": "We design systems we would be willing to build and support ourselves. That keeps the plan honest about effort, hosting cost and the skills needed to run it." },
-      { "title": "Software Architecture Services for Existing Codebases", "text": "We read the repository, schema and infrastructure, run the app locally and trace the slow or fragile paths. You get a ranked list of changes, each with effort and risk, instead of a rewrite recommendation by default." },
-      { "title": "Software Architecture for Startups Before the First Build", "text": "For a new product we pick a stack, a tenancy model, an auth approach and a deployment path that a small team can run. The plan covers what to build for the MVP and what to leave out." },
-      { "title": "Cloud Environment and Cost Plan", "text": "We lay out AWS accounts, networking, environments, secrets, backups and monitoring. The plan includes a monthly cost estimate at launch and at a load you name." },
-      { "title": "Data Model and Multi-Tenant Design", "text": "We design the core tables, keys, tenancy boundary and audit trail. For AI features we decide where embeddings live and how they stay in step with the source data." },
-      { "title": "Integration and API Design", "text": "We define the API contracts, webhook handling, retries and idempotency rules for each external system, from payment providers to CRMs and EHR sandboxes." }
+      {
+        "title": "A Software Architecture Company That Also Ships the Code",
+        "text": "We design systems we would be willing to build and support ourselves. That keeps the plan honest about effort, hosting cost and the skills needed to run it."
+      },
+      {
+        "title": "Software Architecture Services for Existing Codebases",
+        "text": "We read the repository, schema and infrastructure, run the app locally and trace the slow or fragile paths. You get a ranked list of changes, each with effort and risk, instead of a rewrite recommendation by default."
+      },
+      {
+        "title": "Software Architecture for Startups Before the First Build",
+        "text": "For a new product we pick a stack, a tenancy model, an auth approach and a deployment path that a small team can run. The plan covers what to build for the MVP and what to leave out."
+      },
+      {
+        "title": "Cloud Environment and Cost Plan",
+        "text": "We lay out AWS accounts, networking, environments, secrets, backups and monitoring. The plan includes a monthly cost estimate at launch and at a load you name."
+      },
+      {
+        "title": "Data Model and Multi-Tenant Design",
+        "text": "We design the core tables, keys, tenancy boundary and audit trail. For AI features we decide where embeddings live and how they stay in step with the source data."
+      },
+      {
+        "title": "Integration and API Design",
+        "text": "We define the API contracts, webhook handling, retries and idempotency rules for each external system, from payment providers to CRMs and EHR sandboxes."
+      }
     ]
   },
   "edge": {
     "title": "Why teams bring architecture work to us",
     "items": [
-      { "title": "We build what we design", "text": "Our architects spend most of their week in code, so the plan reflects what a build actually takes." },
-      { "title": "Written trade-offs", "text": "Decision records explain each choice in plain language, so the next engineer does not have to guess." },
-      { "title": "Cost visible from day one", "text": "Every design comes with a hosting estimate, not just a diagram." },
-      { "title": "No lock-in to us", "text": "The documents are written for any competent team to pick up, including your own hires." },
-      { "title": "AI-ready where it matters", "text": "We plan pgvector storage, logging and approval gates for AI features from the start, rather than bolting them on." }
+      {
+        "title": "We build what we design",
+        "text": "Our architects spend most of their week in code, so the plan reflects what a build actually takes."
+      },
+      {
+        "title": "Written trade-offs",
+        "text": "Decision records explain each choice in plain language, so the next engineer does not have to guess."
+      },
+      {
+        "title": "Cost visible from day one",
+        "text": "Every design comes with a hosting estimate, not just a diagram."
+      },
+      {
+        "title": "No lock-in to us",
+        "text": "The documents are written for any competent team to pick up, including your own hires."
+      },
+      {
+        "title": "AI-ready where it matters",
+        "text": "We plan pgvector storage, logging and approval gates for AI features from the start, rather than bolting them on."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Stakeholder interviews, current system walkthrough and a list of business operations the system must support.", "deliverable": "Domain map and requirements list" },
-    { "title": "Options", "text": "Two or three candidate designs compared on cost, risk, team skills and time to first release.", "deliverable": "Options paper with a recommendation" },
-    { "title": "Detailed design", "text": "Service boundaries, data model, cloud layout, auth, observability and integration contracts.", "deliverable": "Architecture document and decision records" },
-    { "title": "Validation", "text": "Spikes on the riskiest assumptions, plus a review session with your engineers.", "deliverable": "Spike repositories and review notes" },
-    { "title": "Build plan", "text": "Milestones, team shape and a fixed estimate for the first release.", "deliverable": "Phased roadmap and fixed estimate" }
+    {
+      "title": "Discovery",
+      "text": "Stakeholder interviews, current system walkthrough and a list of business operations the system must support.",
+      "deliverable": "Domain map and requirements list"
+    },
+    {
+      "title": "Options",
+      "text": "Two or three candidate designs compared on cost, risk, team skills and time to first release.",
+      "deliverable": "Options paper with a recommendation"
+    },
+    {
+      "title": "Detailed design",
+      "text": "Service boundaries, data model, cloud layout, auth, observability and integration contracts.",
+      "deliverable": "Architecture document and decision records"
+    },
+    {
+      "title": "Validation",
+      "text": "Spikes on the riskiest assumptions, plus a review session with your engineers.",
+      "deliverable": "Spike repositories and review notes"
+    },
+    {
+      "title": "Build plan",
+      "text": "Milestones, team shape and a fixed estimate for the first release.",
+      "deliverable": "Phased roadmap and fixed estimate"
+    }
   ],
   "tech": [
-    { "name": "AWS" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "Node.js" },
-    { "name": "TypeScript" },
-    { "name": "Python" },
-    { "name": "Next.js" },
-    { "name": "Terraform" },
-    { "name": "Docker" },
-    { "name": "Redis" }
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "Redis"
+    }
   ],
-  "industries": ["Construction and ConTech", "HealthTech SaaS", "B2B SaaS", "Marketplaces"],
+  "industries": [
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Marketplaces"
+  ],
   "pricing": {
     "title": "What architecture work costs",
     "range": "",
@@ -95,29 +221,119 @@
       "The workshop ends with the architecture, a build scope and a fixed estimate. If we then build the product, the discovery fee is credited to the build. If you take the plan elsewhere, you keep everything."
     ],
     "factors": [
-      { "title": "New product or existing system", "text": "Reviewing a live codebase with real data takes longer than designing on a clean slate." },
-      { "title": "Number of integrations", "text": "Each external system adds contract review, failure handling and often a spike." },
-      { "title": "Regulatory scope", "text": "Health or payment data adds work on encryption, access control, audit logging and data residency, agreed in writing per project." },
-      { "title": "Depth of proof", "text": "Some designs need working spikes before anyone should commit to them. Those take engineering days." }
+      {
+        "title": "New product or existing system",
+        "text": "Reviewing a live codebase with real data takes longer than designing on a clean slate."
+      },
+      {
+        "title": "Number of integrations",
+        "text": "Each external system adds contract review, failure handling and often a spike."
+      },
+      {
+        "title": "Regulatory scope",
+        "text": "Health or payment data adds work on encryption, access control, audit logging and data residency, agreed in writing per project."
+      },
+      {
+        "title": "Depth of proof",
+        "text": "Some designs need working spikes before anyone should commit to them. Those take engineering days."
+      }
     ]
   },
   "models": [
-    { "title": "2-week discovery workshop", "text": "Architecture, scope and fixed estimate for a new product or a contained module.", "bestFor": "Founders before a first build", "featured": true },
-    { "title": "4-week architecture review", "text": "Deep review of an existing system with spikes, a refactor plan and a fixed estimate.", "bestFor": "SaaS teams with a live product", "featured": false },
-    { "title": "Architect on retainer", "text": "A senior engineer from $23 per hour who reviews designs and pull requests for your in-house team.", "bestFor": "Teams with developers but no senior lead", "featured": false }
+    {
+      "title": "2-week discovery workshop",
+      "text": "Architecture, scope and fixed estimate for a new product or a contained module.",
+      "bestFor": "Founders before a first build",
+      "featured": true
+    },
+    {
+      "title": "4-week architecture review",
+      "text": "Deep review of an existing system with spikes, a refactor plan and a fixed estimate.",
+      "bestFor": "SaaS teams with a live product",
+      "featured": false
+    },
+    {
+      "title": "Architect on retainer",
+      "text": "A senior engineer from $23 per hour who reviews designs and pull requests for your in-house team.",
+      "bestFor": "Teams with developers but no senior lead",
+      "featured": false
+    }
   ],
   "faqs": [
-    { "q": "What does architecture as a service mean in practice?", "a": "It means you get a senior architect for a defined engagement instead of a full-time hire. We produce the system design, decision records and a build plan, then step back or stay on to build. You do not carry the cost of a permanent architect while the product is small." },
-    { "q": "Do we have to use Rhinon Labs for the build afterwards?", "a": "No. The documents are written so another team can build from them. If you do build with us, the workshop fee is credited to the build." },
-    { "q": "Can you review a codebase another agency built?", "a": "Yes, and it is a common request. We sign an NDA, get read access to the repository and infrastructure, and give you a ranked list of problems with effort estimates." },
-    { "q": "Will you recommend microservices?", "a": "Only if your team size and load justify them, which is rare before product-market fit. Most of our designs start as a modular monolith with clear boundaries that can be split later." },
-    { "q": "How do you handle architecture for AI features?", "a": "We treat the model as one component with inputs, outputs, logs and an approval step for important writes. The design covers retrieval storage, evaluation sets before launch and monitoring after." },
-    { "q": "What do you need from us to start?", "a": "A product brief or the current repository, access to someone who knows the business rules, and an hour a week for review sessions." }
+    {
+      "q": "What does architecture as a service mean in practice?",
+      "a": "It means you get a senior architect for a defined engagement instead of a full-time hire. We produce the system design, decision records and a build plan, then step back or stay on to build. You do not carry the cost of a permanent architect while the product is small."
+    },
+    {
+      "q": "Do we have to use Rhinon Labs for the build afterwards?",
+      "a": "No. The documents are written so another team can build from them. If you do build with us, the workshop fee is credited to the build."
+    },
+    {
+      "q": "Can you review a codebase another agency built?",
+      "a": "Yes, and it is a common request. We sign an NDA, get read access to the repository and infrastructure, and give you a ranked list of problems with effort estimates."
+    },
+    {
+      "q": "Will you recommend microservices?",
+      "a": "Only if your team size and load justify them, which is rare before product-market fit. Most of our designs start as a modular monolith with clear boundaries that can be split later."
+    },
+    {
+      "q": "How do you handle architecture for AI features?",
+      "a": "We treat the model as one component with inputs, outputs, logs and an approval step for important writes. The design covers retrieval storage, evaluation sets before launch and monitoring after."
+    },
+    {
+      "q": "What do you need from us to start?",
+      "a": "A product brief or the current repository, access to someone who knows the business rules, and an hour a week for review sessions."
+    }
   ],
-  "relatedSlugs": ["saas-app-development", "startup-app-development", "enterprise-software-development", "crm-software-development"],
+  "relatedSlugs": [
+    "saas-app-development",
+    "startup-app-development",
+    "enterprise-software-development",
+    "crm-software-development"
+  ],
   "finalCta": {
     "title": "Get the design right before the build starts",
     "text": "Tell us what you are building or what is breaking. We will outline what an architecture engagement would cover in the first call.",
-    "bullets": ["Fixed fee, credited to the build", "Decision records you can hand to any team", "You own every document and repository"]
+    "bullets": [
+      "Fixed fee, credited to the build",
+      "Decision records you can hand to any team",
+      "You own every document and repository"
+    ]
+  },
+  "matrix": {
+    "title": "Architecture before the build vs designing as you go",
+    "intro": "How costly the first big change is.",
+    "columns": [
+      "On",
+      "Developers design as they go",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Data model",
+        "Emerges table by table",
+        "Designed upfront with migrations planned"
+      ],
+      [
+        "Boundaries",
+        "Everything in one codebase by accident",
+        "Services and modules split on purpose"
+      ],
+      [
+        "Decisions",
+        "Held in people's memory",
+        "Written records with alternatives considered"
+      ],
+      [
+        "Cost",
+        "Surprise cloud bill",
+        "Estimated infrastructure cost by environment"
+      ],
+      [
+        "Risk",
+        "Found in production",
+        "Risk list with mitigations before the build"
+      ]
+    ]
   }
 }

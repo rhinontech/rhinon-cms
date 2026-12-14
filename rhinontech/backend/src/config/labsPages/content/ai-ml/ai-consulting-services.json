@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most AI projects that stall picked the model first. Our AI consulting process starts with the work: who reads which documents, who re-types data between systems, which decisions wait on someone searching an inbox. We sit with the people doing it, look at the screens and count the steps. Only then do we ask whether a model, a rule or a better form would help.",
       "Each candidate use case gets scored on four things: how often it happens, what a mistake costs, whether the data exists and is reachable, and how a person would review the output. A use case that scores well on frequency but has no clean data is a data project first, and we say so.",
-      "As an AI consulting firm in India working with teams in the US, UK and UAE, we run workshops in your working hours and hand over documents your engineers can build from without us."
-    ]
+      "As an AI consulting firm in India working with teams in the US, UK and UAE, we run workshops in your working hours and hand over documents your engineers can build from without us.",
+      "If you are weighing AI consulting services, the cost of skipping the work-first step is usually a pilot that impresses in a demo and never touches a real queue. Common examples are a chatbot nobody trusts, or a document summarizer that ignores the three file formats your team actually receives. Our consulting engagement is scoped to avoid that: we interview the people doing the task, sample your data, score each idea on effort and payoff, and hand you an architecture and a fixed estimate for the first build. You can take that plan to us or to any other team."
+    ],
+    "callout": {
+      "title": "Not sure which AI idea deserves budget first?",
+      "text": "Book a call and bring your two or three candidate use cases; we will tell you which one the data supports.",
+      "cta": "Talk it through"
+    }
   },
   "workflow": {
     "title": "How a discovery engagement runs",
@@ -265,5 +271,66 @@
       "Fixed estimate for the first build",
       "Discovery fee credited if you build with us"
     ]
-  }
+  },
+  "matrix": {
+    "title": "AI consulting that ends in a build plan",
+    "intro": "Compare a typical strategy-only engagement with ours.",
+    "columns": [
+      "On",
+      "Strategy-only consultancy",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Main deliverable",
+        "A slide deck of opportunities and a maturity score.",
+        "A ranked backlog, data readiness notes, architecture and a fixed estimate."
+      ],
+      [
+        "Who does the work",
+        "Analysts who hand off to a different team to build.",
+        "The engineers who would write the code run the interviews."
+      ],
+      [
+        "Evidence used",
+        "Workshops and benchmarks from other industries.",
+        "Samples of your documents, tickets and records."
+      ],
+      [
+        "Pricing",
+        "Day rates that grow with each new workshop.",
+        "Fixed discovery fee, credited to the build if you proceed."
+      ],
+      [
+        "After the report",
+        "You find and brief a build vendor yourself.",
+        "Same team starts the first automation within weeks."
+      ],
+      [
+        "What you keep",
+        "A report that ages quickly.",
+        "Backlog, evaluation sets and architecture notes you own."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery workshop",
+      "text": "A 2 or 4 week workshop that ends in scope, architecture and a fixed estimate, with the fee credited to the build.",
+      "bestFor": "Teams with several AI ideas and no clear first pick.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope AI build",
+      "text": "One use case built to agreed milestones with weekly demos, approval gates and logging, typically 4 to 10 weeks.",
+      "bestFor": "A single use case already chosen and ready to ship.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated AI engineer",
+      "text": "An engineer inside your sprint board from $23 per hour, with no minimum commitment.",
+      "bestFor": "Teams with a backlog and a lead who can direct the work.",
+      "featured": false
+    }
+  ]
 }

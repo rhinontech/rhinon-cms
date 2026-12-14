@@ -15,80 +15,211 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Typed, tested Python", "text": "Type hints checked by mypy or Pyright, Pydantic models at every boundary and pytest suites that run in CI on each pull request." },
-      { "title": "Backend and data in one hire", "text": "The same developer can own an API endpoint, the Postgres migration behind it and the nightly job that fills it." },
-      { "title": "AI work with guardrails", "text": "LLM features ship with logged prompts, evaluation sets and approval steps before anything writes to your data." }
+      {
+        "title": "Typed, tested Python",
+        "text": "Type hints checked by mypy or Pyright, Pydantic models at every boundary and pytest suites that run in CI on each pull request."
+      },
+      {
+        "title": "Backend and data in one hire",
+        "text": "The same developer can own an API endpoint, the Postgres migration behind it and the nightly job that fills it."
+      },
+      {
+        "title": "AI work with guardrails",
+        "text": "LLM features ship with logged prompts, evaluation sets and approval steps before anything writes to your data."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A Python developer working your hours inside your GitHub, Jira or Linear, with pull requests reviewed by a Rhinon lead before they reach yours." },
-    { "title": "Who it is for", "text": "SaaS teams with a Python backend that is growing faster than their headcount, and founders adding data or AI features to an existing product." },
-    { "title": "Timeline", "text": "Profiles usually reach you within days of the brief, and the developer opens a first pull request in week one." },
-    { "title": "Team", "text": "One developer to start, with a Rhinon tech lead reviewing code and a QA engineer you can add for release weeks." },
-    { "title": "Ownership", "text": "You own every line of code, every repository and every cloud account, and the NDA is signed before we see your codebase." },
-    { "title": "Stack", "text": "FastAPI, Django, Flask, SQLAlchemy, Celery, pandas and Polars, plus LangChain, LangGraph and LlamaIndex for retrieval and agent work." }
+    {
+      "title": "What you get",
+      "text": "A Python developer working your hours inside your GitHub, Jira or Linear, with pull requests reviewed by a Rhinon lead before they reach yours."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS teams with a Python backend that is growing faster than their headcount, and founders adding data or AI features to an existing product."
+    },
+    {
+      "title": "Timeline",
+      "text": "Profiles usually reach you within days of the brief, and the developer opens a first pull request in week one."
+    },
+    {
+      "title": "Team",
+      "text": "One developer to start, with a Rhinon tech lead reviewing code and a QA engineer you can add for release weeks."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own every line of code, every repository and every cloud account, and the NDA is signed before we see your codebase."
+    },
+    {
+      "title": "Stack",
+      "text": "FastAPI, Django, Flask, SQLAlchemy, Celery, pandas and Polars, plus LangChain, LangGraph and LlamaIndex for retrieval and agent work."
+    }
   ],
   "overview": {
     "title": "Dedicated Python Developers Who Own a Slice of Your Backend",
     "paragraphs": [
       "A dedicated developer is assigned to your product only, so context builds week on week instead of resetting with every ticket. In practice they take ownership of a clear slice: the billing service, the import pipeline, or the retrieval layer behind your AI assistant. They read the existing code before changing it, write down the assumptions they find, and raise the ugly parts early, such as a sync ORM call inside an async route or a cron job with no retry.",
       "Searching for the best Python developers solutions usually ends with a marketplace shortlist or an agency pitch deck. What matters more is how the work is run. Our developers ship behind CI from day one: ruff and mypy on every push, pytest with a Postgres service container, and migrations reviewed before merge. You see the work in a weekly demo on staging, not in a status report.",
-      "Python developers vs freelancers comes down to continuity and review. A freelancer is one person juggling several clients, and if they leave, the knowledge leaves with them. A dedicated Rhinon developer has a lead reviewing their pull requests, a written handover note for every module they touch, and a free replacement if the fit is wrong."
-    ]
+      "Python developers vs freelancers comes down to continuity and review. A freelancer is one person juggling several clients, and if they leave, the knowledge leaves with them. A dedicated Rhinon developer has a lead reviewing their pull requests, a written handover note for every module they touch, and a free replacement if the fit is wrong.",
+      "Python teams accumulate scripts. A cron job that scrapes, a notebook that cleans, a Flask endpoint someone wrote at midnight. Our Python developers take a slice of that backend and own it: typed FastAPI services, Celery workers with retries and dead-letter handling, and ETL jobs with logging. In week one they run your tests, add the ones that are missing and move the riskiest script into a monitored service."
+    ],
+    "callout": {
+      "title": "Scripts running your business?",
+      "text": "Book a call and we will list the scripts that should become services.",
+      "cta": "List My Scripts"
+    }
   },
   "workflow": {
     "title": "How a Python Developer Starts on Your Codebase",
     "steps": [
-      { "title": "Brief and stack review", "text": "You walk us through the repo, the deploy path and the next three months of work. We match on framework, async experience and data volume." },
-      { "title": "Technical interview with you", "text": "You talk to the shortlisted developer and can set a small paid task in your own code before deciding." },
-      { "title": "Week one in the repo", "text": "Local setup from your README, a written map of the services, and a first small fix merged through your normal review." },
-      { "title": "Steady weekly cadence", "text": "Tickets from your board, a demo on staging each week, and a short Friday note on what shipped and what is blocked." }
+      {
+        "title": "Brief and stack review",
+        "text": "You walk us through the repo, the deploy path and the next three months of work. We match on framework, async experience and data volume."
+      },
+      {
+        "title": "Technical interview with you",
+        "text": "You talk to the shortlisted developer and can set a small paid task in your own code before deciding."
+      },
+      {
+        "title": "Week one in the repo",
+        "text": "Local setup from your README, a written map of the services, and a first small fix merged through your normal review."
+      },
+      {
+        "title": "Steady weekly cadence",
+        "text": "Tickets from your board, a demo on staging each week, and a short Friday note on what shipped and what is blocked."
+      }
     ],
-    "banner": { "text": "Tell us what your Python backend does today and what it needs to do next quarter.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us what your Python backend does today and what it needs to do next quarter.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Python Developers in India Working Your Hours",
     "items": [
-      { "title": "Python Developers for Startups Shipping a First Backend", "text": "For a pre-seed or seed product, the developer sets up a FastAPI or Django project with auth, Postgres, background jobs and a deploy pipeline you can hand to the next hire. No clever abstractions you will need to unpick at Series A." },
-      { "title": "API and Service Development", "text": "REST and GraphQL endpoints with Pydantic validation, OpenAPI docs generated from the code, rate limits and structured logs. Webhook handlers for Stripe, HubSpot or your own partners are idempotent and retried." },
-      { "title": "Data Pipelines and Reporting Jobs", "text": "Scheduled ETL in Airflow, Prefect or plain Celery beat, moving data from CSV drops, third-party APIs and your app database into tables your dashboards can query. Each job logs row counts so silent failures show up." },
-      { "title": "LLM and Retrieval Features", "text": "Document ingestion, chunking and embeddings in pgvector, a retrieval API with citations, and an evaluation set run before each prompt change. Agent steps that write data stop at an approval gate a person confirms." },
-      { "title": "Python Developers Hourly Rate and Billing", "text": "Rates start at $23 per hour and depend on seniority and the depth of the specialism, such as data engineering or ML. Hours are logged against your tickets and invoiced monthly, with no minimum term." },
-      { "title": "Python Developers Hiring Process in Four Steps", "text": "You send a brief, we shortlist developers we have already vetted on async Python, SQL and testing, you interview them, and the one you pick starts with a week of onboarding inside your repo. You can stop or swap at any point." }
+      {
+        "title": "Python Developers for Startups Shipping a First Backend",
+        "text": "For a pre-seed or seed product, the developer sets up a FastAPI or Django project with auth, Postgres, background jobs and a deploy pipeline you can hand to the next hire. No clever abstractions you will need to unpick at Series A."
+      },
+      {
+        "title": "API and Service Development",
+        "text": "REST and GraphQL endpoints with Pydantic validation, OpenAPI docs generated from the code, rate limits and structured logs. Webhook handlers for Stripe, HubSpot or your own partners are idempotent and retried."
+      },
+      {
+        "title": "Data Pipelines and Reporting Jobs",
+        "text": "Scheduled ETL in Airflow, Prefect or plain Celery beat, moving data from CSV drops, third-party APIs and your app database into tables your dashboards can query. Each job logs row counts so silent failures show up."
+      },
+      {
+        "title": "LLM and Retrieval Features",
+        "text": "Document ingestion, chunking and embeddings in pgvector, a retrieval API with citations, and an evaluation set run before each prompt change. Agent steps that write data stop at an approval gate a person confirms."
+      },
+      {
+        "title": "Python Developers Hourly Rate and Billing",
+        "text": "Rates start at $23 per hour and depend on seniority and the depth of the specialism, such as data engineering or ML. Hours are logged against your tickets and invoiced monthly, with no minimum term."
+      },
+      {
+        "title": "Python Developers Hiring Process in Four Steps",
+        "text": "You send a brief, we shortlist developers we have already vetted on async Python, SQL and testing, you interview them, and the one you pick starts with a week of onboarding inside your repo. You can stop or swap at any point."
+      }
     ]
   },
   "edge": {
     "title": "What Is Different About Working With Rhinon Python Engineers",
     "items": [
-      { "title": "Vetted on real code", "text": "Candidates fix a failing FastAPI service with a slow query and a missing test. We check how they profile, not just whether they finish." },
-      { "title": "A lead reviews every PR", "text": "A Rhinon tech lead reviews pull requests before they reach your team, so you are not the only safety net." },
-      { "title": "Hours that overlap", "text": "Developers keep at least a few working hours inside US Eastern or UK time for standups, pairing and incident calls." },
-      { "title": "Free replacement", "text": "If the developer is not the right fit, we replace them at no cost and the outgoing developer writes a handover first." },
-      { "title": "No lock-in", "text": "No minimum commitment, and your repos, secrets and cloud accounts never sit in a Rhinon account." }
+      {
+        "title": "Vetted on real code",
+        "text": "Candidates fix a failing FastAPI service with a slow query and a missing test. We check how they profile, not just whether they finish."
+      },
+      {
+        "title": "A lead reviews every PR",
+        "text": "A Rhinon tech lead reviews pull requests before they reach your team, so you are not the only safety net."
+      },
+      {
+        "title": "Hours that overlap",
+        "text": "Developers keep at least a few working hours inside US Eastern or UK time for standups, pairing and incident calls."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not the right fit, we replace them at no cost and the outgoing developer writes a handover first."
+      },
+      {
+        "title": "No lock-in",
+        "text": "No minimum commitment, and your repos, secrets and cloud accounts never sit in a Rhinon account."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "A call on your codebase, deploy setup and roadmap, followed by a written role brief.", "deliverable": "Role brief with must-have skills" },
-    { "title": "Shortlist", "text": "Profiles of vetted Python developers with their recent work and stack depth.", "deliverable": "Two or three matched profiles" },
-    { "title": "Interview", "text": "You interview and, if you want, set a short paid task in your own repository.", "deliverable": "Your hiring decision" },
-    { "title": "Onboarding", "text": "Access set up through your SSO, local environment running, first fix merged.", "deliverable": "Service map and first merged PR" },
-    { "title": "Delivery", "text": "Sprint work with weekly staging demos and monthly time reports.", "deliverable": "Weekly demo and monthly invoice" }
+    {
+      "title": "Discovery",
+      "text": "A call on your codebase, deploy setup and roadmap, followed by a written role brief.",
+      "deliverable": "Role brief with must-have skills"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Profiles of vetted Python developers with their recent work and stack depth.",
+      "deliverable": "Two or three matched profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You interview and, if you want, set a short paid task in your own repository.",
+      "deliverable": "Your hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access set up through your SSO, local environment running, first fix merged.",
+      "deliverable": "Service map and first merged PR"
+    },
+    {
+      "title": "Delivery",
+      "text": "Sprint work with weekly staging demos and monthly time reports.",
+      "deliverable": "Weekly demo and monthly invoice"
+    }
   ],
   "tech": [
-    { "name": "Python" },
-    { "name": "FastAPI" },
-    { "name": "Django" },
-    { "name": "SQLAlchemy" },
-    { "name": "Celery" },
-    { "name": "pandas" },
-    { "name": "PostgreSQL" },
-    { "name": "pgvector" },
-    { "name": "LangChain" },
-    { "name": "LlamaIndex" },
-    { "name": "pytest" },
-    { "name": "AWS" }
+    {
+      "name": "Python"
+    },
+    {
+      "name": "FastAPI"
+    },
+    {
+      "name": "Django"
+    },
+    {
+      "name": "SQLAlchemy"
+    },
+    {
+      "name": "Celery"
+    },
+    {
+      "name": "pandas"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "pytest"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["HealthTech SaaS", "Construction and ConTech", "B2B SaaS", "Fintech", "Logistics"],
+  "industries": [
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "B2B SaaS",
+    "Fintech",
+    "Logistics"
+  ],
   "pricing": {
     "title": "What a Python Developer Costs",
     "range": "From $23 per hour",
@@ -98,29 +229,119 @@
       "There is no setup fee and no minimum term. If you scale down to part-time or pause, the rate stays the same."
     ],
     "factors": [
-      { "title": "Seniority", "text": "A developer who can design a service boundary costs more than one who implements tickets inside an existing design." },
-      { "title": "Specialism", "text": "Retrieval, ML pipelines and high-volume data jobs need deeper experience than standard API work." },
-      { "title": "Overlap hours", "text": "Full-day overlap with US Pacific time is harder to staff than a few hours with UK or US Eastern time." },
-      { "title": "Engagement size", "text": "Adding a QA engineer or a second developer changes the monthly total, not the per-person rate." }
+      {
+        "title": "Seniority",
+        "text": "A developer who can design a service boundary costs more than one who implements tickets inside an existing design."
+      },
+      {
+        "title": "Specialism",
+        "text": "Retrieval, ML pipelines and high-volume data jobs need deeper experience than standard API work."
+      },
+      {
+        "title": "Overlap hours",
+        "text": "Full-day overlap with US Pacific time is harder to staff than a few hours with UK or US Eastern time."
+      },
+      {
+        "title": "Engagement size",
+        "text": "Adding a QA engineer or a second developer changes the monthly total, not the per-person rate."
+      }
     ]
   },
   "models": [
-    { "title": "Dedicated Python developer", "text": "Full-time on your product, in your standups and your repo.", "bestFor": "Teams with a steady backlog of backend or data work", "featured": true },
-    { "title": "Part-time developer", "text": "A fixed number of hours each week for a defined area such as integrations or reporting jobs.", "bestFor": "Products with lighter, predictable Python work" },
-    { "title": "Small Python pod", "text": "Two developers plus a part-time tech lead and QA, working from your roadmap.", "bestFor": "A new service or AI feature with a deadline", "featured": false }
+    {
+      "title": "Dedicated Python developer",
+      "text": "Full-time on your product, in your standups and your repo.",
+      "bestFor": "Teams with a steady backlog of backend or data work",
+      "featured": true
+    },
+    {
+      "title": "Part-time developer",
+      "text": "A fixed number of hours each week for a defined area such as integrations or reporting jobs.",
+      "bestFor": "Products with lighter, predictable Python work",
+      "featured": false
+    },
+    {
+      "title": "Small Python pod",
+      "text": "Two developers plus a part-time tech lead and QA, working from your roadmap.",
+      "bestFor": "A new service or AI feature with a deadline",
+      "featured": false
+    }
   ],
   "faqs": [
-    { "q": "How quickly can a Python developer start?", "a": "Usually within a week or two of the brief. That covers shortlisting, your interview and access setup. The developer opens a first pull request in their first week." },
-    { "q": "Can they work on our Django and FastAPI services together?", "a": "Yes. Many products run Django for the admin and core models and FastAPI for newer async services, and we vet for both. Tell us which one carries most of the roadmap and we weight the match toward it." },
-    { "q": "Do your Python developers do machine learning?", "a": "Some do, and we will say clearly who. Most product work is applied: retrieval, LLM calls, classification with existing models and data pipelines. Training custom models from scratch is a different hire, and we will tell you if your brief needs it." },
-    { "q": "What happens if the developer is not a good fit?", "a": "We replace them at no cost. The outgoing developer writes a handover note on open branches and known issues so the new one does not start cold." },
-    { "q": "Who owns the code they write?", "a": "You do. Code, repositories, cloud accounts and IP belong to you, and work happens in your accounts rather than ours." },
-    { "q": "How do you handle time zones?", "a": "Developers work Indian hours with a planned overlap window, typically your morning for US teams or most of the day for UK teams. Standups, reviews and incident calls go in that window." }
+    {
+      "q": "How quickly can a Python developer start?",
+      "a": "Usually within a week or two of the brief. That covers shortlisting, your interview and access setup. The developer opens a first pull request in their first week."
+    },
+    {
+      "q": "Can they work on our Django and FastAPI services together?",
+      "a": "Yes. Many products run Django for the admin and core models and FastAPI for newer async services, and we vet for both. Tell us which one carries most of the roadmap and we weight the match toward it."
+    },
+    {
+      "q": "Do your Python developers do machine learning?",
+      "a": "Some do, and we will say clearly who. Most product work is applied: retrieval, LLM calls, classification with existing models and data pipelines. Training custom models from scratch is a different hire, and we will tell you if your brief needs it."
+    },
+    {
+      "q": "What happens if the developer is not a good fit?",
+      "a": "We replace them at no cost. The outgoing developer writes a handover note on open branches and known issues so the new one does not start cold."
+    },
+    {
+      "q": "Who owns the code they write?",
+      "a": "You do. Code, repositories, cloud accounts and IP belong to you, and work happens in your accounts rather than ours."
+    },
+    {
+      "q": "How do you handle time zones?",
+      "a": "Developers work Indian hours with a planned overlap window, typically your morning for US teams or most of the day for UK teams. Standups, reviews and incident calls go in that window."
+    }
   ],
-  "relatedSlugs": ["django-developers", "backend-developers", "nodejs-developers", "golang-developers"],
+  "relatedSlugs": [
+    "django-developers",
+    "backend-developers",
+    "nodejs-developers",
+    "golang-developers"
+  ],
   "finalCta": {
     "title": "Add a Python Developer to Your Team This Month",
     "text": "Send a short note on your stack and the work waiting in your backlog. We reply with a role brief and the profiles that match.",
-    "bullets": ["From $23 per hour, no minimum term", "Free replacement if the fit is wrong", "Your repos, your cloud, your IP"]
+    "bullets": [
+      "From $23 per hour, no minimum term",
+      "Free replacement if the fit is wrong",
+      "Your repos, your cloud, your IP"
+    ]
+  },
+  "matrix": {
+    "title": "Dedicated Python developers vs one-off script work",
+    "intro": "Whether the code is still running next year.",
+    "columns": [
+      "On",
+      "Offshore script writers",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Structure",
+        "Scripts with hard-coded paths",
+        "Services with config, types and tests"
+      ],
+      [
+        "Failure handling",
+        "Silent failure until a customer complains",
+        "Retries, alerts and dead-letter queues"
+      ],
+      [
+        "Ownership",
+        "Knowledge lives with the author",
+        "Docs and pull requests in your repository"
+      ],
+      [
+        "Cost",
+        "Per-task quotes and negotiation",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Fit",
+        "Take what is offered",
+        "Free replacement if the engineer is not right"
+      ]
+    ]
   }
 }

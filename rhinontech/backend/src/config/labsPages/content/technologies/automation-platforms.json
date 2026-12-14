@@ -59,8 +59,14 @@
     "title": "No Code Development Agency Work That Survives Past Launch",
     "paragraphs": [
       "Visual automation is quick to start and easy to break. A field gets renamed in HubSpot, a webhook times out, a Google Sheet hits its row limit, and leads stop flowing without anyone noticing for a week. Our job is to build workflows that fail loudly and recover cleanly: idempotent steps, dead-letter handling, and a run log someone checks.",
-      "We also do make automation services for teams already invested in Make scenarios, cleaning up sprawling scenarios into smaller ones with clear inputs and outputs. And when a workflow carries high volume or sensitive data, we will tell you if a self-hosted n8n instance or a small custom service is the better home for it."
-    ]
+      "We also do make automation services for teams already invested in Make scenarios, cleaning up sprawling scenarios into smaller ones with clear inputs and outputs. And when a workflow carries high volume or sensitive data, we will tell you if a self-hosted n8n instance or a small custom service is the better home for it.",
+      "Choosing between n8n, Make and Zapier is mostly a question of who will maintain the result. Zapier suits simple, linear workflows run by non-technical staff. Make handles branching and data transforms with a clearer visual map. n8n suits teams that want self-hosting, code nodes and tighter control over data. We build in the one that fits your team, then add what visual tools skip: error branches, retries, alerts to Slack, naming conventions, version exports and a one-page runbook for each workflow."
+    ],
+    "callout": {
+      "title": "Zaps nobody owns or understands?",
+      "text": "Book a call and we will inventory your current workflows and flag the fragile ones.",
+      "cta": "Inventory your flows"
+    }
   },
   "workflow": {
     "title": "How We Build an Automation",
@@ -265,5 +271,66 @@
       "Errors alert your team",
       "Workflows live in your accounts"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Low-code workflows: unmanaged builds vs governed automation",
+    "intro": "Compare workflows that grew organically with ones built, monitored and documented.",
+    "columns": [
+      "On",
+      "Unmanaged workflows",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Ownership",
+        "Built by whoever needed it, under a personal account.",
+        "Company-owned accounts with named workflow owners."
+      ],
+      [
+        "Error handling",
+        "Fails silently when a field changes.",
+        "Error branches, retries and Slack alerts."
+      ],
+      [
+        "Platform choice",
+        "Whatever was installed first.",
+        "n8n, Make or Zapier chosen for each workflow."
+      ],
+      [
+        "Documentation",
+        "None.",
+        "Runbook and exported version for each workflow."
+      ],
+      [
+        "Custom logic",
+        "Awkward workarounds.",
+        "Code or AI steps added where a visual node falls short."
+      ],
+      [
+        "Pricing",
+        "Task fees creeping up.",
+        "Fixed build per workflow, then optional maintenance."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Workflow audit",
+      "text": "A short audit of existing workflows, risks and platform fit, ending in a plan and fixed estimate.",
+      "bestFor": "Teams with many unowned automations.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope workflow build",
+      "text": "A set of workflows built, monitored and documented to agreed milestones.",
+      "bestFor": "Teams with defined processes to automate.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated automation engineer",
+      "text": "An engineer on your board from $23 per hour maintaining workflows.",
+      "bestFor": "Operations teams with constant new requests.",
+      "featured": false
+    }
+  ]
 }

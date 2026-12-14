@@ -59,8 +59,14 @@
     "title": "Hire AI Developers Who Ship to Production",
     "paragraphs": [
       "Calling an LLM API takes an afternoon. Making that feature reliable takes engineering: chunking and embedding documents so retrieval finds the right passage, writing prompts that return valid JSON every time, handling rate limits and timeouts, caching responses to control token spend, and measuring whether a prompt change made answers better or worse. That is the work our engineers are hired for.",
-      "In week one, an engineer typically reads your codebase, sets up a small evaluation set from real examples you provide, and ships a first thin version of the feature behind a flag. From there they iterate against the eval scores, not against impressions from a demo."
-    ]
+      "In week one, an engineer typically reads your codebase, sets up a small evaluation set from real examples you provide, and ships a first thin version of the feature behind a flag. From there they iterate against the eval scores, not against impressions from a demo.",
+      "Hiring one AI engineer locally can take months, and a bad hire costs more. Our AI developers join your team in days and spend week one reading your codebase, wiring a first retrieval or agent feature into a staging branch and writing the evaluation set that will judge it. You review pull requests as you would for any teammate. If the fit is wrong, we replace the engineer at no cost."
+    ],
+    "callout": {
+      "title": "Need an AI engineer this month?",
+      "text": "Book a call and tell us the stack. We will propose a developer and a first-week plan.",
+      "cta": "Meet an Engineer"
+    }
   },
   "workflow": {
     "title": "How Hiring Works",
@@ -277,6 +283,42 @@
       "From $23 per hour",
       "No minimum commitment",
       "Free replacement if the fit is wrong"
+    ]
+  },
+  "matrix": {
+    "title": "Hiring AI developers through us vs hiring in-house",
+    "intro": "Time to first pull request and cost of a wrong hire.",
+    "columns": [
+      "On",
+      "In-house AI hire",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Time to start",
+        "Months of sourcing and notice periods",
+        "Engineer proposed and working within days"
+      ],
+      [
+        "Commitment",
+        "Permanent salary and overhead",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Wrong fit",
+        "Costly exit and restart",
+        "Free replacement guarantee"
+      ],
+      [
+        "Skills",
+        "Hard to judge LLM experience in interviews",
+        "Vetted on retrieval, agents and evaluation tasks"
+      ],
+      [
+        "Overlap",
+        "Whatever your location allows",
+        "Working hours that overlap US and UK time"
+      ]
     ]
   }
 }

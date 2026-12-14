@@ -1,3 +1,4 @@
+import { HeroBackdrop, SectionDoodles, sectionTint, themeFor } from "@/components/doodles/TemplateDoodles";
 import type { ReactNode } from "react";
 import { inAnswers } from '@/lib/utils';
 import Link from "next/link";
@@ -608,23 +609,15 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
     <main className="bg-transparent font-body text-[#0B0F19]">
       {/* Hero with clean flat vector SaaS illustration background */}
       <section className="relative overflow-hidden bg-[#EEF8FF] border-b border-[#E3E8F2] px-5 py-24 sm:py-32 text-[#0B0F19]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-cover bg-right bg-no-repeat"
-          style={{ backgroundImage: "url('/images/photos/template-solutions-bg.jpg')" }}
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EEF8FF]/88 via-[#EEF8FF]/45 via-45% to-transparent max-lg:from-[#EEF8FF]/92 max-lg:via-[#EEF8FF]/70"
-        />
+        <HeroBackdrop seed={s.slug} palette={themeFor(s.category)} family={s.category} image={s.hero.image || undefined} />
 
         <div className="relative z-10 mx-auto max-w-7xl">
-          <div className={`grid gap-10 ${s.hero.image ? "lg:grid-cols-2" : ""} items-center`}>
+          <div className="grid gap-10 items-center">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#1C2BFF]">
                 Home · {CAT[s.category] ?? "Solutions"} · {s.nav}
               </p>
-              <h1 className="mt-4 max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.04em] sm:text-5xl md:text-6xl lg:text-[64px] text-[#0B0F19] text-balance">
+              <h1 className="mt-4 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-[48px] text-[#0B0F19] text-balance">
                 {s.hero.title}
               </h1>
               <p className="mt-5 max-w-xl text-lg leading-8 text-[#4A5670]">{s.hero.intro}</p>
@@ -645,16 +638,6 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               </div>
               {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#4A5670]">{s.hero.auditNote}</p>}
             </div>
-            {s.hero.image && (
-              <div className="overflow-hidden rounded-2xl border border-[#E3E8F2] bg-white/88 shadow-xl">
-                <img
-                  src={s.hero.image}
-                  alt={s.hero.title}
-                  referrerPolicy="no-referrer"
-                  className="w-full object-cover"
-                />
-              </div>
-            )}
           </div>
 
           {items(s.hero.pillars).length > 0 && (
@@ -690,15 +673,16 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           <section
             key={x.key}
             id={`sec-${x.key}`}
-            className={`scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : "bg-transparent"}`}
+            className={`relative overflow-hidden scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : sectionTint(i / 2)}`}
           >
-            <div className="mx-auto max-w-6xl">
+            <SectionDoodles seed={`${s.slug}-${x.key}`} palette={themeFor(s.category)} dark={d} />
+            <div className="relative mx-auto max-w-6xl">
               {x.eyebrow && (
                 <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}
                 </span>
               )}
-              <h2 className={`mt-3 max-w-3xl font-display text-3xl font-extrabold leading-tight tracking-[-0.035em] sm:text-4xl lg:text-5xl text-balance ${pal(d).h}`}>
+              <h2 className={`mt-3 max-w-3xl font-display text-2xl font-extrabold leading-tight tracking-[-0.03em] sm:text-3xl lg:text-[36px] text-balance ${pal(d).h}`}>
                 {x.title}
               </h2>
               {x.intro && <p className={`mt-3 max-w-3xl leading-relaxed ${pal(d).p}`}>{x.intro}</p>}

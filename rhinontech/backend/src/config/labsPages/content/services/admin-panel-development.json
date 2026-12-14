@@ -60,8 +60,14 @@
     "paragraphs": [
       "Every customer-facing product needs a back office, and most early teams postpone it. The result is predictable: engineers run one-off scripts to fix accounts, support cannot see what a customer sees, and nobody can say who changed an order last Tuesday. An admin panel built properly gives support, operations and finance their own tools, and gives engineers their time back.",
       "We build it against your real data model. That means reading your schema, finding which actions must go through your API so business rules still run, and which reports can read from a replica. Writes never bypass the rules your app enforces, so an admin refund triggers the same emails and ledger entries as a customer one.",
-      "Many teams also need a content side: product listings, help articles, banners and pages that marketing can change without a release. Admin portal development and a headless CMS often share the same login, roles and audit trail, so we design them together. Editors get drafts and previews, and support staff never see the content tools they do not need."
-    ]
+      "Many teams also need a content side: product listings, help articles, banners and pages that marketing can change without a release. Admin portal development and a headless CMS often share the same login, roles and audit trail, so we design them together. Editors get drafts and previews, and support staff never see the content tools they do not need.",
+      "The back office is where your product actually gets run, and it is usually the last thing built. Support staff end up editing the database by hand, refunds need an engineer, and nobody can say who changed an order's status last Tuesday. Our admin panel development builds the order management system, custom CMS or ops console around your data: role-based permissions, searchable tables, refunds and moderation with approvals, bulk actions and an audit log for every change."
+    ],
+    "callout": {
+      "title": "Support editing the database?",
+      "text": "Book a call and we will list the manual fixes your team makes today and scope the admin screens that replace them.",
+      "cta": "Scope my back office"
+    }
   },
   "workflow": {
     "title": "How a Refund Request Flows Through the Admin Panel",
@@ -270,5 +276,66 @@
       "Roles, approvals and audit logs from the first release",
       "You own the code, in your own repositories"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Admin Panel Development: Generic Admin Template or Built Around Your Operations",
+    "intro": "Templates give you tables fast; the work is in permissions, workflows and audit trails.",
+    "columns": [
+      "On",
+      "Off-the-shelf admin template",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Cheap licence, then developer hours bending it to fit",
+        "Fixed price for the screens and roles agreed"
+      ],
+      [
+        "Permissions",
+        "Admin or not, little in between",
+        "Roles per team, with limits such as refund amounts"
+      ],
+      [
+        "Workflows",
+        "CRUD tables on every model",
+        "Order, refund and moderation flows with approval steps"
+      ],
+      [
+        "Audit",
+        "Who changed what is not recorded",
+        "Every edit logged with user, time and before and after values"
+      ],
+      [
+        "Bulk work",
+        "One record at a time",
+        "Bulk edits, imports and exports with a preview step"
+      ],
+      [
+        "Ownership",
+        "Template updates may break customizations",
+        "You own the code and can change any screen"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Operations review",
+      "text": "We watch how support and ops work today and write admin scope with a fixed estimate.",
+      "bestFor": "Teams drowning in manual fixes",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price admin panel",
+      "text": "Roles, order or content management, approvals and audit log built to a fixed scope.",
+      "bestFor": "Products ready to retire database edits",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add screens as operations change.",
+      "bestFor": "Companies whose back office keeps growing",
+      "featured": false
+    }
+  ]
 }

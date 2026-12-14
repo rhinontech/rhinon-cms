@@ -60,8 +60,14 @@
     "paragraphs": [
       "Custom software is worth building when the process is a source of advantage, or when the workarounds around a packaged product cost more than the build. A quoting engine with your pricing rules, a scheduling system that knows your crews and equipment, a compliance workflow with your approval chain: these are the cases where a generic product forces staff into spreadsheets on the side.",
       "Our job is to find the smallest version that removes the biggest pain, ship it, and grow it from real use. That means interviewing the people who will use it, reading the spreadsheets they keep today, and listing every system it must talk to before estimating anything. The first release is often one workflow done properly, such as quote to invoice, rather than every module at once.",
-      "If you are considering software development outsourcing for the first time, the risks are real: unclear scope, slow feedback and code you cannot maintain. We address each one with a written scope, weekly demos on staging, CI/CD from week one, and handover documentation written for the developers you hire later."
-    ]
+      "If you are considering software development outsourcing for the first time, the risks are real: unclear scope, slow feedback and code you cannot maintain. We address each one with a written scope, weekly demos on staging, CI/CD from week one, and handover documentation written for the developers you hire later.",
+      "Custom software pays off when your process is the advantage, or when workarounds around a packaged tool cost more than a build. Without a defined scope, projects drift and the first release arrives late and without the approval step that finance needs. We start with discovery, then build in milestones with weekly demos on staging: roles, workflows, reports and integrations with your ERP or accounting tool. You own the repositories, cloud accounts and IP from the first commit."
+    ],
+    "callout": {
+      "title": "Workarounds costing more than a build?",
+      "text": "Book a call and list the spreadsheets your operations run on.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How a Custom Build Runs Week to Week",
@@ -293,6 +299,47 @@
       "NDA signed before we look at anything",
       "Weekly demos on staging from the first sprint",
       "You own all code, repositories and cloud accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Agency hourly billing vs fixed-price custom software",
+    "intro": "The common agency model bills by the hour; this compares it with fixed-scope delivery.",
+    "columns": [
+      "On",
+      "Hourly agency",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hours billed, total unknown until the end",
+        "Fixed price per milestone agreed after discovery"
+      ],
+      [
+        "Scope changes",
+        "Quietly add hours",
+        "Written change request with price before work"
+      ],
+      [
+        "Visibility",
+        "Monthly report",
+        "Weekly demo on staging, CI/CD from week one"
+      ],
+      [
+        "Roles and reports",
+        "Added late as extras",
+        "Scoped up front with your finance and ops teams"
+      ],
+      [
+        "Support",
+        "Ends at handover",
+        "Post-launch support and maintenance available"
+      ],
+      [
+        "Ownership",
+        "Code held until final payment",
+        "Repos, cloud accounts and IP yours from day one"
+      ]
     ]
   }
 }

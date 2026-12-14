@@ -15,77 +15,200 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Fixed length", "text": "Two weeks for a focused product, four weeks when there are several user types, integrations or AI features." },
-      { "title": "Fixed outputs", "text": "You leave with scope, architecture and a fixed estimate, whether or not you build with us." },
-      { "title": "Fee credited", "text": "The workshop fee is credited to the build if you continue with Rhinon Labs." }
+      {
+        "title": "Fixed length",
+        "text": "Two weeks for a focused product, four weeks when there are several user types, integrations or AI features."
+      },
+      {
+        "title": "Fixed outputs",
+        "text": "You leave with scope, architecture and a fixed estimate, whether or not you build with us."
+      },
+      {
+        "title": "Fee credited",
+        "text": "The workshop fee is credited to the build if you continue with Rhinon Labs."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A scope document with user stories and acceptance criteria, clickable key screens, an architecture and data model, a risk list and a fixed estimate with milestones." },
-    { "title": "Who it is for", "text": "Founders with a funded idea, SaaS teams planning a new module, and operations leaders who need a business case before committing a build budget." },
-    { "title": "Timeline", "text": "2 weeks for a focused product, 4 weeks for multi-role products, complex integrations or AI features that need a feasibility check." },
-    { "title": "Team", "text": "A product lead who runs the sessions, a senior engineer who owns the architecture, and a designer for key screens." },
-    { "title": "Ownership", "text": "Every document, diagram and prototype from the workshop is yours, and you can take it to any team." },
-    { "title": "AI feasibility", "text": "If the product relies on AI, we test the core task on a sample of your real data during the workshop, before you fund a build." }
+    {
+      "title": "What you get",
+      "text": "A scope document with user stories and acceptance criteria, clickable key screens, an architecture and data model, a risk list and a fixed estimate with milestones."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders with a funded idea, SaaS teams planning a new module, and operations leaders who need a business case before committing a build budget."
+    },
+    {
+      "title": "Timeline",
+      "text": "2 weeks for a focused product, 4 weeks for multi-role products, complex integrations or AI features that need a feasibility check."
+    },
+    {
+      "title": "Team",
+      "text": "A product lead who runs the sessions, a senior engineer who owns the architecture, and a designer for key screens."
+    },
+    {
+      "title": "Ownership",
+      "text": "Every document, diagram and prototype from the workshop is yours, and you can take it to any team."
+    },
+    {
+      "title": "AI feasibility",
+      "text": "If the product relies on AI, we test the core task on a sample of your real data during the workshop, before you fund a build."
+    }
   ],
   "overview": {
     "title": "Why the Discovery Phase in Software Development Saves Money",
     "paragraphs": [
       "The discovery phase in software development is where you find the expensive surprises while they are still cheap. An integration with no usable API. A permission rule nobody mentioned until the third stakeholder joined. A report the finance team needs that requires data the product never collects. Each of these costs a conversation in discovery and a rewrite in month three.",
       "A typical discovery workshop agenda for two weeks looks like this. Days 1 and 2: goals, users and current workflow interviews. Days 3 to 5: user stories, priorities and the first cut of scope. Week two: key screens in Figma, architecture and data model, integration checks, then the estimate and a review session where you challenge every line.",
-      "The discovery workshop cost is fixed before we start and depends on the length you choose. Two weeks suits a focused first product. Four weeks suits products with several user types, regulated data, complex integrations or AI features we need to test on real samples. Either way, the fee is credited to the build if you continue."
-    ]
+      "The discovery workshop cost is fixed before we start and depends on the length you choose. Two weeks suits a focused first product. Four weeks suits products with several user types, regulated data, complex integrations or AI features we need to test on real samples. Either way, the fee is credited to the build if you continue.",
+      "A discovery workshop is cheaper than rebuilding. Over two or four weeks we interview users, review your existing systems, sketch the key screens, pick the architecture and write the scope as a feature list with what is explicitly out. You leave with a clickable prototype, a risk register and a fixed estimate. The fee is credited to the build, and the documents are yours to take to anyone if you decide to build elsewhere."
+    ],
+    "callout": {
+      "title": "Idea without a clear scope?",
+      "text": "Book a call and tell us the idea. We will recommend the two or four week workshop that fits.",
+      "cta": "Start Discovery"
+    }
   },
   "workflow": {
     "title": "How the Workshop Runs",
     "steps": [
-      { "title": "Kickoff", "text": "We agree goals, constraints and who must be in the room, and collect existing documents under NDA." },
-      { "title": "Working sessions", "text": "Two or three short sessions a week with your stakeholders, recorded and summarized the same day." },
-      { "title": "Build the plan", "text": "Between sessions we write stories, draw screens, test integrations and shape the architecture." },
-      { "title": "Readout", "text": "A final session walks through scope, architecture, risks and the fixed estimate line by line." }
+      {
+        "title": "Kickoff",
+        "text": "We agree goals, constraints and who must be in the room, and collect existing documents under NDA."
+      },
+      {
+        "title": "Working sessions",
+        "text": "Two or three short sessions a week with your stakeholders, recorded and summarized the same day."
+      },
+      {
+        "title": "Build the plan",
+        "text": "Between sessions we write stories, draw screens, test integrations and shape the architecture."
+      },
+      {
+        "title": "Readout",
+        "text": "A final session walks through scope, architecture, risks and the fixed estimate line by line."
+      }
     ],
-    "banner": { "text": "Have an idea, a spreadsheet or a half-built product? Start with a call to pick 2 or 4 weeks.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Have an idea, a spreadsheet or a half-built product? Start with a call to pick 2 or 4 weeks.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Product Discovery Services: What Each Workshop Produces",
     "items": [
-      { "title": "User Requirements Examples, Written as Testable Stories", "text": "Requirements come out as stories with acceptance criteria, for example: as a site manager, I can attach photos to a defect so the subcontractor sees the exact location. Each one can be checked off at the end of a sprint." },
-      { "title": "Scoping Definition: What Is In, What Is Out", "text": "Every feature is marked must-have, later or out, with a reason. The out list matters as much as the in list, because it is what keeps the fixed estimate honest." },
-      { "title": "Requirements Workshop for Software Projects With Several Stakeholders", "text": "When sales, operations and finance all want something different, we run structured sessions to surface conflicts, then help you decide. Decisions are logged with who made them and why." },
-      { "title": "Clickable Key Screens", "text": "Figma prototypes of the flows that carry the most risk or the most value, so stakeholders react to screens instead of paragraphs." },
-      { "title": "Architecture and Data Model", "text": "Stack choice, hosting, tenancy, integration approach and the main database tables, written so another engineering team could build from it." },
-      { "title": "Fixed Estimate and Milestones", "text": "A price for the defined scope, split into milestones with a demo at each, plus the assumptions the estimate depends on." }
+      {
+        "title": "User Requirements Examples, Written as Testable Stories",
+        "text": "Requirements come out as stories with acceptance criteria, for example: as a site manager, I can attach photos to a defect so the subcontractor sees the exact location. Each one can be checked off at the end of a sprint."
+      },
+      {
+        "title": "Scoping Definition: What Is In, What Is Out",
+        "text": "Every feature is marked must-have, later or out, with a reason. The out list matters as much as the in list, because it is what keeps the fixed estimate honest."
+      },
+      {
+        "title": "Requirements Workshop for Software Projects With Several Stakeholders",
+        "text": "When sales, operations and finance all want something different, we run structured sessions to surface conflicts, then help you decide. Decisions are logged with who made them and why."
+      },
+      {
+        "title": "Clickable Key Screens",
+        "text": "Figma prototypes of the flows that carry the most risk or the most value, so stakeholders react to screens instead of paragraphs."
+      },
+      {
+        "title": "Architecture and Data Model",
+        "text": "Stack choice, hosting, tenancy, integration approach and the main database tables, written so another engineering team could build from it."
+      },
+      {
+        "title": "Fixed Estimate and Milestones",
+        "text": "A price for the defined scope, split into milestones with a demo at each, plus the assumptions the estimate depends on."
+      }
     ]
   },
   "edge": {
     "title": "Why Run Discovery With Us",
     "items": [
-      { "title": "Engineers in the room", "text": "A senior engineer attends the sessions, so feasibility questions get answered on the spot." },
-      { "title": "Real integration checks", "text": "We call the APIs you depend on with test credentials during the workshop, not after signing." },
-      { "title": "AI tested on your data", "text": "For AI features, we run the core task against your samples and show you the failures as well as the successes." },
-      { "title": "Portable outputs", "text": "The documents are written for any competent team, not just us." }
+      {
+        "title": "Engineers in the room",
+        "text": "A senior engineer attends the sessions, so feasibility questions get answered on the spot."
+      },
+      {
+        "title": "Real integration checks",
+        "text": "We call the APIs you depend on with test credentials during the workshop, not after signing."
+      },
+      {
+        "title": "AI tested on your data",
+        "text": "For AI features, we run the core task against your samples and show you the failures as well as the successes."
+      },
+      {
+        "title": "Portable outputs",
+        "text": "The documents are written for any competent team, not just us."
+      }
     ]
   },
   "process": [
-    { "title": "Kickoff", "text": "Goals, constraints, stakeholders and existing material gathered.", "deliverable": "Workshop plan and session calendar" },
-    { "title": "Research", "text": "Interviews with users and stakeholders, review of current tools and data.", "deliverable": "Current-state workflow map" },
-    { "title": "Requirements", "text": "User stories, acceptance criteria and priorities agreed.", "deliverable": "Scope document with in and out lists" },
-    { "title": "Design and architecture", "text": "Key screens, data model, integration and hosting decisions.", "deliverable": "Figma prototype and architecture document" },
-    { "title": "Estimate and readout", "text": "Fixed estimate with milestones, risks and assumptions reviewed together.", "deliverable": "Fixed estimate and build plan" }
+    {
+      "title": "Kickoff",
+      "text": "Goals, constraints, stakeholders and existing material gathered.",
+      "deliverable": "Workshop plan and session calendar"
+    },
+    {
+      "title": "Research",
+      "text": "Interviews with users and stakeholders, review of current tools and data.",
+      "deliverable": "Current-state workflow map"
+    },
+    {
+      "title": "Requirements",
+      "text": "User stories, acceptance criteria and priorities agreed.",
+      "deliverable": "Scope document with in and out lists"
+    },
+    {
+      "title": "Design and architecture",
+      "text": "Key screens, data model, integration and hosting decisions.",
+      "deliverable": "Figma prototype and architecture document"
+    },
+    {
+      "title": "Estimate and readout",
+      "text": "Fixed estimate with milestones, risks and assumptions reviewed together.",
+      "deliverable": "Fixed estimate and build plan"
+    }
   ],
   "tech": [
-    { "name": "Figma" },
-    { "name": "Miro" },
-    { "name": "Notion" },
-    { "name": "Postman" },
-    { "name": "dbdiagram.io" },
-    { "name": "Next.js" },
-    { "name": "PostgreSQL" },
-    { "name": "AWS" },
-    { "name": "Claude" },
-    { "name": "OpenAI" }
+    {
+      "name": "Figma"
+    },
+    {
+      "name": "Miro"
+    },
+    {
+      "name": "Notion"
+    },
+    {
+      "name": "Postman"
+    },
+    {
+      "name": "dbdiagram.io"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    }
   ],
-  "industries": ["Construction", "HealthTech SaaS", "SaaS", "Professional services"],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "SaaS",
+    "Professional services"
+  ],
   "pricing": {
     "title": "How the Workshop Is Priced",
     "range": "",
@@ -95,24 +218,119 @@
       "If you go ahead with the build, the full workshop fee is credited against it. If you don't, you keep every output and can take it to another team."
     ],
     "factors": [
-      { "title": "Length", "text": "Four weeks covers more user types, integrations and research than two." },
-      { "title": "Stakeholders", "text": "More departments mean more sessions and more decisions to reconcile." },
-      { "title": "Integrations", "text": "Each external system we need to test adds engineering time." },
-      { "title": "AI feasibility", "text": "Testing an AI task on real data means preparing samples and an evaluation set." }
+      {
+        "title": "Length",
+        "text": "Four weeks covers more user types, integrations and research than two."
+      },
+      {
+        "title": "Stakeholders",
+        "text": "More departments mean more sessions and more decisions to reconcile."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each external system we need to test adds engineering time."
+      },
+      {
+        "title": "AI feasibility",
+        "text": "Testing an AI task on real data means preparing samples and an evaluation set."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we have to build with you after the workshop?", "a": "No. You own every output and can take it to any team. If you do build with us, the fee is credited to the build." },
-    { "q": "Should we choose 2 or 4 weeks?", "a": "Choose 2 weeks for a focused product with one or two user types and few integrations. Choose 4 weeks when there are several roles, regulated data, complex integrations or AI features that need a feasibility test." },
-    { "q": "How much of our time does it take?", "a": "Plan for two or three sessions of about an hour each week with the key decision-makers, plus quick answers to questions in between." },
-    { "q": "What if the estimate is more than our budget?", "a": "We cut scope with you until it fits, using the in, later and out lists. It is better to learn that in week two than in month three." },
-    { "q": "Can you run discovery on an existing product?", "a": "Yes. For a new module or a rebuild, we also review the current code, data and integrations so the estimate reflects what is already there." },
-    { "q": "Is the estimate really fixed?", "a": "Yes, for the scope written in the document. Changes go through a change request with their own price, so you always know the total." }
+    {
+      "q": "Do we have to build with you after the workshop?",
+      "a": "No. You own every output and can take it to any team. If you do build with us, the fee is credited to the build."
+    },
+    {
+      "q": "Should we choose 2 or 4 weeks?",
+      "a": "Choose 2 weeks for a focused product with one or two user types and few integrations. Choose 4 weeks when there are several roles, regulated data, complex integrations or AI features that need a feasibility test."
+    },
+    {
+      "q": "How much of our time does it take?",
+      "a": "Plan for two or three sessions of about an hour each week with the key decision-makers, plus quick answers to questions in between."
+    },
+    {
+      "q": "What if the estimate is more than our budget?",
+      "a": "We cut scope with you until it fits, using the in, later and out lists. It is better to learn that in week two than in month three."
+    },
+    {
+      "q": "Can you run discovery on an existing product?",
+      "a": "Yes. For a new module or a rebuild, we also review the current code, data and integrations so the estimate reflects what is already there."
+    },
+    {
+      "q": "Is the estimate really fixed?",
+      "a": "Yes, for the scope written in the document. Changes go through a change request with their own price, so you always know the total."
+    }
   ],
-  "relatedSlugs": ["mvp-development", "product-discovery-prototyping", "custom-software-development", "ui-ux-design"],
+  "relatedSlugs": [
+    "mvp-development",
+    "product-discovery-prototyping",
+    "custom-software-development",
+    "ui-ux-design"
+  ],
   "finalCta": {
     "title": "Start With a Discovery Workshop",
     "text": "Tell us what you want to build. We will recommend 2 or 4 weeks and send a fixed fee for the workshop.",
-    "bullets": ["Written scope with in and out lists", "Architecture your team can build from", "Fixed estimate, fee credited to the build"]
-  }
+    "bullets": [
+      "Written scope with in and out lists",
+      "Architecture your team can build from",
+      "Fixed estimate, fee credited to the build"
+    ]
+  },
+  "matrix": {
+    "title": "Discovery workshop first vs building straight away",
+    "intro": "How many surprises show up after development starts.",
+    "columns": [
+      "On",
+      "Jumping straight into a build",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Scope",
+        "Features discovered mid-build",
+        "Written scope with explicit exclusions"
+      ],
+      [
+        "Estimate",
+        "Range that widens as work proceeds",
+        "Fixed estimate after the workshop"
+      ],
+      [
+        "Design",
+        "Decided sprint by sprint",
+        "Clickable prototype tested before code"
+      ],
+      [
+        "Risk",
+        "Found when it breaks",
+        "Risk register with named owners"
+      ],
+      [
+        "Cost",
+        "All spent on the build",
+        "Workshop fee credited to the build"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "A two or four week workshop ending with scope, architecture, prototype and a fixed estimate.",
+      "bestFor": "Teams with an idea and many unknowns.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "After discovery, we build to the agreed scope with milestones and weekly demos.",
+      "bestFor": "Teams who finished discovery and want a fixed build.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who continue the build, using the scope and prototype as the backlog.",
+      "bestFor": "Teams that prefer to keep hiring by the hour.",
+      "featured": false
+    }
+  ]
 }

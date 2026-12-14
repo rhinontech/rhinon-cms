@@ -60,8 +60,14 @@
     "paragraphs": [
       "Our flutter app development service starts with a decision: is Flutter right for this product? It usually is when both platforms need the same feature set, the UI is custom rather than stock iOS or Material, and the team wants one codebase to maintain. It is less suited to apps that are mostly thin wrappers around platform features, or that must adopt each new iOS API on release day.",
       "The flutter app development process we follow is built around shared tests. Widget tests cover screens, integration tests run critical flows on both an iPhone simulator and an Android emulator in CI, and golden image tests catch UI regressions when someone changes a theme value. Builds go to TestFlight and the Play internal track together every week.",
-      "For flutter app development for startups, the appeal is cost: one team, one backlog, two stores. We keep that advantage by avoiding platform-specific forks in the Dart code unless they are needed, and by checking every plugin's maintenance status, open issues and last release date before it goes into the pubspec file. A plugin abandoned by its author is a future rewrite."
-    ]
+      "For flutter app development for startups, the appeal is cost: one team, one backlog, two stores. We keep that advantage by avoiding platform-specific forks in the Dart code unless they are needed, and by checking every plugin's maintenance status, open issues and last release date before it goes into the pubspec file. A plugin abandoned by its author is a future rewrite.",
+      "Flutter earns its place when both platforms need the same features and one team must maintain them. Without that fit, you end up fighting platform channels for Bluetooth or background work. We check this first, then build one Dart codebase with shared state management, offline storage, push notifications and store-ready builds for iOS and Android. Native modules are written where Flutter alone does not reach. Release builds go through CI, with TestFlight and Play internal tracks for your testers."
+    ],
+    "callout": {
+      "title": "Two apps, one team, tight budget?",
+      "text": "Book a call and list the features; we will say whether Flutter is the right choice.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How a Flutter Project Moves",
@@ -272,5 +278,66 @@
       "Native code where Flutter needs help",
       "Source, store accounts and IP owned by you"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Separate iOS and Android teams vs one Flutter codebase",
+    "intro": "This compares maintaining two native apps with a single Flutter codebase.",
+    "columns": [
+      "On",
+      "Two native teams",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Two builds, two sets of developers",
+        "One build for both platforms at a fixed price"
+      ],
+      [
+        "Feature parity",
+        "Features land on one platform first",
+        "Same feature ships to both together"
+      ],
+      [
+        "Bug fixes",
+        "Fixed twice, tested twice",
+        "Fixed once in shared Dart code"
+      ],
+      [
+        "Native access",
+        "Full but duplicated",
+        "Platform channels where Flutter lacks reach"
+      ],
+      [
+        "Releases",
+        "Separate pipelines",
+        "One CI pipeline to TestFlight and Play internal tracks"
+      ],
+      [
+        "Ownership",
+        "Two repos to keep in step",
+        "One repo, store accounts in your name"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Mobile discovery",
+      "text": "A 2 or 4 week workshop on features and platform needs, ending in a fixed estimate.",
+      "bestFor": "Teams deciding between Flutter and React Native",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price Flutter build",
+      "text": "Shared app, backend integration and store releases delivered in milestones.",
+      "bestFor": "A defined first release on both stores",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Flutter developers from $23 per hour for new features.",
+      "bestFor": "Live apps with an ongoing roadmap",
+      "featured": false
+    }
+  ]
 }

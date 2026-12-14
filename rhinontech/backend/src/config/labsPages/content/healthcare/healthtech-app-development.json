@@ -60,8 +60,14 @@
     "paragraphs": [
       "Most HealthTech products stall in one of two places. Either the pilot clinic tries the app and nobody finishes signup, or a hospital buyer sends a long security questionnaire and the answers are not there. We plan for both from the start. Discovery maps the patient flow, the clinician flow and the controls the buyer will ask about, then turns them into a fixed estimate.",
       "The Product and AI Discovery Workshop runs for 2 or 4 weeks. You leave with screens, an architecture diagram, a data model in FHIR terms where it helps, and a fixed price for the build. The discovery fee is credited to the build if you go ahead, so you are not paying twice for planning.",
-      "Healthtech app development in India makes sense when the team still overlaps your day. Our engineers keep several hours of overlap with US and UK teams, demo every week on staging, and push to CI/CD from week one. You see working software every Friday, not a status deck. If a feature slips, you hear about it in that demo."
-    ]
+      "Healthtech app development in India makes sense when the team still overlaps your day. Our engineers keep several hours of overlap with US and UK teams, demo every week on staging, and push to CI/CD from week one. You see working software every Friday, not a status deck. If a feature slips, you hear about it in that demo.",
+      "Selling healthcare software means surviving a buyer's security questionnaire and an integration call with a hospital IT team. Vendors who built fast without thinking about either find their pipeline stuck for months. Our HealthTech app development is aimed at the software company, not the clinic: we build the patient app, clinic portal and the FHIR or HL7 v2 integration layer so your sales engineers can answer how data is stored, who can see it and how it connects."
+    ],
+    "callout": {
+      "title": "Deals stalling in IT review?",
+      "text": "Book a call and we will go through your product's integration and security answers and what to build to close the gaps.",
+      "cta": "Prep my product for IT"
+    }
   },
   "workflow": {
     "title": "How a HealthTech build runs week to week",
@@ -303,5 +309,66 @@
       "SSO, roles and audit logs in release one",
       "Your code, your cloud, your IP"
     ]
-  }
+  },
+  "matrix": {
+    "title": "HealthTech App Development: Rushed Prototype or Built for Buyer Review",
+    "intro": "A prototype can win a demo; passing procurement needs different foundations.",
+    "columns": [
+      "On",
+      "Prototype built only for demos",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Cheap start, expensive rewrite before the first contract",
+        "Fixed price for a build designed to pass review"
+      ],
+      [
+        "Integration",
+        "Screens that cannot talk to the clinic's systems",
+        "FHIR R4 APIs and HL7 v2 message handling planned from day one"
+      ],
+      [
+        "Security answers",
+        "Improvised when the questionnaire arrives",
+        "Encryption, access roles and audit logs documented as built"
+      ],
+      [
+        "Data residency",
+        "Wherever the first cloud account happened to be",
+        "Region chosen with you and agreed in writing"
+      ],
+      [
+        "Compliance scope",
+        "Claimed in marketing without evidence",
+        "Agreed for each project; we do not claim certifications"
+      ],
+      [
+        "Ownership",
+        "Code locked to the prototype shop",
+        "You own the repositories, cloud accounts and IP"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Integration readiness review",
+      "text": "We review your product against typical clinic IT questions and write a fixed-estimate remediation plan.",
+      "bestFor": "Vendors with a working product facing IT review",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price HealthTech build",
+      "text": "Patient app, clinic portal and FHIR integration layer at a fixed scope.",
+      "bestFor": "Vendors building or rebuilding their core product",
+      "featured": true
+    },
+    {
+      "title": "Dedicated HealthTech engineers",
+      "text": "Engineers from $23 per hour to add interfaces and customer-specific integrations.",
+      "bestFor": "Vendors onboarding clinic after clinic",
+      "featured": false
+    }
+  ]
 }

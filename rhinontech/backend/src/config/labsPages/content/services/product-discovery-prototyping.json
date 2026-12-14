@@ -59,8 +59,14 @@
     "title": "User Interface Prototyping That Answers Real Questions",
     "paragraphs": [
       "A prototype is a tool for answering a specific question cheaply. Can a site manager log a defect with one hand while holding a phone? Will a clinic admin understand the onboarding screens without training? Will buyers pay before they see a dashboard? We write the questions down first and design only enough to answer them.",
-      "Some risks cannot be tested with pictures. If the product depends on extracting fields from messy PDFs, on a third-party API that may not expose the data, or on a language model giving usable answers on your documents, we build a small technical proof alongside the design. Our proof of concept development services produce code that runs on your real data and a short written verdict on what worked and what did not."
-    ]
+      "Some risks cannot be tested with pictures. If the product depends on extracting fields from messy PDFs, on a third-party API that may not expose the data, or on a language model giving usable answers on your documents, we build a small technical proof alongside the design. Our proof of concept development services produce code that runs on your real data and a short written verdict on what worked and what did not.",
+      "Wireframes are cheap and code is not. A clickable prototype can tell you in a week that users do not understand step three, while the same discovery after development costs a rebuild. Product discovery also covers the quieter risks: can the integration you assumed be built, does the AI model handle your real data? Our wireframe and prototype work includes technical proofs of concept for those unknowns, so the build estimate is based on evidence."
+    ],
+    "callout": {
+      "title": "Idea full of unknowns?",
+      "text": "Book a call and list your riskiest assumptions; we will say which can be tested with a prototype or proof of concept.",
+      "cta": "Test my assumptions"
+    }
   },
   "workflow": {
     "title": "From Assumption to Evidence in a Few Weeks",
@@ -262,5 +268,66 @@
       "Clickable prototype of your core flows in weeks",
       "Discovery fee credited to the build if you continue"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Product Discovery and Prototyping: Skip to Build or Test First",
+    "intro": "Many teams jump straight to code; this shows what a short discovery changes.",
+    "columns": [
+      "On",
+      "Going straight to development",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Estimate guessed from a rough brief",
+        "Fixed estimate backed by wireframes and architecture"
+      ],
+      [
+        "User feedback",
+        "Arrives after launch",
+        "Clickable prototype tested with real users before coding"
+      ],
+      [
+        "Technical risk",
+        "Found midway through the build",
+        "Proofs of concept for risky integrations and AI features"
+      ],
+      [
+        "Scope",
+        "Everything the team can think of",
+        "Ranked list with the first release clearly marked"
+      ],
+      [
+        "Outputs",
+        "Notes in a shared document",
+        "Wireframes, prototype, architecture sketch and user stories"
+      ],
+      [
+        "Ownership",
+        "Documents stay with the vendor",
+        "You own every artifact and can hand it to any team"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Two-week discovery",
+      "text": "Wireframes, a clickable prototype and a fixed estimate for a focused product.",
+      "bestFor": "Founders with a single product idea",
+      "featured": false
+    },
+    {
+      "title": "Four-week discovery with proof of concept",
+      "text": "Deeper research, architecture and technical proofs of concept for AI or integrations, with a fixed build price.",
+      "bestFor": "Teams with significant technical risk",
+      "featured": true
+    },
+    {
+      "title": "Dedicated design and engineering",
+      "text": "Engineers from $23 per hour to keep prototyping new ideas.",
+      "bestFor": "Product teams testing many concepts",
+      "featured": false
+    }
+  ]
 }

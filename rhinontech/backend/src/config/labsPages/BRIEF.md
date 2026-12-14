@@ -148,3 +148,15 @@ Otherwise leave it empty and explain what drives cost.
   - **ai-platforms:** what we build *on* that platform, its strengths and limits, when to choose it over alternatives, cost drivers (tokens, hosting).
   - **industry:** the domain's real workflows, the users, and the systems it must integrate with.
 - FAQ answers should answer the question in the first sentence.
+
+## Extras pass (2026-12-13)
+
+Add these keys to each page JSON in your batch. Do NOT change any existing keyword, title, slug or seo field. Keep the voice of the page.
+
+- `overview.paragraphs`: append ONE new paragraph (so 3-4 total), 60-110 words, concrete and specific to this page's topic (who it is for, what goes wrong without it, what we actually build). Reuse the page's keywords naturally; no new claims.
+- `overview.callout`: `{ "title": "<short question a buyer has, e.g. 'Releases slow or risky today?'>", "text": "<one sentence offer of a call, specific to the page>", "cta": "<2-4 word button label>" }`
+- `matrix`: `{ "title": "<H2 comparing the usual way vs ours for this topic>", "intro": "<one sentence>", "columns": ["On", "<the usual alternative, e.g. Hourly agency / Off-the-shelf tool / In-house hire>", "Rhinon Labs fixed-price delivery"], "rows": [["How you pay","...","..."], ...] }` with 5-6 rows, each row exactly 3 strings, cells under 18 words. Compare practices, never name a competitor, no numbers you cannot support.
+- `models`: exactly 3 engagement options `{ "title", "text", "bestFor", "featured" }`, exactly one `featured: true` (the middle one). If the page already has `models`, keep them and just ensure exactly one is featured. Typical set: discovery/assessment first, fixed-price build (featured), dedicated engineers (From $23 per hour is the only rate you may quote).
+
+All BRIEF rules above still apply: no invented clients, stats, percentages, certifications or compliance claims (HIPAA/GDPR/SOC 2/ISO/BAA), no "best/leading/#1".
+After editing, run `python3 -I validate.py <file>` for every file in your batch and fix until OK.

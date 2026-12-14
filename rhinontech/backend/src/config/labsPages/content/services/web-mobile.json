@@ -15,78 +15,207 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Shared API contract", "text": "Web and mobile call the same typed endpoints, so a field change is made once." },
-      { "title": "Shared design system", "text": "Buttons, forms and colours are defined once and adapted to each platform's conventions." },
-      { "title": "Coordinated releases", "text": "Web deploys and app store submissions are planned together, so features land on both at the same time." }
+      {
+        "title": "Shared API contract",
+        "text": "Web and mobile call the same typed endpoints, so a field change is made once."
+      },
+      {
+        "title": "Shared design system",
+        "text": "Buttons, forms and colours are defined once and adapted to each platform's conventions."
+      },
+      {
+        "title": "Coordinated releases",
+        "text": "Web deploys and app store submissions are planned together, so features land on both at the same time."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A web app, iOS and Android apps, the backend API and an admin panel, with CI/CD for each and staging builds you can install on your phone." },
-    { "title": "Who it is for", "text": "Startups that need web and mobile from launch, and SaaS teams adding a mobile companion to an existing web product." },
-    { "title": "Timeline", "text": "A focused first release across web and mobile typically ships in 4 to 10 weeks, with app store review time planned in." },
-    { "title": "Team", "text": "Web, mobile and backend engineers from our India-based team, led by one engineer who owns the API contract." },
-    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and the Apple and Google developer accounts the apps are published under." },
-    { "title": "Stack", "text": "Next.js and React for web, React Native with Expo or Flutter for mobile, Node.js or Python on PostgreSQL and AWS behind both." }
+    {
+      "title": "What you get",
+      "text": "A web app, iOS and Android apps, the backend API and an admin panel, with CI/CD for each and staging builds you can install on your phone."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups that need web and mobile from launch, and SaaS teams adding a mobile companion to an existing web product."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release across web and mobile typically ships in 4 to 10 weeks, with app store review time planned in."
+    },
+    {
+      "title": "Team",
+      "text": "Web, mobile and backend engineers from our India-based team, led by one engineer who owns the API contract."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and the Apple and Google developer accounts the apps are published under."
+    },
+    {
+      "title": "Stack",
+      "text": "Next.js and React for web, React Native with Expo or Flutter for mobile, Node.js or Python on PostgreSQL and AWS behind both."
+    }
   ],
   "overview": {
     "title": "Mobile and Web Application Development as One Product",
     "paragraphs": [
       "Plenty of web and mobile app builders can ship a screen. The harder part is keeping two clients and one backend in step for years. We start with the API: resources, auth, error codes and pagination are written down and typed before either app is built. Web and mobile then build against the same contract, and a change to it shows up as a type error on both sides instead of a bug report from a user.",
-      "We also decide early what belongs on which platform. Admin work, reporting and bulk edits usually sit on the web. Quick capture, push notifications, camera and location sit on mobile. Building custom web and mobile applications this way keeps each app small, and stops the mobile app from becoming a cramped copy of the web dashboard."
-    ]
+      "We also decide early what belongs on which platform. Admin work, reporting and bulk edits usually sit on the web. Quick capture, push notifications, camera and location sit on mobile. Building custom web and mobile applications this way keeps each app small, and stops the mobile app from becoming a cramped copy of the web dashboard.",
+      "Drift between web and mobile starts small. The web app limits a name to fifty characters, the mobile app allows a hundred, and support spends a week finding corrupted exports. We prevent it by building the API contract first and generating types from it for both clients. Auth, validation and error messages come from one place, so an update to a rule reaches both on the same day. A single team owns design, API, web and mobile, with a weekly staging demo covering all of them."
+    ],
+    "callout": {
+      "title": "Web and mobile behaving differently?",
+      "text": "Book a call and we will compare the rules each of your clients enforces.",
+      "cta": "Compare your clients"
+    }
   },
   "workflow": {
     "title": "How Web and Mobile Stay in Sync During the Build",
     "steps": [
-      { "title": "API first", "text": "Endpoints, data shapes and auth are defined and typed before any screen is built." },
-      { "title": "Split by platform", "text": "Each feature is assigned to web, mobile or both, based on how users will reach it." },
-      { "title": "Parallel builds", "text": "Web and mobile engineers build against the same staging API and demo together weekly." },
-      { "title": "Joint release", "text": "The backend deploys first, then the web release and app store builds go out together." }
+      {
+        "title": "API first",
+        "text": "Endpoints, data shapes and auth are defined and typed before any screen is built."
+      },
+      {
+        "title": "Split by platform",
+        "text": "Each feature is assigned to web, mobile or both, based on how users will reach it."
+      },
+      {
+        "title": "Parallel builds",
+        "text": "Web and mobile engineers build against the same staging API and demo together weekly."
+      },
+      {
+        "title": "Joint release",
+        "text": "The backend deploys first, then the web release and app store builds go out together."
+      }
     ],
-    "banner": { "text": "Not sure whether you need a mobile app at launch, or just a good mobile web experience? We will give you a straight answer.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Not sure whether you need a mobile app at launch, or just a good mobile web experience? We will give you a straight answer.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Web and Mobile App Development for Startups and SaaS Teams",
     "items": [
-      { "title": "Cross Platform Web and Mobile Development", "text": "React Native with Expo shares logic and types with a React web app, so validation, API clients and business rules are written once. Flutter is an option when the mobile app is the main product." },
-      { "title": "Full Stack Web and Mobile Development", "text": "We build the backend too: Node.js or Python services, PostgreSQL, file storage on S3, push notifications and background jobs, all deployed to your AWS account." },
-      { "title": "Web and Mobile Product Development From Scratch", "text": "From first screens to app store listing: discovery, design, build, TestFlight and Play Console testing, and launch, with weekly demos on staging." },
-      { "title": "Mobile Companion for an Existing Web Product", "text": "If your SaaS is web-only, we add a mobile app for the tasks users do away from their desk, using your existing API or a thin mobile layer on top of it." },
-      { "title": "Admin Panels and Back Office", "text": "A web admin for your team to manage users, content and support cases across both apps, with roles and an audit log." },
-      { "title": "Offline-Capable Field Apps", "text": "For users on construction sites or in transit, we store data locally on the device and sync it when the connection returns, with clear conflict handling." }
+      {
+        "title": "Cross Platform Web and Mobile Development",
+        "text": "React Native with Expo shares logic and types with a React web app, so validation, API clients and business rules are written once. Flutter is an option when the mobile app is the main product."
+      },
+      {
+        "title": "Full Stack Web and Mobile Development",
+        "text": "We build the backend too: Node.js or Python services, PostgreSQL, file storage on S3, push notifications and background jobs, all deployed to your AWS account."
+      },
+      {
+        "title": "Web and Mobile Product Development From Scratch",
+        "text": "From first screens to app store listing: discovery, design, build, TestFlight and Play Console testing, and launch, with weekly demos on staging."
+      },
+      {
+        "title": "Mobile Companion for an Existing Web Product",
+        "text": "If your SaaS is web-only, we add a mobile app for the tasks users do away from their desk, using your existing API or a thin mobile layer on top of it."
+      },
+      {
+        "title": "Admin Panels and Back Office",
+        "text": "A web admin for your team to manage users, content and support cases across both apps, with roles and an audit log."
+      },
+      {
+        "title": "Offline-Capable Field Apps",
+        "text": "For users on construction sites or in transit, we store data locally on the device and sync it when the connection returns, with clear conflict handling."
+      }
     ]
   },
   "edge": {
     "title": "Why One Team for Both Platforms",
     "items": [
-      { "title": "No blame between vendors", "text": "When something breaks, one team owns the web app, the mobile app and the API." },
-      { "title": "Typed end to end", "text": "TypeScript types flow from the API into both clients, so mismatches surface at build time." },
-      { "title": "Store-ready from week one", "text": "TestFlight and internal Play testing builds are set up early, so you test on real devices throughout." },
-      { "title": "Overlapping hours", "text": "Our team keeps hours that overlap with US and UK working days for reviews and release calls." },
-      { "title": "Your accounts", "text": "Apps are published under your Apple and Google developer accounts, not ours." }
+      {
+        "title": "No blame between vendors",
+        "text": "When something breaks, one team owns the web app, the mobile app and the API."
+      },
+      {
+        "title": "Typed end to end",
+        "text": "TypeScript types flow from the API into both clients, so mismatches surface at build time."
+      },
+      {
+        "title": "Store-ready from week one",
+        "text": "TestFlight and internal Play testing builds are set up early, so you test on real devices throughout."
+      },
+      {
+        "title": "Overlapping hours",
+        "text": "Our team keeps hours that overlap with US and UK working days for reviews and release calls."
+      },
+      {
+        "title": "Your accounts",
+        "text": "Apps are published under your Apple and Google developer accounts, not ours."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We map users, the tasks they do on each platform and the data each screen needs.", "deliverable": "Platform split, user stories and fixed estimate" },
-    { "title": "Design", "text": "A shared design system, then key screens for web and mobile in Figma.", "deliverable": "Figma prototype for both platforms" },
-    { "title": "API contract", "text": "Endpoints, data types and auth are specified and mocked so both apps can start.", "deliverable": "Typed API specification and mock server" },
-    { "title": "Build", "text": "Weekly sprints with web on a staging URL and mobile on TestFlight and internal testing tracks.", "deliverable": "Installable staging builds and a weekly changelog" },
-    { "title": "Launch", "text": "Production deploy, store submission, crash reporting and analytics switched on.", "deliverable": "Live web app, published mobile apps and a release runbook" }
+    {
+      "title": "Discovery",
+      "text": "We map users, the tasks they do on each platform and the data each screen needs.",
+      "deliverable": "Platform split, user stories and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "A shared design system, then key screens for web and mobile in Figma.",
+      "deliverable": "Figma prototype for both platforms"
+    },
+    {
+      "title": "API contract",
+      "text": "Endpoints, data types and auth are specified and mocked so both apps can start.",
+      "deliverable": "Typed API specification and mock server"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints with web on a staging URL and mobile on TestFlight and internal testing tracks.",
+      "deliverable": "Installable staging builds and a weekly changelog"
+    },
+    {
+      "title": "Launch",
+      "text": "Production deploy, store submission, crash reporting and analytics switched on.",
+      "deliverable": "Live web app, published mobile apps and a release runbook"
+    }
   ],
   "tech": [
-    { "name": "Next.js" },
-    { "name": "React" },
-    { "name": "TypeScript" },
-    { "name": "React Native" },
-    { "name": "Expo" },
-    { "name": "Flutter" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL" },
-    { "name": "AWS" },
-    { "name": "Firebase Cloud Messaging" },
-    { "name": "Sentry" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    },
+    {
+      "name": "Sentry"
+    }
   ],
-  "industries": ["B2B SaaS", "Construction and ConTech", "HealthTech SaaS", "Marketplaces", "Field services"],
+  "industries": [
+    "B2B SaaS",
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "Marketplaces",
+    "Field services"
+  ],
   "pricing": {
     "title": "What Web and Mobile Together Cost",
     "range": "",
@@ -96,23 +225,119 @@
       "Dedicated developers are also available from $23 per hour if you prefer to run the backlog yourself."
     ],
     "factors": [
-      { "title": "Feature split", "text": "Features needed on both platforms cost more than ones that live on one." },
-      { "title": "Native device features", "text": "Camera, Bluetooth, background location and offline sync add native work and testing." },
-      { "title": "Roles and admin needs", "text": "More user types mean more screens on both clients and more admin tooling." },
-      { "title": "Store requirements", "text": "In-app purchases, sign-in with Apple and store review fixes add time to mobile releases." }
+      {
+        "title": "Feature split",
+        "text": "Features needed on both platforms cost more than ones that live on one."
+      },
+      {
+        "title": "Native device features",
+        "text": "Camera, Bluetooth, background location and offline sync add native work and testing."
+      },
+      {
+        "title": "Roles and admin needs",
+        "text": "More user types mean more screens on both clients and more admin tooling."
+      },
+      {
+        "title": "Store requirements",
+        "text": "In-app purchases, sign-in with Apple and store review fixes add time to mobile releases."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need a mobile app at launch?", "a": "Often not. If users mainly sit at a desk, a responsive web app is enough to start. If they need push notifications, the camera or offline access, build mobile from the start." },
-    { "q": "React Native or Flutter?", "a": "React Native with Expo if you also have a React web app, since types and logic can be shared. Flutter if the mobile app is the main product and you want tight control over its rendering." },
-    { "q": "Can you take over an app another team built?", "a": "Yes. We start with a code and infrastructure review, fix what blocks releases, then continue development." },
-    { "q": "Who submits the apps to the stores?", "a": "We prepare the builds, listings and review notes, and submit under your Apple and Google developer accounts." },
-    { "q": "Do you support the apps after launch?", "a": "Yes. Post-launch support covers OS updates, crash fixes, dependency upgrades and new features on a monthly plan." }
+    {
+      "q": "Do we need a mobile app at launch?",
+      "a": "Often not. If users mainly sit at a desk, a responsive web app is enough to start. If they need push notifications, the camera or offline access, build mobile from the start."
+    },
+    {
+      "q": "React Native or Flutter?",
+      "a": "React Native with Expo if you also have a React web app, since types and logic can be shared. Flutter if the mobile app is the main product and you want tight control over its rendering."
+    },
+    {
+      "q": "Can you take over an app another team built?",
+      "a": "Yes. We start with a code and infrastructure review, fix what blocks releases, then continue development."
+    },
+    {
+      "q": "Who submits the apps to the stores?",
+      "a": "We prepare the builds, listings and review notes, and submit under your Apple and Google developer accounts."
+    },
+    {
+      "q": "Do you support the apps after launch?",
+      "a": "Yes. Post-launch support covers OS updates, crash fixes, dependency upgrades and new features on a monthly plan."
+    }
   ],
-  "relatedSlugs": ["product-development", "internal-systems", "ai-automation"],
+  "relatedSlugs": [
+    "product-development",
+    "internal-systems",
+    "ai-automation"
+  ],
   "finalCta": {
     "title": "Plan Your Web and Mobile Release Together",
     "text": "Tell us who uses the product and where. We will suggest what goes on web, what goes on mobile and what the first release costs.",
-    "bullets": ["NDA signed before we look at anything", "One API contract for both apps", "Published under your own store accounts"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "One API contract for both apps",
+      "Published under your own store accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Web and mobile: separate vendors vs one team",
+    "intro": "Compare commissioning web and mobile apart with building them as one product.",
+    "columns": [
+      "On",
+      "Separate web and mobile vendors",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "API contract",
+        "Each vendor interprets it separately.",
+        "Single API spec with generated types for both clients."
+      ],
+      [
+        "Validation",
+        "Rules duplicated and drifting.",
+        "Rules defined once and shared."
+      ],
+      [
+        "Releases",
+        "Coordinated by email.",
+        "One release plan for web, iOS and Android."
+      ],
+      [
+        "Bug ownership",
+        "Each vendor blames the other.",
+        "One team owns the whole defect."
+      ],
+      [
+        "Design",
+        "Two interpretations of one design.",
+        "Shared design system and components."
+      ],
+      [
+        "Pricing",
+        "Two quotes and two management fees.",
+        "One fixed price per milestone."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Product discovery",
+      "text": "A 2 or 4 week workshop defining scope, API and platforms, ending in a fixed estimate credited to the build.",
+      "bestFor": "Founders deciding what to build on which platform.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope web and mobile build",
+      "text": "API, web app and mobile apps built together to agreed milestones, typically 4 to 10 weeks for an MVP.",
+      "bestFor": "Products needing both platforms from the start.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated full-stack developers",
+      "text": "Developers on your board from $23 per hour.",
+      "bestFor": "Live products adding features across platforms.",
+      "featured": false
+    }
+  ]
 }

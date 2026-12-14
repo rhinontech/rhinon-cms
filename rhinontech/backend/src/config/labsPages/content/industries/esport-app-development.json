@@ -15,79 +15,209 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Brackets that run themselves", "text": "Single and double elimination, Swiss and round robin, advancing automatically once both captains confirm." },
-      { "title": "Official game data", "text": "Results and player stats from publisher APIs where they exist, with a dispute flow where they do not." },
-      { "title": "Where players already are", "text": "Discord sign-in, bot notifications and Twitch embeds, so nobody has to learn a new habit." }
+      {
+        "title": "Brackets that run themselves",
+        "text": "Single and double elimination, Swiss and round robin, advancing automatically once both captains confirm."
+      },
+      {
+        "title": "Official game data",
+        "text": "Results and player stats from publisher APIs where they exist, with a dispute flow where they do not."
+      },
+      {
+        "title": "Where players already are",
+        "text": "Discord sign-in, bot notifications and Twitch embeds, so nobody has to learn a new habit."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A web app and, if needed, iOS and Android apps for running tournaments or teams, plus a console for referees and organisers, with all source code handed over." },
-    { "title": "Who it is for", "text": "Tournament organisers, esports teams and academies, community league operators and startups building an esports product for a specific game or region." },
-    { "title": "Timeline", "text": "The esports app development timeline for a focused MVP, such as registration, brackets, check-in and results for one game, is typically 4 to 10 weeks. Each extra game integration is scoped on its own." },
-    { "title": "Team", "text": "Web, mobile and backend engineers plus QA, with a product lead who walks your referees through the bracket logic before it ships." },
-    { "title": "Ownership", "text": "You own the code, repositories, cloud accounts and IP, including all player, team and match data." },
-    { "title": "Game integrations", "text": "Riot Games API, Steam Web API, start.gg and other publisher APIs, within each publisher's terms and rate limits, plus Discord and Twitch." }
+    {
+      "title": "What you get",
+      "text": "A web app and, if needed, iOS and Android apps for running tournaments or teams, plus a console for referees and organisers, with all source code handed over."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Tournament organisers, esports teams and academies, community league operators and startups building an esports product for a specific game or region."
+    },
+    {
+      "title": "Timeline",
+      "text": "The esports app development timeline for a focused MVP, such as registration, brackets, check-in and results for one game, is typically 4 to 10 weeks. Each extra game integration is scoped on its own."
+    },
+    {
+      "title": "Team",
+      "text": "Web, mobile and backend engineers plus QA, with a product lead who walks your referees through the bracket logic before it ships."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts and IP, including all player, team and match data."
+    },
+    {
+      "title": "Game integrations",
+      "text": "Riot Games API, Steam Web API, start.gg and other publisher APIs, within each publisher's terms and rate limits, plus Discord and Twitch."
+    }
   ],
   "overview": {
     "title": "Custom Esports App Development for Organisers Who Outgrew Spreadsheets",
     "paragraphs": [
       "Most grassroots and semi-pro tournaments run on a sign-up form, a spreadsheet and a Discord server where a moderator posts brackets by hand. It works until a round stalls because a team did not show, two captains report different scores, or the stream overlay shows yesterday's standings. A custom build makes sense when those failures cost you players or sponsors, or when no existing platform supports your format, game or region.",
-      "The best esports solutions for a single weekend cup are often existing platforms like start.gg or Battlefy, and we will tell you so. Custom software earns its cost when you run recurring leagues, sell team subscriptions, need your own ranking system or want stats and media rights that a third-party platform keeps for itself. We help you draw that line in discovery, before anything is built."
-    ]
+      "The best esports solutions for a single weekend cup are often existing platforms like start.gg or Battlefy, and we will tell you so. Custom software earns its cost when you run recurring leagues, sell team subscriptions, need your own ranking system or want stats and media rights that a third-party platform keeps for itself. We help you draw that line in discovery, before anything is built.",
+      "A tournament runs on timing. Check-in closes, brackets lock, a result is reported, the next match opens, all inside minutes and with a hundred teams watching. Spreadsheets and Discord messages break here. We build the bracket engine for single and double elimination, swiss and round robin, with admin overrides for no-shows and disputes. Then we add team rosters, match lobbies, live scores over websockets and a fan app on the same API."
+    ],
+    "callout": {
+      "title": "Tournaments run on Discord?",
+      "text": "Book a call and describe your format. We will map the bracket logic first.",
+      "cta": "Map My Bracket"
+    }
   },
   "workflow": {
     "title": "How a Match Moves Through the Platform",
     "steps": [
-      { "title": "Check-in", "text": "Teams check in during a window before the match. Missing teams are flagged to a referee, who can award a forfeit in one tap." },
-      { "title": "Lobby and play", "text": "Lobby details go to both teams through Discord and in-app notifications, with the match clock visible to referees." },
-      { "title": "Result and dispute", "text": "Results come from the game API where available. Otherwise both captains confirm a score with screenshot proof, and a mismatch opens a dispute ticket." },
-      { "title": "Advance and broadcast", "text": "The bracket advances, standings update and the stream overlay reads the new data without a producer retyping it." }
+      {
+        "title": "Check-in",
+        "text": "Teams check in during a window before the match. Missing teams are flagged to a referee, who can award a forfeit in one tap."
+      },
+      {
+        "title": "Lobby and play",
+        "text": "Lobby details go to both teams through Discord and in-app notifications, with the match clock visible to referees."
+      },
+      {
+        "title": "Result and dispute",
+        "text": "Results come from the game API where available. Otherwise both captains confirm a score with screenshot proof, and a mismatch opens a dispute ticket."
+      },
+      {
+        "title": "Advance and broadcast",
+        "text": "The bracket advances, standings update and the stream overlay reads the new data without a producer retyping it."
+      }
     ],
-    "banner": { "text": "Send us your rulebook. We will show you which parts the platform can enforce and which stay with your referees.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Send us your rulebook. We will show you which parts the platform can enforce and which stay with your referees.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Building an Esports App for Startups and Established Organisers",
     "items": [
-      { "title": "Esports App Features Organisers Ask For First", "text": "Registration with rosters and eligibility checks, seeding, bracket formats, check-in windows and referee tools. A public results page that loads quickly on a phone at the venue." },
-      { "title": "Rankings, Ladders and Matchmaking", "text": "Elo or Glicko-2 ratings, ladder seasons and skill-based matchmaking for open play. Rating rules are configurable so you can tune them between seasons." },
-      { "title": "Stream Overlays and Broadcast Data", "text": "A live data feed for OBS or vMix overlays: scores, player cards and bracket views that update as results are confirmed. Your producer controls what shows and when." },
-      { "title": "Team and Academy Management", "text": "Rosters, scrim scheduling, VOD review notes and player availability for teams and academies. Coaches, players and managers each see what their role allows." },
-      { "title": "Esports App Development Cost and Phased Scope", "text": "Cost depends on how many games you integrate, whether you need native apps and how much of the prize flow you automate. We phase it so the first release runs real events while later phases add rankings and payments." },
-      { "title": "Esports App Development in India, Working Your Hours", "text": "Our engineering team is India-based and overlaps with US and UK working hours. Event-day support cover is agreed in writing before your first live tournament." }
+      {
+        "title": "Esports App Features Organisers Ask For First",
+        "text": "Registration with rosters and eligibility checks, seeding, bracket formats, check-in windows and referee tools. A public results page that loads quickly on a phone at the venue."
+      },
+      {
+        "title": "Rankings, Ladders and Matchmaking",
+        "text": "Elo or Glicko-2 ratings, ladder seasons and skill-based matchmaking for open play. Rating rules are configurable so you can tune them between seasons."
+      },
+      {
+        "title": "Stream Overlays and Broadcast Data",
+        "text": "A live data feed for OBS or vMix overlays: scores, player cards and bracket views that update as results are confirmed. Your producer controls what shows and when."
+      },
+      {
+        "title": "Team and Academy Management",
+        "text": "Rosters, scrim scheduling, VOD review notes and player availability for teams and academies. Coaches, players and managers each see what their role allows."
+      },
+      {
+        "title": "Esports App Development Cost and Phased Scope",
+        "text": "Cost depends on how many games you integrate, whether you need native apps and how much of the prize flow you automate. We phase it so the first release runs real events while later phases add rankings and payments."
+      },
+      {
+        "title": "Esports App Development in India, Working Your Hours",
+        "text": "Our engineering team is India-based and overlaps with US and UK working hours. Event-day support cover is agreed in writing before your first live tournament."
+      }
     ]
   },
   "edge": {
     "title": "What We Bring to Esports Builds",
     "items": [
-      { "title": "Bracket logic tested like payment logic", "text": "Advancement, byes, forfeits and tiebreakers have automated tests, because one wrong advance ruins a tournament." },
-      { "title": "Publisher terms checked early", "text": "We read each game's API policy before designing features around it, since some publishers restrict how stats are used or require app registration." },
-      { "title": "Discord-first", "text": "Sign-in, match calls and bot commands meet players in the server where they already talk." },
-      { "title": "Event-day load planned", "text": "Registration openings and finals get load tests and caching before the date." },
-      { "title": "Prize flows kept separate from wagering", "text": "We keep prize payouts apart from anything that looks like betting, and ask you to confirm with counsel which payment features are allowed in your markets." }
+      {
+        "title": "Bracket logic tested like payment logic",
+        "text": "Advancement, byes, forfeits and tiebreakers have automated tests, because one wrong advance ruins a tournament."
+      },
+      {
+        "title": "Publisher terms checked early",
+        "text": "We read each game's API policy before designing features around it, since some publishers restrict how stats are used or require app registration."
+      },
+      {
+        "title": "Discord-first",
+        "text": "Sign-in, match calls and bot commands meet players in the server where they already talk."
+      },
+      {
+        "title": "Event-day load planned",
+        "text": "Registration openings and finals get load tests and caching before the date."
+      },
+      {
+        "title": "Prize flows kept separate from wagering",
+        "text": "We keep prize payouts apart from anything that looks like betting, and ask you to confirm with counsel which payment features are allowed in your markets."
+      }
     ]
   },
   "process": [
-    { "title": "Rules discovery", "text": "We go through your formats, rulebook, games and community setup, and decide what to build versus use off the shelf.", "deliverable": "Format rules, integration list and fixed estimate" },
-    { "title": "Bracket engine first", "text": "We build the bracket and results engine before the screens and run a simulated tournament with your referees.", "deliverable": "Simulated event report" },
-    { "title": "Build", "text": "Weekly demos on staging, CI/CD from week one and the Discord bot running in a test server.", "deliverable": "Staging platform and test bot" },
-    { "title": "Pilot event", "text": "A small real tournament on the platform while we watch logs and fix issues live.", "deliverable": "Pilot fixes and event-day runbook" },
-    { "title": "Launch and seasons", "text": "Public launch, store releases if needed, and support across your season calendar.", "deliverable": "Production release and support plan" }
+    {
+      "title": "Rules discovery",
+      "text": "We go through your formats, rulebook, games and community setup, and decide what to build versus use off the shelf.",
+      "deliverable": "Format rules, integration list and fixed estimate"
+    },
+    {
+      "title": "Bracket engine first",
+      "text": "We build the bracket and results engine before the screens and run a simulated tournament with your referees.",
+      "deliverable": "Simulated event report"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly demos on staging, CI/CD from week one and the Discord bot running in a test server.",
+      "deliverable": "Staging platform and test bot"
+    },
+    {
+      "title": "Pilot event",
+      "text": "A small real tournament on the platform while we watch logs and fix issues live.",
+      "deliverable": "Pilot fixes and event-day runbook"
+    },
+    {
+      "title": "Launch and seasons",
+      "text": "Public launch, store releases if needed, and support across your season calendar.",
+      "deliverable": "Production release and support plan"
+    }
   ],
   "tech": [
-    { "name": "Next.js" },
-    { "name": "React Native" },
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "PostgreSQL" },
-    { "name": "Redis" },
-    { "name": "Socket.IO" },
-    { "name": "Discord API" },
-    { "name": "Twitch API" },
-    { "name": "Riot Games API" },
-    { "name": "Steam Web API" },
-    { "name": "AWS" }
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Discord API"
+    },
+    {
+      "name": "Twitch API"
+    },
+    {
+      "name": "Riot Games API"
+    },
+    {
+      "name": "Steam Web API"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["Esports", "Gaming Communities", "Collegiate Esports", "Media"],
+  "industries": [
+    "Esports",
+    "Gaming Communities",
+    "Collegiate Esports",
+    "Media"
+  ],
   "pricing": {
     "title": "What Shapes the Cost of an Esports Platform",
     "range": "",
@@ -96,23 +226,114 @@
       "We give a fixed estimate after a 2 or 4 week discovery workshop, with the fee credited to the build. Most organisers launch web-first with one game and add native apps, more titles and payments once real events show what players use."
     ],
     "factors": [
-      { "title": "Games integrated", "text": "Each publisher API has its own data model, limits and terms, so every game adds integration and testing work." },
-      { "title": "Web or native apps", "text": "A responsive web app is enough for many leagues. Native apps add push notifications and store releases." },
-      { "title": "Real-time features", "text": "Live brackets, chat and overlay feeds need WebSocket infrastructure and load testing." },
-      { "title": "Payments and prizes", "text": "Entry fees, team subscriptions and prize payouts add payment provider work and identity checks." }
+      {
+        "title": "Games integrated",
+        "text": "Each publisher API has its own data model, limits and terms, so every game adds integration and testing work."
+      },
+      {
+        "title": "Web or native apps",
+        "text": "A responsive web app is enough for many leagues. Native apps add push notifications and store releases."
+      },
+      {
+        "title": "Real-time features",
+        "text": "Live brackets, chat and overlay feeds need WebSocket infrastructure and load testing."
+      },
+      {
+        "title": "Payments and prizes",
+        "text": "Entry fees, team subscriptions and prize payouts add payment provider work and identity checks."
+      }
     ]
   },
   "faqs": [
-    { "q": "Can you pull match results automatically?", "a": "For games with a public results API, yes, within the publisher's terms and rate limits. For games without one, captains confirm scores with screenshot proof and referees resolve disputes." },
-    { "q": "Should we build our own or use start.gg or Battlefy?", "a": "Use an existing platform if it supports your format and you do not need your own data or branding. Build when you run recurring leagues, need custom rankings or want to own the player relationship." },
-    { "q": "Can players sign in with Discord?", "a": "Yes. Discord OAuth is usually the first sign-in option we add, and a bot can post match calls and results in your server." },
-    { "q": "Do you handle prize payments?", "a": "We can integrate payouts through providers such as Stripe Connect or PayPal, with identity checks handled by the provider. Whether a feature counts as gambling in your market is a legal question we ask you to confirm with counsel first." },
-    { "q": "What does the first version include?", "a": "Registration, one or two bracket formats, check-in, results and a public bracket page for one game. That is enough to run real events and learn what to add next." }
+    {
+      "q": "Can you pull match results automatically?",
+      "a": "For games with a public results API, yes, within the publisher's terms and rate limits. For games without one, captains confirm scores with screenshot proof and referees resolve disputes."
+    },
+    {
+      "q": "Should we build our own or use start.gg or Battlefy?",
+      "a": "Use an existing platform if it supports your format and you do not need your own data or branding. Build when you run recurring leagues, need custom rankings or want to own the player relationship."
+    },
+    {
+      "q": "Can players sign in with Discord?",
+      "a": "Yes. Discord OAuth is usually the first sign-in option we add, and a bot can post match calls and results in your server."
+    },
+    {
+      "q": "Do you handle prize payments?",
+      "a": "We can integrate payouts through providers such as Stripe Connect or PayPal, with identity checks handled by the provider. Whether a feature counts as gambling in your market is a legal question we ask you to confirm with counsel first."
+    },
+    {
+      "q": "What does the first version include?",
+      "a": "Registration, one or two bracket formats, check-in, results and a public bracket page for one game. That is enough to run real events and learn what to add next."
+    }
   ],
-  "relatedSlugs": ["entertainment-app-development", "social-media-app-development", "fitness-app-development"],
+  "relatedSlugs": [
+    "entertainment-app-development",
+    "social-media-app-development",
+    "fitness-app-development"
+  ],
   "finalCta": {
     "title": "Run Your Next Season on Software You Own",
     "text": "Tell us your game, your formats and what breaks today. We will show you what a platform built around your rulebook looks like.",
-    "bullets": ["NDA signed before we look at anything", "Honest build versus buy advice", "Player and match data stay yours"]
-  }
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Honest build versus buy advice",
+      "Player and match data stay yours"
+    ]
+  },
+  "matrix": {
+    "title": "Custom esports platform vs spreadsheets and Discord",
+    "intro": "What happens when a result is disputed at 11pm.",
+    "columns": [
+      "On",
+      "Spreadsheet and Discord",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Brackets",
+        "Hand-edited cells, errors common",
+        "Engine advances winners automatically by format"
+      ],
+      [
+        "Check-in",
+        "Reply in a channel",
+        "Timed check-in that locks the roster"
+      ],
+      [
+        "Disputes",
+        "Screenshots in a chat thread",
+        "Report, evidence upload and admin ruling in one screen"
+      ],
+      [
+        "Live scores",
+        "Posted manually",
+        "Websocket updates to web and mobile"
+      ],
+      [
+        "Growth",
+        "More organizers, more chaos",
+        "Multi-event, multi-organizer accounts and roles"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to pick formats, game integrations, roles and ruleset, ending with a fixed estimate.",
+      "bestFor": "Organizers testing a new format.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the bracket engine, organizer dashboard and player and fan apps to a fixed scope.",
+      "bestFor": "Leagues with a defined first season.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add formats, games and stats each season.",
+      "bestFor": "Platforms adding games and features each season.",
+      "featured": false
+    }
+  ]
 }

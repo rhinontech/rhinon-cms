@@ -60,8 +60,14 @@
     "paragraphs": [
       "An AI driven chatbot earns its place when it resolves a question the customer would otherwise email about, and gets out of the way when it cannot. That means three jobs. Find the right passage in your docs, policies or order data. Answer in plain language with a link. Recognize when the question needs a person, and pass it over without making the customer repeat themselves.",
       "Our AI chatbot development process starts with your real transcripts and tickets, not a prompt. We sort the last few months of questions into the ones the bot should answer, the ones it should act on, and the ones it should always hand off. That list becomes the evaluation set we test against before launch.",
-      "From there we build the retrieval index, the conversation logic and the handoff inbox. Every conversation is logged with the sources used, so your team can see why the bot said what it said and fix the doc rather than the prompt."
-    ]
+      "From there we build the retrieval index, the conversation logic and the handoff inbox. Every conversation is logged with the sources used, so your team can see why the bot said what it said and fix the doc rather than the prompt.",
+      "If you run SaaS support or a service desk, you already know which questions repeat: password resets, plan limits, delivery windows, invoice copies. Without a grounded chatbot, an agent types the same answer forty times a week, or a generic bot invents a policy and a customer quotes it back. We build the retrieval index, the widget, the agent inbox for handoffs and the dashboard of unanswered questions, then tune against your own transcripts. Your team sees every conversation and every source the bot cited."
+    ],
+    "callout": {
+      "title": "Support queue full of repeat questions?",
+      "text": "Book a call and bring a week of tickets; we will tell you which questions a bot can safely own.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "What happens when a customer types a question",
@@ -269,5 +275,66 @@
       "Clear rules for when the bot hands off",
       "Code, index and prompts in your accounts"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Off-the-shelf chat widget vs a chatbot built for your docs",
+    "intro": "The usual route is a plug-in widget; this is how a custom build differs for support work.",
+    "columns": [
+      "On",
+      "Off-the-shelf widget",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Monthly seat or per-resolution fee that grows with volume",
+        "Fixed price for the build, then only your model API costs"
+      ],
+      [
+        "Answer source",
+        "Generic model, loosely trained on pasted pages",
+        "Retrieval over your help center, with the cited article linked"
+      ],
+      [
+        "Handoff",
+        "Email form or a basic live chat switch",
+        "Agent inbox with full transcript and confidence-based routing"
+      ],
+      [
+        "Actions",
+        "Mostly read-only answers",
+        "Refunds and bookings run only after explicit user confirm"
+      ],
+      [
+        "Quality checks",
+        "Spot checks after complaints",
+        "Evaluation set from real tickets run before every release"
+      ],
+      [
+        "Ownership",
+        "Vendor hosts index and prompts",
+        "You own code, index, prompts and API keys"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Chatbot discovery",
+      "text": "A 2 or 4 week workshop that sorts your tickets into answer, act and hand off, ending in scope, architecture and a fixed estimate.",
+      "bestFor": "Teams unsure which questions a bot should own",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price chatbot build",
+      "text": "Widget, retrieval index, agent inbox and evaluation set delivered in milestones with weekly staging demos.",
+      "bestFor": "One channel and one knowledge base ready to scope",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "An AI engineer and a full-stack developer on your roadmap from $23 per hour, no minimum commitment.",
+      "bestFor": "Adding channels and actions after launch",
+      "featured": false
+    }
+  ]
 }

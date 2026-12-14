@@ -15,89 +15,315 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Criteria you write", "text": "Screening follows a scorecard your hiring team defines, with reasons shown for every score." },
-      { "title": "People make the calls", "text": "Shortlists, rejections and offers wait for a recruiter's click before anything is sent." },
-      { "title": "Every step logged", "text": "Each parse, score, message and status change is recorded for review and bias checks." }
+      {
+        "title": "Criteria you write",
+        "text": "Screening follows a scorecard your hiring team defines, with reasons shown for every score."
+      },
+      {
+        "title": "People make the calls",
+        "text": "Shortlists, rejections and offers wait for a recruiter's click before anything is sent."
+      },
+      {
+        "title": "Every step logged",
+        "text": "Each parse, score, message and status change is recorded for review and bias checks."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A working automation connected to your ATS, email and calendar, with a review queue for recruiters, an evaluation set and a log of every action." },
-    { "title": "Who it is for", "text": "In-house talent teams, staffing agencies and HR tech vendors handling high application volumes with a small team." },
-    { "title": "Timeline", "text": "One automation, such as screening or scheduling, usually reaches a pilot in a few weeks, with ai recruitment automation implementation finished after the evaluation results are reviewed." },
-    { "title": "Team", "text": "An AI engineer, a backend engineer for ATS integration and a QA lead who builds the evaluation set with your recruiters." },
-    { "title": "Ownership", "text": "Code, prompts, evaluation data and API accounts belong to you and run in your cloud." },
-    { "title": "Integrations", "text": "Greenhouse, Lever, Workable, BambooHR, Google Workspace, Microsoft 365, Slack and LinkedIn job posting exports." }
+    {
+      "title": "What you get",
+      "text": "A working automation connected to your ATS, email and calendar, with a review queue for recruiters, an evaluation set and a log of every action."
+    },
+    {
+      "title": "Who it is for",
+      "text": "In-house talent teams, staffing agencies and HR tech vendors handling high application volumes with a small team."
+    },
+    {
+      "title": "Timeline",
+      "text": "One automation, such as screening or scheduling, usually reaches a pilot in a few weeks, with ai recruitment automation implementation finished after the evaluation results are reviewed."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer, a backend engineer for ATS integration and a QA lead who builds the evaluation set with your recruiters."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, prompts, evaluation data and API accounts belong to you and run in your cloud."
+    },
+    {
+      "title": "Integrations",
+      "text": "Greenhouse, Lever, Workable, BambooHR, Google Workspace, Microsoft 365, Slack and LinkedIn job posting exports."
+    }
   ],
   "overview": {
     "title": "AI Recruitment Automation for Small Business Hiring Teams",
     "paragraphs": [
       "A small team posting a few roles can still get hundreds of applications. The slow parts are predictable: reading CVs against must-have criteria, asking candidates for availability, booking panels and sending updates. Those steps are where an agent helps, as long as it shows its reasoning and does not reject anyone on its own.",
-      "We start with the task that eats the most recruiter time. For many teams that is first-pass screening. The agent extracts skills, experience and location from the CV, compares them with the scorecard, writes a short note explaining the match, and places the candidate in a queue. The recruiter reviews the queue and approves or overrides in one click."
-    ]
+      "We start with the task that eats the most recruiter time. For many teams that is first-pass screening. The agent extracts skills, experience and location from the CV, compares them with the scorecard, writes a short note explaining the match, and places the candidate in a queue. The recruiter reviews the queue and approves or overrides in one click.",
+      "Recruiting teams lose days to work that has nothing to do with judging people: opening CVs in four formats, copying names into the ATS, and trading emails to find a 30-minute interview slot. Without automation, strong candidates go cold while a coordinator chases calendars. Our AI recruitment automation builds the agent that parses CVs, scores them against your written criteria, proposes slots and updates the ATS record, then stops at an approval gate so a recruiter confirms every rejection and every offer-stage move."
+    ],
+    "callout": {
+      "title": "Hiring pipeline stuck in inboxes?",
+      "text": "Book a call and we will map your screening steps and show which ones an agent can draft for a recruiter to approve.",
+      "cta": "Map my hiring flow"
+    }
   },
   "workflow": {
     "title": "What Happens to an Application",
     "steps": [
-      { "title": "Application arrives", "text": "The ATS webhook triggers parsing of the CV and screening answers." },
-      { "title": "Scored against the scorecard", "text": "Each criterion gets a match note citing lines from the CV." },
-      { "title": "Recruiter review", "text": "Shortlists and declines wait in a queue for approval or edits." },
-      { "title": "Scheduling and updates", "text": "Approved candidates get a booking link tied to interviewer calendars, and the ATS is updated." }
+      {
+        "title": "Application arrives",
+        "text": "The ATS webhook triggers parsing of the CV and screening answers."
+      },
+      {
+        "title": "Scored against the scorecard",
+        "text": "Each criterion gets a match note citing lines from the CV."
+      },
+      {
+        "title": "Recruiter review",
+        "text": "Shortlists and declines wait in a queue for approval or edits."
+      },
+      {
+        "title": "Scheduling and updates",
+        "text": "Approved candidates get a booking link tied to interviewer calendars, and the ATS is updated."
+      }
     ],
-    "banner": { "text": "Tell us where your recruiters spend their week. We will pick the first automation to build.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us where your recruiters spend their week. We will pick the first automation to build.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "AI Recruitment Automation Tools We Build and Connect",
     "items": [
-      { "title": "AI Recruitment Automation Workflow for Screening", "text": "CV parsing and scorecard matching with written reasons per criterion. Candidates are sorted into review queues; nobody is auto-rejected." },
-      { "title": "Interview Scheduling Agent", "text": "Reads interviewer availability from Google or Outlook calendars, proposes slots to candidates by email or SMS, and handles reschedules and panel changes." },
-      { "title": "Candidate Communication Drafts", "text": "Status updates and rejection notes are drafted in your tone and sent only after a recruiter approves the batch." },
-      { "title": "Interview Notes to ATS", "text": "Transcripts from Zoom or Teams are summarized against the scorecard and posted to the candidate's ATS record for the hiring manager to edit." },
-      { "title": "AI Recruitment Automation Examples Across Hiring Stages", "text": "Re-engaging silver-medal candidates from past roles, checking reference forms for missing answers, and drafting job descriptions from an intake call are common second projects. When you compare the best ai recruitment automation solutions, check how each one handles review and logging." },
-      { "title": "AI Recruitment Automation Cost and What Sets It", "text": "Indicative pricing runs from $4,000 to $39,000 per automation. Integration depth with your ATS, the number of roles and languages, and evaluation effort decide where you land." }
+      {
+        "title": "AI Recruitment Automation Workflow for Screening",
+        "text": "CV parsing and scorecard matching with written reasons per criterion. Candidates are sorted into review queues; nobody is auto-rejected."
+      },
+      {
+        "title": "Interview Scheduling Agent",
+        "text": "Reads interviewer availability from Google or Outlook calendars, proposes slots to candidates by email or SMS, and handles reschedules and panel changes."
+      },
+      {
+        "title": "Candidate Communication Drafts",
+        "text": "Status updates and rejection notes are drafted in your tone and sent only after a recruiter approves the batch."
+      },
+      {
+        "title": "Interview Notes to ATS",
+        "text": "Transcripts from Zoom or Teams are summarized against the scorecard and posted to the candidate's ATS record for the hiring manager to edit."
+      },
+      {
+        "title": "AI Recruitment Automation Examples Across Hiring Stages",
+        "text": "Re-engaging silver-medal candidates from past roles, checking reference forms for missing answers, and drafting job descriptions from an intake call are common second projects. When you compare the best ai recruitment automation solutions, check how each one handles review and logging."
+      },
+      {
+        "title": "AI Recruitment Automation Cost and What Sets It",
+        "text": "Indicative pricing runs from $4,000 to $39,000 per automation. Integration depth with your ATS, the number of roles and languages, and evaluation effort decide where you land."
+      }
     ]
   },
   "edge": {
     "title": "How We Keep Hiring Automation Fair and Traceable",
     "items": [
-      { "title": "Approval gates", "text": "No candidate is rejected, shortlisted or messaged without a person confirming." },
-      { "title": "Evaluation before launch", "text": "Your recruiters label a set of past applications, and the agent is tested against it before going live." },
-      { "title": "Monitoring after launch", "text": "Override rates and score distributions are tracked, so drift or skew shows up early." },
-      { "title": "Sensitive fields excluded", "text": "Names, photos, ages and other protected details can be hidden from the scoring step." }
+      {
+        "title": "Approval gates",
+        "text": "No candidate is rejected, shortlisted or messaged without a person confirming."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "Your recruiters label a set of past applications, and the agent is tested against it before going live."
+      },
+      {
+        "title": "Monitoring after launch",
+        "text": "Override rates and score distributions are tracked, so drift or skew shows up early."
+      },
+      {
+        "title": "Sensitive fields excluded",
+        "text": "Names, photos, ages and other protected details can be hidden from the scoring step."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Map the hiring process, ATS setup and recruiter time spent.", "deliverable": "Automation shortlist with effort estimates" },
-    { "title": "Scorecard and evaluation set", "text": "Define criteria and label past applications with recruiters.", "deliverable": "Labeled evaluation set" },
-    { "title": "Build", "text": "Agent, ATS integration and review queue with weekly demos.", "deliverable": "Working automation on staging" },
-    { "title": "Pilot", "text": "Run on live roles with full recruiter review.", "deliverable": "Pilot report with override rates" },
-    { "title": "Rollout", "text": "Extend to more roles with monitoring dashboards.", "deliverable": "Production automation and runbook" }
+    {
+      "title": "Discovery",
+      "text": "Map the hiring process, ATS setup and recruiter time spent.",
+      "deliverable": "Automation shortlist with effort estimates"
+    },
+    {
+      "title": "Scorecard and evaluation set",
+      "text": "Define criteria and label past applications with recruiters.",
+      "deliverable": "Labeled evaluation set"
+    },
+    {
+      "title": "Build",
+      "text": "Agent, ATS integration and review queue with weekly demos.",
+      "deliverable": "Working automation on staging"
+    },
+    {
+      "title": "Pilot",
+      "text": "Run on live roles with full recruiter review.",
+      "deliverable": "Pilot report with override rates"
+    },
+    {
+      "title": "Rollout",
+      "text": "Extend to more roles with monitoring dashboards.",
+      "deliverable": "Production automation and runbook"
+    }
   ],
   "tech": [
-    { "name": "Claude" }, { "name": "OpenAI" }, { "name": "LangGraph" }, { "name": "Python" }, { "name": "PostgreSQL" }, { "name": "pgvector" }, { "name": "Greenhouse API" }, { "name": "Lever API" }, { "name": "Google Calendar API" }, { "name": "n8n" }
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Greenhouse API"
+    },
+    {
+      "name": "Lever API"
+    },
+    {
+      "name": "Google Calendar API"
+    },
+    {
+      "name": "n8n"
+    }
   ],
-  "industries": ["Staffing and Recruitment", "B2B SaaS", "Construction"],
+  "industries": [
+    "Staffing and Recruitment",
+    "B2B SaaS",
+    "Construction"
+  ],
   "pricing": {
     "title": "Pricing for Recruitment Automations",
     "range": "$4,000 to $39,000 per automation",
     "intro": "Each automation is priced on its own, scoped to the use case.",
-    "paragraphs": ["Smaller automations like scheduling sit at the lower end. Screening with a custom scorecard, evaluation set and ATS write-back sits higher. Model usage costs are billed to your own API accounts."],
+    "paragraphs": [
+      "Smaller automations like scheduling sit at the lower end. Screening with a custom scorecard, evaluation set and ATS write-back sits higher. Model usage costs are billed to your own API accounts."
+    ],
     "factors": [
-      { "title": "ATS integration", "text": "Read-only access is simpler than writing stages, notes and tags back." },
-      { "title": "Volume and languages", "text": "More applications and more languages raise token costs and evaluation work." },
-      { "title": "Evaluation depth", "text": "A larger labeled set takes more recruiter time and gives better confidence." }
+      {
+        "title": "ATS integration",
+        "text": "Read-only access is simpler than writing stages, notes and tags back."
+      },
+      {
+        "title": "Volume and languages",
+        "text": "More applications and more languages raise token costs and evaluation work."
+      },
+      {
+        "title": "Evaluation depth",
+        "text": "A larger labeled set takes more recruiter time and gives better confidence."
+      }
     ]
   },
   "faqs": [
-    { "q": "Will the AI reject candidates by itself?", "a": "No. Every rejection and shortlist waits for a recruiter's approval, and the reason is logged." },
-    { "q": "Which ATS platforms do you support?", "a": "Greenhouse, Lever, Workable and BambooHR through their APIs, and others where an API exists." },
-    { "q": "How do you check for bias?", "a": "We hide protected fields from scoring where you choose, test against a labeled set, and track score and override patterns by stage after launch." },
-    { "q": "Where are CVs stored?", "a": "In your ATS and your cloud account. We do not keep candidate data in our systems." },
-    { "q": "Can it work for agency recruiters?", "a": "Yes. Agencies often start with matching CVs to multiple open roles and drafting candidate submissions for review." }
+    {
+      "q": "Will the AI reject candidates by itself?",
+      "a": "No. Every rejection and shortlist waits for a recruiter's approval, and the reason is logged."
+    },
+    {
+      "q": "Which ATS platforms do you support?",
+      "a": "Greenhouse, Lever, Workable and BambooHR through their APIs, and others where an API exists."
+    },
+    {
+      "q": "How do you check for bias?",
+      "a": "We hide protected fields from scoring where you choose, test against a labeled set, and track score and override patterns by stage after launch."
+    },
+    {
+      "q": "Where are CVs stored?",
+      "a": "In your ATS and your cloud account. We do not keep candidate data in our systems."
+    },
+    {
+      "q": "Can it work for agency recruiters?",
+      "a": "Yes. Agencies often start with matching CVs to multiple open roles and drafting candidate submissions for review."
+    }
   ],
-  "relatedSlugs": ["employee-onboarding-automation", "ai-interview-automation", "lead-qualification-agent"],
+  "relatedSlugs": [
+    "employee-onboarding-automation",
+    "ai-interview-automation",
+    "lead-qualification-agent"
+  ],
   "finalCta": {
     "title": "Give Recruiters Back Their Week",
     "text": "Tell us your ATS and the step that takes longest. We will scope one automation with clear review gates.",
-    "bullets": ["Recruiter approves every decision", "Tested on your past applications", "Every action logged"]
-  }
+    "bullets": [
+      "Recruiter approves every decision",
+      "Tested on your past applications",
+      "Every action logged"
+    ]
+  },
+  "matrix": {
+    "title": "AI Recruitment Automation: Off-the-Shelf Tool or Built for Your Process",
+    "intro": "The usual route is an ATS add-on; the difference shows up in how screening rules and approvals are handled.",
+    "columns": [
+      "On",
+      "ATS add-on or SaaS screener",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-seat or per-hire subscription that grows with headcount",
+        "Fixed price for the agreed screening and scheduling flow"
+      ],
+      [
+        "Screening criteria",
+        "Generic keyword scoring you can only tune a little",
+        "Your written rubric, versioned and tested on past CVs"
+      ],
+      [
+        "Recruiter control",
+        "Auto-rejects can fire without a person looking",
+        "Approval gate before any rejection or stage change"
+      ],
+      [
+        "ATS fit",
+        "Works with its own pipeline model",
+        "Writes to your ATS fields, stages and tags through its API"
+      ],
+      [
+        "Audit trail",
+        "Limited export of why a candidate was scored",
+        "Every score, prompt and action logged and reviewable"
+      ],
+      [
+        "Ownership",
+        "Vendor holds the models and candidate data",
+        "You own the code, cloud accounts and candidate data stores"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Hiring workflow assessment",
+      "text": "We review your ATS, job templates and screening notes, then write the agent scope and an estimate.",
+      "bestFor": "Teams unsure which steps to automate",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price recruiting agent",
+      "text": "CV parsing, rubric scoring, interview scheduling and ATS sync built to a fixed scope with recruiter approvals.",
+      "bestFor": "Recruiting teams ready to ship in weeks",
+      "featured": true
+    },
+    {
+      "title": "Dedicated AI engineers",
+      "text": "Engineers from $23 per hour extend the agent to new roles, job boards and reporting.",
+      "bestFor": "HR tech teams with a growing backlog",
+      "featured": false
+    }
+  ]
 }

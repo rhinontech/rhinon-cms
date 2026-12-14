@@ -59,8 +59,14 @@
     "title": "HL7 FHIR Integration for Startups Selling Into Health Systems",
     "paragraphs": [
       "Early-stage digital health companies usually hit integration in their first enterprise deal. The buyer says 'we use Epic' or 'we send HL7', and the product has no interface yet. The fastest path is to build a SMART on FHIR app that launches from the EHR with the patient in context, read the few FHIR resources your workflow needs, and accept a v2 ADT feed for admissions where FHIR does not cover it.",
-      "Our hl7 fhir integration process starts with the questions your buyer's interface team will ask: which resources, which version, read or write, which auth flow, how errors are reported. We build against public sandboxes like HAPI FHIR and the SMART Health IT launcher, publish a short interface spec, and only then connect to a customer's test environment."
-    ]
+      "Our hl7 fhir integration process starts with the questions your buyer's interface team will ask: which resources, which version, read or write, which auth flow, how errors are reported. We build against public sandboxes like HAPI FHIR and the SMART Health IT launcher, publish a short interface spec, and only then connect to a customer's test environment.",
+      "Your first enterprise deal stalls when the buyer says they send HL7 v2 ADT messages and expect FHIR R4 for everything else. Without an integration layer, each hospital means custom code and a month of testing. We build an interface that parses HL7 v2 feeds, maps them to FHIR resources like Patient, Encounter and Observation, supports SMART on FHIR launch, and is tested against public sandboxes such as HAPI FHIR. Each connection has monitoring, a replay queue and logs."
+    ],
+    "callout": {
+      "title": "Deal stuck on an HL7 or FHIR ask?",
+      "text": "Book a call and tell us the systems on the buyer's side; we will outline the interface.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How an EHR Interface Goes Live",
@@ -284,5 +290,66 @@
       "Built on sandboxes first",
       "Compliance scope agreed in writing"
     ]
-  }
+  },
+  "matrix": {
+    "title": "One-off interface per hospital vs a reusable FHIR integration layer",
+    "intro": "Custom code per site is the usual path; this is how a reusable layer differs.",
+    "columns": [
+      "On",
+      "Custom code per site",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "New project fee for every connection",
+        "One build, then small mapping work per new site"
+      ],
+      [
+        "Standards",
+        "Whatever the first hospital needed",
+        "HL7 v2 in, FHIR R4 resources out, mapped explicitly"
+      ],
+      [
+        "Testing",
+        "Live trials with the customer",
+        "Tested on HAPI FHIR and SMART sandboxes first"
+      ],
+      [
+        "Failures",
+        "Dropped messages found by users",
+        "Replay queue, alerts and message-level logs"
+      ],
+      [
+        "Auth",
+        "Hard-coded credentials",
+        "SMART on FHIR launch and managed secrets"
+      ],
+      [
+        "Compliance scope",
+        "Assumed",
+        "Agreed in writing for each project"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Integration discovery",
+      "text": "A 2 or 4 week workshop mapping systems, messages and resources, with a fixed estimate.",
+      "bestFor": "Teams unsure which standards the buyer needs",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price interface build",
+      "text": "HL7 parser, FHIR mapping, monitoring and sandbox tests in milestones.",
+      "bestFor": "A defined first customer connection",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Integration engineers from $23 per hour to onboard each new site.",
+      "bestFor": "Vendors adding hospitals regularly",
+      "featured": false
+    }
+  ]
 }

@@ -12,6 +12,9 @@ function toDeliveredWork(caseStudies: CaseStudy[]): SharedData["projects"] {
     description: caseStudy.description,
     image: caseStudy.image || caseStudy.images?.[0] || undefined,
     url: `/case-studies/${caseStudy.slug}`,
+    client: caseStudy.client || undefined,
+    liveLink: caseStudy.liveLink || undefined,
+    timeline: caseStudy.timeline || undefined,
     live: true,
     stats: (caseStudy.stats || []).map((stat) => ({
       value: `${stat.value}${stat.suffix || ""}`,

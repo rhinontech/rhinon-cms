@@ -59,8 +59,14 @@
     "title": "MCP Server Consulting: Designing Tools Models Can Use Well",
     "paragraphs": [
       "Wrapping every API endpoint as a tool is the most common mistake. A model faced with sixty tools named after REST routes picks the wrong one, sends half-filled arguments and floods its context with raw JSON. Good servers expose fewer, task-shaped tools such as find_customer, create_invoice_draft or summarize_project_status, with clear descriptions, typed inputs and compact outputs. Read-only data goes in resources. Reusable workflows go in prompts. We design that surface with your product team before writing code.",
-      "Security needs the same attention. Remote servers use the Streamable HTTP transport with OAuth 2.1 authorization, so each user grants access with their own account and the server acts with their permissions, never a shared admin key. Write tools return a draft or require confirmation in the client. Tool outputs are treated as untrusted, because text pulled from emails or documents can carry prompt injection. Every call is logged with user, tool, arguments and result. Compare MCP server solutions by how they validate inputs, handle tool permissions and record actions your team needs to review."
-    ]
+      "Security needs the same attention. Remote servers use the Streamable HTTP transport with OAuth 2.1 authorization, so each user grants access with their own account and the server acts with their permissions, never a shared admin key. Write tools return a draft or require confirmation in the client. Tool outputs are treated as untrusted, because text pulled from emails or documents can carry prompt injection. Every call is logged with user, tool, arguments and result. Compare MCP server solutions by how they validate inputs, handle tool permissions and record actions your team needs to review.",
+      "An MCP server is a contract between an AI assistant and your product, and a bad one makes the assistant look broken. Tools with vague names get misused, tools that return 5,000 rows blow the context, and a server with no auth lets any client read any tenant. We design tool names around what a user asks for, cap and paginate results, and put OAuth and per-tenant scoping in front, so the assistant sees only what that user may see."
+    ],
+    "callout": {
+      "title": "Want assistants to use your product?",
+      "text": "Book a call and we will sketch the first five tools your MCP server should expose.",
+      "cta": "Design My Tools"
+    }
   },
   "workflow": {
     "title": "What Happens When an Assistant Calls Your Server",
@@ -267,5 +273,61 @@
       "Fixed estimate for a local or remote server",
       "NDA signed before we look at anything"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Designed MCP server vs a thin API wrapper",
+    "intro": "Whether an assistant can use your product safely.",
+    "columns": [
+      "On",
+      "Ad hoc API wrapper",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Tool design",
+        "Every endpoint exposed as a tool",
+        "A few tools named after user intents"
+      ],
+      [
+        "Responses",
+        "Huge payloads fill the context window",
+        "Paginated, trimmed results with clear field names"
+      ],
+      [
+        "Access",
+        "One shared key for everyone",
+        "OAuth with per-user and per-tenant scoping"
+      ],
+      [
+        "Writes",
+        "Assistant can change anything",
+        "Confirmation step on destructive or costly actions"
+      ],
+      [
+        "Testing",
+        "Tried in one chat client",
+        "Scripted tests across several clients and models"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to list tools, define scopes and auth, and test sample prompts against a mock server.",
+      "bestFor": "Product teams deciding what to expose.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the MCP server, auth layer, tool tests and docs against a fixed scope.",
+      "bestFor": "SaaS products shipping a first MCP server.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add tools, watch usage logs and keep pace with protocol changes.",
+      "bestFor": "Teams maintaining servers for several products.",
+      "featured": false
+    }
+  ]
 }

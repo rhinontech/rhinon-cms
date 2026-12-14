@@ -26,8 +26,15 @@ export const SERVICE_PAGE_FIELDS = [
 ] as const;
 
 export const SERVICE_SETTINGS_FIELDS = [
-  "founder", "trustBadges", "defaultHow", "defaultAfterLaunch", "offices", "contact",
+  "founder", "trustBadges", "defaultHow", "defaultAfterLaunch", "offices", "contact", "blocks",
 ] as const;
+
+/** A project/testimonial shows on a page when it lists the slug, lists "*", or lists nothing (common to all pages). */
+export function appliesToSlug(item: { services?: unknown }, slug: string): boolean {
+  const s = item.services;
+  if (!Array.isArray(s) || s.length === 0) return true;
+  return s.includes("*") || s.includes(slug);
+}
 
 export const SERVICE_PROJECT_FIELDS = [
   "title", "category", "description", "image", "url", "live", "stats", "tags", "services",
@@ -35,10 +42,12 @@ export const SERVICE_PROJECT_FIELDS = [
 
 export const SERVICE_TESTIMONIAL_FIELDS = [
   "name", "role", "photo", "quote", "referenceUrl", "projectUrl", "videoUrl", "services",
+  "company", "companyLogo", "linkedinUrl", "videoThumb", "rating",
 ] as const;
 
 /** Used when no ServiceSettings row exists yet. Single source for all three routers. */
 export const DEFAULT_SHARED_SETTINGS = {
+  blocks: {} as Record<string, unknown>,
   founder: {
     name: "Prabhat Patra",
     role: "Founder @ Rhinon Labs",

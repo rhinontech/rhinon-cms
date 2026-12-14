@@ -59,8 +59,14 @@
     "title": "Social Media App Development Services From Feed to Moderation",
     "paragraphs": [
       "A post has to reach followers quickly, show up in the right order, and survive edits, deletes and blocks. We pick fan-out on write for small graphs and a hybrid for accounts with large followings, store media in S3 behind a CDN, and use cursor pagination so infinite scroll does not repeat posts. Notifications are batched so a viral post does not wake a user forty times.",
-      "Social media app development in India gives you an engineering team that overlaps with US and UK hours for reviews. We pair that with clear app store work: privacy nutrition labels, account deletion inside the app, user-generated content reporting and blocking, which Apple and Google both expect before approving a social app."
-    ]
+      "Social media app development in India gives you an engineering team that overlaps with US and UK hours for reviews. We pair that with clear app store work: privacy nutrition labels, account deletion inside the app, user-generated content reporting and blocking, which Apple and Google both expect before approving a social app.",
+      "Social apps are won or lost in the feed and the moderation queue. A feed that is slow or repeats posts loses people on day two, and a queue with no tooling lets one bad actor wreck a niche community. We build the feed with cursor pagination and ranking you can tune, notifications with batching, and a moderation screen with reports, shadow bans and an audit trail. Media uploads go through presigned URLs and background processing."
+    ],
+    "callout": {
+      "title": "Feed or moderation struggling?",
+      "text": "Book a call and we will review your feed query and report queue.",
+      "cta": "Review My Feed"
+    }
   },
   "workflow": {
     "title": "Life of a Post",
@@ -266,5 +272,61 @@
       "iOS and Android from one codebase",
       "Code and data owned by you"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Custom social app vs a community platform plugin",
+    "intro": "Whether you can shape the feed and the rules.",
+    "columns": [
+      "On",
+      "Community platform plugin",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Feed",
+        "One generic timeline",
+        "Ranking and filters tuned to your community"
+      ],
+      [
+        "Moderation",
+        "Basic report button",
+        "Queue with reports, bans and an audit trail"
+      ],
+      [
+        "Brand",
+        "Their template, their ads",
+        "Your own app, no third-party ads"
+      ],
+      [
+        "Data",
+        "Held by the platform",
+        "Your database, your export, your policies"
+      ],
+      [
+        "Features",
+        "Whatever the plugin allows",
+        "Roadmap you set, built in weekly demos"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define roles, feed logic and moderation rules, ending with a fixed estimate.",
+      "bestFor": "Founders testing a niche community idea.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the mobile apps, feed, notifications and moderation console to a fixed scope.",
+      "bestFor": "Communities with a clear first release.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who tune ranking, add features and handle growth.",
+      "bestFor": "Apps growing past launch.",
+      "featured": false
+    }
+  ]
 }

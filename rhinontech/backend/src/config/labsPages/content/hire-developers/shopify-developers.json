@@ -60,8 +60,14 @@
     "paragraphs": [
       "A store builds up a lot of quiet complexity: metafields, theme app extensions, a dozen installed apps fighting over the cart, and discount combinations nobody wrote down. A dedicated developer learns all of it once, then handles the weekly flow of requests without breaking the product page during a sale.",
       "On Shopify developers vs freelancers: a freelancer can be fine for a single section or a quick fix. For a store with a steady backlog, peak-season deadlines and custom apps in production, you want fixed hours, a second engineer who can review the code, and a replacement if someone leaves. That is how a dedicated developer from Rhinon Labs works, with no minimum term.",
-      "The work ranges from Online Store 2.0 sections and metaobject-driven pages, to Shopify Functions for discounts and delivery rules, to custom apps built on Shopify's Remix app template with Polaris screens inside the admin. Every app gets webhook handlers with retries, a log of what was synced, and an admin screen your team can use to resend a failed order to the ERP."
-    ]
+      "The work ranges from Online Store 2.0 sections and metaobject-driven pages, to Shopify Functions for discounts and delivery rules, to custom apps built on Shopify's Remix app template with Polaris screens inside the admin. Every app gets webhook handlers with retries, a log of what was synced, and an admin screen your team can use to resend a failed order to the ERP.",
+      "A Shopify store hits limits quickly: a section the theme lacks, a discount rule the admin cannot express, an order that must reach your ERP within a minute. Our Shopify developers extend instead of replacing. In week one they audit your theme for slow apps and unused scripts, add the missing Liquid sections and scope the first custom app with Functions or the Admin API where a plug-in will not do."
+    ],
+    "callout": {
+      "title": "Store outgrowing its theme?",
+      "text": "Book a call and share your store URL. We will list the quickest wins first.",
+      "cta": "Audit My Store"
+    }
   },
   "workflow": {
     "title": "How a Shopify Developer Handles Your Requests",
@@ -282,6 +288,42 @@
       "From $23 an hour, no minimum term",
       "All changes previewed on a development theme",
       "Swap the developer at no cost, any time"
+    ]
+  },
+  "matrix": {
+    "title": "Dedicated Shopify developers vs a marketplace freelancer",
+    "intro": "Whether the store keeps working after the first fix.",
+    "columns": [
+      "On",
+      "Marketplace freelancer",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Scope",
+        "One ticket, then they vanish",
+        "Ongoing developer who knows your store"
+      ],
+      [
+        "Theme work",
+        "Patches stacked on patches",
+        "Clean Liquid sections tested across devices"
+      ],
+      [
+        "Custom logic",
+        "Stack of paid apps",
+        "Shopify Functions or a small custom app where needed"
+      ],
+      [
+        "Cost",
+        "Fixed quotes with change fees",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Continuity",
+        "Hard to find the same person again",
+        "Free replacement and handover notes"
+      ]
     ]
   }
 }

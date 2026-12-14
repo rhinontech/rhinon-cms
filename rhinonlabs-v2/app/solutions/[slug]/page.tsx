@@ -1,6 +1,6 @@
+import LabsPageTemplate from "@/components/labs/LabsPageTemplate";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import SolutionPageTemplate from "@/components/SolutionPageTemplate";
 import { fetchSolutionPage } from "@/lib/servicePages";
 
 export const revalidate = 60;
@@ -20,5 +20,5 @@ export default async function SolutionSlugPage({ params }: { params: Promise<{ s
   const { slug } = await params;
   const data = await fetchSolutionPage("solutions", slug);
   if (!data) notFound();
-  return <SolutionPageTemplate s={data.solution} shared={data.shared} />;
+  return <LabsPageTemplate page={data.solution} shared={data.shared} family={data.solution.category} />;
 }

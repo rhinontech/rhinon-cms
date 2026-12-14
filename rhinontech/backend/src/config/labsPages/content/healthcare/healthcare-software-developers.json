@@ -15,80 +15,210 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Vetted on health data", "text": "Every developer passes a take-home built on a public FHIR sandbox before they reach your shortlist." },
-      { "title": "Your hours, your tools", "text": "Four or more hours of overlap with US or UK working days, inside your Slack, Jira and GitHub." },
-      { "title": "No lock-in", "text": "No minimum term, and a free replacement if a developer is not working out." }
+      {
+        "title": "Vetted on health data",
+        "text": "Every developer passes a take-home built on a public FHIR sandbox before they reach your shortlist."
+      },
+      {
+        "title": "Your hours, your tools",
+        "text": "Four or more hours of overlap with US or UK working days, inside your Slack, Jira and GitHub."
+      },
+      {
+        "title": "No lock-in",
+        "text": "No minimum term, and a free replacement if a developer is not working out."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A full-time or part-time engineer who works only on your product, commits to your repositories and reports to your tech lead. You see their pull requests, their hours and their demo every week." },
-    { "title": "Who it is for", "text": "HealthTech SaaS vendors and digital health startups that have a product roadmap and need more hands who understand clinical data. It suits teams with an existing codebase more than teams starting from a blank page." },
-    { "title": "Timeline", "text": "Shortlisted profiles usually arrive within a few working days of the call, and a developer can start once you pick one. Week one is spent on access, a local build and a first small merged change." },
-    { "title": "Team", "text": "You can hire one backend or full-stack developer, add a mobile or QA engineer, or take a small pod with a part-time lead. Each person is named, and you interview them before they start." },
-    { "title": "Ownership", "text": "You own every line of code, every repository and every cloud account the developer touches. Access is granted through your identity provider and removed by you on exit." },
-    { "title": "Data access", "text": "Developers work on synthetic or de-identified data by default, and production PHI access is granted only if you approve it in writing. Least-privilege roles and access reviews are set up with your team." }
+    {
+      "title": "What you get",
+      "text": "A full-time or part-time engineer who works only on your product, commits to your repositories and reports to your tech lead. You see their pull requests, their hours and their demo every week."
+    },
+    {
+      "title": "Who it is for",
+      "text": "HealthTech SaaS vendors and digital health startups that have a product roadmap and need more hands who understand clinical data. It suits teams with an existing codebase more than teams starting from a blank page."
+    },
+    {
+      "title": "Timeline",
+      "text": "Shortlisted profiles usually arrive within a few working days of the call, and a developer can start once you pick one. Week one is spent on access, a local build and a first small merged change."
+    },
+    {
+      "title": "Team",
+      "text": "You can hire one backend or full-stack developer, add a mobile or QA engineer, or take a small pod with a part-time lead. Each person is named, and you interview them before they start."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own every line of code, every repository and every cloud account the developer touches. Access is granted through your identity provider and removed by you on exit."
+    },
+    {
+      "title": "Data access",
+      "text": "Developers work on synthetic or de-identified data by default, and production PHI access is granted only if you approve it in writing. Least-privilege roles and access reviews are set up with your team."
+    }
   ],
   "overview": {
     "title": "Dedicated Healthcare Software Developers, Not a Rotating Bench",
     "paragraphs": [
       "Healthcare code has habits general web developers do not have yet. A patient record is a FHIR Patient with identifiers from three systems. A lab result arrives as an HL7 v2 ORU message with a segment nobody documented. Every read of PHI needs an audit entry. A developer who has not met these things spends the first month learning them on your budget. We screen for them before you ever see a profile.",
       "Hiring healthcare software developers vs freelancers comes down to continuity and accountability. A freelancer can fix one integration and move on, which is fine for a one-off. A dedicated developer stays on your codebase, keeps context across releases, follows your branch rules and is replaced at no cost if the match fails. For a product that has to pass a security review from a hospital customer, that continuity matters.",
-      "If you are weighing the best healthcare software developers solutions on offer, ask each vendor three things: how they test clinical data skills, what happens when a developer leaves, and who owns the code. Our answers are a FHIR take-home, a free replacement, and you. Then ask to see the take-home a shortlisted developer submitted. A vendor that cannot show it is guessing at fit."
-    ]
+      "If you are weighing the best healthcare software developers solutions on offer, ask each vendor three things: how they test clinical data skills, what happens when a developer leaves, and who owns the code. Our answers are a FHIR take-home, a free replacement, and you. Then ask to see the take-home a shortlisted developer submitted. A vendor that cannot show it is guessing at fit.",
+      "Hiring for healthcare roles through a general marketplace usually means weeks of screening for domain knowledge that the candidate may not have. We cut that by testing the specifics before you meet anyone: reading a FHIR Bundle, mapping an HL7 v2 ADT message to a Patient and Encounter, and explaining where an audit log entry should be written. In week one the developer sets up your repo, runs your test suite against a HAPI FHIR sandbox, and ships a small, reviewed change so you see how they work."
+    ],
+    "callout": {
+      "title": "Need a developer who already reads FHIR?",
+      "text": "Book a call and tell us your stack; we will share the healthcare screening exercise we use.",
+      "cta": "See the screening"
+    }
   },
   "workflow": {
     "title": "From first call to first merged pull request",
     "steps": [
-      { "title": "Role call", "text": "We go through your stack, your backlog and the integrations on your roadmap, then write the role profile with you." },
-      { "title": "Shortlist", "text": "You get two or three profiles with their take-home results and a short note on where each one fits your codebase." },
-      { "title": "Interview", "text": "You run your own technical interview. Pick one developer, or none, and we go again." },
-      { "title": "Week one", "text": "Laptop setup, repo access through your SSO, a local build on seed data and a first small fix merged by Friday." }
+      {
+        "title": "Role call",
+        "text": "We go through your stack, your backlog and the integrations on your roadmap, then write the role profile with you."
+      },
+      {
+        "title": "Shortlist",
+        "text": "You get two or three profiles with their take-home results and a short note on where each one fits your codebase."
+      },
+      {
+        "title": "Interview",
+        "text": "You run your own technical interview. Pick one developer, or none, and we go again."
+      },
+      {
+        "title": "Week one",
+        "text": "Laptop setup, repo access through your SSO, a local build on seed data and a first small fix merged by Friday."
+      }
     ],
-    "banner": { "text": "Tell us the role and the stack. We will send profiles that match it, not a generic CV pack.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Tell us the role and the stack. We will send profiles that match it, not a generic CV pack.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Healthcare Software Developers in India, Working Your Hours",
     "items": [
-      { "title": "Healthcare Software Developers for Startups", "text": "Early teams need one person who can build the API, wire up the FHIR sandbox and ship the admin screen. We match startups with full-stack developers who are comfortable owning a feature end to end and writing the tests for it." },
-      { "title": "Healthcare Software Developers Hourly Rate", "text": "Dedicated developers start from $23 per hour, billed monthly against logged hours. The rate depends on seniority and stack, and you see it before the interview, not after." },
-      { "title": "Healthcare Software Developers Hiring Process", "text": "Each candidate completes a take-home on a public FHIR server: query Patients and Observations, handle paging and write an audit trail. Senior candidates also review a flawed HL7 v2 parser and explain what breaks." },
-      { "title": "FHIR and HL7 Integration Engineers", "text": "Engineers who have built against HAPI FHIR and SMART on FHIR sandboxes and can map HL7 v2 ADT and ORU messages into your data model. They write the mapping tests your QA lead will ask for." },
-      { "title": "Mobile Developers for Patient Apps", "text": "React Native, Expo and Flutter developers who handle secure local storage, biometric login and session timeouts on shared devices. They build to the accessibility checks your app store reviewers and hospital buyers will run." },
-      { "title": "QA Engineers for Clinical Workflows", "text": "Testers who write end-to-end suites around real clinical paths: intake, scheduling, results and sign-off. They keep synthetic test patients in Synthea format so nothing real lands in a test run." }
+      {
+        "title": "Healthcare Software Developers for Startups",
+        "text": "Early teams need one person who can build the API, wire up the FHIR sandbox and ship the admin screen. We match startups with full-stack developers who are comfortable owning a feature end to end and writing the tests for it."
+      },
+      {
+        "title": "Healthcare Software Developers Hourly Rate",
+        "text": "Dedicated developers start from $23 per hour, billed monthly against logged hours. The rate depends on seniority and stack, and you see it before the interview, not after."
+      },
+      {
+        "title": "Healthcare Software Developers Hiring Process",
+        "text": "Each candidate completes a take-home on a public FHIR server: query Patients and Observations, handle paging and write an audit trail. Senior candidates also review a flawed HL7 v2 parser and explain what breaks."
+      },
+      {
+        "title": "FHIR and HL7 Integration Engineers",
+        "text": "Engineers who have built against HAPI FHIR and SMART on FHIR sandboxes and can map HL7 v2 ADT and ORU messages into your data model. They write the mapping tests your QA lead will ask for."
+      },
+      {
+        "title": "Mobile Developers for Patient Apps",
+        "text": "React Native, Expo and Flutter developers who handle secure local storage, biometric login and session timeouts on shared devices. They build to the accessibility checks your app store reviewers and hospital buyers will run."
+      },
+      {
+        "title": "QA Engineers for Clinical Workflows",
+        "text": "Testers who write end-to-end suites around real clinical paths: intake, scheduling, results and sign-off. They keep synthetic test patients in Synthea format so nothing real lands in a test run."
+      }
     ]
   },
   "edge": {
     "title": "Why teams keep these developers past the first contract",
     "items": [
-      { "title": "Screened on health data, not trivia", "text": "The take-home uses real FHIR resources and messy HL7 v2 samples, so you see how a developer handles the data you actually have." },
-      { "title": "Free replacement", "text": "If a developer is not the right fit, we replace them at no cost and run a handover with notes on open branches." },
-      { "title": "Overlap you can plan around", "text": "Developers keep four or more hours of overlap with US Eastern or UK time, and join your standup live." },
-      { "title": "PHI-aware habits", "text": "No production data on laptops, no PHI in logs or tickets, and audit entries on every read. These are checked in code review." },
-      { "title": "Backed by a delivery team", "text": "If you need a reviewer, an architect for a week or a DevOps hand, our wider team can step in without a new contract." }
+      {
+        "title": "Screened on health data, not trivia",
+        "text": "The take-home uses real FHIR resources and messy HL7 v2 samples, so you see how a developer handles the data you actually have."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If a developer is not the right fit, we replace them at no cost and run a handover with notes on open branches."
+      },
+      {
+        "title": "Overlap you can plan around",
+        "text": "Developers keep four or more hours of overlap with US Eastern or UK time, and join your standup live."
+      },
+      {
+        "title": "PHI-aware habits",
+        "text": "No production data on laptops, no PHI in logs or tickets, and audit entries on every read. These are checked in code review."
+      },
+      {
+        "title": "Backed by a delivery team",
+        "text": "If you need a reviewer, an architect for a week or a DevOps hand, our wider team can step in without a new contract."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "A call on your product, codebase, integrations and the gaps in your current team.", "deliverable": "Written role profile and skills matrix" },
-    { "title": "Matching", "text": "We pick candidates whose take-home and past stacks fit the role profile.", "deliverable": "Two or three profiles with take-home results" },
-    { "title": "Interview", "text": "You interview and choose. We handle the contract and NDA.", "deliverable": "Signed NDA and start date" },
-    { "title": "Onboarding", "text": "Access through your SSO, local build, seed data and a starter ticket.", "deliverable": "First merged pull request in week one" },
-    { "title": "Ongoing", "text": "Monthly check-ins on output and fit, with replacement if needed.", "deliverable": "Monthly hours report and fit review" }
+    {
+      "title": "Discovery",
+      "text": "A call on your product, codebase, integrations and the gaps in your current team.",
+      "deliverable": "Written role profile and skills matrix"
+    },
+    {
+      "title": "Matching",
+      "text": "We pick candidates whose take-home and past stacks fit the role profile.",
+      "deliverable": "Two or three profiles with take-home results"
+    },
+    {
+      "title": "Interview",
+      "text": "You interview and choose. We handle the contract and NDA.",
+      "deliverable": "Signed NDA and start date"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access through your SSO, local build, seed data and a starter ticket.",
+      "deliverable": "First merged pull request in week one"
+    },
+    {
+      "title": "Ongoing",
+      "text": "Monthly check-ins on output and fit, with replacement if needed.",
+      "deliverable": "Monthly hours report and fit review"
+    }
   ],
   "tech": [
-    { "name": "TypeScript" },
-    { "name": "Node.js" },
-    { "name": "Python" },
-    { "name": "Next.js" },
-    { "name": "React Native" },
-    { "name": "Flutter" },
-    { "name": "PostgreSQL" },
-    { "name": "HAPI FHIR" },
-    { "name": "SMART on FHIR" },
-    { "name": "Mirth Connect" },
-    { "name": "Synthea" },
-    { "name": "AWS" }
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "HAPI FHIR"
+    },
+    {
+      "name": "SMART on FHIR"
+    },
+    {
+      "name": "Mirth Connect"
+    },
+    {
+      "name": "Synthea"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["HealthTech SaaS", "Digital health startups", "Telehealth platforms", "B2B SaaS"],
+  "industries": [
+    "HealthTech SaaS",
+    "Digital health startups",
+    "Telehealth platforms",
+    "B2B SaaS"
+  ],
   "pricing": {
     "title": "What a dedicated healthcare developer costs",
     "range": "From $23 per hour",
@@ -98,38 +228,145 @@
       "If you would rather buy an outcome than hours, the same people can work on a fixed-scope build with milestones instead."
     ],
     "factors": [
-      { "title": "Seniority", "text": "A developer who can design your FHIR data model costs more than one who builds screens against it." },
-      { "title": "Integration depth", "text": "HL7 v2 interface engines, EHR vendor APIs and X12 claims work call for specialists." },
-      { "title": "Hours and overlap", "text": "Full-time, part-time and extended overlap with US Pacific hours each change the monthly total." },
-      { "title": "Team shape", "text": "Adding QA, DevOps or a part-time lead changes the blend, not the hourly rate of each person." }
+      {
+        "title": "Seniority",
+        "text": "A developer who can design your FHIR data model costs more than one who builds screens against it."
+      },
+      {
+        "title": "Integration depth",
+        "text": "HL7 v2 interface engines, EHR vendor APIs and X12 claims work call for specialists."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time, part-time and extended overlap with US Pacific hours each change the monthly total."
+      },
+      {
+        "title": "Team shape",
+        "text": "Adding QA, DevOps or a part-time lead changes the blend, not the hourly rate of each person."
+      }
     ]
   },
   "models": [
-    { "title": "Dedicated developer", "text": "One full-time engineer on your product, in your tools, reporting to your lead.", "bestFor": "Teams with a backlog and a tech lead who can direct the work", "featured": true },
-    { "title": "Part-time specialist", "text": "A FHIR, HL7 or mobile specialist for a set number of hours each week.", "bestFor": "A single integration or a platform migration", "featured": false },
-    { "title": "Small pod", "text": "Two to four developers plus a part-time lead and QA, working as one unit.", "bestFor": "Startups without a full in-house engineering team", "featured": false }
+    {
+      "title": "Dedicated developer",
+      "text": "One full-time engineer on your product, in your tools, reporting to your lead.",
+      "bestFor": "Teams with a backlog and a tech lead who can direct the work",
+      "featured": true
+    },
+    {
+      "title": "Part-time specialist",
+      "text": "A FHIR, HL7 or mobile specialist for a set number of hours each week.",
+      "bestFor": "A single integration or a platform migration",
+      "featured": false
+    },
+    {
+      "title": "Small pod",
+      "text": "Two to four developers plus a part-time lead and QA, working as one unit.",
+      "bestFor": "Startups without a full in-house engineering team",
+      "featured": false
+    }
   ],
   "rulesAndStandards": {
     "title": "Rules your developers work to",
     "intro": "These are the rules most of our HealthTech clients sell into. The compliance scope for your product is agreed in writing for each project.",
     "rows": [
-      { "rule": "HIPAA Security Rule (US)", "requirement": "Access controls, audit controls and transmission security for electronic PHI.", "whatWeBuild": "Role-based access, audit log entries on PHI reads and writes, TLS everywhere." },
-      { "rule": "HL7 FHIR R4", "requirement": "Standard resources and REST APIs for exchanging health data.", "whatWeBuild": "FHIR clients and servers tested against public sandboxes such as HAPI FHIR." },
-      { "rule": "UK GDPR", "requirement": "Health data is special category data that needs a lawful basis and extra safeguards.", "whatWeBuild": "Data minimisation, encryption at rest and data residency choices in UK or EU regions." }
+      {
+        "rule": "HIPAA Security Rule (US)",
+        "requirement": "Access controls, audit controls and transmission security for electronic PHI.",
+        "whatWeBuild": "Role-based access, audit log entries on PHI reads and writes, TLS everywhere."
+      },
+      {
+        "rule": "HL7 FHIR R4",
+        "requirement": "Standard resources and REST APIs for exchanging health data.",
+        "whatWeBuild": "FHIR clients and servers tested against public sandboxes such as HAPI FHIR."
+      },
+      {
+        "rule": "UK GDPR",
+        "requirement": "Health data is special category data that needs a lawful basis and extra safeguards.",
+        "whatWeBuild": "Data minimisation, encryption at rest and data residency choices in UK or EU regions."
+      }
     ]
   },
   "faqs": [
-    { "q": "How fast can a healthcare developer start?", "a": "Most developers can start within one to two weeks of the first call. That covers the shortlist, your interview and the contract. Week one then goes on access, a local build and a first merged change." },
-    { "q": "Do your developers work with real patient data?", "a": "Not by default. They build and test on synthetic data such as Synthea patients or de-identified extracts. Production PHI access is only granted if you approve it, through your own identity provider." },
-    { "q": "What happens if the developer is not a good fit?", "a": "We replace them at no extra cost. The outgoing developer writes handover notes on open branches and tickets so the new person picks up cleanly." },
-    { "q": "Is there a minimum contract length?", "a": "No. You can scale down or stop with notice, and you keep all the code and access. Most clients start with one developer and add more once the first one is settled." },
-    { "q": "Can a developer integrate with our customers' EHRs?", "a": "Yes, if the EHR exposes a FHIR or HL7 v2 interface. Our integration engineers work with SMART on FHIR launches, HL7 v2 feeds through Mirth Connect and vendor sandboxes, and they write tests for each mapping." },
-    { "q": "Who manages the developer day to day?", "a": "Your tech lead does. The developer works in your sprint, joins your standup and follows your review rules. We handle contracts, hardware, replacements and a monthly fit check." }
+    {
+      "q": "How fast can a healthcare developer start?",
+      "a": "Most developers can start within one to two weeks of the first call. That covers the shortlist, your interview and the contract. Week one then goes on access, a local build and a first merged change."
+    },
+    {
+      "q": "Do your developers work with real patient data?",
+      "a": "Not by default. They build and test on synthetic data such as Synthea patients or de-identified extracts. Production PHI access is only granted if you approve it, through your own identity provider."
+    },
+    {
+      "q": "What happens if the developer is not a good fit?",
+      "a": "We replace them at no extra cost. The outgoing developer writes handover notes on open branches and tickets so the new person picks up cleanly."
+    },
+    {
+      "q": "Is there a minimum contract length?",
+      "a": "No. You can scale down or stop with notice, and you keep all the code and access. Most clients start with one developer and add more once the first one is settled."
+    },
+    {
+      "q": "Can a developer integrate with our customers' EHRs?",
+      "a": "Yes, if the EHR exposes a FHIR or HL7 v2 interface. Our integration engineers work with SMART on FHIR launches, HL7 v2 feeds through Mirth Connect and vendor sandboxes, and they write tests for each mapping."
+    },
+    {
+      "q": "Who manages the developer day to day?",
+      "a": "Your tech lead does. The developer works in your sprint, joins your standup and follows your review rules. We handle contracts, hardware, replacements and a monthly fit check."
+    }
   ],
-  "relatedSlugs": ["healthcare-software-development", "hl7-fhir-integration-services", "emr-and-ehr-software-development", "healthtech-app-development"],
+  "relatedSlugs": [
+    "healthcare-software-development",
+    "hl7-fhir-integration-services",
+    "emr-and-ehr-software-development",
+    "healthtech-app-development"
+  ],
   "finalCta": {
     "title": "Add a developer who already knows health data",
     "text": "Send us the role, the stack and the integrations on your roadmap. We will come back with profiles that match.",
-    "bullets": ["From $23 per hour, no minimum term", "Free replacement if the fit is wrong", "You own all code, repos and accounts"]
+    "bullets": [
+      "From $23 per hour, no minimum term",
+      "Free replacement if the fit is wrong",
+      "You own all code, repos and accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Healthcare developers: open marketplace vs vetted match",
+    "intro": "Compare hiring a generalist through a job board with a developer screened on healthcare standards.",
+    "columns": [
+      "On",
+      "Generalist from a job board",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Domain screening",
+        "Resume keywords and a generic coding test.",
+        "Practical exercises on FHIR resources and HL7 v2 messages."
+      ],
+      [
+        "Week one",
+        "Environment setup and waiting for tickets.",
+        "Repo access, sandbox tests and a first reviewed pull request."
+      ],
+      [
+        "Rates",
+        "Varies widely, often with minimum terms.",
+        "From $23 per hour, with no minimum commitment."
+      ],
+      [
+        "Time overlap",
+        "Often a gap with US or UK working hours.",
+        "Overlap agreed with your standups and sprint board."
+      ],
+      [
+        "Replacement",
+        "New search at your cost.",
+        "Free replacement guarantee."
+      ],
+      [
+        "Compliance scope",
+        "Left to the developer's judgment.",
+        "Safeguards described and scope agreed in writing per project."
+      ]
+    ]
   }
 }

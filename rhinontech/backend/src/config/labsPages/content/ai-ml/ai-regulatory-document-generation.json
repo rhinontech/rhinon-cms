@@ -59,8 +59,14 @@
     "title": "AI Regulatory Document Generation for Small Business Regulatory Teams",
     "paragraphs": [
       "A five-person MedTech company still has to produce a technical file, a risk management report and a stack of SOPs. Usually one regulatory lead copies requirements, test results and design decisions out of Jira, Confluence and spreadsheets into Word templates. The work is repetitive, but a wrong number in a submission is expensive. That is the case where generation helps: the facts already exist, the structure is fixed, and the job is to assemble them accurately and show where each one came from.",
-      "AI regulatory document generation implementation starts with your source of truth, not the model. We index your controlled records with their version numbers, map each template section to the records that feed it, and write prompts that refuse to state anything without a citation. Drafts open in a review screen where your reviewer accepts, edits or rejects each paragraph. Accepted text is locked, every action is logged, and the final export carries a trace table linking statements to source documents."
-    ]
+      "AI regulatory document generation implementation starts with your source of truth, not the model. We index your controlled records with their version numbers, map each template section to the records that feed it, and write prompts that refuse to state anything without a citation. Drafts open in a review screen where your reviewer accepts, edits or rejects each paragraph. Accepted text is locked, every action is logged, and the final export carries a trace table linking statements to source documents.",
+      "A regulatory lead at a small MedTech firm spends weeks assembling a technical file from old reports, then rechecks every cross-reference by hand. Without tooling, a changed risk rating in one document silently contradicts three others. We build a drafting workspace that pulls from your source records, writes each section with citations to the originating document, flags contradictions between files and routes drafts to a named reviewer. Nothing is marked final until a person signs it off."
+    ],
+    "callout": {
+      "title": "Technical file drafts eating your quarter?",
+      "text": "Book a call with one sample document and we will show how drafting with citations would work on it.",
+      "cta": "Book a Call"
+    }
   },
   "workflow": {
     "title": "How a Draft Moves From Records to a Signed Document",
@@ -292,5 +298,66 @@
       "Fixed estimate with the discovery fee credited to the build",
       "NDA signed before we see any records"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Manual drafting vs a cited document generation workflow",
+    "intro": "Here is how assembling regulatory documents by hand compares with a purpose-built drafting system.",
+    "columns": [
+      "On",
+      "Copy-paste in Word",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Regulatory staff hours on every revision",
+        "One fixed build price, then reviewer time only"
+      ],
+      [
+        "Source tracing",
+        "Reviewer hunts for where a claim came from",
+        "Each paragraph links to the source record it used"
+      ],
+      [
+        "Consistency",
+        "Cross-references checked by eye before submission",
+        "Contradictions across documents flagged automatically for review"
+      ],
+      [
+        "Review",
+        "Comments scattered across email and tracked changes",
+        "Named reviewers, approval gate and version history in one place"
+      ],
+      [
+        "Audit trail",
+        "Whatever the file history happens to show",
+        "Every generation, edit and approval logged"
+      ],
+      [
+        "Compliance scope",
+        "Assumed by the team",
+        "Agreed in writing for each project, not claimed by default"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Document discovery",
+      "text": "A 2 or 4 week workshop mapping your document set, sources and review steps into scope and a fixed estimate.",
+      "bestFor": "Teams unsure which documents to automate first",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price drafting system",
+      "text": "Template library, citation engine and reviewer workflow delivered in milestones.",
+      "bestFor": "One document family with clear templates",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI and backend engineers extending the system to new document types from $23 per hour.",
+      "bestFor": "Growing document libraries after launch",
+      "featured": false
+    }
+  ]
 }

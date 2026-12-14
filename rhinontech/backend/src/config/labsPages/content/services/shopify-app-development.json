@@ -60,8 +60,14 @@
     "paragraphs": [
       "Shopify gives you several places to put custom logic, and picking the wrong one is the most expensive mistake. A discount rule belongs in a Shopify Function that runs inside checkout. A field on the product page belongs in a theme app extension block. A nightly stock sync with your warehouse belongs in a backend job reacting to webhooks. We map each requirement to the right extension point before estimating.",
       "Shopify app development cost depends mostly on that mapping. A custom app for one store that syncs orders to an ERP is a contained project. A public app that must handle thousands of stores, billing through Shopify, mandatory privacy webhooks and App Store review is a product, with hosting and support to match.",
-      "As a shopify app development agency in india with a daily overlap window for US, UK and UAE time zones, we work against a development store first, then a copy of your live catalog, and only then your production store. Nothing touches real orders until you have tested it and signed off on the result."
-    ]
+      "As a shopify app development agency in india with a daily overlap window for US, UK and UAE time zones, we work against a development store first, then a copy of your live catalog, and only then your production store. Nothing touches real orders until you have tested it and signed off on the result.",
+      "Merchants often pay for three apps to do what one Function could do. A tiered B2B discount, a hidden shipping rate for certain postcodes, and a fee for gift wrap can each be a Shopify Function running inside checkout, with no extra page load and no monthly app fee. We decide for each requirement whether it belongs in a Function, a checkout UI extension, an embedded admin app or a Hydrogen storefront. Then we build it, test it on a development store and ship it through your own partner account."
+    ],
+    "callout": {
+      "title": "Paying monthly for apps that nearly fit?",
+      "text": "Book a call and list your installed apps; we will say which ones a custom Function could replace.",
+      "cta": "Audit your apps"
+    }
   },
   "workflow": {
     "title": "How a Shopify App Goes Live",
@@ -302,5 +308,66 @@
       "Functions and checkout extensions for Plus",
       "Logged syncs with your ERP, 3PL or CRM"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Shopify customisation: stacked apps vs a custom build",
+    "intro": "Compare combining marketplace apps with one purpose-built extension set.",
+    "columns": [
+      "On",
+      "Stack of marketplace apps",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Logic location",
+        "Scripts and theme hacks in several places.",
+        "Functions for rules, extensions for UI, admin app for settings."
+      ],
+      [
+        "Checkout speed",
+        "Extra scripts slow the page.",
+        "Logic runs inside Shopify's checkout."
+      ],
+      [
+        "Monthly cost",
+        "Several subscriptions that add up.",
+        "One-time build, with optional support."
+      ],
+      [
+        "Fit",
+        "Settings approximate your rules.",
+        "Built to your pricing and fulfilment rules."
+      ],
+      [
+        "Upgrades",
+        "Breaks when a theme or app changes.",
+        "Versioned code on current API versions."
+      ],
+      [
+        "Ownership",
+        "Tied to app vendors.",
+        "Code lives in your partner account and repo."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Shopify audit",
+      "text": "A short audit of apps, theme code and checkout needs ending in a plan and fixed estimate.",
+      "bestFor": "Merchants unsure what to build versus buy.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope Shopify build",
+      "text": "Functions, extensions or an admin app built and tested on a development store to agreed milestones.",
+      "bestFor": "Stores with clearly defined custom rules.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Shopify developer",
+      "text": "A developer on your board from $23 per hour.",
+      "bestFor": "Plus brands with a steady stream of changes.",
+      "featured": false
+    }
+  ]
 }

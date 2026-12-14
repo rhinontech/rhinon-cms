@@ -1,9 +1,7 @@
+import LabsPageTemplate from "@/components/labs/LabsPageTemplate";
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { contentPagePath } from "@/lib/contentPaths";
-import ServicePageTemplate from "@/components/ServicePageTemplate";
-import SolutionPageTemplate from "@/components/SolutionPageTemplate";
-import IndustryPageTemplate from "@/components/IndustryPageTemplate";
 import { fetchIndustryPage, fetchServicePage, fetchSolutionPage } from "@/lib/servicePages";
 
 export const revalidate = 60;
@@ -73,10 +71,10 @@ export default async function TopLevelSlugPage({ params }: { params: Promise<{ s
   if (canonical !== `/${slug}`) permanentRedirect(canonical);
 
   if (match.type === "service") {
-    return <ServicePageTemplate s={match.data.service} shared={match.data.shared} />;
+    return <LabsPageTemplate page={match.data.service} shared={match.data.shared} family={match.data.service.category === "ai-ml" ? "ai-ml" : "services"} />;
   }
   if (match.type === "industry") {
-    return <IndustryPageTemplate s={match.data.industry} shared={match.data.shared} />;
+    return <LabsPageTemplate page={match.data.industry} shared={match.data.shared} family="industries" />;
   }
-  return <SolutionPageTemplate s={match.data.solution} shared={match.data.shared} />;
+  return <LabsPageTemplate page={match.data.solution} shared={match.data.shared} family={match.data.solution.category} />;
 }

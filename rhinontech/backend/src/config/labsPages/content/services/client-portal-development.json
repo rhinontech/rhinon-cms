@@ -60,8 +60,14 @@
     "paragraphs": [
       "The best first version answers the question your clients ask most. For a construction firm that is usually 'where is my project and what do you need from me'. For a B2B supplier it is 'can I reorder what I bought last month'. For a SaaS vendor it is 'where are my invoices and what is the status of my ticket'. We build that answer first, then add the rest.",
       "The choice of custom client portal vs off the shelf comes down to fit and integration. Packaged portal products work well when your process matches theirs and you only need files and messages. A custom build makes sense when the portal must show live data from your own systems, follow your approval rules, or carry your brand without the vendor's.",
-      "On client portal development cost, the main drivers are the number of user types, the systems the portal reads from, and whether clients can pay or sign inside it. A B2B ordering portal with customer-specific pricing sits at the larger end, because it is effectively an ecommerce store wired into your ERP. Discovery fixes the scope and the price before any build begins."
-    ]
+      "On client portal development cost, the main drivers are the number of user types, the systems the portal reads from, and whether clients can pay or sign inside it. A B2B ordering portal with customer-specific pricing sits at the larger end, because it is effectively an ecommerce store wired into your ERP. Discovery fixes the scope and the price before any build begins.",
+      "A portal pays back by killing the status email. Clients log in and see project stages, documents awaiting their signature and open invoices. Vendors upload invoices against purchase orders and see payment status. Trade customers reorder from their last basket. We build the portal on your existing data, with single sign-on or magic links, role-based visibility per account and notifications that replace the three chasing emails a day."
+    ],
+    "callout": {
+      "title": "Drowning in status emails?",
+      "text": "Book a call and we will list the questions clients ask most and design the portal around them.",
+      "cta": "Plan My Portal"
+    }
   },
   "workflow": {
     "title": "How a Client Request Moves Through the Portal",
@@ -266,5 +272,61 @@
       "No per-user licence fees on the portal",
       "You own the code, domain and customer data"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Client portal vs email and shared folders",
+    "intro": "How often your team answers the same question.",
+    "columns": [
+      "On",
+      "Email and shared drives",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Status updates",
+        "Written by hand, sent when someone remembers",
+        "Live stages visible to each client any time"
+      ],
+      [
+        "Documents",
+        "Attachments in long threads",
+        "One library per account with versions and signatures"
+      ],
+      [
+        "Access",
+        "Shared passwords and open links",
+        "Per-user roles scoped to each account"
+      ],
+      [
+        "Invoices and orders",
+        "Retyped from emails",
+        "Submitted in the portal and sent to your systems"
+      ],
+      [
+        "Audit",
+        "Hard to prove who saw what",
+        "Activity log per account and per document"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map user types, data sources, permissions and screens, ending with a fixed estimate.",
+      "bestFor": "Teams unsure which users to serve first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the portal, integrations and admin tools to a fixed scope.",
+      "bestFor": "Firms with a clear first user group.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add portal modules and integrations over time.",
+      "bestFor": "Firms adding client groups and modules.",
+      "featured": false
+    }
+  ]
 }

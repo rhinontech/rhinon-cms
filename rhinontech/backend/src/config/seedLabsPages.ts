@@ -194,6 +194,63 @@ export async function applyMenuDefaults(dryRun = false) {
   }
 }
 
+type Overview = { title?: string; paragraphs?: string[]; callout?: unknown };
+
+/**
+ * Extras pass (comparison table, engagement models, overview callout + paragraph) for pages
+ * already in the DB. Only fills what is missing; the extra paragraph is added only while the
+ * page's paragraphs are still exactly the seeded ones, so admin edits are never overwritten.
+ */
+export async function applyLabsExtras(dryRun = false) {
+  const pages = readPages();
+  let touched = 0;
+  await sequelize.transaction(async (transaction) => {
+    for (const page of pages) {
+      const row =
+        page.type === "service"
+          ? await ServicePage.findOne({ where: { slug: page.slug, category: page.category as ServiceCategory }, transaction })
+          : page.type === "solution"
+            ? await SolutionPage.findOne({ where: { slug: page.slug, category: page.category as never }, transaction })
+            : await IndustryPage.findOne({ where: { slug: page.slug }, transaction });
+      if (!row) continue;
+      const cur = (page.type === "service" ? row.toJSON() : ((row as SolutionPage).sections ?? {})) as Record<string, unknown>;
+      const patch: Record<string, unknown> = {};
+      if (!cur.matrix && page.matrix) patch.matrix = page.matrix;
+      if (!(Array.isArray(cur.models) && cur.models.length) && page.models) patch.models = page.models;
+      const fileOv = page.overview as Overview | undefined;
+      const curOv = cur.overview as Overview | undefined;
+      if (fileOv && curOv) {
+        const ov: Overview = { ...curOv };
+        const fp = fileOv.paragraphs ?? [];
+        const cp = curOv.paragraphs ?? [];
+        if (fp.length === cp.length + 1 && cp.every((t, i) => t === fp[i])) ov.paragraphs = fp;
+        if (!curOv.callout && fileOv.callout) ov.callout = fileOv.callout;
+        if (ov.paragraphs !== curOv.paragraphs || ov.callout !== curOv.callout) patch.overview = ov;
+      }
+      if (!Object.keys(patch).length) continue;
+      touched++;
+      if (dryRun) continue;
+      if (page.type === "service") await (row as SolutionPage).update(patch as never, { transaction });
+      else await (row as SolutionPage).update({ sections: { ...cur, ...patch } } as never, { transaction });
+    }
+  });
+  console.log(`${dryRun ? "[dry-run] " : ""}Labs extras: ${touched} pages updated`);
+}
+
+/** Default hero concept cards, only while shared settings has none (admin edits win). */
+export async function applyHeroConceptDefaults(dryRun = false) {
+  const concepts = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, "../heroConcepts.json"), "utf8"));
+  const [rows] = await sequelize.query(`SELECT id, blocks FROM service_settings LIMIT 1`).catch(() => [[]]);
+  const row = (rows as { id: string; blocks: Record<string, unknown> | null }[])[0];
+  if (!row) return console.log("service_settings: no row yet, hero concepts come from the site's built-in set");
+  if (Array.isArray(row.blocks?.heroConcepts) && (row.blocks!.heroConcepts as unknown[]).length) return console.log("hero concepts already set, left as is");
+  if (dryRun) return console.log(`[dry-run] would set ${concepts.length} hero concepts`);
+  await sequelize.query(`UPDATE service_settings SET blocks = :b::jsonb WHERE id = :id`, {
+    replacements: { id: row.id, b: JSON.stringify({ ...(row.blocks || {}), heroConcepts: concepts }) },
+  });
+  console.log(`service_settings: set ${concepts.length} hero concepts`);
+}
+
 if (require.main === module) {
   (async () => {
     await sequelize.authenticate();
@@ -203,6 +260,8 @@ if (require.main === module) {
       status: process.env.LABS_STATUS === "draft" ? "draft" : "published",
     });
     await applyMenuDefaults(process.env.LABS_DRY_RUN === "1");
+    await applyLabsExtras(process.env.LABS_DRY_RUN === "1");
+    await applyHeroConceptDefaults(process.env.LABS_DRY_RUN === "1");
     process.exit(0);
   })().catch((err) => {
     console.error("Labs page seed failed:", err);

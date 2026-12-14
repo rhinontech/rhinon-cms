@@ -15,77 +15,204 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Any input", "text": "Native PDFs, scans, photos, Word files and email bodies go through the same pipeline." },
-      { "title": "Review screen included", "text": "Low-confidence fields open side by side with the source page for a person to confirm." },
-      { "title": "Measured on your files", "text": "We test extraction on your real documents before launch, field by field." }
+      {
+        "title": "Any input",
+        "text": "Native PDFs, scans, photos, Word files and email bodies go through the same pipeline."
+      },
+      {
+        "title": "Review screen included",
+        "text": "Low-confidence fields open side by side with the source page for a person to confirm."
+      },
+      {
+        "title": "Measured on your files",
+        "text": "We test extraction on your real documents before launch, field by field."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "An ingestion pipeline, document classifier, field extractor, summarizer, review screen and an API or database feed into your systems." },
-    { "title": "Who it is for", "text": "Operations-heavy SMBs, construction firms buried in submittals and permits, HealthTech SaaS vendors handling referral forms, and SaaS products adding document features." },
-    { "title": "Timeline", "text": "A pipeline for one or two document types usually takes 4 to 8 weeks, including the evaluation on your files." },
-    { "title": "Team", "text": "An AI engineer for extraction and evaluation, a backend engineer for the pipeline and storage, and a front-end engineer for the review screen." },
-    { "title": "Ownership", "text": "You own the pipeline code, prompts, schemas, evaluation sets and the stored documents, all in your cloud account." },
-    { "title": "Document types", "text": "Contracts, invoices, purchase orders, insurance certificates, permits, submittals, intake and referral forms, lab reports and ID documents." }
+    {
+      "title": "What you get",
+      "text": "An ingestion pipeline, document classifier, field extractor, summarizer, review screen and an API or database feed into your systems."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Operations-heavy SMBs, construction firms buried in submittals and permits, HealthTech SaaS vendors handling referral forms, and SaaS products adding document features."
+    },
+    {
+      "title": "Timeline",
+      "text": "A pipeline for one or two document types usually takes 4 to 8 weeks, including the evaluation on your files."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for extraction and evaluation, a backend engineer for the pipeline and storage, and a front-end engineer for the review screen."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the pipeline code, prompts, schemas, evaluation sets and the stored documents, all in your cloud account."
+    },
+    {
+      "title": "Document types",
+      "text": "Contracts, invoices, purchase orders, insurance certificates, permits, submittals, intake and referral forms, lab reports and ID documents."
+    }
   ],
   "overview": {
     "title": "Choosing the Best Document Assembly Software, or Building Your Own",
     "paragraphs": [
       "Teams often search for the best document assembly software when the real problem is upstream: the data needed to assemble a contract or report is trapped in other documents. Tools like HotDocs or Documate fill templates well once the data is clean. We build the step before that, reading the incoming paperwork and producing structured fields, and then connect it to the assembly tool you use, or generate the output documents ourselves from templates.",
-      "Document classification automation comes first in the pipeline. A mixed upload of forty pages gets split into individual documents and labeled: invoice, lien waiver, certificate of insurance, change order. Each type then goes to its own extractor with its own schema and validation rules, such as dates in range, totals adding up and policy numbers in the right format."
-    ]
+      "Document classification automation comes first in the pipeline. A mixed upload of forty pages gets split into individual documents and labeled: invoice, lien waiver, certificate of insurance, change order. Each type then goes to its own extractor with its own schema and validation rules, such as dates in range, totals adding up and policy numbers in the right format.",
+      "Document work looks simple until the inputs arrive. A supplier sends an invoice as a phone photo, a contract comes back with handwritten edits, and a fax arrives rotated. We build a pipeline that deals with that: classify the file type, correct orientation, extract the fields for that type, validate them against rules such as totals adding up and dates being possible, then send anything uncertain to a review screen. The reviewer sees the original beside the extracted values, and each correction improves the next batch."
+    ],
+    "callout": {
+      "title": "Staff retyping from scans and photos?",
+      "text": "Book a call and send three sample documents; we will show what could be extracted.",
+      "cta": "Send sample documents"
+    }
   },
   "workflow": {
     "title": "From uploaded file to clean record",
     "steps": [
-      { "title": "Ingest", "text": "Files arrive by email, upload, shared drive or API and are stored with a hash to catch duplicates." },
-      { "title": "Classify and split", "text": "Each page is labeled by type, and multi-document files are split." },
-      { "title": "Extract and validate", "text": "Fields are pulled into a schema, checked against rules, and given a confidence score." },
-      { "title": "Review and deliver", "text": "Uncertain fields go to a reviewer, and confirmed data is written to your system with a link to the source." }
+      {
+        "title": "Ingest",
+        "text": "Files arrive by email, upload, shared drive or API and are stored with a hash to catch duplicates."
+      },
+      {
+        "title": "Classify and split",
+        "text": "Each page is labeled by type, and multi-document files are split."
+      },
+      {
+        "title": "Extract and validate",
+        "text": "Fields are pulled into a schema, checked against rules, and given a confidence score."
+      },
+      {
+        "title": "Review and deliver",
+        "text": "Uncertain fields go to a reviewer, and confirmed data is written to your system with a link to the source."
+      }
     ],
-    "banner": { "text": "Send a folder of sample documents under NDA. We will run them through a prototype and show you the output.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Send a folder of sample documents under NDA. We will run them through a prototype and show you the output.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "Document Intelligence Software We Build",
     "items": [
-      { "title": "Intelligent Document Processing Pipelines", "text": "End-to-end pipelines that classify, extract, validate and route documents into your app or database. Each run is logged so you can trace any value back to its page." },
-      { "title": "Document Data Extraction Software for Your Schemas", "text": "We define a schema per document type and extract to it with a mix of layout-aware OCR and language models. Tables, line items and checkboxes are handled, not only headers." },
-      { "title": "OCR Document Processing for Scans and Photos", "text": "Skewed phone photos, faxes and low-quality scans are cleaned and read with AWS Textract, Google Document AI or Azure Document Intelligence. We pick the engine by testing on your files." },
-      { "title": "Summaries of Long Documents", "text": "With AI document summarization, long contracts, inspection reports and clinical letters get a structured summary: parties, dates, obligations, risks or findings. Each summary point links to the page it came from." },
-      { "title": "Document Assembly From Extracted Data", "text": "Confirmed data fills templates for contracts, reports or letters, generated as Word or PDF. Templates are editable by your team." },
-      { "title": "Human Review Screen", "text": "Reviewers see the source page and the extracted fields side by side, with uncertain values highlighted. Their corrections are saved and used to improve evaluation." }
+      {
+        "title": "Intelligent Document Processing Pipelines",
+        "text": "End-to-end pipelines that classify, extract, validate and route documents into your app or database. Each run is logged so you can trace any value back to its page."
+      },
+      {
+        "title": "Document Data Extraction Software for Your Schemas",
+        "text": "We define a schema per document type and extract to it with a mix of layout-aware OCR and language models. Tables, line items and checkboxes are handled, not only headers."
+      },
+      {
+        "title": "OCR Document Processing for Scans and Photos",
+        "text": "Skewed phone photos, faxes and low-quality scans are cleaned and read with AWS Textract, Google Document AI or Azure Document Intelligence. We pick the engine by testing on your files."
+      },
+      {
+        "title": "Summaries of Long Documents",
+        "text": "With AI document summarization, long contracts, inspection reports and clinical letters get a structured summary: parties, dates, obligations, risks or findings. Each summary point links to the page it came from."
+      },
+      {
+        "title": "Document Assembly From Extracted Data",
+        "text": "Confirmed data fills templates for contracts, reports or letters, generated as Word or PDF. Templates are editable by your team."
+      },
+      {
+        "title": "Human Review Screen",
+        "text": "Reviewers see the source page and the extracted fields side by side, with uncertain values highlighted. Their corrections are saved and used to improve evaluation."
+      }
     ]
   },
   "edge": {
     "title": "How we keep extraction trustworthy",
     "items": [
-      { "title": "Evaluation sets per document type", "text": "We build a labeled set from your documents and report results per field before launch." },
-      { "title": "Validation rules", "text": "Totals, dates and IDs are checked by code, not only by the model." },
-      { "title": "Source links everywhere", "text": "Every extracted value and summary point links to its page and position." },
-      { "title": "Monitoring after launch", "text": "Reviewer corrections are tracked, so drift in a vendor's format shows up quickly." },
-      { "title": "Data stays in your account", "text": "Documents are encrypted at rest and in transit, with retention rules you set." }
+      {
+        "title": "Evaluation sets per document type",
+        "text": "We build a labeled set from your documents and report results per field before launch."
+      },
+      {
+        "title": "Validation rules",
+        "text": "Totals, dates and IDs are checked by code, not only by the model."
+      },
+      {
+        "title": "Source links everywhere",
+        "text": "Every extracted value and summary point links to its page and position."
+      },
+      {
+        "title": "Monitoring after launch",
+        "text": "Reviewer corrections are tracked, so drift in a vendor's format shows up quickly."
+      },
+      {
+        "title": "Data stays in your account",
+        "text": "Documents are encrypted at rest and in transit, with retention rules you set."
+      }
     ]
   },
   "process": [
-    { "title": "Document audit", "text": "Collect samples of each document type and agree the fields that matter.", "deliverable": "Document inventory and field schemas" },
-    { "title": "Prototype", "text": "Run a quick extraction prototype on your samples to test feasibility.", "deliverable": "Prototype results per field" },
-    { "title": "Build", "text": "Pipeline, classifier, extractors, review screen and integrations, demoed weekly on staging.", "deliverable": "Working pipeline in staging" },
-    { "title": "Evaluate", "text": "Score extraction on a held-out set of your documents and tune rules and prompts.", "deliverable": "Evaluation report and launch sign-off" },
-    { "title": "Launch", "text": "Go live with monitoring, reviewer training and a runbook for new document types.", "deliverable": "Live pipeline and runbook" }
+    {
+      "title": "Document audit",
+      "text": "Collect samples of each document type and agree the fields that matter.",
+      "deliverable": "Document inventory and field schemas"
+    },
+    {
+      "title": "Prototype",
+      "text": "Run a quick extraction prototype on your samples to test feasibility.",
+      "deliverable": "Prototype results per field"
+    },
+    {
+      "title": "Build",
+      "text": "Pipeline, classifier, extractors, review screen and integrations, demoed weekly on staging.",
+      "deliverable": "Working pipeline in staging"
+    },
+    {
+      "title": "Evaluate",
+      "text": "Score extraction on a held-out set of your documents and tune rules and prompts.",
+      "deliverable": "Evaluation report and launch sign-off"
+    },
+    {
+      "title": "Launch",
+      "text": "Go live with monitoring, reviewer training and a runbook for new document types.",
+      "deliverable": "Live pipeline and runbook"
+    }
   ],
   "tech": [
-    { "name": "AWS Textract" },
-    { "name": "Google Document AI" },
-    { "name": "Azure AI Document Intelligence" },
-    { "name": "Claude" },
-    { "name": "Gemini" },
-    { "name": "Python" },
-    { "name": "LlamaIndex" },
-    { "name": "PostgreSQL" },
-    { "name": "AWS S3" },
-    { "name": "React" }
+    {
+      "name": "AWS Textract"
+    },
+    {
+      "name": "Google Document AI"
+    },
+    {
+      "name": "Azure AI Document Intelligence"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS S3"
+    },
+    {
+      "name": "React"
+    }
   ],
-  "industries": ["Construction and ConTech", "HealthTech SaaS", "B2B SaaS", "Insurance", "Logistics"],
+  "industries": [
+    "Construction and ConTech",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Insurance",
+    "Logistics"
+  ],
   "pricing": {
     "title": "Document processing pricing",
     "range": "$4,000 to $39,000 per automation",
@@ -94,23 +221,120 @@
       "One clean, consistent document type with a few fields sits at the lower end. Many types, poor scans, handwritten sections, tables and a custom review screen sit higher. OCR and model usage are billed per page to your own cloud accounts, and we estimate them from your monthly volume."
     ],
     "factors": [
-      { "title": "Number of document types", "text": "Each type needs its own schema, extractor and evaluation set." },
-      { "title": "Scan quality", "text": "Photos, faxes and handwriting take more preprocessing and review." },
-      { "title": "Tables and line items", "text": "Repeating rows across pages are harder than header fields." },
-      { "title": "Page volume", "text": "OCR and model costs scale per page, which can change the engine we choose." }
+      {
+        "title": "Number of document types",
+        "text": "Each type needs its own schema, extractor and evaluation set."
+      },
+      {
+        "title": "Scan quality",
+        "text": "Photos, faxes and handwriting take more preprocessing and review."
+      },
+      {
+        "title": "Tables and line items",
+        "text": "Repeating rows across pages are harder than header fields."
+      },
+      {
+        "title": "Page volume",
+        "text": "OCR and model costs scale per page, which can change the engine we choose."
+      }
     ]
   },
   "faqs": [
-    { "q": "How accurate is the extraction?", "a": "We measure it on your own documents before launch and report it per field. Fields below your threshold go to a reviewer instead of being written straight to your system." },
-    { "q": "Can it read handwriting?", "a": "Often, for printed block handwriting on forms. Cursive and dense notes are less reliable, so we test them during the prototype and route them to review." },
-    { "q": "Do you use a specific OCR engine?", "a": "No single one. We test Textract, Document AI and Azure on your files and pick based on quality and cost per page." },
-    { "q": "Can it process referral or intake forms for a HealthTech product?", "a": "Yes. We extract into your schema or FHIR resources such as Patient and ServiceRequest, with encryption, role-based access and audit logs. Compliance scope is agreed in writing per project." },
-    { "q": "What happens when a vendor changes their form layout?", "a": "Reviewer corrections rise for that vendor and show up in monitoring. We then update the extractor and add the new layout to the evaluation set." }
+    {
+      "q": "How accurate is the extraction?",
+      "a": "We measure it on your own documents before launch and report it per field. Fields below your threshold go to a reviewer instead of being written straight to your system."
+    },
+    {
+      "q": "Can it read handwriting?",
+      "a": "Often, for printed block handwriting on forms. Cursive and dense notes are less reliable, so we test them during the prototype and route them to review."
+    },
+    {
+      "q": "Do you use a specific OCR engine?",
+      "a": "No single one. We test Textract, Document AI and Azure on your files and pick based on quality and cost per page."
+    },
+    {
+      "q": "Can it process referral or intake forms for a HealthTech product?",
+      "a": "Yes. We extract into your schema or FHIR resources such as Patient and ServiceRequest, with encryption, role-based access and audit logs. Compliance scope is agreed in writing per project."
+    },
+    {
+      "q": "What happens when a vendor changes their form layout?",
+      "a": "Reviewer corrections rise for that vendor and show up in monitoring. We then update the extractor and add the new layout to the evaluation set."
+    }
   ],
-  "relatedSlugs": ["operations-automation", "ai-knowledge-assistant", "ai-email-assistant", "client-portal"],
+  "relatedSlugs": [
+    "operations-automation",
+    "ai-knowledge-assistant",
+    "ai-email-assistant",
+    "client-portal"
+  ],
   "finalCta": {
     "title": "Stop retyping what is already on the page",
     "text": "Share sample documents under NDA. We will prototype extraction on them and show you the results before you commit.",
-    "bullets": ["Tested on your real documents", "Reviewer screen for uncertain fields", "Every value linked to its source page"]
-  }
+    "bullets": [
+      "Tested on your real documents",
+      "Reviewer screen for uncertain fields",
+      "Every value linked to its source page"
+    ]
+  },
+  "matrix": {
+    "title": "Document processing: manual entry vs extraction pipeline",
+    "intro": "Compare retyping documents by hand with a pipeline that extracts and routes exceptions.",
+    "columns": [
+      "On",
+      "Manual data entry",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Intake",
+        "Files arrive by email and are sorted by hand.",
+        "Classified automatically by document type."
+      ],
+      [
+        "Extraction",
+        "Retyped into the system.",
+        "Fields extracted, validated and shown beside the original."
+      ],
+      [
+        "Quality control",
+        "Mistakes found downstream.",
+        "Rules and confidence scores send doubtful values to review."
+      ],
+      [
+        "Handwriting and scans",
+        "Slow and error-prone.",
+        "OCR and layout models tuned on your documents."
+      ],
+      [
+        "Audit",
+        "No link between value and source.",
+        "Every field links to its location on the page."
+      ],
+      [
+        "Pricing",
+        "Staff hours that scale with volume.",
+        "Fixed build per document set, then hosting costs."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Document discovery",
+      "text": "A 2 week review of sample documents and target fields, ending in a design and fixed estimate.",
+      "bestFor": "Teams unsure how messy their documents are.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope extraction build",
+      "text": "Classification, extraction, validation and review screen built to agreed milestones.",
+      "bestFor": "A defined set of document types.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated AI engineer",
+      "text": "An engineer on your board from $23 per hour adding document types and rules.",
+      "bestFor": "Operations adding suppliers and formats regularly.",
+      "featured": false
+    }
+  ]
 }

@@ -60,8 +60,14 @@
     "paragraphs": [
       "Off-the-shelf chat-with-your-docs tools work well for a few hundred clean PDFs. They struggle with scanned drawings, tables that span pages, ten versions of the same policy and folders where half the team has no access. Custom enterprise RAG development pays off when those are your daily reality, or when the answers must live inside your own product.",
       "Most of our effort goes before the model. We parse documents so tables stay tables, split them on headings rather than fixed token counts, attach metadata such as version, owner and project, and sync permissions from the source. Then we combine keyword search with vector search and rerank the results, so exact terms like spec numbers still win.",
-      "Teams considering enterprise RAG development outsourcing often worry about handing over a black box. We do the opposite: retrieval tests, ranking settings and prompts live in your repository, and your engineers can rerun every test we ran."
-    ]
+      "Teams considering enterprise RAG development outsourcing often worry about handing over a black box. We do the opposite: retrieval tests, ranking settings and prompts live in your repository, and your engineers can rerun every test we ran.",
+      "Enterprise RAG fails in predictable places: a scanned drawing that OCR turns into noise, a policy with ten versions where the retriever returns the oldest, or an answer that quotes a folder the asker should never have seen. We build against those cases. Documents are parsed by type, chunked by structure, tagged with version and access rights, then tested with a question set written by your own staff. Every answer cites the passage it used, and a refusal path exists for when retrieval finds nothing solid."
+    ],
+    "callout": {
+      "title": "Chat-with-your-docs demo giving shaky answers?",
+      "text": "Book a call and bring five questions your team asks weekly; we will show how retrieval would handle them.",
+      "cta": "Test your questions"
+    }
   },
   "workflow": {
     "title": "How a question gets answered",
@@ -272,5 +278,66 @@
       "Retrieval measured against your questions",
       "Index and code in your cloud account"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Enterprise RAG: packaged tool vs custom retrieval",
+    "intro": "Compare a connector-based chat tool with a retrieval system built for your document estate.",
+    "columns": [
+      "On",
+      "Off-the-shelf doc chat tool",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Document handling",
+        "Plain text extraction, tables and scans often come out garbled.",
+        "Parsers chosen per file type, with layout and table handling."
+      ],
+      [
+        "Permissions",
+        "One shared index or a coarse folder-level rule.",
+        "Source permissions mirrored so users only retrieve what they may see."
+      ],
+      [
+        "Quality checks",
+        "Spot checks by whoever tries it first.",
+        "An evaluation set run before launch and after every change."
+      ],
+      [
+        "Citations",
+        "Sometimes a file name, sometimes none.",
+        "Every answer links to the passage and page it used."
+      ],
+      [
+        "Cost model",
+        "Per-seat licence that grows with headcount.",
+        "Fixed build, then hosting and token costs you can see."
+      ],
+      [
+        "Ownership",
+        "Index and prompts live in the vendor product.",
+        "Index, prompts and pipelines sit in your cloud account."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Retrieval discovery",
+      "text": "A 2 or 4 week workshop sampling your documents and permissions, ending in architecture and a fixed estimate.",
+      "bestFor": "Teams unsure whether their documents are ready for RAG.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope RAG build",
+      "text": "Ingestion, retrieval, citations, permissions and an evaluation set built to agreed milestones.",
+      "bestFor": "A defined corpus and a clear group of users.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated RAG engineer",
+      "text": "An engineer tuning ingestion and retrieval inside your repo from $23 per hour.",
+      "bestFor": "Products already in production that need ongoing retrieval work.",
+      "featured": false
+    }
+  ]
 }

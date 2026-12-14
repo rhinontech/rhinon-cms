@@ -2,7 +2,7 @@ import { Router, Response } from "express";
 import { SolutionPage, ServiceSettings, ServiceProject, ServiceTestimonial } from "../models";
 import { authenticate, authorize, requirePlatformOrg, AuthRequest } from "../middleware/authenticate";
 import { revalidateSite, solutionPath } from "../services/revalidate";
-import { pickFields, sendError, DEFAULT_SHARED_SETTINGS } from "./contentPageHelpers";
+import { pickFields, sendError, DEFAULT_SHARED_SETTINGS, appliesToSlug } from "./contentPageHelpers";
 
 const router = Router();
 
@@ -126,11 +126,11 @@ router.get("/:category/:slug", async (req, res: Response) => {
 
     const projects = allProjects
       .map((p) => p.toJSON())
-      .filter((p) => Array.isArray(p.services) && p.services.includes(slug));
+      .filter((p) => appliesToSlug(p, slug));
 
     const testimonials = allTestimonials
       .map((t) => t.toJSON())
-      .filter((t) => Array.isArray(t.services) && t.services.includes(slug));
+      .filter((t) => appliesToSlug(t, slug));
 
     res.json({
       solution: { ...rest, ...(sections || {}) },

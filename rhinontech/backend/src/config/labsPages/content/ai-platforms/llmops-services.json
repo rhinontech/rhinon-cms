@@ -15,78 +15,205 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "No blind prompt edits", "text": "Prompts are versioned and every change runs against an evaluation set before release." },
-      { "title": "Every call traced", "text": "Inputs, retrieved context, tool calls, outputs, latency and tokens in one place." },
-      { "title": "Cost per feature", "text": "Spend broken down by feature, customer and model, with alerts on spikes." }
+      {
+        "title": "No blind prompt edits",
+        "text": "Prompts are versioned and every change runs against an evaluation set before release."
+      },
+      {
+        "title": "Every call traced",
+        "text": "Inputs, retrieved context, tool calls, outputs, latency and tokens in one place."
+      },
+      {
+        "title": "Cost per feature",
+        "text": "Spend broken down by feature, customer and model, with alerts on spikes."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "A model gateway, tracing, prompt and evaluation pipelines in CI, dashboards for quality and cost, and a runbook for incidents and model upgrades." },
-    { "title": "Who it is for", "text": "SaaS teams with one or more LLM features live, especially where several engineers change prompts or several models are in use." },
-    { "title": "Timeline", "text": "Tracing and cost dashboards can be live in a couple of weeks. A full setup with evaluation in CI typically takes 4 to 10 weeks." },
-    { "title": "Team", "text": "An AI engineer who designs evaluations and a platform engineer who handles gateways, CI and dashboards." },
-    { "title": "Ownership", "text": "Evaluation datasets, prompts, pipelines and observability accounts are yours, self-hosted where you prefer." },
-    { "title": "Stack fit", "text": "We work with what you run today, whether that is OpenAI, Claude, Gemini, Bedrock, Azure OpenAI or self-hosted models." }
+    {
+      "title": "What you get",
+      "text": "A model gateway, tracing, prompt and evaluation pipelines in CI, dashboards for quality and cost, and a runbook for incidents and model upgrades."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS teams with one or more LLM features live, especially where several engineers change prompts or several models are in use."
+    },
+    {
+      "title": "Timeline",
+      "text": "Tracing and cost dashboards can be live in a couple of weeks. A full setup with evaluation in CI typically takes 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer who designs evaluations and a platform engineer who handles gateways, CI and dashboards."
+    },
+    {
+      "title": "Ownership",
+      "text": "Evaluation datasets, prompts, pipelines and observability accounts are yours, self-hosted where you prefer."
+    },
+    {
+      "title": "Stack fit",
+      "text": "We work with what you run today, whether that is OpenAI, Claude, Gemini, Bedrock, Azure OpenAI or self-hosted models."
+    }
   ],
   "overview": {
     "title": "LLMOps Integration for Business AI That Has to Stay Reliable",
     "paragraphs": [
       "LLM features fail quietly. A prompt tweak that fixes one customer's complaint breaks answers for another. A provider retires a model version. A retrieval index goes stale. Nobody notices until support tickets arrive. LLMOps is the set of habits and tools that catch these early: a fixed evaluation set, traces of real traffic, prompt versions tied to releases, and alerts on quality, latency and spend.",
-      "When teams weigh LLMOps vs alternatives, the alternatives are usually a provider's usage dashboard plus ad hoc logging, or a traditional MLOps stack built for training models. Neither shows you which prompt version produced a bad answer or what an agent did step by step. We set up purpose-built tracing and evaluation, and keep it light enough that your engineers actually use it."
-    ]
+      "When teams weigh LLMOps vs alternatives, the alternatives are usually a provider's usage dashboard plus ad hoc logging, or a traditional MLOps stack built for training models. Neither shows you which prompt version produced a bad answer or what an agent did step by step. We set up purpose-built tracing and evaluation, and keep it light enough that your engineers actually use it.",
+      "A team usually calls us after the second incident. The first was a prompt edit that quietly changed tone for every customer. The second was a provider model update that dropped extraction accuracy over a weekend, found on Monday by a support agent. We add the plumbing that should have been there: prompts stored in version control, evaluation suites that run in CI and block a bad change, traces for every call, and a cost view by feature and customer so a spike has an address."
+    ],
+    "callout": {
+      "title": "Did a prompt edit ever break production?",
+      "text": "Book a call and we will outline the evaluations and traces that would have caught it.",
+      "cta": "Review your setup"
+    }
   },
   "workflow": {
     "title": "How We Put LLMOps in Place",
     "steps": [
-      { "title": "Trace first", "text": "We instrument your LLM calls so you can see real traffic, costs and failures within days." },
-      { "title": "Build the evaluation set", "text": "Real examples from traces become test cases with expected outcomes and scoring rules." },
-      { "title": "Gate releases", "text": "Prompt and model changes run the evaluation in CI and block merges that score worse." },
-      { "title": "Watch production", "text": "Online checks, user feedback and cost alerts feed a weekly review." }
+      {
+        "title": "Trace first",
+        "text": "We instrument your LLM calls so you can see real traffic, costs and failures within days."
+      },
+      {
+        "title": "Build the evaluation set",
+        "text": "Real examples from traces become test cases with expected outcomes and scoring rules."
+      },
+      {
+        "title": "Gate releases",
+        "text": "Prompt and model changes run the evaluation in CI and block merges that score worse."
+      },
+      {
+        "title": "Watch production",
+        "text": "Online checks, user feedback and cost alerts feed a weekly review."
+      }
     ],
-    "banner": { "text": "Do you know which prompt version is live right now? If not, start with tracing.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Do you know which prompt version is live right now? If not, start with tracing.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "LLMOps AI Agents Need Before They Scale",
     "items": [
-      { "title": "LLMOps Use Cases by Stage", "text": "Early teams need tracing and a cost view. Growing teams need evaluation in CI and prompt management. Teams with agents need step-level traces, approval logs and replay of failed runs." },
-      { "title": "Model Gateway and Routing", "text": "A gateway such as LiteLLM in front of all providers handles keys, retries, fallbacks, rate limits and caching, and gives one place to switch or compare models." },
-      { "title": "Evaluation Pipelines in CI", "text": "Promptfoo or custom evaluators score prompts and agents on every pull request, using exact checks, rubric-based model grading and human-reviewed samples." },
-      { "title": "LLMOps Consulting Cost and Spend Control", "text": "We set budgets and alerts per feature and customer, add caching where answers repeat, and test cheaper models on the evaluation set before switching." },
-      { "title": "LLMOps Data Privacy in Traces", "text": "Traces can hold sensitive data, so we redact or hash personal fields before logging, self-host the tracing stack when needed, set retention periods and restrict access by role. The compliance scope is agreed in writing for each project." },
-      { "title": "Agent Observability and Approval Logs", "text": "Every agent step, tool call and human approval is recorded, so you can replay a failed run and see exactly where it went wrong." }
+      {
+        "title": "LLMOps Use Cases by Stage",
+        "text": "Early teams need tracing and a cost view. Growing teams need evaluation in CI and prompt management. Teams with agents need step-level traces, approval logs and replay of failed runs."
+      },
+      {
+        "title": "Model Gateway and Routing",
+        "text": "A gateway such as LiteLLM in front of all providers handles keys, retries, fallbacks, rate limits and caching, and gives one place to switch or compare models."
+      },
+      {
+        "title": "Evaluation Pipelines in CI",
+        "text": "Promptfoo or custom evaluators score prompts and agents on every pull request, using exact checks, rubric-based model grading and human-reviewed samples."
+      },
+      {
+        "title": "LLMOps Consulting Cost and Spend Control",
+        "text": "We set budgets and alerts per feature and customer, add caching where answers repeat, and test cheaper models on the evaluation set before switching."
+      },
+      {
+        "title": "LLMOps Data Privacy in Traces",
+        "text": "Traces can hold sensitive data, so we redact or hash personal fields before logging, self-host the tracing stack when needed, set retention periods and restrict access by role. The compliance scope is agreed in writing for each project."
+      },
+      {
+        "title": "Agent Observability and Approval Logs",
+        "text": "Every agent step, tool call and human approval is recorded, so you can replay a failed run and see exactly where it went wrong."
+      }
     ]
   },
   "edge": {
     "title": "Why Our LLMOps Setups Get Used",
     "items": [
-      { "title": "Built into your workflow", "text": "Evaluations run in the same CI your engineers already use, with results in the pull request." },
-      { "title": "Small evaluation sets that matter", "text": "We start with fifty sharp examples from real traffic, not a thousand synthetic ones." },
-      { "title": "Vendor-neutral", "text": "Open-source and hosted tools are both options, chosen on cost and data handling." },
-      { "title": "Upgrade playbook", "text": "Model version changes follow a written process with evaluation, canary release and rollback." }
+      {
+        "title": "Built into your workflow",
+        "text": "Evaluations run in the same CI your engineers already use, with results in the pull request."
+      },
+      {
+        "title": "Small evaluation sets that matter",
+        "text": "We start with fifty sharp examples from real traffic, not a thousand synthetic ones."
+      },
+      {
+        "title": "Vendor-neutral",
+        "text": "Open-source and hosted tools are both options, chosen on cost and data handling."
+      },
+      {
+        "title": "Upgrade playbook",
+        "text": "Model version changes follow a written process with evaluation, canary release and rollback."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "We review your AI features, providers, prompts, incidents and current spend.", "deliverable": "Gap assessment and fixed estimate" },
-    { "title": "Instrumentation", "text": "Tracing and the model gateway go in, with redaction rules for sensitive data.", "deliverable": "Live traces and cost dashboard" },
-    { "title": "Evaluation", "text": "We build evaluation sets with your team and wire them into CI.", "deliverable": "Evaluation datasets and CI checks" },
-    { "title": "Production monitoring", "text": "Online quality checks, alerts and feedback capture are added.", "deliverable": "Alerting and weekly review template" },
-    { "title": "Hand-off and support", "text": "We train your engineers on the tools and stay on for support and maintenance.", "deliverable": "Runbook and model upgrade playbook" }
+    {
+      "title": "Discovery",
+      "text": "We review your AI features, providers, prompts, incidents and current spend.",
+      "deliverable": "Gap assessment and fixed estimate"
+    },
+    {
+      "title": "Instrumentation",
+      "text": "Tracing and the model gateway go in, with redaction rules for sensitive data.",
+      "deliverable": "Live traces and cost dashboard"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We build evaluation sets with your team and wire them into CI.",
+      "deliverable": "Evaluation datasets and CI checks"
+    },
+    {
+      "title": "Production monitoring",
+      "text": "Online quality checks, alerts and feedback capture are added.",
+      "deliverable": "Alerting and weekly review template"
+    },
+    {
+      "title": "Hand-off and support",
+      "text": "We train your engineers on the tools and stay on for support and maintenance.",
+      "deliverable": "Runbook and model upgrade playbook"
+    }
   ],
   "tech": [
-    { "name": "Langfuse" },
-    { "name": "LangSmith" },
-    { "name": "Arize Phoenix" },
-    { "name": "LiteLLM" },
-    { "name": "Promptfoo" },
-    { "name": "OpenTelemetry" },
-    { "name": "Grafana" },
-    { "name": "GitHub Actions" },
-    { "name": "Python" },
-    { "name": "TypeScript" },
-    { "name": "PostgreSQL" },
-    { "name": "AWS" }
+    {
+      "name": "Langfuse"
+    },
+    {
+      "name": "LangSmith"
+    },
+    {
+      "name": "Arize Phoenix"
+    },
+    {
+      "name": "LiteLLM"
+    },
+    {
+      "name": "Promptfoo"
+    },
+    {
+      "name": "OpenTelemetry"
+    },
+    {
+      "name": "Grafana"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "Construction", "Fintech"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Fintech"
+  ],
   "pricing": {
     "title": "What Drives LLMOps Cost",
     "range": "",
@@ -95,23 +222,120 @@
       "Discovery ends with a fixed estimate, and the discovery fee is credited to the build. Tool costs vary: some tracing tools are open source and self-hosted, others bill by trace volume."
     ],
     "factors": [
-      { "title": "Number of AI features", "text": "Each feature needs its own evaluation set and dashboards." },
-      { "title": "Agents versus single calls", "text": "Multi-step agents need step-level tracing and replay, which takes more setup." },
-      { "title": "Hosting of tools", "text": "Self-hosting tracing for data reasons adds infrastructure work and maintenance." },
-      { "title": "Provider mix", "text": "Several providers and self-hosted models mean more gateway configuration and testing." }
+      {
+        "title": "Number of AI features",
+        "text": "Each feature needs its own evaluation set and dashboards."
+      },
+      {
+        "title": "Agents versus single calls",
+        "text": "Multi-step agents need step-level tracing and replay, which takes more setup."
+      },
+      {
+        "title": "Hosting of tools",
+        "text": "Self-hosting tracing for data reasons adds infrastructure work and maintenance."
+      },
+      {
+        "title": "Provider mix",
+        "text": "Several providers and self-hosted models mean more gateway configuration and testing."
+      }
     ]
   },
   "faqs": [
-    { "q": "What is the difference between LLMOps and MLOps?", "a": "MLOps centres on training, versioning and deploying your own models. LLMOps centres on prompts, retrieval, agent steps, provider models and evaluating open-ended outputs, often without any training at all." },
-    { "q": "We only have one AI feature. Do we need this?", "a": "You need the basics: tracing, a small evaluation set and a cost alert. That is a short project, and it pays off the first time a prompt change goes wrong." },
-    { "q": "Can you evaluate outputs that have no single right answer?", "a": "Yes. We combine rubric-based model grading, checks for required facts or formats, and periodic human review of sampled outputs." },
-    { "q": "Will tracing slow down our app?", "a": "Not noticeably. Traces are sent asynchronously and batched, so the user request does not wait for logging." },
-    { "q": "How do you handle model version upgrades?", "a": "Run the evaluation set on the new version, compare scores and cost, release to a small share of traffic, then roll forward or back based on the results." }
+    {
+      "q": "What is the difference between LLMOps and MLOps?",
+      "a": "MLOps centres on training, versioning and deploying your own models. LLMOps centres on prompts, retrieval, agent steps, provider models and evaluating open-ended outputs, often without any training at all."
+    },
+    {
+      "q": "We only have one AI feature. Do we need this?",
+      "a": "You need the basics: tracing, a small evaluation set and a cost alert. That is a short project, and it pays off the first time a prompt change goes wrong."
+    },
+    {
+      "q": "Can you evaluate outputs that have no single right answer?",
+      "a": "Yes. We combine rubric-based model grading, checks for required facts or formats, and periodic human review of sampled outputs."
+    },
+    {
+      "q": "Will tracing slow down our app?",
+      "a": "Not noticeably. Traces are sent asynchronously and batched, so the user request does not wait for logging."
+    },
+    {
+      "q": "How do you handle model version upgrades?",
+      "a": "Run the evaluation set on the new version, compare scores and cost, release to a small share of traffic, then roll forward or back based on the results."
+    }
   ],
-  "relatedSlugs": ["data-integration-services", "vector-database-services", "databricks-consulting-services", "workflow-automation-platform"],
+  "relatedSlugs": [
+    "data-integration-services",
+    "vector-database-services",
+    "databricks-consulting-services",
+    "workflow-automation-platform"
+  ],
   "finalCta": {
     "title": "See What Your AI Features Are Really Doing",
     "text": "Tell us which AI features are live and which providers you use. We will propose an LLMOps setup and a fixed estimate.",
-    "bullets": ["Tracing live within the first weeks", "Evaluation gates in your CI", "Cost alerts per feature and customer"]
-  }
+    "bullets": [
+      "Tracing live within the first weeks",
+      "Evaluation gates in your CI",
+      "Cost alerts per feature and customer"
+    ]
+  },
+  "matrix": {
+    "title": "LLMOps: edit-and-hope vs governed releases",
+    "intro": "Compare changing prompts directly in production with a tested release path.",
+    "columns": [
+      "On",
+      "Ad hoc prompt changes",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Prompt changes",
+        "Edited in a dashboard or code with no review.",
+        "Versioned in git, reviewed, and tied to an evaluation run."
+      ],
+      [
+        "Regression testing",
+        "A developer tries a few examples.",
+        "An evaluation set runs in CI and blocks failing changes."
+      ],
+      [
+        "Visibility",
+        "Logs scattered across services.",
+        "Traces of every call with inputs, outputs, latency and cost."
+      ],
+      [
+        "Cost control",
+        "A bill that surprises finance.",
+        "Cost per feature and per customer, with budget alerts."
+      ],
+      [
+        "Model updates",
+        "Behaviour shifts when a provider changes a model.",
+        "Versions pinned, and upgrades tested before rollout."
+      ],
+      [
+        "Incident response",
+        "Guessing which change caused it.",
+        "A trace and a prior version to roll back to."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "LLMOps assessment",
+      "text": "A short review of prompts, logs, costs and failure history ending in a plan and fixed estimate.",
+      "bestFor": "Teams already live and unsure where the gaps are.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope LLMOps build",
+      "text": "Evaluation suites, tracing, prompt versioning and cost dashboards set up to agreed milestones.",
+      "bestFor": "Products with a stable set of AI features.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated LLMOps engineer",
+      "text": "An engineer owning evaluations, tracing and releases from $23 per hour.",
+      "bestFor": "Teams shipping new AI features every sprint.",
+      "featured": false
+    }
+  ]
 }

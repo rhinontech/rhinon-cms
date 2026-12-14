@@ -1,4 +1,5 @@
 'use client';
+import { HeroBackdrop, SectionDoodles, sectionTint, themeFor } from "@/components/doodles/TemplateDoodles";
 
 import Link from 'next/link';
 import type { ReactNode } from 'react';
@@ -40,7 +41,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
   add(has(s.answers), {
     key: 'answers',
     eyebrow: 'In brief',
-    title: `${s.hero.title}, ${inAnswers(s.answers?.length ?? 0)}`,
+    title: `${s.nav}, ${inAnswers(s.answers?.length ?? 0)}`,
     body: (isDark) => (
       <div className="space-y-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -376,22 +377,14 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
     <div className="bg-transparent text-[#0B0F19] font-body">
       {/* Hero with clean flat vector SaaS illustration background */}
       <section className="relative overflow-hidden bg-[#EEF8FF] text-[#0B0F19] border-b border-[#E3E8F2]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-cover bg-right bg-no-repeat"
-          style={{ backgroundImage: "url('/images/photos/template-services-bg.jpg')" }}
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EEF8FF]/88 via-[#EEF8FF]/45 via-45% to-transparent max-lg:from-[#EEF8FF]/92 max-lg:via-[#EEF8FF]/70"
-        />
+        <HeroBackdrop seed={s.slug} palette={themeFor("services")} family={s.category === "ai-ml" ? "ai-ml" : "services"} image={s.hero.image || undefined} />
 
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 sm:py-32 relative z-10">
           <div className="max-w-2xl space-y-6">
             <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#1C2BFF]">
               Services · {s.nav}
             </p>
-            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[64px] font-extrabold tracking-[-0.04em] text-[#0B0F19] leading-[1.06] text-balance">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-[48px] font-extrabold tracking-[-0.04em] text-[#0B0F19] leading-[1.06] text-balance">
               {s.hero.title}
             </h1>
             <p className="text-base sm:text-lg text-[#4A5670] leading-8 max-w-xl">{s.hero.intro}</p>
@@ -426,11 +419,12 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
           <section
             key={sec.key}
             id={`sec-${sec.key}`}
-            className={`scroll-mt-32 py-16 sm:py-20 ${
-              isDark ? 'bg-[#0B0F19] text-white' : 'bg-transparent text-[#0B0F19] border-t border-gray-100'
+            className={`relative overflow-hidden scroll-mt-32 py-16 sm:py-20 ${
+              isDark ? 'bg-[#0B0F19] text-white' : `${sectionTint(idx / 2)} text-[#0B0F19] border-t border-gray-100`
             }`}
           >
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 space-y-8 sm:space-y-10">
+            <SectionDoodles seed={`${s.slug}-${sec.key}`} palette={themeFor("services")} dark={isDark} />
+            <div className="relative max-w-7xl mx-auto px-5 sm:px-8 space-y-8 sm:space-y-10">
               <div className="space-y-2.5 max-w-2xl">
                 {sec.eyebrow && (
                   <span
@@ -441,7 +435,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
                     {String(idx + 1).padStart(2, '0')} · {sec.eyebrow}
                   </span>
                 )}
-                <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.035em] leading-tight text-balance">
+                <h2 className="font-display text-2xl sm:text-3xl lg:text-[36px] font-extrabold tracking-[-0.035em] leading-tight text-balance">
                   {sec.title}
                 </h2>
               </div>

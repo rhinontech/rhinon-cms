@@ -60,8 +60,14 @@
     "paragraphs": [
       "The best food delivery app development companies spend less time on the menu screen and more on timing. A customer forgives a plain design. They do not forgive cold food. The hard problem is coordinating three clocks: when the customer ordered, when the kitchen will finish, and when a rider can get there. Get that wrong and riders wait at the counter, or food waits on the pass.",
       "So we design dispatch around prep time. The restaurant screen asks the kitchen to accept the order and confirm a ready time. Dispatch finds a rider whose travel time matches it, and reassigns if a rider goes idle. Customers see an ETA calculated from the real state of the order, not a fixed number.",
-      "The visible food delivery app features matter too, and we keep them tight: fast menu browsing with modifiers and add-ons, saved addresses with pin adjustment, reorder in two taps, live tracking, and in-app support that already knows which order the customer means. Food delivery app development cost depends on how many ordering channels you support, the dispatch rules and which payment and menu systems you connect."
-    ]
+      "The visible food delivery app features matter too, and we keep them tight: fast menu browsing with modifiers and add-ons, saved addresses with pin adjustment, reorder in two taps, live tracking, and in-app support that already knows which order the customer means. Food delivery app development cost depends on how many ordering channels you support, the dispatch rules and which payment and menu systems you connect.",
+      "A delivery order touches four screens at once: the customer's tracker, the restaurant tablet, the rider app and the dispatcher dashboard. When one lags, the food goes cold. We build the live order state machine first: placed, accepted, preparing, picked up, delivered, with timeouts and reassignments at each step. Then dispatch logic, payments with refunds, and rider payouts, all on one backend that handles lunch rush without a queue behind it."
+    ],
+    "callout": {
+      "title": "Order flow breaking at peak?",
+      "text": "Book a call and we will walk through where an order stalls today.",
+      "cta": "Trace My Orders"
+    }
   },
   "workflow": {
     "title": "The Life of an Order",
@@ -269,5 +275,61 @@
       "Dispatch timed to kitchen ready time",
       "Apps, accounts and data in your name"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Your own food delivery platform vs an aggregator",
+    "intro": "Who owns the customer and the margin.",
+    "columns": [
+      "On",
+      "Aggregator marketplace",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Commission",
+        "Percentage of every order",
+        "No per-order commission to a marketplace"
+      ],
+      [
+        "Customer data",
+        "Held by the marketplace",
+        "Your database, your marketing list"
+      ],
+      [
+        "Dispatch",
+        "Their rules, their riders",
+        "Dispatch logic tuned to your zones and fleet"
+      ],
+      [
+        "Branding",
+        "Listed among competitors",
+        "Your own app and brand throughout"
+      ],
+      [
+        "Reliability",
+        "Shared outages",
+        "Order state machine with timeouts and reassignment"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define roles, zones, payments and dispatch rules, ending with a fixed estimate.",
+      "bestFor": "Operators unsure which flows to build first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build customer, rider and restaurant apps and the dispatch dashboard to a fixed scope.",
+      "bestFor": "Restaurants and delivery startups with a defined first city.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who tune dispatch, add cities and support peak hours.",
+      "bestFor": "Teams expanding to new zones and features.",
+      "featured": false
+    }
+  ]
 }

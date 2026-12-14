@@ -59,8 +59,14 @@
     "title": "Software for Professional Services Firms That Sell Time and Expertise",
     "paragraphs": [
       "Your work starts as a proposal, turns into an engagement, gets delivered as tasks and hours, and ends as an invoice. Software for professional services firms has to follow that thread: the scope in the signed SOW should match the project plan, which should match the hours logged, which should match what the client is billed. When those live in four disconnected tools, partners spend evenings reconciling them.",
-      "A professional services client portal is often the fastest win. Clients upload documents, sign engagement letters, see project status and pay invoices in one place, so your team stops chasing email threads. Behind it, service business automation moves data between CRM, project tools and accounting so nobody retypes a client name twice."
-    ]
+      "A professional services client portal is often the fastest win. Clients upload documents, sign engagement letters, see project status and pay invoices in one place, so your team stops chasing email threads. Behind it, service business automation moves data between CRM, project tools and accounting so nobody retypes a client name twice.",
+      "Professional services firms lose hours between systems: intake forms retyped into the PSA, status updates written from memory, and timesheets filled on Friday afternoon. We build the glue: an intake that creates the matter or project, an assistant that drafts status updates from tickets and calendars, and time suggestions based on what was actually worked on. Partners review summaries before they reach a client, and billing data stays in your own tools."
+    ],
+    "callout": {
+      "title": "Billable hours slipping away?",
+      "text": "Book a call and we will map where time leaks between intake and invoice.",
+      "cta": "Find My Leaks"
+    }
   },
   "workflow": {
     "title": "From Signed Proposal to Paid Invoice",
@@ -264,5 +270,61 @@
       "AI drafts, people approve",
       "Works with your current tools"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Custom firm tooling vs generic AI subscriptions",
+    "intro": "Whether the AI knows your clients and matters.",
+    "columns": [
+      "On",
+      "Generic AI tool subscription",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Context",
+        "Copy-paste into a chat window",
+        "Reads your matters, tickets and calendars directly"
+      ],
+      [
+        "Client data",
+        "Pasted into third-party tools",
+        "Provider and data handling chosen per project"
+      ],
+      [
+        "Review",
+        "Draft sent as written",
+        "Partner approves before anything goes to a client"
+      ],
+      [
+        "Billing link",
+        "None",
+        "Time suggestions mapped to your PSA codes"
+      ],
+      [
+        "Standardization",
+        "Each person prompts differently",
+        "Shared templates and rules across the firm"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map intake, status and time workflows and pick the first automation.",
+      "bestFor": "Firms unsure which workflow to automate first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the intake, drafting and time tooling with PSA integration to a fixed scope.",
+      "bestFor": "Firms with one clear workflow to automate.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add workflows and templates as the firm adopts them.",
+      "bestFor": "Firms adding automations each quarter.",
+      "featured": false
+    }
+  ]
 }

@@ -59,8 +59,14 @@
     "title": "Vector Database for AI: What Actually Decides Retrieval Quality",
     "paragraphs": [
       "Most bad RAG answers are retrieval problems. Chunks are too big or split mid-table, the embedding model does not know your jargon, or the query needs an exact product code that pure vector search misses. Picking a vector database for AI matters less than fixing those. We test chunk sizes, embedding models and hybrid keyword plus vector search against a set of real questions with known answers.",
-      "Then the store itself. HNSW indexes give fast, high-recall search but use memory; IVF indexes are cheaper to build but need tuning. Filters on tenant, document type or date can slow queries if the index does not support them well. Our vector database solutions put numbers on these trade-offs for your data before you commit to a vendor."
-    ]
+      "Then the store itself. HNSW indexes give fast, high-recall search but use memory; IVF indexes are cheaper to build but need tuning. Filters on tenant, document type or date can slow queries if the index does not support them well. Our vector database solutions put numbers on these trade-offs for your data before you commit to a vendor.",
+      "A vector database that works on 500 test documents often falls apart at 5 million. Search slows, results drift, filters by tenant or date return the wrong chunks, and nobody can tell whether the problem is the embedding model, the chunking or the index. We design the retrieval layer on purpose: chunking tuned to your content, metadata filters that enforce who may see what, and a labeled query set that shows whether changes to pgvector, Pinecone, Qdrant or Weaviate actually improve results."
+    ],
+    "callout": {
+      "title": "RAG answers feel off-target?",
+      "text": "Book a call and we will look at your chunking, filters and sample queries to find where retrieval is going wrong.",
+      "cta": "Audit my retrieval"
+    }
   },
   "workflow": {
     "title": "How Documents Become Answers",
@@ -266,5 +272,66 @@
       "Tenant-safe retrieval",
       "Build and running cost estimated up front"
     ]
-  }
+  },
+  "matrix": {
+    "title": "Vector Database Development: Default Setup or a Tuned Retrieval Layer",
+    "intro": "Most teams start with default settings; this compares that with a layer measured against your own queries.",
+    "columns": [
+      "On",
+      "Default vector store setup",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hosted tiers that climb as the index grows",
+        "Fixed build fee, with store choice based on your data volume"
+      ],
+      [
+        "Store choice",
+        "Whatever the tutorial used",
+        "pgvector, Pinecone, Qdrant or Weaviate picked on filters and scale"
+      ],
+      [
+        "Chunking",
+        "Fixed-size splits that cut tables and clauses in half",
+        "Chunks shaped to your document types and headings"
+      ],
+      [
+        "Access rules",
+        "Filtering added after a leak is found",
+        "Tenant and permission metadata filters designed from the start"
+      ],
+      [
+        "Quality checks",
+        "Judged by trying a few questions",
+        "Labeled query set and recall tests rerun after each change"
+      ],
+      [
+        "Ownership",
+        "Index tied to one vendor's format",
+        "You own the pipeline, embeddings and re-index scripts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Retrieval audit",
+      "text": "We test your current search against a labeled query set and report what to fix.",
+      "bestFor": "Teams with a RAG system that underperforms",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price vector search build",
+      "text": "Store setup, ingestion, chunking, filters and an evaluation test set at a fixed scope.",
+      "bestFor": "Products adding RAG or semantic search",
+      "featured": true
+    },
+    {
+      "title": "Dedicated retrieval engineers",
+      "text": "Engineers from $23 per hour to tune indexes and onboard new data sources.",
+      "bestFor": "Teams with growing document volume",
+      "featured": false
+    }
+  ]
 }

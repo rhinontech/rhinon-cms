@@ -15,77 +15,199 @@
     "ctaLabel": "Book a Discovery Call",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
-      { "title": "Pipelines that gate merges", "text": "Tests, linting and builds run on every pull request in GitHub Actions or GitLab CI." },
-      { "title": "Infrastructure in code", "text": "Terraform or AWS CDK define every environment, so staging matches production." },
-      { "title": "See problems first", "text": "Metrics, logs and alerts tell you about failures before customers do." }
+      {
+        "title": "Pipelines that gate merges",
+        "text": "Tests, linting and builds run on every pull request in GitHub Actions or GitLab CI."
+      },
+      {
+        "title": "Infrastructure in code",
+        "text": "Terraform or AWS CDK define every environment, so staging matches production."
+      },
+      {
+        "title": "See problems first",
+        "text": "Metrics, logs and alerts tell you about failures before customers do."
+      }
     ]
   },
   "answers": [
-    { "title": "What you get", "text": "Working CI/CD, infrastructure as code, monitoring and a runbook, committed to your repositories." },
-    { "title": "Who it is for", "text": "Startups and SaaS teams without a dedicated platform engineer, and companies inheriting fragile cloud setups." },
-    { "title": "Timeline", "text": "A pipeline and monitoring baseline is a short fixed-scope project, and larger migrations are planned in phases." },
-    { "title": "Team", "text": "A DevOps engineer who knows AWS, containers and Terraform, paired with a backend developer for app changes." },
-    { "title": "Ownership", "text": "Cloud accounts, pipeline configuration, Terraform state and secrets stay under your control." },
-    { "title": "Cloud and tooling", "text": "Mostly AWS, with Docker, ECS or Kubernetes, Terraform, GitHub Actions, CloudWatch, Grafana and Sentry." }
+    {
+      "title": "What you get",
+      "text": "Working CI/CD, infrastructure as code, monitoring and a runbook, committed to your repositories."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups and SaaS teams without a dedicated platform engineer, and companies inheriting fragile cloud setups."
+    },
+    {
+      "title": "Timeline",
+      "text": "A pipeline and monitoring baseline is a short fixed-scope project, and larger migrations are planned in phases."
+    },
+    {
+      "title": "Team",
+      "text": "A DevOps engineer who knows AWS, containers and Terraform, paired with a backend developer for app changes."
+    },
+    {
+      "title": "Ownership",
+      "text": "Cloud accounts, pipeline configuration, Terraform state and secrets stay under your control."
+    },
+    {
+      "title": "Cloud and tooling",
+      "text": "Mostly AWS, with Docker, ECS or Kubernetes, Terraform, GitHub Actions, CloudWatch, Grafana and Sentry."
+    }
   ],
   "overview": {
     "title": "Hire DevOps Team Support Without Building a Platform Department",
     "paragraphs": [
       "Most small teams do not need a full platform group. They need someone to set up a sane baseline and teach the developers to run it. That means a pipeline that builds a container, runs tests, deploys to staging automatically and promotes to production with one approval. It means secrets out of the repository, database backups that are actually restored in a drill, and alerts that go to the right channel.",
       "Devops consulting for business is also about cost. Idle RDS instances, oversized EC2 types and forgotten NAT gateways add up. We review your bill, tag resources by service, and right-size what is clearly wasted, then put budgets and alerts in place so it does not drift back.",
-      "We document every change in your repository, so your developers can maintain it after we step back."
-    ]
+      "We document every change in your repository, so your developers can maintain it after we step back.",
+      "If your last release needed a Friday evening and three people on a call, that is the signal. We start by timing the path from merged code to running in production, then remove the slowest steps first. Usually that is a pipeline that builds one container and promotes the same artifact through staging to production, infrastructure defined in Terraform rather than clicked together, secrets moved into a manager, and a rollback that is one command. Dashboards and alerts follow, so the team learns about a failing release before customers do."
+    ],
+    "callout": {
+      "title": "Releases still need a held breath?",
+      "text": "Book a call and we will time your path from merge to production and name the slowest step.",
+      "cta": "Time your release"
+    }
   },
   "workflow": {
     "title": "How an engagement runs",
     "steps": [
-      { "title": "Audit", "text": "Review the current deploy path, cloud accounts, costs and incidents." },
-      { "title": "Baseline", "text": "Set up CI/CD, environments as code, secrets handling and backups." },
-      { "title": "Observe", "text": "Add metrics, structured logs, uptime checks and alert routing." },
-      { "title": "Hand over", "text": "Runbooks, a walkthrough with your team and optional ongoing support." }
+      {
+        "title": "Audit",
+        "text": "Review the current deploy path, cloud accounts, costs and incidents."
+      },
+      {
+        "title": "Baseline",
+        "text": "Set up CI/CD, environments as code, secrets handling and backups."
+      },
+      {
+        "title": "Observe",
+        "text": "Add metrics, structured logs, uptime checks and alert routing."
+      },
+      {
+        "title": "Hand over",
+        "text": "Runbooks, a walkthrough with your team and optional ongoing support."
+      }
     ],
-    "banner": { "text": "Share read-only access to your cloud account and we will return a prioritised list of fixes.", "cta": "Book a Discovery Call" }
+    "banner": {
+      "text": "Share read-only access to your cloud account and we will return a prioritised list of fixes.",
+      "cta": "Book a Discovery Call"
+    }
   },
   "offerings": {
     "title": "What Sets DevOps Software Companies Apart in Delivery",
     "items": [
-      { "title": "DevOps Consulting Company Audit", "text": "A written review of your deploy process, infrastructure, security groups, backups and spending, ranked by risk and effort." },
-      { "title": "DevOps Consulting Services for CI/CD", "text": "Pipelines for web apps, APIs and mobile builds with preview environments, database migrations and automatic rollback on failed health checks." },
-      { "title": "DevOps Consulting for Startups on AWS", "text": "A lean setup that fits a small team: managed services where possible, Terraform for everything, and costs you can explain to investors." },
-      { "title": "Containers and Orchestration", "text": "Dockerise services and run them on ECS, Fargate or Kubernetes, with autoscaling based on real load." },
-      { "title": "Monitoring and Incident Response", "text": "Dashboards in Grafana or CloudWatch, error tracking in Sentry, on-call routing and post-incident notes." },
-      { "title": "Cloud Cost Reviews", "text": "Tagging, right-sizing, reserved capacity advice and budget alerts, with changes made through code." }
+      {
+        "title": "DevOps Consulting Company Audit",
+        "text": "A written review of your deploy process, infrastructure, security groups, backups and spending, ranked by risk and effort."
+      },
+      {
+        "title": "DevOps Consulting Services for CI/CD",
+        "text": "Pipelines for web apps, APIs and mobile builds with preview environments, database migrations and automatic rollback on failed health checks."
+      },
+      {
+        "title": "DevOps Consulting for Startups on AWS",
+        "text": "A lean setup that fits a small team: managed services where possible, Terraform for everything, and costs you can explain to investors."
+      },
+      {
+        "title": "Containers and Orchestration",
+        "text": "Dockerise services and run them on ECS, Fargate or Kubernetes, with autoscaling based on real load."
+      },
+      {
+        "title": "Monitoring and Incident Response",
+        "text": "Dashboards in Grafana or CloudWatch, error tracking in Sentry, on-call routing and post-incident notes."
+      },
+      {
+        "title": "Cloud Cost Reviews",
+        "text": "Tagging, right-sizing, reserved capacity advice and budget alerts, with changes made through code."
+      }
     ]
   },
   "edge": {
     "title": "Why teams bring us in",
     "items": [
-      { "title": "We fix, not just advise", "text": "Recommendations come with pull requests." },
-      { "title": "Everything as code", "text": "No console clicks that nobody can reproduce." },
-      { "title": "Developers stay in control", "text": "We teach your team to run the setup themselves." },
-      { "title": "Flexible help", "text": "One-off projects or a dedicated engineer from $23 per hour with no minimum commitment." }
+      {
+        "title": "We fix, not just advise",
+        "text": "Recommendations come with pull requests."
+      },
+      {
+        "title": "Everything as code",
+        "text": "No console clicks that nobody can reproduce."
+      },
+      {
+        "title": "Developers stay in control",
+        "text": "We teach your team to run the setup themselves."
+      },
+      {
+        "title": "Flexible help",
+        "text": "One-off projects or a dedicated engineer from $23 per hour with no minimum commitment."
+      }
     ]
   },
   "process": [
-    { "title": "Discovery", "text": "Access review and interviews with developers.", "deliverable": "Audit report and fixed estimate" },
-    { "title": "Plan", "text": "Target architecture and migration order agreed.", "deliverable": "Infrastructure plan" },
-    { "title": "Implement", "text": "Pipelines, Terraform and monitoring built in your repos.", "deliverable": "Merged pull requests" },
-    { "title": "Drill", "text": "Rollback, restore and failover tested with your team.", "deliverable": "Drill results and runbooks" },
-    { "title": "Support", "text": "Ongoing maintenance or on-call help as needed.", "deliverable": "Support plan" }
+    {
+      "title": "Discovery",
+      "text": "Access review and interviews with developers.",
+      "deliverable": "Audit report and fixed estimate"
+    },
+    {
+      "title": "Plan",
+      "text": "Target architecture and migration order agreed.",
+      "deliverable": "Infrastructure plan"
+    },
+    {
+      "title": "Implement",
+      "text": "Pipelines, Terraform and monitoring built in your repos.",
+      "deliverable": "Merged pull requests"
+    },
+    {
+      "title": "Drill",
+      "text": "Rollback, restore and failover tested with your team.",
+      "deliverable": "Drill results and runbooks"
+    },
+    {
+      "title": "Support",
+      "text": "Ongoing maintenance or on-call help as needed.",
+      "deliverable": "Support plan"
+    }
   ],
   "tech": [
-    { "name": "AWS" },
-    { "name": "Terraform" },
-    { "name": "AWS CDK" },
-    { "name": "Docker" },
-    { "name": "Kubernetes" },
-    { "name": "GitHub Actions" },
-    { "name": "GitLab CI" },
-    { "name": "Grafana" },
-    { "name": "Prometheus" },
-    { "name": "Sentry" }
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "AWS CDK"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "Kubernetes"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "GitLab CI"
+    },
+    {
+      "name": "Grafana"
+    },
+    {
+      "name": "Prometheus"
+    },
+    {
+      "name": "Sentry"
+    }
   ],
-  "industries": ["B2B SaaS", "HealthTech SaaS", "ConTech"],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "ConTech"
+  ],
   "pricing": {
     "title": "What DevOps work costs",
     "range": "",
@@ -94,23 +216,119 @@
       "A pipeline and monitoring baseline for one app is a short fixed-scope project. Migrating many services to containers and Terraform is phased, with an estimate per phase."
     ],
     "factors": [
-      { "title": "Number of services", "text": "Each app or service needs its own pipeline and deployment config." },
-      { "title": "Current state", "text": "Undocumented, hand-built servers take longer to codify." },
-      { "title": "Environments", "text": "Preview, staging and production each add setup and cost." },
-      { "title": "Security requirements", "text": "Network isolation, key management and audit logging add work." }
+      {
+        "title": "Number of services",
+        "text": "Each app or service needs its own pipeline and deployment config."
+      },
+      {
+        "title": "Current state",
+        "text": "Undocumented, hand-built servers take longer to codify."
+      },
+      {
+        "title": "Environments",
+        "text": "Preview, staging and production each add setup and cost."
+      },
+      {
+        "title": "Security requirements",
+        "text": "Network isolation, key management and audit logging add work."
+      }
     ]
   },
   "faqs": [
-    { "q": "Do we need Kubernetes?", "a": "Probably not yet. ECS or a managed platform covers most startup workloads with far less overhead." },
-    { "q": "Can you work with GCP or Azure?", "a": "Our main experience is AWS. We can handle common setups elsewhere and will say plainly when a specialist suits you better." },
-    { "q": "Will you need production access?", "a": "We start with read-only access, then use scoped roles for changes, all tracked through code review." },
-    { "q": "Can you reduce our cloud bill?", "a": "We review usage and remove clear waste. We do not promise a fixed saving because it depends on your workloads." },
-    { "q": "What happens after the project?", "a": "Your team runs the setup using our runbooks, or we stay on for maintenance." }
+    {
+      "q": "Do we need Kubernetes?",
+      "a": "Probably not yet. ECS or a managed platform covers most startup workloads with far less overhead."
+    },
+    {
+      "q": "Can you work with GCP or Azure?",
+      "a": "Our main experience is AWS. We can handle common setups elsewhere and will say plainly when a specialist suits you better."
+    },
+    {
+      "q": "Will you need production access?",
+      "a": "We start with read-only access, then use scoped roles for changes, all tracked through code review."
+    },
+    {
+      "q": "Can you reduce our cloud bill?",
+      "a": "We review usage and remove clear waste. We do not promise a fixed saving because it depends on your workloads."
+    },
+    {
+      "q": "What happens after the project?",
+      "a": "Your team runs the setup using our runbooks, or we stay on for maintenance."
+    }
   ],
-  "relatedSlugs": ["cloud-application-development", "app-maintenance", "qa-services"],
+  "relatedSlugs": [
+    "cloud-application-development",
+    "app-maintenance",
+    "qa-services"
+  ],
   "finalCta": {
     "title": "Make releases boring",
     "text": "Show us how you deploy today, and we will propose the first fixes.",
-    "bullets": ["Audit with ranked fixes", "Everything in your repos", "Cloud accounts stay yours"]
-  }
+    "bullets": [
+      "Audit with ranked fixes",
+      "Everything in your repos",
+      "Cloud accounts stay yours"
+    ]
+  },
+  "matrix": {
+    "title": "DevOps consulting: advice-only vs hands-on setup",
+    "intro": "Compare a recommendations report with a team that builds and hands over the pipeline.",
+    "columns": [
+      "On",
+      "Advice-only consultant",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Output",
+        "A report of recommended tools.",
+        "A working pipeline, infrastructure code and runbooks."
+      ],
+      [
+        "Starting point",
+        "Tool maturity models.",
+        "Time from merge to production and the slowest step."
+      ],
+      [
+        "Infrastructure",
+        "Described in diagrams.",
+        "Defined in Terraform and reviewed in pull requests."
+      ],
+      [
+        "Rollback",
+        "Mentioned as a best practice.",
+        "Tested and documented as a single command."
+      ],
+      [
+        "Team training",
+        "One slide on ownership.",
+        "Developers walked through running deploys themselves."
+      ],
+      [
+        "Pricing",
+        "Retainer with open scope.",
+        "Fixed scope per milestone, then optional support."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Delivery assessment",
+      "text": "A short assessment of pipeline, infrastructure and monitoring, ending in a plan and fixed estimate.",
+      "bestFor": "Teams unsure where releases slow down.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope DevOps setup",
+      "text": "CI/CD, infrastructure as code, monitoring and rollback built to agreed milestones.",
+      "bestFor": "Teams with a clear target environment.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated DevOps engineer",
+      "text": "An engineer on your board from $23 per hour for ongoing platform work.",
+      "bestFor": "Teams growing services and environments.",
+      "featured": false
+    }
+  ]
 }
