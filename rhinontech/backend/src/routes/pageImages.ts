@@ -5,15 +5,16 @@ import { keepTenantContext } from "../services/tenantContext";
 import {
   ALLOWED_IMAGE_TYPES,
   FolderError,
-  KIND_CATEGORIES,
+  LIBRARY_SCREENS,
   createPageFolder,
   createSectionFolder,
   deleteCreatedFolder,
   deletePageImage,
   listPageFolders,
   listPageImages,
+  screenGroups,
   uploadPageImages,
-  type LabsPageKind,
+  type LibraryScreen,
 } from "../services/labsPageImages";
 
 /**
@@ -27,14 +28,13 @@ const MAX_FILES = 20;
 const MAX_MB = 15;
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_MB * 1024 * 1024, files: MAX_FILES } });
 
-const KINDS: LabsPageKind[] = ["service", "solution", "industry"];
 const SEGMENT = /^[a-z0-9][a-z0-9-]{0,99}$/;
 /** JSON section keys are camelCase ("finalCta"); created folders are kebab-case ("team-photos"). */
 const SECTION = /^[a-zA-Z0-9][a-zA-Z0-9-]{0,59}$/;
 const MAX_NAME = 80;
 
-const asKind = (v: unknown): LabsPageKind | undefined =>
-  typeof v === "string" && KINDS.includes(v as LabsPageKind) ? (v as LabsPageKind) : undefined;
+const asScreen = (v: unknown): LibraryScreen | undefined =>
+  typeof v === "string" && LIBRARY_SCREENS.includes(v as LibraryScreen) ? (v as LibraryScreen) : undefined;
 
 function fail(res: Response, err: unknown, what: string): void {
   if (err instanceof FolderError) {
@@ -45,28 +45,33 @@ function fail(res: Response, err: unknown, what: string): void {
   res.status(500).json({ message: `${what[0].toUpperCase()}${what.slice(1)} failed` });
 }
 
-// GET /content/page-images?kind=service — pages with their section folders and image counts
+// GET /content/page-images?screen=services — a screen's pages (section folders, image counts)
+// and its groups (the JSON menuGroup names) in the order the site lists them
 router.get("/", authorize("content:read"), async (req: AuthRequest, res: Response) => {
-  const kind = asKind(req.query.kind);
+  const screen = asScreen(req.query.screen);
+  if (!screen) {
+    res.status(400).json({ message: `screen must be one of: ${LIBRARY_SCREENS.join(", ")}` });
+    return;
+  }
   try {
-    const pages = await listPageFolders(kind);
-    res.json({ pages, categories: kind ? KIND_CATEGORIES[kind] : [] });
+    const pages = await listPageFolders(screen);
+    res.json({ pages, groups: screenGroups(screen, pages) });
   } catch (err) {
     fail(res, err, "loading pages");
   }
 });
 
-// POST /content/page-images/folders/page { kind, category, name } — new page folder in a category
+// POST /content/page-images/folders/page { screen, group, name } — new page folder in a screen's group
 router.post("/folders/page", authorize("content:write"), async (req: AuthRequest, res: Response) => {
-  const kind = asKind(req.body?.kind);
-  const category = typeof req.body?.category === "string" ? req.body.category : "";
+  const screen = asScreen(req.body?.screen);
+  const group = typeof req.body?.group === "string" ? req.body.group : "";
   const name = typeof req.body?.name === "string" ? req.body.name.trim() : "";
-  if (!kind || !SEGMENT.test(category) || !name || name.length > MAX_NAME) {
-    res.status(400).json({ message: `kind, category and a name of up to ${MAX_NAME} characters are required` });
+  if (!screen || !group || !name || name.length > MAX_NAME) {
+    res.status(400).json({ message: `screen, group and a name of up to ${MAX_NAME} characters are required` });
     return;
   }
   try {
-    res.status(201).json({ page: await createPageFolder(kind, category, name) });
+    res.status(201).json({ page: await createPageFolder(screen, group, name) });
   } catch (err) {
     fail(res, err, "creating the page");
   }

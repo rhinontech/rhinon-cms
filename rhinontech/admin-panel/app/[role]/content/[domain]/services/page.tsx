@@ -4,5 +4,5 @@ import { PageImageLibrary } from "@/components/Admin/Content/PageImages/PageImag
 
 export default function ContentServicesPage() {
   // return <ServicesManager />;
-  return <PageImageLibrary kind="service" title="Services" />;
+  return <PageImageLibrary screen="services" title="Services" />;
 }

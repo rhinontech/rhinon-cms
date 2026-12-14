@@ -5,9 +5,11 @@
  *
  * The pages are JSON files in the site's repo now, so there is nothing to edit here: pick a
  * page, open a section folder, upload, copy the URL and paste it into that page's JSON.
- * Folders mirror the site: category → page → section, in the order the page renders them.
- * Editors can add their own pages (in a category) and section folders (in any page); those
- * are marked "custom" and can be deleted again while empty.
+ * Each screen is one section of the site (Services, AI Solutions, Industries, AI Platforms, Hire
+ * Developers, Technologies). Folders mirror it: group (the JSON's menuGroup, named and ordered as
+ * on the site) → page → section, in the order the page renders them. Editors can add their own
+ * pages (in a group) and section folders (in any page); those are marked "custom" and can be
+ * deleted again while empty.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type DragEvent } from "react";
 import {
@@ -21,7 +23,8 @@ import { SubNavToggle } from "@/components/Admin/Common/CollapsibleSubNav/Collap
 import { confirmDialog, promptDialog } from "@/components/ui/dialogs";
 import { Panel, inputClass } from "../PageEditor/PageEditorUi";
 
-export type PageKind = "service" | "solution" | "industry";
+/** Matches the backend's LibraryScreen: one per section of the website. */
+export type LibraryScreen = "services" | "solutions" | "industries" | "ai-platforms" | "hire-developers" | "technologies";
 
 interface PageSection {
   key: string;
@@ -30,7 +33,10 @@ interface PageSection {
 }
 
 interface PageFolder {
-  kind: PageKind;
+  screen: LibraryScreen;
+  /** The JSON file's menuGroup, as the site names it. */
+  group: string;
+  /** S3 folder of the page (with slug, identifies it). */
   category: string;
   slug: string;
   nav: string;
@@ -47,19 +53,6 @@ interface PageImage {
   uploadedAt: string | null;
 }
 
-const CATEGORY_LABELS: Record<string, string> = {
-  services: "Services",
-  "ai-ml": "AI & ML",
-  solutions: "Solutions",
-  healthcare: "Healthcare",
-  "ai-platforms": "AI platforms",
-  "hire-developers": "Hire developers",
-  technologies: "Technologies",
-  regional: "Regional",
-  industries: "Industries",
-};
-const categoryLabel = (c: string) => CATEGORY_LABELS[c] ?? c;
-
 const ACCEPT = "image/jpeg,image/png,image/webp,image/gif";
 const pageId = (p: Pick<PageFolder, "category" | "slug">) => `${p.category}/${p.slug}`;
 const formatSize = (bytes: number) => (bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`);
@@ -68,9 +61,9 @@ function CustomBadge() {
   return <span className="shrink-0 rounded bg-amber-100 px-1 text-2xs font-medium text-amber-800 dark:bg-amber-400/15 dark:text-amber-300">custom</span>;
 }
 
-export function PageImageLibrary({ kind, title }: { kind: PageKind; title: string }) {
+export function PageImageLibrary({ screen, title }: { screen: LibraryScreen; title: string }) {
   const [pages, setPages] = useState<PageFolder[]>([]);
-  const [categories, setCategories] = useState<string[]>([]);
+  const [groupOrder, setGroupOrder] = useState<string[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [query, setQuery] = useState("");
@@ -81,15 +74,15 @@ export function PageImageLibrary({ kind, title }: { kind: PageKind; title: strin
     setLoading(true);
     setError("");
     try {
-      const data = await apiFetch<{ pages: PageFolder[]; categories: string[] }>(`/content/page-images?kind=${kind}`);
+      const data = await apiFetch<{ pages: PageFolder[]; groups: string[] }>(`/content/page-images?screen=${screen}`);
       setPages(data.pages);
-      setCategories(data.categories ?? []);
+      setGroupOrder(data.groups ?? []);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Could not load pages");
     } finally {
       setLoading(false);
     }
-  }, [kind]);
+  }, [screen]);
 
   useEffect(() => {
     loadPages();
@@ -98,33 +91,34 @@ export function PageImageLibrary({ kind, title }: { kind: PageKind; title: strin
   const groups = useMemo(() => {
     const q = query.trim().toLowerCase();
     const map = new Map<string, PageFolder[]>();
-    // Every category of this screen shows, even empty, so a first page can be created in it.
-    if (!q) for (const c of categories) map.set(c, []);
+    // Groups in the site's order; every group shows (even empty) so a page can be created in it.
+    if (!q) for (const g of groupOrder) map.set(g, []);
     for (const p of pages) {
       if (q && !p.nav.toLowerCase().includes(q) && !p.slug.includes(q)) continue;
-      map.set(p.category, [...(map.get(p.category) ?? []), p]);
+      map.set(p.group, [...(map.get(p.group) ?? []), p]);
     }
+    const rank = (g: string) => (groupOrder.includes(g) ? groupOrder.indexOf(g) : groupOrder.length);
     return [...map.entries()]
-      .sort(([a], [b]) => categoryLabel(a).localeCompare(categoryLabel(b)))
-      .map(([category, items]) => ({ category, items: items.sort((a, b) => a.nav.localeCompare(b.nav)) }));
-  }, [pages, categories, query]);
+      .sort(([a], [b]) => rank(a) - rank(b) || a.localeCompare(b))
+      .map(([group, items]) => ({ group, items: items.sort((a, b) => a.nav.localeCompare(b.nav)) }));
+  }, [pages, groupOrder, query]);
 
   const current = pages.find((p) => pageId(p) === selected) ?? null;
 
   const updatePage = (id: string, patch: (p: PageFolder) => PageFolder) =>
     setPages((list) => list.map((p) => (pageId(p) === id ? patch(p) : p)));
 
-  const toggleGroup = (category: string) =>
+  const toggleGroup = (group: string) =>
     setCollapsed((s) => {
       const next = new Set(s);
-      if (next.has(category)) next.delete(category);
-      else next.add(category);
+      if (next.has(group)) next.delete(group);
+      else next.add(group);
       return next;
     });
 
-  const createPage = async (category: string) => {
+  const createPage = async (group: string) => {
     const name = await promptDialog({
-      title: `New page in ${categoryLabel(category)}`,
+      title: `New page in ${group}`,
       description: "A folder for images that are not tied to an existing page. Its folder name is made from what you type.",
       placeholder: "e.g. Fintech landing page",
       confirmText: "Create page",
@@ -133,10 +127,10 @@ export function PageImageLibrary({ kind, title }: { kind: PageKind; title: strin
     try {
       const { page } = await apiFetch<{ page: PageFolder }>("/content/page-images/folders/page", {
         method: "POST",
-        body: JSON.stringify({ kind, category, name: name.trim() }),
+        body: JSON.stringify({ screen, group, name: name.trim() }),
       });
       setPages((list) => [...list, page]);
-      setCollapsed((s) => { const next = new Set(s); next.delete(category); return next; });
+      setCollapsed((s) => { const next = new Set(s); next.delete(group); return next; });
       setSelected(pageId(page));
       toast.success(`Created ${page.nav}`);
     } catch (e) {
@@ -194,29 +188,27 @@ export function PageImageLibrary({ kind, title }: { kind: PageKind; title: strin
               {groups.length === 0 ? (
                 <p className="px-2 py-6 text-center text-xs text-muted-foreground">{pages.length ? "No pages match your search." : "No pages found."}</p>
               ) : (
-                groups.map(({ category, items }) => {
-                  const open = !collapsed.has(category) || query.trim() !== "";
-                  const canCreate = categories.includes(category);
+                groups.map(({ group, items }) => {
+                  const open = !collapsed.has(group) || query.trim() !== "";
                   return (
-                    <div key={category} className="mb-1">
+                    <div key={group} className="mb-1">
                       <div className="group flex items-center rounded-md hover:bg-muted">
                         <button
-                          onClick={() => toggleGroup(category)}
-                          className="flex min-w-0 flex-1 items-center gap-1.5 px-2 py-1.5 text-left text-2xs font-semibold uppercase tracking-widest text-muted-foreground"
+                          onClick={() => toggleGroup(group)}
+                          className="flex min-w-0 flex-1 items-center gap-1.5 px-2 py-1.5 text-left text-2xs font-semibold tracking-widest text-muted-foreground"
+                          title={group}
                         >
-                          {open ? <TbChevronDown size={13} /> : <TbChevronRight size={13} />}
-                          <span className="truncate">{categoryLabel(category)}</span>
-                          <span className="ml-auto font-normal normal-case tracking-normal">{items.length}</span>
+                          {open ? <TbChevronDown size={13} className="shrink-0" /> : <TbChevronRight size={13} className="shrink-0" />}
+                          <span className="truncate">{group}</span>
+                          <span className="ml-auto shrink-0 font-normal tracking-normal">{items.length}</span>
                         </button>
-                        {canCreate && (
-                          <button
-                            onClick={() => createPage(category)}
-                            className="mr-1 rounded p-1 text-muted-foreground hover:bg-background hover:text-primary"
-                            title={`New page in ${categoryLabel(category)}`}
-                          >
-                            <TbPlus size={14} />
-                          </button>
-                        )}
+                        <button
+                          onClick={() => createPage(group)}
+                          className="mr-1 shrink-0 rounded p-1 text-muted-foreground hover:bg-background hover:text-primary"
+                          title={`New page in ${group}`}
+                        >
+                          <TbPlus size={14} />
+                        </button>
                       </div>
                       {open && items.length === 0 && (
                         <p className="py-1.5 pl-7 pr-2 text-xs text-muted-foreground">No pages yet.</p>
@@ -262,7 +254,7 @@ export function PageImageLibrary({ kind, title }: { kind: PageKind; title: strin
             ) : (
               <div className="flex h-full flex-col items-center justify-center gap-2 p-8 text-center text-sm text-muted-foreground">
                 <TbFolder size={32} className="text-muted-foreground/60" />
-                Pick a page on the left to see its section folders, or use + next to a category to add a page.
+                Pick a page on the left to see its section folders, or use + next to a group to add a page.
               </div>
             )}
           </section>
@@ -361,7 +353,7 @@ function PageFolderView({
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div className="min-w-0">
           <p className="text-xs text-muted-foreground">
-            {categoryLabel(page.category)} / <span className="font-mono">{page.slug}</span>
+            {page.group} / <span className="font-mono">{page.slug}</span>
           </p>
           <h2 className="flex items-center gap-2 text-lg font-semibold tracking-tight text-foreground">
             {page.nav} {page.custom && <CustomBadge />}

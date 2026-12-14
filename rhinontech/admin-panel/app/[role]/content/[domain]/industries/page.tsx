@@ -4,5 +4,5 @@ import { PageImageLibrary } from "@/components/Admin/Content/PageImages/PageImag
 
 export default function ContentIndustriesPage() {
   // return <IndustriesManager />;
-  return <PageImageLibrary kind="industry" title="Industries" />;
+  return <PageImageLibrary screen="industries" title="Industries" />;
 }

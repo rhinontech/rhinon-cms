@@ -14,7 +14,7 @@
  *
  * S3 layout (public `content/` prefix, namespaced per workspace like every other upload):
  *   content/<orgId>/labs-pages/<category>/<slug>/<section>/<name>-<id>.webp   image
- *   content/<orgId>/labs-pages/<category>/<slug>/.page-<kind>                 created page
+ *   content/<orgId>/labs-pages/<category>/<slug>/.page.<screen>.<group>       created page
  *   content/<orgId>/labs-pages/<category>/<slug>/<section>/.folder            created section
  */
 import fs from "fs";
@@ -26,6 +26,59 @@ import { deleteObject, listObjects, publicUrl, uploadFixedObject, type StoredObj
 
 export type LabsPageKind = "service" | "solution" | "industry";
 
+/** Admin screens, one per section of the website, each holding the pages that section shows. */
+export type LibraryScreen = "services" | "solutions" | "industries" | "ai-platforms" | "hire-developers" | "technologies";
+
+interface ScreenConfig {
+  /** Folder (S3 path segment) for pages created on this screen. */
+  category: string;
+  /** Groups in the order the site lists them (the JSON files' menuGroup). */
+  groups: string[];
+  /** Which JSON pages belong to this screen. */
+  has: (page: { type: LabsPageKind; category: string; menuGroup: string }) => boolean;
+}
+
+const isHealthcareIndustry = (p: { category: string; menuGroup: string }) => p.category === "healthcare" && p.menuGroup === "HEALTHCARE";
+
+/**
+ * Mirrors the site: Services, AI Solutions and Industries are its mega-menus (lib/navMenus.ts in
+ * rhinonlabs-v2: healthcare pages grouped "HEALTHCARE" sit under Industries, the rest under AI
+ * Solutions); AI Platforms, Hire Developers and Technologies are its directory hubs.
+ */
+export const SCREENS: Record<LibraryScreen, ScreenConfig> = {
+  services: {
+    category: "services",
+    groups: ["AI DEVELOPMENT", "PRODUCT ENGINEERING", "AI, INTERNAL SYSTEMS & SUPPORT", "CATEGORY LANDING PAGES"],
+    has: (p) => p.type === "service",
+  },
+  solutions: {
+    category: "solutions",
+    groups: ["BUSINESS AUTOMATION", "PRODUCT TYPES", "HEALTHCARE & REGULATED", "HR & OPERATIONS", "REGIONAL (FOOTER ONLY)"],
+    has: (p) => p.type === "solution" && ["solutions", "ai-ml", "healthcare", "regional"].includes(p.category) && !isHealthcareIndustry(p),
+  },
+  industries: {
+    category: "industries",
+    groups: ["HEALTHCARE", "COMMERCE & OPERATIONS", "FINANCE & CONSUMER"],
+    has: (p) => p.type === "industry" || isHealthcareIndustry(p),
+  },
+  "ai-platforms": {
+    category: "ai-platforms",
+    groups: ["AI MODELS", "FRAMEWORKS & AGENTS", "DATA & INFRASTRUCTURE"],
+    has: (p) => p.category === "ai-platforms",
+  },
+  "hire-developers": {
+    category: "hire-developers",
+    groups: ["BACKEND", "FRONTEND", "MOBILE & ECOMMERCE", "TEAMS & AI"],
+    has: (p) => p.category === "hire-developers",
+  },
+  technologies: {
+    category: "technologies",
+    groups: ["TECHNOLOGIES"],
+    has: (p) => p.category === "technologies",
+  },
+};
+export const LIBRARY_SCREENS = Object.keys(SCREENS) as LibraryScreen[];
+
 export interface PageSection {
   key: string;
   label: string;
@@ -34,8 +87,11 @@ export interface PageSection {
 }
 
 export interface PageFolder {
-  kind: LabsPageKind;
-  /** Folder the page lives under: its category, or "industries" for industry pages. */
+  /** Admin screen (site section) the page is listed under. */
+  screen: LibraryScreen;
+  /** Group within the screen: the JSON file's menuGroup, as the site names it. */
+  group: string;
+  /** Folder the page lives under in S3: its category, or "industries" for industry pages. */
   category: string;
   slug: string;
   nav: string;
@@ -69,13 +125,6 @@ const CONTENT_DIRS = [
   path.resolve(__dirname, "../../src/config/labsPages/content"),
 ];
 
-/** Categories each admin screen files pages under (where a new page may be created). */
-export const KIND_CATEGORIES: Record<LabsPageKind, string[]> = {
-  service: ["services", "ai-ml"],
-  solution: ["solutions", "healthcare", "ai-ml", "ai-platforms", "hire-developers", "technologies", "regional"],
-  industry: ["industries"],
-};
-
 /** Section folders, in the order the page template renders them. */
 const SECTIONS: PageSection[] = [
   { key: "seo", label: "SEO & social image" },
@@ -98,7 +147,8 @@ const SECTIONS: PageSection[] = [
 /** Every page gets these folders even when its JSON has no such key yet. */
 const ALWAYS = new Set(["seo", "hero"]);
 
-const PAGE_MARKER = /^\.page-(service|solution|industry)$/;
+/** `.page.<screen>.<group as folder name>`, e.g. `.page.services.product-engineering`. */
+const PAGE_MARKER = /^\.page\.([a-z-]+)\.([a-z0-9-]+)$/;
 const SECTION_MARKER = ".folder";
 const isMarker = (name: string) => name.startsWith(".");
 
@@ -134,9 +184,14 @@ function jsonPages(): Omit<PageFolder, "imageCount">[] {
       const page = JSON.parse(fs.readFileSync(path.join(full, file), "utf8")) as Record<string, unknown>;
       if (typeof page.slug !== "string") continue;
       const type = page.type as LabsPageKind;
+      const category = type === "industry" ? "industries" : String(page.category);
+      const group = typeof page.menuGroup === "string" && page.menuGroup.trim() ? page.menuGroup.trim() : "MORE";
+      const screen = LIBRARY_SCREENS.find((s) => SCREENS[s].has({ type, category, menuGroup: group }));
+      if (!screen) continue;
       pages.push({
-        kind: type,
-        category: type === "industry" ? "industries" : String(page.category),
+        screen,
+        group,
+        category,
         slug: page.slug,
         nav: typeof page.nav === "string" ? page.nav : page.slug,
         sections: SECTIONS.filter((s) => ALWAYS.has(s.key) || page[s.key] !== undefined),
@@ -164,7 +219,7 @@ const toImage = (o: StoredObject): PageImage => ({
  * Every page folder (JSON pages + created pages) with its sections (JSON sections + created
  * ones) and image count, from one S3 listing of the library.
  */
-export async function listPageFolders(kind?: LabsPageKind): Promise<PageFolder[]> {
+export async function listPageFolders(screen?: LibraryScreen): Promise<PageFolder[]> {
   const root = rootPrefix();
   const createdPages: Omit<PageFolder, "imageCount">[] = [];
   const extraSections = new Map<string, Set<string>>();
@@ -177,7 +232,11 @@ export async function listPageFolders(kind?: LabsPageKind): Promise<PageFolder[]
     const id = pageId(category, slug);
     if (parts.length === 3) {
       const marker = PAGE_MARKER.exec(parts[2]);
-      if (marker) createdPages.push({ kind: marker[1] as LabsPageKind, category, slug, nav: humanize(slug), sections: [], custom: true });
+      const markerScreen = marker?.[1] as LibraryScreen | undefined;
+      if (markerScreen && SCREENS[markerScreen]) {
+        const group = SCREENS[markerScreen].groups.find((g) => toFolderName(g) === marker![2]) ?? marker![2].replace(/-/g, " ").toUpperCase();
+        createdPages.push({ screen: markerScreen, group, category, slug, nav: humanize(slug), sections: [], custom: true });
+      }
     } else if (parts.length === 4 && parts[2]) {
       if (!extraSections.has(id)) extraSections.set(id, new Set());
       extraSections.get(id)!.add(parts[2]);
@@ -190,7 +249,7 @@ export async function listPageFolders(kind?: LabsPageKind): Promise<PageFolder[]
   const all = [...fromJson, ...createdPages.filter((p) => !known.has(pageId(p.category, p.slug)))];
 
   return all
-    .filter((p) => !kind || p.kind === kind)
+    .filter((p) => !screen || p.screen === screen)
     .map((p) => {
       const id = pageId(p.category, p.slug);
       const have = new Set(p.sections.map((s) => s.key));
@@ -258,13 +317,24 @@ export async function uploadPageImages(
 }
 
 /** Creates an empty page folder in a category of the given screen. */
-export async function createPageFolder(kind: LabsPageKind, category: string, name: string): Promise<PageFolder> {
-  if (!KIND_CATEGORIES[kind].includes(category)) throw new FolderError(400, "Unknown category");
+export async function createPageFolder(screen: LibraryScreen, group: string, name: string): Promise<PageFolder> {
+  const pages = await listPageFolders();
+  if (!screenGroups(screen, pages).includes(group)) throw new FolderError(400, "Unknown group");
   const slug = toFolderName(name);
   if (!slug) throw new FolderError(400, "Give the page a name with letters or numbers");
-  if (await findFolder(category, slug)) throw new FolderError(409, `A page named "${slug}" already exists in this category`);
-  await uploadFixedObject(`${rootPrefix()}${category}/${slug}/.page-${kind}`, Buffer.alloc(0), "application/x-directory");
-  return { kind, category, slug, nav: humanize(slug), sections: [], custom: true, imageCount: 0 };
+  const { category } = SCREENS[screen];
+  if (pages.some((p) => p.category === category && p.slug === slug)) {
+    throw new FolderError(409, `A page named "${slug}" already exists`);
+  }
+  await uploadFixedObject(`${rootPrefix()}${category}/${slug}/.page.${screen}.${toFolderName(group)}`, Buffer.alloc(0), "application/x-directory");
+  return { screen, group, category, slug, nav: humanize(slug), sections: [], custom: true, imageCount: 0 };
+}
+
+/** A screen's groups: the site's order first, then any other menuGroup its pages use. */
+export function screenGroups(screen: LibraryScreen, pages: PageFolder[]): string[] {
+  const known = SCREENS[screen].groups;
+  const extra = [...new Set(pages.filter((p) => p.screen === screen).map((p) => p.group))].filter((g) => !known.includes(g)).sort();
+  return [...known, ...extra];
 }
 
 /** Creates an empty section folder inside any page (JSON or created). */

@@ -4,5 +4,5 @@ import { PageImageLibrary } from "@/components/Admin/Content/PageImages/PageImag
 
 export default function ContentSolutionsPage() {
   // return <SolutionsManager />;
-  return <PageImageLibrary kind="solution" title="Solutions" />;
+  return <PageImageLibrary screen="solutions" title="AI Solutions" />;
 }
