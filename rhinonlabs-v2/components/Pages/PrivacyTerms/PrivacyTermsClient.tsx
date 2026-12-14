@@ -105,12 +105,12 @@ export default function PrivacyTermsClient() {
           const Icon = section.icon;
           return (
             <section key={section.id} id={section.id} className="scroll-mt-28 space-y-8">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center shrink-0">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <div className="space-y-1.5">
-                  <EyebrowPill>{section.eyebrow}</EyebrowPill>
+              <div className="space-y-2.5">
+                <EyebrowPill>{section.eyebrow}</EyebrowPill>
+                <div className="flex items-center gap-3.5">
+                  <div className="w-11 h-11 rounded-2xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center shrink-0">
+                    <Icon className="w-5 h-5" />
+                  </div>
                   <ScrollRevealText
                     text={section.title}
                     className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"

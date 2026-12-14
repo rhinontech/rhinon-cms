@@ -429,8 +429,8 @@ export default async function HealthcareLandingPage() {
       {/* CTA */}
       <section id="contact" className="px-5 sm:px-6 lg:px-8 pb-20 sm:pb-28">
         <div className="mx-auto max-w-7xl">
-          <ScrollPanel tone="gradient" className="relative px-7 py-12 sm:px-14 sm:py-16">
-            <div className="max-w-3xl relative z-10">
+          <ScrollPanel tone="gradient" className="relative !px-8 py-12 sm:!px-14 sm:py-16">
+            <div className="max-w-3xl relative z-10 pl-4 sm:pl-6">
               <EyebrowPill tone="dark" className="mb-4">SHOW US THE WORKFLOW</EyebrowPill>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-white">
                 Tell us what your healthcare product needs next.

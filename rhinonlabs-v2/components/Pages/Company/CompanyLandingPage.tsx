@@ -819,9 +819,9 @@ export default function CompanyLandingPage({ pageKey }: { pageKey: keyof typeof 
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <ScrollPanel
             tone="gradient"
-            className="rounded-3xl p-8 sm:p-14 text-white shadow-[0_32px_90px_-42px_rgba(28,43,255,0.55)]"
+            className="rounded-3xl !px-8 py-8 sm:!px-14 sm:py-14 text-white shadow-[0_32px_90px_-42px_rgba(28,43,255,0.55)]"
           >
-            <div className="max-w-3xl space-y-5">
+            <div className="max-w-3xl space-y-5 pl-4 sm:pl-6">
               <EyebrowPill tone="dark">RhinonLabs · Product Engineering</EyebrowPill>
               <h2 className="font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.035em] leading-[1.06] text-white">
                 Let’s make the next move{' '}

@@ -392,8 +392,8 @@ export default function ServicesLanding({ caseStudies }: { caseStudies: CaseStud
       {/* Conversion Banner */}
       <section id="contact" className="px-5 sm:px-6 lg:px-8 pb-20 sm:pb-28">
         <div className="mx-auto max-w-7xl">
-          <ScrollPanel tone="gradient" className="px-7 py-12 sm:px-14 sm:py-16">
-            <div className="max-w-3xl">
+          <ScrollPanel tone="gradient" className="!px-8 py-12 sm:!px-14 sm:py-16">
+            <div className="max-w-3xl pl-4 sm:pl-6">
               <EyebrowPill tone="dark" className="mb-4">
                 LET&apos;S TALK ABOUT YOUR PROJECT
               </EyebrowPill>
