@@ -1,0 +1,333 @@
+{
+  "n": 30,
+  "type": "service",
+  "category": "services",
+  "slug": "qa-services",
+  "nav": "QA Services",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "QA Testing Services | Rhinon Labs",
+    "metaDesc": "Manual and automated QA for web, mobile and APIs: Playwright suites, device testing and regression gates in CI, for startups and SaaS teams shipping weekly."
+  },
+  "hero": {
+    "title": "Software Testing Company for Teams That Release Every Week",
+    "intro": "We write the test plan, the Playwright and Appium test suites, and the check that blocks a bad merge. Our api testing services cover every endpoint your frontend and partners call. You get bugs filed with steps, logs and a screen recording, not a vague list.",
+    "ctaLabel": "Plan My Test Coverage",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Risk-ranked test plans",
+        "text": "We start with the flows that lose money when they break: signup, checkout, billing and data export."
+      },
+      {
+        "title": "Suites that live in your repo",
+        "text": "Tests run in your GitHub Actions or GitLab pipeline, so a failing check stops the merge, not a release call."
+      },
+      {
+        "title": "Readable bug reports",
+        "text": "Each defect carries the build number, device, console output and a short video so a developer can reproduce it in minutes."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A written test strategy. Automated end-to-end and API tests in your repository. A manual pass before each release. A bug board your developers already use."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups and SaaS teams with no tester, or one tester buried under regression runs. Also qa services for startups that need coverage before a funding demo or an enterprise pilot."
+    },
+    {
+      "title": "Timeline",
+      "text": "A smoke suite on your key paths usually runs in CI within the first two weeks. Wider coverage grows sprint by sprint after that."
+    },
+    {
+      "title": "Team",
+      "text": "A QA engineer who writes code, with a lead who reviews the test strategy, flaky tests and the release checklist."
+    },
+    {
+      "title": "Ownership",
+      "text": "Every test, fixture, page object and CI workflow sits in your repository. It stays yours if we part ways."
+    },
+    {
+      "title": "Tooling",
+      "text": "Playwright or Cypress for web. Appium or Detox for mobile. Postman and k6 for APIs and load. Results post to Slack or your PR checks."
+    }
+  ],
+  "overview": {
+    "title": "Manual and Automated Testing Services, Split by What Each Is Good At",
+    "paragraphs": [
+      "Automation is cheap to rerun and bad at noticing that a button looks wrong. Manual exploratory testing finds odd states, confusing copy and broken layouts, but it is slow to repeat. We automate the repeatable checks: login, role permissions, form validation, payment webhooks, CSV imports. A person then spends the release window probing new features, edge data and the screens that changed this sprint.",
+      "The suite is only useful if the team trusts it. We quarantine flaky tests the day they appear, seed test data through API calls instead of clicking through the UI, and keep each spec short enough to read in one sitting. When a check fails, the report shows the trace, the network calls and the screenshot at the failing step.",
+      "Automation is cheap to rerun and bad at noticing that a button looks wrong. Manual exploratory testing finds odd states and confusing copy but cannot recheck two hundred flows every Thursday. Without a plan, weekly releases slow down while someone clicks through a spreadsheet. We set up regression automation on the flows that earn revenue, add exploratory sessions for new features, wire both into CI and report defects with steps and screenshots. You get a pass or fail view before each release."
+    ],
+    "callout": {
+      "title": "Weekly releases ending in regressions?",
+      "text": "Book a call and list your five most important user flows.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How a QA Engagement Starts",
+    "steps": [
+      {
+        "title": "Map the risk",
+        "text": "We walk your product with you and list the flows where a defect would cost revenue, data or trust."
+      },
+      {
+        "title": "Stand up the test rig",
+        "text": "Test runner, seeded environments and CI job go in first, with a handful of smoke tests on the riskiest paths."
+      },
+      {
+        "title": "Grow coverage per sprint",
+        "text": "Each sprint adds tests for new stories and for any bug that reached staging, so it cannot come back quietly."
+      },
+      {
+        "title": "Release sign-off",
+        "text": "Before each release we run the full regression, an exploratory pass on changed screens, and send a short go or no-go note."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which flow broke last month and we will show you the test that would have caught it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Mobile App Testing Services and the Rest of the QA Stack",
+    "items": [
+      {
+        "title": "Test Automation Services for Web Apps",
+        "text": "Playwright or Cypress suites with page objects, API-seeded fixtures and parallel runs in CI. We tag tests by feature so a pull request runs only what it touches, and nightly jobs run everything."
+      },
+      {
+        "title": "Mobile Device and OS Coverage",
+        "text": "We test iOS and Android builds on real devices through BrowserStack or a local device shelf, covering push permissions, deep links, offline mode and app store review traps. Detox suits React Native apps, Appium covers native and Flutter."
+      },
+      {
+        "title": "API Contract and Load Checks",
+        "text": "Postman collections and schema tests confirm status codes, payload shapes and auth rules on every endpoint. k6 scripts show how your slowest queries behave when traffic doubles."
+      },
+      {
+        "title": "A QA Outsourcing Company That Joins Your Standups",
+        "text": "Our tester works inside your Jira or Linear board, attends sprint planning and writes acceptance criteria with your product owner. You are not handing work over a wall to a separate vendor queue."
+      },
+      {
+        "title": "Software QA Services Cost and How It Is Set",
+        "text": "Cost depends on platforms in scope, how much legacy coverage exists and how often you release. A dedicated tester starts from $23 per hour; a fixed-scope suite build is quoted after we read the product."
+      },
+      {
+        "title": "Accessibility and Visual Regression",
+        "text": "axe-core scans catch missing labels and contrast problems, and Percy or Playwright screenshots flag layout shifts between builds before a customer reports them."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What a Bug List Should Look Like",
+    "items": [
+      {
+        "title": "Engineers who read code",
+        "text": "Our testers read your diffs, so they test what actually changed rather than rerunning a static checklist."
+      },
+      {
+        "title": "Flaky tests are fixed, not retried",
+        "text": "A test that passes on retry gets quarantined and repaired, because a suite people ignore is worse than none."
+      },
+      {
+        "title": "Data setup through APIs",
+        "text": "Fixtures are created by API calls and torn down after each run, so tests do not depend on a shared staging account."
+      },
+      {
+        "title": "Bugs written for developers",
+        "text": "Each ticket has build, environment, steps, expected and actual result, and the trace file attached."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Walk the product, read recent incidents and list the release cadence and environments.",
+      "deliverable": "Risk map of critical user flows"
+    },
+    {
+      "title": "Strategy",
+      "text": "Decide what to automate, what stays manual and which tools fit your stack.",
+      "deliverable": "Written test strategy"
+    },
+    {
+      "title": "Setup",
+      "text": "Install the runner, seed data scripts and the CI job with smoke tests.",
+      "deliverable": "Green smoke suite in CI"
+    },
+    {
+      "title": "Coverage",
+      "text": "Add regression, API and device tests sprint by sprint.",
+      "deliverable": "Coverage report per feature"
+    },
+    {
+      "title": "Release",
+      "text": "Full regression plus exploratory pass before each production push.",
+      "deliverable": "Go or no-go release note"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Playwright"
+    },
+    {
+      "name": "Cypress"
+    },
+    {
+      "name": "Appium"
+    },
+    {
+      "name": "Detox"
+    },
+    {
+      "name": "Postman"
+    },
+    {
+      "name": "k6"
+    },
+    {
+      "name": "BrowserStack"
+    },
+    {
+      "name": "axe-core"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "Jira"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "What Drives the Price of QA",
+    "range": "",
+    "intro": "We quote after seeing the product, because the same feature list can need very different test effort.",
+    "paragraphs": [
+      "Most teams start with a dedicated tester on an hourly basis and move to a fixed-scope suite build once the critical paths are known. The discovery work is credited if you go ahead with a build."
+    ],
+    "factors": [
+      {
+        "title": "Platforms",
+        "text": "Web only is lighter than web plus iOS plus Android with separate device matrices."
+      },
+      {
+        "title": "Existing coverage",
+        "text": "Starting from zero tests takes longer than extending a suite that already runs."
+      },
+      {
+        "title": "Release frequency",
+        "text": "Daily deploys need faster, more selective suites than a monthly release train."
+      },
+      {
+        "title": "Integrations",
+        "text": "Payment gateways, SSO and third-party webhooks need sandboxes and mocked failure cases."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need automation from day one?",
+      "a": "No. If your UI changes every week, start with a small smoke suite and manual passes, then automate flows once they settle."
+    },
+    {
+      "q": "Can you work with our existing Cypress tests?",
+      "a": "Yes. We fix the flaky ones first, then extend the suite in the same framework unless there is a clear reason to switch."
+    },
+    {
+      "q": "How do you handle test data with real customer records?",
+      "a": "We do not test on production data. We build seed scripts and anonymized fixtures so staging never holds real personal records."
+    },
+    {
+      "q": "Who decides whether a release goes out?",
+      "a": "You do. We give a written go or no-go note listing open defects by severity, and your team makes the call."
+    },
+    {
+      "q": "Can a tester cover our US hours?",
+      "a": "Yes. Our testers overlap with US and UK working hours, so release checks happen while your developers are online."
+    }
+  ],
+  "relatedSlugs": [
+    "app-maintenance",
+    "devops-consulting-services",
+    "api-integration"
+  ],
+  "finalCta": {
+    "title": "Stop Finding Bugs in Production",
+    "text": "Share your staging URL and release schedule. We will come back with a risk map and the first tests we would write.",
+    "bullets": [
+      "Smoke suite in your CI early on",
+      "Tests and pipelines stay in your repo",
+      "Testers overlapping US and UK hours"
+    ]
+  },
+  "matrix": {
+    "title": "Ad hoc testing vs an engineered QA process",
+    "intro": "This compares testing before launch by whoever is free with a planned QA process.",
+    "columns": [
+      "On",
+      "Developers testing their own work",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hidden cost in developer hours and escaped bugs",
+        "Fixed price for setup, then a clear monthly scope"
+      ],
+      [
+        "Coverage",
+        "Whatever someone remembers",
+        "Regression suite on revenue-critical flows"
+      ],
+      [
+        "New features",
+        "Quick click-through",
+        "Exploratory sessions with written findings"
+      ],
+      [
+        "Release signal",
+        "Gut feeling",
+        "Pass or fail report in CI before each release"
+      ],
+      [
+        "Bug reports",
+        "One-line messages",
+        "Steps, screenshots and environment included"
+      ],
+      [
+        "Devices",
+        "The team's own laptops",
+        "Browser and device matrix agreed up front"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "QA assessment",
+      "text": "A short audit of your tests, releases and bugs, ending in a plan and fixed estimate.",
+      "bestFor": "Teams without a test strategy",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price QA setup",
+      "text": "Automation suite, CI wiring and test plan delivered in milestones.",
+      "bestFor": "Products with weekly releases",
+      "featured": true
+    },
+    {
+      "title": "Dedicated QA engineers",
+      "text": "Testers from $23 per hour for exploratory and regression work.",
+      "bestFor": "Teams shipping features every sprint",
+      "featured": false
+    }
+  ]
+}

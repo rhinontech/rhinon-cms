@@ -10,6 +10,7 @@ import eventsRouter from "./events";
 import servicePagesRouter from "./servicePages";
 import solutionsRouter from "./solutions";
 import industriesRouter from "./industries";
+import pageImagesRouter from "./pageImages";
 import { generateBlogDraft, readTimeFor, RHINONTECH_BRAND, RHINONLABS_BRAND, type LinkTarget } from "../services/blogGenerator";
 import { generateBlogImage } from "../services/aiImage";
 import { pingIndexNow } from "../services/indexNow";
@@ -80,6 +81,9 @@ router.use(authenticate);
 // workspace. Sites/Blog stay tenant-scoped so the data model needs no special
 // case, but only the platform org can reach the admin CRUD.
 router.use(requirePlatformOrg);
+
+// Image library for the Rhinon Labs pages (pages themselves are JSON in rhinonlabs-v2).
+router.use("/page-images", pageImagesRouter);
 
 // GET /content/sites — the workspace's publishing brands. A tenant normally has
 // exactly one, so the admin UI hides the picker when this returns a single row.

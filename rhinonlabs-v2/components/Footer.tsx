@@ -41,10 +41,10 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
                   Validate your roadmap in a Discovery Workshop
                 </a>
                 <a
-                  href="mailto:hello@rhinonlabs.com"
+                  href="mailto:info@rhinonlabs.com"
                   className="text-[#5B7BFF] hover:underline font-medium"
                 >
-                  hello@rhinonlabs.com
+                  info@rhinonlabs.com
                 </a>
               </div>
             </div>

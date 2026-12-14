@@ -1,0 +1,335 @@
+{
+  "n": 72,
+  "type": "industry",
+  "category": null,
+  "slug": "food-delivery-app-development",
+  "nav": "Food Delivery App Development",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Best Food Delivery App Development Company | Rhinon Labs",
+    "metaDesc": "Customer, rider and restaurant apps with live tracking, dispatch and payouts, for delivery startups and restaurant groups that want their own ordering channel."
+  },
+  "hero": {
+    "title": "On Demand Food Delivery App Development Company: Customer, Rider and Restaurant Apps",
+    "intro": "Food delivery is a 40-minute promise with three parties and one hot bag. We build the customer app, the rider app, the restaurant tablet screen and the dispatch logic that ties them together. Orders reach the kitchen at once. Riders arrive when the food is ready, not ten minutes before.",
+    "ctaLabel": "Plan My Delivery App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Three apps, one order",
+        "text": "Customer, rider and restaurant screens all read the same order state in real time."
+      },
+      {
+        "title": "Dispatch on prep time",
+        "text": "Riders are assigned based on when the kitchen says the food will be ready."
+      },
+      {
+        "title": "Payouts that reconcile",
+        "text": "Restaurant settlements and rider earnings are calculated from a ledger, with reports both can check."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "iOS and Android apps for customers and riders. You also get a restaurant order screen, an admin console for zones, fees and support, and the dispatch and payments backend."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Delivery startups launching in a city or niche. Also restaurant groups and cloud kitchens that want their own ordering channel, and grocery or pharmacy delivery operators."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first release for one city zone usually ships in 8 to 10 weeks. We build the rider app and restaurant screen alongside the customer app."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who owns dispatch and real-time design, two mobile engineers and a backend engineer. QA tests with real devices in the field."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, app store listings, payment accounts, map API keys and customer data are in your name from day one."
+    },
+    {
+      "title": "Real-time stack",
+      "text": "WebSockets for order status and background location for rider tracking. Google Maps Platform for routes and arrival times. FCM and APNs for push alerts."
+    }
+  ],
+  "overview": {
+    "title": "What the Best Food Delivery App Development Companies Get Right",
+    "paragraphs": [
+      "The best food delivery app development companies spend less time on the menu screen and more on timing. A customer forgives a plain design. They do not forgive cold food. The hard problem is coordinating three clocks: when the customer ordered, when the kitchen will finish, and when a rider can get there. Get that wrong and riders wait at the counter, or food waits on the pass.",
+      "So we design dispatch around prep time. The restaurant screen asks the kitchen to accept the order and confirm a ready time. Dispatch finds a rider whose travel time matches it, and reassigns if a rider goes idle. Customers see an ETA calculated from the real state of the order, not a fixed number.",
+      "The visible food delivery app features matter too, and we keep them tight: fast menu browsing with modifiers and add-ons, saved addresses with pin adjustment, reorder in two taps, live tracking, and in-app support that already knows which order the customer means. Food delivery app development cost depends on how many ordering channels you support, the dispatch rules and which payment and menu systems you connect.",
+      "A delivery order touches four screens at once: the customer's tracker, the restaurant tablet, the rider app and the dispatcher dashboard. When one lags, the food goes cold. We build the live order state machine first: placed, accepted, preparing, picked up, delivered, with timeouts and reassignments at each step. Then dispatch logic, payments with refunds, and rider payouts, all on one backend that handles lunch rush without a queue behind it."
+    ],
+    "callout": {
+      "title": "Order flow breaking at peak?",
+      "text": "Book a call and we will walk through where an order stalls today.",
+      "cta": "Trace My Orders"
+    }
+  },
+  "workflow": {
+    "title": "The Life of an Order",
+    "steps": [
+      {
+        "title": "Order",
+        "text": "The customer pays, and the order appears on the restaurant screen with a sound alert."
+      },
+      {
+        "title": "Accept and prep",
+        "text": "The kitchen accepts and sets a ready time, which the customer sees as an ETA."
+      },
+      {
+        "title": "Assign and pick up",
+        "text": "Dispatch assigns a nearby rider timed to the ready time, and the rider confirms pickup."
+      },
+      {
+        "title": "Deliver and settle",
+        "text": "The rider delivers with a photo or OTP, and the order posts to restaurant and rider ledgers."
+      }
+    ],
+    "banner": {
+      "text": "Tell us your launch city, zone size and restaurant count. We will work out what the first release needs.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What You Get From an Online Food Delivery App Development Company",
+    "items": [
+      {
+        "title": "Food Delivery App Development Services for All Three Sides",
+        "text": "Customer app, rider app and restaurant screen built together in React Native, sharing one order model. You avoid three separate projects that disagree about order status."
+      },
+      {
+        "title": "Custom Food Delivery App Development for Restaurant Groups",
+        "text": "A branded ordering app for your own outlets, connected to your POS where it has an API, so you keep the customer relationship and avoid aggregator commissions on direct orders."
+      },
+      {
+        "title": "Food Delivery App for Startups Launching One Zone",
+        "text": "A lean launch for a single delivery zone with fixed fees, manual restaurant onboarding and simple dispatch. You test demand and unit economics before building surge pricing or batching."
+      },
+      {
+        "title": "Dispatch and Rider Management",
+        "text": "Auto-assignment by distance and ready time, order batching where it makes sense, rider shifts and availability, and live maps for your ops team."
+      },
+      {
+        "title": "Restaurant Onboarding and Menus",
+        "text": "Menu import, modifiers, item availability toggles, opening hours and pause buttons for busy periods, plus settlement statements restaurants can download."
+      },
+      {
+        "title": "Support and Refund Tools",
+        "text": "An admin console where support sees the full order timeline, issues partial refunds or credits, and flags repeat issues. Refunds above your threshold need a supervisor."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Makes Delivery Apps Late or Cold",
+    "items": [
+      {
+        "title": "Timing-first dispatch",
+        "text": "Assignment is driven by kitchen ready time, which is where most delivery delays come from."
+      },
+      {
+        "title": "Field-tested rider app",
+        "text": "We test background location, battery drain and poor signal on mid-range Android phones."
+      },
+      {
+        "title": "Ledger-backed payouts",
+        "text": "Every fee, commission, tip and refund is a ledger entry, so settlements can be explained."
+      },
+      {
+        "title": "Launch small",
+        "text": "We scope for one zone first and design the data model so more zones do not need a rewrite."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map your zone, restaurants, fees, rider model and payments in a 2 or 4 week workshop.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "We design the three apps and the admin console, then test flows with a few restaurants and riders.",
+      "deliverable": "Clickable prototypes"
+    },
+    {
+      "title": "Build",
+      "text": "We build in two-week cycles with weekly demos and simulated orders on staging.",
+      "deliverable": "Staging apps and order simulator"
+    },
+    {
+      "title": "Field test",
+      "text": "We run test orders in your zone with real restaurants and riders before public launch.",
+      "deliverable": "Field test report and fixes"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We launch, watch order timing and failure data, and ship improvements.",
+      "deliverable": "Ops dashboard and release plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL with PostGIS"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Google Maps Platform"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Razorpay"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Restaurant groups",
+    "Cloud kitchens",
+    "Grocery and convenience",
+    "Pharmacy delivery"
+  ],
+  "pricing": {
+    "title": "What Drives Food Delivery App Development Cost",
+    "range": "",
+    "intro": "Food delivery app development cost depends mostly on dispatch complexity and how many sides you build at launch.",
+    "paragraphs": [
+      "A single-brand ordering app using third-party delivery is the smallest build. A full three-sided platform with your own riders, auto-dispatch, live tracking and restaurant settlements is larger. Batching, surge pricing, scheduled orders and multiple cities add more. We quote a fixed price after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Own riders or third-party",
+        "text": "Running your own fleet means a rider app, dispatch and payouts."
+      },
+      {
+        "title": "Dispatch logic",
+        "text": "Nearest-rider assignment is simple. Batching and ready-time matching take more work."
+      },
+      {
+        "title": "POS integrations",
+        "text": "Each POS integration has its own API, menu format and testing."
+      },
+      {
+        "title": "Payments model",
+        "text": "Split settlements, tips, wallets and cash on delivery each add ledger rules."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should a restaurant group build its own app or stay on aggregators?",
+      "a": "Usually both. Aggregators bring new customers, and your own app keeps repeat customers without commission. Your own app pays off when enough of your orders are repeat orders."
+    },
+    {
+      "q": "Can we use third-party riders instead of our own?",
+      "a": "Yes. We can integrate delivery partners' APIs where available, which removes the rider app and dispatch from the first release."
+    },
+    {
+      "q": "How do you keep rider location tracking from draining batteries?",
+      "a": "We adjust location frequency by order state, track precisely only during active deliveries, and test on mid-range devices."
+    },
+    {
+      "q": "Do you support cash on delivery?",
+      "a": "Yes. Cash is recorded against the rider's ledger and reconciled at the end of each shift."
+    },
+    {
+      "q": "Which food delivery app features should we launch with?",
+      "a": "Menu browsing, cart, payments, live order status, tracking, reorder and in-app support. Loyalty, scheduled orders and group ordering can wait until you see real usage."
+    },
+    {
+      "q": "Do you integrate with POS systems?",
+      "a": "Yes, where the POS has an API, such as Square or Toast in the US. We check your POS in discovery."
+    }
+  ],
+  "relatedSlugs": [
+    "restaurant-management-software-development",
+    "marketplace-app-development",
+    "logistics-software-development",
+    "retail-ecommerce-app-development"
+  ],
+  "finalCta": {
+    "title": "Launch One Zone, With Food That Arrives Hot",
+    "text": "Bring your launch area, restaurant list and rider plan. We will scope the first release and the dispatch logic it needs.",
+    "bullets": [
+      "Customer, rider and restaurant apps built together",
+      "Dispatch timed to kitchen ready time",
+      "Apps, accounts and data in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Your own food delivery platform vs an aggregator",
+    "intro": "Who owns the customer and the margin.",
+    "columns": [
+      "On",
+      "Aggregator marketplace",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Commission",
+        "Percentage of every order",
+        "No per-order commission to a marketplace"
+      ],
+      [
+        "Customer data",
+        "Held by the marketplace",
+        "Your database, your marketing list"
+      ],
+      [
+        "Dispatch",
+        "Their rules, their riders",
+        "Dispatch logic tuned to your zones and fleet"
+      ],
+      [
+        "Branding",
+        "Listed among competitors",
+        "Your own app and brand throughout"
+      ],
+      [
+        "Reliability",
+        "Shared outages",
+        "Order state machine with timeouts and reassignment"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define roles, zones, payments and dispatch rules, ending with a fixed estimate.",
+      "bestFor": "Operators unsure which flows to build first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build customer, rider and restaurant apps and the dispatch dashboard to a fixed scope.",
+      "bestFor": "Restaurants and delivery startups with a defined first city.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who tune dispatch, add cities and support peak hours.",
+      "bestFor": "Teams expanding to new zones and features.",
+      "featured": false
+    }
+  ]
+}

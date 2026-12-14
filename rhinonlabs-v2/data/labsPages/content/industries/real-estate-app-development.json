@@ -1,0 +1,360 @@
+{
+  "n": 70,
+  "type": "industry",
+  "category": null,
+  "slug": "real-estate-app-development",
+  "nav": "Real Estate App Development",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Real Estate App Development Companies | Rhinon Labs",
+    "metaDesc": "Custom real estate CRMs, listing apps, site-visit scheduling and buyer portals for brokerages, developers and property managers. Portal and MLS integrations."
+  },
+  "hero": {
+    "title": "Real Estate CRM Platforms and Apps Built Around Your Listings",
+    "intro": "Leads arrive from five portals, WhatsApp and walk-ins. Half of them never get a second call. We build customer relationship management software for real estate. It captures every enquiry, ties it to the right unit or listing, and tells each agent who to call next. Then we add the buyer and agent apps on top.",
+    "ctaLabel": "Fix My Lead Follow-Up",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Every lead captured",
+        "text": "Portal leads, website forms, WhatsApp and call logs feed one pipeline within minutes."
+      },
+      {
+        "title": "Inventory-aware",
+        "text": "Leads link to real units or listings, with live availability, price and hold status."
+      },
+      {
+        "title": "Agent-first mobile",
+        "text": "Agents log site visits, notes and follow-ups from their phone between showings."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a CRM built around your inventory, agent and buyer mobile apps, portal and MLS links, and a sales dashboard for managers."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Brokerages, developers selling project inventory and property management companies. It suits teams that have outgrown generic CRMs."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused CRM with lead capture, a pipeline and an agent app usually ships in 6 to 10 weeks. Buyer portals and payment schedules follow in later phases."
+    },
+    {
+      "title": "Team",
+      "text": "You get a tech lead, full-stack and mobile engineers, a designer for agent and buyer screens, and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "The CRM code, lead data, WhatsApp Business account, app store listings and cloud accounts are yours."
+    },
+    {
+      "title": "Lead sources",
+      "text": "Zillow, Rightmove, Property Finder, 99acres and MagicBricks lead feeds where they offer APIs or email parsing, plus Meta lead forms, WhatsApp and IVR call logs."
+    }
+  ],
+  "overview": {
+    "title": "When a Real Estate CRM Program Is Worth Building",
+    "paragraphs": [
+      "Off-the-shelf tools work well until your sales process depends on inventory. A developer selling 400 units across three towers needs to know that the buyer on the phone was shown unit 1204, that it is on hold until Friday, and that the payment plan quoted was the pre-launch one. A generic real estate CRM program does not model towers, holds and payment schedules, so teams fall back to spreadsheets.",
+      "That is when proptech software development pays off. We model your actual objects: projects, towers or buildings, units, listings, holds, bookings, payment milestones and commissions. Leads attach to those objects from the first enquiry. Managers see which units get interest and which never get shown, and agents see a call list ordered by how recently each lead engaged.",
+      "If your process fits HubSpot or Salesforce with configuration, we will say so and set that up instead. Custom software makes sense when your inventory, channel partners or payment plans are the core of the sale.",
+      "Real estate teams lose leads in ordinary ways: a portal enquiry that reaches the wrong agent, a site visit double-booked, a buyer who asks for the brochure three times. A generic CRM does not know a listing is under offer or that a viewing needs a key from the developer's office. Our real estate app development builds CRMs and listing apps around your inventory: lead routing, site-visit scheduling, buyer portals with documents and brokerage reports."
+    ],
+    "callout": {
+      "title": "Leads slipping between agents?",
+      "text": "Book a call and we will go through your enquiry and viewing flow and show how a CRM could route them.",
+      "cta": "Map my lead flow"
+    }
+  },
+  "workflow": {
+    "title": "From Enquiry to Booking",
+    "steps": [
+      {
+        "title": "Capture",
+        "text": "A lead arrives from a portal, ad or WhatsApp and is matched to existing contacts to avoid duplicates."
+      },
+      {
+        "title": "Assign and follow up",
+        "text": "Round-robin or area-based assignment, with reminders if the agent has not called within your target time."
+      },
+      {
+        "title": "Site visit",
+        "text": "The agent books a visit, the buyer gets a confirmation, and notes and feedback are logged from the agent app."
+      },
+      {
+        "title": "Hold and book",
+        "text": "The agent requests a unit hold, a manager approves it, and the booking and payment schedule are generated."
+      }
+    ],
+    "banner": {
+      "text": "Bring your lead source list and your inventory sheet. We will show you how they connect in a custom CRM.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What We Build as a Real Estate App Development Company",
+    "items": [
+      {
+        "title": "Real Estate App Development Services for Brokerages",
+        "text": "Listing management, agent profiles, lead routing, commission tracking and a public listing site fed from the same database. MLS listings come in through the RESO Web API where your board provides it."
+      },
+      {
+        "title": "Real Estate Customer Relationship Management Software",
+        "text": "Pipeline, tasks, call and WhatsApp logs, duplicate detection and source attribution, built around units and listings instead of generic deals. Managers get conversion by source and by agent."
+      },
+      {
+        "title": "Mobile App Development for Real Estate Agents and Buyers",
+        "text": "An agent app for visits, notes and follow-ups, and a buyer app for saved listings, visit booking, documents and payment milestones. Both are built in React Native."
+      },
+      {
+        "title": "Developer Inventory and Booking",
+        "text": "Tower and floor plan views, unit availability, holds with expiry, cost sheets, booking forms and payment schedules with automated reminders."
+      },
+      {
+        "title": "Channel Partner Portals",
+        "text": "Brokers register leads, see protection windows, track bookings and view commission status, which cuts down disputes over who brought which buyer."
+      },
+      {
+        "title": "Property Management Tools",
+        "text": "Tenant onboarding, rent collection, maintenance requests with photos, vendor assignment and owner statements."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Half of Property Leads Never Get a Second Call",
+    "items": [
+      {
+        "title": "Inventory in the model",
+        "text": "Units, holds and payment plans are first-class records, not notes on a deal."
+      },
+      {
+        "title": "Honest build-or-buy advice",
+        "text": "If a configured off-the-shelf CRM fits, we tell you before quoting a custom build."
+      },
+      {
+        "title": "Approval gates on holds and discounts",
+        "text": "Unit holds, price changes and discounts above a threshold need manager approval, and every change is logged."
+      },
+      {
+        "title": "WhatsApp done properly",
+        "text": "We use the official WhatsApp Business Platform with approved templates and opt-in tracking."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map lead sources, inventory, approvals and payment plans with sales and finance.",
+      "deliverable": "Data model and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "We design manager, agent and buyer screens and test them with your agents.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "We build in two-week cycles with weekly demos and connect lead sources early.",
+      "deliverable": "Staging CRM receiving live test leads"
+    },
+    {
+      "title": "Migrate and train",
+      "text": "We import contacts, leads and inventory from spreadsheets or your old CRM and train each team.",
+      "deliverable": "Migration report and training guides"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We go live, monitor lead capture and assignment, and ship improvements.",
+      "deliverable": "Monthly usage and lead response report"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "WhatsApp Business Platform"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "RESO Web API"
+    },
+    {
+      "name": "Mapbox"
+    },
+    {
+      "name": "DocuSign"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Residential developers",
+    "Brokerages",
+    "Commercial leasing",
+    "Property management"
+  ],
+  "pricing": {
+    "title": "What a Custom Real Estate CRM Costs",
+    "range": "",
+    "intro": "The number of lead sources and how complex your inventory and payment plans are set the price.",
+    "paragraphs": [
+      "A brokerage CRM with lead capture, pipeline and an agent app is the smaller build. A developer platform with tower inventory, holds, cost sheets, payment schedules, a channel partner portal and a buyer app is larger and usually phased. We quote a fixed price per phase after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Lead sources",
+        "text": "Portals with APIs are simple. Email-only feeds need parsing and testing."
+      },
+      {
+        "title": "Inventory model",
+        "text": "Project inventory with holds and payment plans is more work than resale listings."
+      },
+      {
+        "title": "Apps",
+        "text": "Agent, buyer and partner apps are separate surfaces with their own flows."
+      },
+      {
+        "title": "Migration",
+        "text": "Years of leads in spreadsheets need cleanup and deduplication before import."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules Real Estate Software Should Respect",
+    "intro": "These rules apply to many of our real estate users. The scope for your project is agreed in writing.",
+    "rows": [
+      {
+        "rule": "RERA (India)",
+        "requirement": "Registered projects must show their RERA registration number in advertisements and marketing.",
+        "whatWeBuild": "Project records that require a RERA number and print it on listing pages, brochures and cost sheets."
+      },
+      {
+        "rule": "Fair Housing Act (US)",
+        "requirement": "Housing advertising may not state a preference or limitation based on protected characteristics.",
+        "whatWeBuild": "Listing templates and review steps for agent-written descriptions, with AI drafts checked before publishing."
+      },
+      {
+        "rule": "TCPA (US)",
+        "requirement": "Automated calls and texts to consumers generally need prior consent.",
+        "whatWeBuild": "Consent capture on lead forms, opt-out handling and consent records on each contact."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why not just use HubSpot or Salesforce?",
+      "a": "If your process fits them, you should. Custom software makes sense when units, holds, payment plans or channel partners are central and generic tools force workarounds."
+    },
+    {
+      "q": "Can you pull leads from property portals automatically?",
+      "a": "Usually yes, through the portal's API or by parsing its lead emails. We check each source in discovery."
+    },
+    {
+      "q": "Can buyers pay booking amounts in the app?",
+      "a": "Yes, through Stripe, Razorpay or your bank's gateway, with receipts and payment schedules tied to the unit."
+    },
+    {
+      "q": "Do you integrate with MLS?",
+      "a": "Yes, through the RESO Web API or the feed your board or vendor provides, subject to their access approval."
+    },
+    {
+      "q": "Can AI write listing descriptions?",
+      "a": "It can draft them from listing data and photos. An agent reviews each draft before it is published."
+    },
+    {
+      "q": "Will our agents actually use it?",
+      "a": "We test the agent app with your agents during design. If logging a visit takes more than a few taps, we redesign it."
+    }
+  ],
+  "relatedSlugs": [
+    "construction-software-development",
+    "interior-design-fitout",
+    "marketplace-app-development"
+  ],
+  "finalCta": {
+    "title": "Stop Losing Leads Between the Portal and the Site Visit",
+    "text": "Send us your lead sources and inventory sheet. We will show you what a CRM built around them looks like.",
+    "bullets": [
+      "Build-or-buy advice before any quote",
+      "Lead and inventory data in your name",
+      "Agent app tested with your agents"
+    ]
+  },
+  "matrix": {
+    "title": "Real Estate CRM: Generic CRM or Built Around Your Listings",
+    "intro": "A general CRM tracks contacts; a property business also tracks inventory, visits and documents.",
+    "columns": [
+      "On",
+      "Generic CRM subscription",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-seat fee plus add-ons for property features",
+        "Fixed price for the listing, lead and visit workflows"
+      ],
+      [
+        "Listings",
+        "Notes or custom fields on a contact",
+        "Inventory model with units, status, pricing and media"
+      ],
+      [
+        "Lead routing",
+        "Round-robin at best",
+        "Rules by area, budget, language and agent availability"
+      ],
+      [
+        "Site visits",
+        "Calendar entries made by hand",
+        "Slot booking with reminders and visit feedback captured"
+      ],
+      [
+        "Buyer portal",
+        "Not offered or paid separately",
+        "Portal with documents, payment schedule and updates"
+      ],
+      [
+        "Ownership",
+        "Data in the vendor's schema",
+        "You own the code, data and cloud accounts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Sales flow discovery",
+      "text": "We map leads, visits and deal stages and write a scope with a fixed estimate.",
+      "bestFor": "Brokerages and developers planning a CRM",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price real estate platform",
+      "text": "CRM, listing app, visit scheduling and buyer portal at a fixed scope.",
+      "bestFor": "Teams ready to replace spreadsheets and chat groups",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour for portal feeds and reporting.",
+      "bestFor": "Brokerages with ongoing development",
+      "featured": false
+    }
+  ]
+}

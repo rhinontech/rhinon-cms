@@ -228,10 +228,10 @@ export function SecurityAndContact({
                 Schedule 30-Min Call
               </button>
               <a
-                href="mailto:hello@rhinonlabs.com"
+                href="mailto:info@rhinonlabs.com"
                 className="text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] underline underline-offset-4"
               >
-                hello@rhinonlabs.com
+                info@rhinonlabs.com
               </a>
             </div>
           </div>

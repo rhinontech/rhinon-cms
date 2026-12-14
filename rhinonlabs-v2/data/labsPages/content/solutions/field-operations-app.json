@@ -1,0 +1,338 @@
+{
+  "n": 61,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "field-operations-app",
+  "nav": "Field Operations App",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "HVAC Field Service Software and Field Apps | Rhinon Labs",
+    "metaDesc": "Offline-first mobile apps for field crews: job lists, inspections, checklists, photos and signatures, synced to your office systems. For HVAC, trades and ConTech."
+  },
+  "hero": {
+    "title": "Field Operations App for Crews Who Work Where Signal Drops",
+    "intro": "Technicians and inspectors should not fill a paper form in a basement and retype it at the office. We build a field worker mobile app that shows the day's jobs and guides each inspection or checklist. It captures photos and signatures offline. It syncs to the office the moment a connection returns.",
+    "ctaLabel": "Plan My Field App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Offline first",
+        "text": "Every screen works without signal, and data syncs when the device reconnects."
+      },
+      {
+        "title": "Fast on a job site",
+        "text": "Large tap targets, few required fields and photo capture in two taps, usable with gloves."
+      },
+      {
+        "title": "Connected to the office",
+        "text": "Jobs come from your scheduling or CRM tool, and results go back to it."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "iOS and Android apps for field staff. A web dashboard for dispatch and review. Offline sync, PDF reports and links to your back-office systems."
+    },
+    {
+      "title": "Who it is for",
+      "text": "HVAC, plumbing and electrical contractors, construction and ConTech firms, and inspection companies. Also SaaS vendors adding a mobile app for their users' field teams."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first version with jobs, one checklist type, photos and sync typically ships in 6 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A mobile engineer, a backend engineer for sync and integrations, and a designer who rides along on a site visit or reviews real job footage."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the app code, backend, database and app store accounts. The apps are published under your company name."
+    },
+    {
+      "title": "Devices",
+      "text": "iPhones, Android phones and rugged Android devices, plus tablets for inspectors who need larger forms."
+    }
+  ],
+  "overview": {
+    "title": "Field Service Management Software, Built Around Your Jobs",
+    "paragraphs": [
+      "Packaged tools like ServiceTitan, Jobber or Housecall Pro cover a lot of ground for HVAC and trades businesses, and if they fit, you should use them. Custom field service app development makes sense when your inspection forms are specific, your jobs span several visits and trades, your app must plug into your own ERP or product, or per-seat pricing becomes expensive at your crew size.",
+      "Offline sync is where field apps succeed or fail. Each record carries a local ID and a change log, so two technicians editing the same job do not overwrite each other, and a job closed in a basement is never lost. Photos upload in the background with retry, compressed to a size that still shows a gauge reading or a crack clearly. The office sees each change with the time and the person who made it.",
+      "Packaged tools like ServiceTitan, Jobber or Housecall Pro cover a lot of ground for HVAC and trades, and if they fit you should use them. A custom app earns its place when your crews work in basements and plant rooms with no signal, or your inspection forms do not match any template. We build an offline-first crew app with job lists, checklists, photos, signatures, parts used and sync on reconnect, plus a dispatcher view and invoices in your accounting tool."
+    ],
+    "callout": {
+      "title": "Crews losing data without signal?",
+      "text": "Book a call and describe one job from dispatch to invoice.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "A technician's day in the app",
+    "steps": [
+      {
+        "title": "Morning",
+        "text": "The day's jobs download with addresses, customer notes, equipment history and required checklists."
+      },
+      {
+        "title": "On site",
+        "text": "The technician follows the checklist, records readings, takes photos and notes parts used, with or without signal."
+      },
+      {
+        "title": "Sign-off",
+        "text": "The customer signs on the device, and a PDF report is generated on the spot."
+      },
+      {
+        "title": "Back in range",
+        "text": "Everything syncs, the office sees the job closed and the invoice is ready for review."
+      }
+    ],
+    "banner": {
+      "text": "Send us one of your paper or PDF job forms. We will show you how it would work as an app screen.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Offline Field App Development: What We Build",
+    "items": [
+      {
+        "title": "Field Inspection App With Conditional Forms",
+        "text": "Inspection forms show or hide questions based on earlier answers, enforce required readings and flag values out of range. Each finding can carry photos, notes and a severity."
+      },
+      {
+        "title": "Field Team Checklist App for Safety and Quality",
+        "text": "Daily safety checks, toolbox talks and quality checklists with sign-off by the crew lead. Missed checklists alert the supervisor before work starts."
+      },
+      {
+        "title": "Job Photo Capture App With Markup",
+        "text": "Photos are tagged to the job, room or asset automatically, with time and location. Technicians can circle and annotate problems before saving."
+      },
+      {
+        "title": "Dispatch and Scheduling Dashboard",
+        "text": "A web screen for the office to assign jobs, move appointments and see where crews are. Changes reach the technician's phone on the next sync."
+      },
+      {
+        "title": "Equipment and Asset History",
+        "text": "Every unit serviced, such as an HVAC rooftop unit or a boiler, keeps its own history of visits, readings and parts. Technicians see it before they arrive."
+      },
+      {
+        "title": "Customer Reports and Invoicing Hand-Off",
+        "text": "Signed PDF reports go to the customer by email, and parts and labor flow to QuickBooks, Xero or your ERP as a draft invoice."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens to Paperwork in a Basement",
+    "items": [
+      {
+        "title": "Sync tested in bad conditions",
+        "text": "We test with airplane mode, weak signal and two devices editing the same job."
+      },
+      {
+        "title": "Designed from real jobs",
+        "text": "We base screens on your actual forms and, where possible, watch crews work."
+      },
+      {
+        "title": "One codebase, two platforms",
+        "text": "React Native with Expo, or Flutter, gives iOS and Android from shared code."
+      },
+      {
+        "title": "Over-the-air updates",
+        "text": "Fixes to forms and screens reach devices without waiting for an app store review where the platform allows it."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Collect your forms, walk through a typical job and list the office systems involved.",
+      "deliverable": "Field workflow map and scope"
+    },
+    {
+      "title": "Prototype",
+      "text": "Clickable prototype tested by two or three technicians on their own phones.",
+      "deliverable": "Tested prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Mobile app, offline sync, office dashboard and integrations, with weekly test builds.",
+      "deliverable": "Test builds on TestFlight and Play Console"
+    },
+    {
+      "title": "Field pilot",
+      "text": "One crew uses the app on real jobs while we fix what they report.",
+      "deliverable": "Pilot feedback and fixes"
+    },
+    {
+      "title": "Rollout",
+      "text": "Store release, device setup guide and crew training, then post-launch support.",
+      "deliverable": "Published apps and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "SQLite"
+    },
+    {
+      "name": "WatermelonDB"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS S3"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Google Maps Platform"
+    }
+  ],
+  "industries": [
+    "HVAC and trades",
+    "Construction and ConTech",
+    "Property inspection",
+    "Facilities management"
+  ],
+  "pricing": {
+    "title": "What a field app costs",
+    "range": "",
+    "intro": "Field apps are priced as fixed-scope builds after a short discovery, so the cost is clear before development starts.",
+    "paragraphs": [
+      "A first version with jobs, one checklist type, photos and sync is a contained build. Many form types, complex scheduling, multi-visit jobs and two-way ERP integration increase scope. App store accounts, hosting and maps usage are billed to you directly."
+    ],
+    "factors": [
+      {
+        "title": "Offline depth",
+        "text": "Read-only offline is simpler than full offline editing with conflict handling."
+      },
+      {
+        "title": "Form complexity",
+        "text": "Conditional logic, calculations and many form types add build and test time."
+      },
+      {
+        "title": "Integrations",
+        "text": "Two-way sync with an ERP, CRM or accounting system adds integration work."
+      },
+      {
+        "title": "Device range",
+        "text": "Supporting older or rugged Android devices adds testing."
+      },
+      {
+        "title": "Dispatch features",
+        "text": "Route planning and live crew location add backend and map work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Does the app work with no signal at all?",
+      "a": "Yes. Jobs, forms, photos and signatures are saved on the device and sync when a connection returns."
+    },
+    {
+      "q": "Should we build or use ServiceTitan, Jobber or Housecall Pro?",
+      "a": "Use a packaged tool if it fits your workflow and pricing works at your size. Build when your forms, integrations or business model do not fit, or when the app is part of your own product."
+    },
+    {
+      "q": "iOS, Android or both?",
+      "a": "Both, usually from one React Native or Flutter codebase. We decide based on your devices and any existing code."
+    },
+    {
+      "q": "Can the app connect to our accounting or ERP system?",
+      "a": "Yes. Parts and labor can create draft invoices in QuickBooks, Xero or your ERP for the office to review."
+    },
+    {
+      "q": "How do updates reach technicians?",
+      "a": "Small updates can be delivered over the air where the platform allows it. Larger updates go through the app stores, and we manage the release process."
+    }
+  ],
+  "relatedSlugs": [
+    "operations-automation",
+    "business-kpi-dashboard",
+    "booking-intake-system"
+  ],
+  "finalCta": {
+    "title": "Replace the clipboard with an app your crews will use",
+    "text": "Send us your job forms and tell us how work reaches your crews today. We will scope the app and price it as a fixed build.",
+    "bullets": [
+      "Works offline on real job sites",
+      "Synced to your office systems",
+      "Published under your company name"
+    ]
+  },
+  "matrix": {
+    "title": "Packaged field service tool vs a custom crew app",
+    "intro": "This compares an off-the-shelf field tool with an offline-first app built for your jobs.",
+    "columns": [
+      "On",
+      "Packaged field service tool",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-technician monthly fees",
+        "Fixed build price, hosting you control"
+      ],
+      [
+        "Connectivity",
+        "Needs signal to save",
+        "Works offline and syncs when reconnected"
+      ],
+      [
+        "Forms",
+        "Template fields",
+        "Checklists and inspection forms matching your work"
+      ],
+      [
+        "Dispatch",
+        "Generic calendar",
+        "Dispatcher view built around your crew rules"
+      ],
+      [
+        "Accounting",
+        "Limited connectors",
+        "Invoices pushed to your accounting tool"
+      ],
+      [
+        "Ownership",
+        "Vendor roadmap decides",
+        "You own code and job data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Field discovery",
+      "text": "A 2 or 4 week workshop riding along your job flow, ending in a fixed estimate.",
+      "bestFor": "Firms unsure if a packaged tool fits",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price crew app build",
+      "text": "Offline app, dispatcher view and invoicing delivered in milestones.",
+      "bestFor": "A defined crew workflow",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Mobile and backend engineers from $23 per hour for ongoing features.",
+      "bestFor": "Growing crews and job types",
+      "featured": false
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "n": 45,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "saas-app-development",
+  "nav": "SaaS App Development",
+  "menuGroup": "PRODUCT TYPES",
+  "seo": {
+    "metaTitle": "SaaS Development for B2B Founders | Rhinon Labs",
+    "metaDesc": "SaaS development for founders and software companies: tenant isolation, subscription billing, onboarding and admin tooling, built on a stack you own outright."
+  },
+  "hero": {
+    "title": "SaaS Application Engineering: Tenants, Billing and Onboarding Done Right",
+    "intro": "A SaaS app has to serve many customers from one codebase without leaking data between them. It has to charge them correctly. It has to let them start without a sales call. We design those foundations first. Then we build the features your buyers pay for.",
+    "ctaLabel": "Plan My SaaS Product",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Tenant isolation",
+        "text": "Every query is scoped to an organization ID, enforced in the data layer rather than in each screen."
+      },
+      {
+        "title": "Billing that matches the plan",
+        "text": "Stripe subscriptions, seats and usage limits wired to feature flags in the product."
+      },
+      {
+        "title": "Self-serve onboarding",
+        "text": "Sign-up, workspace creation, invites and a first-run checklist that gets a trial user to value."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a production SaaS platform development package. It has a multi-tenant backend, subscription billing and a customer admin. It also has an internal super-admin console and usage analytics."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders turning a service or internal tool into a product. Also software companies adding a new SaaS line next to an existing one."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first version that a paying pilot customer can use usually ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead owns the design for separate customer data and billing. Full-stack developers, a product designer and QA join."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, Stripe account, cloud accounts and all IP."
+    },
+    {
+      "title": "Architecture",
+      "text": "By default, customers share one database and every row is tagged by customer. Customers who need more get their own schema or database."
+    }
+  ],
+  "overview": {
+    "title": "SaaS Apps Fail on Plumbing Before They Fail on Features",
+    "paragraphs": [
+      "Founders asking how to build a SaaS product tend to start with the feature list. The early rewrites we see come from elsewhere: a customer seeing another customer's records, a plan downgrade that leaves paid features switched on, an invite email that lands in spam, or no way for support to see what a user sees. These are plumbing problems, and they are cheap to get right in week one and expensive in month nine.",
+      "So we build the tenant model, auth, roles, plans and entitlements before the product screens. Each table carries an organization ID. Middleware sets the tenant per request. Plan limits are checked in one service, not scattered through components. Then features slot in on top, and your team can add new ones without re-learning where security lives.",
+      "The cost of a weak SaaS foundation rarely shows in the first demo. It appears when the tenth customer wants single sign-on, when an invoice must change after a mid-cycle upgrade, or when a support engineer needs to look at an account without logging in as the customer. We build those in early: tenant scoping at the query layer, a plan and entitlement table that billing events update, an admin console with audited impersonation, and a signup that takes a stranger from landing page to a seeded workspace without anyone from your team."
+    ],
+    "callout": {
+      "title": "Building a SaaS and worried about rewrites?",
+      "text": "Book a call and we will check your tenancy, billing and onboarding design.",
+      "cta": "Check your foundations"
+    }
+  },
+  "workflow": {
+    "title": "From Idea to Paying Tenants",
+    "steps": [
+      {
+        "title": "Define the account model",
+        "text": "Organizations, users, roles, plans and what each plan includes, written down before code."
+      },
+      {
+        "title": "Build the platform layer",
+        "text": "Auth, tenancy, billing webhooks, email delivery and an internal admin console."
+      },
+      {
+        "title": "Ship the core workflow",
+        "text": "The one job customers pay for, built end to end with real data from a pilot account."
+      },
+      {
+        "title": "Open sign-ups",
+        "text": "Trials, onboarding checklist, product analytics and support tooling switched on."
+      }
+    ],
+    "banner": {
+      "text": "Tell us who your first ten customers are and what they would pay for. We will scope the first release around them.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "SaaS MVP Development Services and Beyond",
+    "items": [
+      {
+        "title": "SaaS Product Development From Zero",
+        "text": "Discovery, design and build of a new product, scoped to the smallest version a customer will pay for. We cut features, not tenancy or billing."
+      },
+      {
+        "title": "Multi Tenant SaaS Architecture",
+        "text": "Row-level scoping in PostgreSQL, tenant-aware caching and background jobs, and per-tenant settings. We document how to move a large customer to a dedicated database later."
+      },
+      {
+        "title": "Working With a SaaS Based Product Development Company",
+        "text": "You get one team that owns design, backend, front end and DevOps, with weekly staging demos and a product backlog you control."
+      },
+      {
+        "title": "Subscription Billing and Entitlements",
+        "text": "Stripe Billing with trials, seats, metered usage, proration and dunning emails. Webhooks update entitlements so the product and the invoice never disagree."
+      },
+      {
+        "title": "Admin, Support and Audit Tooling",
+        "text": "A super-admin console to find any tenant, impersonate a user with a logged reason, and review an audit log of changes."
+      },
+      {
+        "title": "AI Features Inside Your Product",
+        "text": "Search, summaries or assistants built on Claude, OpenAI or Gemini, with per-tenant data scoping in pgvector and usage metered against the plan."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What a SaaS Template Leaves Out",
+    "items": [
+      {
+        "title": "Tenancy tested, not assumed",
+        "text": "Automated tests try to read across tenants and must fail."
+      },
+      {
+        "title": "Billing edge cases handled",
+        "text": "Failed cards, mid-cycle upgrades and cancellations are covered before launch."
+      },
+      {
+        "title": "Founder-friendly scoping",
+        "text": "A discovery workshop of 2 or 4 weeks ends in a fixed estimate, credited to the build."
+      },
+      {
+        "title": "Room to grow",
+        "text": "Clear module boundaries so a second team can add features without breaking the core."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Buyer interviews, pricing model, plan matrix and the core job to be done.",
+      "deliverable": "Product scope and plan-entitlement matrix"
+    },
+    {
+      "title": "Architecture",
+      "text": "Tenancy model, data schema, auth provider and infrastructure choices.",
+      "deliverable": "Architecture decision record"
+    },
+    {
+      "title": "Platform build",
+      "text": "Accounts, roles, billing, email and the admin console.",
+      "deliverable": "Staging environment with test tenants"
+    },
+    {
+      "title": "Product build",
+      "text": "Core workflow screens, reports and integrations, shipped weekly.",
+      "deliverable": "Pilot-ready release"
+    },
+    {
+      "title": "Launch",
+      "text": "Production setup, monitoring, backups and support after go-live.",
+      "deliverable": "Launch runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Stripe Billing"
+    },
+    {
+      "name": "Auth0"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "PostHog"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "SaaS"
+  ],
+  "pricing": {
+    "title": "What Shapes the Cost of a SaaS Build",
+    "range": "",
+    "intro": "We price after discovery, when the plan matrix and core workflow are clear.",
+    "paragraphs": [
+      "The platform layer is roughly similar across products. The variable part is the core workflow, the number of integrations and any enterprise requirements such as SSO or data residency."
+    ],
+    "factors": [
+      {
+        "title": "Pricing model",
+        "text": "Flat plans are simpler than seat-based or metered usage billing."
+      },
+      {
+        "title": "Enterprise needs",
+        "text": "SAML SSO, SCIM provisioning and dedicated databases add scope."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each third-party API needs OAuth, sync jobs and failure handling."
+      },
+      {
+        "title": "Migration",
+        "text": "Moving customers off an existing tool needs import scripts per tenant."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should every tenant get its own database?",
+      "a": "Usually not at the start. A shared database with an organization ID on every row is cheaper to run and easier to migrate. We keep the option to move large customers to a dedicated database later."
+    },
+    {
+      "q": "Can you add SSO for enterprise buyers?",
+      "a": "Yes. We add SAML or OIDC through a provider such as Auth0 or WorkOS and map identity provider groups to your roles."
+    },
+    {
+      "q": "How do you stop one tenant seeing another's data?",
+      "a": "Tenant scoping is enforced in the data layer for every query, and automated tests attempt cross-tenant reads that must fail. We also scope caches, file storage paths and search indexes per tenant."
+    },
+    {
+      "q": "Do you help with pricing and plans?",
+      "a": "We help turn your pricing into an entitlement matrix the code can enforce. The pricing decision itself stays with you."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We offer ongoing support and feature development, or hand over to your in-house team with documentation and a walkthrough."
+    }
+  ],
+  "relatedSlugs": [
+    "startup-app-development",
+    "crm-software-development",
+    "architecture-as-a-service"
+  ],
+  "finalCta": {
+    "title": "Plan Your SaaS Platform With a Team That Has Built the Plumbing",
+    "text": "Share your idea, your target buyer and how you plan to charge. We will reply with a first-release scope and the questions to answer before building.",
+    "bullets": [
+      "Tenancy and billing designed first",
+      "Fixed estimate after discovery",
+      "You own the code and the Stripe account"
+    ]
+  },
+  "matrix": {
+    "title": "SaaS development: feature-first build vs foundations-first build",
+    "intro": "Compare starting from the feature list with starting from tenancy, billing and onboarding.",
+    "columns": [
+      "On",
+      "Feature-first agency build",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Tenant isolation",
+        "Added later as a retrofit.",
+        "Scoped at the query layer from the first table."
+      ],
+      [
+        "Billing",
+        "Payment form bolted on.",
+        "Plans, trials, upgrades and entitlements driven by billing events."
+      ],
+      [
+        "Onboarding",
+        "Sales call needed to start.",
+        "Self-serve signup into a seeded workspace."
+      ],
+      [
+        "Support tooling",
+        "Database access for engineers.",
+        "Admin console with audited impersonation."
+      ],
+      [
+        "Delivery",
+        "Big reveal at the end.",
+        "Weekly demos on staging with CI/CD from week one."
+      ],
+      [
+        "Ownership",
+        "Code and cloud held by the vendor.",
+        "You own code, repositories, cloud accounts and IP."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "SaaS discovery workshop",
+      "text": "A 2 or 4 week workshop on tenancy, plans and scope, ending in architecture and a fixed estimate.",
+      "bestFor": "Founders defining an MVP.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope SaaS MVP",
+      "text": "Foundations plus core features built to agreed milestones, typically 4 to 10 weeks.",
+      "bestFor": "Teams with a defined first release.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated SaaS engineers",
+      "text": "Full-stack developers on your board from $23 per hour.",
+      "bestFor": "Live products shipping new features.",
+      "featured": false
+    }
+  ]
+}

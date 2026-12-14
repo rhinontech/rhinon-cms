@@ -1,0 +1,333 @@
+{
+  "n": 46,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "startup-app-development",
+  "nav": "Startup App Development",
+  "menuGroup": "PRODUCT TYPES",
+  "seo": {
+    "metaTitle": "Startup Software Companies: Build Your First App | Rhinon Labs",
+    "metaDesc": "A senior team that turns a founder's idea into a launched web or mobile app: scope cut to the core loop, weekly demos, analytics from day one, code you own."
+  },
+  "hero": {
+    "title": "Startup App Developers Who Cut Scope Before Writing Code",
+    "intro": "Most first versions fail from building too much, not too little. We find the one loop a user must complete to get value. We build that with sign-in, payments and analytics, and put it in front of real users. Focused MVPs typically ship in 4 to 10 weeks.",
+    "ctaLabel": "Scope My Startup App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One core loop",
+        "text": "We name the action that proves demand and cut every screen that does not support it."
+      },
+      {
+        "title": "Measured from launch",
+        "text": "PostHog or Mixpanel events track activation and retention from the first user."
+      },
+      {
+        "title": "Built to keep",
+        "text": "TypeScript, PostgreSQL and CI from week one, so version two extends version one."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a launched web app, mobile app or both. It has sign-up, billing through Stripe, an admin screen for you and analytics on the core loop."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Pre-seed and seed founders. Also startup app development for small business owners who are turning an internal tool or service into a product."
+    },
+    {
+      "title": "Timeline",
+      "text": "Focused MVPs typically ship in 4 to 10 weeks after a 2 or 4 week discovery workshop."
+    },
+    {
+      "title": "Team",
+      "text": "You get a tech lead who talks to you directly, one or two full-stack engineers, a product designer and QA on staging."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, repositories, cloud accounts, domains and app store accounts are in your name from day one."
+    },
+    {
+      "title": "Stack",
+      "text": "We use Next.js, React Native with Expo, Node.js or Python, PostgreSQL and AWS or Vercel. We choose them so a future hire can pick them up."
+    }
+  ],
+  "overview": {
+    "title": "Choosing a Development Startup Partner That Thinks Like a Founder",
+    "paragraphs": [
+      "A founder needs someone who will argue about scope. If you ask for team workspaces, a mobile app and an AI assistant in version one, we will ask which of those your first ten customers will pay for. The answer usually trims a third of the backlog and brings launch closer.",
+      "The startup app development process we run is short and visible. Discovery ends with a clickable prototype, a data model and a fixed estimate. Then you get a staging build every week. You can show it to investors, run user interviews on it, and change priorities between demos without a change-request fight.",
+      "Founders rarely run out of ideas; they run out of runway. The common mistake is to ask for everything in the first version, then wait months to learn that users wanted one thing. A good startup app development partner cuts scope before writing code. We help you find the core loop, the single repeated action that proves value, build it for web or mobile in weeks and keep a clear list of everything we left out on purpose."
+    ],
+    "callout": {
+      "title": "Too many ideas, too little runway?",
+      "text": "Book a call and bring your feature list; we will help you pick the core loop and price it.",
+      "cta": "Find my core loop"
+    }
+  },
+  "workflow": {
+    "title": "Idea to First Paying User",
+    "steps": [
+      {
+        "title": "Find the core loop",
+        "text": "We interview you, map the user's job and write the smallest flow that delivers value."
+      },
+      {
+        "title": "Prototype and test",
+        "text": "A Figma prototype goes to five target users before any code is written."
+      },
+      {
+        "title": "Build in weekly demos",
+        "text": "Each Friday you see working software on staging and reorder the next week."
+      },
+      {
+        "title": "Launch and learn",
+        "text": "Production release, onboarding emails and an analytics dashboard on activation."
+      }
+    ],
+    "banner": {
+      "text": "Bring your feature list. We will show you which three features your launch actually needs.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What Startup Product Development Companies Should Deliver",
+    "items": [
+      {
+        "title": "Startup App Development Company for Non-Technical Founders",
+        "text": "We act as your technical team until you hire one: architecture decisions, vendor choices and plain-English explanations of trade-offs. Your future CTO inherits documented code, not a black box."
+      },
+      {
+        "title": "Startup App Development Services for Web and Mobile",
+        "text": "Next.js for the web app and dashboard, React Native for iOS and Android when the use case needs a phone. Shared TypeScript types keep both clients in step with the API."
+      },
+      {
+        "title": "Startup App Development for Startups Raising Their Next Round",
+        "text": "Investors ask about retention and technical risk. We set up the funnel metrics, document the architecture and keep the codebase clean enough for technical due diligence."
+      },
+      {
+        "title": "Payments and Subscriptions",
+        "text": "Stripe Checkout, trials, plan limits and dunning emails, plus a billing page users can manage without emailing you."
+      },
+      {
+        "title": "AI Features That Earn Their Place",
+        "text": "If AI is part of the value, we add it with Claude or OpenAI, evaluation sets before launch and cost limits per user, so a free tier does not drain your token budget."
+      },
+      {
+        "title": "Post-Launch Iteration",
+        "text": "After launch we keep shipping weekly, fixing what analytics and support tickets reveal, at a pace that fits your runway."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Most First Versions Fail by Building Too Much",
+    "items": [
+      {
+        "title": "Scope pushback",
+        "text": "We say no to features that do not help you learn or sell, and explain why."
+      },
+      {
+        "title": "Direct access to engineers",
+        "text": "You talk to the people writing the code, not a chain of account managers."
+      },
+      {
+        "title": "No lock-in",
+        "text": "Everything runs in your accounts, and handover to an in-house team is planned from the start."
+      },
+      {
+        "title": "Runway-aware pricing",
+        "text": "Fixed estimates for the build, or dedicated developers from $23 per hour once you need flexibility."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interview the founder, map users and cut the backlog to the core loop.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Clickable prototype tested with target users.",
+      "deliverable": "Validated Figma prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly staging demos with CI/CD from week one.",
+      "deliverable": "Working app on staging"
+    },
+    {
+      "title": "Launch",
+      "text": "Production deploy, store submission and analytics.",
+      "deliverable": "Live product and metrics dashboard"
+    },
+    {
+      "title": "Iterate",
+      "text": "Weekly releases driven by user data and support tickets.",
+      "deliverable": "Prioritized roadmap updates"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "PostHog"
+    },
+    {
+      "name": "Vercel"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "How a Startup Build Is Priced",
+    "range": "",
+    "intro": "We quote a fixed price for a defined first version after discovery.",
+    "paragraphs": [
+      "The discovery workshop runs 2 or 4 weeks and its fee is credited to the build. After launch, many founders switch to dedicated developers by the hour."
+    ],
+    "factors": [
+      {
+        "title": "Platforms",
+        "text": "Web only is lighter than web plus iOS plus Android."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each third-party system such as a CRM, calendar or payment provider adds scope."
+      },
+      {
+        "title": "Roles and permissions",
+        "text": "A single user type is simpler than teams, admins and invited guests."
+      },
+      {
+        "title": "AI features",
+        "text": "Prompting, evaluation and cost controls add design and testing time."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can you build my app with a small budget?",
+      "a": "Yes, if we cut scope to the core loop. We will show you exactly which features fit the budget before you commit."
+    },
+    {
+      "q": "Will I own the code?",
+      "a": "Yes. Repositories, cloud accounts and IP are yours from the first commit."
+    },
+    {
+      "q": "Do I need a technical co-founder first?",
+      "a": "No. We cover the technical decisions and document them, so a future technical hire can take over smoothly."
+    },
+    {
+      "q": "Web app or mobile app first?",
+      "a": "Usually web first, because it is faster to change. Go mobile first if users need the camera, location or push notifications to get value."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We keep shipping weekly on support and maintenance, or hand over to your team with a documented codebase."
+    }
+  ],
+  "relatedSlugs": [
+    "saas-app-development",
+    "on-demand-app-development",
+    "architecture-as-a-service"
+  ],
+  "finalCta": {
+    "title": "Get Your First Version in Front of Users",
+    "text": "Send your idea and feature list. We will come back with the core loop we would build and how long it takes.",
+    "bullets": [
+      "Scope cut to what proves demand",
+      "Weekly staging demos",
+      "All code and accounts in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Startup App Developers: Freelance Team, Agency or Rhinon Labs",
+    "intro": "Early-stage budgets leave little room for a wrong choice; here is how the paths compare.",
+    "columns": [
+      "On",
+      "Assembled freelance team",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Separate bills from each freelancer, hard to forecast",
+        "One fixed price per milestone"
+      ],
+      [
+        "Scope",
+        "Whatever each person was briefed on",
+        "Cut to the core loop before work starts"
+      ],
+      [
+        "Coordination",
+        "You manage designer, developer and tester",
+        "Lead engineer coordinates the whole team"
+      ],
+      [
+        "Progress",
+        "Updates when asked",
+        "Weekly demos on staging"
+      ],
+      [
+        "Mobile and web",
+        "Often one or the other",
+        "React Native, Expo, Flutter or Next.js, chosen for the loop"
+      ],
+      [
+        "Ownership",
+        "Access spread across people",
+        "You own code, repositories, cloud accounts and IP"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Product and AI discovery workshop",
+      "text": "Two or four weeks ending in scope, architecture and a fixed estimate, credited to the build.",
+      "bestFor": "Founders at idea or pre-seed stage",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price startup app",
+      "text": "Web or mobile app focused on one core loop, shipped in 4 to 10 weeks.",
+      "bestFor": "Founders with a clear first user",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to keep shipping after launch.",
+      "bestFor": "Startups with funding and a long roadmap",
+      "featured": false
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "n": 36,
+  "type": "service",
+  "category": "services",
+  "slug": "iot-development-services",
+  "nav": "IoT Development Services",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "IoT App Development Companies: How We Build It | Rhinon Labs",
+    "metaDesc": "IoT cloud backends, device fleet management, mobile apps and dashboards for connected products. For hardware startups and ConTech teams putting sensors to work."
+  },
+  "hero": {
+    "title": "IoT Software That Turns Device Data Into Decisions",
+    "intro": "Your devices already produce readings. The work is getting them to the cloud reliably. Then you must store years of data without a runaway bill. And the right alert has to reach the right person on site. We build the cloud backend, fleet tools, mobile apps and dashboards around your hardware. We agree the device message format with your firmware team up front.",
+    "ctaLabel": "Plan My Device Software",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Reliable ingest",
+        "text": "MQTT over TLS with per-device certificates, buffering on the device and replay when a site loses signal."
+      },
+      {
+        "title": "Fleet control",
+        "text": "Provisioning, device shadows and over-the-air update rollouts managed from one console."
+      },
+      {
+        "title": "Useful outputs",
+        "text": "Threshold alerts, maintenance tickets and reports that reach site managers on their phones."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A device-to-dashboard system. It has secure data intake, a time-series store, rules and alerts, a fleet console, and the app your users open every day."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Hardware startups that need the software side of their product. Also construction and facilities teams tracking equipment, concrete pours or site conditions."
+    },
+    {
+      "title": "Timeline",
+      "text": "A pilot with one device type, live data and alerts typically ships in 4 to 10 weeks. It depends on how ready the firmware is."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who owns the device contract, backend and data engineers, a mobile or web engineer, and QA who test with real and simulated devices."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the cloud account, the device certificates and the data. Root keys and signing keys never leave your control."
+    },
+    {
+      "title": "Device protocols",
+      "text": "MQTT, HTTPS and LoRaWAN through a network server. BLE for setup from a phone. Your firmware team or hardware partner owns the device code. We agree the message format together."
+    }
+  ],
+  "overview": {
+    "title": "What an IoT Development Company Should Own, and What It Should Not",
+    "paragraphs": [
+      "Most connected products fail in the gap between firmware and cloud. The device team assumes the backend will handle duplicates and out-of-order readings; the backend team assumes the device will. We close that gap by writing a device contract first: topic structure, payload schema, timestamps, retry behaviour and what happens when a firmware version is out of date.",
+      "From there we build the parts that are pure software: certificate-based provisioning, ingest through AWS IoT Core or a managed MQTT broker, a time-series store such as TimescaleDB, and the rules engine that turns readings into alerts and work orders. Your users see a dashboard and a mobile app, not a pile of raw numbers.",
+      "If you are comparing an iot development agency in india with local firms, judge both on the same evidence: ask how they test with a thousand simulated devices, how they roll back a bad OTA update, and who holds the signing keys. Then compare iot development cost on the same basis, including the monthly cloud bill per device, not just the build quote.",
+      "Most connected products fail between firmware and cloud. The device team assumes the backend handles duplicates and out-of-order readings; the backend team assumes the device sends clean data. We build the whole path: MQTT or HTTP ingestion, a time-series store, device registry, over-the-air update flow, alert rules and dashboards. Readings carry timestamps and sequence numbers, so duplicates and gaps are handled. Lost connectivity queues on the device and replays later."
+    ],
+    "callout": {
+      "title": "Device data arriving messy or late?",
+      "text": "Book a call and describe your device and its connection; we will outline the ingestion path.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "From Sensor Reading to Action on Site",
+    "steps": [
+      {
+        "title": "Provision",
+        "text": "Each device gets a unique certificate at the factory or at commissioning through a phone app over BLE."
+      },
+      {
+        "title": "Ingest",
+        "text": "Readings arrive over MQTT, are validated against the schema and written to the time-series store with the device and site attached."
+      },
+      {
+        "title": "Evaluate",
+        "text": "Rules check thresholds, missing heartbeats and trends, and open an alert or maintenance task with the evidence attached."
+      },
+      {
+        "title": "Act",
+        "text": "A site manager gets a push notification, acknowledges it in the app, and the action is logged against the device history."
+      }
+    ],
+    "banner": {
+      "text": "Share your device spec and a sample payload. We will sketch the cloud architecture and the first pilot.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "IoT Development Services From Device Contract to Dashboard",
+    "items": [
+      {
+        "title": "Custom IoT Development for Construction and Equipment",
+        "text": "Telemetry for plant hire fleets, concrete maturity sensors, dust and noise monitors, and site access gates. Data is tied to projects and locations, so reports match how your teams already plan work."
+      },
+      {
+        "title": "IoT Development for Startups Shipping Their First Product",
+        "text": "If your hardware is ready and the app is not, we build the companion app, cloud backend and admin console for the first production batch. We keep the architecture simple enough for a small team to run."
+      },
+      {
+        "title": "IoT Development Process for Fleets and OTA Updates",
+        "text": "Staged firmware rollouts by device group, health checks after each stage and automatic halt on failure. Device shadows keep desired and reported configuration in sync, even for devices that sleep most of the day."
+      },
+      {
+        "title": "Companion Mobile Apps With BLE Setup",
+        "text": "React Native or Flutter apps that pair with a device over Bluetooth, hand it Wi-Fi credentials, register it to an account and show live status. Offline states are designed in, not discovered in the field."
+      },
+      {
+        "title": "Telemetry Storage and Analytics",
+        "text": "Time-series tables with retention and downsampling rules, so raw data stays queryable for weeks and summaries stay available for years. Grafana or custom dashboards sit on top."
+      },
+      {
+        "title": "Anomaly Alerts With Human Review",
+        "text": "Models flag unusual vibration, temperature drift or usage patterns, then a person confirms before a work order is raised. Every alert and decision is logged for later tuning."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Where Connected-Device Projects Run Over Budget",
+    "items": [
+      {
+        "title": "Simulation before hardware",
+        "text": "We load test the backend with thousands of simulated devices before your first production batch ships."
+      },
+      {
+        "title": "Security in the device lifecycle",
+        "text": "Per-device certificates, revocation, signed firmware images and least-privilege policies for every device."
+      },
+      {
+        "title": "Construction context",
+        "text": "ConTech is one of our focus markets, so we design around site handovers, shared equipment and patchy connectivity."
+      },
+      {
+        "title": "Clear cost model",
+        "text": "We estimate messaging, storage and compute per device per month before you scale the fleet."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review the hardware, firmware status, connectivity, users and the decisions the data should support.",
+      "deliverable": "Device contract draft, architecture and a fixed estimate"
+    },
+    {
+      "title": "Cloud foundation",
+      "text": "Provisioning, ingest, storage and the rules engine are built and tested with a device simulator.",
+      "deliverable": "Backend receiving simulated and real device data"
+    },
+    {
+      "title": "Apps and dashboards",
+      "text": "The mobile app, fleet console and customer dashboards are built in weekly increments.",
+      "deliverable": "Staging apps connected to live pilot devices"
+    },
+    {
+      "title": "Field pilot",
+      "text": "Devices go to a real site. We watch connectivity gaps, battery impact and alert noise, then tune rules.",
+      "deliverable": "Pilot report with fixes applied"
+    },
+    {
+      "title": "Rollout and support",
+      "text": "Fleet onboarding, OTA procedures and monitoring are handed over with runbooks.",
+      "deliverable": "Production fleet console and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "AWS IoT Core"
+    },
+    {
+      "name": "MQTT"
+    },
+    {
+      "name": "TimescaleDB"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Grafana"
+    },
+    {
+      "name": "The Things Stack (LoRaWAN)"
+    },
+    {
+      "name": "Next.js"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "ConTech",
+    "Facilities Management",
+    "Manufacturing",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "What Sets IoT Development Cost",
+    "range": "",
+    "intro": "The software scope is only part of the bill. Fleet size and connectivity shape both build and running costs.",
+    "paragraphs": [
+      "We price the build as a fixed scope with milestones once discovery has settled the device contract. Before that, the honest answer depends on how many device types you have, how finished the firmware is, and whether users need a mobile app, a web dashboard or both.",
+      "Running costs scale with message volume and retention. We give you a per-device monthly estimate so you can price your own product or service with margin."
+    ],
+    "factors": [
+      {
+        "title": "Device types and protocols",
+        "text": "Each device type needs its own payload schema, simulator and test plan."
+      },
+      {
+        "title": "Firmware readiness",
+        "text": "If the message format is still changing, the backend has to absorb that churn."
+      },
+      {
+        "title": "Fleet size and message rate",
+        "text": "A thousand devices reporting every second is a different system from a thousand reporting hourly."
+      },
+      {
+        "title": "Apps and user roles",
+        "text": "Installer, site manager and customer views each add screens and permissions."
+      },
+      {
+        "title": "Data retention",
+        "text": "Years of raw telemetry need tiered storage and downsampling to stay affordable."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do you write firmware?",
+      "a": "Our focus is the cloud, apps and dashboards. We work with your firmware team or hardware partner, write the device contract with them, and provide a device simulator and message test suite so both sides can verify messages before integration."
+    },
+    {
+      "q": "Should we use AWS IoT Core or run our own MQTT broker?",
+      "a": "Use a managed service unless you have a specific reason not to. AWS IoT Core handles certificates, scaling and device shadows for you; a self-hosted EMQX or Mosquitto broker can cost less at high volume but becomes your team's responsibility to run."
+    },
+    {
+      "q": "How do you handle devices that go offline?",
+      "a": "Devices buffer readings locally and replay them with original timestamps when they reconnect. The backend deduplicates and orders them, and missing heartbeats raise an alert after a threshold you set."
+    },
+    {
+      "q": "Can we start with a few devices and scale later?",
+      "a": "Yes. The pilot architecture is the same one you scale, with partitioning and retention rules set from the start so growth does not force a rewrite."
+    },
+    {
+      "q": "How are firmware updates kept safe?",
+      "a": "Images are signed, rolled out to a small group first, and halted automatically if health checks fail. Devices keep the previous image so they can roll back on their own."
+    },
+    {
+      "q": "Who owns the device data?",
+      "a": "You do. It lives in your cloud account, and the data model and export tools are documented at handover."
+    }
+  ],
+  "relatedSlugs": [
+    "mobile-app-development",
+    "flutter-application-development",
+    "web-application-development",
+    "custom-software-development"
+  ],
+  "finalCta": {
+    "title": "Get Your Devices Talking to the Right People",
+    "text": "Send us your hardware spec and what decisions the data should drive. We will propose the device contract, architecture and pilot plan.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Load tested with simulated devices before your first batch",
+      "You own the code, certificates, cloud account and data"
+    ]
+  },
+  "matrix": {
+    "title": "Generic IoT cloud service vs custom IoT software",
+    "intro": "This compares a generic device cloud with software built around your devices and users.",
+    "columns": [
+      "On",
+      "Generic IoT platform",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-device and per-message fees that scale up",
+        "Fixed build price, cloud costs you control"
+      ],
+      [
+        "Ingestion",
+        "Basic message storage",
+        "Dedup, ordering and gap handling built in"
+      ],
+      [
+        "Device updates",
+        "Often a separate tool",
+        "OTA update flow with staged rollout and rollback"
+      ],
+      [
+        "Alerts",
+        "Simple thresholds",
+        "Rules per device type with escalation to people"
+      ],
+      [
+        "Dashboards",
+        "Generic charts",
+        "Views for operators, support and customers"
+      ],
+      [
+        "Ownership",
+        "Data held in vendor cloud",
+        "Your cloud account, your data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "IoT discovery",
+      "text": "A 2 or 4 week workshop on devices, data rates and users, ending in a fixed estimate.",
+      "bestFor": "Teams with prototype hardware",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price IoT build",
+      "text": "Ingestion, registry, alerts and dashboards delivered in milestones.",
+      "bestFor": "A defined device fleet and use case",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Backend and mobile engineers from $23 per hour to scale the fleet.",
+      "bestFor": "Fleets growing in size and variety",
+      "featured": false
+    }
+  ]
+}

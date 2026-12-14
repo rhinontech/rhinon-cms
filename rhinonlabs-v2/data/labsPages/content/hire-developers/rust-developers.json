@@ -1,0 +1,342 @@
+{
+  "n": 183,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "rust-developers",
+  "nav": "Rust Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Hire Rust Developers for Fast, Safe Services | Rhinon Labs",
+    "metaDesc": "Rust engineers for Tokio services, hot-path rewrites, CLIs and WebAssembly. India-based with US and UK overlap, from $23 an hour, no minimum commitment."
+  },
+  "hero": {
+    "title": "Rust Developers for Hire When Speed and Memory Safety Matter",
+    "intro": "Rust earns its place when a service is too slow, uses too much memory or crashes too often. Rhinon Labs places Rust engineers who write async services on Tokio. They rewrite slow paths and prove the gain with benchmarks. They keep risky unsafe code to a small, reviewed minimum. Rates start at $23 an hour.",
+    "ctaLabel": "Talk Through My Rust Hire",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Measured, not guessed",
+        "text": "Every performance change ships with a Criterion benchmark or a flamegraph before and after."
+      },
+      {
+        "title": "Clippy-clean code",
+        "text": "cargo fmt, clippy and tests run in CI on every pull request."
+      },
+      {
+        "title": "Fits your stack",
+        "text": "Rust that sits beside your Python, Node.js or Go services through HTTP, gRPC, queues or FFI."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a Rust developer who builds or maintains crates, which are Rust code packages, in your repo. They add benchmarks, tests and docs, and ship through your review process."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Teams with a slow Python or Node.js part, and infrastructure and data tooling companies. Also products that need a small, fast program or a WebAssembly module."
+    },
+    {
+      "title": "Timeline",
+      "text": "Interviews take a few days. In week one the developer profiles the slow code and proposes a plan before writing much Rust."
+    },
+    {
+      "title": "Team",
+      "text": "Usually one Rust engineer working with your backend team. A Rhinon tech lead reviews unsafe blocks and public APIs."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, crates, cloud accounts and IP."
+    },
+    {
+      "title": "Interop",
+      "text": "We connect Rust to your system with Axum HTTP APIs, tonic gRPC, PyO3 for Python, napi-rs for Node.js, or wasm-bindgen for the browser."
+    }
+  ],
+  "overview": {
+    "title": "Dedicated Rust Developers for the Parts That Must Be Fast",
+    "paragraphs": [
+      "Most companies do not need everything in Rust. They need the parser, the pricing engine, the ingestion worker or the image pipeline in Rust, and the rest left alone. A dedicated developer learns where your bottleneck is, rewrites that piece behind a stable interface, and proves the change with benchmarks on your real data.",
+      "On the question of Rust developers vs freelancers: Rust talent is scarce and freelancers are often booked out or between contracts. A dedicated developer from Rhinon Labs works fixed hours that overlap yours, has a tech lead reviewing the riskier code, and is replaced at no cost if the fit is wrong. That continuity matters when a crate becomes part of your production path.",
+      "Typical work includes async APIs on Axum or Actix Web, Kafka or SQS consumers, CLI tools with clap, PostgreSQL access with SQLx, and Python extensions with PyO3 for data and AI pipelines where pure Python is too slow. Each crate gets a README, doc comments on public types, and release builds for the targets you deploy to, so your own team can maintain it later.",
+      "Rust projects go wrong when the whole company tries to learn it at once. The better pattern is a small, sharp boundary: a pricing engine called from your existing service over gRPC, or an image pipeline exposed as a worker. Our Rust developers set that boundary first, write a benchmark in Criterion against the current implementation, and only then rewrite. You get a measured result and a service your other engineers can deploy and read, with unsafe blocks kept rare and documented."
+    ],
+    "callout": {
+      "title": "Hot path too slow or memory hungry?",
+      "text": "Book a call and tell us which service struggles; we will say whether Rust is worth it.",
+      "cta": "Assess a rewrite"
+    }
+  },
+  "workflow": {
+    "title": "How a Rust Engagement Starts",
+    "steps": [
+      {
+        "title": "Profile first",
+        "text": "The developer runs your workload with flamegraphs, perf or tokio-console to find where time and memory go."
+      },
+      {
+        "title": "Agree the boundary",
+        "text": "We define the interface the Rust code will expose, so the rest of your system does not change."
+      },
+      {
+        "title": "Build behind a flag",
+        "text": "The new code runs alongside the old one, with outputs compared, before traffic moves over."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which component is slow and what language it is in now. We will tell you if Rust is worth it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Rust Developers in India for Systems and Backend Work",
+    "items": [
+      {
+        "title": "Rust Developers for Startups Building Infrastructure Products",
+        "text": "Developer tools, data pipelines and edge services often start in Rust. We set up a Cargo workspace, CI with clippy and tests, release builds for each target, and an Axum service with tracing from day one."
+      },
+      {
+        "title": "Rust Developers Hourly Rate and Seniority",
+        "text": "Dedicated Rust developers start at $23 an hour. Senior engineers who design async architectures or review unsafe and FFI code are priced higher, and you see that rate before the interview."
+      },
+      {
+        "title": "Rust Developers Hiring Process and Technical Screen",
+        "text": "Our screen covers ownership and lifetimes in real code, async with Tokio, error handling with thiserror and anyhow, and reading a flamegraph. You then interview the shortlisted developer yourself."
+      },
+      {
+        "title": "Hot-Path Rewrites From Python or Node.js",
+        "text": "We move the slow function into a Rust crate and call it from your existing service through PyO3 or napi-rs. Your team keeps working in the language they know."
+      },
+      {
+        "title": "Async Services and Stream Consumers",
+        "text": "Axum or Actix Web APIs and Kafka, NATS or SQS consumers with backpressure, retries, structured logs and graceful shutdown."
+      },
+      {
+        "title": "WebAssembly and CLI Tools",
+        "text": "Browser modules built with wasm-bindgen, and CLIs built with clap and shipped as single binaries. Buyers looking for the best Rust developers solutions often need one of these small, sharp tools rather than a whole platform."
+      }
+    ]
+  },
+  "edge": {
+    "title": "When Rust Is Worth the Rewrite, and When It Is Not",
+    "items": [
+      {
+        "title": "Rust where it pays",
+        "text": "We will tell you if Go, or tuning the existing code, would get you most of the gain for less effort."
+      },
+      {
+        "title": "Unsafe gets a second reviewer",
+        "text": "Any unsafe block or FFI boundary is reviewed by a tech lead and documented."
+      },
+      {
+        "title": "Polyglot team behind them",
+        "text": "Python, Node.js and DevOps engineers are on hand for the code around the Rust crate."
+      },
+      {
+        "title": "Timezone overlap",
+        "text": "Developers overlap US mornings or the UK day for design discussions and pairing."
+      },
+      {
+        "title": "No lock-in",
+        "text": "No minimum commitment, your repos and your crates registry."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "What the Rust code must do, the current bottleneck, targets and deployment setup.",
+      "deliverable": "Role brief and skills checklist"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Engineers matched on async services, systems work, FFI or WebAssembly.",
+      "deliverable": "One to three developer profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You talk to the developer and can review a sample of their Rust code.",
+      "deliverable": "Hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Repo access, profiling of the target component and a written plan.",
+      "deliverable": "Profiling notes and first pull request"
+    },
+    {
+      "title": "Ongoing review",
+      "text": "Monthly check-ins on output, benchmarks and fit.",
+      "deliverable": "Check-in notes and benchmark history"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Rust"
+    },
+    {
+      "name": "Tokio"
+    },
+    {
+      "name": "Axum"
+    },
+    {
+      "name": "Actix Web"
+    },
+    {
+      "name": "Serde"
+    },
+    {
+      "name": "SQLx"
+    },
+    {
+      "name": "tonic"
+    },
+    {
+      "name": "PyO3"
+    },
+    {
+      "name": "wasm-bindgen"
+    },
+    {
+      "name": "Criterion"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Developer tools",
+    "Data platforms",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "What a Rust Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated engineer, no placement fee, no minimum commitment.",
+    "paragraphs": [
+      "The starting rate fits a Rust developer working on a defined service or crate. Work that involves unsafe code, FFI, custom async runtimes or tight latency targets needs senior time, and we price it before you commit."
+    ],
+    "factors": [
+      {
+        "title": "Systems depth",
+        "text": "Plain web services cost less than lock-free code, FFI or embedded targets."
+      },
+      {
+        "title": "Integration surface",
+        "text": "How many languages and services the Rust code must talk to."
+      },
+      {
+        "title": "Performance targets",
+        "text": "Hard latency or memory budgets need more profiling and benchmarking time."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time or part-time, and how much US overlap you need."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Rust developer",
+      "text": "One engineer full-time on your Rust services or crates.",
+      "bestFor": "Products with Rust in the core path",
+      "featured": true
+    },
+    {
+      "title": "Part-time Rust specialist",
+      "text": "Fixed weekly hours to maintain a crate, review Rust pull requests or tune performance.",
+      "bestFor": "Teams with one Rust component",
+      "featured": false
+    },
+    {
+      "title": "Rewrite pod",
+      "text": "A Rust engineer plus a developer in your current language and a tech lead, for a scoped hot-path rewrite.",
+      "bestFor": "Moving a slow component to Rust",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we rewrite our whole backend in Rust?",
+      "a": "Usually not. Rewriting the one slow component and leaving the rest is faster and less risky. We help you find that component first."
+    },
+    {
+      "q": "Can Rust code be called from our Python service?",
+      "a": "Yes. PyO3 and maturin let you build a Python package in Rust, so your Python code imports it like any other module."
+    },
+    {
+      "q": "Do your developers write unsafe Rust?",
+      "a": "Only when there is no safe option, such as some FFI work. Every unsafe block is documented and reviewed by a tech lead."
+    },
+    {
+      "q": "How do you prove a rewrite is faster?",
+      "a": "With benchmarks on representative inputs and production metrics before and after. You see the numbers, not a claim."
+    },
+    {
+      "q": "Can a Rust developer also work on Go or C++ code?",
+      "a": "Some can. Tell us what else is in the repo and we will shortlist developers with that mix."
+    }
+  ],
+  "relatedSlugs": [
+    "golang-developers",
+    "backend-developers",
+    "python-developers",
+    "nodejs-developers"
+  ],
+  "finalCta": {
+    "title": "Find Out If Rust Is the Right Fix",
+    "text": "Tell us what is slow or crashing. We will scope the Rust work and shortlist an engineer.",
+    "bullets": [
+      "From $23 an hour, no minimum term",
+      "Benchmarks before and after every change",
+      "A new engineer at no cost if it is not working"
+    ]
+  },
+  "matrix": {
+    "title": "Rust hiring: do-it-yourself rewrite vs scoped Rust pod",
+    "intro": "Compare a full in-house rewrite with a measured rewrite of a single component.",
+    "columns": [
+      "On",
+      "Whole-system rewrite",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Scope",
+        "Everything moves to Rust at once.",
+        "One hot path or service behind a clear interface."
+      ],
+      [
+        "Proof",
+        "Gains assumed.",
+        "Criterion benchmarks against the current implementation."
+      ],
+      [
+        "Team learning",
+        "The whole team learns under deadline.",
+        "Pairing and code review so your engineers can maintain it."
+      ],
+      [
+        "Risk",
+        "Long freeze on feature work.",
+        "Old and new run side by side until results match."
+      ],
+      [
+        "Rate",
+        "Hard to find, priced as scarce.",
+        "From $23 per hour, with no minimum commitment."
+      ],
+      [
+        "If it does not fit",
+        "Months lost.",
+        "Free replacement guarantee."
+      ]
+    ]
+  }
+}

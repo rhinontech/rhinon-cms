@@ -12,6 +12,8 @@ import { H2, Kicker, LightSection, MONO } from "@/components/light";
 import { Reveal } from "@/components/Reveal";
 import { Typewriter } from "@/components/Typewriter";
 import { HeroWorkspace } from "@/components/HeroWorkspace";
+import { Orbit } from "@/components/Orbit";
+import { LazyCrmPreview, LazyOrbit } from "@/components/HomeLazyMocks";
 import { GetStartedButton } from "@/components/forms/GetStartedButton";
 import { CtaBand, Faq } from "@/components/blocks";
 import { CapabilityGrid, DarkCell, DarkPanel, RingBadge, StatRow, TrustStrip } from "@/components/kit";

@@ -1,0 +1,18 @@
+{
+  "service_pages": [
+    "ai-agents", "generative-ai-development", "ai-chatbot-development", "ai-integration", "enterprise-rag-development", "ai-consulting-services",
+    "mvp-development", "custom-software-development", "web-application-development", "mobile-app-development", "ui-ux-design", "discovery-workshop",
+    "workflow-automation", "internal-dashboards", "client-portal-development", "api-integration", "internal-tools-development", "devops-consulting-services"
+  ],
+  "solution_pages": [
+    "operations-automation", "document-intelligence", "ai-voice-agent", "ai-knowledge-assistant", "field-operations-app", "crm-tool-integration",
+    "saas-app-development", "crm-software-development", "startup-app-development", "enterprise-software-development", "on-demand-app-development", "architecture-as-a-service",
+    "ai-scribe-clinical-documentation", "prior-authorization-automation", "ai-revenue-cycle-management", "healthcare-ai-solutions", "ai-regulatory-document-generation", "healthcare-data-analytics",
+    "sales-automation", "customer-support-automation", "lead-qualification-agent", "finance-invoice-automation", "employee-onboarding-automation", "ai-recruitment-automation",
+    "healthcare-software-development", "emr-and-ehr-software-development", "hl7-fhir-integration-services", "telemedicine-app-development", "healthtech-app-development", "medical-device-software-development"
+  ],
+  "industry_pages": [
+    "construction-software-development", "interior-design-fitout", "real-estate-app-development", "logistics-software-development", "manufacturing-software-development", "retail-ecommerce-app-development",
+    "fintech-software-development", "insurance-software-development", "banking-software-development", "elearning-app-development", "fitness-app-development", "traveltech-app-development"
+  ]
+}

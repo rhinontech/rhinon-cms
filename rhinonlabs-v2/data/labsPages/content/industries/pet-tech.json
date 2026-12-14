@@ -1,0 +1,327 @@
+{
+  "n": 88,
+  "type": "industry",
+  "category": null,
+  "slug": "pet-tech",
+  "nav": "Pet Care and Pet Tech",
+  "menuGroup": "FINANCE & CONSUMER",
+  "seo": {
+    "metaTitle": "Veterinary Practice Software and Pet Apps | Rhinon Labs",
+    "metaDesc": "Clinic software and pet owner apps: appointments, medical records, vaccine reminders, grooming and boarding bookings, built for pet tech startups and vet groups."
+  },
+  "hero": {
+    "title": "Veterinary Practice Management Systems and Pet Owner Apps",
+    "intro": "Pet care software serves two people at once. One is the clinic or groomer running the day. The other is the owner who wants to book, pay and see their pet's history. We build both sides on one data model. A vaccine given at the clinic then shows up as a reminder on the owner's phone.",
+    "ctaLabel": "Plan My Pet Care App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One record per animal",
+        "text": "Species, breed, weight history, vaccines and visit notes attached to the pet, not just the owner."
+      },
+      {
+        "title": "Clinic and owner in sync",
+        "text": "Appointments, invoices and reminders flow between staff screens and the owner app."
+      },
+      {
+        "title": "Services beyond the clinic",
+        "text": "Grooming, boarding, walking and pet sitting booked through the same account."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get clinic software for scheduling, records and billing. You also get a pet owner app and the admin tools to run it."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Pet tech startups, veterinary groups, grooming and boarding chains, and marketplaces for pet services."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first version usually ships in 4 to 10 weeks. One example is booking plus records."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, mobile and web developers, a designer and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, app store listings, cloud accounts and all customer and patient data."
+    },
+    {
+      "title": "Integrations",
+      "text": "We connect payments, SMS and WhatsApp reminders, lab result imports and calendar sync."
+    }
+  ],
+  "overview": {
+    "title": "What a Pet App Development Company Should Understand First",
+    "paragraphs": [
+      "In a vet clinic, the patient cannot talk and the client is not the patient. Records must hold species-specific data: weight trends, vaccine schedules that differ for dogs and cats, prescriptions with dose by body weight, and notes from each visit. A household may have four pets and two owners. The front desk needs to see all of that on one screen while the phone rings.",
+      "On the owner side, the list of pet owner app features that people use is short: book a slot, get a reminder, see the vaccine card, pay, and message the clinic. Feature-rich apps with social feeds and step counters tend to be opened once. We focus the first release on the actions owners repeat, and add community or tracking features only when there is a reason to come back.",
+      "A groomer can run on a calendar and a card reader. A vet clinic cannot. It needs weight trends by visit, vaccine schedules that differ between a puppy and a rescue cat, a controlled-drug log, and estimates the owner approves before treatment. We build practice management software around those realities, with an owner app on the same data. When the clinic marks a rabies booster as given, the owner's app updates and a reminder is scheduled for the right date, without anyone retyping it."
+    ],
+    "callout": {
+      "title": "Vaccine reminders and records in separate tools?",
+      "text": "Book a call and we will map your clinic or grooming workflow to one shared record.",
+      "cta": "Map your workflow"
+    }
+  },
+  "workflow": {
+    "title": "How a Pet Care Product Takes Shape",
+    "steps": [
+      {
+        "title": "Shadow the front desk",
+        "text": "We watch check-in, consultations and checkout to see where staff retype information."
+      },
+      {
+        "title": "Model pets and households",
+        "text": "Owners, pets, visits, treatments and invoices defined with their relationships."
+      },
+      {
+        "title": "Build staff screens first",
+        "text": "Clinic staff use the scheduling and records screens before owners see the app."
+      },
+      {
+        "title": "Open the owner app",
+        "text": "Booking, reminders and records released to owners once clinic data is reliable."
+      }
+    ],
+    "banner": {
+      "text": "Show us your current booking and records setup. We will map what moves into the new system first.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Pet Care App Development Services",
+    "items": [
+      {
+        "title": "Pet Tech Software Development for Startups",
+        "text": "New products in pet health, insurance, nutrition or services, scoped to the one workflow that proves people will pay."
+      },
+      {
+        "title": "Pet Profile and Records App",
+        "text": "A digital health card per pet: vaccines, allergies, medications, weight chart and documents uploaded by the clinic or the owner."
+      },
+      {
+        "title": "Pet Community App Development",
+        "text": "Breed groups, local meetups, lost-and-found posts and adoption listings, with moderation tools so the feed stays useful."
+      },
+      {
+        "title": "Clinic Scheduling and Billing",
+        "text": "Appointment books per vet and room, reminders, treatment estimates, invoices and payment collection at the desk or online."
+      },
+      {
+        "title": "Local Pet Services App",
+        "text": "A marketplace for a local pet services app: groomers, walkers, sitters and boarding with availability, reviews, payouts and booking rules."
+      },
+      {
+        "title": "Reminders and Follow-Ups",
+        "text": "Automated SMS, email and WhatsApp reminders for vaccines, refills and post-surgery check-ins, driven by the treatment record."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens After the Vaccine Is Logged",
+    "items": [
+      {
+        "title": "Pet-first data model",
+        "text": "Households, multiple pets and multiple owners handled from the start."
+      },
+      {
+        "title": "Staff time respected",
+        "text": "Clinic screens are built to cut clicks at check-in and checkout."
+      },
+      {
+        "title": "Focused first release",
+        "text": "We help you choose the few features that bring owners back."
+      },
+      {
+        "title": "Fixed estimate",
+        "text": "Discovery ends with a fixed price, and its fee is credited to the build."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Clinic visits, owner interviews and a review of the tools in use today.",
+      "deliverable": "Scope document and data model"
+    },
+    {
+      "title": "Design",
+      "text": "Staff and owner screens designed and tested with real users.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly releases of backend, staff web app and owner mobile app.",
+      "deliverable": "Staging releases with seeded pets and visits"
+    },
+    {
+      "title": "Migration",
+      "text": "Import of existing clients, pets and history from the old system.",
+      "deliverable": "Reconciled data import"
+    },
+    {
+      "title": "Launch",
+      "text": "App store release, clinic training and support after go-live.",
+      "deliverable": "Launch and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "AWS S3"
+    }
+  ],
+  "industries": [
+    "Pet Care",
+    "Veterinary",
+    "Marketplaces"
+  ],
+  "pricing": {
+    "title": "What Drives Cost in Pet Care Software",
+    "range": "",
+    "intro": "We price after discovery, once the user groups and first workflows are fixed.",
+    "paragraphs": [
+      "A clinic tool with owner reminders is a smaller build than a marketplace with provider payouts. Migrating records from an older practice system also adds work."
+    ],
+    "factors": [
+      {
+        "title": "Sides of the product",
+        "text": "Clinic only, owner only, or both plus service providers."
+      },
+      {
+        "title": "Data migration",
+        "text": "Importing years of patient history needs mapping and checks."
+      },
+      {
+        "title": "Payments and payouts",
+        "text": "Marketplaces need split payments and provider payouts."
+      },
+      {
+        "title": "Platforms",
+        "text": "iOS, Android and web, built from one codebase where possible."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can you migrate data from our current clinic software?",
+      "a": "Usually, yes. We work from an export of clients, patients, visits and invoices, map it to the new model and run test imports until the records reconcile."
+    },
+    {
+      "q": "Do owners need to download an app?",
+      "a": "Not necessarily. Many owners book through a web page and receive SMS reminders. An app makes sense when owners return often, such as for records or recurring services."
+    },
+    {
+      "q": "Can multiple owners share one pet profile?",
+      "a": "Yes. Households can have several owners with their own logins, and each pet can belong to the household."
+    },
+    {
+      "q": "Can you build for groomers and boarding as well as vets?",
+      "a": "Yes. The same model covers services with time slots, capacity and staff assignment."
+    },
+    {
+      "q": "How are reminders triggered?",
+      "a": "From the treatment record. When a vaccine is given, the next due date is calculated and a reminder is scheduled."
+    }
+  ],
+  "relatedSlugs": [
+    "insurance-software-development",
+    "fitness-app-development",
+    "wearable-app-development"
+  ],
+  "finalCta": {
+    "title": "Build Pet Care Software Clinics and Owners Both Use",
+    "text": "Tell us who your users are and how they book today. We will propose a first release and what it would replace.",
+    "bullets": [
+      "Clinic and owner sides on one model",
+      "Fixed estimate after discovery",
+      "You own the data and the code"
+    ]
+  },
+  "matrix": {
+    "title": "Pet care software: generic booking tool vs veterinary-specific system",
+    "intro": "Compare a general appointment app with a system that understands animal patients.",
+    "columns": [
+      "On",
+      "Generic booking app",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Patient record",
+        "A customer name with a pet note.",
+        "Species, breed, weight history and linked owners."
+      ],
+      [
+        "Vaccines",
+        "Reminders typed in manually.",
+        "Schedules by species and age with automatic reminders."
+      ],
+      [
+        "Estimates",
+        "Paper or email quotes.",
+        "Itemised estimates the owner approves in the app."
+      ],
+      [
+        "Prescriptions",
+        "Free text.",
+        "Dose by weight, with drug log entries."
+      ],
+      [
+        "Owner experience",
+        "Phone calls to rebook.",
+        "Owner app showing history, booking and payments."
+      ],
+      [
+        "Pricing",
+        "Per-user subscription.",
+        "Fixed build, then hosting you control."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Clinic workflow discovery",
+      "text": "A 2 or 4 week workshop with front desk and vets, ending in scope and a fixed estimate.",
+      "bestFor": "Practices or founders scoping a new system.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope practice system",
+      "text": "Records, scheduling, billing and an owner app built to agreed milestones.",
+      "bestFor": "Teams with a defined clinic or grooming workflow.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated app developers",
+      "text": "Web and mobile engineers on your board from $23 per hour.",
+      "bestFor": "Pet-tech products expanding features.",
+      "featured": false
+    }
+  ]
+}

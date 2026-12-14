@@ -1,0 +1,322 @@
+{
+  "n": 175,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "django-developers",
+  "nav": "Django Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Hire Django Developers for Python Backends | Rhinon Labs",
+    "metaDesc": "Hire Django developers vetted on ORM design, Django REST Framework, Celery and migrations. From $23 per hour, no minimums, overlap with US and UK hours."
+  },
+  "hero": {
+    "title": "Django Developers for Hire Who Know the ORM and the Admin",
+    "intro": "Your Django backlog starts moving in week one. Our engineers build APIs with Django REST Framework. They design models and migrations that survive real data. They run background work on Celery. They join your repository and standups from $23 per hour.",
+    "ctaLabel": "Meet a Django Developer",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "ORM done carefully",
+        "text": "select_related, prefetch_related and indexes used to keep query counts flat as data grows."
+      },
+      {
+        "title": "Migrations without downtime",
+        "text": "Schema changes split into safe steps that do not lock large PostgreSQL tables."
+      },
+      {
+        "title": "Admin as a product tool",
+        "text": "Django admin customised into an operations console with filters, actions and permissions."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Django engineer who works inside your codebase and process. They ship tested pull requests."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups and SaaS teams with Python backends. Also companies that maintain older Django apps."
+    },
+    {
+      "title": "Timeline",
+      "text": "We usually propose candidates within days. The engineer opens a first pull request in week one."
+    },
+    {
+      "title": "Team",
+      "text": "One dedicated developer, a part-time engineer or a small backend team."
+    },
+    {
+      "title": "Ownership",
+      "text": "All code and work product belong to you."
+    },
+    {
+      "title": "Stack",
+      "text": "Python, Django, Django REST Framework, Celery, PostgreSQL, Redis and pytest."
+    }
+  ],
+  "overview": {
+    "title": "Dedicated Django Developers Inside Your Team",
+    "paragraphs": [
+      "Django gives a team a lot for free: an ORM, migrations, auth, forms and an admin panel. The trouble starts when the free parts are used carelessly. N+1 queries in serializers slow every list endpoint. A migration that adds a column with a default locks a busy table. Signals hide business logic where nobody looks. Our developers are vetted on exactly these problems.",
+      "In their first week, a developer sets up the project locally, reads your models and URL routes, and fixes a real bug or ships a small endpoint. They run the Django Debug Toolbar or query logs on slow views early, so you get a list of performance fixes as a side effect of onboarding.",
+      "Teams weighing django developers vs freelancers usually care about continuity. A dedicated developer through us comes with code review from a senior, a free replacement if the fit is wrong, and no competing client deadlines. For a small product team, the best django developers solutions tend to be one senior owner of the backend rather than several part-timers making separate decisions about models.",
+      "A Django app tends to slow down in the same places: N+1 queries in the admin, migrations that lock a big table, and Celery tasks that retry forever. Our Django developers look there first. In week one they read your models, run the query profiler on the slowest pages, tighten permissions in the admin and fix the first batch of slow views. You see the changes as small pull requests with tests, not a rewrite."
+    ],
+    "callout": {
+      "title": "Django app getting slow?",
+      "text": "Book a call and we will profile your slowest pages before proposing anything.",
+      "cta": "Profile My App"
+    }
+  },
+  "workflow": {
+    "title": "How You Hire a Django Developer With Us",
+    "steps": [
+      {
+        "title": "Share the role",
+        "text": "Django version, key packages, seniority and hours."
+      },
+      {
+        "title": "Review profiles",
+        "text": "Shortlisted developers with relevant Django and DRF work."
+      },
+      {
+        "title": "Interview",
+        "text": "Your team runs a technical call and picks a developer."
+      },
+      {
+        "title": "Start",
+        "text": "Access, onboarding and a first ticket."
+      }
+    ],
+    "banner": {
+      "text": "Tell us what your Django backend does and where it hurts. We will match a developer to it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Django Developers in India Working Your Hours",
+    "items": [
+      {
+        "title": "Django Developers for Startups",
+        "text": "Building an MVP backend with DRF, token or session auth, Stripe webhooks and the admin as your first back office. Django suits startups that want an internal tool on day one."
+      },
+      {
+        "title": "Django Developers Hourly Rate",
+        "text": "Rates start from $23 per hour and depend on seniority. There is no minimum commitment, so you can start part time and increase hours."
+      },
+      {
+        "title": "Django Developers Hiring Process",
+        "text": "A Python and Django build test, a review of model design and query efficiency, and a call on how they handle migrations on large tables."
+      },
+      {
+        "title": "API and Integration Work",
+        "text": "REST or GraphQL APIs with DRF or Strawberry, webhook receivers, and third-party integrations run as Celery tasks with retries."
+      },
+      {
+        "title": "Upgrades and Legacy Django",
+        "text": "Moving older projects to supported Django and Python versions, replacing deprecated packages and adding tests where there were none."
+      },
+      {
+        "title": "Performance and Async",
+        "text": "Query profiling, caching with Redis, async views where useful, and moving slow work into background queues."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How We Vet Django Developers",
+    "items": [
+      {
+        "title": "Model design review",
+        "text": "Candidates design models for a small domain and explain their constraints and indexes."
+      },
+      {
+        "title": "Query count check",
+        "text": "We test whether they spot and fix N+1 queries in a sample serializer."
+      },
+      {
+        "title": "Testing habits",
+        "text": "pytest-django and factory usage are part of the build test."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If a developer is not the right fit, we replace them at no extra cost."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Role brief",
+      "text": "Stack, current codebase state and goals.",
+      "deliverable": "Role profile"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Developers matched on Django experience.",
+      "deliverable": "Profiles and code samples"
+    },
+    {
+      "title": "Selection",
+      "text": "Interviews run by your team.",
+      "deliverable": "Chosen developer"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Local setup, first bug fix or endpoint.",
+      "deliverable": "First merged pull request"
+    },
+    {
+      "title": "Check-ins",
+      "text": "Regular reviews of output and fit.",
+      "deliverable": "Progress summary"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Python"
+    },
+    {
+      "name": "Django"
+    },
+    {
+      "name": "Django REST Framework"
+    },
+    {
+      "name": "Celery"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "pytest"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "SaaS",
+    "HealthTech SaaS",
+    "Marketplaces"
+  ],
+  "pricing": {
+    "title": "What a Django Developer Costs",
+    "range": "From $23 per hour",
+    "intro": "Pricing starts at $23 per hour with no minimum commitment.",
+    "paragraphs": [
+      "The rate depends on seniority and specialism. A developer maintaining CRUD endpoints costs less than one redesigning a data model under load."
+    ],
+    "factors": [
+      {
+        "title": "Seniority",
+        "text": "Mid-level developers for feature work, seniors for architecture and performance."
+      },
+      {
+        "title": "Hours per week",
+        "text": "Full-time dedicated or part-time."
+      },
+      {
+        "title": "Extra skills",
+        "text": "Data engineering, async or AI work alongside Django."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Django Developer",
+      "text": "Full time on your product, working in your sprint.",
+      "bestFor": "Ongoing backend roadmap",
+      "featured": true
+    },
+    {
+      "title": "Part-Time Django Engineer",
+      "text": "A set number of hours each week for maintenance, upgrades or reviews.",
+      "bestFor": "Stable products with a smaller backlog",
+      "featured": false
+    },
+    {
+      "title": "Backend Team",
+      "text": "A lead plus developers who own a backend module or a rebuild.",
+      "bestFor": "Larger features or migrations",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why hire through you instead of a freelance marketplace?",
+      "a": "You get continuity and a backup. If a developer leaves or is not a fit, we replace them at no extra cost, and a senior engineer reviews their work."
+    },
+    {
+      "q": "Can they work on an old Django version?",
+      "a": "Yes. They can maintain it and plan an upgrade path to a supported release."
+    },
+    {
+      "q": "Do they write front-end code too?",
+      "a": "Many do work with React or Django templates. Tell us if you need full-stack skills and we will match for it."
+    },
+    {
+      "q": "How much overlap with our time zone?",
+      "a": "Developers keep a daily overlap with US or UK hours for standups and reviews."
+    },
+    {
+      "q": "Can the developer help with deployment?",
+      "a": "Yes. Most of our Django developers work with Docker, Gunicorn, Nginx and AWS, and can set up CI pipelines for tests and migrations."
+    }
+  ],
+  "relatedSlugs": [
+    "python-developers",
+    "backend-developers",
+    "golang-developers"
+  ],
+  "finalCta": {
+    "title": "Add a Django Developer This Week",
+    "text": "Share your stack and backlog. We will send developer profiles that fit.",
+    "bullets": [
+      "From $23 per hour",
+      "No minimum commitment",
+      "Free replacement guarantee"
+    ]
+  },
+  "matrix": {
+    "title": "Dedicated Django developers vs a freelance contractor",
+    "intro": "What happens when your one contractor disappears.",
+    "columns": [
+      "On",
+      "Freelance Django contractor",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Continuity",
+        "Single person, gone when busy",
+        "Replacement guarantee and a team behind the engineer"
+      ],
+      [
+        "Cost",
+        "Quoted per project, scope arguments",
+        "From $23 per hour, no minimum commitment"
+      ],
+      [
+        "Code quality",
+        "Varies, rarely reviewed",
+        "Pull requests with tests and review notes"
+      ],
+      [
+        "Onboarding",
+        "Weeks to learn your models",
+        "Reads models and runs a profiler in week one"
+      ],
+      [
+        "Overlap",
+        "Often an awkward timezone",
+        "Hours that overlap US and UK teams"
+      ]
+    ]
+  }
+}

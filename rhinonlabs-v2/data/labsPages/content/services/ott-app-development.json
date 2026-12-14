@@ -1,0 +1,356 @@
+{
+  "n": 35,
+  "type": "service",
+  "category": "services",
+  "slug": "ott-app-development",
+  "nav": "OTT App Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "OTT App Development Company for Streaming Apps | Rhinon Labs",
+    "metaDesc": "OTT apps for mobile, web and TV: encoding pipeline, DRM, subscriptions and a content CMS. For startups and media teams launching a streaming service."
+  },
+  "hero": {
+    "title": "OTT App Development Services: From Encoding Pipeline to the TV Screen",
+    "intro": "A streaming product is four systems pretending to be one app. There is video upload and encoding, a catalog and CMS, billing and access, and players on every screen. We build all four as one product you own. Our ott app development solutions start with the video pipeline. A weak pipeline shows up as buffering on every device.",
+    "ctaLabel": "Plan My Streaming Service",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Pipeline first",
+        "text": "Uploads go through transcoding to HLS and DASH ladders before any player work starts."
+      },
+      {
+        "title": "Every screen",
+        "text": "iOS, Android, web, Android TV, Apple TV and Fire TV share one catalog API and one entitlement check."
+      },
+      {
+        "title": "Revenue wired in",
+        "text": "SVOD plans, rentals and ad slots are modeled in the data from day one, not bolted on later."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a working streaming service. It has an encoding pipeline, a content CMS, subscription billing and player apps for your launch screens. Your content team also gets daily admin dashboards."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders launching a niche streaming service. Also media and education companies putting a video library behind a paywall, and teams replacing a white-label OTT platform."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release on web and mobile with one billing model usually ships in 4 to 10 weeks. TV apps and DRM, which is copy protection, usually follow in the next phase."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, mobile and web engineers, and a backend engineer for the video pipeline. QA tests playback on real devices and slow networks."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the repositories, the AWS account holding your media and the app store listings. Nothing sits on our infrastructure."
+    },
+    {
+      "title": "Playback standards",
+      "text": "We use HLS and MPEG-DASH with adaptive bitrate. We add Widevine, FairPlay and PlayReady DRM where your licenses require it, and captions in WebVTT."
+    }
+  ],
+  "overview": {
+    "title": "Custom OTT App Development: What Sits Behind the Play Button",
+    "paragraphs": [
+      "White-label OTT platforms get you live quickly, then box you in. You pay per subscriber, the player looks like everyone else's, and you cannot change how trials, bundles or regional pricing work. A custom build means your catalog schema, your entitlement rules and your analytics belong to you, and you can change any of them in a sprint instead of filing a ticket with a vendor.",
+      "The hard parts are rarely the screens. They are the encoding ladder that decides how video looks on a 4G phone, the DRM license flow that must work on Safari and a Samsung TV, the CDN bill that grows with every viewer, and the entitlement check that has to answer in milliseconds before playback starts. We design those first and make the apps thin clients on top of them.",
+      "If you are weighing ott app development outsourcing against hiring in-house, the useful split is this: we build the pipeline, apps and billing to a production standard, then hand over runbooks so your own team can run releases and content operations after launch. You can also keep us on for TV platforms and player upgrades while your own staff handle the catalog and marketing.",
+      "The sharpest edge in streaming is not the player, it is the entitlement check. A viewer pays on the web, opens the TV app and expects it to know. A promo expires at midnight in one time zone, and a child profile should not see a title with a mature rating. We build the entitlement service as its own component that every client asks: web, iOS, Android, Roku, Apple TV and Fire TV. Billing events from Stripe or app stores update it, so access always matches payment."
+    ],
+    "callout": {
+      "title": "Subscribers paying but locked out?",
+      "text": "Book a call and we will review how your billing, accounts and entitlements connect.",
+      "cta": "Review entitlements"
+    }
+  },
+  "workflow": {
+    "title": "How a Title Goes From Upload to Playback",
+    "steps": [
+      {
+        "title": "Ingest",
+        "text": "Your team uploads a mezzanine file in the CMS. It lands in S3 and triggers an encoding job automatically."
+      },
+      {
+        "title": "Encode and package",
+        "text": "AWS Elemental MediaConvert builds the bitrate ladder, packages HLS and DASH, and attaches captions and thumbnails."
+      },
+      {
+        "title": "Publish and entitle",
+        "text": "Editors set availability windows, regions and plans. The catalog API only returns titles the viewer is entitled to watch."
+      },
+      {
+        "title": "Play and measure",
+        "text": "Players request a signed URL and DRM license, then report start time, rebuffering and completion to your analytics."
+      }
+    ],
+    "banner": {
+      "text": "Send us your content types, target devices and how you plan to charge. We will map the pipeline and the first release.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "OTT App Development for Startups and Established Media Teams",
+    "items": [
+      {
+        "title": "OTT App Development Process Built Around the Video Pipeline",
+        "text": "We set up ingest, transcoding, packaging and CDN delivery before the first screen is designed. You can watch real content on a test device in the first sprints, so encoding choices get settled early."
+      },
+      {
+        "title": "Player Apps for Mobile, Web and TV",
+        "text": "Native players on iOS and Android, a web player built on Shaka Player or Video.js, and TV apps for Android TV, tvOS and Fire TV. Each app handles resume points, downloads where licenses allow, and Chromecast or AirPlay."
+      },
+      {
+        "title": "Subscriptions, Rentals and In-App Billing",
+        "text": "Stripe for web checkout, Apple and Google in-app purchases on mobile, and server-side receipt validation so one subscription works on every screen. Trials, coupons and plan changes are handled in your backend, not hardcoded in apps."
+      },
+      {
+        "title": "Content CMS and Editorial Tools",
+        "text": "A CMS where editors manage series, seasons, episodes, artwork, rows on the home screen and availability windows. Scheduled publishing and preview links let the content team work without engineering help."
+      },
+      {
+        "title": "OTT App Development Cost Planning and CDN Spend",
+        "text": "We model encoding, storage and egress costs against your expected watch hours before you commit to a design. Choices such as ladder size, per-title encoding and cache rules are made with the monthly bill in view."
+      },
+      {
+        "title": "OTT App Development Agency in India With US and UK Overlap",
+        "text": "Our engineering team is in India and keeps working hours that overlap with US and UK mornings. You get weekly demos on staging builds, including TV builds sideloaded to test devices."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Part of a Streaming App Viewers Never See",
+    "items": [
+      {
+        "title": "Playback tested on real devices",
+        "text": "QA runs on physical phones, smart TVs and throttled networks, because emulators hide most playback bugs."
+      },
+      {
+        "title": "Entitlement in one place",
+        "text": "A single service decides who can watch what, so a plan change on web takes effect on the TV app at once."
+      },
+      {
+        "title": "No per-subscriber platform fee",
+        "text": "You pay for your own cloud usage, not a licence that scales with every new viewer."
+      },
+      {
+        "title": "AI where it earns its place",
+        "text": "Auto-generated captions, chapter markers and catalog tagging using speech and vision models, with an editor approving each change before it goes live."
+      },
+      {
+        "title": "Runbooks at handover",
+        "text": "Your team gets documented steps for publishing content, rotating DRM keys and releasing new app versions."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map content types, rights windows, target devices, monetization and expected audience size.",
+      "deliverable": "Scope, architecture diagram and a fixed estimate"
+    },
+    {
+      "title": "Pipeline and backend",
+      "text": "Ingest, encoding, catalog API, entitlement service and billing are built and tested with your sample content.",
+      "deliverable": "Working pipeline playing your titles on a test player"
+    },
+    {
+      "title": "Apps and CMS",
+      "text": "Mobile and web apps plus the editorial CMS are built in weekly increments on staging.",
+      "deliverable": "Staging builds for every launch screen"
+    },
+    {
+      "title": "Device QA and store review",
+      "text": "Playback, DRM, purchases and accessibility are tested on real devices, then submitted to Apple, Google and TV stores.",
+      "deliverable": "Approved store listings and a release checklist"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We watch startup time, errors and CDN spend after launch and fix what shows up in the first weeks.",
+      "deliverable": "Monitoring dashboards and a support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "AWS Elemental MediaConvert"
+    },
+    {
+      "name": "Amazon CloudFront"
+    },
+    {
+      "name": "Shaka Player"
+    },
+    {
+      "name": "ExoPlayer (Media3)"
+    },
+    {
+      "name": "AVPlayer"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Widevine"
+    },
+    {
+      "name": "FairPlay Streaming"
+    }
+  ],
+  "industries": [
+    "Media and Entertainment",
+    "EdTech",
+    "Fitness",
+    "Faith and Community",
+    "B2B SaaS"
+  ],
+  "pricing": {
+    "title": "What Drives the Cost of a Streaming App",
+    "range": "",
+    "intro": "Cost depends far more on screens and rights than on the number of features in the menu.",
+    "paragraphs": [
+      "A web and mobile launch with one subscription plan and no DRM is a very different project from a launch on five TV platforms with studio content that requires hardware-backed DRM. We price after discovery, as a fixed scope with milestones, so you know the number before the build starts.",
+      "Running costs matter as much as build costs. Egress from the CDN usually becomes your largest monthly line, so we share an estimate per thousand watch hours before you choose a design."
+    ],
+    "factors": [
+      {
+        "title": "Screens at launch",
+        "text": "Each TV platform is a separate app with its own player, focus navigation and store review."
+      },
+      {
+        "title": "DRM and rights",
+        "text": "Multi-DRM licensing, key rotation and geo-restrictions add backend work and per-license fees."
+      },
+      {
+        "title": "Monetization model",
+        "text": "SVOD alone is simpler than mixing subscriptions, rentals, bundles and ad insertion."
+      },
+      {
+        "title": "Live versus on-demand",
+        "text": "Live streams need ingest, low-latency packaging and capacity planning for peak events."
+      },
+      {
+        "title": "Library migration",
+        "text": "Re-encoding an existing catalog and moving subscribers adds a one-time workstream."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need DRM for our streaming app?",
+      "a": "Only if your content licenses require it or piracy is a real business risk. Studio and sports content usually requires Widevine, FairPlay and PlayReady. Original educational or fitness content often launches with signed URLs and token authentication, then adds DRM later."
+    },
+    {
+      "q": "Which TV platforms should we launch on first?",
+      "a": "Start where your audience already watches, which is usually Android TV, Fire TV and Apple TV. Samsung Tizen, LG webOS and Roku each need separate builds, so we add them once the first platforms prove demand."
+    },
+    {
+      "q": "Can you migrate our library from Vimeo OTT, Uscreen or another platform?",
+      "a": "Yes. We export your titles, metadata and subscriber list, re-encode where needed, and plan the subscriber cutover so billing does not double charge anyone. App store subscriptions need extra care because they cannot be moved between developer accounts freely."
+    },
+    {
+      "q": "Can we run live events as well as on-demand video?",
+      "a": "Yes, using AWS Elemental MediaLive or a managed service such as Mux for live ingest, with recordings flowing back into your on-demand catalog. Live adds latency and scaling decisions we agree in discovery."
+    },
+    {
+      "q": "How do you handle Apple and Google in-app purchase rules?",
+      "a": "We design billing so purchases made on mobile go through the store where its rules require it, and purchases made on web go through Stripe. A server-side entitlement service reconciles both, so a viewer has one account regardless of where they paid."
+    },
+    {
+      "q": "Who owns the content and viewer data?",
+      "a": "You do. Media, catalog data and viewer records live in your own cloud account, and the analytics events are written to storage you control."
+    }
+  ],
+  "relatedSlugs": [
+    "mobile-app-development",
+    "flutter-application-development",
+    "web-application-development",
+    "discovery-workshop"
+  ],
+  "finalCta": {
+    "title": "Plan Your Streaming Launch",
+    "text": "Tell us what you stream, who watches and where. We will come back with a pipeline design, a device plan and a fixed estimate.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Fixed estimate after a 2 or 4 week discovery, credited to the build",
+      "You own the code, the cloud account and the store listings"
+    ]
+  },
+  "matrix": {
+    "title": "OTT apps: white-label platform vs custom streaming product",
+    "intro": "Compare renting a video platform with owning the product around your catalog.",
+    "columns": [
+      "On",
+      "White-label OTT platform",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Cost model",
+        "Per-subscriber fees that rise with growth.",
+        "Fixed build, then infrastructure costs you control."
+      ],
+      [
+        "Player and screens",
+        "Shared template with your logo.",
+        "Custom player and TV-first interfaces."
+      ],
+      [
+        "Pricing logic",
+        "Fixed plans.",
+        "Trials, bundles and regional prices as rules."
+      ],
+      [
+        "Access control",
+        "Per-platform checks.",
+        "One entitlement service for web, mobile and TV."
+      ],
+      [
+        "Content pipeline",
+        "Upload then wait.",
+        "Encoding with adaptive bitrate ladders and DRM options."
+      ],
+      [
+        "Data",
+        "Locked in the vendor dashboard.",
+        "Viewer and revenue data in your own database."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "OTT discovery",
+      "text": "A 2 or 4 week workshop on catalog, billing and devices, ending in architecture and a fixed estimate.",
+      "bestFor": "Media owners scoping a streaming product.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope OTT build",
+      "text": "Ingest, catalog, entitlements and first client apps built to agreed milestones.",
+      "bestFor": "Teams with content ready and a target device list.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated streaming engineers",
+      "text": "Backend and client engineers on your board from $23 per hour.",
+      "bestFor": "Platforms adding devices and regions.",
+      "featured": false
+    }
+  ]
+}

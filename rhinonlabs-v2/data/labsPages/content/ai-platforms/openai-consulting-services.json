@@ -1,0 +1,341 @@
+{
+  "n": 124,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "openai-consulting-services",
+  "nav": "OpenAI Consulting",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "OpenAI Consulting Services | Rhinon Labs",
+    "metaDesc": "OpenAI builds for SaaS and SMB teams: Responses API agents, structured extraction, Realtime voice and embeddings search, with evals and cost controls."
+  },
+  "hero": {
+    "title": "OpenAI Development Company for Agents, Voice and Extraction",
+    "intro": "OpenAI offers the widest toolkit under one roof. It has text and reasoning models, embeddings, speech, images and a built-in agent runtime. We pick only the parts your feature needs. We build them into your product or operations with approval steps, logs and a clear monthly cost per task.",
+    "ctaLabel": "Talk Through My OpenAI Plan",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Typed outputs",
+        "text": "Structured Outputs with JSON Schema, so your code receives fields, not paragraphs to parse."
+      },
+      {
+        "title": "Voice and text in one stack",
+        "text": "Realtime API, transcription and text models share tools and logging."
+      },
+      {
+        "title": "Measured before launch",
+        "text": "Each feature ships with an evaluation set and a cost estimate per call."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "An OpenAI feature or agent running in production. Prompts and tool definitions sit in your repository. You also get a test set, call logs and a usage dashboard. We document model choices and fallbacks."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies adding AI to their product, and SMBs automating support, sales or back-office work. It suits teams that already lean toward OpenAI and want it built properly, not as a quick demo."
+    },
+    {
+      "title": "Timeline",
+      "text": "Focused features usually ship in 4 to 10 weeks. Voice agents take longer, because delays and interruptions need real-call testing."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for prompts, tools and testing, a full-stack developer for integration and screens, and a tech lead who reviews design and spend."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, test sets, repositories, and your OpenAI organization and API keys. We never run your traffic through our account."
+    },
+    {
+      "title": "Stack",
+      "text": "We build on the Responses API and the OpenAI Agents SDK. We use text-embedding-3 models for search. Services run in Python or TypeScript on AWS or your existing cloud."
+    }
+  ],
+  "overview": {
+    "title": "OpenAI Integration for Business: Where It Fits Best",
+    "paragraphs": [
+      "OpenAI is the practical default when one feature needs several capabilities at once. A support assistant might transcribe a call, search your help center with embeddings, extract a structured case record and draft a reply. With OpenAI that is one vendor, one bill and one set of SDKs. Structured Outputs are a real strength for extraction work: you define a JSON Schema and the response conforms to it, which removes a whole class of parsing bugs in invoice, form and email processing.",
+      "On OpenAI vs alternatives: Claude often handles very long documents and long tool-calling chains well, Gemini is strong with video and large mixed-media inputs, and open-weight models suit strict on-premise needs. If your company runs on Azure, Azure OpenAI gives you similar models inside your Azure tenant. We benchmark the candidates on twenty or thirty of your real tasks and pick on quality, latency and cost per task, then keep the code portable.",
+      "Teams often start with one chat prompt, then add transcription, then search, then extraction, and end up with four loosely tied scripts. A failed step gets noticed by a customer. We build on OpenAI as one pipeline: speech to text, retrieval, structured extraction and, where it helps, a voice reply, all with schemas, retries and logs. Actions that change data pause for confirmation. You see token spend per step, so the cost of each feature is not a surprise."
+    ],
+    "callout": {
+      "title": "Prototype scripts need to become a product?",
+      "text": "Book a call and we will map your steps into one reliable pipeline.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How an OpenAI Feature Moves From Idea to Production",
+    "steps": [
+      {
+        "title": "Sample the task",
+        "text": "We collect real inputs and the outputs a good employee would produce."
+      },
+      {
+        "title": "Prototype the call",
+        "text": "We design the prompt, tools and output schema and test them against the samples."
+      },
+      {
+        "title": "Wire it in",
+        "text": "The call is integrated into your app or workflow with retries, timeouts and approval steps."
+      },
+      {
+        "title": "Watch it live",
+        "text": "Logs, evaluation runs and spend tracking continue after launch."
+      }
+    ],
+    "banner": {
+      "text": "Send us the task you want OpenAI to handle. We will prototype it on your samples and show the cost per call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "OpenAI AI Agents and Features We Build",
+    "items": [
+      {
+        "title": "OpenAI Use Cases We Ship Most",
+        "text": "Email and ticket triage with drafted replies, invoice and form extraction into your database, semantic search over help centers and internal docs, and sales call summaries pushed into the CRM."
+      },
+      {
+        "title": "OpenAI Consulting Cost and Usage Planning",
+        "text": "We estimate tokens per task from real samples, choose the smallest model that passes evaluation and move non-urgent jobs to the Batch API. You get a monthly cost forecast before the build is approved."
+      },
+      {
+        "title": "OpenAI Data Privacy and Retention Setup",
+        "text": "OpenAI states that API data is not used for training by default. We confirm retention terms for your organization, redact sensitive fields before calls, scope API keys per project and keep logs in your own storage."
+      },
+      {
+        "title": "Agents With the Agents SDK",
+        "text": "Agents that call your APIs through function tools, hand off between specialists and stop for human confirmation before writes. Traces are kept for every run."
+      },
+      {
+        "title": "Voice Agents on the Realtime API",
+        "text": "Phone and in-app voice assistants for booking, intake or first-line support, with tool calls into your systems and a transfer path to a person."
+      },
+      {
+        "title": "AI Features Inside Your SaaS",
+        "text": "OpenAI solutions shipped as part of your product, with per-tenant usage limits, streaming responses in the UI and feature flags for gradual rollout."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Decides Whether an OpenAI Build Holds Up",
+    "items": [
+      {
+        "title": "Pinned model versions",
+        "text": "We pin model snapshots and rerun evaluations before upgrading, so behavior does not change silently."
+      },
+      {
+        "title": "Schema-validated responses",
+        "text": "Outputs are checked against schemas, and anything invalid is retried or sent to a person."
+      },
+      {
+        "title": "Approval gates",
+        "text": "Agents act, then pause where a person must confirm an important write."
+      },
+      {
+        "title": "Full logging",
+        "text": "Prompts, tool calls, outputs, approvals and token usage are logged for every request."
+      },
+      {
+        "title": "Fallback paths",
+        "text": "Rate limits and outages trigger retries, queueing or a secondary model, not an error screen."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We define the task, gather samples and benchmark OpenAI against alternatives.",
+      "deliverable": "Benchmark results and fixed estimate"
+    },
+    {
+      "title": "Prototype",
+      "text": "We build the prompt, schema and tools and test them on your samples.",
+      "deliverable": "Prototype with sample outputs"
+    },
+    {
+      "title": "Integration",
+      "text": "We connect the feature to your systems with approval steps and error handling.",
+      "deliverable": "Feature on staging, demoed weekly"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We run the full evaluation set and tune prompts and model choice for cost.",
+      "deliverable": "Evaluation and cost report"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We release behind a feature flag and monitor quality, latency and spend.",
+      "deliverable": "Production release and monitoring dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "OpenAI Responses API"
+    },
+    {
+      "name": "OpenAI Agents SDK"
+    },
+    {
+      "name": "OpenAI Realtime API"
+    },
+    {
+      "name": "text-embedding-3"
+    },
+    {
+      "name": "Azure OpenAI"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "E-commerce"
+  ],
+  "pricing": {
+    "title": "What Drives OpenAI Build and Running Costs",
+    "range": "",
+    "intro": "The build is a fixed-scope project. Running cost is per token, per audio minute and for any hosting you add.",
+    "paragraphs": [
+      "Reasoning models cost more per task because they spend tokens thinking before they answer, so we only use them where the evaluation shows a real quality gain. Voice features cost more to run than text. We forecast monthly spend from your expected volume before you approve the build."
+    ],
+    "factors": [
+      {
+        "title": "Model choice",
+        "text": "Smaller models handle classification and extraction cheaply. Reasoning models are reserved for steps that need them."
+      },
+      {
+        "title": "Volume and input length",
+        "text": "Long documents and chat histories sent on every call drive cost. Retrieval and summarization keep inputs short."
+      },
+      {
+        "title": "Voice minutes",
+        "text": "Realtime voice is billed by audio, so call length and concurrency matter."
+      },
+      {
+        "title": "Integration depth",
+        "text": "Each system the feature reads from or writes to adds build and test effort."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Does OpenAI use our API data for training?",
+      "a": "OpenAI states that data sent through the API is not used to train models by default. Data may be retained for a limited period for abuse monitoring, and eligible customers can request zero data retention. We confirm the current terms for your organization before launch."
+    },
+    {
+      "q": "Should we use OpenAI directly or Azure OpenAI?",
+      "a": "Use Azure OpenAI if your company already runs on Azure and wants billing, networking and access control there. Use OpenAI directly for the newest features first. The code we write works with either."
+    },
+    {
+      "q": "What is the difference between a chatbot and an OpenAI agent?",
+      "a": "A chatbot answers questions. An agent calls tools to look things up and take actions, such as updating a ticket or booking a slot. Our agents pause for human approval before important actions."
+    },
+    {
+      "q": "How do you stop the model from making things up?",
+      "a": "We ground answers in your data through retrieval, require citations where it matters and validate outputs against schemas. The evaluation set measures how often it fails, and failures go to a person."
+    },
+    {
+      "q": "Can you fix an OpenAI prototype we already built?",
+      "a": "Yes. We usually start by adding an evaluation set and logging, then fix prompts, error handling and costs. Often the prototype logic stays and the surrounding engineering is what changes."
+    }
+  ],
+  "relatedSlugs": [
+    "anthropic-claude-integration-services",
+    "azure-openai-integration-services",
+    "google-gemini-integration-services"
+  ],
+  "finalCta": {
+    "title": "Prototype Your OpenAI Feature on Real Data",
+    "text": "Bring the task and a handful of examples. We will show you working output and the cost per call.",
+    "bullets": [
+      "Benchmark against Claude and Gemini on your samples",
+      "Monthly cost forecast before the build",
+      "NDA signed before we look at anything"
+    ]
+  },
+  "matrix": {
+    "title": "Stitching OpenAI scripts together vs one engineered pipeline",
+    "intro": "This shows how loosely connected scripts differ from a single designed OpenAI pipeline.",
+    "columns": [
+      "On",
+      "Loose scripts",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Surprise token bills per feature",
+        "Cost per step measured and reported weekly"
+      ],
+      [
+        "Output",
+        "Free text parsed with regexes",
+        "Schema-validated structured output"
+      ],
+      [
+        "Actions",
+        "Model writes straight to systems",
+        "Confirmation step before important writes"
+      ],
+      [
+        "Failures",
+        "Silent errors until a user complains",
+        "Retries, alerts and per-run logs"
+      ],
+      [
+        "Quality",
+        "Judged by feel",
+        "Evaluation set before launch, monitoring after"
+      ],
+      [
+        "Ownership",
+        "Personal API keys in a repo",
+        "Your org account, keys and prompts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "OpenAI discovery",
+      "text": "A 2 or 4 week workshop on use cases, data flow and cost, with a fixed estimate.",
+      "bestFor": "Teams choosing between models and approaches",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price pipeline build",
+      "text": "Agents, extraction or voice features delivered in milestones with weekly staging demos.",
+      "bestFor": "A defined feature set on OpenAI",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour for ongoing features and tuning.",
+      "bestFor": "Products with a steady AI roadmap",
+      "featured": false
+    }
+  ]
+}

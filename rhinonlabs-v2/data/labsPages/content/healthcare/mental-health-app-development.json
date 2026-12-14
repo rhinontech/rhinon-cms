@@ -1,0 +1,357 @@
+{
+  "n": 98,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "mental-health-app-development",
+  "nav": "Mental Health App Development",
+  "menuGroup": "HEALTHCARE",
+  "seo": {
+    "metaTitle": "Mental Health App Development Company | Rhinon Labs",
+    "metaDesc": "Mental health app development company: therapist matching, sessions, PHQ-9 and GAD-7 tracking, journaling and crisis escalation, built with privacy first."
+  },
+  "hero": {
+    "title": "Mental Health App Development Services With Crisis Paths Designed First",
+    "intro": "People open a mental health app at their lowest moments, often late at night. The app must know what to do when someone says they want to hurt themselves. It must keep journal entries very private. We design those paths first. Then we build the therapy, coaching or self-care product around them.",
+    "ctaLabel": "Plan My Mental Health App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Crisis escalation",
+        "text": "Risk language routes to a human and to local crisis lines, never to a chatbot alone."
+      },
+      {
+        "title": "Private by design",
+        "text": "No advertising SDKs, encrypted journals and health data kept out of analytics tools."
+      },
+      {
+        "title": "Care you can measure",
+        "text": "Standard questionnaires like PHQ-9 and GAD-7 tracked over time for clinicians and users."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A client app and a console for therapists or coaches. You also get an admin dashboard for clinical oversight. The backend handles sessions, messaging, assessments and content."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Digital mental health startups and therapy or coaching platforms. Also wellbeing vendors and HealthTech companies adding behavioral health to a bigger product."
+    },
+    {
+      "title": "Timeline",
+      "text": "The mental health app development timeline is 4 to 10 weeks for a first release. Video, billing or clinical AI add time."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, mobile and backend engineers, and a designer. The designer handles sensitive flows. QA tests crisis and consent paths in every release."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, content you commission and cloud accounts."
+    },
+    {
+      "title": "Clinical input",
+      "text": "Your clinical lead signs off on assessments, crisis wording and escalation rules. We build what they approve. We log every escalation."
+    }
+  ],
+  "overview": {
+    "title": "Custom Mental Health App Development for Therapy, Coaching and Self-Care",
+    "paragraphs": [
+      "Mental health products split into three shapes. Therapy platforms match clients with licensed clinicians and run sessions, notes and billing. Coaching and peer support platforms run structured programmes with lighter clinical oversight. Self-care apps offer exercises, journaling and mood tracking with no clinician in the loop. Each shape changes the data you hold and the risks you carry, so discovery starts by naming which one you are building.",
+      "Privacy carries more weight here than in almost any other health app. A journal entry or a therapy message can be more sensitive than a diagnosis. We keep that data out of ad and analytics SDKs, encrypt it at rest with per-user keys where it helps, and separate clinician notes from anything the client can see.",
+      "If you are researching the best mental health solutions to model yours on, look at how they handle the bad night. Who sees a risk flag, how fast, and what the user is shown while they wait. That design decides whether the product is safe to put in front of people.",
+      "Mental health apps carry risks that most products do not. A message that signals self-harm cannot sit in a queue until Monday. A mood chart must not be visible to a coach who should only see session notes. We design the crisis path first: keyword and model-based detection, a fixed message with local helpline details, an alert to a named human, and a log. Then we build mood tracking, sessions and journaling around it with consent screens users can change at any time."
+    ],
+    "callout": {
+      "title": "Crisis path not defined yet?",
+      "text": "Book a call and we will draft the escalation path before any feature work.",
+      "cta": "Draft My Crisis Path"
+    }
+  },
+  "workflow": {
+    "title": "How care runs through the app",
+    "steps": [
+      {
+        "title": "Intake and matching",
+        "text": "Short intake, baseline PHQ-9 or GAD-7, preferences and availability, then a match to a therapist or programme."
+      },
+      {
+        "title": "Sessions",
+        "text": "Booked video or chat sessions, with notes kept in the clinician's console and not shown to the client."
+      },
+      {
+        "title": "Between sessions",
+        "text": "Exercises, journaling, mood check-ins and secure messages, with assessment scores charted over time."
+      },
+      {
+        "title": "Risk handling",
+        "text": "Flagged language or high scores alert the on-call clinician and show the user crisis line details for their country."
+      }
+    ],
+    "banner": {
+      "text": "Tell us your care model and who is on call. We will design the crisis path before anything else.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Mental Health App for Startups: What to Build First",
+    "items": [
+      {
+        "title": "Mental Health App Features That Support Care Between Sessions",
+        "text": "Mood check-ins, guided CBT exercises, journaling, reminders and secure messaging with the care team. Measurement-based care charts show PHQ-9 and GAD-7 trends to clinicians and, if you choose, to clients."
+      },
+      {
+        "title": "Mental Health App Development Cost",
+        "text": "Cost follows the care model. A self-care app with content and journaling is smaller than a therapy platform with matching, video, clinician notes and insurance billing."
+      },
+      {
+        "title": "Mental Health App Development in India",
+        "text": "Our India-based team builds for the US, UK, UAE and Indian markets. For India we add multilingual content, UPI payments and crisis details that include the Tele-MANAS helpline."
+      },
+      {
+        "title": "Therapist Matching and Scheduling",
+        "text": "Matching on specialty, language, licence location and availability, with booking and reminders. Clients can switch therapists without losing their history."
+      },
+      {
+        "title": "Clinician Console",
+        "text": "Caseload view, session notes kept separate from client-visible records, assessment trends, risk flags and supervision review for junior staff."
+      },
+      {
+        "title": "AI With Strict Boundaries",
+        "text": "Useful AI here is narrow: drafting session summaries for the clinician to approve, or tagging journal entries for the client's own review. Risk language is always routed to people."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What We Refuse to Cut in a Mental Health App",
+    "items": [
+      {
+        "title": "Crisis paths tested every release",
+        "text": "QA runs scripted risk messages through the app before each release and checks who was alerted and what the user saw."
+      },
+      {
+        "title": "No ad trackers",
+        "text": "We do not install advertising SDKs, and analytics events never carry health data."
+      },
+      {
+        "title": "Separated clinical notes",
+        "text": "Psychotherapy notes live apart from the client record with their own access rules."
+      },
+      {
+        "title": "Gentle, plain screens",
+        "text": "Short text, no streak shaming and clear exits. Designed with your clinical lead, tested with real users."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Care model, clinical roles, on-call cover, markets and data rules agreed.",
+      "deliverable": "Care flow, crisis path and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Sensitive flows prototyped and reviewed with your clinical lead and a few target users.",
+      "deliverable": "Tested prototype and content guidelines"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints on staging, with crisis path tests added from the first sprint.",
+      "deliverable": "Working app on staging"
+    },
+    {
+      "title": "Clinical pilot",
+      "text": "A small group of clients and clinicians use it under supervision.",
+      "deliverable": "Pilot review with escalation logs"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Store release, monitoring of alerts and post-launch support.",
+      "deliverable": "Live app, alert dashboard and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "LiveKit"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "AWS KMS"
+    },
+    {
+      "name": "Claude"
+    }
+  ],
+  "industries": [
+    "Digital mental health",
+    "Employee wellbeing platforms",
+    "Therapy marketplaces",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What a mental health app costs",
+    "range": "",
+    "intro": "We give a fixed estimate after discovery, once the care model and markets are clear.",
+    "paragraphs": [
+      "The care model drives cost more than the screen count. Adding licensed clinicians means matching, scheduling, notes, supervision and often insurance billing. Self-care products spend more on content and engagement design instead. Running costs include video, messaging, hosting and any AI model usage."
+    ],
+    "factors": [
+      {
+        "title": "Care model",
+        "text": "Self-care, coaching and licensed therapy each carry different features and safeguards."
+      },
+      {
+        "title": "Sessions",
+        "text": "Live video and group sessions add media infrastructure and scheduling logic."
+      },
+      {
+        "title": "Billing",
+        "text": "Insurance claims or employer billing add integrations beyond card payments."
+      },
+      {
+        "title": "Content",
+        "text": "Guided programmes, audio and translations add production and content management work."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules that shape mental health products",
+    "intro": "Which rules apply depends on your care model and markets. We agree the compliance scope in writing for each project.",
+    "rows": [
+      {
+        "rule": "HIPAA Privacy Rule, psychotherapy notes (US)",
+        "requirement": "Psychotherapy notes kept separate from the medical record get extra protection from disclosure.",
+        "whatWeBuild": "A separate notes store with clinician-only access and logged reads."
+      },
+      {
+        "rule": "42 CFR Part 2 (US)",
+        "requirement": "Covered substance use disorder treatment records have stricter consent rules for disclosure.",
+        "whatWeBuild": "Consent records per disclosure and segmented data for covered programmes."
+      },
+      {
+        "rule": "FTC Health Breach Notification Rule (US)",
+        "requirement": "Health apps outside HIPAA must notify users and the FTC after unauthorised disclosure of health data.",
+        "whatWeBuild": "No health data in third-party SDKs, plus data flow maps and access logs."
+      },
+      {
+        "rule": "Mental Healthcare Act 2017 (India)",
+        "requirement": "People with mental illness have a right to confidentiality of their health information.",
+        "whatWeBuild": "Role-based access, encrypted records and logged access to client data."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How does the app handle someone in crisis?",
+      "a": "It routes them to people, not just a chatbot. Flagged language or high assessment scores alert the on-call clinician and show crisis line details for the user's country, such as 988 in the US. Your clinical lead approves the rules and wording."
+    },
+    {
+      "q": "Can we use AI in a mental health app?",
+      "a": "Yes, in narrow roles with human review. Good uses are drafting session summaries for clinicians or helping users tag their own journal entries. We do not build AI that gives therapy or handles risk on its own."
+    },
+    {
+      "q": "How do you protect journal entries?",
+      "a": "They are encrypted at rest, kept out of analytics and logs, and visible only to the user unless they choose to share. Access by staff is role-based and logged."
+    },
+    {
+      "q": "Do you build therapist matching?",
+      "a": "Yes. Matching uses specialty, language, licence location and availability, and clients can switch without losing history."
+    },
+    {
+      "q": "How long does a mental health app take to build?",
+      "a": "A focused first release typically takes 4 to 10 weeks after discovery. Video sessions, insurance billing and clinical pilots add time that the estimate sets out."
+    }
+  ],
+  "relatedSlugs": [
+    "telemedicine-app-development",
+    "healthtech-app-development",
+    "doctor-appointment-app-development",
+    "healthcare-app-development"
+  ],
+  "finalCta": {
+    "title": "Design the hard moments first",
+    "text": "Tell us your care model, your clinicians and your markets. We will map the crisis path and the privacy rules, then scope the build.",
+    "bullets": [
+      "Crisis escalation to real people",
+      "No ad trackers, encrypted journals",
+      "Measurement-based care with PHQ-9 and GAD-7"
+    ]
+  },
+  "matrix": {
+    "title": "Purpose-built mental health app vs a wellness template",
+    "intro": "What the app does at the worst moment.",
+    "columns": [
+      "On",
+      "Wellness template app",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Crisis handling",
+        "Generic disclaimer in settings",
+        "Detection, helpline message and human alert designed first"
+      ],
+      [
+        "Privacy",
+        "Single account sees everything",
+        "Per-role views and consent users can withdraw"
+      ],
+      [
+        "Sessions",
+        "Links to a third-party video tool",
+        "Booking, notes and reminders inside the product"
+      ],
+      [
+        "Data",
+        "Stored wherever the template stores it",
+        "Encrypted storage and region chosen per project"
+      ],
+      [
+        "AI features",
+        "Open-ended chat with no limits",
+        "Scoped prompts, guardrails and human escalation"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to define roles, consent, crisis escalation and content, ending with a fixed estimate.",
+      "bestFor": "Founders defining their first release.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the mobile apps, practitioner dashboard and crisis flow to a fixed scope.",
+      "bestFor": "Coaching and therapy platforms with a clear first release.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add features and tune guardrails after launch.",
+      "bestFor": "Teams iterating on engagement features.",
+      "featured": false
+    }
+  ]
+}
