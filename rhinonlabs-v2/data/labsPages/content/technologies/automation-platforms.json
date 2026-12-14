@@ -1,0 +1,336 @@
+{
+  "n": 145,
+  "type": "solution",
+  "category": "technologies",
+  "slug": "automation-platforms",
+  "nav": "Automation Platforms",
+  "menuGroup": "TECHNOLOGIES",
+  "seo": {
+    "metaTitle": "Sales Automation Platform Workflows Built Right | Rhinon Labs",
+    "metaDesc": "Workflows on n8n, Make and Zapier for sales, finance and ops teams: lead routing, invoice processing and CRM sync, with error handling and AI steps where useful."
+  },
+  "hero": {
+    "title": "Low Code Development Services on n8n, Make and Zapier",
+    "intro": "Most teams already run a few Zaps that nobody owns. We design, build and maintain workflows on n8n, Make and Zapier the proper way. They are versioned and monitored, with retries and alerts. We add custom code or an AI step only where a visual block cannot do the job.",
+    "ctaLabel": "Fix My Zapier Mess",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Right tool per workflow",
+        "text": "We choose between n8n, Make, Zapier or plain code based on volume, data sensitivity and who maintains it."
+      },
+      {
+        "title": "Failures you hear about",
+        "text": "Error branches, retries and Slack or email alerts on every production workflow."
+      },
+      {
+        "title": "People approve key writes",
+        "text": "Payments, CRM stage changes and customer emails can pause for a human to confirm."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get production workflows on your automation platform. They come with documentation, error handling and a log of each run."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Sales, finance and operations teams at startups and SMBs that move data between SaaS tools by hand."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single workflow often goes live in days. A set of connected workflows across teams takes a few weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An automation engineer who knows the platforms and writes JavaScript or Python for custom steps. A lead reviews the design."
+    },
+    {
+      "title": "Ownership",
+      "text": "Workflows live in your n8n instance or your Make and Zapier accounts. Exports are saved in your repository."
+    },
+    {
+      "title": "Platforms",
+      "text": "n8n self-hosted or cloud, Make and Zapier. When a workflow outgrows them, we add custom Node.js or Python services."
+    }
+  ],
+  "overview": {
+    "title": "No Code Development Agency Work That Survives Past Launch",
+    "paragraphs": [
+      "Visual automation is quick to start and easy to break. A field gets renamed in HubSpot, a webhook times out, a Google Sheet hits its row limit, and leads stop flowing without anyone noticing for a week. Our job is to build workflows that fail loudly and recover cleanly: idempotent steps, dead-letter handling, and a run log someone checks.",
+      "We also do make automation services for teams already invested in Make scenarios, cleaning up sprawling scenarios into smaller ones with clear inputs and outputs. And when a workflow carries high volume or sensitive data, we will tell you if a self-hosted n8n instance or a small custom service is the better home for it.",
+      "Choosing between n8n, Make and Zapier is mostly a question of who will maintain the result. Zapier suits simple, linear workflows run by non-technical staff. Make handles branching and data transforms with a clearer visual map. n8n suits teams that want self-hosting, code nodes and tighter control over data. We build in the one that fits your team, then add what visual tools skip: error branches, retries, alerts to Slack, naming conventions, version exports and a one-page runbook for each workflow."
+    ],
+    "callout": {
+      "title": "Zaps nobody owns or understands?",
+      "text": "Book a call and we will inventory your current workflows and flag the fragile ones.",
+      "cta": "Inventory your flows"
+    }
+  },
+  "workflow": {
+    "title": "How We Build an Automation",
+    "steps": [
+      {
+        "title": "Trace the manual process",
+        "text": "We record each click and copy-paste someone does today, with the systems involved."
+      },
+      {
+        "title": "Pick the platform",
+        "text": "Volume, cost per task, data location and who will maintain it decide the tool."
+      },
+      {
+        "title": "Build with failure paths",
+        "text": "Each step gets validation, retries and an alert route before the happy path ships."
+      },
+      {
+        "title": "Run in parallel, then switch",
+        "text": "The workflow runs beside the manual process until outputs match."
+      }
+    ],
+    "banner": {
+      "text": "List the copy-paste jobs your team does every week. We will tell you which ones are worth automating first.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Accounting Automation Platform Workflows and More",
+    "items": [
+      {
+        "title": "Sales and CRM Automation Platforms",
+        "text": "Lead capture from forms and ads, enrichment, deduplication, round-robin assignment and follow-up tasks in HubSpot, Pipedrive or Salesforce."
+      },
+      {
+        "title": "Finance and Invoice Workflows",
+        "text": "Invoices read from email, data extracted with an AI step, matched to purchase orders and drafted in Xero or QuickBooks for a person to approve."
+      },
+      {
+        "title": "Zapier vs Make vs n8n: Choosing for You",
+        "text": "Zapier is quickest for simple, low-volume flows. Make suits branching scenarios at moderate volume. n8n fits high volume, self-hosting and custom code. We compare on your actual task counts."
+      },
+      {
+        "title": "N8n Development Services",
+        "text": "Self-hosted n8n on your AWS account with queue mode, custom nodes, credentials management, Git-backed workflow exports and monitoring."
+      },
+      {
+        "title": "Moving Off Zapier When Task Costs Climb",
+        "text": "Teams looking for zapier alternatives for business use usually hit task pricing first. We migrate workflows to Make or n8n and run both in parallel until results match."
+      },
+      {
+        "title": "AI Steps Inside Workflows",
+        "text": "Classification, extraction and drafting with Claude, OpenAI or Gemini, placed behind approval steps where the output changes a record."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens to Zaps Nobody Owns",
+    "items": [
+      {
+        "title": "Every run logged",
+        "text": "Inputs, outputs and errors for each run kept for troubleshooting."
+      },
+      {
+        "title": "Approval gates",
+        "text": "Important writes pause for a person to confirm."
+      },
+      {
+        "title": "Platform-neutral advice",
+        "text": "We have no reseller ties, so the recommendation follows your needs."
+      },
+      {
+        "title": "Code when it is cheaper",
+        "text": "If a workflow outgrows a visual tool, we move it to a small service you own."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interviews, tool inventory and a list of manual tasks with frequency.",
+      "deliverable": "Automation backlog ranked by time saved"
+    },
+    {
+      "title": "Design",
+      "text": "Trigger, steps, error paths and approvals drawn for each workflow.",
+      "deliverable": "Workflow diagrams"
+    },
+    {
+      "title": "Build",
+      "text": "Workflows built in a test workspace with sample data.",
+      "deliverable": "Tested workflows"
+    },
+    {
+      "title": "Parallel run",
+      "text": "Automation runs alongside the manual process to compare results.",
+      "deliverable": "Comparison report"
+    },
+    {
+      "title": "Handover and support",
+      "text": "Documentation, alerts and ongoing maintenance.",
+      "deliverable": "Runbook per workflow"
+    }
+  ],
+  "tech": [
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Make"
+    },
+    {
+      "name": "Zapier"
+    },
+    {
+      "name": "HubSpot"
+    },
+    {
+      "name": "Xero"
+    },
+    {
+      "name": "QuickBooks"
+    },
+    {
+      "name": "Airtable"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Claude"
+    }
+  ],
+  "industries": [
+    "SaaS",
+    "Construction",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "What Automation Work Costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each automation is scoped to its use case. Platform subscription and task fees are paid by you directly.",
+    "paragraphs": [
+      "A simple two-app sync sits at the low end. Multi-step workflows with AI extraction, approvals and several systems sit higher. We also show expected monthly platform costs for each option."
+    ],
+    "factors": [
+      {
+        "title": "Number of systems",
+        "text": "Each connected app adds auth, mapping and failure handling."
+      },
+      {
+        "title": "Volume",
+        "text": "High task counts favour self-hosted n8n over per-task pricing."
+      },
+      {
+        "title": "AI steps",
+        "text": "Extraction or drafting steps need prompts, evaluation and review screens."
+      },
+      {
+        "title": "Approvals",
+        "text": "Human-in-the-loop steps need a review interface and notifications."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which is better, Zapier, Make or n8n?",
+      "a": "It depends on volume, complexity and who maintains the workflow. Zapier is simplest, Make handles branching well, and n8n is best for high volume and self-hosting. We recommend per workflow."
+    },
+    {
+      "q": "Can you fix workflows someone else built?",
+      "a": "Yes. We audit existing Zaps or scenarios, add error handling and alerts, and consolidate duplicates."
+    },
+    {
+      "q": "Is self-hosted n8n secure?",
+      "a": "It can be, when deployed with encrypted credentials, network restrictions and regular updates. We set it up in your AWS account with those controls."
+    },
+    {
+      "q": "What happens when an API changes?",
+      "a": "The workflow fails into an error branch and alerts your team. Under a support plan we update the mapping."
+    },
+    {
+      "q": "Do you add AI to automations?",
+      "a": "Yes, where it helps, such as reading invoices or classifying emails. Steps that change records go through a human approval first."
+    }
+  ],
+  "relatedSlugs": [
+    "workflow-automation-platform",
+    "integrations",
+    "ai-models-platforms"
+  ],
+  "finalCta": {
+    "title": "Turn Copy-Paste Work Into Workflows",
+    "text": "Send us the tasks your team repeats each week and the tools involved. We will suggest the platform and the first workflows to build.",
+    "bullets": [
+      "n8n, Make or Zapier chosen per workflow",
+      "Errors alert your team",
+      "Workflows live in your accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Low-code workflows: unmanaged builds vs governed automation",
+    "intro": "Compare workflows that grew organically with ones built, monitored and documented.",
+    "columns": [
+      "On",
+      "Unmanaged workflows",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Ownership",
+        "Built by whoever needed it, under a personal account.",
+        "Company-owned accounts with named workflow owners."
+      ],
+      [
+        "Error handling",
+        "Fails silently when a field changes.",
+        "Error branches, retries and Slack alerts."
+      ],
+      [
+        "Platform choice",
+        "Whatever was installed first.",
+        "n8n, Make or Zapier chosen for each workflow."
+      ],
+      [
+        "Documentation",
+        "None.",
+        "Runbook and exported version for each workflow."
+      ],
+      [
+        "Custom logic",
+        "Awkward workarounds.",
+        "Code or AI steps added where a visual node falls short."
+      ],
+      [
+        "Pricing",
+        "Task fees creeping up.",
+        "Fixed build per workflow, then optional maintenance."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Workflow audit",
+      "text": "A short audit of existing workflows, risks and platform fit, ending in a plan and fixed estimate.",
+      "bestFor": "Teams with many unowned automations.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope workflow build",
+      "text": "A set of workflows built, monitored and documented to agreed milestones.",
+      "bestFor": "Teams with defined processes to automate.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated automation engineer",
+      "text": "An engineer on your board from $23 per hour maintaining workflows.",
+      "bestFor": "Operations teams with constant new requests.",
+      "featured": false
+    }
+  ]
+}

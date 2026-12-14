@@ -1,0 +1,338 @@
+{
+  "n": 125,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "google-gemini-integration-services",
+  "nav": "Google Gemini Integration",
+  "menuGroup": "AI MODELS",
+  "seo": {
+    "metaTitle": "Google Gemini Integration Services | Rhinon Labs",
+    "metaDesc": "We build on Gemini through Vertex AI and the Gemini API: video and PDF analysis, long-context search, Workspace automations and agents with approval steps."
+  },
+  "hero": {
+    "title": "Google Gemini Development Company for Multimodal Work",
+    "intro": "Gemini reads video, audio, images and long PDFs directly. Its Flash models are cheap enough for high-volume jobs. We build on it through Vertex AI or the Gemini API. Typical jobs are site video review, scanned document extraction and meeting analysis. We also build agents that work across Google Workspace and BigQuery.",
+    "ctaLabel": "Scope My Gemini Feature",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Native multimodal input",
+        "text": "Video, audio, images and PDFs go to the model directly, without a separate transcription or OCR step."
+      },
+      {
+        "title": "Very long context",
+        "text": "Large files and whole document sets fit in one request when retrieval would lose the thread."
+      },
+      {
+        "title": "Inside Google Cloud",
+        "text": "Vertex AI keeps IAM, regions, billing and logging in your Google Cloud project."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Gemini feature or agent running in production. Prompts and data formats sit in your repository. You also get a test set, request logs and a cost dashboard in your Google Cloud project."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Teams on Google Cloud or Google Workspace, and anyone whose data is mostly video, audio, scans or very large documents. Common Google Gemini use cases include site inspection video review, call analysis and scanned form extraction."
+    },
+    {
+      "title": "Timeline",
+      "text": "Focused features usually ship in 4 to 10 weeks. Video pipelines can need extra time for upload, chunking and storage."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for prompts, multimodal inputs and testing. A backend developer for Google Cloud pipelines. A frontend developer when the feature has screens."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, test sets, repositories and the Google Cloud project. Billing runs on your account."
+    },
+    {
+      "title": "Cloud fit",
+      "text": "We usually deploy on Vertex AI with Cloud Run and Cloud Storage. If the rest of your stack is on AWS, we call Gemini from there and move as little data as we can."
+    }
+  ],
+  "overview": {
+    "title": "Google Gemini Consulting: Choosing Gemini for the Right Jobs",
+    "paragraphs": [
+      "Gemini earns its place when inputs are large or not text. A construction company can send an hour of walkthrough video and ask for a list of visible defects with timestamps. A HealthTech SaaS vendor can extract fields from scanned referral forms without a separate OCR service. A sales team can analyze recorded calls directly from audio. Its long context window also lets you send a full contract set or codebase in one request when chunking would break cross-references.",
+      "There are trade-offs. Preview models change often and stable versions have published retirement dates, so you need version pinning and a test suite for upgrades. Free-tier Gemini API terms differ from paid and Vertex AI terms on how Google may use your content, so anything with customer data runs on a paid or Vertex AI setup. For long chains of tool calls we often compare Gemini against Claude before committing, and we keep the integration portable.",
+      "Gemini fits when your inputs are video, long PDFs, images or audio rather than short text. Without a plan, teams push a whole site walkthrough through the API, pay for it on every run and get an answer nobody can verify. We design the pipeline: when to use the long context window, when to chunk and index, how to ask for structured JSON and where a person reviews. You also get cost estimates per document or per minute of video before we commit to a design."
+    ],
+    "callout": {
+      "title": "Video or PDFs to process at scale?",
+      "text": "Book a call with a sample file and we will estimate cost per run on Gemini.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How a Gemini Pipeline Processes a File",
+    "steps": [
+      {
+        "title": "Upload",
+        "text": "Files land in Cloud Storage with metadata about the project, user and permissions."
+      },
+      {
+        "title": "Analyze",
+        "text": "Gemini receives the file with a schema-bound prompt and returns structured findings with timestamps or page references."
+      },
+      {
+        "title": "Review",
+        "text": "Findings appear in a review screen where a person accepts, edits or rejects them."
+      },
+      {
+        "title": "Write back",
+        "text": "Approved results flow to your system of record, such as a project tool, CRM or BigQuery table."
+      }
+    ],
+    "banner": {
+      "text": "Send us one video, recording or scanned file. We will show you what Gemini extracts from it and what it costs.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Google Gemini Integration for Business Teams",
+    "items": [
+      {
+        "title": "Google Gemini AI Agents on Vertex AI",
+        "text": "Agents built with Gemini function calling or Google's Agent Development Kit that read from BigQuery, Drive, Gmail or your APIs, and stop for approval before important writes. Every run is traced."
+      },
+      {
+        "title": "Google Gemini Integration Cost Modeling",
+        "text": "We measure tokens per file on your real data, route bulk work to Flash or Flash-Lite, use context caching for repeated large inputs and batch prediction for non-urgent jobs."
+      },
+      {
+        "title": "Google Gemini Data Privacy Setup",
+        "text": "Vertex AI deployment in the region you choose, service accounts with least-privilege access, redaction of sensitive fields and logs kept in your project. Compliance scope is agreed in writing per project."
+      },
+      {
+        "title": "Video and Image Analysis",
+        "text": "Inspection walkthroughs, site photos and product images turned into structured findings with timestamps or bounding descriptions, ready for review."
+      },
+      {
+        "title": "Document and Scan Extraction",
+        "text": "Scanned PDFs, handwritten forms and mixed-layout documents converted to validated JSON records with page references."
+      },
+      {
+        "title": "Workspace and BigQuery Automations",
+        "text": "Google Gemini solutions that draft documents in Docs, summarize Gmail threads into tickets or answer questions against BigQuery tables, with permissions inherited from the user."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Gemini Does Better Than Other Models",
+    "items": [
+      {
+        "title": "Grounded answers",
+        "text": "Answers cite the page, frame or row they came from, and we add Google Search grounding only where public information is wanted."
+      },
+      {
+        "title": "Version pinning",
+        "text": "Stable model versions are pinned and upgrades go through the evaluation set first."
+      },
+      {
+        "title": "Human review where it matters",
+        "text": "Findings that change records or reach customers pass through an approval step."
+      },
+      {
+        "title": "Everything is logged",
+        "text": "Requests, files referenced, outputs, approvals and token counts are stored in your project."
+      },
+      {
+        "title": "Portable code",
+        "text": "Model calls sit behind an interface, so Gemini can be swapped or combined with Claude or OpenAI."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We gather sample files and tasks and benchmark Gemini models against alternatives.",
+      "deliverable": "Benchmark and fixed estimate"
+    },
+    {
+      "title": "Prototype",
+      "text": "We build the prompt, output schema and a simple review screen on your samples.",
+      "deliverable": "Working prototype on staging"
+    },
+    {
+      "title": "Pipeline build",
+      "text": "We add storage, queues, integrations and approval steps on Google Cloud.",
+      "deliverable": "End-to-end pipeline, demoed weekly"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We run the evaluation set and tune model choice, caching and prompts.",
+      "deliverable": "Evaluation and cost report"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We release, monitor quality and spend, and manage model version upgrades.",
+      "deliverable": "Production release and upgrade runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "Vertex AI"
+    },
+    {
+      "name": "Google AI Studio"
+    },
+    {
+      "name": "Agent Development Kit"
+    },
+    {
+      "name": "Cloud Run"
+    },
+    {
+      "name": "Cloud Storage"
+    },
+    {
+      "name": "BigQuery"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Next.js"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Media"
+  ],
+  "pricing": {
+    "title": "What Drives Gemini Costs",
+    "range": "",
+    "intro": "The build is priced as a fixed scope. Running cost depends on model tier, input size and how often files are reprocessed.",
+    "paragraphs": [
+      "Video and audio are billed by the tokens they produce, which grow with length, so a one-hour video costs far more to analyze than a one-page PDF. Flash models handle most extraction at a fraction of Pro pricing. We forecast monthly spend from your file volumes before the build starts."
+    ],
+    "factors": [
+      {
+        "title": "Model tier",
+        "text": "Pro for hard reasoning, Flash or Flash-Lite for volume. We route each step by evaluation results."
+      },
+      {
+        "title": "Media length",
+        "text": "Longer video and audio produce more input tokens. Sampling and clipping reduce cost where full coverage is not needed."
+      },
+      {
+        "title": "Reprocessing",
+        "text": "Asking many questions of the same large file is where context caching saves money."
+      },
+      {
+        "title": "Integrations",
+        "text": "Connecting Workspace, BigQuery or your own systems adds build effort per system."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is Gemini API data used to train Google's models?",
+      "a": "It depends on the tier. Google's terms for unpaid Gemini API use allow content to be used to improve its products, while paid API use and Vertex AI do not. We build anything with customer data on a paid or Vertex AI setup and confirm the current terms."
+    },
+    {
+      "q": "Should we use Google AI Studio or Vertex AI?",
+      "a": "Use AI Studio for quick prototypes and Vertex AI for production. Vertex AI adds IAM, regional deployment, quotas and logging inside your Google Cloud project."
+    },
+    {
+      "q": "Can Gemini analyze long videos?",
+      "a": "Yes, Gemini accepts video as direct input and can return findings with timestamps. For long footage we usually split it into segments so results are easier to review and cost is controlled."
+    },
+    {
+      "q": "Do we need to be on Google Cloud?",
+      "a": "No, but it helps. We can call Gemini from AWS or elsewhere, though Vertex AI gives you the strongest access control and region options."
+    },
+    {
+      "q": "How is Gemini different from Claude or GPT for our use case?",
+      "a": "Gemini stands out on video, audio and very large inputs at low cost with Flash models. Claude and OpenAI may do better on some reasoning or tool-use tasks. We test all three on your samples before choosing."
+    }
+  ],
+  "relatedSlugs": [
+    "anthropic-claude-integration-services",
+    "openai-consulting-services",
+    "open-source-llm-development-services"
+  ],
+  "finalCta": {
+    "title": "See What Gemini Pulls From Your Files",
+    "text": "Send one video, call recording or scan set and we will return structured results with a cost per file.",
+    "bullets": [
+      "Real output on your own files",
+      "Model tier and monthly cost recommendation",
+      "NDA signed before we look at anything"
+    ]
+  },
+  "matrix": {
+    "title": "Calling the Gemini API directly vs a designed integration",
+    "intro": "Here is how a quick API call compares with a Gemini integration built for production.",
+    "columns": [
+      "On",
+      "Direct API calls",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Unpredictable token bills",
+        "Cost per file estimated and capped before launch"
+      ],
+      [
+        "Inputs",
+        "Whole files sent every time",
+        "Long context used where it helps, indexing where it does not"
+      ],
+      [
+        "Output format",
+        "Free text that needs cleanup",
+        "Structured JSON validated against a schema"
+      ],
+      [
+        "Verification",
+        "Trust the answer",
+        "Timestamps or page references let a person check"
+      ],
+      [
+        "Fallbacks",
+        "Errors surface to users",
+        "Retries, model fallback and queueing"
+      ],
+      [
+        "Ownership",
+        "Keys and prompts scattered in code",
+        "Your cloud project, keys and prompt library"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Gemini discovery",
+      "text": "A 2 or 4 week workshop testing your files on Gemini and ending in scope and a fixed estimate.",
+      "bestFor": "Teams unsure Gemini is the right model",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price integration",
+      "text": "Pipeline, schema, review screen and cost controls delivered in milestones.",
+      "bestFor": "A defined multimodal workflow",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour to extend and monitor the integration.",
+      "bestFor": "Growing volumes and new file types",
+      "featured": false
+    }
+  ]
+}

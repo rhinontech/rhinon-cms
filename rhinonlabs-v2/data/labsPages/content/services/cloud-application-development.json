@@ -1,0 +1,343 @@
+{
+  "n": 24,
+  "type": "service",
+  "category": "services",
+  "slug": "cloud-application-development",
+  "nav": "Cloud Application Development",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Cloud Application Development Company | Rhinon Labs",
+    "metaDesc": "Multi-tenant SaaS and internal apps built on AWS with Terraform, CI/CD and cost alerts from week one. For startups and SMBs; you own the code and the account."
+  },
+  "hero": {
+    "title": "Cloud Application Development Services on AWS",
+    "intro": "A cloud app is more than code on a server. It is a set of choices about how customers share the app, job queues, storage, regions and cost. These are hard to undo later. We make those choices with you, in writing. We build the app in your own AWS account with infrastructure as code. We hand over something your next engineer can rebuild from the repo.",
+    "ctaLabel": "Plan My Cloud Build",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Your AWS account",
+        "text": "Everything runs in an account you own, with billing, root access and IAM under your control."
+      },
+      {
+        "title": "Infrastructure as code",
+        "text": "Networks, databases and services are defined in Terraform or AWS CDK, reviewed like any other code."
+      },
+      {
+        "title": "Cost visible from day one",
+        "text": "Budgets, alerts and tagged resources show what each environment and feature costs."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a working cloud application with its setup defined in code. You get staging and production environments, release pipelines and a runbook for deploys and incidents."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups building a SaaS product and SMBs moving an internal tool off a single server. Also software companies adding a new cloud service next to an existing one."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first version typically ships in 4 to 10 weeks. Staging is live in the first sprint."
+    },
+    {
+      "title": "Team",
+      "text": "You get backend and frontend engineers, QA and a cloud engineer who owns the infrastructure code and pipelines."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, AWS account, domains and all IP."
+    },
+    {
+      "title": "Data residency",
+      "text": "We deploy to the AWS region you choose, such as us-east-1, eu-west-2, me-central-1 or ap-south-1. Your data stays there."
+    }
+  ],
+  "overview": {
+    "title": "Custom Cloud Application Development, Designed Around Your Workload",
+    "paragraphs": [
+      "Most cloud application development solutions fail on decisions made in week one. Should each customer get a separate database or share one with an organization ID on every row? Do background jobs run in a queue with retries, or in a cron script that silently stops? Is file upload direct to S3 with presigned URLs, or routed through your API? We write these decisions down as short design records so you can see the reasoning.",
+      "Our default stack is Next.js and React on the front end, Node.js or Python services, PostgreSQL, and AWS for hosting, storage and queues. We pick containers on ECS or Lambda functions based on traffic shape and long-running jobs, not habit. Search and AI features use pgvector inside PostgreSQL before reaching for a separate service.",
+      "Cloud application development outsourcing works when you can still run the system without us. So the repo holds the infrastructure code, the pipeline config and a README that gets a new engineer to a running local environment in an afternoon. Access is granted through IAM roles in your account, which you can revoke at any time, and nobody on our side needs root credentials.",
+      "Cloud bills surprise teams that moved fast. A forgotten NAT gateway, an oversized database and logs that never expire can cost more than the engineer who set them up. Worse, infrastructure clicked together in the console cannot be rebuilt when something breaks. Our cloud application development on AWS defines infrastructure in Terraform, sets up CI/CD from week one, isolates tenants in a multi-tenant design and adds cost alerts, so staging and production match and you see spend before the invoice."
+    ],
+    "callout": {
+      "title": "AWS bill creeping up?",
+      "text": "Book a call and share your last invoice breakdown; we will point out likely causes and what we would change.",
+      "cta": "Review my AWS bill"
+    }
+  },
+  "workflow": {
+    "title": "How We Take an App From Repo to Production",
+    "steps": [
+      {
+        "title": "Architecture record",
+        "text": "Tenancy model, data flows, regions and services agreed in a short written document."
+      },
+      {
+        "title": "Environments first",
+        "text": "Staging and production exist as Terraform or CDK stacks before the first feature ships."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "Every merge deploys to staging, and you review progress there each week."
+      },
+      {
+        "title": "Production hardening",
+        "text": "Backups tested by restoring them, alarms wired to a channel, and load checked on the busiest endpoints."
+      }
+    ],
+    "banner": {
+      "text": "Have an app outgrowing one server or a no-code tool? Walk us through it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Cloud Application Development for Startups and Growing SaaS Teams",
+    "items": [
+      {
+        "title": "Multi-Tenant SaaS Backends",
+        "text": "Organization-scoped data, role-based access, per-tenant settings and usage metering. We enforce tenant isolation in the data layer, not only in the UI, and test it with cross-tenant access checks."
+      },
+      {
+        "title": "Cloud Application Development Process With CI/CD From Week One",
+        "text": "GitHub Actions run tests, build images and deploy to staging on every merge. Production deploys are one click with automatic rollback when health checks fail."
+      },
+      {
+        "title": "Cloud Application Development Cost Controls",
+        "text": "AWS Budgets, cost allocation tags and a monthly review of the biggest line items. We right-size databases, add lifecycle rules to S3 and switch idle workloads to scheduled or serverless options."
+      },
+      {
+        "title": "Cloud Application Development Agency in India, Working Your Hours",
+        "text": "Our India-based team keeps a daily overlap with US, UK or UAE working hours, so reviews and incident calls happen in your day. You get weekly demos and direct access to the engineers."
+      },
+      {
+        "title": "Migration Off Single Servers and Legacy Hosting",
+        "text": "We move apps from a single VM, shared hosting or a no-code backend to managed AWS services, with a data migration rehearsal and a cutover plan you approve."
+      },
+      {
+        "title": "Event-Driven Jobs and Integrations",
+        "text": "SQS queues, EventBridge schedules and webhook receivers with retries and dead-letter queues, so a failed sync with your CRM or accounting system is visible instead of lost."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Cloud Choices That Are Hard to Undo Later",
+    "items": [
+      {
+        "title": "Decisions in writing",
+        "text": "Short architecture records explain why each service was chosen and what it would take to change it."
+      },
+      {
+        "title": "Security basics built in",
+        "text": "Encryption at rest and in transit, least-privilege IAM roles, secrets in AWS Secrets Manager and audit logs for admin actions."
+      },
+      {
+        "title": "Rebuildable from the repo",
+        "text": "If an environment is deleted, it can be recreated from code, and we prove it once before launch."
+      },
+      {
+        "title": "AI-ready data layer",
+        "text": "PostgreSQL with pgvector keeps search and retrieval in the same database, with fewer moving parts."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map workloads, users, data sensitivity and integrations, then agree scope.",
+      "deliverable": "Architecture record and fixed estimate"
+    },
+    {
+      "title": "Foundations",
+      "text": "Accounts, networks, environments and pipelines set up in code.",
+      "deliverable": "Staging and production stacks"
+    },
+    {
+      "title": "Build",
+      "text": "Features shipped in weekly slices to staging.",
+      "deliverable": "Weekly demo and changelog"
+    },
+    {
+      "title": "Launch",
+      "text": "Backups, monitoring, load checks and a cutover plan.",
+      "deliverable": "Production release and runbook"
+    },
+    {
+      "title": "Operate",
+      "text": "Patching, cost reviews, incident response and new features.",
+      "deliverable": "Monthly cost and health report"
+    }
+  ],
+  "tech": [
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "AWS CDK"
+    },
+    {
+      "name": "Amazon ECS"
+    },
+    {
+      "name": "AWS Lambda"
+    },
+    {
+      "name": "Amazon RDS for PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "Amazon SQS"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Next.js"
+    }
+  ],
+  "industries": [
+    "SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Professional services"
+  ],
+  "pricing": {
+    "title": "What Cloud Projects Cost to Build and Run",
+    "range": "",
+    "intro": "There are two numbers to plan for: the build, which we fix after discovery, and the monthly AWS bill, which we estimate before you commit.",
+    "paragraphs": [
+      "Build cost depends on the number of user roles, integrations and how strict tenant isolation must be. Running cost depends on traffic, data volume and how much must stay online around the clock. We give you a monthly AWS estimate for launch and for ten times the launch load.",
+      "If you want cloud engineers inside your own team instead, dedicated developers start from $23 per hour with no minimum commitment."
+    ],
+    "factors": [
+      {
+        "title": "Tenancy model",
+        "text": "Shared schema is cheaper to run; separate databases per customer cost more but simplify some contracts."
+      },
+      {
+        "title": "Availability needs",
+        "text": "Multi-AZ databases and redundant services add cost and are worth it for customer-facing apps."
+      },
+      {
+        "title": "Integrations",
+        "text": "Each external system brings authentication, rate limits and failure handling to build."
+      },
+      {
+        "title": "Data and AI",
+        "text": "Large file storage, search indexes and model calls drive both build and running cost."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why AWS and not Azure or Google Cloud?",
+      "a": "AWS is our default because the stack and tooling we use are mature there, but we can build on Azure or Google Cloud if your customers or credits require it. The architecture choices matter more than the provider."
+    },
+    {
+      "q": "Serverless or containers?",
+      "a": "Use serverless for spiky, short tasks and containers for steady traffic or long-running jobs. Many apps use both, and we decide per workload."
+    },
+    {
+      "q": "Can you move our app from a single server without downtime?",
+      "a": "Usually yes, with a short read-only window at worst. We rehearse the data migration on a copy first and agree a cutover plan before the real move."
+    },
+    {
+      "q": "How do you keep customer data separate?",
+      "a": "Every tenant-owned table carries an organization ID, and access is enforced in the data layer with automated tests that try to read across tenants. For stricter needs, we can give each customer a separate database."
+    },
+    {
+      "q": "What happens if you stop working with us?",
+      "a": "Nothing breaks. You hold the AWS account, the repos and the infrastructure code, and the runbook explains how to deploy and recover."
+    }
+  ],
+  "relatedSlugs": [
+    "devops-consulting-services",
+    "app-maintenance",
+    "api-integration",
+    "internal-tools-development"
+  ],
+  "finalCta": {
+    "title": "Plan Your Cloud Build",
+    "text": "Tell us what the app does and who uses it. We will come back with an architecture record, a monthly running cost estimate and a fixed build price.",
+    "bullets": [
+      "Built in your own AWS account",
+      "Infrastructure defined in code",
+      "Cost alerts and runbook from launch"
+    ]
+  },
+  "matrix": {
+    "title": "Cloud Application Development: Console-Built Setup or Infrastructure as Code",
+    "intro": "Both reach production; they differ when something breaks at 2 a.m. or an auditor asks how it was built.",
+    "columns": [
+      "On",
+      "Console-built infrastructure",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Costs discovered after the invoice arrives",
+        "Fixed build price with budgets and cost alerts configured"
+      ],
+      [
+        "Environments",
+        "Staging differs from production in unknown ways",
+        "Terraform builds both from the same definitions"
+      ],
+      [
+        "Deploys",
+        "Manual steps and tribal knowledge",
+        "CI/CD pipeline from week one with rollbacks"
+      ],
+      [
+        "Tenancy",
+        "Isolation added after the second customer",
+        "Multi-tenant data and access model designed upfront"
+      ],
+      [
+        "Recovery",
+        "Rebuilding from memory",
+        "Infrastructure re-created from code and database backups"
+      ],
+      [
+        "Ownership",
+        "Accounts created by the contractor",
+        "You own the AWS accounts, Terraform and pipelines"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Cloud architecture review",
+      "text": "We examine your current setup and write a target design with costs and a fixed estimate.",
+      "bestFor": "Teams with an existing AWS footprint",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price cloud build",
+      "text": "Terraform, CI/CD, monitoring and a multi-tenant app foundation built to a fixed scope.",
+      "bestFor": "Startups launching a SaaS on AWS",
+      "featured": true
+    },
+    {
+      "title": "Dedicated cloud engineers",
+      "text": "Engineers from $23 per hour for cost tuning, migrations and on-call support.",
+      "bestFor": "Teams scaling infrastructure steadily",
+      "featured": false
+    }
+  ]
+}

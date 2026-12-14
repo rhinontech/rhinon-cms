@@ -1,0 +1,330 @@
+{
+  "n": 54,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "employee-onboarding-automation",
+  "nav": "Employee Onboarding Automation",
+  "menuGroup": "HR & OPERATIONS",
+  "seo": {
+    "metaTitle": "Employee Onboarding Automation for SMBs | Rhinon Labs",
+    "metaDesc": "Automate offer-to-day-one onboarding: documents, e-signatures, IT accounts, equipment and checklists across your HRIS and tools. For growing SMB teams."
+  },
+  "hero": {
+    "title": "Automated Employee Onboarding Software That Has Day One Ready",
+    "intro": "When an offer is signed, a dozen people need to act. HR sends documents. IT creates accounts. The manager plans the first week. Payroll needs bank details. We automate that chain. Each task reaches the right person on time. Nothing depends on someone remembering a spreadsheet tab.",
+    "ctaLabel": "Plan My Onboarding Flow",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Triggered by the signed offer",
+        "text": "Onboarding starts the moment the offer is signed in your ATS or e-signature tool."
+      },
+      {
+        "title": "Accounts on time",
+        "text": "Email, Slack and app access are provisioned by role, with IT approving each request."
+      },
+      {
+        "title": "One view per hire",
+        "text": "HR and managers see what is done, what is late and who owns it."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "An onboarding workflow from signed offer to the end of month one. It covers document collection, e-signatures, account setup, equipment and training tasks. A status board shows progress."
+    },
+    {
+      "title": "Who it is for",
+      "text": "HR and people ops teams that hire regularly, often across countries. Best if you still run onboarding from email and a checklist."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first version with documents, accounts and checklists usually takes 4 to 6 weeks. A custom onboarding portal fits the 4 to 10 week MVP range."
+    },
+    {
+      "title": "Team",
+      "text": "A full-stack engineer and an integration engineer for HR and login systems. A lead works with your HR and IT owners."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the workflows, the portal code and the document templates. Employee data stays in your systems and cloud account."
+    },
+    {
+      "title": "Systems",
+      "text": "BambooHR, HiBob, Rippling, Workday, Greenhouse, Lever, Google Workspace, Microsoft Entra ID, Okta, Slack, DocuSign and your payroll provider."
+    }
+  ],
+  "overview": {
+    "title": "New Hire Onboarding Automation From Signed Offer to First Review",
+    "paragraphs": [
+      "Onboarding involves more teams than any other HR process, which is why it breaks. HR owns the paperwork, IT owns accounts and laptops, finance owns payroll setup, the manager owns the first week. Each team has its own tool. We connect them with one workflow keyed to the new hire's role, location and start date, so tasks appear in each team's queue with a due date counted back from day one.",
+      "Most teams do not need a full HR suite rebuilt. They need their current HRIS to talk to their identity provider and their task tool. Where a portal makes sense, for example a branded page where the new hire uploads ID, signs the NDA and reads the handbook, we do the HR onboarding software development as a small, focused app that writes back to your HRIS.",
+      "Sensitive documents such as IDs, tax forms and bank details are encrypted, access is limited by role and every view is logged.",
+      "Onboarding falls apart in the handoffs. HR sends the contract, IT never hears the start date, the manager has no plan for day one, and the payroll form is still blank at the end of week two. We build a workflow that starts when the offer is signed and creates the tasks, accounts, equipment orders and welcome messages for each owner, with reminders and a status board HR can check at a glance."
+    ],
+    "callout": {
+      "title": "New hires waiting on laptops?",
+      "text": "Book a call and we will map who needs to do what after the offer is signed.",
+      "cta": "Map My Onboarding"
+    }
+  },
+  "workflow": {
+    "title": "What happens after the offer is signed",
+    "steps": [
+      {
+        "title": "Offer signed",
+        "text": "Your ATS or e-signature tool sends the event, and the hire record is created in the HRIS."
+      },
+      {
+        "title": "Paperwork",
+        "text": "The new hire gets a portal link for ID, tax and bank forms, the NDA and the policy acknowledgements."
+      },
+      {
+        "title": "Accounts and equipment",
+        "text": "IT receives an approval card listing the accounts and the laptop the role needs, and provisioning runs once approved."
+      },
+      {
+        "title": "First weeks",
+        "text": "The manager and buddy get dated tasks, and HR gets alerts for anything overdue."
+      }
+    ],
+    "banner": {
+      "text": "Show us your current onboarding checklist. We will mark which steps can run on their own.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "HR Workflow Automation We Build Around Onboarding",
+    "items": [
+      {
+        "title": "Onboarding Checklist Automation by Role and Location",
+        "text": "Checklists are generated from templates per role, department and country, with owners and due dates. A sales hire in London and an engineer in Bangalore get different tasks without HR editing anything."
+      },
+      {
+        "title": "Employee Onboarding Workflow Across HR, IT and Finance",
+        "text": "One workflow pushes tasks into the tools each team already uses: Jira for IT, Asana for the manager, your payroll system for finance. The status rolls up into one board for HR."
+      },
+      {
+        "title": "IT Account Setup Automation With Approval",
+        "text": "Google Workspace or Microsoft 365 accounts, Slack, GitHub and SaaS seats are provisioned from a role template through Okta or Entra ID after IT approves. Offboarding reverses it on the last day."
+      },
+      {
+        "title": "Document Collection and E-Signatures",
+        "text": "Offer letters, NDAs and policy acknowledgements are generated from templates and signed online. Signed copies are filed in the employee record automatically."
+      },
+      {
+        "title": "Onboarding Portal for New Hires",
+        "text": "A simple portal where the new hire sees what to complete before day one, who their buddy is and what the first week looks like. It works on a phone."
+      },
+      {
+        "title": "Client Onboarding With the Same Engine",
+        "text": "The same workflow pattern works as client onboarding automation software: intake forms, contracts, account setup and kickoff tasks for each new customer. Many teams add it once employee onboarding is running."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Slips Through Between Offer and Day One",
+    "items": [
+      {
+        "title": "IT approves access",
+        "text": "Account creation waits for an approval, so nobody gets admin rights by template mistake."
+      },
+      {
+        "title": "Sensitive data protected",
+        "text": "Encryption at rest and in transit, role-based access to documents and a log of every view."
+      },
+      {
+        "title": "Reversible offboarding",
+        "text": "Every account created during onboarding is recorded, so access can be removed in full on exit."
+      },
+      {
+        "title": "Templates you can edit",
+        "text": "HR changes checklists and letters without asking a developer."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interview HR, IT, finance and two recent hires about what went wrong in their first week.",
+      "deliverable": "Onboarding process map"
+    },
+    {
+      "title": "Design",
+      "text": "Role templates, workflow stages, approval points and portal screens.",
+      "deliverable": "Workflow design and screen mockups"
+    },
+    {
+      "title": "Build",
+      "text": "Integrations with HRIS, identity provider and task tools, built on staging with weekly demos.",
+      "deliverable": "Working workflow in staging"
+    },
+    {
+      "title": "Pilot",
+      "text": "Run the next few hires through the new workflow with HR watching each step.",
+      "deliverable": "Pilot feedback and fixes"
+    },
+    {
+      "title": "Rollout",
+      "text": "Switch on for all hires, train HR to edit templates and hand over runbooks.",
+      "deliverable": "Live workflow and admin guide"
+    }
+  ],
+  "tech": [
+    {
+      "name": "BambooHR API"
+    },
+    {
+      "name": "Rippling API"
+    },
+    {
+      "name": "Okta"
+    },
+    {
+      "name": "Microsoft Entra ID"
+    },
+    {
+      "name": "Google Workspace Admin SDK"
+    },
+    {
+      "name": "DocuSign"
+    },
+    {
+      "name": "Slack API"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Professional services"
+  ],
+  "pricing": {
+    "title": "Onboarding automation pricing",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "We price the onboarding workflow and any portal separately, after mapping your process.",
+    "paragraphs": [
+      "Checklist automation connected to one HRIS and Slack sits at the lower end. A workflow that provisions accounts through an identity provider, covers several countries and includes a new hire portal sits higher."
+    ],
+    "factors": [
+      {
+        "title": "Number of systems",
+        "text": "Each HRIS, identity provider and task tool adds integration and testing."
+      },
+      {
+        "title": "Countries and entities",
+        "text": "Different documents and payroll steps per country multiply templates and rules."
+      },
+      {
+        "title": "Custom portal",
+        "text": "A branded new hire portal is a small app in its own right."
+      },
+      {
+        "title": "Offboarding scope",
+        "text": "Adding automatic access removal on exit adds work but closes a real security gap."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need to replace our HRIS?",
+      "a": "No. We connect the HRIS you have to your identity provider, task tools and e-signature service."
+    },
+    {
+      "q": "Can accounts be created automatically?",
+      "a": "Yes, from role templates through Okta, Entra ID or Google Workspace, after IT approves the request."
+    },
+    {
+      "q": "How do you handle new hires in different countries?",
+      "a": "Checklists and document sets are templated per country and entity. HR can edit them without a developer."
+    },
+    {
+      "q": "Is employee data secure?",
+      "a": "Documents are encrypted at rest and in transit, access is by role and every view is logged. Compliance scope is agreed in writing for each project."
+    },
+    {
+      "q": "Can we use it for offboarding too?",
+      "a": "Yes. Because every account created at onboarding is recorded, offboarding can remove all of them on the last day after approval."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-recruitment-automation",
+    "sales-automation",
+    "finance-invoice-automation"
+  ],
+  "finalCta": {
+    "title": "Make every new hire's first day ready",
+    "text": "Bring your onboarding checklist and the tools you use. We will show you what can run on its own and what should stay with a person.",
+    "bullets": [
+      "Starts from the signed offer",
+      "IT approves every account",
+      "HR edits templates without a developer"
+    ]
+  },
+  "matrix": {
+    "title": "Automated onboarding workflow vs a shared checklist",
+    "intro": "Whether anything happens without someone remembering.",
+    "columns": [
+      "On",
+      "Checklist in a document",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Trigger",
+        "HR remembers to start the list",
+        "Signed offer starts the workflow automatically"
+      ],
+      [
+        "Task owners",
+        "Emails to each department",
+        "Tasks assigned in the tools they use, with due dates"
+      ],
+      [
+        "Accounts",
+        "IT creates them after a request",
+        "Accounts and licences provisioned from a template"
+      ],
+      [
+        "Visibility",
+        "Ask around",
+        "Status board by hire, with overdue items flagged"
+      ],
+      [
+        "New hire view",
+        "Pile of attachments",
+        "Single welcome page with day-one plan and forms"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map owners, systems and templates by role, ending with a fixed estimate.",
+      "bestFor": "Teams with onboarding steps still undefined.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the workflow, integrations and status board to a fixed scope.",
+      "bestFor": "HR teams with a clear checklist to automate.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add roles, systems and offboarding flows.",
+      "bestFor": "Teams automating more people processes.",
+      "featured": false
+    }
+  ]
+}

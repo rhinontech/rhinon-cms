@@ -1,0 +1,338 @@
+{
+  "n": 122,
+  "type": "service",
+  "category": "ai-ml",
+  "slug": "legacy-ai-modernization",
+  "nav": "Legacy AI Modernization",
+  "menuGroup": "AI DEVELOPMENT",
+  "seo": {
+    "metaTitle": "Legacy Application Modernization Company | Rhinon Labs",
+    "metaDesc": "Modernize aging PHP, .NET Framework, Java and AngularJS apps module by module, with tests first, no big-bang rewrite, and a clean path to adding AI features."
+  },
+  "hero": {
+    "title": "Legacy Application Modernization Services, One Module at a Time",
+    "intro": "Your core system works, but every change takes weeks. Nobody wants to touch the billing module. Adding AI looks impossible. We upgrade it one slice at a time. We first add tests around today's behavior. Then we build the new piece beside the old one and move traffic over slowly. Old code goes only after the new path proves itself.",
+    "ctaLabel": "Plan My System Upgrade",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "No big-bang rewrite",
+        "text": "The old system keeps running while new modules take over one route at a time."
+      },
+      {
+        "title": "Tests before changes",
+        "text": "We pin down current behavior with characterization tests before moving any logic."
+      },
+      {
+        "title": "Ready for AI",
+        "text": "Clean APIs and data access are what make AI features possible, so we build them as we go."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A review of your code and design, a step-by-step upgrade plan, and upgraded parts running live. Each slice ships with tests and notes your team can maintain."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Companies running key apps on PHP 5, .NET Framework, older Java, Rails or AngularJS. Also startups whose first codebase cannot keep up. It suits teams that cannot afford downtime or a feature freeze."
+    },
+    {
+      "title": "Timeline",
+      "text": "The review and plan take 2 or 4 weeks. The first module usually goes live within 6 to 10 weeks. The rest follow in planned slices."
+    },
+    {
+      "title": "Team",
+      "text": "A senior engineer who has read a lot of old code, one or two full-stack developers and a DevOps engineer. Your developers pair with us, so the knowledge stays with you."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and documentation. We work in your repositories from day one."
+    },
+    {
+      "title": "Data migration",
+      "text": "Database changes are small and can be undone. We check migrated data with scripts. Old and new systems can read the same records during the switch."
+    }
+  ],
+  "overview": {
+    "title": "Legacy Application Modernization for Startups Outgrowing Their First Codebase",
+    "paragraphs": [
+      "Legacy does not only mean twenty-year-old mainframes. A startup that grew fast on a single Laravel or Django monolith often hits the same wall by year four: slow deploys, a schema nobody fully understands, no tests, and one engineer who knows how invoicing works. Rewriting from scratch is tempting and usually wrong. It freezes the roadmap for months and rediscovers every edge case the old code already handles.",
+      "Our legacy application modernization process follows the strangler fig pattern. We put a routing layer in front of the old app, build a new service for one bounded area such as reporting or user management, mirror traffic to compare results, then switch. AI tools help us read and summarize large unfamiliar codebases faster, but every change is reviewed by an engineer and covered by tests. Once data sits behind clean APIs, adding search, document extraction or an AI assistant becomes a normal feature, not a research project.",
+      "If your monolith is the product, a full rewrite is the riskiest option on the table. Teams that attempt it freeze features for a year and then discover the old code held rules nobody documented. We take a module at a time: map the dependencies, write tests around current behavior, move the module behind an API, and only then replace the internals. You keep shipping, billing and reporting through the whole process, and each module has its own rollback."
+    ],
+    "callout": {
+      "title": "Monolith slowing every release?",
+      "text": "Book a call and we will review your module structure and suggest the safest first slice.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How One Slice Moves From Old to New",
+    "steps": [
+      {
+        "title": "Pin behavior",
+        "text": "We record what the old module does today with characterization tests on real inputs and outputs."
+      },
+      {
+        "title": "Build beside it",
+        "text": "A new service implements the same behavior on a current stack, behind the same interface."
+      },
+      {
+        "title": "Compare in shadow",
+        "text": "Live traffic is mirrored to both, and differences are logged and fixed before any user sees the new path."
+      },
+      {
+        "title": "Switch and retire",
+        "text": "Traffic moves over behind a feature flag, and the old code is deleted once the new path is stable."
+      }
+    ],
+    "banner": {
+      "text": "Give us read access to the repository. We will tell you which module to move first and why.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Legacy Application Modernization for Business Systems",
+    "items": [
+      {
+        "title": "Legacy Application Modernization Strategy and Code Audit",
+        "text": "We map modules, dependencies, data flows and risk hotspots, then sequence the migration so the riskiest, most-changed code moves first. You get a plan that names each slice and its exit criteria."
+      },
+      {
+        "title": "Legacy Application Modernization Cost Estimation",
+        "text": "Each slice is estimated separately, so you can fund the work in stages. Cost depends on test coverage today, data complexity and how many systems integrate with the old app."
+      },
+      {
+        "title": "Legacy Application Modernization Firm in India With US and UK Overlap",
+        "text": "Our India-based team works overlap hours with your engineers for pairing, reviews and cutover windows. We work inside your repositories and follow your branching and review rules."
+      },
+      {
+        "title": "Frontend Rebuilds",
+        "text": "AngularJS, jQuery or server-rendered screens rebuilt in React or Next.js, page by page, inside the same app shell so users see gradual change rather than a relaunch."
+      },
+      {
+        "title": "Cloud and Pipeline Moves",
+        "text": "From a single VM or on-premise server to AWS with containers, managed Postgres, infrastructure as code and CI/CD from the first week of the engagement."
+      },
+      {
+        "title": "AI Features on Modernized Modules",
+        "text": "Once data is reachable through clean APIs, we add practical legacy application modernization solutions such as search across records, document extraction and drafted replies, with approval steps and logs."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Rewrites Fail and Slices Work",
+    "items": [
+      {
+        "title": "The business keeps running",
+        "text": "No feature freeze. Your team can keep shipping on the old system while slices move."
+      },
+      {
+        "title": "Every step is reversible",
+        "text": "Feature flags and additive schema changes mean any switch can be rolled back in minutes."
+      },
+      {
+        "title": "Knowledge transfer built in",
+        "text": "Your engineers pair with ours, and each slice ends with architecture notes and runbooks."
+      },
+      {
+        "title": "Evidence, not opinion",
+        "text": "Shadow traffic comparisons show the new code behaves like the old one before users depend on it."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "You see each slice working before it reaches production."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Audit",
+      "text": "We read the code, database and deploy setup, and interview the people who maintain it.",
+      "deliverable": "Audit report with risk map"
+    },
+    {
+      "title": "Plan",
+      "text": "We sequence slices by risk and value, define interfaces and pick the target stack.",
+      "deliverable": "Migration plan and fixed estimate for the first slice"
+    },
+    {
+      "title": "Foundation",
+      "text": "We set up CI/CD, the routing layer, observability and characterization tests.",
+      "deliverable": "Pipeline and test suite running against the old app"
+    },
+    {
+      "title": "Migrate slices",
+      "text": "Each slice is built, shadow-tested, switched and retired.",
+      "deliverable": "Modernized module in production per milestone"
+    },
+    {
+      "title": "Handover and support",
+      "text": "We document the new architecture and support your team as they take over.",
+      "deliverable": "Runbooks, architecture notes and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "Terraform"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "How Modernization Is Priced",
+    "range": "",
+    "intro": "We price the audit as a fixed discovery workshop and each migration slice as a fixed-scope milestone.",
+    "paragraphs": [
+      "You never sign up for an open-ended rewrite. After the audit you see every slice with its own estimate, and you can pause between slices if priorities change. The discovery fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Current test coverage",
+        "text": "Code with no tests needs more characterization work before it can be moved safely."
+      },
+      {
+        "title": "Data model complexity",
+        "text": "Shared tables, stored procedures and undocumented triggers add migration and verification effort."
+      },
+      {
+        "title": "Integrations",
+        "text": "Every external system that calls the old app needs its interface kept stable or migrated."
+      },
+      {
+        "title": "Uptime requirements",
+        "text": "Zero-downtime cutovers need shadow traffic and dual writes, which add work but remove risk."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we rewrite or modernize incrementally?",
+      "a": "Incrementally, in almost every case where the system is in active use. A rewrite pauses your roadmap and loses behavior nobody documented. Incremental migration keeps the business running and lets you stop at any point with working software."
+    },
+    {
+      "q": "Can you work on code nobody on our team understands anymore?",
+      "a": "Yes, that is the usual starting point. We read the code, trace real requests and write characterization tests that capture what it does today, including the odd parts."
+    },
+    {
+      "q": "Do we have to move to the cloud?",
+      "a": "No. Cloud is common because it simplifies deploys and scaling, but we can modernize code on your existing servers if that suits you. The audit covers the trade-offs."
+    },
+    {
+      "q": "How do you add AI features to a legacy system?",
+      "a": "By giving the AI clean, permissioned access to data through new APIs, rather than wiring it into old code. Features such as search or document extraction then sit on the modernized modules, with approval steps for any write."
+    },
+    {
+      "q": "What happens to our current developers?",
+      "a": "They stay central. We pair with them, involve them in reviews and hand over each slice with documentation so the modernized system is theirs to run."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-transformation",
+    "vibe-code-cleanup-services",
+    "ai-integration"
+  ],
+  "finalCta": {
+    "title": "Find the First Module to Move",
+    "text": "Start with an audit of your codebase and a plan that names each slice and its cost.",
+    "bullets": [
+      "Risk map of your current system",
+      "Sequenced plan with a fixed estimate for the first slice",
+      "NDA signed before we read any code"
+    ]
+  },
+  "matrix": {
+    "title": "Big-bang rewrite vs incremental modernization",
+    "intro": "The common alternative is a rewrite from scratch; this shows how module-by-module work differs.",
+    "columns": [
+      "On",
+      "Full rewrite",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Large upfront estimate that tends to drift",
+        "Fixed price per module, agreed before each starts"
+      ],
+      [
+        "Features during work",
+        "Frozen or built twice, in old and new",
+        "Old system keeps shipping while modules move"
+      ],
+      [
+        "Hidden rules",
+        "Discovered after launch, by customers",
+        "Characterization tests capture current behavior first"
+      ],
+      [
+        "Risk",
+        "One cutover date, one chance",
+        "Each module cut over with its own rollback"
+      ],
+      [
+        "Data",
+        "Big migration at the end",
+        "Incremental sync and checked data moves per module"
+      ],
+      [
+        "Ownership",
+        "Often a new vendor lock-in",
+        "You own repos, cloud accounts and documentation"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Modernization assessment",
+      "text": "A 2 or 4 week workshop mapping modules, risks and order of work, with a fixed estimate.",
+      "bestFor": "Teams unsure where to start with the monolith",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price module migration",
+      "text": "One module at a time, tested and cut over with rollback, in agreed milestones.",
+      "bestFor": "A clear first module such as billing or auth",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers embedded in your codebase from $23 per hour, no minimum commitment.",
+      "bestFor": "Long programs spanning many modules",
+      "featured": false
+    }
+  ]
+}

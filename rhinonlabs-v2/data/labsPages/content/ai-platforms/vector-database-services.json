@@ -1,0 +1,337 @@
+{
+  "n": 130,
+  "type": "solution",
+  "category": "ai-platforms",
+  "slug": "vector-database-services",
+  "nav": "Vector Database Services",
+  "menuGroup": "DATA & INFRASTRUCTURE",
+  "seo": {
+    "metaTitle": "Vector Database Services | Rhinon Labs",
+    "metaDesc": "Vector database design, setup and tuning for RAG and semantic search: pgvector, Pinecone, Qdrant and Weaviate compared, sized and wired into your product."
+  },
+  "hero": {
+    "title": "Vector Database Development Company for RAG and Semantic Search",
+    "intro": "A vector store is a database that finds text by meaning. We choose, set up and tune the one behind your AI features. That covers how text is split, how it is turned into numbers, the index type, filters and mixed search. Often the best answer is pgvector inside the Postgres you already run. Sometimes it is Pinecone, Qdrant or Weaviate, and we explain why.",
+    "pillars": [
+      {
+        "title": "Retrieval measured",
+        "text": "Recall and answer quality are tested on your real questions."
+      },
+      {
+        "title": "Tenant-safe filters",
+        "text": "Metadata filters keep one customer's vectors away from another's."
+      },
+      {
+        "title": "Right-sized",
+        "text": "Index type and hosting chosen for your vector count and query load."
+      }
+    ],
+    "ctaLabel": "Review My Vector Setup",
+    "ndaNote": "NDA signed before we look at anything."
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a tuned vector store, a data loading pipeline, a search API and a test set. Dashboards show speed and how often it finds the right answer."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS teams adding AI search, recommendations or duplicate detection. Also teams whose first RAG prototype returns the wrong chunks."
+    },
+    {
+      "title": "Timeline",
+      "text": "A vector database setup with data loading and testing typically takes 4 to 10 weeks. It depends on your sources and volume."
+    },
+    {
+      "title": "Team",
+      "text": "You get an AI engineer for embeddings and testing, and a backend engineer for data loading, APIs and infrastructure."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the index, pipelines, test data and cloud or vendor accounts."
+    },
+    {
+      "title": "Stack",
+      "text": "pgvector, Pinecone, Qdrant, Weaviate, OpenSearch, OpenAI and Cohere embeddings, LlamaIndex and LangChain."
+    }
+  ],
+  "overview": {
+    "title": "Vector Database for AI: What Actually Decides Retrieval Quality",
+    "paragraphs": [
+      "Most bad RAG answers are retrieval problems. Chunks are too big or split mid-table, the embedding model does not know your jargon, or the query needs an exact product code that pure vector search misses. Picking a vector database for AI matters less than fixing those. We test chunk sizes, embedding models and hybrid keyword plus vector search against a set of real questions with known answers.",
+      "Then the store itself. HNSW indexes give fast, high-recall search but use memory; IVF indexes are cheaper to build but need tuning. Filters on tenant, document type or date can slow queries if the index does not support them well. Our vector database solutions put numbers on these trade-offs for your data before you commit to a vendor.",
+      "A vector database that works on 500 test documents often falls apart at 5 million. Search slows, results drift, filters by tenant or date return the wrong chunks, and nobody can tell whether the problem is the embedding model, the chunking or the index. We design the retrieval layer on purpose: chunking tuned to your content, metadata filters that enforce who may see what, and a labeled query set that shows whether changes to pgvector, Pinecone, Qdrant or Weaviate actually improve results."
+    ],
+    "callout": {
+      "title": "RAG answers feel off-target?",
+      "text": "Book a call and we will look at your chunking, filters and sample queries to find where retrieval is going wrong.",
+      "cta": "Audit my retrieval"
+    }
+  },
+  "workflow": {
+    "title": "How Documents Become Answers",
+    "steps": [
+      {
+        "title": "Ingest",
+        "text": "Documents are parsed, cleaned and split into chunks with source metadata."
+      },
+      {
+        "title": "Embed and index",
+        "text": "Chunks are embedded and written to the index with tenant and access tags."
+      },
+      {
+        "title": "Retrieve",
+        "text": "Queries run hybrid search with filters, then a reranker orders the results."
+      },
+      {
+        "title": "Evaluate",
+        "text": "Recall and answer quality are scored on a fixed question set after every change."
+      }
+    ],
+    "banner": {
+      "text": "RAG returning the wrong passages? Send us ten questions and the source documents.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Vector Database Integration",
+    "items": [
+      {
+        "title": "Vector Database Comparison",
+        "text": "We benchmark pgvector, Pinecone, Qdrant and Weaviate on your data for recall, latency, filter performance and monthly cost, then recommend one."
+      },
+      {
+        "title": "Vector Database Cost Planning",
+        "text": "We model storage, query volume and re-embedding costs so you know what the store and embedding calls will cost at ten times today's data."
+      },
+      {
+        "title": "Vector Database for RAG",
+        "text": "Chunking, embedding choice, hybrid search, reranking and citation tracking, tuned until answers point to the right source passage."
+      },
+      {
+        "title": "Migration Between Stores",
+        "text": "Move from a prototype in Chroma or FAISS to a production store, or from a hosted vendor back into Postgres, without downtime."
+      },
+      {
+        "title": "Ingestion Pipelines",
+        "text": "Connectors for S3, Google Drive, Confluence, Notion and databases, with change detection so only edited documents are re-embedded."
+      },
+      {
+        "title": "Multi-Tenant Indexes",
+        "text": "Namespaces or row-level filters that isolate each customer's data, tested so cross-tenant leaks show up in CI, not production."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why Your First AI Search Returns the Wrong Pages",
+    "items": [
+      {
+        "title": "Evaluation before tuning",
+        "text": "A question set with expected sources comes first."
+      },
+      {
+        "title": "Postgres when it fits",
+        "text": "pgvector avoids a new vendor and keeps data and vectors in one transaction."
+      },
+      {
+        "title": "Re-embedding planned",
+        "text": "Embedding model upgrades are scripted and versioned."
+      },
+      {
+        "title": "Access control in retrieval",
+        "text": "Permissions are applied at query time, not after generation."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Review data sources, volumes, query patterns and current retrieval quality.",
+      "deliverable": "Data and query profile"
+    },
+    {
+      "title": "Benchmark",
+      "text": "Compare stores, embeddings and chunking on your evaluation set.",
+      "deliverable": "Benchmark report and recommendation"
+    },
+    {
+      "title": "Build",
+      "text": "Ingestion, index, retrieval API and monitoring with weekly demos.",
+      "deliverable": "Staging retrieval service"
+    },
+    {
+      "title": "Tune",
+      "text": "Adjust chunking, filters and reranking against the evaluation set.",
+      "deliverable": "Tuning results"
+    },
+    {
+      "title": "Launch",
+      "text": "Production cutover with latency, recall and cost dashboards.",
+      "deliverable": "Live service and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Pinecone"
+    },
+    {
+      "name": "Qdrant"
+    },
+    {
+      "name": "Weaviate"
+    },
+    {
+      "name": "OpenSearch"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "Cohere Rerank"
+    },
+    {
+      "name": "OpenAI embeddings"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Legal"
+  ],
+  "pricing": {
+    "title": "What Vector Work Costs",
+    "range": "",
+    "intro": "Build effort tracks data source count and how much tuning retrieval needs; running cost tracks vectors and queries.",
+    "paragraphs": [
+      "A single-source RAG index in pgvector is a small build with low running cost. Many sources, multi-tenant isolation and strict latency targets take more work. We estimate both build and monthly running cost after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Vector count",
+        "text": "Storage and memory needs scale with chunks and dimensions."
+      },
+      {
+        "title": "Source variety",
+        "text": "Each source type needs its own parser and change detection."
+      },
+      {
+        "title": "Filter complexity",
+        "text": "Heavy metadata filtering affects index choice and tuning time."
+      },
+      {
+        "title": "Hosting model",
+        "text": "Managed vendors bill per pod or usage; pgvector rides on your database."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need a dedicated vector database?",
+      "a": "Often not. pgvector handles millions of vectors well for many products, and keeps data in one place. Dedicated stores help at larger scale or with heavy filtering."
+    },
+    {
+      "q": "Which embedding model should we use?",
+      "a": "It depends on language, domain and cost. We test two or three on your questions and pick the one that retrieves best."
+    },
+    {
+      "q": "How do you stop cross-tenant data leaks?",
+      "a": "Every vector carries a tenant ID, filters are enforced in the retrieval layer, and CI tests check for leaks."
+    },
+    {
+      "q": "What happens when we change embedding models?",
+      "a": "We re-embed in the background into a new index, compare quality, then switch over."
+    },
+    {
+      "q": "Can you fix our existing RAG system?",
+      "a": "Yes. We start by building an evaluation set, measure where retrieval fails, then fix chunking, search and ranking."
+    }
+  ],
+  "relatedSlugs": [
+    "llmops-services",
+    "supabase-development-services",
+    "data-integration-services"
+  ],
+  "finalCta": {
+    "title": "Get Retrieval Right Before You Scale It",
+    "text": "Share your sources and the questions users ask. We will benchmark stores and show what to fix.",
+    "bullets": [
+      "Benchmarks on your own data",
+      "Tenant-safe retrieval",
+      "Build and running cost estimated up front"
+    ]
+  },
+  "matrix": {
+    "title": "Vector Database Development: Default Setup or a Tuned Retrieval Layer",
+    "intro": "Most teams start with default settings; this compares that with a layer measured against your own queries.",
+    "columns": [
+      "On",
+      "Default vector store setup",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hosted tiers that climb as the index grows",
+        "Fixed build fee, with store choice based on your data volume"
+      ],
+      [
+        "Store choice",
+        "Whatever the tutorial used",
+        "pgvector, Pinecone, Qdrant or Weaviate picked on filters and scale"
+      ],
+      [
+        "Chunking",
+        "Fixed-size splits that cut tables and clauses in half",
+        "Chunks shaped to your document types and headings"
+      ],
+      [
+        "Access rules",
+        "Filtering added after a leak is found",
+        "Tenant and permission metadata filters designed from the start"
+      ],
+      [
+        "Quality checks",
+        "Judged by trying a few questions",
+        "Labeled query set and recall tests rerun after each change"
+      ],
+      [
+        "Ownership",
+        "Index tied to one vendor's format",
+        "You own the pipeline, embeddings and re-index scripts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Retrieval audit",
+      "text": "We test your current search against a labeled query set and report what to fix.",
+      "bestFor": "Teams with a RAG system that underperforms",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price vector search build",
+      "text": "Store setup, ingestion, chunking, filters and an evaluation test set at a fixed scope.",
+      "bestFor": "Products adding RAG or semantic search",
+      "featured": true
+    },
+    {
+      "title": "Dedicated retrieval engineers",
+      "text": "Engineers from $23 per hour to tune indexes and onboard new data sources.",
+      "bestFor": "Teams with growing document volume",
+      "featured": false
+    }
+  ]
+}

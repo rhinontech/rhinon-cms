@@ -1,0 +1,373 @@
+{
+  "n": 25,
+  "type": "service",
+  "category": "services",
+  "slug": "shopify-app-development",
+  "nav": "Shopify App Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "Shopify Development Companies: Custom Apps | Rhinon Labs",
+    "metaDesc": "Custom and public Shopify apps, Shopify Functions and checkout extensions for brands, Plus merchants and app founders. Built on Shopify's APIs, owned by you."
+  },
+  "hero": {
+    "title": "Shopify Plus Development Firm for Apps, Functions and Checkout",
+    "intro": "Sometimes a theme setting or an off-the-shelf app cannot do what your store needs. Then you need code that runs inside Shopify's rules. We build embedded admin apps and Shopify Functions for discounts and delivery logic. We build checkout extensions too. We also build the syncs that connect your store to an ERP, 3PL or CRM.",
+    "ctaLabel": "Scope My Shopify App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Built on Shopify's APIs",
+        "text": "GraphQL Admin API, webhooks and extensions, so the app survives platform updates."
+      },
+      {
+        "title": "Merchant-friendly admin",
+        "text": "Embedded screens built with Polaris and App Bridge that look and behave like the rest of Shopify admin."
+      },
+      {
+        "title": "Sync you can trust",
+        "text": "Every order, inventory and customer sync is logged, retried on failure and visible on a status screen."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a Shopify app installed on your store or listed in the App Store. The source code is in your repository, hosting is in your cloud account, and your team gets documentation."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Brands and Plus merchants with custom workflows, B2B sellers, and founders building a public app to sell to other merchants."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single-store custom app often ships in 4 to 6 weeks. A public App Store app with billing usually takes 6 to 10 weeks, plus Shopify's review."
+    },
+    {
+      "title": "Team",
+      "text": "Full-stack engineers who know Shopify's app framework, a designer who knows Polaris, and QA on a development store."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the Partner Dashboard app, the hosting account and all IP."
+    },
+    {
+      "title": "Integrations",
+      "text": "ERPs, 3PLs and warehouse systems, Klaviyo, HubSpot, NetSuite, accounting tools and custom APIs. We use webhooks and scheduled jobs."
+    }
+  ],
+  "overview": {
+    "title": "How a Shopify App Development Company Should Work With Your Store",
+    "paragraphs": [
+      "Shopify gives you several places to put custom logic, and picking the wrong one is the most expensive mistake. A discount rule belongs in a Shopify Function that runs inside checkout. A field on the product page belongs in a theme app extension block. A nightly stock sync with your warehouse belongs in a backend job reacting to webhooks. We map each requirement to the right extension point before estimating.",
+      "Shopify app development cost depends mostly on that mapping. A custom app for one store that syncs orders to an ERP is a contained project. A public app that must handle thousands of stores, billing through Shopify, mandatory privacy webhooks and App Store review is a product, with hosting and support to match.",
+      "As a shopify app development agency in india with a daily overlap window for US, UK and UAE time zones, we work against a development store first, then a copy of your live catalog, and only then your production store. Nothing touches real orders until you have tested it and signed off on the result.",
+      "Merchants often pay for three apps to do what one Function could do. A tiered B2B discount, a hidden shipping rate for certain postcodes, and a fee for gift wrap can each be a Shopify Function running inside checkout, with no extra page load and no monthly app fee. We decide for each requirement whether it belongs in a Function, a checkout UI extension, an embedded admin app or a Hydrogen storefront. Then we build it, test it on a development store and ship it through your own partner account."
+    ],
+    "callout": {
+      "title": "Paying monthly for apps that nearly fit?",
+      "text": "Book a call and list your installed apps; we will say which ones a custom Function could replace.",
+      "cta": "Audit your apps"
+    }
+  },
+  "workflow": {
+    "title": "How a Shopify App Goes Live",
+    "steps": [
+      {
+        "title": "Map extension points",
+        "text": "Each requirement is assigned to a Function, extension, embedded screen or backend job."
+      },
+      {
+        "title": "Build on a dev store",
+        "text": "Weekly demos run on a Shopify development store loaded with realistic products and orders."
+      },
+      {
+        "title": "Test with your data",
+        "text": "We replay a copy of your catalog and recent orders to catch edge cases like bundles and partial refunds."
+      },
+      {
+        "title": "Install or submit",
+        "text": "Custom apps install on your store; public apps go through Shopify App Store review with our listing and test notes."
+      }
+    ],
+    "banner": {
+      "text": "Not sure if you need an app, a Function or a theme change? Describe the workflow and we will map it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Shopify App Development Services",
+    "items": [
+      {
+        "title": "Custom Shopify App Development for a Single Store",
+        "text": "Private admin tools, bulk editors, approval queues for wholesale orders and syncs with your ERP or 3PL. Installed only on your store, so there is no App Store review and no billing setup."
+      },
+      {
+        "title": "Shopify App Development for Startups Selling to Merchants",
+        "text": "Public apps with OAuth install, the Billing API for plans and trials, onboarding screens, usage limits and the mandatory privacy webhooks. We help you scope a first version that can pass review and start earning."
+      },
+      {
+        "title": "Shopify App Development Process for Plus Checkout",
+        "text": "Checkout UI extensions for custom fields and upsells, and Shopify Functions for discounts, delivery and payment customizations, cart validation and B2B pricing rules. Each one is tested against your real shipping zones and markets."
+      },
+      {
+        "title": "Theme App Extensions and Storefront Blocks",
+        "text": "App blocks that merchants add in the theme editor, with no theme code edits, so the app installs cleanly and uninstalls without leaving broken Liquid behind."
+      },
+      {
+        "title": "Order, Inventory and Customer Sync",
+        "text": "Webhook receivers with HMAC verification, idempotent processing and retries, plus scheduled reconciliation jobs that catch anything a webhook missed."
+      },
+      {
+        "title": "Shopify Flow Actions and AI Support Tools",
+        "text": "Custom Flow triggers and actions for your team's automations, and AI assistants that draft product copy or answer order questions, with a person approving anything that changes store data."
+      }
+    ]
+  },
+  "edge": {
+    "title": "When a Theme Setting or Off-the-Shelf App Falls Short",
+    "items": [
+      {
+        "title": "Right tool per requirement",
+        "text": "We push logic into Functions and extensions where Shopify supports it, which keeps checkout fast and upgrade-safe."
+      },
+      {
+        "title": "Reconciliation, not just webhooks",
+        "text": "Webhooks can arrive late or out of order, so every sync has a scheduled check that compares both sides."
+      },
+      {
+        "title": "Logged and reversible",
+        "text": "Bulk changes to products or prices are logged with before and after values, so mistakes can be rolled back."
+      },
+      {
+        "title": "Hosting you control",
+        "text": "The app backend runs in your AWS or cloud account, not on shared agency infrastructure."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review your store setup, apps, workflows and integrations, then map each requirement.",
+      "deliverable": "Extension map and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Polaris-based admin screens and storefront blocks prototyped in Figma.",
+      "deliverable": "Clickable admin prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly slices on a development store with realistic data.",
+      "deliverable": "Weekly demo on the dev store"
+    },
+    {
+      "title": "Test and launch",
+      "text": "Replay of real catalog and order data, then install or App Store submission.",
+      "deliverable": "App live on your store or listed"
+    },
+    {
+      "title": "Support",
+      "text": "API version upgrades each quarter, monitoring and new features.",
+      "deliverable": "Sync health dashboard and release notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Shopify CLI"
+    },
+    {
+      "name": "GraphQL Admin API"
+    },
+    {
+      "name": "Shopify Functions"
+    },
+    {
+      "name": "Checkout UI extensions"
+    },
+    {
+      "name": "Polaris"
+    },
+    {
+      "name": "App Bridge"
+    },
+    {
+      "name": "Shopify Flow"
+    },
+    {
+      "name": "Hydrogen"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Retail and ecommerce",
+    "D2C brands",
+    "B2B wholesale",
+    "SaaS"
+  ],
+  "pricing": {
+    "title": "What Drives the Price of a Shopify App",
+    "range": "",
+    "intro": "We fix the price after mapping your requirements to Shopify's extension points. The map is what makes the estimate honest.",
+    "paragraphs": [
+      "A custom app for one store with a single sync is the smallest job. Checkout Functions, multi-market pricing and ERP integrations add more. A public app adds billing, multi-store scaling, review and support.",
+      "For ongoing store work, dedicated developers start from $23 per hour with no minimum commitment."
+    ],
+    "factors": [
+      {
+        "title": "Custom vs public",
+        "text": "Public apps need billing, onboarding, scaling across many stores and App Store review."
+      },
+      {
+        "title": "Checkout logic",
+        "text": "Functions and checkout extensions must be tested across markets, currencies and shipping zones."
+      },
+      {
+        "title": "Integrations",
+        "text": "ERPs and 3PLs vary a lot in API quality, and some need file-based or scheduled syncs."
+      },
+      {
+        "title": "Data volume",
+        "text": "Large catalogs and order volumes need bulk operations and careful rate-limit handling."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Shopify Platform Rules We Build Around",
+    "intro": "Shopify sets requirements for apps, especially those listed in the App Store. These shape the build from the first sprint.",
+    "rows": [
+      {
+        "rule": "Mandatory privacy webhooks",
+        "requirement": "App Store apps must handle customer data requests, customer redaction and shop redaction webhooks.",
+        "whatWeBuild": "Webhook handlers that find, export or delete the relevant records and log each request."
+      },
+      {
+        "rule": "Session token authentication",
+        "requirement": "Embedded apps authenticate admin requests with session tokens from App Bridge.",
+        "whatWeBuild": "Token verification on every backend request, with no third-party cookies."
+      },
+      {
+        "rule": "Billing API",
+        "requirement": "App Store apps charge merchants through Shopify's Billing API.",
+        "whatWeBuild": "Plan, trial and usage charge flows with upgrade and downgrade handling."
+      },
+      {
+        "rule": "Webhook verification",
+        "requirement": "Webhook payloads are signed with an HMAC that the app should verify.",
+        "whatWeBuild": "Signature checks before processing, with rejected payloads logged."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need a Shopify app or just theme changes?",
+      "a": "You need an app when the logic must run in the admin, in checkout or on a schedule, or must talk to another system. Display changes on the storefront often only need a theme block. We will tell you which after a short review."
+    },
+    {
+      "q": "Do you need Shopify Plus for checkout customization?",
+      "a": "For custom logic in the information, shipping and payment steps of checkout, yes, Plus is generally required. Functions for discounts and some extensions on the thank-you and order status pages are available more widely."
+    },
+    {
+      "q": "How long does Shopify App Store review take?",
+      "a": "It varies with Shopify's queue and how many fixes are requested. We prepare a test account, screencast and listing details up front to reduce back and forth."
+    },
+    {
+      "q": "Where is the app hosted?",
+      "a": "In your own cloud account, usually AWS, so you control uptime, data and cost. Small custom apps can run on low-cost serverless hosting."
+    },
+    {
+      "q": "Can you connect Shopify to our ERP or warehouse?",
+      "a": "Yes. We build two-way syncs for orders, inventory and fulfillment with retries, reconciliation and a status screen showing anything that failed."
+    },
+    {
+      "q": "Do you build headless storefronts?",
+      "a": "Yes, with Hydrogen or Next.js on the Storefront API, when you need a custom front end. For most brands a theme plus app blocks is cheaper to run."
+    }
+  ],
+  "relatedSlugs": [
+    "web-application-development",
+    "custom-software-development",
+    "discovery-workshop",
+    "mvp-development"
+  ],
+  "finalCta": {
+    "title": "Map Your Shopify Requirements",
+    "text": "Tell us what your store or app needs to do. We will map it to Shopify's extension points and send a fixed estimate.",
+    "bullets": [
+      "Custom and public Shopify apps",
+      "Functions and checkout extensions for Plus",
+      "Logged syncs with your ERP, 3PL or CRM"
+    ]
+  },
+  "matrix": {
+    "title": "Shopify customisation: stacked apps vs a custom build",
+    "intro": "Compare combining marketplace apps with one purpose-built extension set.",
+    "columns": [
+      "On",
+      "Stack of marketplace apps",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Logic location",
+        "Scripts and theme hacks in several places.",
+        "Functions for rules, extensions for UI, admin app for settings."
+      ],
+      [
+        "Checkout speed",
+        "Extra scripts slow the page.",
+        "Logic runs inside Shopify's checkout."
+      ],
+      [
+        "Monthly cost",
+        "Several subscriptions that add up.",
+        "One-time build, with optional support."
+      ],
+      [
+        "Fit",
+        "Settings approximate your rules.",
+        "Built to your pricing and fulfilment rules."
+      ],
+      [
+        "Upgrades",
+        "Breaks when a theme or app changes.",
+        "Versioned code on current API versions."
+      ],
+      [
+        "Ownership",
+        "Tied to app vendors.",
+        "Code lives in your partner account and repo."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Shopify audit",
+      "text": "A short audit of apps, theme code and checkout needs ending in a plan and fixed estimate.",
+      "bestFor": "Merchants unsure what to build versus buy.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope Shopify build",
+      "text": "Functions, extensions or an admin app built and tested on a development store to agreed milestones.",
+      "bestFor": "Stores with clearly defined custom rules.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Shopify developer",
+      "text": "A developer on your board from $23 per hour.",
+      "bestFor": "Plus brands with a steady stream of changes.",
+      "featured": false
+    }
+  ]
+}

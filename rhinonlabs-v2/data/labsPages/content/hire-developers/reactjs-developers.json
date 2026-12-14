@@ -1,0 +1,344 @@
+{
+  "n": 167,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "reactjs-developers",
+  "nav": "React.js Developers",
+  "menuGroup": "FRONTEND",
+  "seo": {
+    "metaTitle": "React.js Development Company in USA Time Zones | Rhinon Labs",
+    "metaDesc": "Hire React.js developers who turn Figma into typed, tested components and fast product screens. From $23 per hour, US and UK overlap, free replacement."
+  },
+  "hero": {
+    "title": "Hire React.js Developers for Product Screens That Stay Fast",
+    "intro": "Our React engineers build the screens your customers use every day. That means data tables with filters, multi-step forms, dashboards and settings pages. They work in TypeScript and test with React Testing Library and Playwright. They keep your component library consistent as it grows. The team is India-based and plans a daily overlap with US time zones.",
+    "ctaLabel": "Match Me With a React Developer",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Figma to components",
+        "text": "Designs become typed, reusable components in Storybook before they become pages."
+      },
+      {
+        "title": "Server state done right",
+        "text": "TanStack Query or SWR handles caching and refetching, so you do not copy API data into global stores."
+      },
+      {
+        "title": "Accessible by default",
+        "text": "Keyboard navigation, focus handling and labelled inputs are part of the definition of done."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a React developer who works your tickets in your repo. A Rhinon lead reviews each pull request. You see visual changes in Storybook or a preview deploy."
+    },
+    {
+      "title": "Who it is for",
+      "text": "US and UK SaaS teams whose designers produce faster than their front-end team can build. Also founders replacing a template UI with a real product."
+    },
+    {
+      "title": "Timeline",
+      "text": "You get matched profiles in days. The developer lands a first merged component or bug fix in week one."
+    },
+    {
+      "title": "Team",
+      "text": "You start with one React developer. Add QA and a part-time designer if your team has none."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the component library, the Figma-to-code mapping and every repository."
+    },
+    {
+      "title": "Stack",
+      "text": "React, TypeScript, Vite or Next.js, Tailwind CSS, shadcn/ui or MUI, TanStack Query, Zustand or Redux Toolkit, Vitest and Playwright."
+    }
+  ],
+  "overview": {
+    "title": "React.js Developers for Hire Who Think in Components",
+    "paragraphs": [
+      "React code gets slow and fragile in predictable ways: a context provider that re-renders the whole app on every keystroke, a 900-line page component nobody wants to split, API data copied into Redux and going stale. Our developers are vetted on these problems. Candidates refactor a sluggish table page, and we look at whether they measure with the React Profiler before reaching for memo.",
+      "The React.js developers hiring process is short. You send a brief with your stack and the screens on the roadmap. We shortlist developers who have built similar interfaces, you interview them, and the one you choose starts with a week of onboarding: local setup, a tour of your component library, and a first small pull request.",
+      "React.js developers vs freelancers is mostly a question of who catches mistakes. A freelancer reviews their own work and usually splits attention across clients, so your component library drifts between visits. A Rhinon developer has a lead reviewing every pull request, follows your lint and test rules in CI, and is replaced at no cost if the fit is wrong.",
+      "A React screen that looks right in Figma can still feel slow: a table that re-renders on every keystroke, a bundle that ships a charting library nobody opens, forms that lose state on refresh. Hiring a React developer who builds components but never profiles them leads to a front end that slows with every sprint. Our React.js developers for hire are vetted on TypeScript, hooks, state management and performance, and in week one they set up component tests in your repo."
+    ],
+    "callout": {
+      "title": "Front end slowing every sprint?",
+      "text": "Book a call and share a slow screen; we will tell you what we would check and match you with a React developer.",
+      "cta": "Fix my slow screens"
+    }
+  },
+  "workflow": {
+    "title": "How a React Developer Fits Into Your Sprint",
+    "steps": [
+      {
+        "title": "Ticket and design",
+        "text": "The developer picks up a ticket with its Figma frame and asks questions before writing code."
+      },
+      {
+        "title": "Component first",
+        "text": "New UI pieces are built and reviewed in Storybook with their loading, empty and error states."
+      },
+      {
+        "title": "Page and data",
+        "text": "Components are wired to your API with typed hooks, then covered by a Playwright test for the main path."
+      },
+      {
+        "title": "Preview and merge",
+        "text": "A preview deploy goes to your designer and PM, then the pull request merges through your review."
+      }
+    ],
+    "banner": {
+      "text": "Send us a Figma file and the screens your team has not had time to build.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Dedicated React.js Developers for Your Front End",
+    "items": [
+      {
+        "title": "React.js Developers in India on US Hours",
+        "text": "Engineers based in India who keep a daily overlap with US Eastern or Central time for standups, design reviews and pairing. UK teams get most of their working day covered."
+      },
+      {
+        "title": "React.js Developers for Startups Moving Past the Template",
+        "text": "Replacing an admin template or no-code front end with a typed React app, a small design system and routing that will hold up as you add features."
+      },
+      {
+        "title": "React.js Developers Hourly Rate From $23",
+        "text": "Rates start at $23 per hour and rise with seniority and specialism, such as complex data grids, canvas work or accessibility audits. No minimum term and monthly invoices against logged hours."
+      },
+      {
+        "title": "Design System and Component Library Work",
+        "text": "Turning scattered buttons and modals into one library with tokens, variants and documentation in Storybook, so every new screen is faster to build."
+      },
+      {
+        "title": "Dashboards and Data-Heavy Screens",
+        "text": "Tables with server-side sorting and filters, virtualised lists for large data sets, and charts with Recharts or ECharts that stay responsive."
+      },
+      {
+        "title": "Performance and Accessibility Fixes",
+        "text": "Profiling slow renders, splitting bundles, fixing layout shift, and working through keyboard and screen reader issues against WCAG 2.2 success criteria."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What You Get That a Job Board Does Not Give You",
+    "items": [
+      {
+        "title": "Vetted on a real refactor",
+        "text": "Candidates fix a slow React page and explain what they measured. We hire for judgement, not trivia."
+      },
+      {
+        "title": "Every PR reviewed",
+        "text": "A Rhinon tech lead reviews pull requests before your team sees them."
+      },
+      {
+        "title": "Overlap with US time zones",
+        "text": "A planned daily window for standups, design reviews and quick calls."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not right, we swap them at no cost with a handover note on open work."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review your front-end repo, design files and the screens planned for the next quarter.",
+      "deliverable": "Role brief"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Profiles of React developers matched on your state library, styling approach and product type.",
+      "deliverable": "Two or three profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You interview and can set a short paid task on a real ticket.",
+      "deliverable": "Your choice of developer"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Local setup, component library tour, first merged pull request.",
+      "deliverable": "First PR and front-end notes"
+    },
+    {
+      "title": "Delivery",
+      "text": "Sprint work with preview deploys and weekly demos on staging.",
+      "deliverable": "Weekly demo and monthly time report"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Vite"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Tailwind CSS"
+    },
+    {
+      "name": "shadcn/ui"
+    },
+    {
+      "name": "TanStack Query"
+    },
+    {
+      "name": "Zustand"
+    },
+    {
+      "name": "Storybook"
+    },
+    {
+      "name": "Vitest"
+    },
+    {
+      "name": "Playwright"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Fintech",
+    "Edtech"
+  ],
+  "pricing": {
+    "title": "What a React Developer Costs per Month",
+    "range": "From $23 per hour",
+    "intro": "You pay an hourly rate for logged hours, invoiced monthly. No setup fee and no minimum term.",
+    "paragraphs": [
+      "The starting rate fits a developer who builds screens and components inside an existing structure. Developers who can set up a design system, untangle global state or lead an accessibility audit cost more.",
+      "Moving from full-time to part-time does not change the hourly rate."
+    ],
+    "factors": [
+      {
+        "title": "Seniority",
+        "text": "Front-end architecture decisions need more experience than building pages from a defined library."
+      },
+      {
+        "title": "Interface complexity",
+        "text": "Data grids, drag and drop, canvas editors and offline support take longer to get right."
+      },
+      {
+        "title": "Design maturity",
+        "text": "With a finished Figma system, build is faster. Without one, the developer spends time on design decisions."
+      },
+      {
+        "title": "Overlap hours",
+        "text": "Longer overlap with US Pacific time is harder to staff than US Eastern or UK hours."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated React developer",
+      "text": "Full-time on your front end, in your standups and design reviews.",
+      "bestFor": "Teams with a steady flow of UI work",
+      "featured": true
+    },
+    {
+      "title": "Part-time React developer",
+      "text": "Fixed weekly hours for component library upkeep, bug fixes or a single product area.",
+      "bestFor": "Smaller products with predictable front-end needs",
+      "featured": false
+    },
+    {
+      "title": "UI pod",
+      "text": "Two React developers with part-time QA and design support.",
+      "bestFor": "A redesign or a new product surface on a deadline",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Rhinon Labs a React.js development company in the USA?",
+      "a": "No, our engineering team is based in India and works with US clients on an overlapping schedule. Standups, design reviews and urgent calls sit in a planned window during your working day, and invoices are in US dollars."
+    },
+    {
+      "q": "Can your React developers work with our existing design system?",
+      "a": "Yes. They learn your tokens and components first and extend them, rather than adding one-off styles. If there is no system yet, they can help you start one in Storybook."
+    },
+    {
+      "q": "Do they write tests?",
+      "a": "Yes. Component tests with React Testing Library or Vitest, and Playwright tests for the main user paths. Tests run in CI on every pull request."
+    },
+    {
+      "q": "Can a React developer handle our Next.js app?",
+      "a": "Usually, yes. Most of our React developers have shipped Next.js apps. If your work depends on server components, caching or edge middleware, we match someone with that depth."
+    },
+    {
+      "q": "What happens if the developer leaves or is not a fit?",
+      "a": "We replace them at no cost. The outgoing developer writes a handover on open branches and in-progress tickets."
+    },
+    {
+      "q": "Who owns the components they build?",
+      "a": "You do. All code, component libraries and repositories belong to you and live in your accounts."
+    }
+  ],
+  "relatedSlugs": [
+    "nextjs-developers",
+    "frontend-developers",
+    "angular-developers"
+  ],
+  "finalCta": {
+    "title": "Get Your Design Backlog Built",
+    "text": "Share the Figma file and your front-end repo setup. We will reply with profiles of React developers who have built similar screens.",
+    "bullets": [
+      "From $23 per hour, no minimum term",
+      "Daily overlap with US hours",
+      "Free replacement guarantee"
+    ]
+  },
+  "matrix": {
+    "title": "Hire React.js Developers: Design Agency, Freelancer or Rhinon Labs",
+    "intro": "UI work is easy to buy and hard to maintain; this compares the three routes on what you keep.",
+    "columns": [
+      "On",
+      "Design agency or freelancer",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-screen quotes that grow with each revision",
+        "Rate from $23 per hour, no minimum commitment"
+      ],
+      [
+        "Vetting",
+        "Portfolio sites that look good",
+        "TypeScript, hooks and performance tasks with a review"
+      ],
+      [
+        "Code quality",
+        "Components that match Figma but lack tests",
+        "Typed, tested components documented in Storybook"
+      ],
+      [
+        "Performance",
+        "Checked when users complain",
+        "Bundle size and render profiling part of the workflow"
+      ],
+      [
+        "Replacement",
+        "Search again",
+        "Free replacement guarantee"
+      ],
+      [
+        "Ownership",
+        "Component library may stay with the agency",
+        "You own repos, design tokens and every component"
+      ]
+    ]
+  }
+}

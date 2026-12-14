@@ -1,0 +1,344 @@
+{
+  "n": 187,
+  "type": "solution",
+  "category": "regional",
+  "slug": "software-development-company-india",
+  "nav": "Software Development Company India",
+  "menuGroup": "REGIONAL (FOOTER ONLY)",
+  "seo": {
+    "metaTitle": "Software Development Companies in India: Our Model | Rhinon Labs",
+    "metaDesc": "An India-based software and AI engineering team for US, UK and UAE companies: fixed-scope builds, dedicated developers from $23 an hour, and code you own."
+  },
+  "hero": {
+    "title": "Indian Software Development Companies Without the Usual Surprises",
+    "intro": "Most worries about outsourcing are the same. Vague estimates. Silent weeks. Code you cannot get back. Rhinon Labs is an India-based engineering team. We work for startups, SMBs and software companies in the US, UK, UAE and India. You get weekly demos on staging, a fixed estimate before any build, and all code in your own repositories.",
+    "ctaLabel": "Get My Fixed Estimate",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Estimates you can hold us to",
+        "text": "A paid discovery ends in scope, architecture and a fixed estimate, and the fee is credited to the build."
+      },
+      {
+        "title": "Hours that overlap",
+        "text": "Live time with US mornings, the full UK day and the UAE working day."
+      },
+      {
+        "title": "Nothing held back",
+        "text": "Code, repositories, cloud accounts and IP are yours from the first commit."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Web apps, mobile apps, internal tools and AI automations. An India-based team builds them. You get weekly demos on staging and CI/CD from week one."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups, SMBs and software companies. Most of our work is in construction and ConTech, HealthTech SaaS vendors and B2B SaaS."
+    },
+    {
+      "title": "Timeline",
+      "text": "Focused MVPs typically ship in 4 to 10 weeks. Discovery takes 2 or 4 weeks before a larger build."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead plus the engineers your scope needs. That can mean backend, frontend, mobile, AI, design and QA. Dedicated developers can also join your own team."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP. We sign an NDA before we look at anything."
+    },
+    {
+      "title": "Time zones",
+      "text": "We overlap US Eastern mornings, the UK working day and the UAE working day. We agree a fixed standup slot at kickoff."
+    }
+  ],
+  "overview": {
+    "title": "What the Best App Development Company in India Should Show You First",
+    "paragraphs": [
+      "Every vendor claims quality, so ask for things you can check. Ask who will write the code and meet them. Ask where the code will live and confirm it is your GitHub, not theirs. Ask how often you will see working software. With us the answers are: you interview the engineers, the repos and cloud accounts are yours, and there is a demo on staging every week.",
+      "Offshore software development India projects usually fail for dull reasons: a fixed price on a vague scope, no one on the vendor side who understands the business, and feedback that arrives a month late. We fix the first with a 2 or 4 week Product and AI Discovery Workshop that ends with a written scope and a fixed estimate. We fix the other two with a named tech lead and weekly demos.",
+      "Software development outsourcing to India also makes sense for a narrower reason: overlap. Our team works into US mornings and the full UK and UAE day, so standups and reviews happen live. The rest of the day is quiet build time, and you wake up to a staging link rather than a status email.",
+      "Outsourcing goes wrong when the first sign of trouble is a missed deadline. We prevent that with a weekly demo on staging, a visible backlog and CI/CD running from week one, so you see working software every Friday instead of a status report. Your team sits in India with working hours that overlap US and UK mornings. You own the repositories and cloud accounts from the first commit, so leaving us is a transfer, not a negotiation."
+    ],
+    "callout": {
+      "title": "Burned by outsourcing before?",
+      "text": "Book a call and tell us what went wrong. We will show how we would run it differently.",
+      "cta": "Tell Us What Broke"
+    }
+  },
+  "workflow": {
+    "title": "How a Project With an India-Based Team Runs Week to Week",
+    "steps": [
+      {
+        "title": "Monday: plan",
+        "text": "We agree the week's tickets with you in a live call during your morning."
+      },
+      {
+        "title": "Midweek: build in the open",
+        "text": "Pull requests, preview links and questions go into a shared Slack channel, answered during overlap hours."
+      },
+      {
+        "title": "Friday: demo on staging",
+        "text": "You click through what shipped, and your feedback becomes next week's tickets."
+      }
+    ],
+    "banner": {
+      "text": "Tell us what you want built and your time zone. We will come back with a team shape and a plan for discovery.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Comparing an App Development Company in Bangalore? Here Is What We Build",
+    "items": [
+      {
+        "title": "Indian App Development Company for Web and Mobile Products",
+        "text": "Web apps in Next.js and React with Node.js or Python APIs, and mobile apps in React Native, Expo or Flutter. Our engineers work remotely across India, so for you the city matters less than the overlap hours and who owns the code."
+      },
+      {
+        "title": "A Software Development Company, India-Based, on Your Hours",
+        "text": "Fixed-scope builds with clear milestones, each one demoed on staging and paid on delivery. You get CI/CD from week one and post-launch support and maintenance after release."
+      },
+      {
+        "title": "Custom Software Development in India for Internal Tools",
+        "text": "Admin panels, approval workflows, client portals and dashboards that replace spreadsheets and email chains, built on PostgreSQL with role-based access and audit logs."
+      },
+      {
+        "title": "Dedicated Developers From $23 an Hour",
+        "text": "Engineers who join your team, your standups and your tools, with no minimum commitment and a free replacement guarantee if the fit is wrong."
+      },
+      {
+        "title": "Product and AI Discovery Workshop",
+        "text": "Two or four weeks of workshops, prototypes and technical spikes that end with scope, architecture and a fixed estimate. The discovery fee is credited to the build."
+      },
+      {
+        "title": "AI Automations and Agents With Approval Steps",
+        "text": "Agents built on Claude, OpenAI or Gemini that read documents, draft replies or update records, then pause for a person to confirm important writes. Everything is logged, and outputs are tested against an evaluation set before launch."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Outsourcing Gets Wrong, and What We Change",
+    "items": [
+      {
+        "title": "Focus markets",
+        "text": "We know the workflows in construction and ConTech, HealthTech SaaS and B2B SaaS, so less of your time goes into explaining the domain."
+      },
+      {
+        "title": "Engineers you meet",
+        "text": "You talk to the people who will write the code before work starts."
+      },
+      {
+        "title": "Weekly working software",
+        "text": "A demo on staging every week, not a progress report."
+      },
+      {
+        "title": "Safeguards built in",
+        "text": "Encryption at rest and in transit, role-based access and audit logs, with the compliance scope agreed in writing for each project."
+      },
+      {
+        "title": "Support after launch",
+        "text": "Maintenance, fixes and new features continue with the same team."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery call",
+      "text": "A call about the problem, users, timeline and budget. NDA signed first.",
+      "deliverable": "Recommended next step and team shape"
+    },
+    {
+      "title": "Discovery workshop",
+      "text": "Two or four weeks of scoping, prototyping and architecture.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly sprints with demos on staging and CI/CD from week one.",
+      "deliverable": "Working software each week"
+    },
+    {
+      "title": "Launch",
+      "text": "Production setup in your cloud account, monitoring and a release checklist.",
+      "deliverable": "Live product and handover docs"
+    },
+    {
+      "title": "Support",
+      "text": "Post-launch fixes, maintenance and the next round of features.",
+      "deliverable": "Monthly support report"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "pgvector"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "LangGraph"
+    },
+    {
+      "name": "n8n"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS"
+  ],
+  "pricing": {
+    "title": "What Outsourcing to Our India Team Costs",
+    "range": "",
+    "intro": "Price depends on scope and engagement model. You see a fixed estimate before any build starts.",
+    "paragraphs": [
+      "Dedicated developers start at $23 an hour with no minimum commitment. Fixed-scope builds are priced after discovery, so the estimate is based on a written scope rather than a guess. AI automations are scoped per use case, and indicative pricing runs from $4,000 to $39,000 per automation."
+    ],
+    "factors": [
+      {
+        "title": "Scope",
+        "text": "Number of user roles, screens, integrations and reports."
+      },
+      {
+        "title": "Platforms",
+        "text": "Web only, or web plus iOS and Android."
+      },
+      {
+        "title": "Integrations",
+        "text": "Connections to ERPs, accounting, CRM or healthcare systems add build and testing time."
+      },
+      {
+        "title": "AI components",
+        "text": "Agents and document processing need evaluation sets, approval steps and monitoring."
+      },
+      {
+        "title": "Overlap needs",
+        "text": "Longer overlap with US Pacific hours takes more scheduling than UK or UAE overlap."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Fixed-scope build",
+      "text": "A defined product with milestones, demos on staging and a fixed estimate.",
+      "bestFor": "MVPs, portals and internal tools",
+      "featured": true
+    },
+    {
+      "title": "Discovery workshop",
+      "text": "Two or four weeks ending in scope, architecture and a fixed estimate, with the fee credited to the build.",
+      "bestFor": "Ideas that need shaping before a build",
+      "featured": false
+    },
+    {
+      "title": "Dedicated developers",
+      "text": "Engineers who join your team from $23 an hour, with no minimum commitment.",
+      "bestFor": "Teams with an ongoing backlog",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do you handle time zone differences?",
+      "a": "We agree a fixed overlap window at kickoff for standups and reviews. That is usually US Eastern mornings or the UK and UAE working day."
+    },
+    {
+      "q": "Who owns the code?",
+      "a": "You do. Code goes into your repositories and runs in your cloud accounts from the first commit, and the IP is yours."
+    },
+    {
+      "q": "Is my data safe with an offshore team?",
+      "a": "We sign an NDA before seeing anything and build in encryption, role-based access and audit logs. The compliance scope for your data is agreed in writing for each project."
+    },
+    {
+      "q": "Can we start small?",
+      "a": "Yes. A discovery workshop or a single dedicated developer is a common first step, and neither has a minimum commitment beyond its own scope."
+    },
+    {
+      "q": "Do you only work with Indian clients?",
+      "a": "No. We work with startups, SMBs and software companies in the US, UK, UAE and India."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "The same team offers post-launch support and maintenance, or hands over to your in-house engineers with documentation."
+    }
+  ],
+  "relatedSlugs": [
+    "custom-software-development",
+    "mvp-development",
+    "hire-software-development-team",
+    "discovery-workshop"
+  ],
+  "finalCta": {
+    "title": "Talk to an India-Based Team That Works Your Hours",
+    "text": "Tell us what you want built. We will reply with a team shape, a discovery plan and the next step.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Weekly demos on staging",
+      "You own the code, repos and cloud accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Rhinon Labs delivery vs a typical hourly agency",
+    "intro": "What you see and own before the invoice arrives.",
+    "columns": [
+      "On",
+      "Hourly agency",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Open-ended hours, bill grows with delays",
+        "Fixed scope with milestones, discovery fee credited"
+      ],
+      [
+        "Visibility",
+        "Monthly report, little to inspect",
+        "Weekly demo on staging and a live backlog"
+      ],
+      [
+        "Ownership",
+        "Code held until final payment",
+        "You own code, repos, cloud accounts and IP from day one"
+      ],
+      [
+        "Estimates",
+        "Rough figure that moves",
+        "Fixed estimate after discovery, with scope in writing"
+      ],
+      [
+        "After launch",
+        "New contract, new team",
+        "Support and maintenance by the people who built it"
+      ]
+    ]
+  }
+}

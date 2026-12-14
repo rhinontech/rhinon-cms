@@ -1,0 +1,333 @@
+{
+  "n": 50,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "sales-automation",
+  "nav": "Sales Automation",
+  "menuGroup": "HR & OPERATIONS",
+  "seo": {
+    "metaTitle": "Sales Automation CRM for Growing Sales Teams | Rhinon Labs",
+    "metaDesc": "Sales automation inside the CRM you already use: follow-ups, lead routing, deal updates and reports, built with approval steps for B2B and service teams."
+  },
+  "hero": {
+    "title": "CRM Development Company for Sales Teams That Outgrew Manual Follow-Ups",
+    "intro": "Your reps should sell. They should not copy notes from email into HubSpot or chase a deal that went quiet two weeks ago. We build sales pipeline automation on top of your CRM. Or we build a custom CRM when off-the-shelf tools no longer fit. Each automation drafts, routes and updates. A rep approves anything a customer will see.",
+    "ctaLabel": "Map My Sales Follow-Ups",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Works in your CRM",
+        "text": "We automate HubSpot, Salesforce, Pipedrive or Zoho first, and only build a custom CRM when they block you."
+      },
+      {
+        "title": "Reps stay in control",
+        "text": "Drafted emails and stage changes wait for a one-click approval before anything goes out."
+      },
+      {
+        "title": "Clean data first",
+        "text": "Automations dedupe contacts and fill required fields, so reports stop lying."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Working automations for follow-ups, routing, deal clean-up and reporting. They connect to your CRM, email and calendar. Every action is logged."
+    },
+    {
+      "title": "Who it is for",
+      "text": "B2B sales teams with three to fifty reps, plus agencies and service firms. Also founders still running sales automation for small business from a spreadsheet."
+    },
+    {
+      "title": "Timeline",
+      "text": "One automation, such as follow-up drafting, usually goes live in 2 to 4 weeks. A full custom CRM build fits the 4 to 10 week MVP range."
+    },
+    {
+      "title": "Team",
+      "text": "A backend engineer who knows CRM APIs and an AI engineer for drafting and sorting. A lead sits in on your pipeline review."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the workflows, the prompts and the cloud account they run in. Nothing runs on a Rhinon-owned seat."
+    },
+    {
+      "title": "Integrations",
+      "text": "The common ones are HubSpot, Salesforce, Pipedrive, Zoho CRM, Gmail, Outlook, Google Calendar, Calendly, Slack, Apollo and Stripe."
+    }
+  ],
+  "overview": {
+    "title": "Sales Automation Software Built Around Your Actual Pipeline",
+    "paragraphs": [
+      "Most CRMs ship with workflow builders, and most teams still do the same manual chores: logging calls, writing the third follow-up, moving deals that should have closed lost, assembling Friday's forecast. The built-in rules break down once the logic depends on what a prospect actually wrote or on data that lives outside the CRM.",
+      "Sales pipeline automation works when it follows how your team sells. We sit in on a pipeline review, list every manual step between first touch and signed contract, and pick the three or four that cost the most rep hours. Those become automations with clear triggers, a drafted output, an approval step and a log entry. The rest stay manual until they are worth automating.",
+      "Deals die in the gap between touches. A quote goes out, nobody follows up, and two weeks later the buyer has gone with someone else. We build automation on your own pipeline: a stage change creates the task, a quiet deal triggers a reminder with a drafted message, and meeting notes flow into the CRM without retyping. Reps approve anything sent in their name, and managers see stalled deals without asking."
+    ],
+    "callout": {
+      "title": "Deals going quiet?",
+      "text": "Book a call and we will find where your pipeline stalls and what can run on its own.",
+      "cta": "Find the Stalls"
+    }
+  },
+  "workflow": {
+    "title": "What a typical sales automation does",
+    "steps": [
+      {
+        "title": "Trigger",
+        "text": "A form fill, a reply, a stage change or a deal sitting untouched for a set number of days."
+      },
+      {
+        "title": "Read context",
+        "text": "The automation pulls the contact, company, last emails and open tasks from the CRM and inbox."
+      },
+      {
+        "title": "Draft or decide",
+        "text": "It writes the follow-up, picks the owner or proposes the next stage, with its reasoning attached."
+      },
+      {
+        "title": "Approve and log",
+        "text": "The rep approves in Slack or the CRM, the action runs, and every step is written to an audit log."
+      }
+    ],
+    "banner": {
+      "text": "Send us your pipeline stages and the chores your reps complain about. We will tell you which ones are worth automating.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "CRM Workflow Automation Software We Build",
+    "items": [
+      {
+        "title": "Sales Follow Up Automation With Rep Approval",
+        "text": "The system spots deals with no reply after your chosen interval and drafts a follow-up that references the last conversation. The rep edits or approves it, and it sends from their own mailbox."
+      },
+      {
+        "title": "Lead Routing Automation by Territory and Capacity",
+        "text": "New leads are assigned by region, deal size, product line and each rep's open workload. Round-robin rules, holiday cover and reassignment after a missed first touch are all handled."
+      },
+      {
+        "title": "Automated Sales Reporting From Live CRM Data",
+        "text": "Weekly pipeline, win rate by source and stage-to-stage conversion are generated from the CRM and posted to Slack or email. A short written summary flags deals that slipped."
+      },
+      {
+        "title": "Call and Meeting Logging",
+        "text": "Meeting notes and call transcripts are summarized into the deal record with next steps and tasks. Reps check the summary instead of typing it."
+      },
+      {
+        "title": "Deal Hygiene Checks",
+        "text": "Deals missing a close date, amount or next step are flagged to the owner each morning. Stale deals get a suggested stage change for the manager to confirm."
+      },
+      {
+        "title": "Custom CRM Builds",
+        "text": "When your process does not fit a stock CRM, for example project-based quoting in construction, we build a focused CRM in Next.js and PostgreSQL. The automations above are built into it from day one."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Your Reps Should Never Do by Hand",
+    "items": [
+      {
+        "title": "Approval gates on outbound",
+        "text": "Nothing customer-facing sends without a person confirming it, unless you explicitly decide otherwise for a given step."
+      },
+      {
+        "title": "Readable logs",
+        "text": "Each action records the trigger, the data used, the draft and who approved it."
+      },
+      {
+        "title": "Tested before launch",
+        "text": "We run drafting and routing against a set of your past deals before switching anything on."
+      },
+      {
+        "title": "Off-the-shelf where it fits",
+        "text": "If n8n, Make or Zapier does the job, we use it rather than writing custom code you have to maintain."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Pipeline review, CRM audit and a ranked list of manual chores by rep hours.",
+      "deliverable": "Automation shortlist with estimates"
+    },
+    {
+      "title": "Data cleanup",
+      "text": "Dedupe contacts, fix required fields and map stages so automations have reliable inputs.",
+      "deliverable": "Clean CRM schema and field map"
+    },
+    {
+      "title": "Build",
+      "text": "Automations built against a sandbox CRM with weekly demos on staging.",
+      "deliverable": "Working automations in staging"
+    },
+    {
+      "title": "Evaluation",
+      "text": "Drafts and routing decisions tested on past deals and reviewed by your sales lead.",
+      "deliverable": "Evaluation report and approved prompts"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Rollout to one team first, then everyone, with monitoring and post-launch fixes.",
+      "deliverable": "Live automations and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "Salesforce API"
+    },
+    {
+      "name": "Pipedrive API"
+    },
+    {
+      "name": "n8n"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Gmail API"
+    },
+    {
+      "name": "Slack API"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction and ConTech",
+    "Professional services",
+    "Agencies"
+  ],
+  "pricing": {
+    "title": "Sales automation pricing",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each automation is scoped and priced on its own, so you can start with the one that saves the most rep time.",
+    "paragraphs": [
+      "A follow-up drafter on top of HubSpot sits at the lower end. A multi-step routing and reporting setup across a CRM, an enrichment tool and a data warehouse sits higher. A full custom CRM is priced as a fixed-scope build after a discovery workshop."
+    ],
+    "factors": [
+      {
+        "title": "CRM and API limits",
+        "text": "Some CRMs need extra work around rate limits, custom objects or missing webhooks."
+      },
+      {
+        "title": "Data quality",
+        "text": "Messy contact data needs a cleanup pass before automations can trust it."
+      },
+      {
+        "title": "Number of systems",
+        "text": "Each extra source, such as billing or product usage data, adds integration and testing time."
+      },
+      {
+        "title": "AI drafting",
+        "text": "Steps that write text need evaluation sets and tone review, which rule-based steps do not."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need to switch CRMs?",
+      "a": "Usually not. We automate HubSpot, Salesforce, Pipedrive and Zoho through their APIs. We only suggest a custom CRM when your process keeps fighting the tool."
+    },
+    {
+      "q": "Will AI send emails to prospects on its own?",
+      "a": "Not by default. Drafts wait for a rep to approve them, and you decide step by step whether anything can send without review."
+    },
+    {
+      "q": "How long before the first automation is live?",
+      "a": "Most single automations reach production in 2 to 4 weeks, including testing on your past deals."
+    },
+    {
+      "q": "Is this worth it for a three-person sales team?",
+      "a": "Yes, if those three people spend hours a week on follow-ups and logging. We will tell you in discovery if the hours saved do not justify the cost."
+    },
+    {
+      "q": "What happens when our process changes?",
+      "a": "The triggers, rules and prompts are documented and live in your repository. We offer post-launch support, or your team can change them directly."
+    },
+    {
+      "q": "Can you connect sales data to finance?",
+      "a": "Yes. Closed-won deals can create customers and invoices in Stripe, QuickBooks or Xero, with an approval step before anything is billed."
+    }
+  ],
+  "relatedSlugs": [
+    "lead-qualification-agent",
+    "customer-support-automation",
+    "finance-invoice-automation"
+  ],
+  "finalCta": {
+    "title": "Give your reps back their afternoons",
+    "text": "Show us the pipeline and the chores. We will come back with a shortlist of automations and a fixed price for each.",
+    "bullets": [
+      "Works with your current CRM",
+      "Rep approval on anything customer-facing",
+      "You own the code and the prompts"
+    ]
+  },
+  "matrix": {
+    "title": "Custom sales automation vs a sales tool subscription",
+    "intro": "Whether the automation follows your pipeline.",
+    "columns": [
+      "On",
+      "Sales engagement subscription",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Triggers",
+        "Fixed sequences by email only",
+        "Triggers on your stages, fields and events"
+      ],
+      [
+        "Drafts",
+        "Template merge fields",
+        "Messages drafted from deal context, approved by the rep"
+      ],
+      [
+        "CRM sync",
+        "Partial, sometimes duplicated",
+        "Two-way sync with your CRM fields"
+      ],
+      [
+        "Visibility",
+        "Report per tool",
+        "One view of stalled deals across the team"
+      ],
+      [
+        "Cost",
+        "Per-seat licences for each tool",
+        "Fixed-scope build, code you own"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map your pipeline, stall points and tools, ending with a fixed estimate.",
+      "bestFor": "Teams unsure what to automate first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the automations, CRM integration and approval steps to a fixed scope.",
+      "bestFor": "Sales teams with a defined pipeline.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add automations and tune messages as the pipeline evolves.",
+      "bestFor": "Teams automating step by step.",
+      "featured": false
+    }
+  ]
+}

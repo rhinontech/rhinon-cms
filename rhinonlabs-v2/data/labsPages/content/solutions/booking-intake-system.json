@@ -1,0 +1,330 @@
+{
+  "n": 62,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "booking-intake-system",
+  "nav": "Booking and Intake System",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Booking System Development | Rhinon Labs",
+    "metaDesc": "Custom booking and intake flows: live availability, deposits, smart intake forms and CRM sync, for service businesses and SaaS products that outgrew Calendly."
+  },
+  "hero": {
+    "title": "Appointment Booking Software Built Around Your Intake Rules",
+    "intro": "Off-the-shelf schedulers break when a booking depends on staff skills, rooms, travel time or intake answers. We build service booking software that checks those rules. It takes a deposit, collects the right documents and puts a clean record into your CRM.",
+    "ctaLabel": "Plan My Booking System",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Availability that knows your rules",
+        "text": "Slots respect staff skills, buffers, rooms, equipment and travel between jobs."
+      },
+      {
+        "title": "Intake that branches",
+        "text": "Questions change by service, and answers decide which slots and staff are offered."
+      },
+      {
+        "title": "Records that land in the right place",
+        "text": "Bookings, forms and payments sync to your CRM, calendar and accounting tools."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a branded booking flow, intake forms and a staff calendar. Reminders go out by email and SMS. An admin screen manages services, hours and rules."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Healthcare software vendors, consultancies, trades and studios. Also SaaS products that need scheduling built into their own app, not an embedded widget."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused booking and intake build typically ships in 4 to 10 weeks. It depends on integrations and how complex the rules are."
+    },
+    {
+      "title": "Team",
+      "text": "You get a full-stack lead, a frontend engineer for the booking flow, and QA who tests time zones and edge cases."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the database of bookings and clients, and the accounts for Stripe, Twilio and hosting."
+    },
+    {
+      "title": "Integrations",
+      "text": "Google Calendar, Microsoft 365, Stripe, Twilio, HubSpot, Salesforce, Zoom and Xero or QuickBooks."
+    }
+  ],
+  "overview": {
+    "title": "Client Intake Form Software That Does More Than Collect Answers",
+    "paragraphs": [
+      "A good intake form shortens the first appointment. It asks only what applies, pre-fills what you already know, and flags answers that need a call before booking. We build forms with conditional logic, file uploads for photos or documents, and e-signature for consent or terms, all stored against the client record.",
+      "Answers also drive scheduling. A first consultation might need a senior staff member and 60 minutes; a follow-up needs 20 minutes with anyone. Rules like these sit in a table your admin can edit, so you are not calling a developer to change a service length.",
+      "A booking page that only shows open times ignores what happens before the appointment. Service businesses still chase customers for forms, deposits and the details that decide whether the job can proceed, often by phone the day before. A booking and intake system collects those facts at the moment of booking. We build live availability, smart intake forms that change with each answer, deposit payments and a sync into your CRM, so staff arrive prepared."
+    ],
+    "callout": {
+      "title": "Chasing clients before every job?",
+      "text": "Book a call and share your intake questions; we will show how they could be collected at booking time.",
+      "cta": "Design my intake flow"
+    }
+  },
+  "workflow": {
+    "title": "From First Click to Confirmed Appointment",
+    "steps": [
+      {
+        "title": "Client picks a service",
+        "text": "The flow asks a few qualifying questions and shows only services that fit."
+      },
+      {
+        "title": "Live availability",
+        "text": "Slots come from staff calendars, rules and buffers, shown in the client's time zone."
+      },
+      {
+        "title": "Intake and payment",
+        "text": "The client completes the form, uploads files and pays a deposit or full fee."
+      },
+      {
+        "title": "Confirmation and sync",
+        "text": "Calendar invites, reminders and CRM records are created, with a reschedule link."
+      }
+    ],
+    "banner": {
+      "text": "Walk us through how a booking works today, including the phone calls. We will show what can be automated.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What Goes Into an Online Booking and Intake System",
+    "items": [
+      {
+        "title": "Custom Booking App Development for Web and Mobile",
+        "text": "A booking flow inside your own site or app, with your branding and domain. React Native apps add push reminders and one-tap rescheduling."
+      },
+      {
+        "title": "Registration and Booking Portal for Classes and Events",
+        "text": "Capacity limits, waitlists, recurring sessions and group bookings, with attendee lists your staff can export or check in from a tablet."
+      },
+      {
+        "title": "Lead Capture and Booking in One Step",
+        "text": "Prospects qualify themselves and book a call on the same page. The CRM gets the lead, the answers and the meeting, and the right rep is assigned by territory or deal size."
+      },
+      {
+        "title": "Deposits, Packages and Cancellation Rules",
+        "text": "A booking system with payments through Stripe handles deposits, prepaid packages, no-show fees and refunds under the cancellation window you set."
+      },
+      {
+        "title": "Staff and Resource Scheduling",
+        "text": "Rotas, leave, room and equipment calendars feed availability, so double bookings of a shared space stop happening."
+      },
+      {
+        "title": "AI Reception for Messages",
+        "text": "An assistant answers booking questions over chat or WhatsApp and proposes slots, then a staff member confirms anything outside normal rules."
+      }
+    ]
+  },
+  "edge": {
+    "title": "When Another Scheduling Plugin Stops Being Enough",
+    "items": [
+      {
+        "title": "Rules in data, not code",
+        "text": "Service lengths, buffers and staff skills are editable in the admin screen."
+      },
+      {
+        "title": "Time zones tested",
+        "text": "Daylight saving switches and cross-region bookings are covered in automated tests."
+      },
+      {
+        "title": "One client record",
+        "text": "Bookings, forms, payments and notes join up instead of living in three tools."
+      },
+      {
+        "title": "Your data stays yours",
+        "text": "Client lists and history sit in your database, not a vendor you cannot export from."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Map services, rules, staff, payments and current tools.",
+      "deliverable": "Booking rules spec and integration list"
+    },
+    {
+      "title": "Design",
+      "text": "Booking and intake flows tested on mobile first.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Availability engine, forms, payments and admin with weekly demos.",
+      "deliverable": "Working flow on staging"
+    },
+    {
+      "title": "Migration",
+      "text": "Import clients and future bookings from the old tool.",
+      "deliverable": "Verified data import"
+    },
+    {
+      "title": "Launch",
+      "text": "Go live with reminders, monitoring and support.",
+      "deliverable": "Live booking system and admin guide"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "Google Calendar API"
+    },
+    {
+      "name": "Microsoft Graph"
+    },
+    {
+      "name": "HubSpot"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "Professional Services",
+    "Interior Design and Fit-Out"
+  ],
+  "pricing": {
+    "title": "What Drives the Cost of a Booking Build",
+    "range": "",
+    "intro": "The scheduling rules and integrations set the price more than the number of screens.",
+    "paragraphs": [
+      "After a discovery workshop we give a fixed estimate, and the workshop fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Availability rules",
+        "text": "Simple office hours are quick; skills, rooms and travel time need a proper rules engine."
+      },
+      {
+        "title": "Payment model",
+        "text": "Deposits, packages, memberships and refunds each add flows and tests."
+      },
+      {
+        "title": "Integrations",
+        "text": "Two-way calendar and CRM sync takes more work than one-way exports."
+      },
+      {
+        "title": "Data migration",
+        "text": "Moving clients and future bookings from an old tool needs mapping and checks."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why not just use Calendly or Acuity?",
+      "a": "Use them if they fit. A custom build makes sense when your rules, branding, payments or data ownership needs go beyond what those tools allow."
+    },
+    {
+      "q": "Can clients reschedule themselves?",
+      "a": "Yes. Each confirmation includes a link that respects your cancellation window and fees."
+    },
+    {
+      "q": "Do you sync with Outlook calendars?",
+      "a": "Yes, through Microsoft Graph, alongside Google Calendar."
+    },
+    {
+      "q": "Can intake forms include e-signatures?",
+      "a": "Yes. Consent and terms can be signed in the flow and stored as PDFs on the client record."
+    },
+    {
+      "q": "Can we move existing bookings across?",
+      "a": "Yes. We import clients and future appointments and check them against the old system before switching."
+    }
+  ],
+  "relatedSlugs": [
+    "client-portal",
+    "crm-tool-integration",
+    "ai-voice-agent"
+  ],
+  "finalCta": {
+    "title": "Stop Booking by Phone and Email",
+    "text": "Send us your services and rules. We will sketch the booking flow and the integrations it needs.",
+    "bullets": [
+      "Availability that follows your rules",
+      "Deposits and reminders built in",
+      "Client data stays in your database"
+    ]
+  },
+  "matrix": {
+    "title": "Booking and Intake System: Scheduling Widget or Custom Intake Flow",
+    "intro": "Scheduling widgets handle the calendar; custom flows handle the rules around it.",
+    "columns": [
+      "On",
+      "Off-the-shelf scheduling widget",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Subscription tiers per user or per calendar",
+        "Fixed price for the booking and intake rules agreed"
+      ],
+      [
+        "Intake",
+        "Static form with the same questions for everyone",
+        "Questions that branch on previous answers and service type"
+      ],
+      [
+        "Availability",
+        "Calendar slots only",
+        "Staff skills, rooms, travel time and buffers considered"
+      ],
+      [
+        "Deposits",
+        "Optional add-on",
+        "Deposit or full payment taken, with refund rules built in"
+      ],
+      [
+        "CRM",
+        "Zapier link at best",
+        "Direct sync of contact, answers and appointment"
+      ],
+      [
+        "Ownership",
+        "Data held in the vendor's account",
+        "You own code, forms and customer data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Booking flow mapping",
+      "text": "We map your services, staff rules and intake questions and write a fixed estimate.",
+      "bestFor": "Service businesses with complex bookings",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price booking system",
+      "text": "Availability, intake forms, payments and CRM sync built to a fixed scope.",
+      "bestFor": "Businesses ready to replace phone scheduling",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add locations, services and reports.",
+      "bestFor": "Multi-site operators",
+      "featured": false
+    }
+  ]
+}

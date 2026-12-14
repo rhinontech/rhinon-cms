@@ -1,0 +1,350 @@
+{
+  "n": 12,
+  "type": "service",
+  "category": "services",
+  "slug": "mvp-development",
+  "nav": "MVP Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "MVP Software Development for Startups | Rhinon Labs",
+    "metaDesc": "MVP development for founders: scope cut to one core workflow, built in 4 to 10 weeks with weekly demos, CI/CD and full code ownership from the first commit."
+  },
+  "hero": {
+    "title": "MVP in Software: Ship the Smallest Version That Tests Your Bet",
+    "intro": "An MVP is not a cheaper version of the full product. It is the smallest piece of software that shows whether people will use it, pay for it or come back. We help you cut the scope to that piece. We build it in 4 to 10 weeks and put it in front of real users.",
+    "ctaLabel": "Talk Through Your MVP",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "One core workflow",
+        "text": "The first release does one job end to end, and does it well."
+      },
+      {
+        "title": "4 to 10 weeks",
+        "text": "Focused MVPs typically ship in that window, with a demo on staging every week."
+      },
+      {
+        "title": "Built to keep",
+        "text": "Auth, database and CI/CD are set up properly, so the MVP grows instead of being thrown away."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a live web or mobile app that covers one core workflow. It has sign-up, the key screens, an admin view, analytics and a production deploy."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders before or just after a first funding round. Also SaaS teams testing a new product line before they commit a full squad."
+    },
+    {
+      "title": "Timeline",
+      "text": "Typically 4 to 10 weeks from signed scope to launch. It depends on platforms and integrations."
+    },
+    {
+      "title": "Team",
+      "text": "You get a lead engineer, one or two developers and a designer for the first weeks. We size the team to the scope."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP from day one. Investors and future hires can review it any time."
+    },
+    {
+      "title": "Cost",
+      "text": "MVP development cost depends on platforms, roles and integrations. We give a fixed price once the scope is written down."
+    }
+  ],
+  "overview": {
+    "title": "What a Startup MVP Actually Needs on Day One",
+    "paragraphs": [
+      "A startup MVP needs fewer features than you think and more foundations than most teams build. Fewer features, because each extra screen delays the moment you learn something. More foundations, because a hacked-together prototype that wins its first customers has to be rewritten just when you have the least time for it. We keep the feature list short and the base solid: real auth, a proper PostgreSQL schema, error tracking and automated deploys.",
+      "Our mvp development process starts by writing down the riskiest assumption. Will clinics upload their schedules? Will site managers log progress from their phones? Will finance teams trust an AI-drafted reconciliation? The launch scope is whatever tests that assumption with real users, plus the minimum around it: onboarding, the core workflow, and a way for you to see what users did.",
+      "Founders often ask for the full product because they fear the MVP will look unfinished. The risk is the opposite: a long build that tests nothing until it ends. If the first customers do not behave as expected, months of budget are gone. We prefer short cycles. Each week ends with a demo on staging, so you can show it to a real user, learn from their reaction and change the next week's scope before the money is spent."
+    ],
+    "callout": {
+      "title": "Not sure what to cut?",
+      "text": "Book a call with your feature list and we will mark what belongs in the first release and what can wait.",
+      "cta": "Cut my feature list"
+    }
+  },
+  "workflow": {
+    "title": "How We Cut an Idea Down to an MVP",
+    "steps": [
+      {
+        "title": "Name the assumption",
+        "text": "We write down the one belief that, if wrong, sinks the product."
+      },
+      {
+        "title": "Find the shortest path",
+        "text": "We map the fewest screens a user needs to test that belief."
+      },
+      {
+        "title": "Fake what you can",
+        "text": "Manual back-office steps, off-the-shelf tools and admin overrides replace features that can wait."
+      },
+      {
+        "title": "Measure it",
+        "text": "Analytics events are defined before launch so the first users produce answers, not just traffic."
+      }
+    ],
+    "banner": {
+      "text": "If your feature list does not fit on one page, start with a 2 week discovery workshop. The fee is credited to the build.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "From Scope to MVP Launch",
+    "items": [
+      {
+        "title": "What Is MVP in Project Terms: A Scoping Session",
+        "text": "Before estimating, we agree what the MVP is for your project: the assumption it tests, the users it serves and what it leaves out. The output is a one-page scope everyone signs."
+      },
+      {
+        "title": "MVP Development Company for Non-Technical Founders",
+        "text": "If you do not have a CTO, we make the technical decisions with you in plain language, document them, and set things up so a future in-house team can take over cleanly."
+      },
+      {
+        "title": "MVP Development Services for Web and Mobile",
+        "text": "Web MVPs in Next.js, mobile MVPs in React Native with Expo or Flutter, on a Node.js or Python backend with PostgreSQL. We recommend one platform first unless your users truly need both."
+      },
+      {
+        "title": "Clickable Prototypes Before Code",
+        "text": "When you need to show investors or test with users before building, we produce a Figma prototype of the core flow in the first weeks."
+      },
+      {
+        "title": "AI-First MVPs",
+        "text": "For products built around a model, we test the AI step against real examples early, add an approval step where outputs matter, and log every call so you can see quality and cost."
+      },
+      {
+        "title": "Post-MVP Iteration",
+        "text": "After launch we read the analytics with you, fix what blocks users and plan the next release from evidence rather than the original wish list."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Parts of an MVP Most Teams Get Wrong",
+    "items": [
+      {
+        "title": "We cut scope with you",
+        "text": "Expect us to argue for fewer features. It is how MVPs ship on time."
+      },
+      {
+        "title": "No throwaway code",
+        "text": "The MVP runs on the same stack and patterns the product will use at scale."
+      },
+      {
+        "title": "Weekly demos",
+        "text": "You click through working features on staging every week and can show them to users."
+      },
+      {
+        "title": "Fixed price after scope",
+        "text": "Once the scope is signed, the price and milestones are fixed."
+      },
+      {
+        "title": "Clean handover",
+        "text": "Code, docs and accounts are ready for your first in-house engineer."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We define the riskiest assumption, the target users and the core workflow.",
+      "deliverable": "One-page MVP scope and fixed estimate"
+    },
+    {
+      "title": "Prototype",
+      "text": "Key screens are designed in Figma and clicked through with you, and with users if possible.",
+      "deliverable": "Clickable prototype of the core flow"
+    },
+    {
+      "title": "Foundations",
+      "text": "Repository, environments, auth, database and CI/CD are set up in week one.",
+      "deliverable": "Staging environment with automated deploys"
+    },
+    {
+      "title": "Build",
+      "text": "Features are built in weekly slices, each demoed on staging.",
+      "deliverable": "Working MVP on staging"
+    },
+    {
+      "title": "Launch",
+      "text": "Production release, app store submission if needed, analytics and error tracking switched on.",
+      "deliverable": "Live MVP and a list of what to measure first"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Figma"
+    },
+    {
+      "name": "PostHog"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction and ConTech",
+    "Marketplaces"
+  ],
+  "pricing": {
+    "title": "How MVP Pricing Works",
+    "range": "",
+    "intro": "MVP cost is set by scope, not by a menu. The same idea can cost very different amounts depending on platforms, user roles and integrations.",
+    "paragraphs": [
+      "We give a fixed price once the scope is written down, usually after a short discovery workshop. The workshop fee is credited to the build.",
+      "The quickest way to lower cost is to drop a platform or a user role from the first release. We will show you which cuts save the most."
+    ],
+    "factors": [
+      {
+        "title": "Platforms",
+        "text": "Web only is the cheapest start. Adding iOS and Android adds builds, testing and store work."
+      },
+      {
+        "title": "User roles",
+        "text": "A two-sided marketplace or a clinic-plus-patient app roughly doubles the screens of a single-role app."
+      },
+      {
+        "title": "Integrations",
+        "text": "Payments, calendars, CRMs or healthcare APIs each add setup and test time."
+      },
+      {
+        "title": "AI components",
+        "text": "Model-driven features need evaluation work and add per-use API costs."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long does an MVP take?",
+      "a": "Focused MVPs typically ship in 4 to 10 weeks. The range depends mainly on how many platforms and user roles are in the first release."
+    },
+    {
+      "q": "What is the difference between a prototype and an MVP?",
+      "a": "A prototype shows how the product would work, usually as clickable screens. An MVP is working software that real users can sign up for and use, so it can tell you whether they will."
+    },
+    {
+      "q": "Will we have to rebuild the MVP later?",
+      "a": "It should not need rebuilding. We use the same stack and patterns a scaled product would use, and keep shortcuts in the feature list rather than in the foundations."
+    },
+    {
+      "q": "Can you build an MVP without a full spec?",
+      "a": "Yes. That is what the discovery workshop is for: in 2 or 4 weeks we turn the idea into a scope, screens and a fixed estimate."
+    },
+    {
+      "q": "Do we own the code?",
+      "a": "Yes. All code, repositories, cloud accounts and IP are yours from the first commit."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We review usage with you, fix blockers, and plan the next release. Support continues monthly at a level you choose."
+    }
+  ],
+  "relatedSlugs": [
+    "discovery-workshop",
+    "web-application-development",
+    "mobile-app-development",
+    "ui-ux-design"
+  ],
+  "finalCta": {
+    "title": "Tell Us the Assumption You Need to Test",
+    "text": "Share the idea, the users and your deadline. We will reply with a first cut of the MVP scope.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Typical launch in 4 to 10 weeks",
+      "You own the code from the first commit"
+    ]
+  },
+  "matrix": {
+    "title": "MVP Development: Hourly Agency or Fixed-Price Delivery",
+    "intro": "How the build is priced and managed changes how much you learn before you run out of money.",
+    "columns": [
+      "On",
+      "Hourly agency",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Billed by the hour, total unknown until the end",
+        "Fixed price agreed once scope is written down"
+      ],
+      [
+        "Scope control",
+        "Features creep in, each billed as extra",
+        "Scope cut to one workflow, with changes priced openly"
+      ],
+      [
+        "Visibility",
+        "Monthly report and invoice",
+        "Weekly demo on staging you can test yourself"
+      ],
+      [
+        "Foundations",
+        "Skipped to hit the date",
+        "Real auth, PostgreSQL schema, error tracking and CI/CD"
+      ],
+      [
+        "Timeline",
+        "Open-ended",
+        "Typically 4 to 10 weeks to launch"
+      ],
+      [
+        "Ownership",
+        "Code may stay in the agency's repo",
+        "You own code, repositories, cloud accounts and IP"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery workshop",
+      "text": "Two or four weeks producing scope, architecture and a fixed estimate, credited to the build.",
+      "bestFor": "Founders with an idea but no spec",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price MVP build",
+      "text": "One core workflow, admin view, analytics and production deploy in 4 to 10 weeks.",
+      "bestFor": "Founders ready to put software in front of users",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to iterate after launch as feedback arrives.",
+      "bestFor": "Teams with early traction and a long backlog",
+      "featured": false
+    }
+  ]
+}

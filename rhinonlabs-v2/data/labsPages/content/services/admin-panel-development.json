@@ -1,0 +1,341 @@
+{
+  "n": 43,
+  "type": "service",
+  "category": "services",
+  "slug": "admin-panel-development",
+  "nav": "Admin Panel Development",
+  "menuGroup": "AI, INTERNAL SYSTEMS & SUPPORT",
+  "seo": {
+    "metaTitle": "Custom CMS Development Services and Admin Panels | Rhinon Labs",
+    "metaDesc": "Admin panels, order management and custom CMS back offices for apps, marketplaces and SaaS: roles, refunds, moderation and approvals, with every action logged."
+  },
+  "hero": {
+    "title": "Order Management System, CMS or Admin Panel: The Back Office Behind Your Product",
+    "intro": "Customers see your app. Your team lives in the admin panel. They find a user, fix an order, issue a refund, publish content and approve a payout. When that panel is a pile of database queries and one engineer's scripts, support slows down and mistakes go unlogged. We build the back office as a real product, with roles, approvals and an audit trail.",
+    "ctaLabel": "Plan My Admin Panel",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Support in seconds",
+        "text": "Search any user, order or account and see its full history on one screen."
+      },
+      {
+        "title": "Risky actions gated",
+        "text": "Refunds, deletions and payouts above a threshold wait for a second person."
+      },
+      {
+        "title": "Nothing unlogged",
+        "text": "Every admin action records who, what, when and the before and after values."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a secure admin panel linked to your product's database and APIs. It covers users, orders, content, settings and reports. It has roles and a full audit log."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders whose engineers still answer support requests with SQL. Also marketplaces and ecommerce teams managing orders and sellers, and SaaS firms that need a proper operator console."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first admin panel covering users, orders and the most common support actions typically ships in 4 to 8 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "You get a tech lead who reads your data model, a full-stack engineer and a designer who works with your support and ops staff."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code. It lives in your repositories and cloud account, next to the product it manages."
+    },
+    {
+      "title": "Access control",
+      "text": "Each team gets its own roles and permissions. Staff sign in with SSO. Sensitive roles can be limited by IP or device, and sessions time out."
+    }
+  ],
+  "overview": {
+    "title": "Admin Panel Development: The Half of the Product Customers Never See",
+    "paragraphs": [
+      "Every customer-facing product needs a back office, and most early teams postpone it. The result is predictable: engineers run one-off scripts to fix accounts, support cannot see what a customer sees, and nobody can say who changed an order last Tuesday. An admin panel built properly gives support, operations and finance their own tools, and gives engineers their time back.",
+      "We build it against your real data model. That means reading your schema, finding which actions must go through your API so business rules still run, and which reports can read from a replica. Writes never bypass the rules your app enforces, so an admin refund triggers the same emails and ledger entries as a customer one.",
+      "Many teams also need a content side: product listings, help articles, banners and pages that marketing can change without a release. Admin portal development and a headless CMS often share the same login, roles and audit trail, so we design them together. Editors get drafts and previews, and support staff never see the content tools they do not need.",
+      "The back office is where your product actually gets run, and it is usually the last thing built. Support staff end up editing the database by hand, refunds need an engineer, and nobody can say who changed an order's status last Tuesday. Our admin panel development builds the order management system, custom CMS or ops console around your data: role-based permissions, searchable tables, refunds and moderation with approvals, bulk actions and an audit log for every change."
+    ],
+    "callout": {
+      "title": "Support editing the database?",
+      "text": "Book a call and we will list the manual fixes your team makes today and scope the admin screens that replace them.",
+      "cta": "Scope my back office"
+    }
+  },
+  "workflow": {
+    "title": "How a Refund Request Flows Through the Admin Panel",
+    "steps": [
+      {
+        "title": "Support finds the order",
+        "text": "A search by email, order number or phone opens the order with payments, shipments and messages."
+      },
+      {
+        "title": "They request the refund",
+        "text": "The agent selects items, a reason and an amount. Small refunds go straight through."
+      },
+      {
+        "title": "A manager approves",
+        "text": "Amounts above your threshold wait in an approval queue with the agent's note attached."
+      },
+      {
+        "title": "The system follows through",
+        "text": "The payment provider is called, the order and ledger update, and the customer gets the standard email."
+      }
+    ],
+    "banner": {
+      "text": "List the support tasks your engineers handle by hand today. We will turn them into admin screens.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Role Based Access Admin Panel and the Screens Around It",
+    "items": [
+      {
+        "title": "Admin Dashboard Development for Operators",
+        "text": "Live counts of signups, orders, failed payments and open tickets, with drill-down to the records behind each number. Built for the people who check it every hour, not for a board deck."
+      },
+      {
+        "title": "Back Office Admin System for Orders, Refunds and Payouts",
+        "text": "Order editing, cancellations, refunds, seller or provider payouts and dispute handling, each wired through your payment provider's API. An approval workflow admin rule set controls which roles can act and at what amounts."
+      },
+      {
+        "title": "Management System Development for Content, Catalog and Users",
+        "text": "Product catalogs, pricing, help content, user accounts and feature flags managed from one place. Editors get drafts, previews and scheduled publishing."
+      },
+      {
+        "title": "Custom CMS Back Ends",
+        "text": "Structured content types for pages, articles and listings delivered to your website and apps through an API, with roles for writers, editors and publishers."
+      },
+      {
+        "title": "Customer Impersonation With Guardrails",
+        "text": "Support can view the product as a customer sees it, read-only by default, with every session logged and visible to the customer if you choose."
+      },
+      {
+        "title": "Moderation and Review Queues",
+        "text": "Queues for flagged listings, reviews or uploads, with AI pre-screening that sorts items by risk and a person making the final call."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Goes Wrong When the Back Office Is Just SQL Scripts",
+    "items": [
+      {
+        "title": "Business rules respected",
+        "text": "Admin writes go through your service layer, so side effects like emails and ledger entries still happen."
+      },
+      {
+        "title": "Least privilege by default",
+        "text": "New staff get read-only access until someone grants more."
+      },
+      {
+        "title": "Audit trail you can search",
+        "text": "Filter every admin action by person, record or date when a customer asks what happened."
+      },
+      {
+        "title": "Fast on big tables",
+        "text": "Server-side pagination, indexed search and saved filters keep screens quick as data grows."
+      },
+      {
+        "title": "Matches your stack",
+        "text": "We build in your existing framework where possible, so your team can maintain it."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interviews with support, ops and finance, a review of your data model and a list of manual fixes engineers do today.",
+      "deliverable": "Admin scope, permission matrix and a fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Search, record detail, queues and dashboards designed with the staff who will use them.",
+      "deliverable": "Approved screens and role definitions"
+    },
+    {
+      "title": "Build",
+      "text": "Screens, actions, approval flows and audit logging delivered in weekly demos on staging.",
+      "deliverable": "Working admin panel on staging"
+    },
+    {
+      "title": "Security review",
+      "text": "Permission tests, session controls and a review of every write path.",
+      "deliverable": "Tested permission matrix"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Staff onboarding, retirement of old scripts and support for new requests.",
+      "deliverable": "Live admin panel, staff guide and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "TanStack Table"
+    },
+    {
+      "name": "shadcn/ui"
+    },
+    {
+      "name": "Payload CMS"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Ecommerce",
+    "Marketplaces",
+    "HealthTech SaaS",
+    "Construction"
+  ],
+  "pricing": {
+    "title": "What Shapes Admin Panel Cost",
+    "range": "",
+    "intro": "Admin panels are priced as fixed-scope builds after we have read your data model.",
+    "paragraphs": [
+      "The number of screens matters less than the number of write actions and the rules around them. A read-only support view is quick. Refunds, payouts and edits that must respect your product's business rules take careful work and testing, and that is where most of the budget goes."
+    ],
+    "factors": [
+      {
+        "title": "Write actions",
+        "text": "Each action that changes data needs validation, permissions, logging and tests."
+      },
+      {
+        "title": "Approval rules",
+        "text": "Thresholds and multi-step approvals add queues and notifications."
+      },
+      {
+        "title": "Existing codebase",
+        "text": "A clean API layer makes admin writes safer and quicker to build than direct database access."
+      },
+      {
+        "title": "Content management",
+        "text": "Adding a CMS for marketing content adds content types, previews and publishing flows."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can we just use an auto-generated admin like Django Admin or a database GUI?",
+      "a": "For engineers, yes, at first. Support and finance staff need guided actions, approvals and an audit log, which generated admins do not give you without significant custom work."
+    },
+    {
+      "q": "Should the admin panel be a separate app?",
+      "a": "Usually yes: a separate front end on its own subdomain with its own roles, calling the same backend services as your product. That keeps admin access easy to lock down and audit."
+    },
+    {
+      "q": "Can you add an admin panel to a product another team built?",
+      "a": "Yes. We start by reviewing the data model and API, then build admin actions on top of your existing services rather than writing directly to the database."
+    },
+    {
+      "q": "Do you build on headless CMS platforms?",
+      "a": "Yes, when content is the main job. Payload, Strapi or Sanity can cover the content side, while custom screens handle orders, users and other product data."
+    },
+    {
+      "q": "How do you stop staff from making costly mistakes?",
+      "a": "Limit each role to what it needs, require a second approval for high-value actions, show confirmation screens with the exact change, and log everything so mistakes can be traced and reversed."
+    }
+  ],
+  "relatedSlugs": [
+    "internal-tools-development",
+    "internal-dashboards",
+    "client-portal-development",
+    "api-integration"
+  ],
+  "finalCta": {
+    "title": "Get Your Engineers Out of Support Queries",
+    "text": "Send us the manual fixes and scripts your team runs each week. We will turn them into a scoped admin panel and a fixed quote.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Roles, approvals and audit logs from the first release",
+      "You own the code, in your own repositories"
+    ]
+  },
+  "matrix": {
+    "title": "Admin Panel Development: Generic Admin Template or Built Around Your Operations",
+    "intro": "Templates give you tables fast; the work is in permissions, workflows and audit trails.",
+    "columns": [
+      "On",
+      "Off-the-shelf admin template",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Cheap licence, then developer hours bending it to fit",
+        "Fixed price for the screens and roles agreed"
+      ],
+      [
+        "Permissions",
+        "Admin or not, little in between",
+        "Roles per team, with limits such as refund amounts"
+      ],
+      [
+        "Workflows",
+        "CRUD tables on every model",
+        "Order, refund and moderation flows with approval steps"
+      ],
+      [
+        "Audit",
+        "Who changed what is not recorded",
+        "Every edit logged with user, time and before and after values"
+      ],
+      [
+        "Bulk work",
+        "One record at a time",
+        "Bulk edits, imports and exports with a preview step"
+      ],
+      [
+        "Ownership",
+        "Template updates may break customizations",
+        "You own the code and can change any screen"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Operations review",
+      "text": "We watch how support and ops work today and write admin scope with a fixed estimate.",
+      "bestFor": "Teams drowning in manual fixes",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price admin panel",
+      "text": "Roles, order or content management, approvals and audit log built to a fixed scope.",
+      "bestFor": "Products ready to retire database edits",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add screens as operations change.",
+      "bestFor": "Companies whose back office keeps growing",
+      "featured": false
+    }
+  ]
+}

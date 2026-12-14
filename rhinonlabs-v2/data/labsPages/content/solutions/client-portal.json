@@ -1,0 +1,338 @@
+{
+  "n": 59,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "client-portal",
+  "nav": "Client Portal",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Client Portal Software Built Around Your Service | Rhinon Labs",
+    "metaDesc": "Custom client portals with secure login, project status, file sharing, intake forms and invoices, synced with your CRM. For service firms and SaaS teams."
+  },
+  "hero": {
+    "title": "Customer Self Service Portal Your Clients Will Actually Log Into",
+    "intro": "Clients email to ask where their project stands. They resend files you already have. They wait for invoices as attachments. A portal gives them one login to see status, upload documents, approve work and pay. We build it around how you deliver. We connect it to the CRM and tools behind it.",
+    "ctaLabel": "Plan My Client Portal",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Built for your service",
+        "text": "Screens follow your delivery stages, not a generic project template."
+      },
+      {
+        "title": "Fed by your systems",
+        "text": "Status, files and invoices come from your CRM, project tool and accounting system."
+      },
+      {
+        "title": "Secure by default",
+        "text": "Each client sees only their own records, and every download is logged."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a web portal with client login, project status, file sharing, intake forms, approvals, messages and invoices. Your staff get an admin side."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Agencies, consultancies, construction firms, accountants and SaaS companies with heavy onboarding. It suits anyone who wants fewer status emails."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused portal MVP usually ships in 4 to 10 weeks. It depends on the number of integrations and roles."
+    },
+    {
+      "title": "Team",
+      "text": "A full-stack engineer and a designer for the client screens. An integration engineer joins when the CRM or accounting sync is complex."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the database and the hosting account. The portal runs under your domain and brand."
+    },
+    {
+      "title": "Integrations",
+      "text": "HubSpot, Salesforce, Pipedrive, Asana, Monday, Jira, Procore, QuickBooks, Xero, Stripe, DocuSign, Google Drive and SharePoint."
+    }
+  ],
+  "overview": {
+    "title": "A Client Portal for Small Business Teams That Replaces Email Chains",
+    "paragraphs": [
+      "Off-the-shelf portals work when your service looks like their template. Many service businesses do not fit: a design studio has review rounds, a contractor has draws and change orders, an accounting firm has document checklists per tax year. A custom portal models your stages, your documents and your approvals, so clients understand where things stand without a call.",
+      "Typical client portal examples include an owner portal for a construction firm with schedule, photos and change orders to approve; an onboarding portal for a B2B SaaS product where the customer's admin uploads data and tracks setup; and a document checklist portal for an accounting or legal practice. Each shares the same base of login, roles, files and messages, and differs in the screens on top.",
+      "Service firms often discover the portal problem during a busy month: three clients ask for the same file in one afternoon, another disputes which version was approved, and invoices sit unpaid because the PDF was buried in an email. A portal fixes this by giving each client a single login with their projects, documents, approvals and invoices. We build it around your delivery stages, so a design studio shows review rounds and a contractor shows draws and change orders. Staff manage everything from an admin view."
+    ],
+    "callout": {
+      "title": "Clients emailing to ask where things stand?",
+      "text": "Book a call and we will sketch the portal screens around your delivery stages.",
+      "cta": "Sketch your portal"
+    }
+  },
+  "workflow": {
+    "title": "How a client uses the portal",
+    "steps": [
+      {
+        "title": "Sign in",
+        "text": "The client logs in with email and password, a magic link or SSO, and lands on their own dashboard."
+      },
+      {
+        "title": "See status",
+        "text": "They see current stage, next milestone, open tasks on their side and recent updates."
+      },
+      {
+        "title": "Act",
+        "text": "They upload requested files, approve a deliverable, sign a document or pay an invoice."
+      },
+      {
+        "title": "Stay informed",
+        "text": "Changes trigger an email or SMS notification, and your team sees the activity in the CRM."
+      }
+    ],
+    "banner": {
+      "text": "List the questions clients email you every week. We will map them to portal screens in the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Client Project Status Portal and Other Portal Modules",
+    "items": [
+      {
+        "title": "Client Portal With Login and Roles",
+        "text": "Secure sign-in with password, magic link or SSO, and roles for client admins, client users and your staff. Two-factor sign-in is available for sensitive accounts."
+      },
+      {
+        "title": "Client File Sharing Portal",
+        "text": "Upload and download with folders per project, version history and expiry on shared links. Files are stored in S3 or synced from Google Drive or SharePoint."
+      },
+      {
+        "title": "Client Intake Portal for New Work",
+        "text": "New clients complete a structured intake form, upload documents and sign the agreement before kickoff. Answers create the client and project records automatically."
+      },
+      {
+        "title": "Status and Milestones",
+        "text": "Stages, milestones and open items are pulled from your project tool and shown in plain language. Clients see a timeline, not your internal task list."
+      },
+      {
+        "title": "Approvals and E-Signatures",
+        "text": "Deliverables, change orders and quotes are approved in the portal with a recorded timestamp and user. Contracts are signed through DocuSign or a built-in signing flow."
+      },
+      {
+        "title": "CRM and Billing Sync",
+        "text": "Client portal integration with CRM keeps contacts, deals and activity in step with HubSpot or Salesforce. Invoices from QuickBooks, Xero or Stripe appear in the portal with a pay button."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Status Emails a Portal Makes Disappear",
+    "items": [
+      {
+        "title": "Tenant isolation",
+        "text": "Every query is scoped to the client account, and access tests are part of the build."
+      },
+      {
+        "title": "Client-friendly language",
+        "text": "We rewrite internal stage names and statuses so clients understand them."
+      },
+      {
+        "title": "Mobile-first screens",
+        "text": "Clients often check status from a phone, so key screens are designed for small screens first."
+      },
+      {
+        "title": "Audit trail",
+        "text": "Logins, downloads, approvals and signatures are logged with user and time."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Map your delivery stages, client questions, documents and the systems that hold them.",
+      "deliverable": "Portal scope and integration list"
+    },
+    {
+      "title": "Design",
+      "text": "Clickable prototype of the client and staff screens, reviewed with a few of your clients if possible.",
+      "deliverable": "Clickable prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Auth, roles, modules and integrations built with weekly demos on staging.",
+      "deliverable": "Working portal on staging"
+    },
+    {
+      "title": "Pilot",
+      "text": "Invite a small group of clients, watch usage and fix friction.",
+      "deliverable": "Pilot feedback and fixes"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Roll out to all clients, migrate active projects and hand over admin training.",
+      "deliverable": "Live portal and admin guide"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS S3"
+    },
+    {
+      "name": "Auth0"
+    },
+    {
+      "name": "Stripe"
+    },
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "DocuSign API"
+    }
+  ],
+  "industries": [
+    "Construction and ConTech",
+    "B2B SaaS",
+    "Professional services",
+    "Agencies"
+  ],
+  "pricing": {
+    "title": "What a client portal costs",
+    "range": "",
+    "intro": "Portals are priced as fixed-scope builds after discovery, so you know the cost before work starts.",
+    "paragraphs": [
+      "A portal with login, status, files and messages on one integration is a small build. Adding intake, approvals, e-signature, payments and two-way CRM sync increases scope. If the scope is unclear, a 2-week discovery workshop produces the design and a fixed estimate, and its fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Modules",
+        "text": "Each module, such as intake, approvals or payments, adds screens, rules and tests."
+      },
+      {
+        "title": "Integrations",
+        "text": "Two-way sync with a CRM or project tool takes more work than one-way display."
+      },
+      {
+        "title": "Roles and permissions",
+        "text": "Multiple client roles and staff roles with different views add design and testing."
+      },
+      {
+        "title": "Branding and white-labeling",
+        "text": "Per-client branding or custom domains add setup and configuration work."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Fixed-scope portal build",
+      "text": "Agreed modules, milestones and price, delivered with weekly demos.",
+      "bestFor": "Teams with a clear list of client needs",
+      "featured": true
+    },
+    {
+      "title": "Discovery workshop first",
+      "text": "Two weeks to define screens, integrations and a fixed estimate, with the fee credited to the build.",
+      "bestFor": "Teams unsure what clients need most",
+      "featured": false
+    },
+    {
+      "title": "Dedicated developer",
+      "text": "A developer from $23 per hour to extend an existing portal or add modules over time.",
+      "bestFor": "Teams with a portal already live",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why not use an off-the-shelf portal?",
+      "a": "Use one if it fits your process and integrations. We build custom when your stages, documents or approvals do not match a template, or when the portal needs to sit inside your own product."
+    },
+    {
+      "q": "Can clients pay invoices in the portal?",
+      "a": "Yes. Invoices sync from QuickBooks, Xero or Stripe and can be paid by card or bank transfer through Stripe."
+    },
+    {
+      "q": "Will it sync with our CRM?",
+      "a": "Yes. We sync contacts, companies and activity with HubSpot, Salesforce or Pipedrive, one-way or two-way depending on your needs."
+    },
+    {
+      "q": "How secure is client data?",
+      "a": "Each client sees only their own records, files are encrypted at rest and in transit, and logins and downloads are logged. Compliance scope is agreed in writing per project."
+    },
+    {
+      "q": "Can the portal run under our domain and branding?",
+      "a": "Yes. It runs on your domain, in your hosting account, with your logo, colors and email sender."
+    },
+    {
+      "q": "Can we add AI features later?",
+      "a": "Yes. Common additions are an assistant that answers client questions from project data and automatic summaries of weekly progress."
+    }
+  ],
+  "relatedSlugs": [
+    "booking-intake-system",
+    "crm-tool-integration",
+    "business-kpi-dashboard"
+  ],
+  "finalCta": {
+    "title": "Give clients one place to check in",
+    "text": "Tell us how you deliver and which systems hold the data. We will sketch the portal and price it as a fixed-scope build.",
+    "bullets": [
+      "Built around your delivery stages",
+      "Synced with your CRM and billing",
+      "Your domain, your code, your data"
+    ]
+  },
+  "matrix": {
+    "title": "Client portals: shared drive and email vs built portal",
+    "intro": "Compare today's file sharing and status emails with a portal designed for your process.",
+    "columns": [
+      "On",
+      "Shared drive and email",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Status",
+        "Clients ask by email or phone.",
+        "Live stage and next step on each project."
+      ],
+      [
+        "Documents",
+        "Attachments in threads and folders.",
+        "Uploads and versions in one place per project."
+      ],
+      [
+        "Approvals",
+        "\"Looks good\" in a reply.",
+        "Recorded sign-off with name, date and version."
+      ],
+      [
+        "Invoices",
+        "PDFs sent and chased.",
+        "Invoices visible and payable in the portal."
+      ],
+      [
+        "Access",
+        "Folder links forwarded around.",
+        "Individual logins with role-based access."
+      ],
+      [
+        "Pricing",
+        "Staff hours answering questions.",
+        "Fixed build, then hosting you control."
+      ]
+    ]
+  }
+}

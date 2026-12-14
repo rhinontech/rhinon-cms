@@ -1,0 +1,339 @@
+{
+  "n": 44,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "crm-software-development",
+  "nav": "CRM Software Development",
+  "menuGroup": "PRODUCT TYPES",
+  "seo": {
+    "metaTitle": "CRM Software for Real Estate Industry Teams | Rhinon Labs",
+    "metaDesc": "Custom and extended CRMs for real estate, construction and B2B sales: your pipeline stages, portal lead capture, AI follow-ups with approval, and your own data."
+  },
+  "hero": {
+    "title": "CRM Software Platforms Built Around Your Pipeline, Not a Template",
+    "intro": "A generic CRM assumes every sale is a lead, a deal and a close. A real estate sale has site visits, token amounts and broker splits. A construction bid has estimates, revisions and subcontractor quotes. Our crm software development services extend the CRM you already pay for. Or we build one that fits your sale properly.",
+    "ctaLabel": "Map My Sales Process",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Your stages, your fields",
+        "text": "Pipelines, records and reports shaped around how your deals actually progress."
+      },
+      {
+        "title": "Leads land automatically",
+        "text": "Portal enquiries, web forms, calls and WhatsApp messages create records without retyping."
+      },
+      {
+        "title": "Follow-ups that happen",
+        "text": "AI drafts the next message, the rep approves it, and the CRM logs it."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A custom CRM web and mobile app. Or an extended Salesforce, HubSpot or Zoho setup with custom objects, links to other tools and automations. We also move your existing contacts and deals."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Real estate developers and brokerages. Construction and fit-out firms that run bids. B2B companies whose sales process does not fit a standard pipeline."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused custom CRM with capture, pipeline and follow-ups typically ships in 6 to 10 weeks. Extending an existing CRM is usually faster."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who maps your sales process. Full-stack and mobile engineers build it. An integration engineer handles portals, phone and email."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the database and every contact record. A custom build has no per-seat fees."
+    },
+    {
+      "title": "Integrations",
+      "text": "Email and calendar, phone, WhatsApp Business, listing portals, accounting and e-signature. We connect them through their official APIs or feeds."
+    }
+  ],
+  "overview": {
+    "title": "The CRM Platform List Most Teams Start With, and Where It Stops Fitting",
+    "paragraphs": [
+      "Most teams begin with a shortlist of Salesforce, HubSpot, Zoho and Pipedrive, and for many that is the right call. The trouble starts when the sale has steps those products model awkwardly: a property shown on three site visits before a token payment, a tender with five revisions, a channel partner who earns a split. Staff end up tracking the real process in spreadsheets beside the CRM.",
+      "There are two fixes. Extend the CRM you have with custom objects, integrations and automations, or build a CRM that models your sale from the start. Extending is cheaper when the core of your process fits. Building wins when the CRM is central to how you operate, when per-seat costs are large, or when you need data and screens the platform will not allow.",
+      "Your crm software development cost depends mostly on which of those two routes fits, how many lead sources you connect, and how much historical data needs to move. We recommend the route during discovery, with the numbers for both.",
+      "A real estate CRM tracks site visits, token amounts and broker splits. A construction CRM tracks bids, subcontractors and retention. Forcing either into a lead-deal-close template means the real data lives in spreadsheets next to the CRM. We build around your pipeline stages, your custom fields and your approval rules, then connect email, WhatsApp, telephony and accounting so reps stop copying notes between tabs."
+    ],
+    "callout": {
+      "title": "Pipeline lives outside the CRM?",
+      "text": "Book a call and describe your sales stages. We will show how they map into a custom build.",
+      "cta": "Map My Pipeline"
+    }
+  },
+  "workflow": {
+    "title": "How a Real Estate Lead Moves Through a Custom CRM",
+    "steps": [
+      {
+        "title": "Enquiry captured",
+        "text": "A portal lead, website form or missed call creates a contact with the project and budget attached."
+      },
+      {
+        "title": "Assigned and contacted",
+        "text": "Routing rules assign the lead by project or area. An AI-drafted WhatsApp or email is sent once the agent approves it."
+      },
+      {
+        "title": "Site visit and negotiation",
+        "text": "Visits are booked against the agent's calendar, feedback is logged, and offers are tracked against unit inventory."
+      },
+      {
+        "title": "Booking and handover",
+        "text": "Token and agreement payments, documents and broker commissions are recorded, then the buyer moves to post-sales."
+      }
+    ],
+    "banner": {
+      "text": "Walk us through your last three deals, step by step. We will show you which CRM route fits.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Beyond the CRM Platforms List: What We Build",
+    "items": [
+      {
+        "title": "A CRM Software Development Company for Vertical Pipelines",
+        "text": "Custom CRMs for real estate, construction and B2B services, with records such as units, projects, bids and partners modelled directly instead of squeezed into generic deal fields."
+      },
+      {
+        "title": "Extending the Most Popular CRM Software: Salesforce, HubSpot and Zoho",
+        "text": "Custom objects, workflows, embedded apps and integrations on the platform you already pay for. Your team keeps the tool they know, and the gaps get filled."
+      },
+      {
+        "title": "CRM Development Software Choices: Custom Code or Low-Code",
+        "text": "Some CRMs suit a low-code base, others need full custom code. We compare both against your process, seat count and integration needs before you commit."
+      },
+      {
+        "title": "Real Estate CRM With Inventory and Site Visits",
+        "text": "Project and unit inventory, lead capture from listing portals, site visit scheduling, booking payments and channel partner commissions in one system."
+      },
+      {
+        "title": "Lead Capture and Routing",
+        "text": "Forms, portals, call tracking and WhatsApp feed one inbox, with rules that assign leads by territory, project or workload and alert managers when a lead goes cold."
+      },
+      {
+        "title": "AI Follow-Ups With Rep Approval",
+        "text": "Drafted emails and messages based on deal history, call summaries and next-step suggestions. The rep reviews and sends, and every AI action is logged."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What a Template CRM Cannot Model",
+    "items": [
+      {
+        "title": "Honest route advice",
+        "text": "If extending HubSpot or Salesforce is enough, we say so and price that instead of a rebuild."
+      },
+      {
+        "title": "Clean migrations",
+        "text": "Contacts, deals, notes and files are deduplicated and moved with their history intact."
+      },
+      {
+        "title": "Built for mobile reps",
+        "text": "Agents and estimators get a mobile app for visits, notes and photos, working offline when signal drops."
+      },
+      {
+        "title": "Reports your managers trust",
+        "text": "Pipeline, source and conversion reports built on clean data, not on fields reps forgot to fill in."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Deal walkthroughs, lead source inventory, current tools and seat counts.",
+      "deliverable": "Route recommendation, scope and a fixed estimate"
+    },
+    {
+      "title": "Data model and design",
+      "text": "Records, pipeline stages and key screens designed with your sales leads.",
+      "deliverable": "Approved data model and prototype"
+    },
+    {
+      "title": "Build",
+      "text": "Core CRM or platform extensions, lead capture and integrations, delivered in weekly demos.",
+      "deliverable": "Working CRM on staging"
+    },
+    {
+      "title": "Migration",
+      "text": "Existing records cleaned, deduplicated and imported, checked by your team.",
+      "deliverable": "Migrated data with sign-off"
+    },
+    {
+      "title": "Rollout and support",
+      "text": "Team training, go-live by team or region, and support for adjustments.",
+      "deliverable": "Live CRM, admin guide and support plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Salesforce APIs"
+    },
+    {
+      "name": "HubSpot API"
+    },
+    {
+      "name": "Zoho CRM API"
+    },
+    {
+      "name": "WhatsApp Business Platform"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    }
+  ],
+  "industries": [
+    "Real Estate",
+    "Construction",
+    "B2B SaaS",
+    "Professional Services",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "What a CRM Build Costs Depends on the Route",
+    "range": "",
+    "intro": "Extending an existing CRM and building a custom one are priced very differently, so we cost both before you choose.",
+    "paragraphs": [
+      "Discovery maps your sales process, lead sources and data, then gives you a fixed estimate for the route that fits. For a custom build, compare the estimate with several years of per-seat fees on the platform you would otherwise use."
+    ],
+    "factors": [
+      {
+        "title": "Route",
+        "text": "Extending a platform reuses its core; a custom CRM builds contacts, pipelines and reports from scratch."
+      },
+      {
+        "title": "Lead sources",
+        "text": "Each portal, telephony provider or messaging channel adds an integration."
+      },
+      {
+        "title": "Mobile app",
+        "text": "Field agents who need offline visit logging add a mobile build."
+      },
+      {
+        "title": "Migration size",
+        "text": "Years of contacts, deals and attachments take time to clean and verify."
+      },
+      {
+        "title": "AI features",
+        "text": "Drafted follow-ups, call summaries and lead scoring each add evaluation and review flows."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we build a custom CRM or use Salesforce or HubSpot?",
+      "a": "Use a platform if most of your sales process fits it and you mainly need configuration. Build custom when your process has steps the platform models poorly, when seat costs are large, or when the CRM is central to how your business operates."
+    },
+    {
+      "q": "Can a custom CRM capture leads from property portals?",
+      "a": "Yes, using whatever each portal offers, such as an API, lead feed or structured email. Leads are deduplicated and assigned automatically when they arrive."
+    },
+    {
+      "q": "How do you migrate from our current CRM?",
+      "a": "We export contacts, companies, deals, notes and files, map them to the new model, remove duplicates and import them. Your team checks a sample before the final cutover."
+    },
+    {
+      "q": "Does the AI send messages to clients on its own?",
+      "a": "No. It drafts messages and suggests next steps, and a rep approves before anything is sent. Every draft and approval is logged."
+    },
+    {
+      "q": "Will a custom CRM work on mobile?",
+      "a": "Yes. We build a mobile app for agents and field staff, with offline notes and photos that sync when signal returns."
+    }
+  ],
+  "relatedSlugs": [
+    "saas-app-development",
+    "enterprise-software-development",
+    "startup-app-development",
+    "architecture-as-a-service"
+  ],
+  "finalCta": {
+    "title": "Get a CRM That Matches How You Sell",
+    "text": "Walk us through your sales process and lead sources. We will recommend extending or building, with a fixed estimate.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Both routes costed before you commit",
+      "You own the code and every customer record"
+    ]
+  },
+  "matrix": {
+    "title": "Custom CRM vs an off-the-shelf CRM",
+    "intro": "How closely the system matches how you sell.",
+    "columns": [
+      "On",
+      "Off-the-shelf CRM",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Pipeline",
+        "Generic lead and deal stages",
+        "Stages, fields and rules from your sales process"
+      ],
+      [
+        "Cost model",
+        "Per-seat fee that climbs with the team",
+        "One build, code you own, hosting you control"
+      ],
+      [
+        "Integrations",
+        "Marketplace add-ons that overlap",
+        "Direct links to email, telephony, billing"
+      ],
+      [
+        "Reporting",
+        "Standard dashboards",
+        "Reports built around the numbers you review"
+      ],
+      [
+        "Changes",
+        "Wait for the vendor or buy an add-on",
+        "Your backlog, delivered in weekly demos"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to map your pipeline, data, integrations and reports, ending with a fixed estimate.",
+      "bestFor": "Teams comparing build and buy.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the CRM, integrations, reports and data import to a fixed scope.",
+      "bestFor": "Companies with a defined sales process.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add modules and automations as your sales process grows.",
+      "bestFor": "Companies with a growing CRM backlog.",
+      "featured": false
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "n": 105,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "prior-authorization-automation",
+  "nav": "Prior Authorization Automation",
+  "menuGroup": "HEALTHCARE & REGULATED",
+  "seo": {
+    "metaTitle": "Prior Authorization Automation Software | Rhinon Labs",
+    "metaDesc": "We build prior authorization automation into HealthTech products: payer rule checks, document assembly, X12 278 and FHIR PAS submission, status tracking."
+  },
+  "hero": {
+    "title": "Prior Authorization Automation Services for HealthTech Software Vendors",
+    "intro": "Prior auth still runs on payer portals, fax queues and sticky notes in your customers' practices. We add prior authorization automation with AI to your product. It checks whether an order needs approval and pulls the supporting notes. It drafts the request and tracks the payer's answer. A coordinator approves every submission.",
+    "ctaLabel": "Map My Prior Auth Flow",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Payer rules first",
+        "text": "Each order is checked against payer requirements before anyone starts collecting paperwork."
+      },
+      {
+        "title": "A person signs off",
+        "text": "The AI drafts the packet and a coordinator approves it before it reaches the payer."
+      },
+      {
+        "title": "Standards-based plumbing",
+        "text": "FHIR R4, Da Vinci guides and X12 278 through your clearinghouse, not screen scraping where an API exists."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A prior auth module inside your product. It checks requirements, lists the paperwork needed and drafts submissions with AI. You also get a status queue and an audit trail for every request."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Software companies selling EHR, practice management or revenue cycle tools to clinics, imaging centers and specialty groups. We work with the vendor, not the hospital."
+    },
+    {
+      "title": "Timeline",
+      "text": "A 2 or 4 week discovery sets scope and a fixed estimate. A first slice, one payer and one service line, usually fits inside a 4 to 10 week build."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who has read the Da Vinci guides, a backend engineer for integrations, a frontend engineer for the coordinator queue, and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, repositories, cloud accounts, prompts and test sets. Nothing sits in an account that Rhinon holds."
+    },
+    {
+      "title": "Safeguards",
+      "text": "Patient data is encrypted at rest and in transit. Access is role-based and every read and write is logged. The compliance scope is agreed in writing for each project."
+    }
+  ],
+  "overview": {
+    "title": "Prior Authorization Automation for Small Business Practices, Built Into Your Product",
+    "paragraphs": [
+      "A five-provider orthopedic clinic does not have a prior auth department. It has one coordinator who logs into six payer portals, re-keys the same diagnosis codes, and calls back when a request goes pending. If your software already holds the order, the coverage and the chart, it can do most of that work. The coordinator should be reviewing a ready packet, not hunting for the last MRI report.",
+      "We build the pieces that make that possible. A requirement check runs when an order is signed. A checklist shows which notes, imaging and prior therapy records the payer's policy asks for. An LLM reads the chart, cites where each criterion is met and drafts the letter of medical necessity. The coordinator edits, approves and submits, and the status lands back on the order.",
+      "When buyers compare the best prior authorization automation solutions, the gap is usually integration depth, not the model. So most of our effort goes into payer connections, clean data mapping and an audit log your customers' compliance staff can actually read.",
+      "A small orthopedic clinic's coordinator checks six payer portals, retypes diagnosis and procedure codes and calls for status updates. Without automation, requests wait in a queue and denials are found late. We build a workflow for HealthTech vendors that assembles the request from clinical data, checks payer rules, submits via portal or API, tracks status and drafts appeals. A person approves each submission before it goes. Everything is logged, and compliance scope is agreed in writing."
+    ],
+    "callout": {
+      "title": "Prior auth backlog growing?",
+      "text": "Book a call and name your top three payers; we will map the submission steps.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How a request moves through the system",
+    "steps": [
+      {
+        "title": "Order signed",
+        "text": "A CDS Hooks call or HL7 v2 order message triggers a check of the payer's requirements for that CPT or drug code."
+      },
+      {
+        "title": "Packet assembled",
+        "text": "The system pulls Condition, Observation and DocumentReference resources and maps them to the payer's criteria, with citations."
+      },
+      {
+        "title": "Coordinator approves",
+        "text": "A person reviews the draft, fixes anything missing and approves. Nothing is sent to a payer without that click."
+      },
+      {
+        "title": "Status tracked",
+        "text": "Responses from the clearinghouse or payer API update the order. Pends and denials open a task with the payer's stated reason."
+      }
+    ],
+    "banner": {
+      "text": "Bring one service line and one payer. We will map the full request path in discovery.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Prior Authorization Automation Tools We Build",
+    "items": [
+      {
+        "title": "A Prior Authorization Automation Workflow From Signed Order to Decision",
+        "text": "Order intake, requirement lookup, packet assembly, approval, submission and status polling as one tracked record. Each state change is timestamped so your customers can see where requests stall."
+      },
+      {
+        "title": "Requirement Discovery Using Da Vinci CRD",
+        "text": "A CDS Hooks service that answers whether authorization is needed at the moment of ordering. Where a payer has no API yet, the same check runs against rules your team maintains in an admin screen."
+      },
+      {
+        "title": "Clinical Criteria Extraction and Draft Letters",
+        "text": "This is prior authorization automation with AI where it helps most: reading long notes, matching them to medical policy criteria and drafting a letter with source links. The coordinator sees each claim next to the sentence it came from."
+      },
+      {
+        "title": "Prior Authorization Automation Cost and Turnaround Dashboard",
+        "text": "Track staff minutes per request, days to decision, pend reasons and denial rates by payer and service line. Your customers see which payers cost them the most time, and you get a feature that sells renewals."
+      },
+      {
+        "title": "Prior Authorization Automation Examples: Imaging, Specialty Drugs and DME",
+        "text": "Advanced imaging, specialty pharmacy and durable medical equipment each have different documentation patterns. We build criteria templates per category so a new service line is configuration, not new code."
+      },
+      {
+        "title": "Denial and Appeal Drafting",
+        "text": "When a request is denied, the system reads the stated reason, lists the missing evidence and drafts an appeal for review. Appeals stay linked to the original request for reporting."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Where Prior Authorization Time Really Goes",
+    "items": [
+      {
+        "title": "We read the implementation guides",
+        "text": "CRD, DTR and PAS are long documents. We build against them and test with public FHIR sandboxes such as HAPI FHIR before touching a payer endpoint."
+      },
+      {
+        "title": "Approval gates by design",
+        "text": "The AI never submits on its own. Every outbound request carries the approving user's ID in the log."
+      },
+      {
+        "title": "Evaluation before launch",
+        "text": "We build a test set of real-looking, de-identified cases with the expected criteria matches and run every prompt change against it."
+      },
+      {
+        "title": "Your stack, your accounts",
+        "text": "We work in your repositories and cloud. CI/CD is running from week one and you see a staging demo every week."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map one service line end to end: who orders, which payers, which portals and what the coordinator does today.",
+      "deliverable": "Request flow map, payer list and fixed estimate"
+    },
+    {
+      "title": "Data mapping",
+      "text": "We map your data model to FHIR R4 resources and X12 278 fields and list the gaps.",
+      "deliverable": "Field mapping sheet and integration plan"
+    },
+    {
+      "title": "Build",
+      "text": "Requirement checks, packet assembly, the coordinator queue and payer connections, demoed weekly on staging.",
+      "deliverable": "Working module on staging"
+    },
+    {
+      "title": "Evaluation",
+      "text": "We run the de-identified test set, review misses with your clinical advisor and tune prompts and rules.",
+      "deliverable": "Evaluation report with known limits"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Pilot with a few customer sites, monitor outputs and payer responses, then widen the rollout.",
+      "deliverable": "Production release and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "FHIR R4"
+    },
+    {
+      "name": "CDS Hooks"
+    },
+    {
+      "name": "HAPI FHIR"
+    },
+    {
+      "name": "SMART on FHIR"
+    },
+    {
+      "name": "X12 278"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "Revenue cycle software",
+    "Practice management software"
+  ],
+  "pricing": {
+    "title": "What prior auth automation costs to build",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Price follows the number of payers, service lines and integration paths, not the number of screens.",
+    "paragraphs": [
+      "A single automation, such as AI-drafted letters of medical necessity for one service line, sits at the lower end. A full module with requirement checks, payer API submission and a status dashboard is several automations scoped together.",
+      "Discovery ends with a fixed estimate, and the discovery fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Payer connection type",
+        "text": "FHIR APIs, clearinghouse X12 278 and portal-only payers each need different work."
+      },
+      {
+        "title": "Service lines",
+        "text": "Each category brings its own criteria templates and test cases."
+      },
+      {
+        "title": "EHR access",
+        "text": "Native FHIR access is faster than HL7 v2 feeds or flat-file exports."
+      },
+      {
+        "title": "Evaluation depth",
+        "text": "More clinical review of test cases adds time but lowers risk at launch."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules and standards this work touches",
+    "intro": "Prior auth sits between providers, payers and federal rules. These are the ones we design around.",
+    "rows": [
+      {
+        "rule": "X12 278 (HIPAA transaction standard)",
+        "requirement": "The adopted electronic standard for health care services review requests and responses between providers and payers.",
+        "whatWeBuild": "278 request builders and response parsers routed through your clearinghouse, with every request and reply stored for audit."
+      },
+      {
+        "rule": "CMS Interoperability and Prior Authorization Final Rule (CMS-0057-F)",
+        "requirement": "Impacted payers, including Medicare Advantage, Medicaid and ACA exchange plans, must offer a FHIR-based Prior Authorization API, with most API requirements starting in January 2027.",
+        "whatWeBuild": "Provider-side clients ready to call payer Prior Authorization APIs as they come online, tested against public sandboxes first."
+      },
+      {
+        "rule": "HL7 Da Vinci CRD, DTR and PAS guides",
+        "requirement": "FHIR implementation guides for discovering whether authorization is required, collecting documentation and submitting the request.",
+        "whatWeBuild": "A CDS Hooks service for CRD, a questionnaire renderer for DTR and PAS request bundles built on FHIR R4 Claim resources."
+      },
+      {
+        "rule": "HIPAA Security Rule",
+        "requirement": "Administrative, physical and technical safeguards for electronic protected health information.",
+        "whatWeBuild": "Encryption at rest and in transit, role-based access and audit logs on every PHI read and write, with compliance scope agreed in writing."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Does the AI submit prior auth requests on its own?",
+      "a": "No. The AI reads the chart and drafts the packet, and a coordinator approves every submission. The approving user is recorded in the audit log with the request."
+    },
+    {
+      "q": "Which payers can you connect to?",
+      "a": "Any payer reachable through your clearinghouse's X12 278 connection, plus payers that publish FHIR Prior Authorization APIs. For portal-only payers we build a guided packet the coordinator uploads, rather than fragile portal automation."
+    },
+    {
+      "q": "Do we need a FHIR-enabled EHR?",
+      "a": "It helps but is not required. We can work from HL7 v2 order feeds, your own database or document exports, and map them to FHIR resources internally."
+    },
+    {
+      "q": "How do you test without real patient data?",
+      "a": "We start with public sandboxes such as HAPI FHIR and SMART on FHIR, and build a de-identified test set with your clinical advisor. Real PHI only enters once safeguards are in place and scope is agreed in writing."
+    },
+    {
+      "q": "Can we start with one service line?",
+      "a": "Yes, and we recommend it. Advanced imaging or a single specialty drug class is a good first slice because the criteria are well documented."
+    },
+    {
+      "q": "Who owns the prompts and criteria templates?",
+      "a": "You do. They live in your repository alongside the code, and your team can edit templates through an admin screen after handover."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-revenue-cycle-management",
+    "healthcare-ai-solutions",
+    "ai-scribe-clinical-documentation",
+    "healthcare-data-analytics"
+  ],
+  "finalCta": {
+    "title": "Map your first prior auth flow with us",
+    "text": "Bring a service line, a payer list and a screenshot of what your customers' coordinators do today. We will show you where automation fits and what it will cost.",
+    "bullets": [
+      "Request flow mapped across payers and systems",
+      "Fixed estimate at the end of discovery",
+      "You own the code, prompts and test sets"
+    ]
+  },
+  "matrix": {
+    "title": "Manual portal work vs automated prior authorization",
+    "intro": "This compares coordinators working payer portals by hand with an automated, approval-gated workflow.",
+    "columns": [
+      "On",
+      "Manual portal work",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Coordinator hours per request",
+        "Fixed build price, then staff time only for exceptions"
+      ],
+      [
+        "Data entry",
+        "Codes retyped into each portal",
+        "Request assembled once from clinical records"
+      ],
+      [
+        "Rules",
+        "Remembered by experienced staff",
+        "Payer rules encoded and versioned"
+      ],
+      [
+        "Tracking",
+        "Spreadsheet and phone calls",
+        "Status dashboard with follow-up reminders"
+      ],
+      [
+        "Denials",
+        "Found when the patient asks",
+        "Flagged immediately with a drafted appeal"
+      ],
+      [
+        "Oversight",
+        "Individual judgment",
+        "Approval step before each submission, all logged"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Prior auth discovery",
+      "text": "A 2 or 4 week workshop mapping payers, forms and rules, with a fixed estimate.",
+      "bestFor": "Vendors unsure which payers to start with",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price automation build",
+      "text": "Request assembly, submission, tracking and appeals delivered in milestones.",
+      "bestFor": "A defined set of payers and procedures",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add payers and rules.",
+      "bestFor": "Products expanding payer coverage",
+      "featured": false
+    }
+  ]
+}

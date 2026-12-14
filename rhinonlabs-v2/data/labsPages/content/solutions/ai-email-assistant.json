@@ -1,0 +1,339 @@
+{
+  "n": 58,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "ai-email-assistant",
+  "nav": "AI Email Assistant",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Automated Email Platforms for Business Inboxes | Rhinon Labs",
+    "metaDesc": "AI email assistants for Gmail and Outlook: classify, route and draft replies for shared and personal inboxes, with approval before anything is sent."
+  },
+  "hero": {
+    "title": "Automated Email Services That Sort, Draft and Route Your Inbox",
+    "intro": "Inboxes like info@, orders@ and accounts@ collect quotes, complaints, invoices, spam and urgent client questions in one stream. We build an assistant that reads each message and labels it. It sends it to the right person and drafts a reply from your records. Nothing goes out until someone approves it.",
+    "ctaLabel": "Plan My Inbox Assistant",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Works in Gmail and Outlook",
+        "text": "Labels, assignments and drafts appear in the mail client your team already uses."
+      },
+      {
+        "title": "Drafts from your data",
+        "text": "Replies pull order status, invoice balances or project dates from your systems."
+      },
+      {
+        "title": "Send stays manual",
+        "text": "The assistant drafts and a person sends, unless you approve a specific auto-reply."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "An email assistant linked to your mailboxes. It sorts mail, pulls key details, routes it, drafts replies and logs every action. Plus a small admin screen for rules."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Operations, finance and account teams handling hundreds of emails a day across shared mailboxes. Also founders whose own inbox has become a bottleneck."
+    },
+    {
+      "title": "Timeline",
+      "text": "Sorting and routing for one mailbox usually take 3 to 5 weeks. Reply drafting with lookups into your systems adds 2 to 4 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for sorting and drafting, a backend engineer for mailbox and system links, and a lead who reviews rules with your team."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts and rules. Mail stays in your Google Workspace or Microsoft 365 tenant. Logs live in your cloud account."
+    },
+    {
+      "title": "Mail platforms",
+      "text": "Gmail and Google Workspace through the Gmail API. Outlook and Exchange Online through Microsoft Graph. Front or Help Scout where teams use them."
+    }
+  ],
+  "overview": {
+    "title": "Email Automation Services for Inboxes, Not Newsletters",
+    "paragraphs": [
+      "Most email automation tools send campaigns. The harder problem is incoming mail. A shared inbox gets a purchase order, a delivery complaint, a supplier price change and a job application in the same hour, and someone has to read each one to decide who handles it. Filters based on sender or subject break the first time a client replies to an old thread about a new problem.",
+      "AI email classification reads the message itself, along with attachments and thread history, and assigns a category, priority and owner you define. It extracts the useful fields, such as PO number, amount, requested date or account ID, so the next step can run. With shared inbox automation in place, the team opens a mailbox that is already sorted, assigned and partly answered.",
+      "Most email automation tools send campaigns. The harder problem is incoming mail: a shared inbox receives a purchase order, a delivery complaint, a supplier invoice and a sales enquiry in the same hour. Without sorting, someone reads everything and forwards by hand. We build an assistant that classifies each message, extracts order numbers and dates, drafts a reply from your templates and routes to the right person. Drafts wait for approval, and every action is logged."
+    ],
+    "callout": {
+      "title": "Shared inbox buried every morning?",
+      "text": "Book a call and forward us five typical emails; we will show how they would be sorted.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "What happens to an incoming email",
+    "steps": [
+      {
+        "title": "Read",
+        "text": "The assistant reads the message, thread and attachments as soon as it arrives."
+      },
+      {
+        "title": "Classify and extract",
+        "text": "It applies your categories and pulls key fields such as order number, amount or due date."
+      },
+      {
+        "title": "Route",
+        "text": "It labels the email, assigns an owner and pings them in Slack or Teams if it is urgent."
+      },
+      {
+        "title": "Draft",
+        "text": "It writes a reply using your templates and live data, saved as a draft for the owner to review."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which mailbox hurts most. We will sample its traffic under NDA and propose categories and rules.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "What We Build Into an AI Email Assistant",
+    "items": [
+      {
+        "title": "AI Email Triage for High-Volume Mailboxes",
+        "text": "Every message gets a category, priority and owner within seconds of arriving. Mis-sorted emails can be corrected with one click, and corrections are used in evaluation."
+      },
+      {
+        "title": "Email Reply Drafting AI Grounded in Your Records",
+        "text": "Drafts pull real answers from your order system, CRM or accounting tool instead of generic text. The draft shows which records it used so the sender can check."
+      },
+      {
+        "title": "Inbox Automation for Business Processes",
+        "text": "Emails that start a process, such as a purchase order or a change request, create the record in your system with extracted fields. Staff confirm the record instead of re-typing it."
+      },
+      {
+        "title": "Attachment Handling",
+        "text": "PDFs, spreadsheets and images attached to emails are read and filed to the right customer or project folder. Invoices and POs are passed to the right workflow."
+      },
+      {
+        "title": "Follow-Up Tracking",
+        "text": "Threads waiting on a reply from your side or the other side are tracked. Owners get a daily list of conversations that have gone quiet."
+      },
+      {
+        "title": "Executive Inbox Summary",
+        "text": "A morning digest groups unread mail by what needs a decision, what needs a reply and what is FYI. Each item links back to the original message."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Keeps an Email Assistant From Sending the Wrong Thing",
+    "items": [
+      {
+        "title": "Least-privilege access",
+        "text": "We request only the mailbox scopes the assistant needs and document each one."
+      },
+      {
+        "title": "No silent sending",
+        "text": "Replies are saved as drafts by default. Auto-send is only enabled for templates you approve."
+      },
+      {
+        "title": "Every action logged",
+        "text": "Classification, routing and drafts are logged with the message ID and the rule or prompt used."
+      },
+      {
+        "title": "Tested on your mail",
+        "text": "We measure classification on a labeled sample of your real emails before switching it on."
+      },
+      {
+        "title": "Sensitive content handling",
+        "text": "Personal data is redacted in logs, and data is encrypted at rest and in transit."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Mailbox review",
+      "text": "Sample recent mail under NDA and agree categories, owners and priority rules.",
+      "deliverable": "Category and routing spec"
+    },
+    {
+      "title": "Label a test set",
+      "text": "Your team labels a few hundred real messages so we can measure quality.",
+      "deliverable": "Labeled evaluation set"
+    },
+    {
+      "title": "Build",
+      "text": "Mailbox connection, classifier, routing, extraction and drafting, demoed weekly on a test mailbox.",
+      "deliverable": "Working assistant on a test mailbox"
+    },
+    {
+      "title": "Shadow run",
+      "text": "The assistant labels and drafts on the live mailbox without assigning, and your team checks its choices.",
+      "deliverable": "Shadow-run report and fixes"
+    },
+    {
+      "title": "Go live",
+      "text": "Turn on routing and drafting with monitoring and a monthly rules review.",
+      "deliverable": "Live assistant and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Gmail API"
+    },
+    {
+      "name": "Microsoft Graph API"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS SQS"
+    },
+    {
+      "name": "n8n"
+    }
+  ],
+  "industries": [
+    "Wholesale and distribution",
+    "Construction and ConTech",
+    "B2B SaaS",
+    "Professional services"
+  ],
+  "pricing": {
+    "title": "Email assistant pricing",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Triage and routing is usually one automation, and drafting with system lookups is a second.",
+    "paragraphs": [
+      "One mailbox with a handful of categories sits at the lower end. Several mailboxes, attachment processing, lookups into two or three systems and multi-language drafting sit higher. Model usage scales with email volume and is billed to your own account."
+    ],
+    "factors": [
+      {
+        "title": "Mailbox volume",
+        "text": "More messages mean more model calls and more need for cost controls such as smaller models for simple categories."
+      },
+      {
+        "title": "Categories and rules",
+        "text": "A long list of categories with overlapping owners needs more labeling and testing."
+      },
+      {
+        "title": "System lookups",
+        "text": "Each system a draft reads from adds an integration."
+      },
+      {
+        "title": "Attachments",
+        "text": "Reading PDFs and spreadsheets adds document processing to the pipeline."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Will the assistant send emails on its own?",
+      "a": "No, not by default. It saves drafts for a person to review. You can approve auto-send for narrow cases, such as order confirmations."
+    },
+    {
+      "q": "Does it work with Outlook?",
+      "a": "Yes. We connect to Outlook and Exchange Online through Microsoft Graph, and to Gmail through the Gmail API."
+    },
+    {
+      "q": "Can it read attachments?",
+      "a": "Yes. PDFs, Word files, spreadsheets and images are read, and their key fields can start a workflow or be filed to the right record."
+    },
+    {
+      "q": "Is our email content used to train models?",
+      "a": "No. We use API terms that exclude training on your data, and logs stay in your cloud account with access controls."
+    },
+    {
+      "q": "How is this different from Gmail filters or Outlook rules?",
+      "a": "Filters match senders and keywords. The assistant reads meaning and thread context, extracts fields and drafts replies from your data."
+    }
+  ],
+  "relatedSlugs": [
+    "document-intelligence",
+    "ai-knowledge-assistant",
+    "operations-automation",
+    "crm-tool-integration"
+  ],
+  "finalCta": {
+    "title": "Open a sorted inbox tomorrow morning",
+    "text": "Pick the mailbox that slows your team down. We will review a sample under NDA and propose categories, routing and draft templates.",
+    "bullets": [
+      "Works in Gmail and Outlook",
+      "Drafts grounded in your own records",
+      "Nothing sends without approval"
+    ]
+  },
+  "matrix": {
+    "title": "Inbox rules and templates vs an AI email assistant",
+    "intro": "This compares filters and canned replies with an assistant that reads, drafts and routes.",
+    "columns": [
+      "On",
+      "Inbox rules and canned replies",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Staff time reading and forwarding",
+        "Fixed build price, then model costs only"
+      ],
+      [
+        "Sorting",
+        "Keyword rules that miss context",
+        "Classification from message content and history"
+      ],
+      [
+        "Data extraction",
+        "Retyped from the email",
+        "Order numbers and dates pulled into your system"
+      ],
+      [
+        "Replies",
+        "Generic templates",
+        "Drafts from your templates, reviewed before sending"
+      ],
+      [
+        "Oversight",
+        "None",
+        "Approval before send and a log of every action"
+      ],
+      [
+        "Ownership",
+        "Locked in mail tool settings",
+        "Your code, prompts and mailbox connection"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Email discovery",
+      "text": "A 2 or 4 week workshop sorting your mail types and replies, with a fixed estimate.",
+      "bestFor": "Teams unsure which mail to automate",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price assistant build",
+      "text": "Classifier, extraction, drafting and approval screen in milestones, indicative $4,000 to $39,000.",
+      "bestFor": "One shared inbox with clear categories",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour to add inboxes and categories.",
+      "bestFor": "Several teams with their own mail",
+      "featured": false
+    }
+  ]
+}

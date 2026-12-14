@@ -1,0 +1,334 @@
+{
+  "n": 48,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "on-demand-app-development",
+  "nav": "On-Demand App Development",
+  "menuGroup": "PRODUCT TYPES",
+  "seo": {
+    "metaTitle": "On Demand App Development for Delivery and Services | Rhinon Labs",
+    "metaDesc": "Customer, provider and admin apps for delivery, home services and streaming businesses: live tracking, dispatch, payments and payouts, built for founders."
+  },
+  "hero": {
+    "title": "On-Demand Application Development: Customer, Provider and Admin Apps",
+    "intro": "Every on-demand business runs three products at once. There is a customer app, a provider or rider app, and an operations console. We build all three around a dispatch engine, live location and split payments. Our on demand app development services start with the rules that decide who gets each job.",
+    "ctaLabel": "Plan My On-Demand App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Dispatch logic",
+        "text": "Jobs are offered by distance, rating, capacity or zone, with timeouts and reassignment."
+      },
+      {
+        "title": "Live tracking",
+        "text": "Provider location streams over WebSockets and updates ETAs on the customer map."
+      },
+      {
+        "title": "Split payments",
+        "text": "Customer charges, platform fees, tips and provider payouts through Stripe Connect or Razorpay Route."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get customer and provider mobile apps, an operations dashboard, a dispatch service and payment flows. All of it runs in your accounts."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders launching delivery, home services, laundry, rides or content-on-demand businesses. Also operators replacing a white-label app."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused MVP for one city or one service type typically ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "You get a mobile lead in React Native or Flutter and a backend engineer for dispatch and payments. A designer covers three kinds of users."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the apps, store listings, code, payment accounts and customer data."
+    },
+    {
+      "title": "Integrations",
+      "text": "We use Google Maps or Mapbox, Stripe Connect or Razorpay, Twilio for masked calls and SMS, and Firebase for push alerts."
+    }
+  ],
+  "overview": {
+    "title": "On Demand Grocery Delivery App Development and Other Models",
+    "paragraphs": [
+      "Grocery delivery shows how much hides behind a simple order button. Stock must be accurate per dark store, substitutions need customer approval, pickers need a batched list, and riders need delivery slots that respect order cut-offs. Home services add scheduling windows and provider skills. Each model needs its own rules, so we build the core once and configure it per vertical.",
+      "Custom on demand app development pays off when your operations differ from the template: multi-drop routes, surge pricing by zone, cash on delivery reconciliation, or provider verification with document checks. White-label kits make these painful to change. Owning the code lets you adjust them as you learn your market.",
+      "We launch in one city or zone first, watch fulfilment times and cancellation reasons in the ops console, and expand from there.",
+      "On-demand apps are three products at once. Customers want to book and watch progress, providers want jobs that fit their day, and admins need to see what is stuck. If one is weak, the others suffer: providers ignore pings, customers cancel and dispatchers phone drivers. Our on-demand application development builds all three together: live tracking, dispatch rules, payments and ratings, with an admin panel that shows late jobs before customers complain."
+    ],
+    "callout": {
+      "title": "Dispatch done by phone?",
+      "text": "Book a call and walk us through a typical job; we will map where dispatch and tracking could be automated.",
+      "cta": "Map my dispatch"
+    }
+  },
+  "workflow": {
+    "title": "Life of an order",
+    "steps": [
+      {
+        "title": "Order placed",
+        "text": "Customer chooses items or a service, a slot and pays or authorises."
+      },
+      {
+        "title": "Dispatch",
+        "text": "The engine offers the job to suitable providers and reassigns on timeout."
+      },
+      {
+        "title": "Fulfil and track",
+        "text": "Provider status and location update the customer in real time."
+      },
+      {
+        "title": "Settle",
+        "text": "Payment captures, fees split and provider earnings appear for payout."
+      }
+    ],
+    "banner": {
+      "text": "Tell us your service, city and supply model, and we will sketch the dispatch rules with you.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "On-Demand TV Apps, Delivery and Service Platforms",
+    "items": [
+      {
+        "title": "On-Demand Delivery App Development Company for Food and Grocery",
+        "text": "Store catalogues, slot booking, picker apps, rider apps with multi-drop routes and substitution approvals."
+      },
+      {
+        "title": "Choosing Among On-Demand App Development Companies",
+        "text": "Ask how a vendor handles dispatch failures, payment refunds and provider payouts. Those flows decide whether operations scale, more than the customer UI."
+      },
+      {
+        "title": "On Demand App Development Company for Home Services",
+        "text": "Provider onboarding with ID checks, skill tags, scheduling windows, quotes and in-app chat with masked numbers."
+      },
+      {
+        "title": "Video on Demand and TV Apps",
+        "text": "Catalogue, playback with HLS, subscriptions and apps for Android TV, Apple TV and web players, with DRM through your streaming provider."
+      },
+      {
+        "title": "Operations Console",
+        "text": "Live map of orders and providers, manual reassignment, refunds, zone settings and daily reports."
+      },
+      {
+        "title": "Payments and Payouts",
+        "text": "Marketplace payments with platform fees, tips, promo codes and scheduled payouts to providers."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Who Gets the Job? The Rule Every On-Demand App Needs First",
+    "items": [
+      {
+        "title": "Operations first",
+        "text": "We design the ops console alongside the customer app."
+      },
+      {
+        "title": "Dispatch you can tune",
+        "text": "Matching rules live in configuration, not hard-coded."
+      },
+      {
+        "title": "Real-time done carefully",
+        "text": "Location updates are throttled to save battery and server load."
+      },
+      {
+        "title": "You own it all",
+        "text": "No licence fees or vendor lock-in on your core platform."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Business model, supply side, city plan and payment flows.",
+      "deliverable": "Scope and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Customer, provider and ops screens prototyped.",
+      "deliverable": "Clickable prototypes"
+    },
+    {
+      "title": "Build",
+      "text": "Apps, dispatch, payments and console with weekly demos.",
+      "deliverable": "Weekly test builds"
+    },
+    {
+      "title": "Soft launch",
+      "text": "One zone, real providers, close monitoring.",
+      "deliverable": "Launch issue log"
+    },
+    {
+      "title": "Scale",
+      "text": "New zones, features and support.",
+      "deliverable": "Expansion roadmap"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Flutter"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "PostGIS"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Stripe Connect"
+    },
+    {
+      "name": "Google Maps Platform"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    }
+  ],
+  "industries": [
+    "Delivery",
+    "Home Services",
+    "Media"
+  ],
+  "pricing": {
+    "title": "What an on-demand platform costs",
+    "range": "",
+    "intro": "Three apps and a dispatch engine are priced together after discovery.",
+    "paragraphs": [
+      "A single-vertical MVP in one city is far smaller than a multi-vertical platform with scheduled and instant jobs. We give a fixed estimate after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Dispatch complexity",
+        "text": "Instant single jobs are simpler than batched or multi-drop routing."
+      },
+      {
+        "title": "Payment model",
+        "text": "Split payments, tips, cash and wallets each add flows."
+      },
+      {
+        "title": "Number of apps",
+        "text": "Separate picker, rider and merchant apps add build and testing."
+      },
+      {
+        "title": "Maps and usage costs",
+        "text": "Map API calls and real-time infrastructure grow with order volume."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we use a white-label app?",
+      "a": "It can work for testing demand. Once your operations differ from the template, owning the code is cheaper than fighting it."
+    },
+    {
+      "q": "How do you handle live tracking?",
+      "a": "Provider apps send throttled location updates over WebSockets, and the backend calculates ETAs for the customer."
+    },
+    {
+      "q": "Can providers get paid automatically?",
+      "a": "Yes, through Stripe Connect, Razorpay Route or similar, with platform fees deducted."
+    },
+    {
+      "q": "Can you build TV apps too?",
+      "a": "Yes, for Android TV, Apple TV and web, using your streaming provider for encoding and DRM."
+    },
+    {
+      "q": "Do you launch in multiple cities at once?",
+      "a": "We recommend one zone first, then expanding once operations are stable."
+    }
+  ],
+  "relatedSlugs": [
+    "saas-app-development",
+    "startup-app-development",
+    "crm-software-development"
+  ],
+  "finalCta": {
+    "title": "Launch your on-demand service in one city first",
+    "text": "Share your model and market, and we will scope the three apps and dispatch engine.",
+    "bullets": [
+      "Customer, provider and ops apps",
+      "Fixed estimate after discovery",
+      "You own code and payment accounts"
+    ]
+  },
+  "matrix": {
+    "title": "On-Demand App Development: Clone Script or Custom Three-App Build",
+    "intro": "Clone scripts look quick; custom builds fit your service rules and scale with demand.",
+    "columns": [
+      "On",
+      "Clone script",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Low licence fee, then fees for each change",
+        "Fixed price for the customer, provider and admin apps"
+      ],
+      [
+        "Dispatch",
+        "Nearest provider only",
+        "Rules by skill, rating, load and travel time"
+      ],
+      [
+        "Tracking",
+        "Basic map pin",
+        "Live status and ETA updates for customer and admin"
+      ],
+      [
+        "Payments",
+        "Single gateway tied to the script",
+        "Payouts, tips, refunds and commissions as your model needs"
+      ],
+      [
+        "Admin",
+        "Limited reporting",
+        "Late-job alerts, provider management and dispute tools"
+      ],
+      [
+        "Ownership",
+        "Source code restrictions",
+        "You own all code, accounts and IP"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "On-demand discovery",
+      "text": "We define actors, job flow and money flow and write scope with a fixed estimate.",
+      "bestFor": "Founders planning a service marketplace",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price on-demand platform",
+      "text": "Customer app, provider app, admin panel, tracking and payments at a fixed scope.",
+      "bestFor": "Operators ready to launch a first city",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add cities, features and integrations.",
+      "bestFor": "Live platforms scaling demand",
+      "featured": false
+    }
+  ]
+}

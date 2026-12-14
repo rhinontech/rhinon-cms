@@ -1,0 +1,361 @@
+{
+  "n": 66,
+  "type": "industry",
+  "category": null,
+  "slug": "logistics-software-development",
+  "nav": "Logistics Software Development",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Logistics Software Development Company | Rhinon Labs",
+    "metaDesc": "Dispatch, fleet, warehouse and driver app software for carriers, 3PLs and delivery operators. Telematics and carrier integrations, built to your workflows."
+  },
+  "hero": {
+    "title": "Logistics Software Development Services for Fleets, Warehouses and Dispatch",
+    "intro": "Logistics runs on exceptions. A truck is stuck at a gate. A pallet is scanned to the wrong bay. A driver cannot find the dock. We build dispatch boards, driver apps and warehouse tools that show those problems early. Our supply chain automation software handles routine paperwork, so planners can deal with what matters.",
+    "ctaLabel": "Plan My Dispatch Tools",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Built for the yard",
+        "text": "Driver and warehouse apps work offline, with big tap targets and barcode scanning that copes with bad light."
+      },
+      {
+        "title": "Connected to what you run",
+        "text": "Telematics, carrier APIs, EDI feeds and your ERP feed one shipment record instead of five."
+      },
+      {
+        "title": "Exceptions first",
+        "text": "Late loads, missed scans and idle trucks show up as alerts before the customer calls."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get web and mobile tools for dispatchers, drivers and warehouse staff. They link to your telematics and carriers. Managers get logistics dashboard development for a live view."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Regional carriers, 3PLs, last-mile operators and shippers with their own fleets. You may be running on spreadsheets, WhatsApp and an aging TMS."
+    },
+    {
+      "title": "Timeline",
+      "text": "A driver app with proof of delivery, or a dispatch board on your existing data, usually ships in 6 to 10 weeks. Warehouse systems take longer and come in phases."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead maps your operations. A mobile engineer, a backend engineer for integrations, and QA who tests on rugged and budget Android phones."
+    },
+    {
+      "title": "Ownership",
+      "text": "All code, repositories, cloud accounts and integration logins are yours. That includes the setup that manages your drivers' phones."
+    },
+    {
+      "title": "Integrations",
+      "text": "We connect Samsara and Geotab, Google Maps routing, EDI 204 and 214 messages, and carrier and courier APIs. We also connect ERPs such as NetSuite, SAP Business One or Tally."
+    }
+  ],
+  "overview": {
+    "title": "How to Judge Logistics Software Development Companies",
+    "paragraphs": [
+      "Logistics software development companies tend to show map screenshots. Ask them instead how a driver app behaves when the phone loses signal inside a warehouse, or what happens when two dispatchers assign the same truck. Those questions decide whether the software survives its first week on a real dock.",
+      "We start by riding along with the work, on a video call from the cab or the dispatch desk if we cannot be there. We note every handoff: the load tender arriving by email, the dispatcher checking a driver's hours, the paper proof of delivery that gets photographed at the end of the day. Each handoff is either a screen, an integration or an automation in the build.",
+      "Supply chain automation software is most useful on the dull parts. Reading tender emails into loads, matching carrier invoices to delivered shipments, sending status updates to customers when a geofence is crossed. These run as automations with a log for each action, and anything that commits money, such as approving a carrier invoice above the quoted rate, waits for a person.",
+      "Dispatch teams do not need more maps. They need the three loads at risk of missing a delivery window, right now, with the reason. We build the exception layer: a board that ranks shipments by lateness risk, a driver app that keeps working inside a warehouse with no signal, scan flows that reject a pallet scanned to the wrong bay, and a customer view that shows a believable ETA. Integrations with your TMS, WMS or carrier APIs run through a queue so one slow carrier does not freeze the board."
+    ],
+    "callout": {
+      "title": "Finding late loads after the customer calls?",
+      "text": "Book a call and we will review how your team spots delivery exceptions today.",
+      "cta": "Review exceptions"
+    }
+  },
+  "workflow": {
+    "title": "A Shipment From Tender to Invoice",
+    "steps": [
+      {
+        "title": "Tender in",
+        "text": "A load arrives by EDI, API or email and becomes a shipment record with pickup, drop and service windows."
+      },
+      {
+        "title": "Plan and dispatch",
+        "text": "The dispatcher assigns a truck and driver on a board that shows hours, location and capacity."
+      },
+      {
+        "title": "Track and capture",
+        "text": "The driver app records arrival, departure, photos and signatures, and telematics fills in the gaps."
+      },
+      {
+        "title": "Close and bill",
+        "text": "Proof of delivery attaches to the shipment and the invoice is drafted for review."
+      }
+    ],
+    "banner": {
+      "text": "Send us one week of your dispatch spreadsheet. We will show you where software saves the most hours.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "From On Demand Logistics App to Back-Office Systems",
+    "items": [
+      {
+        "title": "Fleet Management Software Development",
+        "text": "Vehicle records, maintenance schedules, fuel logs and driver documents tied to live telematics. Expiring licenses and overdue services raise alerts before a truck is dispatched."
+      },
+      {
+        "title": "Warehouse Management System Development",
+        "text": "Receiving, putaway, picking and cycle counts on handheld scanners or phones, with bin locations and lot tracking. We can start with one process, such as picking, rather than replacing your whole WMS."
+      },
+      {
+        "title": "Dispatch Software Development",
+        "text": "A dispatch board with drag-and-drop assignment, route suggestions from Google Maps Platform, driver hours and live ETAs. Customers get tracking links without anyone sending them manually."
+      },
+      {
+        "title": "Driver Apps With Proof of Delivery",
+        "text": "React Native apps with offline job lists, turn-by-turn handoff to Google Maps, photo and signature capture, and barcode scans that queue until signal returns."
+      },
+      {
+        "title": "On-Demand Delivery Platforms",
+        "text": "Customer booking, instant quotes, rider matching and live tracking for courier and same-day delivery businesses, with a rider earnings screen."
+      },
+      {
+        "title": "Logistics Dashboard Development",
+        "text": "Managers see on-time rate, loads per truck, empty miles and exception counts from one set of tables. Every metric links to the shipments behind it."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Exceptions That Break Most Logistics Software",
+    "items": [
+      {
+        "title": "Offline by default",
+        "text": "Mobile apps store actions locally and sync later, because docks and highways lose signal."
+      },
+      {
+        "title": "Phased replacement",
+        "text": "We replace one process at a time and keep your existing TMS or WMS running alongside."
+      },
+      {
+        "title": "Approval gates on money",
+        "text": "Automations draft invoices and accessorial charges, and a person approves them."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "Dispatchers and drivers test real builds with your real lanes every week."
+      },
+      {
+        "title": "Logs for every event",
+        "text": "Each scan, status change and automation run is recorded, which settles most customer disputes."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map tender-to-invoice with dispatch, drivers and finance, and audit your existing systems and APIs.",
+      "deliverable": "Operational flow map and integration list"
+    },
+    {
+      "title": "Design",
+      "text": "We design the dispatch board and driver app, and test them with your staff on real devices.",
+      "deliverable": "Tested prototype"
+    },
+    {
+      "title": "Build",
+      "text": "We build in two-week cycles with weekly demos and integrations against sandbox or test feeds.",
+      "deliverable": "Staging environment with your lanes loaded"
+    },
+    {
+      "title": "Pilot",
+      "text": "We run with one depot, route or customer while the old process stays available as a fallback.",
+      "deliverable": "Pilot report with issues and fixes"
+    },
+    {
+      "title": "Rollout and support",
+      "text": "We roll out to remaining sites, train leads, and stay on for support and maintenance.",
+      "deliverable": "Rollout plan and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL with PostGIS"
+    },
+    {
+      "name": "Google Maps Platform"
+    },
+    {
+      "name": "Samsara API"
+    },
+    {
+      "name": "Geotab SDK"
+    },
+    {
+      "name": "Firebase Cloud Messaging"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "3PL and warehousing",
+    "Regional trucking",
+    "Last-mile and courier",
+    "Construction material delivery"
+  ],
+  "pricing": {
+    "title": "What Logistics Software Costs",
+    "range": "",
+    "intro": "Integrations and offline behavior drive cost more than the number of screens.",
+    "paragraphs": [
+      "A dispatch board on top of your existing data, or a driver app with proof of delivery, is the smaller end. A warehouse system with scanners, lots and bin locations, or a platform tying telematics, EDI and your ERP together, is larger and usually phased. We give a fixed estimate per phase after discovery."
+    ],
+    "factors": [
+      {
+        "title": "Integrations",
+        "text": "Each telematics provider, carrier, EDI partner and ERP adds mapping and testing."
+      },
+      {
+        "title": "Offline needs",
+        "text": "Apps that must work without signal need local storage, conflict handling and sync logic."
+      },
+      {
+        "title": "Hardware",
+        "text": "Rugged scanners, label printers and in-cab devices need device-specific testing."
+      },
+      {
+        "title": "Routing logic",
+        "text": "Basic ETAs are simple. Multi-stop optimization with time windows and capacity is a bigger build."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules Logistics Software Often Touches",
+    "intro": "Which of these apply depends on where and what you move. We confirm scope in writing for each project.",
+    "rows": [
+      {
+        "rule": "FMCSA ELD rule (US)",
+        "requirement": "Most interstate commercial drivers must record hours of service on a registered electronic logging device.",
+        "whatWeBuild": "Integrations that read hours of service from your ELD provider so dispatchers see available hours before assigning loads."
+      },
+      {
+        "rule": "GST e-way bill (India)",
+        "requirement": "An e-way bill is generally needed to move goods above the value threshold set under GST rules.",
+        "whatWeBuild": "Shipment records that capture e-way bill numbers and validity, with alerts before a bill expires in transit."
+      },
+      {
+        "rule": "ANSI X12 EDI",
+        "requirement": "Shippers and carriers commonly exchange tenders, responses and status as 204, 990 and 214 transaction sets.",
+        "whatWeBuild": "EDI parsing and generation through your VAN or an EDI provider, mapped into shipment records."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Can you replace our TMS?",
+      "a": "We can, but we usually do not start there. We build the piece your current TMS handles worst, such as dispatch or driver apps, and integrate with it. Full replacement comes later if it still makes sense."
+    },
+    {
+      "q": "Do your driver apps work without signal?",
+      "a": "Yes. Jobs download to the phone, and scans, photos and signatures are stored locally until a connection returns."
+    },
+    {
+      "q": "Which telematics providers do you integrate with?",
+      "a": "Samsara and Geotab most often, plus any provider with a documented API. We check API access and rate limits in discovery."
+    },
+    {
+      "q": "What is an on demand logistics platform made of?",
+      "a": "A customer booking app, a rider or driver app, a dispatch or matching engine, and an admin console. Payments and live tracking tie them together."
+    },
+    {
+      "q": "Can AI help with dispatch?",
+      "a": "It helps with reading tender emails, suggesting assignments and drafting customer updates. A dispatcher still confirms assignments, and every suggestion is logged."
+    }
+  ],
+  "relatedSlugs": [
+    "construction-software-development",
+    "retail-ecommerce-app-development",
+    "manufacturing-software-development",
+    "food-delivery-app-development"
+  ],
+  "finalCta": {
+    "title": "Put Your Dispatch, Drivers and Docks on One Record",
+    "text": "Tell us where shipments fall through the cracks today. We will scope the first phase around that gap.",
+    "bullets": [
+      "Offline-first mobile apps",
+      "Pilot at one site before rollout",
+      "Code and accounts in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Logistics software: generic TMS vs custom exception tooling",
+    "intro": "Compare a packaged transport system with software built around your dispatch routines.",
+    "columns": [
+      "On",
+      "Packaged TMS",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Dispatch view",
+        "Lists loads by date.",
+        "Board ranked by lateness risk with the reason shown."
+      ],
+      [
+        "Driver app",
+        "Needs signal to confirm a stop.",
+        "Works offline and syncs proof of delivery later."
+      ],
+      [
+        "Warehouse scans",
+        "Errors found at the next audit.",
+        "Wrong-bay and wrong-quantity scans rejected on the spot."
+      ],
+      [
+        "Carrier integrations",
+        "Single points of failure.",
+        "Queued calls, retries and a fallback when a carrier is slow."
+      ],
+      [
+        "Customer updates",
+        "Calls to the office.",
+        "Tracking page with ETA and delay explanation."
+      ],
+      [
+        "Pricing",
+        "Per-vehicle or per-seat licence.",
+        "Fixed build for your workflow, then hosting you own."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Logistics discovery",
+      "text": "A 2 or 4 week workshop on dispatch and warehouse flows, ending in architecture and a fixed estimate.",
+      "bestFor": "Operators unsure which exceptions to tackle first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope logistics build",
+      "text": "Dispatch board, driver app or warehouse tooling built to agreed milestones.",
+      "bestFor": "Teams with a defined workflow and system integrations.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Backend and mobile engineers on your board from $23 per hour.",
+      "bestFor": "Fleets and 3PLs adding modules over time.",
+      "featured": false
+    }
+  ]
+}

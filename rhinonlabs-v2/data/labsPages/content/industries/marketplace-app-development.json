@@ -1,0 +1,336 @@
+{
+  "n": 65,
+  "type": "industry",
+  "category": null,
+  "slug": "marketplace-app-development",
+  "nav": "Marketplace App Development",
+  "menuGroup": "COMMERCE & OPERATIONS",
+  "seo": {
+    "metaTitle": "Online Marketplace Development Company | Rhinon Labs",
+    "metaDesc": "Two-sided marketplace apps for founders and operators: onboarding, search, split payments, payouts, reviews and dispute tools. Fixed scope, code you own."
+  },
+  "hero": {
+    "title": "Marketplace App Development Company for Two-Sided Platforms",
+    "intro": "A marketplace is two products sharing one database, plus a payments problem. We build the buyer app, the seller tools and split payouts. We also build the admin screen your ops team uses to settle disputes. Our engineering team does marketplace app development in India, with daily overlap for US, UK and UAE founders.",
+    "ctaLabel": "Plan My Marketplace Build",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Supply side first",
+        "text": "Seller onboarding, listing tools and payout setup come before the buyer's home screen, because empty marketplaces do not convert."
+      },
+      {
+        "title": "Money moves correctly",
+        "text": "Split payments, platform fees, refunds and payouts run through Stripe Connect or Razorpay Route with a ledger you can audit."
+      },
+      {
+        "title": "Trust is built in",
+        "text": "Verification, reviews, messaging and a dispute queue ship in the first release, not later."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get buyer and seller apps, or web apps. You also get an admin console for listings, payouts and disputes, and the payment and notification services behind them."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders launching a services or goods marketplace. Also operators adding a marketplace to a business that already has suppliers."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first version usually ships in 6 to 10 weeks. We set the marketplace app development timeline in discovery, once we know your payment flows and seller sign-up rules."
+    },
+    {
+      "title": "Team",
+      "text": "You get a tech lead who owns the payments design, two full-stack engineers, a mobile engineer if you need native apps, and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "Your Stripe or Razorpay platform account, app store listings, repositories and cloud accounts are in your name from the start."
+    },
+    {
+      "title": "Payments",
+      "text": "We use Stripe Connect for US, UK and UAE marketplaces and Razorpay Route for India. We add escrow-style holds and scheduled payouts where your model needs them."
+    }
+  ],
+  "overview": {
+    "title": "Marketplace App Development Services, Built Around Liquidity",
+    "paragraphs": [
+      "The first question for any marketplace is not the tech stack. It is whether a buyer who searches today finds something worth booking or buying. Our marketplace app development services start there: we narrow the launch to one category and one city or niche, then build the tools that get sellers listed quickly, such as bulk listing import, a guided profile setup and payout onboarding that does not bounce them to a separate site.",
+      "Then the buyer side. Search with filters that match how people decide, such as distance, availability, price and rating. Booking or checkout that holds funds until the job is done or the item arrives. In-app messaging that keeps contact details private until a transaction is confirmed, so deals do not leak off the platform.",
+      "Behind all of it sits an admin console. Your ops team approves new sellers, handles disputes, issues partial refunds and adjusts fees, with every action logged. Without that screen, a marketplace runs on Slack messages and database edits.",
+      "A marketplace dies when either side feels cheated. Sellers wait for payouts they cannot explain, buyers pay for items that never arrive and the founder spends days resolving disputes by hand. The technical work behind a two-sided platform is largely money and trust: split payments, held funds, payout schedules, reviews and a dispute process. Our marketplace app development builds those pieces first, then onboarding, search and messaging around them."
+    ],
+    "callout": {
+      "title": "Payouts and disputes eating your time?",
+      "text": "Book a call and we will review how money and trust flow on your platform and scope the missing pieces.",
+      "cta": "Review my marketplace"
+    }
+  },
+  "workflow": {
+    "title": "How a Transaction Moves Through Your Marketplace",
+    "steps": [
+      {
+        "title": "Seller lists",
+        "text": "A verified seller creates a listing with availability, price and photos, and it enters a review queue if your rules require it."
+      },
+      {
+        "title": "Buyer pays",
+        "text": "The buyer books or checks out, and funds are captured and held against the order."
+      },
+      {
+        "title": "Fulfilment and review",
+        "text": "The seller delivers, the buyer confirms or the window expires, and both sides leave a review."
+      },
+      {
+        "title": "Payout",
+        "text": "The platform fee is taken, the seller's share is released on schedule, and the ledger records each leg."
+      }
+    ],
+    "banner": {
+      "text": "Tell us who your first 50 sellers are and how they get paid today. That shapes the build more than any feature list.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Custom Marketplace App Development, Module by Module",
+    "items": [
+      {
+        "title": "Marketplace App for Startups Testing Demand",
+        "text": "A lean launch with seller onboarding, listings, search, checkout and payouts, often as a web app first. You learn whether buyers come back before paying for native apps."
+      },
+      {
+        "title": "Marketplace App Features Buyers and Sellers Expect",
+        "text": "Saved searches, availability calendars, in-app chat with masked contact details, reviews, favorites and push notifications. We pick the set that matters for your category rather than shipping all of them."
+      },
+      {
+        "title": "Marketplace App Development Cost Planning",
+        "text": "We break the build into modules with a fixed price for each, so you can launch with the core and add subscriptions, promoted listings or multi-currency later. You see what each module costs before committing."
+      },
+      {
+        "title": "Split Payments and Payouts",
+        "text": "Stripe Connect or Razorpay Route accounts for sellers, platform fees, held funds, refunds and scheduled payouts, with a double-entry ledger table that reconciles against the provider."
+      },
+      {
+        "title": "Trust, Safety and Disputes",
+        "text": "Identity checks through the payment provider's onboarding, listing moderation, report buttons and a dispute queue where your team can refund, hold or release funds."
+      },
+      {
+        "title": "Ops Admin Console",
+        "text": "Seller approval, listing moderation, fee settings, payout status and a searchable transaction log. Every admin action is recorded with who did it and when."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Two-Sided Problems Marketplaces Hit After Launch",
+    "items": [
+      {
+        "title": "Payments designed first",
+        "text": "We draw the money flow, including refunds and chargebacks, before we design screens."
+      },
+      {
+        "title": "Overlap hours",
+        "text": "Our India-based team keeps working hours that overlap with US, UK and UAE time zones for daily questions and weekly demos."
+      },
+      {
+        "title": "Modular pricing",
+        "text": "Each module has its own scope and price, so you can stop, launch and come back."
+      },
+      {
+        "title": "Admin is not an afterthought",
+        "text": "Your ops team gets a real console in the first release."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map both sides of the marketplace, the money flow and the launch niche in a 2 or 4 week workshop.",
+      "deliverable": "Scope, architecture and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "We design the seller onboarding, buyer search and checkout, and admin screens.",
+      "deliverable": "Clickable prototype for both sides"
+    },
+    {
+      "title": "Build",
+      "text": "We build in two-week cycles with weekly demos on staging and test payments in sandbox mode.",
+      "deliverable": "Working staging environment"
+    },
+    {
+      "title": "Launch",
+      "text": "We switch payments to live mode, onboard your first sellers with you, and watch the first transactions closely.",
+      "deliverable": "Production launch and seller onboarding guide"
+    },
+    {
+      "title": "Iterate",
+      "text": "We review search, conversion and dispute data with you and ship the next modules.",
+      "deliverable": "Prioritized roadmap and release notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Stripe Connect"
+    },
+    {
+      "name": "Razorpay Route"
+    },
+    {
+      "name": "Typesense"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "Home and local services",
+    "B2B wholesale",
+    "Rentals and equipment",
+    "Freelance and talent"
+  ],
+  "pricing": {
+    "title": "What a Marketplace Costs to Build",
+    "range": "",
+    "intro": "Price depends on how money moves and how many sides your marketplace has, more than on screen count.",
+    "paragraphs": [
+      "A web-first marketplace with one seller type, standard checkout and scheduled payouts is the smaller build. Costs rise with native apps for both sides, bookings with availability calendars, held funds and dispute handling, multiple currencies, or a third side such as delivery partners. The discovery workshop ends with a fixed estimate per module, and the fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Payment model",
+        "text": "Instant payouts, escrow-style holds and subscriptions each add logic and testing."
+      },
+      {
+        "title": "Apps per side",
+        "text": "Native buyer and seller apps cost more than a responsive web app for one side."
+      },
+      {
+        "title": "Search complexity",
+        "text": "Geo search, availability and ranking rules need a search engine and tuning."
+      },
+      {
+        "title": "Moderation load",
+        "text": "Manual listing review and disputes need admin tools and queues."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Should we launch with an app or a website?",
+      "a": "Usually a web app first. It is faster to change while you learn what buyers search for, and native apps can follow once repeat usage justifies them."
+    },
+    {
+      "q": "How do you stop buyers and sellers from taking deals off the platform?",
+      "a": "You cannot stop it entirely, but you can make staying worth it. Masked messaging, payment protection, reviews and payout speed all reduce leakage."
+    },
+    {
+      "q": "Which payment provider should we use?",
+      "a": "Stripe Connect suits most US, UK and UAE marketplaces. Razorpay Route suits Indian marketplaces paying Indian sellers. We confirm your seller countries and payout needs before choosing."
+    },
+    {
+      "q": "Can you add a marketplace to our existing ecommerce site?",
+      "a": "Yes. We add seller accounts, commission rules and payouts to your existing catalog and checkout rather than starting over."
+    },
+    {
+      "q": "How long until we can take real payments?",
+      "a": "Payments run in sandbox from the first weeks of the build. Live mode follows the payment provider's platform review, which we start early so it does not hold up launch."
+    }
+  ],
+  "relatedSlugs": [
+    "retail-ecommerce-app-development",
+    "food-delivery-app-development",
+    "logistics-software-development",
+    "startups-saas"
+  ],
+  "finalCta": {
+    "title": "Launch the Marketplace With Both Sides Ready",
+    "text": "Bring your category, your first sellers and how you plan to make money per transaction. We will scope the first release around them.",
+    "bullets": [
+      "Money flow drawn before screens",
+      "Fixed price per module",
+      "Platform accounts in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Marketplace App Development: Template Script or Custom Two-Sided Build",
+    "intro": "A template gets a demo live fast; a custom build matters once real money moves.",
+    "columns": [
+      "On",
+      "Marketplace template or plugin",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Low upfront cost, then fees for each missing feature",
+        "Fixed price for the agreed marketplace scope"
+      ],
+      [
+        "Payments",
+        "Single checkout with manual seller payouts",
+        "Split payments with held funds and scheduled payouts"
+      ],
+      [
+        "Seller onboarding",
+        "Basic profile form",
+        "Onboarding with identity checks, catalogue import and approvals"
+      ],
+      [
+        "Disputes",
+        "Handled in email",
+        "Dispute flow with evidence, refunds and admin rulings"
+      ],
+      [
+        "Search",
+        "Keyword matching only",
+        "Filters, ranking and location search built for your category"
+      ],
+      [
+        "Ownership",
+        "Locked to the plugin's limits",
+        "You own code, accounts and customer data"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Marketplace discovery",
+      "text": "We define the supply, demand and money flows and give a fixed-price scope.",
+      "bestFor": "Founders testing a marketplace idea",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price marketplace MVP",
+      "text": "Buyer and seller apps, split payments, reviews and admin tools in 4 to 10 weeks.",
+      "bestFor": "Founders ready to onboard first sellers",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Engineers from $23 per hour to add features as liquidity grows.",
+      "bestFor": "Live marketplaces with a roadmap",
+      "featured": false
+    }
+  ]
+}

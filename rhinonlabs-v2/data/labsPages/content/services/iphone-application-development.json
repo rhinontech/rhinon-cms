@@ -1,0 +1,377 @@
+{
+  "n": 22,
+  "type": "service",
+  "category": "services",
+  "slug": "iphone-application-development",
+  "nav": "iPhone Application Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "iPhone App Development Agencies: Swift Builds | Rhinon Labs",
+    "metaDesc": "Swift and SwiftUI iPhone apps built for App Store review, TestFlight betas and subscriptions. Fixed-scope builds for startups and SaaS teams, you own the code."
+  },
+  "hero": {
+    "title": "iPhone App Development Company for Swift and SwiftUI Apps",
+    "intro": "iPhone users expect an app to feel like it belongs on the device. It should launch fast and use native gestures, Face ID, widgets and sensible notifications. We build in Swift and SwiftUI. A TestFlight build lands on your phone every week. We also prepare the privacy details Apple reviewers check, so submission day is not the first time anyone reads the rules.",
+    "ctaLabel": "Plan My iPhone App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Swift and SwiftUI",
+        "text": "Native code that follows Apple's patterns, so new iOS releases need small updates rather than rewrites."
+      },
+      {
+        "title": "Weekly TestFlight",
+        "text": "You install the current build on your own iPhone every week and give feedback on the real thing."
+      },
+      {
+        "title": "Review-ready",
+        "text": "Privacy labels, account deletion and permission prompts are planned in the first sprint."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a published iPhone app under your Apple Developer account. The Swift source sits in your repository. Builds run on Xcode Cloud or GitHub Actions, and you get App Store listing assets."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders whose early users are mostly on iPhone. Also SaaS companies that need a native iOS app next to their web product."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release usually takes 4 to 10 weeks, plus a few days for App Store review."
+    },
+    {
+      "title": "Team",
+      "text": "iOS engineers working in Swift, a product designer who knows Apple's Human Interface Guidelines, and QA on real iPhones. A backend engineer joins when needed."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, the Apple Developer account, certificates, the App Store listing and all IP."
+    },
+    {
+      "title": "Apple frameworks",
+      "text": "We use StoreKit 2, push notifications through APNs, WidgetKit, Sign in with Apple, HealthKit and Core Location where your product needs them."
+    }
+  ],
+  "overview": {
+    "title": "Choosing an iPhone Mobile Application Development Company",
+    "paragraphs": [
+      "When you compare an iPhone mobile application development company with the next one, look at how they handle Apple's rules, not just their screenshots. Apple reviews every release. Apps get rejected for missing account deletion, vague permission prompts, undisclosed data collection in a third-party SDK, or subscriptions that don't explain renewal terms. Each rejection costs days.",
+      "Our iphone app development process puts those checks at the start. In the first week we list every permission the app will ask for and write the purpose strings, record which SDKs collect data for the privacy label and privacy manifest, and decide how purchases will work. Then design and build run in weekly slices, each one installed through TestFlight.",
+      "For iphone app development for startups, the main risk is building too much before anyone uses it. We help you cut the first release to the flows that prove demand, ship it to a TestFlight group of real users, and add the rest once you know which screens people open.",
+      "Plenty of iPhone projects slow down at the same three places: App Store review, push notifications and in-app purchases. We plan for them before writing screens. That means reading the review guidelines against your feature list, setting up APNs and notification categories early, and testing purchases in the sandbox with a real StoreKit 2 flow. A TestFlight build reaches your phone every week, so you judge the actual app and not mockups, and rejection reasons are handled before the submission, not after it."
+    ],
+    "callout": {
+      "title": "Worried about App Store rejection?",
+      "text": "Book a call and we will check your feature list against Apple's current review guidelines.",
+      "cta": "Check review risk"
+    }
+  },
+  "workflow": {
+    "title": "From First Sketch to App Store Approval",
+    "steps": [
+      {
+        "title": "Scope and review risks",
+        "text": "We agree the first release and flag anything Apple tends to question, such as payments, login or health data."
+      },
+      {
+        "title": "SwiftUI slices",
+        "text": "Each week finishes complete flows, from screen to API to local storage, installed through TestFlight."
+      },
+      {
+        "title": "Beta with real users",
+        "text": "External TestFlight testers you choose use the app for a week or two before public launch."
+      },
+      {
+        "title": "Submission",
+        "text": "We prepare screenshots, review notes, a demo account and the privacy details, then respond to any reviewer questions."
+      }
+    ],
+    "banner": {
+      "text": "Worried about App Store review? Send us your feature list and we will point out the likely questions.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Hiring iPhone Application Developers: What We Cover",
+    "items": [
+      {
+        "title": "How iPhone Application Development Companies Should Plan for Review",
+        "text": "We treat App Store review as an engineering requirement. Account deletion, Sign in with Apple where it applies, clear permission strings and a working demo account for reviewers are built in, not patched on after a rejection."
+      },
+      {
+        "title": "iPhone App Development Services With SwiftUI and UIKit",
+        "text": "New screens go in SwiftUI. When a feature needs UIKit, such as a complex camera view or a custom text editor, we wrap it cleanly so the codebase stays consistent."
+      },
+      {
+        "title": "Custom iPhone App Development With Apple Frameworks",
+        "text": "Home screen and lock screen widgets with WidgetKit, Live Activities for order or job status, Siri shortcuts, HealthKit reads with explicit consent, and background location only when the feature truly needs it."
+      },
+      {
+        "title": "Subscriptions and In-App Purchases",
+        "text": "StoreKit 2 purchase flows, server-side receipt validation through the App Store Server API, and renewal and refund events wired to your backend. Paywalls show price and renewal terms the way Apple expects."
+      },
+      {
+        "title": "Offline Data and Sync",
+        "text": "SwiftData or Core Data for local storage, with a sync layer that handles poor connections and conflicting edits. Useful for field teams and anyone who opens the app on a train."
+      },
+      {
+        "title": "iPad and Apple Watch Extensions",
+        "text": "If your users need a larger canvas or a glanceable view, we extend the same codebase to iPad layouts or a watchOS companion, sharing models and networking code."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Apple Reviewers Look For Before You Submit",
+    "items": [
+      {
+        "title": "TestFlight every week",
+        "text": "You judge progress by using the app, not by reading a status report."
+      },
+      {
+        "title": "Privacy mapped early",
+        "text": "We document what each SDK collects before it goes in, so the privacy label is accurate."
+      },
+      {
+        "title": "One team, app and API",
+        "text": "We can build the Node.js or Python backend too, which keeps contract changes moving."
+      },
+      {
+        "title": "Accessible by default",
+        "text": "Dynamic Type, VoiceOver labels and sufficient contrast are checked in every slice."
+      },
+      {
+        "title": "AI with approval gates",
+        "text": "AI features that draft or change data pause for a person to confirm, and every action is logged."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We map users, flows and Apple review risks, then fix the first release scope.",
+      "deliverable": "Scope document, review risk list and fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Figma flows built to Apple's Human Interface Guidelines and tested on a phone.",
+      "deliverable": "Clickable prototype and component set"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly SwiftUI slices with unit tests and UI tests on the critical paths.",
+      "deliverable": "Weekly TestFlight builds"
+    },
+    {
+      "title": "Beta and submit",
+      "text": "External TestFlight beta, crash fixes, listing assets and App Store submission.",
+      "deliverable": "Approved app in your App Store Connect"
+    },
+    {
+      "title": "Support",
+      "text": "Updates for each major iOS release, crash triage and new features on your schedule.",
+      "deliverable": "Release plan and monthly health report"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Swift"
+    },
+    {
+      "name": "SwiftUI"
+    },
+    {
+      "name": "UIKit"
+    },
+    {
+      "name": "Xcode"
+    },
+    {
+      "name": "SwiftData"
+    },
+    {
+      "name": "StoreKit 2"
+    },
+    {
+      "name": "WidgetKit"
+    },
+    {
+      "name": "TestFlight"
+    },
+    {
+      "name": "Xcode Cloud"
+    },
+    {
+      "name": "Firebase Crashlytics"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "SaaS",
+    "Construction",
+    "Consumer apps"
+  ],
+  "pricing": {
+    "title": "How We Price an iPhone App",
+    "range": "",
+    "intro": "After discovery you get a fixed price for a fixed scope, with milestones you can see on TestFlight.",
+    "paragraphs": [
+      "The biggest cost drivers are the number of distinct user flows, whether the backend already exists, and how many Apple frameworks the app touches. A content app reading one API is a smaller job than a subscription app with offline sync and widgets.",
+      "If you only need an extra iOS engineer on your team, dedicated developers start from $23 per hour with no minimum commitment."
+    ],
+    "factors": [
+      {
+        "title": "Flows and roles",
+        "text": "Each extra user type adds screens, permissions and test cases."
+      },
+      {
+        "title": "Payments",
+        "text": "Subscriptions with server-side validation and paywall testing take real time to get right."
+      },
+      {
+        "title": "Device features",
+        "text": "Widgets, Live Activities, HealthKit or Bluetooth each add build and review work."
+      },
+      {
+        "title": "Backend",
+        "text": "A new API and admin panel is often as large as the app itself."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "App Store Requirements We Plan Around",
+    "intro": "These Apple rules affect almost every iPhone app we ship. We build for them from the first sprint.",
+    "rows": [
+      {
+        "rule": "Account deletion",
+        "requirement": "Apps that support account creation must let users start account deletion from inside the app.",
+        "whatWeBuild": "An in-app deletion flow connected to a backend job that removes or anonymizes the user's data."
+      },
+      {
+        "rule": "Privacy nutrition label",
+        "requirement": "The App Store listing must declare the data the app and its SDKs collect and how it is used.",
+        "whatWeBuild": "A data inventory per SDK, kept in the repo and updated when dependencies change."
+      },
+      {
+        "rule": "Privacy manifest",
+        "requirement": "Apps and certain third-party SDKs must declare required-reason API usage in a privacy manifest file.",
+        "whatWeBuild": "PrivacyInfo files checked in CI so missing declarations fail the build."
+      },
+      {
+        "rule": "In-app purchase",
+        "requirement": "Digital goods and subscriptions sold inside the app generally use Apple's in-app purchase system.",
+        "whatWeBuild": "StoreKit 2 flows with clear pricing and server-side transaction checks."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do you build iPhone apps natively or cross-platform?",
+      "a": "This page is about native Swift builds, which suit apps that depend on Apple frameworks, smooth animation or deep device features. If you need Android at the same time on a tight budget, we will also discuss React Native or Flutter in discovery."
+    },
+    {
+      "q": "How long does App Store review take?",
+      "a": "Most reviews finish within a few days, though first submissions and apps with payments or sensitive data can take longer. We submit early builds for review well before your launch date to catch questions sooner."
+    },
+    {
+      "q": "Whose Apple Developer account is the app published under?",
+      "a": "Yours. You enroll your company, add us as team members, and remain the seller of record with full control of certificates and the listing."
+    },
+    {
+      "q": "Can we test the app before it is public?",
+      "a": "Yes, through TestFlight. You and your internal team get every build, and you can invite external testers once Apple approves the beta."
+    },
+    {
+      "q": "Do you support older iPhones and iOS versions?",
+      "a": "We usually support the current and previous major iOS versions, which covers most active iPhones. Going further back is possible but limits which SwiftUI features we can use."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We fix crashes, update the app for each new iOS release and keep building features on a schedule you set. Support can be monthly or per release."
+    }
+  ],
+  "relatedSlugs": [
+    "android-application-development",
+    "native-application-development",
+    "ui-ux-design",
+    "mvp-development"
+  ],
+  "finalCta": {
+    "title": "Talk Through Your iPhone App",
+    "text": "Share what the app needs to do and who it is for. We will reply with a first-release scope, review risks and a fixed estimate.",
+    "bullets": [
+      "Swift source code you own",
+      "A TestFlight build every week",
+      "Submission prepared for App Store review"
+    ]
+  },
+  "matrix": {
+    "title": "iPhone apps: cross-platform shortcut vs native Swift build",
+    "intro": "Compare a shared-code approach with a native build tuned to iOS.",
+    "columns": [
+      "On",
+      "Cross-platform wrapper",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Feel",
+        "Close, but gestures and transitions differ.",
+        "Native SwiftUI behaviour users expect on iPhone."
+      ],
+      [
+        "Device features",
+        "Waits for a plugin.",
+        "Face ID, widgets, Live Activities and HealthKit directly."
+      ],
+      [
+        "Review readiness",
+        "Learned from the first rejection.",
+        "Guidelines checked against features before submission."
+      ],
+      [
+        "Visibility",
+        "A demo every few weeks.",
+        "TestFlight build on your phone every week."
+      ],
+      [
+        "Purchases",
+        "Third-party wrappers.",
+        "StoreKit 2 flow tested in sandbox."
+      ],
+      [
+        "Ownership",
+        "Developer account held by the agency.",
+        "Apple developer account, code and repositories are yours."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "iOS discovery",
+      "text": "A 2 or 4 week workshop on features, review risks and architecture, ending in a fixed estimate.",
+      "bestFor": "Founders defining a first iPhone app.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope iPhone build",
+      "text": "Swift and SwiftUI app with weekly TestFlight builds, typically 4 to 10 weeks for an MVP.",
+      "bestFor": "Teams with a defined feature set.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated iOS developer",
+      "text": "A Swift developer on your board from $23 per hour.",
+      "bestFor": "Live apps adding features each sprint.",
+      "featured": false
+    }
+  ]
+}

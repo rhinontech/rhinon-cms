@@ -1,0 +1,345 @@
+{
+  "n": 37,
+  "type": "service",
+  "category": "services",
+  "slug": "custom-software-development",
+  "nav": "Custom Software Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "IT Software Development Company for Custom Builds | Rhinon Labs",
+    "metaDesc": "Custom software built around how your business runs: web apps, workflows, integrations and AI features. Fixed scope, weekly demos, and you own the code."
+  },
+  "hero": {
+    "title": "Enterprise Software Development Services Shaped Around Your Operations",
+    "intro": "Off-the-shelf software makes you change how you work to fit its screens. Custom software goes the other way. We study your process, your edge cases and the systems you already pay for. Then we build the tool that fits. You get bespoke software development with fixed milestones and a working demo every week.",
+    "ctaLabel": "Talk Through My Software Idea",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Process before code",
+        "text": "We map who does what, with which data, before choosing a single framework."
+      },
+      {
+        "title": "Fixed milestones",
+        "text": "Scope, price and dates are agreed after discovery, then tracked against weekly demos."
+      },
+      {
+        "title": "Yours to keep",
+        "text": "Code, repositories, cloud accounts and documentation all transfer to you."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A production web or mobile app, its database and integrations, automated deploys and documentation. Plus support after launch."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Companies whose process does not fit a SaaS product. Teams outgrowing spreadsheets and low-code tools. Software companies that need extra engineers on a defined scope."
+    },
+    {
+      "title": "Timeline",
+      "text": "A focused first release typically ships in 4 to 10 weeks. We split larger systems into releases, so something useful goes live early."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead who stays from discovery to launch, full-stack engineers, a designer when screens matter, and QA."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP from the first commit. We sign an NDA before we look at anything."
+    },
+    {
+      "title": "Stack",
+      "text": "Usually Next.js, React, TypeScript, Node.js or Python, PostgreSQL and AWS. We match your existing stack when you have one."
+    }
+  ],
+  "overview": {
+    "title": "What to Expect From a Custom Software Development Company",
+    "paragraphs": [
+      "Custom software is worth building when the process is a source of advantage, or when the workarounds around a packaged product cost more than the build. A quoting engine with your pricing rules, a scheduling system that knows your crews and equipment, a compliance workflow with your approval chain: these are the cases where a generic product forces staff into spreadsheets on the side.",
+      "Our job is to find the smallest version that removes the biggest pain, ship it, and grow it from real use. That means interviewing the people who will use it, reading the spreadsheets they keep today, and listing every system it must talk to before estimating anything. The first release is often one workflow done properly, such as quote to invoice, rather than every module at once.",
+      "If you are considering software development outsourcing for the first time, the risks are real: unclear scope, slow feedback and code you cannot maintain. We address each one with a written scope, weekly demos on staging, CI/CD from week one, and handover documentation written for the developers you hire later.",
+      "Custom software pays off when your process is the advantage, or when workarounds around a packaged tool cost more than a build. Without a defined scope, projects drift and the first release arrives late and without the approval step that finance needs. We start with discovery, then build in milestones with weekly demos on staging: roles, workflows, reports and integrations with your ERP or accounting tool. You own the repositories, cloud accounts and IP from the first commit."
+    ],
+    "callout": {
+      "title": "Workarounds costing more than a build?",
+      "text": "Book a call and list the spreadsheets your operations run on.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How a Custom Build Runs Week to Week",
+    "steps": [
+      {
+        "title": "Plan the week",
+        "text": "Monday, we agree which stories ship by Friday and flag anything blocked on your side."
+      },
+      {
+        "title": "Build on staging",
+        "text": "Every merged change deploys to a staging environment you can open at any time."
+      },
+      {
+        "title": "Demo and decide",
+        "text": "A weekly demo shows working software. You approve, adjust or reprioritize the next week."
+      },
+      {
+        "title": "Release",
+        "text": "Approved work goes to production through the same pipeline, with a changelog you can share."
+      }
+    ],
+    "banner": {
+      "text": "Describe the process you want to fix. We will tell you whether custom software is the right answer.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Custom Software Development Services We Deliver",
+    "items": [
+      {
+        "title": "Custom Software Development Cost Estimates You Can Plan Around",
+        "text": "Discovery ends with a fixed estimate tied to milestones, not an hourly guess. When scope changes, we price the change before doing it."
+      },
+      {
+        "title": "Custom Software Development Process With Weekly Demos",
+        "text": "Discovery, design, build, test and release run in weekly increments on staging. You see progress as working screens, not status reports."
+      },
+      {
+        "title": "Custom Software Development for Startups With a Validated Idea",
+        "text": "When a founder has paying interest but no product, we build the first production version on a stack a future in-house team can take over."
+      },
+      {
+        "title": "Workflow and Operations Systems",
+        "text": "Quoting, scheduling, inspections, approvals and job costing built around your rules. Data entry happens once and flows to every report."
+      },
+      {
+        "title": "Integrations With the Tools You Already Use",
+        "text": "Accounting, CRM, ERP, payment and messaging systems connected through their APIs, with retries and logs so failures are visible."
+      },
+      {
+        "title": "AI Features Inside Your Software",
+        "text": "Document extraction, drafting and search built into the workflow, with approval gates where a person confirms important changes before they are saved."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Off-the-Shelf Software Gets Wrong About Your Process",
+    "items": [
+      {
+        "title": "Same lead from start to finish",
+        "text": "The engineer who runs discovery leads the build, so context is not lost in a handoff."
+      },
+      {
+        "title": "Staging from week one",
+        "text": "You can click through real software after the first sprint, not after months."
+      },
+      {
+        "title": "Readable code",
+        "text": "Typed code, tests on business rules and a README a new developer can follow on day one."
+      },
+      {
+        "title": "Honest build-or-buy advice",
+        "text": "If a SaaS product covers most of your need, we will say so and help you configure it instead."
+      },
+      {
+        "title": "Support after launch",
+        "text": "Bug fixes, small changes and dependency updates continue under a maintenance plan."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Interviews, process mapping, data review and a list of integrations.",
+      "deliverable": "Scope, architecture and a fixed estimate"
+    },
+    {
+      "title": "Design",
+      "text": "Wireframes and clickable flows for the screens people will use most.",
+      "deliverable": "Approved prototype and data model"
+    },
+    {
+      "title": "Build",
+      "text": "Weekly increments on staging with CI/CD, code review and automated tests.",
+      "deliverable": "Working software demoed every week"
+    },
+    {
+      "title": "Test and migrate",
+      "text": "User acceptance testing with your team and migration of existing data.",
+      "deliverable": "Signed-off release candidate and migrated data"
+    },
+    {
+      "title": "Launch and support",
+      "text": "Production release, monitoring and a support period for fixes and small changes.",
+      "deliverable": "Live system, runbooks and handover documents"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Docker"
+    },
+    {
+      "name": "GitHub Actions"
+    },
+    {
+      "name": "React Native"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "B2B SaaS",
+    "Professional Services",
+    "Logistics"
+  ],
+  "pricing": {
+    "title": "What Shapes the Price of Custom Software",
+    "range": "",
+    "intro": "Every number we quote comes after discovery, because the same feature list can hide very different amounts of work.",
+    "paragraphs": [
+      "A 2 or 4 week discovery workshop ends with scope, architecture and a fixed estimate. The discovery fee is credited to the build if you go ahead. If you would rather add capacity to your own team, dedicated developers start from $23 per hour with no minimum commitment."
+    ],
+    "factors": [
+      {
+        "title": "Number of user roles",
+        "text": "Each role brings its own screens, permissions and test cases."
+      },
+      {
+        "title": "Integrations",
+        "text": "Older systems without clean APIs take longer to connect than modern ones."
+      },
+      {
+        "title": "Data migration",
+        "text": "Cleaning and importing years of spreadsheets or legacy records is often underestimated."
+      },
+      {
+        "title": "Business rules",
+        "text": "Pricing, approval and scheduling logic with many exceptions needs careful testing."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Fixed-scope build",
+      "text": "A defined scope, milestones and a fixed price agreed after discovery.",
+      "bestFor": "New systems with a clear goal",
+      "featured": true
+    },
+    {
+      "title": "Discovery workshop",
+      "text": "2 or 4 weeks ending with scope, architecture and a fixed estimate, with the fee credited to the build.",
+      "bestFor": "Ideas that need shaping before a budget is set",
+      "featured": false
+    },
+    {
+      "title": "Dedicated developers",
+      "text": "Engineers who join your team from $23 per hour, with no minimum commitment and a free replacement guarantee.",
+      "bestFor": "Teams with a product owner and an ongoing backlog",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is custom software better than buying a SaaS product?",
+      "a": "When your process is a competitive advantage, or when staff spend hours working around the product you bought. If a SaaS tool covers most of your needs, configuring it is usually cheaper, and we will tell you so."
+    },
+    {
+      "q": "How do you keep a fixed-price project from going over budget?",
+      "a": "Scope is written down after discovery and every change is priced before work starts. Weekly demos catch misunderstandings while they are still cheap to fix."
+    },
+    {
+      "q": "Can you take over software another team started?",
+      "a": "Yes. We begin with a code and infrastructure review, list the risks, and agree what to fix before adding features."
+    },
+    {
+      "q": "What happens after launch?",
+      "a": "We stay on for a support period, then move to a maintenance plan or hand over fully to your team with documentation and recorded walkthroughs."
+    },
+    {
+      "q": "Do you work with US and UK time zones?",
+      "a": "Yes. Our team is in India and keeps hours that overlap with US and UK working days for calls and demos."
+    },
+    {
+      "q": "Will we be locked in to you?",
+      "a": "No. You own the repositories and cloud accounts from the start, and the code uses mainstream tools any competent team can work with."
+    }
+  ],
+  "relatedSlugs": [
+    "discovery-workshop",
+    "web-application-development",
+    "product-discovery-prototyping",
+    "mvp-development"
+  ],
+  "finalCta": {
+    "title": "Tell Us the Process You Want to Fix",
+    "text": "We will map it, tell you whether custom software is worth it, and come back with a fixed estimate.",
+    "bullets": [
+      "NDA signed before we look at anything",
+      "Weekly demos on staging from the first sprint",
+      "You own all code, repositories and cloud accounts"
+    ]
+  },
+  "matrix": {
+    "title": "Agency hourly billing vs fixed-price custom software",
+    "intro": "The common agency model bills by the hour; this compares it with fixed-scope delivery.",
+    "columns": [
+      "On",
+      "Hourly agency",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Hours billed, total unknown until the end",
+        "Fixed price per milestone agreed after discovery"
+      ],
+      [
+        "Scope changes",
+        "Quietly add hours",
+        "Written change request with price before work"
+      ],
+      [
+        "Visibility",
+        "Monthly report",
+        "Weekly demo on staging, CI/CD from week one"
+      ],
+      [
+        "Roles and reports",
+        "Added late as extras",
+        "Scoped up front with your finance and ops teams"
+      ],
+      [
+        "Support",
+        "Ends at handover",
+        "Post-launch support and maintenance available"
+      ],
+      [
+        "Ownership",
+        "Code held until final payment",
+        "Repos, cloud accounts and IP yours from day one"
+      ]
+    ]
+  }
+}
