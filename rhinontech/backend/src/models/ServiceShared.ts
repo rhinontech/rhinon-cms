@@ -32,7 +32,7 @@ ServiceSettings.init(
     defaultHow: { type: DataTypes.JSONB, allowNull: false, defaultValue: [] },
     defaultAfterLaunch: { type: DataTypes.JSONB, allowNull: false, defaultValue: { watch: [], ship: [] } },
     offices: { type: DataTypes.JSONB, allowNull: false, defaultValue: [] },
-    contact: { type: DataTypes.JSONB, allowNull: false, defaultValue: { email: "hello@rhinonlabs.com", phone: "+91 82492 91789", whatsapp: "918249291789" } },
+    contact: { type: DataTypes.JSONB, allowNull: false, defaultValue: { email: "info@rhinonlabs.com", phone: "+91 82492 91789", whatsapp: "918249291789" } },
     blocks: { type: DataTypes.JSONB, allowNull: false, defaultValue: {} },
   },
   { sequelize, tableName: "service_settings" }

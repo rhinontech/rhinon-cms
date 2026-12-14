@@ -146,10 +146,10 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                 desk is ready to assist.
               </p>
               <a
-                href="mailto:hello@rhinonlabs.com"
+                href="mailto:info@rhinonlabs.com"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline"
               >
-                <span>hello@rhinonlabs.com</span>
+                <span>info@rhinonlabs.com</span>
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
               </a>
             </motion.div>
