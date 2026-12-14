@@ -474,3 +474,57 @@ export function HeroBackdrop({ seed, palette, image, family, concepts, backgroun
     </div>
   );
 }
+
+/**
+ * FAQ side illustration: a person thinking, the question, and the answer coming back.
+ * Line-art in the page family's colours, drawn for the dark FAQ section.
+ */
+export function FaqDoodle({ palette: p }: { palette: Palette }) {
+  const ink = "rgba(255,255,255,0.85)";
+  return (
+    <svg viewBox="0 0 320 400" className="h-auto w-full" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="faq-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor={p.a} stopOpacity="0.28" />
+          <stop offset="100%" stopColor={p.a} stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="170" cy="210" r="160" fill="url(#faq-glow)" />
+
+      {/* the question */}
+      <rect x="22" y="36" width="152" height="94" rx="24" fill={p.a} fillOpacity="0.14" stroke={p.a} strokeWidth="2.5" />
+      <path d="M84 66 C84 52 102 48 110 57 C118 66 110 75 101 79 C96 81 96 87 96 92" fill="none" stroke={p.a} strokeWidth="5" strokeLinecap="round" />
+      <circle cx="96" cy="107" r="3.8" fill={p.a} />
+      <circle cx="62" cy="162" r="9" fill={p.a} fillOpacity="0.14" stroke={p.a} strokeWidth="2.5" />
+      <circle cx="76" cy="200" r="6" fill={p.a} fillOpacity="0.14" stroke={p.a} strokeWidth="2.5" />
+      <circle cx="86" cy="230" r="3.5" fill={p.a} />
+
+      {/* the path from question to answer */}
+      <path d="M180 84 C214 76 238 94 228 116 C222 128 206 122 212 111 C218 100 238 110 238 140" fill="none" stroke={p.c} strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M229 133 L238 143 L246 131" fill="none" stroke={p.c} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+
+      {/* the answer */}
+      <path d="M150 152 H282 A18 18 0 0 1 300 170 V230 A18 18 0 0 1 282 248 H278 L290 268 L258 248 H150 A18 18 0 0 1 132 230 V170 A18 18 0 0 1 150 152 Z" fill={p.b} fillOpacity="0.12" stroke={p.b} strokeWidth="2.5" strokeLinejoin="round" />
+      <circle cx="156" cy="178" r="11" fill={p.b} />
+      <path d="M151 178 L155 182 L162 174" fill="none" stroke="#0B0F19" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M176 174 H278 M176 190 H258 M152 210 H280 M152 226 H236" stroke="rgba(255,255,255,0.4)" strokeWidth="5" strokeLinecap="round" />
+
+      {/* the person asking */}
+      <path d="M40 400 C40 362 64 342 96 342 C128 342 152 362 152 400" fill="rgba(255,255,255,0.05)" stroke={ink} strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M88 328 V342 M104 328 V342" stroke={ink} strokeWidth="2.5" strokeLinecap="round" />
+      <circle cx="96" cy="302" r="28" fill="#0B0F19" stroke={ink} strokeWidth="2.5" />
+      <path d="M68 300 C64 276 80 262 98 264 C114 264 127 274 124 293 C112 285 96 283 84 291 C78 295 72 298 68 300 Z" fill={p.c} stroke={p.c} strokeWidth="2" strokeLinejoin="round" />
+      <circle cx="88" cy="306" r="2.3" fill={ink} />
+      <circle cx="106" cy="306" r="2.3" fill={ink} />
+      <path d="M90 316 q7 5 14 0" fill="none" stroke={ink} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M132 386 C136 362 126 342 114 334" fill="none" stroke={ink} strokeWidth="2.5" strokeLinecap="round" />
+      <circle cx="111" cy="331" r="7" fill="#0B0F19" stroke={ink} strokeWidth="2.5" />
+
+      {/* sparkles */}
+      <path d="M286 98 Q288 108 298 110 Q288 112 286 122 Q284 112 274 110 Q284 108 286 98 Z" fill="none" stroke={p.c} strokeWidth="2" strokeLinejoin="round" />
+      <path d="M40 232 Q41 238 47 239 Q41 240 40 246 Q39 240 33 239 Q39 238 40 232 Z" fill={p.b} />
+      <circle cx="300" cy="300" r="3" fill={p.a} />
+      <circle cx="286" cy="318" r="2" fill={p.c} />
+    </svg>
+  );
+}
