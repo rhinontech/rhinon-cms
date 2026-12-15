@@ -3,6 +3,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Shield, Lock, Scale } from 'lucide-react';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
 
 export default function PrivacyTermsClient() {
   const sections = [
@@ -88,7 +89,7 @@ export default function PrivacyTermsClient() {
                 <div className="p-3 rounded-2xl bg-[#F2F5FC] border border-gray-200 backdrop-blur-sm">
                   {section.icon}
                 </div>
-                <h2 className="text-3xl font-semibold tracking-tight">{section.title}</h2>
+                <ScrollRevealText as="h2" text={section.title} className="text-3xl font-semibold tracking-tight" />
               </div>
 
               <div className="grid gap-12 border-l border-gray-200 pl-8 ml-6">

@@ -8,6 +8,7 @@ import {
 import { ServiceStats } from "@/components/labs/ServiceStats";
 import { ExplainerDoodle, FaqDoodle, HeroBackdrop, SectionDoodles, conceptsFor, themeFor, type HeroConcept } from "@/components/doodles/TemplateDoodles";
 import { TemplateFaqList } from "@/components/TemplateInteractiveUI";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import { ReferenceList, WorkCarousel, type WorkCard } from "@/components/labs/LabsBlocks";
 import techLogos from "@/data/techLogos.json";
 import type { SharedData } from "@/types/servicePage";
@@ -125,8 +126,8 @@ function Head({ eyebrow, title, intro, dark }: { eyebrow: string; title: string;
   return (
     <div className="max-w-3xl space-y-3">
       <Eyebrow dark={dark}>{eyebrow}</Eyebrow>
-      <h2 className="font-display text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-[-0.03em] leading-tight text-balance">{title}</h2>
-      {intro && <p className={`text-[15px] leading-7 ${dark ? "text-white/70" : "text-[#4A5670]"}`}>{intro}</p>}
+      <ScrollRevealText as="h2" text={title} accentLastWord className="font-display text-2xl sm:text-3xl lg:text-[34px] font-extrabold tracking-[-0.03em] leading-tight text-balance" />
+      {intro && <p className={`text-[15px] leading-7 ${dark ? "text-white/70" : "text-[#374151]"}`}>{intro}</p>}
     </div>
   );
 }
@@ -143,7 +144,7 @@ function Section({ id, tone, seed, family, children }: { id: string; tone: "whit
 
 function CtaButton({ href = "/schedule-call", children, light }: { href?: string; children: ReactNode; light?: boolean }) {
   return (
-    <Link href={href} className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${light ? "bg-white text-[#0B0F19] hover:bg-white/90" : "bg-[#1C2BFF] text-white hover:bg-[#1522D9]"}`}>
+    <Link href={href} className={`inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold whitespace-nowrap shrink-0 transition-colors ${light ? "bg-white text-[#0B0F19] hover:bg-white/90" : "bg-[#1C2BFF] text-white hover:bg-[#1522D9]"}`}>
       {children} <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
     </Link>
   );
@@ -154,7 +155,7 @@ function Callout({ title, text, cta }: { title: string; text?: string; cta?: str
     <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[#E3E8F2] bg-white p-6 shadow-[0_10px_30px_-20px_rgba(26,31,54,0.35)] sm:flex-row sm:items-center sm:justify-between">
       <div className="space-y-1">
         <p className="font-display text-base font-bold">{title}</p>
-        {text && <p className="text-sm text-[#4A5670]">{text}</p>}
+        {text && <p className="text-sm text-[#374151]">{text}</p>}
       </div>
       <CtaButton>{cta || "Talk to an engineer"}</CtaButton>
     </div>
@@ -206,19 +207,19 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
         <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} images={Array.isArray(s.hero.images) ? s.hero.images : undefined} concepts={blocks.heroConcepts} backgroundImage={bg} frame="max-w-7xl px-5 sm:px-8" />
         <div className="relative z-10 mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
           <div className="max-w-xl space-y-6 lg:max-w-[46%]">
-            <nav aria-label="Breadcrumb" className="text-xs text-[#4A5670]">
+            <nav aria-label="Breadcrumb" className="text-xs text-[#374151]">
               <Link href="/" className="hover:text-[#1C2BFF]">Home</Link> <span aria-hidden="true">/</span>{" "}
               <Link href={crumb.href} className="hover:text-[#1C2BFF]">{crumb.label}</Link> <span aria-hidden="true">/</span>{" "}
               <span className="text-[#0B0F19]">{s.nav}</span>
             </nav>
             <h1 className="font-display text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] text-balance sm:text-4xl lg:text-[46px]">{s.hero.title}</h1>
-            <p className="text-[15px] leading-7 text-[#4A5670] sm:text-base">{s.hero.intro}</p>
+            <p className="text-[15px] leading-7 text-[#374151] sm:text-base">{s.hero.intro}</p>
             <div className="flex flex-wrap items-center gap-4">
               <CtaButton>{s.hero.ctaLabel || "Book a 30-minute call"}</CtaButton>
-              {(s.hero.ndaNote || s.hero.auditNote) && <span className="text-xs text-[#4A5670]">{s.hero.ndaNote || s.hero.auditNote}</span>}
+              {(s.hero.ndaNote || s.hero.auditNote) && <span className="text-xs text-[#374151]">{s.hero.ndaNote || s.hero.auditNote}</span>}
             </div>
             {has(shared.trustBadges) && (
-              <p className="text-xs font-medium text-[#4A5670]">{shared.trustBadges.join("  ·  ")}</p>
+              <p className="text-xs font-medium text-[#374151]">{shared.trustBadges.join("  ·  ")}</p>
             )}
           </div>
           {has(s.hero.pillars) && (
@@ -226,7 +227,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               {(s.hero.pillars as T[]).slice(0, 3).map((p) => (
                 <div key={p.title} className="rounded-xl border border-white/70 bg-white/80 p-4 backdrop-blur-sm">
                   <p className="text-sm font-semibold">{p.title}</p>
-                  <p className="mt-1 text-xs leading-5 text-[#4A5670]">{p.text}</p>
+                  <p className="mt-1 text-xs leading-5 text-[#374151]">{p.text}</p>
                 </div>
               ))}
             </div>
@@ -242,9 +243,9 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
           <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-5 sm:px-8 md:grid-cols-5">
             {proof.map((p) => (
               <div key={p.name + p.label} className="rounded-2xl border border-[#E3E8F2] p-5">
-                <p className="text-xs font-semibold text-[#4A5670]">{p.name}</p>
+                <p className="text-xs font-semibold text-[#374151]">{p.name}</p>
                 <p className="mt-3 font-display text-2xl font-extrabold">{p.value}</p>
-                <p className="text-xs text-[#4A5670]">{p.label}</p>
+                <p className="text-xs text-[#374151]">{p.label}</p>
               </div>
             ))}
           </div>
@@ -255,12 +256,12 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {has(s.answers) && (
         <Section id="answers" tone="white" seed={s.slug} family={fam}>
           <div className="rounded-2xl border border-[#E3E8F2] border-l-4 border-l-[#1C2BFF] bg-white p-6 shadow-[0_20px_50px_-35px_rgba(26,31,54,0.4)] sm:p-10">
-            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-[28px]">{s.nav} at Rhinon Labs, in six answers.</h2>
+            <ScrollRevealText as="h2" text={`${s.nav} at Rhinon Labs, in six answers.`} accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-[28px]" />
             <dl className="mt-8 grid gap-x-10 gap-y-6 sm:grid-cols-2">
               {s.answers.map((a) => (
                 <div key={a.title}>
                   <dt className="font-display text-base font-bold">{a.title}</dt>
-                  <dd className="mt-1 text-sm leading-6 text-[#4A5670]">{a.text}</dd>
+                  <dd className="mt-1 text-sm leading-6 text-[#374151]">{a.text}</dd>
                 </div>
               ))}
             </dl>
@@ -279,7 +280,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                   )}
                   <div className="text-sm">
                     <p className="font-semibold">{founder.name}</p>
-                    <p className="text-xs text-[#4A5670]">{founder.role}</p>
+                    <p className="text-xs text-[#374151]">{founder.role}</p>
                   </div>
                 </div>
               )}
@@ -293,9 +294,9 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
         <Section id="overview" tone="mist" seed={s.slug} family={fam}>
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="max-w-3xl space-y-5 lg:col-span-8">
-              <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.overview.title}</h2>
+              <ScrollRevealText as="h2" text={s.overview.title} accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
               {s.overview.paragraphs.map((t, i) => (
-                <p key={i} className={`text-[15px] leading-7 ${i === 0 ? "font-medium text-[#0B0F19]" : "text-[#4A5670]"}`}>{t}</p>
+                <p key={i} className={`text-[15px] leading-7 ${i === 0 ? "font-medium text-[#0B0F19]" : "text-[#374151]"}`}>{t}</p>
               ))}
             </div>
             <div className="hidden lg:col-span-4 lg:block">
@@ -315,7 +316,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <div key={o.title} className="rounded-2xl border border-[#E3E8F2] bg-white p-6 transition-shadow hover:shadow-[0_20px_40px_-28px_rgba(26,31,54,0.45)]">
                 <span className="grid h-9 w-9 place-items-center rounded-lg text-sm font-bold text-white" style={{ background: BLUE }}>{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-4 font-display text-lg font-bold leading-snug">{o.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#4A5670]">{o.text}</p>
+                <p className="mt-2 text-sm leading-6 text-[#374151]">{o.text}</p>
               </div>
             ))}
           </div>
@@ -400,9 +401,9 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <div key={p.title} className="flex flex-col rounded-2xl border border-[#E3E8F2] bg-white p-5">
                 <span className="grid h-7 w-7 place-items-center rounded-full bg-[#1C2BFF] text-[11px] font-bold text-white">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-4 font-display text-lg font-bold">{p.title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-6 text-[#4A5670]">{p.text}</p>
+                <p className="mt-2 flex-1 text-sm leading-6 text-[#374151]">{p.text}</p>
                 {p.deliverable && (
-                  <p className="mt-4 border-t border-[#E3E8F2] pt-3 text-xs text-[#4A5670]">You get<br /><b className="text-[#0B0F19]">{p.deliverable}</b></p>
+                  <p className="mt-4 border-t border-[#E3E8F2] pt-3 text-xs text-[#374151]">You get<br /><b className="text-[#0B0F19]">{p.deliverable}</b></p>
                 )}
               </div>
             ))}
@@ -415,7 +416,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
         <Section id="tech" tone="white" seed={s.slug} family={fam}>
           <div className="mx-auto max-w-3xl space-y-3 text-center">
             <Eyebrow>Technology</Eyebrow>
-            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">The tools we work with.</h2>
+            <ScrollRevealText as="h2" text="The tools we work with." accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
           </div>
           <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-3">
             {s.tech.map((t, i) => {
@@ -465,8 +466,8 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             <table className="w-full min-w-[640px] border-separate border-spacing-0 text-sm">
               <thead>
                 <tr>
-                  <th className="w-[22%] p-3 text-left text-xs font-semibold text-[#4A5670]">{s.matrix.columns?.[0] ?? "On"}</th>
-                  <th className="w-[36%] p-3 text-left text-xs font-semibold text-[#4A5670]">{s.matrix.columns?.[1] ?? "The usual way"}</th>
+                  <th className="w-[22%] p-3 text-left text-xs font-semibold text-[#374151]">{s.matrix.columns?.[0] ?? "On"}</th>
+                  <th className="w-[36%] p-3 text-left text-xs font-semibold text-[#374151]">{s.matrix.columns?.[1] ?? "The usual way"}</th>
                   <th className="w-[42%] rounded-t-xl bg-[#1C2BFF] p-3 text-left text-xs font-semibold text-white">{s.matrix.columns?.[2] ?? "Rhinon Labs"}</th>
                 </tr>
               </thead>
@@ -474,7 +475,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                 {s.matrix.rows.map((r, i) => (
                   <tr key={i}>
                     <td className="border-t border-[#E3E8F2] p-3 font-display font-bold">{r[0]}</td>
-                    <td className="border-t border-[#E3E8F2] p-3 text-[#4A5670]"><X className="mr-2 inline h-3.5 w-3.5 text-[#E5484D]" aria-hidden="true" />{r[1]}</td>
+                    <td className="border-t border-[#E3E8F2] p-3 text-[#374151]"><X className="mr-2 inline h-3.5 w-3.5 text-[#E5484D]" aria-hidden="true" />{r[1]}</td>
                     <td className={`border-x border-t border-[#1C2BFF]/25 bg-[#F3F5FF] p-3 ${i === s.matrix!.rows.length - 1 ? "rounded-b-xl border-b" : ""}`}><Check className="mr-2 inline h-3.5 w-3.5 text-[#1C2BFF]" aria-hidden="true" />{r[2]}</td>
                   </tr>
                 ))}
@@ -490,13 +491,13 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
           <Head eyebrow="Rules and standards" title={s.rules.title} intro={s.rules.intro} />
           <div className="overflow-x-auto rounded-2xl border border-[#E3E8F2] bg-white">
             <table className="w-full min-w-[640px] text-sm">
-              <thead className="bg-[#F5F7FC] text-left text-xs text-[#4A5670]">
+              <thead className="bg-[#F5F7FC] text-left text-xs text-[#374151]">
                 <tr><th className="p-4">Rule</th><th className="p-4">What it asks for</th><th className="p-4">What we build</th></tr>
               </thead>
               <tbody>
                 {s.rules.rows.map((r) => (
                   <tr key={r.rule} className="border-t border-[#E3E8F2] align-top">
-                    <td className="p-4 font-semibold">{r.rule}</td><td className="p-4 text-[#4A5670]">{r.requirement}</td><td className="p-4 text-[#4A5670]">{r.whatWeBuild}</td>
+                    <td className="p-4 font-semibold">{r.rule}</td><td className="p-4 text-[#374151]">{r.requirement}</td><td className="p-4 text-[#374151]">{r.whatWeBuild}</td>
                   </tr>
                 ))}
               </tbody>
@@ -511,14 +512,14 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
           <div className="grid gap-10 lg:grid-cols-[1.5fr_1fr]">
             <div className="space-y-4">
               <Eyebrow>Pricing</Eyebrow>
-              <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.pricing.title}</h2>
+              <ScrollRevealText as="h2" text={s.pricing.title} accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
               {s.pricing.range && <p className="font-display text-lg font-bold text-[#1C2BFF]">{s.pricing.range}</p>}
               {s.pricing.intro && <p className="text-[15px] font-medium leading-7">{s.pricing.intro}</p>}
-              {(s.pricing.paragraphs ?? []).map((t, i) => <p key={i} className="text-[15px] leading-7 text-[#4A5670]">{t}</p>)}
+              {(s.pricing.paragraphs ?? []).map((t, i) => <p key={i} className="text-[15px] leading-7 text-[#374151]">{t}</p>)}
             </div>
             <div className="self-start rounded-2xl border-l-4 border-[#1C2BFF] bg-white p-6 shadow-[0_20px_50px_-35px_rgba(26,31,54,0.45)]">
               <p className="font-display text-lg font-bold">Need an exact figure?</p>
-              <p className="mt-2 text-sm leading-6 text-[#4A5670]">A 30-minute call with an engineer, then a written scope, one fixed price and a release date.</p>
+              <p className="mt-2 text-sm leading-6 text-[#374151]">A 30-minute call with an engineer, then a written scope, one fixed price and a release date.</p>
               <div className="mt-5 flex flex-col gap-2">
                 <CtaButton>Get my fixed-price quote</CtaButton>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full border border-[#E3E8F2] px-5 py-2.5 text-center text-sm font-semibold text-[#128C4A]">Chat on WhatsApp</a>
@@ -530,7 +531,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               {s.pricing.factors.map((f) => (
                 <div key={f.title} className="border-b border-[#E3E8F2] pb-5">
                   <p className="font-display text-base font-bold">{f.title}</p>
-                  <p className="mt-1 text-sm leading-6 text-[#4A5670]">{f.text}</p>
+                  <p className="mt-1 text-sm leading-6 text-[#374151]">{f.text}</p>
                 </div>
               ))}
             </div>
@@ -546,7 +547,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             <div key={m.title} className={`relative flex flex-col rounded-2xl p-6 ${m.featured ? "border-2 border-[#1C2BFF] shadow-[0_24px_50px_-30px_rgba(28,43,255,0.55)]" : "border border-[#E3E8F2]"}`}>
               {m.featured && <span className="absolute -top-3 left-6 rounded-full bg-[#1C2BFF] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-white">Most chosen</span>}
               <h3 className="font-display text-xl font-bold">{m.title}</h3>
-              <p className="mt-2 flex-1 text-sm leading-6 text-[#4A5670]">{m.text}</p>
+              <p className="mt-2 flex-1 text-sm leading-6 text-[#374151]">{m.text}</p>
               <p className="mt-5 text-[10px] font-semibold uppercase tracking-wider text-[#1C2BFF]">Best for</p>
               <p className="mt-1 text-sm font-semibold">{m.bestFor}</p>
               <div className="mt-5">
@@ -561,11 +562,11 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {has(s.faqs) && (
         <Section id="faqs" tone="dark" seed={s.slug} family={fam}>
           <Head dark eyebrow="FAQs" title="Frequently asked questions." />
-          <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
+          <div className="grid gap-12 lg:grid-cols-12 lg:gap-20">
             <div className="lg:col-span-8"><TemplateFaqList items={s.faqs} dark /></div>
-            <aside className="hidden self-start lg:col-span-4 lg:block" aria-label="Ask your own question">
+            <aside className="hidden self-start lg:col-span-4 lg:block lg:-mt-8 lg:pl-6" aria-label="Ask your own question">
               <FaqDoodle palette={themeFor(fam)} />
-              <div className="mt-6 space-y-3">
+              <div className="mt-2 space-y-3">
                 <p className="font-display text-lg font-bold">Question not on the list?</p>
                 <p className="text-sm leading-relaxed text-white/60">Bring it to a 30-minute call and get a straight answer.</p>
                 <CtaButton light>Ask your question</CtaButton>
@@ -579,8 +580,8 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       <section className="bg-[#F5F7FC] py-16">
         <div className="mx-auto grid max-w-6xl gap-8 px-5 sm:px-8 lg:grid-cols-[1.3fr_1fr]">
           <div className="space-y-4">
-            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.finalCta?.title || `Start your ${s.nav} project.`}</h2>
-            {s.finalCta?.text && <p className="text-[15px] leading-7 text-[#4A5670]">{s.finalCta.text}</p>}
+            <ScrollRevealText as="h2" text={s.finalCta?.title || `Start your ${s.nav} project.`} accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
+            {s.finalCta?.text && <p className="text-[15px] leading-7 text-[#374151]">{s.finalCta.text}</p>}
             {has(s.finalCta?.bullets) && (
               <ul className="space-y-2">
                 {s.finalCta!.bullets!.map((b) => (
@@ -595,7 +596,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               {visibleOffices(shared.offices).map((o) => (
                 <div key={o.city} className="rounded-xl border border-[#E3E8F2] bg-white p-4 text-sm">
                   <p className="font-semibold">{o.city}</p>
-                  <p className="text-xs text-[#4A5670]">{o.address}</p>
+                  <p className="text-xs text-[#374151]">{o.address}</p>
                   <p className="mt-1 text-xs text-[#1C2BFF]">{o.phone} · {o.email}</p>
                 </div>
               ))}

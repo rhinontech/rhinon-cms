@@ -6,6 +6,7 @@ import { ArrowRight, Calculator, ListChecks } from "lucide-react";
 import { SCHEMA_IDS } from "@/lib/site";
 import { SpotlightCard } from "@/components/ui/spotlight-card";
 import { ToolFaqAccordion } from "@/components/Tools/ToolFaqAccordion";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
 
@@ -83,7 +84,7 @@ export default function ToolsPage() {
             <span className="w-2 h-2 rounded-full bg-[#1C2BFF]" />
             <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tools</span>
           </div>
-          <h1 className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-[#0B0F19] mb-6">{keywordPages["/tools"].heading}</h1>
+          <ScrollRevealText as="h1" text={keywordPages["/tools"].heading} className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-[#0B0F19] mb-6" />
           <p className="text-[#4A5670] text-center sm:text-lg max-w-2xl bg-white/65 backdrop-blur-[2px] rounded-xl px-4 py-1">
             Free calculators and generators to help you automate operations, measure ROI, and make faster decisions — no login required.
           </p>

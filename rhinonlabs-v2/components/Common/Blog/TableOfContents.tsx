@@ -58,16 +58,16 @@ export function TableOfContents({
                   window.history.pushState(null, "", `#${item.id}`);
                 }
               }}
-              className={`group flex items-start gap-2.5 text-sm leading-snug transition-colors ${
+              className={`group flex items-start gap-2.5 rounded-lg px-2.5 py-1.5 text-sm leading-snug transition-colors ${
                 activeId === item.id
-                  ? "font-[500] text-foreground"
-                  : " text-[#4A5670] hover:text-foreground"
+                  ? "bg-[#EEF3FF] font-semibold text-[#1C2BFF]"
+                  : "text-[#1F2937] hover:bg-[#EEF3FF] hover:text-[#1C2BFF]"
               }`}
             >
               <ChevronRight
                 size={14}
                 className={`mt-0.5 shrink-0 transition-colors ${
-                  activeId === item.id ? "text-foreground" : "text-[#4A5670]/60 group-hover:text-foreground"
+                  activeId === item.id ? "text-[#1C2BFF]" : "text-[#4A5670]/70 group-hover:text-[#1C2BFF]"
                 }`}
               />
               {item.text}

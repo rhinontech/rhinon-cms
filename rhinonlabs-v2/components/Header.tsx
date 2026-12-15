@@ -90,11 +90,11 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             {leadingMenus.map((menu) => {
               const isOpen = activeMenu === menu.id;
               return (
-                <button
+                <Link
                   key={menu.id}
-                  type="button"
+                  href={menu.viewAllHref}
                   onMouseEnter={() => handleMouseEnter(menu.id)}
-                  onClick={() => setActiveMenu(isOpen ? null : menu.id)}
+                  onClick={() => setActiveMenu(null)}
                   aria-expanded={isOpen}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                     isOpen
@@ -109,7 +109,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                     }`}
                     aria-hidden="true"
                   />
-                </button>
+                </Link>
               );
             })}
 

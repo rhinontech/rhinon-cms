@@ -1,4 +1,5 @@
 import { HeroBackdrop, SectionDoodles, sectionTint, themeFor } from "@/components/doodles/TemplateDoodles";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import type { ReactNode } from "react";
 import { inAnswers } from '@/lib/utils';
 import Link from "next/link";
@@ -23,7 +24,7 @@ const CAT: Record<string, string> = { solutions: "Solutions", healthcare: "Healt
 
 const pal = (d: boolean) => ({
   h: d ? "text-white" : "text-[#0B0F19]",
-  p: d ? "text-[#A3B8CC]" : "text-[#4A5670]",
+  p: d ? "text-[#A3B8CC]" : "text-[#0B0F19]",
   ac: d ? "text-[#8FA6FF]" : "text-[#1C2BFF]",
   ghost: d ? "border-[#2A3555] text-white hover:bg-white/5" : "border-[#CBD5E1] text-[#0B0F19] hover:bg-[#F2F5FC]",
   tint: d ? "bg-[#0F1626]/90 border-[#1F2A44]" : "bg-white/88 backdrop-blur-md border-[#E3E8F2]",
@@ -617,16 +618,19 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#1C2BFF]">
                 Home · {CAT[s.category] ?? "Solutions"} · {s.nav}
               </p>
-              <h1 className="mt-4 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-[48px] text-[#0B0F19] text-balance">
-                {s.hero.title}
-              </h1>
-              <p className="mt-5 max-w-xl text-lg leading-8 text-[#4A5670]">{s.hero.intro}</p>
+              <ScrollRevealText
+                as="h1"
+                text={s.hero.title}
+                accentLastWord
+                className="mt-4 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-[48px] text-[#0B0F19] text-balance"
+              />
+              <p className="mt-5 max-w-xl text-lg leading-8 text-[#0B0F19]">{s.hero.intro}</p>
               {items(s.hero.badges).length > 0 && (
                 <div className="mt-6 flex flex-wrap gap-6 tabular-nums">
                   {items(s.hero.badges).map((b) => (
                     <div key={b.label} className="text-sm text-[#0B0F19]">
                       <b className="text-[#1C2BFF] font-bold">{b.value}</b>{" "}
-                      <span className="text-[#4A5670]">{b.label}</span>
+                      <span className="text-[#0B0F19]">{b.label}</span>
                     </div>
                   ))}
                 </div>
@@ -636,7 +640,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
                   {s.hero.ctaLabel} <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </Btn>
               </div>
-              {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#4A5670]">{s.hero.auditNote}</p>}
+              {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#0B0F19]">{s.hero.auditNote}</p>}
             </div>
           </div>
 
@@ -645,7 +649,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               {items(s.hero.pillars).map((p) => (
                 <TemplateSpotlightCard key={p.title} className="p-5">
                   <b className="font-display text-[#0B0F19] block">{p.title}</b>
-                  <p className="mt-1.5 text-sm text-[#4A5670] leading-relaxed">{p.text}</p>
+                  <p className="mt-1.5 text-sm text-[#0B0F19] leading-relaxed">{p.text}</p>
                 </TemplateSpotlightCard>
               ))}
             </div>
@@ -658,9 +662,9 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
             {items(s.proof).map((x) => (
               <div key={x.name}>
-                <div className="text-sm text-[#4A5670]">{x.name}</div>
+                <div className="text-sm text-[#0B0F19]">{x.name}</div>
                 <b className="font-display text-3xl text-[#1C2BFF]">{x.value}</b>
-                <div className="text-xs text-[#4A5670]">{x.label}</div>
+                <div className="text-xs text-[#0B0F19]">{x.label}</div>
               </div>
             ))}
           </div>
@@ -682,9 +686,12 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}
                 </span>
               )}
-              <h2 className={`mt-3 max-w-3xl font-display text-2xl font-extrabold leading-tight tracking-[-0.03em] sm:text-3xl lg:text-[36px] text-balance ${pal(d).h}`}>
-                {x.title}
-              </h2>
+              <ScrollRevealText
+                as="h2"
+                text={x.title}
+                accentLastWord
+                className={`mt-3 max-w-3xl font-display text-2xl font-extrabold leading-tight tracking-[-0.03em] sm:text-3xl lg:text-[36px] text-balance ${pal(d).h}`}
+              />
               {x.intro && <p className={`mt-3 max-w-3xl leading-relaxed ${pal(d).p}`}>{x.intro}</p>}
               <div className="mt-8">{x.body(d)}</div>
             </div>

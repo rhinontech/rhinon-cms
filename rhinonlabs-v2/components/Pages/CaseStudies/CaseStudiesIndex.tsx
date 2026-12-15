@@ -8,6 +8,8 @@ import { motion, Variants } from "framer-motion";
 import type { CaseStudy } from "@/lib/api";
 import { Button } from "@/components/ui/button";
 import SchedulerModal from "@/components/CTA/SchedulerModal";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
 const FALLBACK_COVER = "/images/background/q3lzdr4u88731.jpg";
 
@@ -68,24 +70,15 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
           variants={staggerContainer}
           className="flex flex-col items-center text-center mb-16 px-6 max-w-3xl"
         >
-          <motion.div
-            variants={fadeUpVariant}
-            className="mb-8 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md"
-          >
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-            <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">
-              Rhinon Labs Work
-            </span>
+          <motion.div variants={fadeUpVariant} className="mb-8">
+            <EyebrowPill>Rhinon Labs Work</EyebrowPill>
           </motion.div>
-          <motion.h1
-            variants={fadeUpVariant}
-            className="font-display text-[42px] sm:text-5xl md:text-7xl font-extrabold leading-[1.06] tracking-[-0.04em] text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6 py-2"
-          >
-            Selected{" "}
-            <span className="font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
-              Works
-            </span>
-          </motion.h1>
+          <ScrollRevealText
+            as="h1"
+            text="Selected Works"
+            accentLastWord
+            className="font-display text-[42px] sm:text-5xl md:text-7xl font-extrabold leading-[1.04] tracking-[-0.04em] text-[#0B0F19] mb-6 py-2"
+          />
           <motion.p variants={fadeUpVariant} className="text-[#0B0F19]/85 sm:text-lg max-w-2xl mx-auto mb-5 px-4 leading-relaxed">
             Mission-critical digital platforms for forward-thinking enterprises — scalable, high-performance tools
             that drive business growth.
@@ -139,7 +132,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                   <Link
                     key={cs.id}
                     href={`/case-studies/${cs.slug}`}
-                    className="group flex flex-col rounded-[20px] border border-gray-200 bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-gray-300 transition-all duration-300"
+                    className="group flex flex-col rounded-[20px] border border-[#E3E8F2] bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
                   >
                     <div className="aspect-[21/9] overflow-hidden relative bg-[#F2F5FC]">
                       <Image
@@ -163,7 +156,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                       )}
                     </div>
                     <div className="p-6 flex flex-col flex-grow">
-                      <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#0B0F19] transition-colors leading-tight">
+                      <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] transition-colors leading-tight">
                         {cs.title}
                       </h3>
                       <p className="text-[#4A5670] text-sm line-clamp-2 mb-4 leading-relaxed">{cs.description}</p>
@@ -173,7 +166,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                           {cs.client && <p className="text-[10px] font-bold text-[#0B0F19] uppercase tracking-wider">{cs.client}</p>}
                           {cs.timeline && <p className="text-[9px] text-[#4A5670] uppercase tracking-wider">{cs.timeline}</p>}
                         </div>
-                        <div className="w-9 h-9 rounded-full bg-[#F2F5FC] flex items-center justify-center group-hover:bg-white group-hover:text-black transition-all">
+                        <div className="w-9 h-9 rounded-full bg-[#F2F5FC] flex items-center justify-center group-hover:bg-[#1C2BFF] group-hover:text-white transition-all">
                           <ArrowRight size={16} />
                         </div>
                       </div>
@@ -212,7 +205,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                   <Link
                     key={cs.id}
                     href={`/case-studies/${cs.slug}`}
-                    className="group flex flex-col rounded-[16px] border border-gray-200 bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-gray-300 transition-all duration-300"
+                    className="group flex flex-col rounded-[16px] border border-[#E3E8F2] bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
                   >
                     <div className="aspect-[16/10] overflow-hidden relative bg-[#F2F5FC]">
                       <Image
@@ -233,7 +226,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                           {cs.category || cs.industry}
                         </span>
                       )}
-                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#0B0F19] transition-colors leading-tight">
+                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] transition-colors leading-tight">
                         {cs.title}
                       </h3>
                       <p className="text-sm text-[#6B7891] line-clamp-2 mb-4 leading-relaxed">{cs.description}</p>

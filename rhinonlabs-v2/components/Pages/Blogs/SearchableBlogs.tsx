@@ -10,6 +10,8 @@ import { motion, Variants } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import dynamic from "next/dynamic";
 import { getDynamicCategories } from "@/lib/blog-categories";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
 const SchedulerModal = dynamic(() => import("@/components/CTA/SchedulerModal"));
 
@@ -115,21 +117,15 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
           variants={staggerContainer}
           className="flex flex-col items-center text-center mb-16 px-6 max-w-3xl"
         >
-          <motion.div
-            variants={fadeUpVariant}
-            className="mb-8 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md"
-          >
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-            <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">
-              Rhinon Labs Insights
-            </span>
+          <motion.div variants={fadeUpVariant} className="mb-8">
+            <EyebrowPill>Rhinon Labs Insights</EyebrowPill>
           </motion.div>
-          <motion.h1
-            variants={fadeUpVariant}
-            className="font-display text-[42px] sm:text-5xl md:text-7xl font-extrabold leading-[1.06] tracking-[-0.04em] text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6 py-2"
-          >
-            The <span className="font-display font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Founder's</span> Journal
-          </motion.h1>
+          <ScrollRevealText
+            as="h1"
+            text="The Founder's Journal"
+            accentLastWord
+            className="font-display text-[42px] sm:text-5xl md:text-7xl font-extrabold leading-[1.04] tracking-[-0.04em] text-[#0B0F19] mb-6 py-2"
+          />
           <motion.p
             variants={fadeUpVariant}
             className="text-[#4A5670] sm:text-lg max-w-2xl mx-auto mb-8 px-4"
@@ -166,15 +162,18 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
         {/* Recent Articles Section (Only visible when no search query is active) */}
         {!searchQuery && recentBlogs.length > 0 && (
           <div className="w-full max-w-[1200px] mx-auto px-6 mb-20 relative z-10">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19] mb-8 border-b border-gray-200 pb-4">
-              Recent Articles
-            </h2>
+            <ScrollRevealText
+              as="h2"
+              text="Recent Articles"
+              accentLastWord
+              className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19] mb-8 border-b border-gray-200 pb-4"
+            />
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {recentBlogs.map((blog, idx) => (
                 <Link
                   key={blog.id}
                   href={`/blogs/${blog.slug}`}
-                  className="group flex flex-col rounded-[20px] border border-gray-200 bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-gray-300 transition-all duration-300"
+                  className="group flex flex-col rounded-[20px] border border-[#E3E8F2] bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
                 >
                   <div className="aspect-[21/9] overflow-hidden relative bg-[#F2F5FC]">
                     <Image
@@ -204,7 +203,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                       <div className="h-1 w-1 rounded-full bg-white/20" />
                       <span>{blog.readTime}</span>
                     </div>
-                    <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#0B0F19] transition-colors leading-tight">
+                    <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] transition-colors leading-tight">
                       {blog.title}
                     </h3>
                     <p className="text-[#4A5670] text-sm line-clamp-2 mb-4 leading-relaxed">
@@ -225,7 +224,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                           <p className="text-[9px] text-[#4A5670] uppercase tracking-wider">{blog.authorRole || "Author"}</p>
                         </div>
                       </div>
-                      <div className="w-9 h-9 rounded-full bg-[#F2F5FC] flex items-center justify-center group-hover:bg-white group-hover:text-black transition-all">
+                      <div className="w-9 h-9 rounded-full bg-[#F2F5FC] flex items-center justify-center group-hover:bg-[#1C2BFF] group-hover:text-white transition-all">
                         <ArrowRight size={16} />
                       </div>
                     </div>
@@ -263,7 +262,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                   <Link
                     key={blog.id}
                     href={`/blogs/${blog.slug}`}
-                    className="group flex flex-col rounded-[16px] border border-gray-200 bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-gray-300 transition-all duration-300"
+                    className="group flex flex-col rounded-[16px] border border-[#E3E8F2] bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
                   >
                     <div className="aspect-[16/10] overflow-hidden relative bg-[#F2F5FC]">
                       <Image
@@ -284,7 +283,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                           {blog.category}
                         </span>
                       )}
-                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#0B0F19] transition-colors leading-tight">
+                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] transition-colors leading-tight">
                         {blog.title}
                       </h3>
                       <p className="text-sm text-[#6B7891] line-clamp-2 mb-4 leading-relaxed">{blog.excerpt}</p>

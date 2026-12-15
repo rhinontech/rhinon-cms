@@ -219,21 +219,52 @@ export function SecurityAndContact({
                 <span>No obligation, and nothing to pay to find out</span>
               </li>
             </ul>
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-col items-start gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => onOpenScheduler?.()}
-                className="px-6 py-3 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-sm font-semibold text-white transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center w-full sm:w-auto min-w-[320px] px-10 py-4 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-base font-semibold text-white shadow-lg shadow-blue-900/15 transition-all cursor-pointer"
               >
                 Schedule 30-Min Call
               </button>
               <a
                 href="mailto:info@rhinonlabs.com"
-                className="text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] underline underline-offset-4"
+                className="text-sm font-medium text-[#4A5670] hover:text-[#1C2BFF] underline underline-offset-4 transition-colors"
               >
                 info@rhinonlabs.com
               </a>
             </div>
+          </div>
+          <div className="lg:col-span-7 flex items-center justify-center">
+            <svg
+              viewBox="0 0 360 240"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+              className="w-full max-w-md"
+            >
+              {/* Outer dashed orbit */}
+              <rect x="24" y="24" width="312" height="192" rx="28" stroke="#C7D4FF" strokeWidth="1.5" strokeDasharray="6 6" />
+              {/* Left chat / scope card */}
+              <rect x="44" y="52" width="136" height="92" rx="16" stroke="#1C2BFF" strokeWidth="2" />
+              <circle cx="66" cy="76" r="8" fill="#1C2BFF" fillOpacity="0.15" stroke="#1C2BFF" strokeWidth="1.8" />
+              <path d="M84 72H154M84 82H132" stroke="#0B0F19" strokeWidth="2" strokeLinecap="round" />
+              <path d="M60 106H160M60 120H136" stroke="#5B7BFF" strokeWidth="2" strokeLinecap="round" />
+              {/* Right timeline / deliverable card */}
+              <rect x="196" y="88" width="120" height="100" rx="16" stroke="#0B0F19" strokeWidth="2" />
+              <circle cx="218" cy="114" r="6" fill="#2DD4BF" />
+              <path d="M232 114H294" stroke="#0B0F19" strokeWidth="2" strokeLinecap="round" />
+              <circle cx="218" cy="138" r="6" fill="#1C2BFF" />
+              <path d="M232 138H286" stroke="#5B7BFF" strokeWidth="2" strokeLinecap="round" />
+              <circle cx="218" cy="162" r="6" fill="#8FA6FF" />
+              <path d="M232 162H276" stroke="#0B0F19" strokeWidth="2" strokeLinecap="round" />
+              {/* Connecting squiggle */}
+              <path d="M180 96C192 96 184 128 196 128" stroke="#2DD4BF" strokeWidth="2.5" strokeLinecap="round" />
+              {/* Sparkle accents */}
+              <path d="M294 48L298 58L308 62L298 66L294 76L290 66L280 62L290 58L294 48Z" fill="#1C2BFF" />
+              <circle cx="68" cy="176" r="5" fill="#2DD4BF" />
+              <circle cx="92" cy="186" r="3" fill="#5B7BFF" />
+            </svg>
           </div>
         </div>
       </section>

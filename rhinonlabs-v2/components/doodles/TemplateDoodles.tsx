@@ -446,11 +446,6 @@ function CollageCards({ cards, seed, p, isConcept, rng: r = rng(`${seed}-collage
           {(isConcept || c.name || c.what) && (
             <figcaption className="px-2 pb-1 pt-2.5 text-[13px] text-[#4A5670]">
               <span className="font-display font-bold text-[#0B0F19]">{c.name}</span> {c.what}
-              {isConcept && (
-                <span className="ml-2 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider" style={{ background: p.aL, color: INK }}>
-                  Concept
-                </span>
-              )}
             </figcaption>
           )}
         </figure>
