@@ -203,7 +203,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
     <div className="bg-white font-body text-[#0B0F19]">
       {/* ── Hero: pastel landscape + concept collage ── */}
       <section className="relative overflow-hidden border-b border-[#E3E8F2]">
-        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} concepts={blocks.heroConcepts} backgroundImage={bg} frame="max-w-7xl px-5 sm:px-8" />
+        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} images={Array.isArray(s.hero.images) ? s.hero.images : undefined} concepts={blocks.heroConcepts} backgroundImage={bg} frame="max-w-7xl px-5 sm:px-8" />
         <div className="relative z-10 mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
           <div className="max-w-xl space-y-6 lg:max-w-[46%]">
             <nav aria-label="Breadcrumb" className="text-xs text-[#4A5670]">

@@ -399,7 +399,18 @@ export function conceptsFor(family?: string, concepts?: HeroConcept[]): Concept[
   return [...CONCEPTS[key], ...Object.values(CONCEPTS).flat()].filter((c) => !seen.has(c.src) && seen.add(c.src));
 }
 
-function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: string; p: Palette; concepts?: HeroConcept[] }) {
+/** A hero image from the page's JSON (hero.images): a URL, or a URL with an optional caption. */
+export type HeroImage = string | { src: string; name?: string; caption?: string };
+
+/** The page's own hero images as collage cards, skipping blanks. No name/caption = no caption strip. */
+export function pageHeroCards(images?: HeroImage[]): Concept[] {
+  return (images ?? [])
+    .map((img) => (typeof img === "string" ? { src: img, name: "", what: "" } : { src: img?.src ?? "", name: img?.name ?? "", what: img?.caption ?? "" }))
+    .filter((c) => c.src.trim() !== "");
+}
+
+function HeroCollage({ seed, family, p, concepts, pageCards }: { seed: string; family?: string; p: Palette; concepts?: HeroConcept[]; pageCards?: Concept[] }) {
+  if (pageCards && pageCards.length >= 2) return <CollageCards cards={pageCards.slice(0, 2)} seed={seed} p={p} isConcept={false} />;
   const key = FAMILY_CONCEPTS[family ?? ""] ?? "services";
   const fromAdmin = (concepts ?? [])
     .filter((c) => c.image && (!c.families?.length || c.families.includes(key) || c.families.includes(family ?? "")))
@@ -413,6 +424,11 @@ function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: str
   const lead = score(ranked[0]) > 0 ? ranked[0] : set[Math.floor(r() * set.length)];
   const rest = set.filter((c) => c !== lead);
   const cards = [lead, rest[Math.floor(r() * rest.length)]];
+  return <CollageCards cards={cards} seed={seed} p={p} isConcept rng={r} />;
+}
+
+/** Two tilted cards. Concepts are labelled "Concept"; the page's own images are not. */
+function CollageCards({ cards, seed, p, isConcept, rng: r = rng(`${seed}-collage`) }: { cards: Concept[]; seed: string; p: Palette; isConcept: boolean; rng?: () => number }) {
   const spots = [
     { cls: "left-0 top-0 w-[74%]", rot: -3 },
     { cls: "right-0 top-[36%] w-[58%]", rot: 3 },
@@ -426,13 +442,17 @@ function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: str
           style={{ transform: `rotate(${spots[i].rot + Math.round(r() * 2 - 1)}deg)`, zIndex: i + 1 }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={c.src} alt={`${c.name} ${c.what} concept screens`} loading={i === 0 ? "eager" : "lazy"} className="aspect-[4/3] w-full rounded-2xl object-cover" />
-          <figcaption className="px-2 pb-1 pt-2.5 text-[13px] text-[#4A5670]">
-            <span className="font-display font-bold text-[#0B0F19]">{c.name}</span> {c.what}
-            <span className="ml-2 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider" style={{ background: p.aL, color: INK }}>
-              Concept
-            </span>
-          </figcaption>
+          <img src={c.src} alt={isConcept ? `${c.name} ${c.what} concept screens` : `${c.name} ${c.what}`.trim()} loading={i === 0 ? "eager" : "lazy"} className="aspect-[4/3] w-full rounded-2xl object-cover" />
+          {(isConcept || c.name || c.what) && (
+            <figcaption className="px-2 pb-1 pt-2.5 text-[13px] text-[#4A5670]">
+              <span className="font-display font-bold text-[#0B0F19]">{c.name}</span> {c.what}
+              {isConcept && (
+                <span className="ml-2 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider" style={{ background: p.aL, color: INK }}>
+                  Concept
+                </span>
+              )}
+            </figcaption>
+          )}
         </figure>
       ))}
     </div>
@@ -443,22 +463,27 @@ function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: str
  * Hero background: soft colour glow + doodles. With a hero image the image sits in a
  * framed, tilted card on the right; without one, the built-in illustration takes its place.
  */
-export function HeroBackdrop({ seed, palette, image, family, concepts, backgroundImage, frame }: {
+export function HeroBackdrop({ seed, palette, image: singleImage, images, family, concepts, backgroundImage, frame }: {
   seed: string; palette: Palette; image?: string; family?: string; concepts?: HeroConcept[]; backgroundImage?: string;
+  /** The page's own hero images (hero.images): two or more fill the collage in place of the concepts, one shows framed. */
+  images?: HeroImage[];
   /** Container classes matching the hero text (e.g. "max-w-6xl px-5 sm:px-8"), so the art lines up with it instead of the viewport edge. */
   frame?: string;
 }) {
   const [g1, g2] = palette.glow;
+  const pageCards = pageHeroCards(images);
+  // Priority: page's hero.images (2+ → collage, 1 → framed) → hero.image → built-in concept collage
+  const image = pageCards.length === 1 ? pageCards[0].src : singleImage;
   const art = (
     <div className={`absolute right-0 top-0 hidden h-[78%] w-[46%] items-center justify-center pt-10 lg:flex ${frame ? "justify-end" : "pr-6"}`}>
-      {image ? (
+      {image && pageCards.length < 2 ? (
         <div className="relative w-full max-w-[520px]">
           <div className="absolute -inset-3 rotate-3 rounded-[28px]" style={{ background: palette.aL }} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={image} alt="" className="relative aspect-[4/3] w-full -rotate-1 rounded-3xl border-[3px] border-[#1A1F36] object-cover shadow-[10px_10px_0_0_#1A1F36]" />
         </div>
       ) : (
-        <HeroCollage seed={seed} family={family} p={palette} concepts={concepts} />
+        <HeroCollage seed={seed} family={family} p={palette} concepts={concepts} pageCards={pageCards} />
       )}
     </div>
   );

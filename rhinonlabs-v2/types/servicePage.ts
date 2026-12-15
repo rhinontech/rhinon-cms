@@ -17,6 +17,7 @@ export type ServicePageData = {
     intro: string;
     ctaLabel: string;
     image?: string;                   // empty => built-in dashboard mockup
+    images?: (string | { src: string; name?: string; caption?: string })[];  // 2+ => replace the concept collage, 1 => shown like image
     ndaNote?: string;
     badges?: { value: string; label: string }[];   // "4.9" "on Clutch"
     pillars?: Titled[];                                // exactly 3 recommended

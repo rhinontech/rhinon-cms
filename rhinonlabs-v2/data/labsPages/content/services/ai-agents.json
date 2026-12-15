@@ -14,6 +14,10 @@
     "intro": "An agent is useful when it can finish a task, not just answer a question. Our agents look up records, call your APIs and draft the result. Then they stop for a person to approve the parts that matter. Every run is logged step by step. We measure quality against a test set before anything goes live.",
     "ctaLabel": "Map My First Agent",
     "ndaNote": "NDA signed before we look at anything.",
+    "images": [
+      { "src": "/images/photos/l_rhinonflow.jpg", "name": "Test", "caption": "hero image 2" },
+      { "src": "/images/photos/l_rhinonflow.jpg", "name": "Test", "caption": "hero image 3" }
+    ],
     "pillars": [
       {
         "title": "Tools, not just chat",
