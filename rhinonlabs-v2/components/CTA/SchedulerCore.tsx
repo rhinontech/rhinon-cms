@@ -252,7 +252,8 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
       animate={{ opacity: 1, scale: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.95, y: 15 }}
       transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-      className="bg-white border border-gray-200 rounded-3xl w-full max-w-6xl shadow-2xl relative flex flex-col md:flex-row text-[#0B0F19] font-body md:min-h-[620px]"
+      // overflow-hidden clips the tinted left column to the card's rounded corners
+      className="bg-white border border-gray-200 rounded-3xl overflow-hidden w-full max-w-6xl shadow-2xl relative flex flex-col md:flex-row text-[#0B0F19] font-body md:min-h-[620px]"
     >
       {/* Left Column: Event Metadata Info */}
       <div className="w-full md:w-[30%] bg-[#F2F5FC] p-5 md:p-8 border-b md:border-b-0 md:border-r border-gray-200 flex flex-col justify-between select-none">

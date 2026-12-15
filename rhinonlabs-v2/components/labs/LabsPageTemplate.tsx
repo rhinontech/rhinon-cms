@@ -5,11 +5,13 @@ import {
   ArrowRight, ArrowUpRight, Check, X, Building2, HeartPulse, Landmark, ShoppingBag, Truck, GraduationCap,
   Factory, Plane, Home, Briefcase, Cpu, Store, Stethoscope, HardHat, Leaf, Users,
 } from "lucide-react";
-import { FaqDoodle, HeroBackdrop, SectionDoodles, conceptsFor, themeFor, type HeroConcept } from "@/components/doodles/TemplateDoodles";
+import { ServiceStats } from "@/components/labs/ServiceStats";
+import { ExplainerDoodle, FaqDoodle, HeroBackdrop, SectionDoodles, conceptsFor, themeFor, type HeroConcept } from "@/components/doodles/TemplateDoodles";
 import { TemplateFaqList } from "@/components/TemplateInteractiveUI";
 import { ReferenceList, WorkCarousel, type WorkCard } from "@/components/labs/LabsBlocks";
 import techLogos from "@/data/techLogos.json";
 import type { SharedData } from "@/types/servicePage";
+import { visibleOffices } from "@/lib/utils";
 
 /**
  * One template for every keyword page (services, solutions, industries, healthcare, AI,
@@ -182,7 +184,7 @@ function normalize(p: any) {
   };
 }
 
-export default function LabsPageTemplate({ page, shared, family }: { page: any; shared: SharedData; family: LabsFamily }) {
+export default function LabsPageTemplate({ page, shared, family, showStats = false }: { page: any; shared: SharedData; family: LabsFamily; showStats?: boolean }) {
   const s = normalize(page);
   const fam = family;
   const crumb = CRUMB[fam];
@@ -201,9 +203,9 @@ export default function LabsPageTemplate({ page, shared, family }: { page: any; 
     <div className="bg-white font-body text-[#0B0F19]">
       {/* ── Hero: pastel landscape + concept collage ── */}
       <section className="relative overflow-hidden border-b border-[#E3E8F2]">
-        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} concepts={blocks.heroConcepts} backgroundImage={bg} />
-        <div className="relative z-10 mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
-          <div className="max-w-xl space-y-6">
+        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} concepts={blocks.heroConcepts} backgroundImage={bg} frame="max-w-7xl px-5 sm:px-8" />
+        <div className="relative z-10 mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
+          <div className="max-w-xl space-y-6 lg:max-w-[46%]">
             <nav aria-label="Breadcrumb" className="text-xs text-[#4A5670]">
               <Link href="/" className="hover:text-[#1C2BFF]">Home</Link> <span aria-hidden="true">/</span>{" "}
               <Link href={crumb.href} className="hover:text-[#1C2BFF]">{crumb.label}</Link> <span aria-hidden="true">/</span>{" "}
@@ -231,6 +233,8 @@ export default function LabsPageTemplate({ page, shared, family }: { page: any; 
           )}
         </div>
       </section>
+
+      {showStats && <ServiceStats />}
 
       {/* ── Proof strip: real case-study numbers ── */}
       {has(proof) && (
@@ -287,11 +291,16 @@ export default function LabsPageTemplate({ page, shared, family }: { page: any; 
       {/* ── Explainer: long-form text + callout ── */}
       {s.overview && (
         <Section id="overview" tone="mist" seed={s.slug} family={fam}>
-          <div className="max-w-3xl space-y-5">
-            <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.overview.title}</h2>
-            {s.overview.paragraphs.map((t, i) => (
-              <p key={i} className={`text-[15px] leading-7 ${i === 0 ? "font-medium text-[#0B0F19]" : "text-[#4A5670]"}`}>{t}</p>
-            ))}
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+            <div className="max-w-3xl space-y-5 lg:col-span-8">
+              <h2 className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">{s.overview.title}</h2>
+              {s.overview.paragraphs.map((t, i) => (
+                <p key={i} className={`text-[15px] leading-7 ${i === 0 ? "font-medium text-[#0B0F19]" : "text-[#4A5670]"}`}>{t}</p>
+              ))}
+            </div>
+            <div className="hidden lg:col-span-4 lg:block">
+              <ExplainerDoodle palette={themeFor(fam)} />
+            </div>
           </div>
           {s.overview.callout?.title && <Callout title={s.overview.callout.title} text={s.overview.callout.text} cta={s.overview.callout.cta} />}
         </Section>
@@ -581,9 +590,9 @@ export default function LabsPageTemplate({ page, shared, family }: { page: any; 
             )}
             <CtaButton>Book a 30-minute call</CtaButton>
           </div>
-          {has(shared.offices) && (
-            <div className="grid gap-3">
-              {shared.offices.map((o) => (
+          {has(visibleOffices(shared.offices)) && (
+            <div className="grid content-center gap-3">
+              {visibleOffices(shared.offices).map((o) => (
                 <div key={o.city} className="rounded-xl border border-[#E3E8F2] bg-white p-4 text-sm">
                   <p className="font-semibold">{o.city}</p>
                   <p className="text-xs text-[#4A5670]">{o.address}</p>

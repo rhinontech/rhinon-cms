@@ -8,6 +8,14 @@ import { ResilientImage } from './ResilientImage';
 import type { MegaMenuConfig } from '@/data/navData';
 
 const FOOTER_LINKS_PER_MENU = 6;
+/** Desktop link-grid columns by column count (CMS menus + Company + Trust), so no empty column is left over. */
+const LG_COLS: Record<number, string> = {
+  2: 'lg:grid-cols-2',
+  3: 'lg:grid-cols-3',
+  4: 'lg:grid-cols-4',
+  5: 'lg:grid-cols-5',
+  6: 'lg:grid-cols-6',
+};
 
 interface FooterProps {
   /** Header menus; the CMS-driven ones (services/solutions/industries) become footer columns. */
@@ -49,28 +57,19 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
               </div>
             </div>
 
-            <div className="md:col-span-4 flex flex-col gap-1.5">
+            <div className="md:col-span-4 md:col-start-9 md:justify-self-end flex flex-col gap-1.5">
               <span className="font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
-                North America &amp; Europe
+                Office
               </span>
-              <p className="text-sm text-[#A3B8CC]">
-                Dedicated Staff-Level Engineering Pods operating across US &amp; UK timezones
-              </p>
-              <p className="text-sm font-medium text-white">San Francisco · New York · London</p>
-            </div>
-
-            <div className="md:col-span-4 flex flex-col gap-1.5">
-              <span className="font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
-                Middle East &amp; APAC
-              </span>
-              <p className="text-sm text-[#A3B8CC]">
-                AI Architecture &amp; Delivery Centers serving Enterprise Clients in 22+ Countries
-              </p>
-              <p className="text-sm font-medium text-white">Dubai · Bengaluru · Singapore</p>
+              <p className="text-sm font-medium text-white">Bengaluru</p>
+              <p className="text-sm text-[#A3B8CC]">HSR Layout, Sector 2, Bengaluru, India</p>
+              <a href="tel:+918249291789" className="text-sm text-[#5B7BFF] hover:underline">
+                +91 82492 91789
+              </a>
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 text-sm text-[#A3B8CC]">
+          <div className={`grid grid-cols-2 sm:grid-cols-3 ${LG_COLS[cmsMenus.length + 2] ?? 'lg:grid-cols-6'} gap-6 text-sm text-[#A3B8CC]`}>
             {cmsMenus.map((menu) => {
               const links = menu.columns.flatMap((col) => col.items);
               return (
@@ -159,7 +158,7 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
               <Link href="/privacy-terms" className="hover:text-white">
                 Terms and Conditions
               </Link>
-              <span>USA · UK · UAE · India</span>
+              <span>Bengaluru, India</span>
             </div>
           </div>
         </div>

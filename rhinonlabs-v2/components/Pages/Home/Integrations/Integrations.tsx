@@ -1,6 +1,6 @@
 import { Layers } from 'lucide-react';
 import {
-    siAirtable, siAnthropic, siAsana, siCalendly, siClickup, siFirebase, siGmail, siGooglecalendar,
+    siAirtable, siClaude, siAsana, siCalendly, siClickup, siFirebase, siGmail, siGooglecalendar,
     siGoogledrive, siGooglegemini, siGooglesheets, siHubspot, siIntercom, siJira, siMake, siN8n, siNotion,
     siPostgresql, siQuickbooks, siRazorpay, siShopify, siStripe, siSupabase, siTelegram, siWebflow,
     siWhatsapp, siWordpress, siXero, siZapier, siZoho, siZoom,
@@ -68,7 +68,7 @@ const GROUPS: { title: string; blurb: string; tools: { name: string; icon: Simpl
             { name: 'Make', icon: siMake },
             { name: 'n8n', icon: siN8n },
             { name: 'Gemini', icon: siGooglegemini },
-            { name: 'Claude', icon: siAnthropic },
+            { name: 'Claude', icon: siClaude },
         ],
     },
     {
