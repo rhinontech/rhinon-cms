@@ -12,3 +12,8 @@ export function inAnswers(count: number): string {
   if (count === 1) return "in one answer.";
   return `in ${COUNT_WORDS[count] ?? count} answers.`;
 }
+
+/** Offices shown on the site: only Bengaluru for now, whatever else the CMS lists. */
+export function visibleOffices<T extends { city: string }>(offices: T[] = []): T[] {
+  return offices.filter((o) => /bengaluru|bangalore/i.test(o.city));
+}

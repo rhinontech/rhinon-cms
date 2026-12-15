@@ -11,6 +11,7 @@ import {
   TESTIMONIALS,
   TestimonialItem,
 } from '../data/rhinonData';
+import { LabsDoodle } from './doodles/LabsDoodle';
 import { CountUp } from './motion/CountUp';
 import { PANEL_CONTAINER, ScrollPanel } from './motion/ScrollPanel';
 import { ScrollRevealText } from './motion/ScrollRevealText';
@@ -60,19 +61,31 @@ export function LabsAndIndustries({
       {/* RhinonLabs Labs — narrow card → full-bleed; inside, scroll steps through the products
           while the showcase stays pinned (ClickUp-style). */}
       <ScrollPanel id="labs" tone="dark">
-        <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-44 lg:min-h-[640px] flex flex-col items-start text-left`}>
-          <span className="font-label text-xs uppercase tracking-[0.18em] text-[#5B7BFF]">
-            Rhinon Labs products
-          </span>
-          <ScrollRevealText
-            text={'One product live,\nmore on the\ndrawing board'}
-            dimOpacity={0.22}
-            className="mt-5 max-w-2xl font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-[-0.04em] leading-[1.02]"
-          />
-          <p className="mt-6 max-w-xl text-[#A3B8CC] text-lg leading-relaxed">
-            FurrCircle is our own product, live on web, iOS and Android. The others are concepts we
-            are designing to show how we think about AI products. They are not in production yet.
-          </p>
+        <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-44 lg:min-h-[640px] grid grid-cols-1 lg:grid-cols-12 lg:gap-10 content-start items-center`}>
+          <div className="lg:col-span-7 flex flex-col items-start text-left">
+            <span className="font-label text-xs uppercase tracking-[0.18em] text-[#5B7BFF]">
+              Rhinon Labs products
+            </span>
+            <ScrollRevealText
+              text={'One product live,\nmore on the\ndrawing board'}
+              dimOpacity={0.22}
+              className="mt-5 max-w-2xl font-display text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-[-0.04em] leading-[1.02]"
+            />
+            <p className="mt-6 max-w-xl text-[#A3B8CC] text-lg leading-relaxed">
+              FurrCircle is our own product, live on web, iOS and Android. The others are concepts we
+              are designing to show how we think about AI products. They are not in production yet.
+            </p>
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 24, rotate: -2 }}
+            whileInView={{ opacity: 1, y: 0, rotate: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.8, ease: EASE_OUT }}
+            className="hidden lg:block lg:col-span-5 w-full max-w-120 justify-self-end"
+          >
+            <LabsDoodle />
+          </motion.div>
         </div>
 
         <ScrollConnector className="mt-12 h-24 sm:h-36" />

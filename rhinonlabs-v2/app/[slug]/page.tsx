@@ -71,7 +71,7 @@ export default async function TopLevelSlugPage({ params }: { params: Promise<{ s
   if (canonical !== `/${slug}`) permanentRedirect(canonical);
 
   if (match.type === "service") {
-    return <LabsPageTemplate page={match.data.service} shared={match.data.shared} family={match.data.service.category === "ai-ml" ? "ai-ml" : "services"} />;
+    return <LabsPageTemplate page={match.data.service} shared={match.data.shared} family={match.data.service.category === "ai-ml" ? "ai-ml" : "services"} showStats />;
   }
   if (match.type === "industry") {
     return <LabsPageTemplate page={match.data.industry} shared={match.data.shared} family="industries" />;
