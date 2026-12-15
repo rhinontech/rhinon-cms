@@ -77,7 +77,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             <ResilientImage
               src={STITCH_IMAGES.logoDark}
               alt="RhinonLabs Logo"
-              className="h-7 sm:h-8 w-auto object-contain"
+              className="h-7 sm:h-15 w-auto object-contain"
               fallbackTitle="RhinonLabs"
               fallbackSubtitle=""
             />

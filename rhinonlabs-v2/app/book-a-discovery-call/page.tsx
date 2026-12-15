@@ -39,9 +39,19 @@ export const metadata: Metadata = {
 export default function ScheduleCallPage() {
   return (
     <>
-    <div className="min-h-screen w-full flex items-center justify-center p-4 sm:p-6 md:p-8 pt-28 md:pt-32 pb-16 bg-[#0B0F19]">
-      <SchedulerCore headingLevel="h1" heading={keywordPages["/book-a-discovery-call"].heading} />
-    </div>
+    <main className="relative min-h-screen w-full overflow-hidden text-[#0B0F19] px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-20 sm:pb-28">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[520px] -z-10"
+        style={{
+          background:
+            "radial-gradient(60% 70% at 50% 0%, rgba(28, 43, 255, 0.08), transparent 70%)",
+        }}
+      />
+      <div className="mx-auto max-w-6xl">
+        <SchedulerCore headingLevel="h1" heading={keywordPages["/book-a-discovery-call"].heading} />
+      </div>
+    </main>
     <KeywordGuide path="/book-a-discovery-call" />
     </>
   );
