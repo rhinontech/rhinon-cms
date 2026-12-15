@@ -94,6 +94,7 @@ export default function HomeLanding({ heading }: { heading: string }) {
           testimonial={selectedTestimonial}
           onClose={() => setSelectedTestimonial(null)}
           onNavigateContact={handleNavigateContact}
+          onOpenScheduler={() => setSchedulerOpen(true)}
         />
 
         <SecurityPressModal

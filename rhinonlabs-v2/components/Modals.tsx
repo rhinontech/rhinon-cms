@@ -378,12 +378,14 @@ interface TestimonialModalProps {
   testimonial: TestimonialItem | null;
   onClose: () => void;
   onNavigateContact: (topic?: string, request?: string) => void;
+  onOpenScheduler?: () => void;
 }
 
 export function TestimonialModal({
   testimonial,
   onClose,
   onNavigateContact,
+  onOpenScheduler,
 }: TestimonialModalProps) {
   if (!testimonial) return null;
 
@@ -414,7 +416,8 @@ export function TestimonialModal({
             type="button"
             onClick={() => {
               onClose();
-              onNavigateContact('New product or MVP', `Inspired by ${testimonial.role} engagement.`);
+              if (onOpenScheduler) onOpenScheduler();
+              else onNavigateContact('New product or MVP', `Inspired by ${testimonial.role} engagement.`);
             }}
             className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >
