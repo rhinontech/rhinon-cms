@@ -65,7 +65,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, ease: EASE_OUT }}
-              className="gradient-ring inline-flex items-center gap-2 rounded-full px-4 py-1.5 font-label text-[10px] sm:text-[11px] uppercase tracking-[0.06em] sm:tracking-[0.08em] whitespace-nowrap text-[#0B0F19]"
+              className="gradient-ring inline-flex max-w-full xl:max-w-none items-center gap-2 rounded-2xl sm:rounded-full px-3.5 py-1.5 font-label text-[10px] sm:text-[11px] xl:text-[10px] uppercase tracking-[0.05em] xl:tracking-[0.04em] xl:whitespace-nowrap text-[#0B0F19]"
             >
               <span className="relative flex h-2 w-2" aria-hidden="true">
                 <span className="absolute inline-flex h-full w-full rounded-full bg-[#1C2BFF] opacity-60 animate-ping" />
@@ -118,7 +118,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               <button
                 type="button"
                 onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
-                className="group bg-[#0B0F19] hover:bg-[#1A2238] text-white font-semibold px-7 py-4 rounded-full text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
+                className="group bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold pl-7 pr-10 py-4 rounded-full text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Book A 30-Minute Call</span>
                 <ArrowUpRight

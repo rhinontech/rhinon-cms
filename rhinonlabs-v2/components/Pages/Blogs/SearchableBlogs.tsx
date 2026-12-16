@@ -173,7 +173,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                 <Link
                   key={blog.id}
                   href={`/blogs/${blog.slug}`}
-                  className="group flex flex-col rounded-[20px] border border-[#E3E8F2] bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
+                  className="group flex flex-col rounded-[20px] border border-[#E3E8F2] bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
                 >
                   <div className="aspect-[21/9] overflow-hidden relative bg-[#F2F5FC]">
                     <Image
@@ -203,7 +203,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                       <div className="h-1 w-1 rounded-full bg-white/20" />
                       <span>{blog.readTime}</span>
                     </div>
-                    <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] transition-colors leading-tight">
+                    <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] group-active:text-[#1C2BFF] transition-colors leading-tight">
                       {blog.title}
                     </h3>
                     <p className="text-[#4A5670] text-sm line-clamp-2 mb-4 leading-relaxed">
@@ -262,7 +262,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                   <Link
                     key={blog.id}
                     href={`/blogs/${blog.slug}`}
-                    className="group flex flex-col rounded-[16px] border border-[#E3E8F2] bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
+                    className="group flex flex-col rounded-[16px] border border-[#E3E8F2] bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
                   >
                     <div className="aspect-[16/10] overflow-hidden relative bg-[#F2F5FC]">
                       <Image
@@ -283,7 +283,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                           {blog.category}
                         </span>
                       )}
-                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] transition-colors leading-tight">
+                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] group-active:text-[#1C2BFF] transition-colors leading-tight">
                         {blog.title}
                       </h3>
                       <p className="text-sm text-[#6B7891] line-clamp-2 mb-4 leading-relaxed">{blog.excerpt}</p>

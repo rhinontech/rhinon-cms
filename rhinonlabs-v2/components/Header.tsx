@@ -85,7 +85,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
 
           <nav
             aria-label="Primary Navigation"
-            className="hidden lg:flex items-center gap-1 text-sm font-medium text-[#0B0F19]"
+            className="hidden xl:flex items-center gap-1 text-sm font-medium text-[#0B0F19]"
           >
             {leadingMenus.map((menu) => {
               const isOpen = activeMenu === menu.id;
@@ -165,7 +165,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             aria-label="Toggle Menu"
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="lg:hidden p-2.5 rounded-full border border-gray-200 text-[#0B0F19] hover:bg-gray-50 transition-colors cursor-pointer"
+            className="xl:hidden p-2.5 rounded-full border border-gray-200 text-[#0B0F19] hover:bg-gray-50 transition-colors cursor-pointer"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
