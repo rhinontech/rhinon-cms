@@ -276,7 +276,7 @@ export function LabsAndIndustries({
                 text="Where our work goes deepest"
                 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
               />
-              <p className="text-lg text-[#4A5670]">
+              <p className="text-lg text-[#1F2937]">
                 From patient records to high-throughput payments, we engineer platforms where
                 security, scale, and compliance cannot slip.
               </p>
@@ -308,7 +308,7 @@ export function LabsAndIndustries({
                   className={`relative px-5 py-2.5 rounded-full text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     isSelected
                       ? 'text-white'
-                      : 'bg-[#F2F5FC] text-[#4A5670] hover:text-[#0B0F19]'
+                      : 'bg-[#F2F5FC] text-[#1F2937] hover:text-[#0B0F19]'
                   }`}
                 >
                   {isSelected && (
@@ -344,7 +344,7 @@ export function LabsAndIndustries({
                   <h3 className="font-display text-3xl font-bold text-[#0B0F19]">
                     {activeIndustry.title}
                   </h3>
-                  <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">
+                  <p className="text-base sm:text-lg text-[#1F2937] leading-relaxed">
                     {activeIndustry.desc}
                   </p>
                   <p className="text-sm sm:text-base text-[#0B0F19] font-semibold">
@@ -379,14 +379,14 @@ export function LabsAndIndustries({
                       value={activeIndustry.m1}
                       className="block font-display text-3xl font-extrabold text-[#0B0F19] tabular-nums"
                     />
-                    <p className="text-sm text-[#4A5670] mt-1">{activeIndustry.l1}</p>
+                    <p className="text-base text-[#1F2937] mt-1">{activeIndustry.l1}</p>
                   </div>
                   <div className="p-6 rounded-2xl bg-white border border-gray-200/80">
                     <CountUp
                       value={activeIndustry.m2}
                       className="block font-display text-3xl font-extrabold text-[#1C2BFF] tabular-nums"
                     />
-                    <p className="text-sm text-[#4A5670] mt-1">{activeIndustry.l2}</p>
+                    <p className="text-base text-[#1F2937] mt-1">{activeIndustry.l2}</p>
                   </div>
                 </div>
               </motion.div>
@@ -419,7 +419,7 @@ export function LabsAndIndustries({
                 transition={{ duration: 0.6, delay: (idx % 3) * 0.1, ease: EASE_OUT }}
                 className="p-7 rounded-3xl bg-white border border-gray-200/80 hover:shadow-[0_30px_60px_-35px_rgba(11,15,25,0.35)] hover:-translate-y-1 transition-[box-shadow,translate] duration-300 flex flex-col justify-between gap-5"
               >
-                <p className="text-sm sm:text-base text-[#4A5670] leading-relaxed">
+                <p className="text-sm sm:text-base text-[#1F2937] leading-relaxed">
                   &ldquo;{voice.quote}&rdquo;
                 </p>
                 <footer className="pt-4 border-t border-gray-100 flex flex-col gap-1">

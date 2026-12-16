@@ -149,7 +149,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
             text={'Your complete product\n& AI engineering partner'}
             className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
           />
-          <p className="text-lg text-[#4A5670]">
+          <p className="text-lg text-[#1F2937]">
             Senior-only engineering pods delivering autonomous AI agents, mobile apps, and scalable
             web platforms—with a fixed price and 100% IP ownership.
           </p>
@@ -181,7 +181,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                 <h3 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#0B0F19] mb-3">
                   {card.title}
                 </h3>
-                <p className="text-[#4A5670] text-base leading-relaxed mb-8">{card.desc}</p>
+                <p className="text-[#1F2937] text-base leading-relaxed mb-8">{card.desc}</p>
               </div>
 
               <div
@@ -258,12 +258,12 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                   />
                 </span>
                 <ArrowUpRight
-                  className="w-4 h-4 text-[#4A5670] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#0B0F19]"
+                  className="w-4 h-4 text-[#1F2937] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#0B0F19]"
                   aria-hidden="true"
                 />
               </div>
               <h3 className="relative font-display text-lg font-bold text-[#0B0F19]">{service.title}</h3>
-              <p className="relative text-sm text-[#4A5670] leading-relaxed">{service.desc}</p>
+              <p className="relative text-base text-[#1F2937] leading-relaxed">{service.desc}</p>
             </motion.button>
           ))}
         </div>
@@ -294,7 +294,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                 <ValueIcon name={item.iconName} />
               </div>
               <h3 className="font-display text-lg font-bold text-[#0B0F19] mb-2">{item.title}</h3>
-              <p className="text-[#4A5670] text-sm leading-relaxed">{item.desc}</p>
+              <p className="text-[#1F2937] text-base leading-relaxed">{item.desc}</p>
             </motion.div>
           ))}
         </div>

@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { COMPANY, SCHEMA_IDS, SITE_URL } from "@/lib/site";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { PANEL_CONTAINER, ScrollPanel } from "@/components/motion/ScrollPanel";
 import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
 export const metadata: Metadata = {
@@ -86,7 +87,7 @@ export default function AboutPage() {
             </span>
           </h1>
 
-          <p className="text-base sm:text-lg text-[#4A5670] max-w-2xl mx-auto leading-relaxed">
+          <p className="text-base sm:text-lg text-[#1F2937] max-w-2xl mx-auto leading-relaxed">
             Rhinon Labs is an AI automation and custom software studio founded in 2024 to help startups and SMBs
             eliminate repetitive manual work and unify scattered tools.
           </p>
@@ -117,7 +118,7 @@ export default function AboutPage() {
             <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tracking-[-0.025em]">
               Born from our own internal systems
             </h2>
-            <p className="text-sm sm:text-base text-[#4A5670] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#1F2937] leading-relaxed">
               Born out of building the internal systems needed to run our own agency, we design custom AI agents,
               workflow automations, and internal dashboards in fast 2–4 week sprints.
             </p>
@@ -131,7 +132,7 @@ export default function AboutPage() {
             <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tracking-[-0.025em]">
               Real-time visibility &amp; full ownership
             </h2>
-            <p className="text-sm sm:text-base text-[#4A5670] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#1F2937] leading-relaxed">
               Our mission is to give growing teams real-time operational visibility and 100% ownership of scalable
               software—so they can scale without adding headcount.
             </p>
@@ -184,7 +185,7 @@ export default function AboutPage() {
                 <h3 className="font-display text-base font-extrabold text-[#0B0F19]">
                   {item.title}
                 </h3>
-                <p className="text-sm text-[#4A5670] leading-relaxed">{item.desc}</p>
+                <p className="text-sm text-[#1F2937] leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -229,7 +230,7 @@ export default function AboutPage() {
                   <h3 className="font-display text-lg font-extrabold text-[#0B0F19] group-hover:text-[#1C2BFF] transition-colors">
                     {cap.title}
                   </h3>
-                  <p className="text-sm text-[#4A5670] leading-relaxed">{cap.desc}</p>
+                  <p className="text-sm text-[#1F2937] leading-relaxed">{cap.desc}</p>
                 </div>
                 <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF]">
                   Learn more
@@ -315,7 +316,7 @@ export default function AboutPage() {
                 <span>Legal Entity</span>
               </div>
               <p className="font-display text-lg text-[#0B0F19] font-extrabold">{COMPANY.legalName}</p>
-              <p className="text-sm text-[#4A5670]">
+              <p className="text-sm text-[#1F2937]">
                 CIN: <span className="font-label text-[#0B0F19]">{COMPANY.cin}</span> · Operations started June 2024
               </p>
             </div>
@@ -325,7 +326,7 @@ export default function AboutPage() {
                 <MapPin className="w-4 h-4 text-[#1C2BFF]" />
                 <span>Registered Office</span>
               </div>
-              <p className="text-sm text-[#4A5670] leading-relaxed">
+              <p className="text-sm text-[#1F2937] leading-relaxed">
                 {COMPANY.address.streetAddress}, {COMPANY.address.locality}, Ganjam, {COMPANY.address.region}{" "}
                 {COMPANY.address.postalCode}, {COMPANY.address.countryName}
               </p>
@@ -333,7 +334,15 @@ export default function AboutPage() {
                 <a href={`tel:${COMPANY.phoneE164}`} className="inline-flex items-center gap-1.5 hover:text-[#1C2BFF] transition-colors">
                   <Phone className="w-3.5 h-3.5 text-[#1C2BFF]" /> {COMPANY.phone}
                 </a>
-                <a href={`mailto:${COMPANY.email}`} className="inline-flex items-center gap-1.5 hover:text-[#1C2BFF] transition-colors">
+                <a href={`mailto:${COMPANY.email}`} className="inline-flex sm:hidden items-center gap-1.5 hover:text-[#1C2BFF] transition-colors">
+                  <Mail className="w-3.5 h-3.5 text-[#1C2BFF]" /> {COMPANY.email}
+                </a>
+                <a
+                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${COMPANY.email}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hidden sm:inline-flex items-center gap-1.5 hover:text-[#1C2BFF] transition-colors"
+                >
                   <Mail className="w-3.5 h-3.5 text-[#1C2BFF]" /> {COMPANY.email}
                 </a>
               </div>
@@ -343,11 +352,13 @@ export default function AboutPage() {
       </section>
 
       {/* CTA Banner */}
-      <section className="py-16 sm:py-24 px-5 sm:px-8">
-        <div className="max-w-6xl mx-auto rounded-[2rem] brand-gradient p-10 sm:p-14 text-center text-white space-y-5 shadow-[0_30px_80px_-40px_rgba(28,43,255,0.55)]">
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-[-0.03em]">
-            Ready to automate your operations?
-          </h2>
+      <ScrollPanel tone="gradient" className="py-16 sm:py-24">
+        <div className={`${PANEL_CONTAINER} text-center text-white space-y-5`}>
+          <ScrollRevealText
+            as="h2"
+            text="Ready to automate your operations?"
+            className="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-[-0.03em]"
+          />
           <p className="text-base text-white/90 max-w-xl mx-auto leading-relaxed">
             Book a 30-minute discovery call to scope your MVP, AI agent, or internal tool.
           </p>
@@ -367,7 +378,7 @@ export default function AboutPage() {
             </Link>
           </div>
         </div>
-      </section>
+      </ScrollPanel>
     </div>
   );
 }

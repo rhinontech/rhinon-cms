@@ -52,21 +52,21 @@ export function SecurityAndContact({
                 text="Your data stays safe, and your code stays yours"
                 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
               />
-              <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">
+              <p className="text-base sm:text-lg text-[#1F2937] leading-relaxed">
                 Every layer of our delivery pipeline is engineered around the compliance posture your
                 product must satisfy, so you ship rapidly without security debt.
               </p>
               <div className="flex flex-wrap items-center gap-3 text-xs font-label text-[#0B0F19]">
                 <span>NDA first</span>
-                <span aria-hidden="true" className="text-[#4A5670]">
+                <span aria-hidden="true" className="text-[#1F2937]">
                   ·
                 </span>
                 <span>Encryption and audit logs</span>
-                <span aria-hidden="true" className="text-[#4A5670]">
+                <span aria-hidden="true" className="text-[#1F2937]">
                   ·
                 </span>
                 <span>Scope agreed in writing</span>
-                <span aria-hidden="true" className="text-[#4A5670]">
+                <span aria-hidden="true" className="text-[#1F2937]">
                   ·
                 </span>
                 <button
@@ -97,7 +97,7 @@ export function SecurityAndContact({
                   <span className="font-display text-lg font-bold text-[#0B0F19]">
                     {pillar.title}
                   </span>
-                  <span className="text-sm text-[#4A5670] leading-relaxed">{pillar.detail}</span>
+                  <span className="text-base text-[#1F2937] leading-relaxed">{pillar.detail}</span>
                 </motion.button>
               ))}
             </div>
@@ -131,7 +131,7 @@ export function SecurityAndContact({
                     className="mr-4 p-5 rounded-3xl bg-[#F2F5FC] border border-gray-200/70 min-w-64 shrink-0"
                   >
                     <p className="font-display text-base font-bold text-[#0B0F19]">{item.outlet}</p>
-                    <p className="text-sm text-[#4A5670] mt-1">{item.headline}</p>
+                    <p className="text-base text-[#1F2937] mt-1">{item.headline}</p>
                   </div>
                 ))}
               </div>
@@ -196,7 +196,7 @@ export function SecurityAndContact({
               text="Tell us what you are building"
               className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
             />
-            <p className="text-base sm:text-lg text-[#4A5670] leading-relaxed">
+            <p className="text-base sm:text-lg text-[#1F2937] leading-relaxed">
               One 30-minute call, then a technical plan with a fixed scope, an exact price, and a
               target date. If an off-the-shelf tool would serve you better than a custom build, we
               will tell you on that call.
@@ -229,7 +229,15 @@ export function SecurityAndContact({
               </button>
               <a
                 href="mailto:info@rhinonlabs.com"
-                className="text-sm font-medium text-[#4A5670] hover:text-[#1C2BFF] underline underline-offset-4 transition-colors"
+                className="sm:hidden text-sm font-medium text-[#1F2937] hover:text-[#1C2BFF] underline underline-offset-4 transition-colors"
+              >
+                info@rhinonlabs.com
+              </a>
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden sm:inline text-sm font-medium text-[#1F2937] hover:text-[#1C2BFF] underline underline-offset-4 transition-colors"
               >
                 info@rhinonlabs.com
               </a>
@@ -280,7 +288,7 @@ export function SecurityAndContact({
               text="Questions engineering leaders ask"
               className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#0B0F19]"
             />
-            <p className="text-base sm:text-lg text-[#4A5670] max-w-2xl mx-auto">
+            <p className="text-base sm:text-lg text-[#1F2937] max-w-2xl mx-auto">
               Clear answers on IP ownership, fixed-price Velocity Pods, private VPC security, and
               human-in-the-loop governance.
             </p>
@@ -327,7 +335,7 @@ export function SecurityAndContact({
                         transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
                         className="overflow-hidden"
                       >
-                        <p className="px-6 pb-6 text-sm sm:text-base text-[#4A5670] leading-relaxed">
+                        <p className="px-6 pb-6 text-sm sm:text-base text-[#1F2937] leading-relaxed">
                           {item.a}
                         </p>
                       </motion.div>

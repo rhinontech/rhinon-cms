@@ -50,7 +50,15 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
                 </a>
                 <a
                   href="mailto:info@rhinonlabs.com"
-                  className="text-[#5B7BFF] hover:underline font-medium"
+                  className="sm:hidden text-[#5B7BFF] hover:underline font-medium"
+                >
+                  info@rhinonlabs.com
+                </a>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hidden sm:inline text-[#5B7BFF] hover:underline font-medium"
                 >
                   info@rhinonlabs.com
                 </a>

@@ -152,7 +152,7 @@ function CtaButton({ href = "/schedule-call", children, light }: { href?: string
 
 function Callout({ title, text, cta }: { title: string; text?: string; cta?: string }) {
   return (
-    <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[#E3E8F2] bg-white p-6 shadow-[0_10px_30px_-20px_rgba(26,31,54,0.35)] sm:flex-row sm:items-center sm:justify-between">
+    <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 shadow-[0_10px_30px_-20px_rgba(26,31,54,0.35)] sm:flex-row sm:items-center sm:justify-between">
       <div className="space-y-1">
         <p className="font-display text-base font-bold">{title}</p>
         {text && <p className="text-sm text-[#374151]">{text}</p>}
@@ -225,7 +225,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
           {has(s.hero.pillars) && (
             <div className="mt-10 grid max-w-3xl gap-3 sm:grid-cols-3">
               {(s.hero.pillars as T[]).slice(0, 3).map((p) => (
-                <div key={p.title} className="rounded-xl border border-white/70 bg-white/80 p-4 backdrop-blur-sm">
+                <div key={p.title} className="rounded-xl border border-white/70 bg-white/80 p-4 backdrop-blur-sm hover:-translate-y-1 hover:bg-white hover:border-[#1C2BFF]/40 hover:shadow-xl transition-all duration-300">
                   <p className="text-sm font-semibold">{p.title}</p>
                   <p className="mt-1 text-xs leading-5 text-[#374151]">{p.text}</p>
                 </div>
@@ -261,7 +261,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               {s.answers.map((a) => (
                 <div key={a.title}>
                   <dt className="font-display text-base font-bold">{a.title}</dt>
-                  <dd className="mt-1 text-sm leading-6 text-[#374151]">{a.text}</dd>
+                  <dd className="mt-1 text-base font-medium leading-6 text-[#374151]">{a.text}</dd>
                 </div>
               ))}
             </dl>
@@ -313,10 +313,10 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
           <Head eyebrow={crumb.label} title={s.offerings.title} intro={s.offerings.intro} />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {s.offerings.items.map((o, i) => (
-              <div key={o.title} className="rounded-2xl border border-[#E3E8F2] bg-white p-6 transition-shadow hover:shadow-[0_20px_40px_-28px_rgba(26,31,54,0.45)]">
+              <div key={o.title} className="rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 transition-shadow hover:shadow-[0_20px_40px_-28px_rgba(26,31,54,0.45)]">
                 <span className="grid h-9 w-9 place-items-center rounded-lg text-sm font-bold text-white" style={{ background: BLUE }}>{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-4 font-display text-lg font-bold leading-snug">{o.title}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#374151]">{o.text}</p>
+                <p className="mt-2 text-base font-medium leading-6 text-[#374151]">{o.text}</p>
               </div>
             ))}
           </div>
@@ -371,7 +371,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                   {i < all.length - 1 && <span aria-hidden="true" className="absolute bottom-0 left-[17px] top-10 w-px bg-white/15" />}
                   <span className="absolute left-0 top-0 grid h-9 w-9 place-items-center rounded-full border border-white/25 text-xs font-bold text-[#8FA6FF]">{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="pt-1 font-display text-lg font-bold">{st.title}</h3>
-                  <p className="mt-1.5 max-w-xl text-sm leading-6 text-white/65">{st.text}</p>
+                  <p className="mt-1.5 max-w-xl text-base font-medium leading-6 text-white/65">{st.text}</p>
                 </li>
               ))}
             </ol>
@@ -380,7 +380,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                 <p className="font-display text-lg font-bold">{s.edge.title}</p>
                 <ul className="mt-4 space-y-4">
                   {s.edge.items.map((e) => (
-                    <li key={e.title} className="text-sm leading-6 text-white/70">
+                    <li key={e.title} className="text-base font-medium leading-6 text-white/70">
                       <span className="font-semibold text-white">{e.title}.</span> {e.text}
                     </li>
                   ))}
@@ -398,10 +398,10 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
           <Head eyebrow="Our process" title={`${s.process.length} stages, from the first call to a release you trust.`} intro="Each stage ends with something running that you can check, not a slide deck." />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {s.process.map((p, i) => (
-              <div key={p.title} className="flex flex-col rounded-2xl border border-[#E3E8F2] bg-white p-5">
+              <div key={p.title} className="flex flex-col rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-5">
                 <span className="grid h-7 w-7 place-items-center rounded-full bg-[#1C2BFF] text-[11px] font-bold text-white">{String(i + 1).padStart(2, "0")}</span>
                 <h3 className="mt-4 font-display text-lg font-bold">{p.title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-6 text-[#374151]">{p.text}</p>
+                <p className="mt-2 flex-1 text-base font-medium leading-6 text-[#374151]">{p.text}</p>
                 {p.deliverable && (
                   <p className="mt-4 border-t border-[#E3E8F2] pt-3 text-xs text-[#374151]">You get<br /><b className="text-[#0B0F19]">{p.deliverable}</b></p>
                 )}
@@ -447,7 +447,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             {s.industries.map((name) => {
               const Icon = iconFor(name);
               return (
-                <Link key={name} href="/industries" className="flex flex-col items-center gap-3 rounded-2xl border border-[#E3E8F2] bg-white p-6 text-center transition-shadow hover:shadow-[0_18px_40px_-28px_rgba(26,31,54,0.45)]">
+                <Link key={name} href="/industries" className="flex flex-col items-center gap-3 rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 text-center transition-shadow hover:shadow-[0_18px_40px_-28px_rgba(26,31,54,0.45)]">
                   <Icon className="h-7 w-7 text-[#0B0F19]" strokeWidth={1.5} aria-hidden="true" />
                   <span className="font-display text-base font-bold">{name}</span>
                 </Link>
@@ -519,7 +519,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             </div>
             <div className="self-start rounded-2xl border-l-4 border-[#1C2BFF] bg-white p-6 shadow-[0_20px_50px_-35px_rgba(26,31,54,0.45)]">
               <p className="font-display text-lg font-bold">Need an exact figure?</p>
-              <p className="mt-2 text-sm leading-6 text-[#374151]">A 30-minute call with an engineer, then a written scope, one fixed price and a release date.</p>
+              <p className="mt-2 text-base font-medium leading-6 text-[#374151]">A 30-minute call with an engineer, then a written scope, one fixed price and a release date.</p>
               <div className="mt-5 flex flex-col gap-2">
                 <CtaButton>Get my fixed-price quote</CtaButton>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full border border-[#E3E8F2] px-5 py-2.5 text-center text-sm font-semibold text-[#128C4A]">Chat on WhatsApp</a>
@@ -531,7 +531,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               {s.pricing.factors.map((f) => (
                 <div key={f.title} className="border-b border-[#E3E8F2] pb-5">
                   <p className="font-display text-base font-bold">{f.title}</p>
-                  <p className="mt-1 text-sm leading-6 text-[#374151]">{f.text}</p>
+                  <p className="mt-1 text-base font-medium leading-6 text-[#374151]">{f.text}</p>
                 </div>
               ))}
             </div>
@@ -547,7 +547,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             <div key={m.title} className={`relative flex flex-col rounded-2xl p-6 ${m.featured ? "border-2 border-[#1C2BFF] shadow-[0_24px_50px_-30px_rgba(28,43,255,0.55)]" : "border border-[#E3E8F2]"}`}>
               {m.featured && <span className="absolute -top-3 left-6 rounded-full bg-[#1C2BFF] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-white">Most chosen</span>}
               <h3 className="font-display text-xl font-bold">{m.title}</h3>
-              <p className="mt-2 flex-1 text-sm leading-6 text-[#374151]">{m.text}</p>
+              <p className="mt-2 flex-1 text-base font-medium leading-6 text-[#374151]">{m.text}</p>
               <p className="mt-5 text-[10px] font-semibold uppercase tracking-wider text-[#1C2BFF]">Best for</p>
               <p className="mt-1 text-sm font-semibold">{m.bestFor}</p>
               <div className="mt-5">
@@ -568,7 +568,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <FaqDoodle palette={themeFor(fam)} />
               <div className="mt-2 space-y-3">
                 <p className="font-display text-lg font-bold">Question not on the list?</p>
-                <p className="text-sm leading-relaxed text-white/60">Bring it to a 30-minute call and get a straight answer.</p>
+                <p className="text-base font-medium leading-relaxed text-white/60">Bring it to a 30-minute call and get a straight answer.</p>
                 <CtaButton light>Ask your question</CtaButton>
               </div>
             </aside>
