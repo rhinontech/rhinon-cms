@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 import SchedulerCore from "./SchedulerCore";
 import { trackBookCallOpen } from "@/lib/analytics-events";
@@ -11,6 +12,12 @@ interface SchedulerModalProps {
 }
 
 export default function SchedulerModal({ isOpen, onClose }: SchedulerModalProps) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   // Lock body scroll behind the modal while it's open & track open event (Audit H-08)
   useEffect(() => {
     if (isOpen) {
@@ -24,10 +31,10 @@ export default function SchedulerModal({ isOpen, onClose }: SchedulerModalProps)
     };
   }, [isOpen]);
 
-  if (!isOpen) return null;
+  if (!isOpen || !mounted) return null;
 
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#0B0F19]/60 backdrop-blur-md overflow-y-auto">
+  return createPortal(
+    <div className="fixed inset-0 z-[100] flex items-start sm:items-center justify-center p-4 sm:p-6 pt-6 pb-8 bg-[#0B0F19]/60 backdrop-blur-md overflow-y-auto">
       {/* Backdrop click to close */}
       <div className="fixed inset-0 -z-10" onClick={onClose} />
 
@@ -44,6 +51,7 @@ export default function SchedulerModal({ isOpen, onClose }: SchedulerModalProps)
 
         <SchedulerCore onClose={onClose} />
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }

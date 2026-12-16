@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Check, HeartPulse } from 'lucide-react';
 import { fetchAllPublishedSolutions } from '@/lib/servicePages';
 import { AiReviewDoodle, ConversationDoodle, HeroDoodle, PainDoodles, StepDoodles } from '@/components/doodles/HealthcareDoodles';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+import { PANEL_CONTAINER, ScrollPanel } from '@/components/motion/ScrollPanel';
 
 // Hand-written landing page. Only the "Healthcare solutions" links are live:
 // a sub-page appears once it is published in the CMS, so nothing here 404s.
@@ -140,7 +142,7 @@ export default async function HealthcareLandingPage() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">The challenge</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Selling software into healthcare is an engineering problem.</h2>
+            <ScrollRevealText as="h2" text="Selling software into healthcare is an engineering problem." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {pains.map(([title, text], i) => {
@@ -163,7 +165,7 @@ export default async function HealthcareLandingPage() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-11 max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">What we help build</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Product engineering across the healthcare stack.</h2>
+            <ScrollRevealText as="h2" text="Product engineering across the healthcare stack." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
             <p className="mt-4 text-lg leading-7 text-[#4A5670]">From the integration layer to the features your customers see.</p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -183,7 +185,7 @@ export default async function HealthcareLandingPage() {
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8FA6FF]">Interoperability</p>
-            <h2 className="mt-3 font-display text-3xl font-bold sm:text-5xl">Connected by standards, not by spreadsheets.</h2>
+            <ScrollRevealText as="h2" text="Connected by standards, not by spreadsheets." className="mt-3 font-display text-3xl font-bold sm:text-5xl" />
             <p className="mt-4 max-w-xl leading-7 text-[#C5D3E8]">
               The CMS Interoperability and Prior Authorization rule and ONC’s updated FHIR implementation guides have made standards-based APIs a product requirement for many payer- and provider-connected companies. We build integrations that hold up against real vendor sandboxes and real customer data shapes.
             </p>
@@ -205,7 +207,7 @@ export default async function HealthcareLandingPage() {
           <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Healthcare AI</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">AI with people still accountable.</h2>
+            <ScrollRevealText as="h2" text="AI with people still accountable." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
             <p className="mt-4 text-lg leading-7 text-[#4A5670]">
               In healthcare, AI should not replace expert judgment. We build bounded workflows where the system drafts, classifies, retrieves or suggests, and an authorised person stays responsible for consequential decisions.
             </p>
@@ -228,7 +230,7 @@ export default async function HealthcareLandingPage() {
         <div className="mx-auto max-w-7xl">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">How we work</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Start small, prove the hard part first.</h2>
+            <ScrollRevealText as="h2" text="Start small, prove the hard part first." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map(([num, title, text], i) => {
@@ -251,7 +253,7 @@ export default async function HealthcareLandingPage() {
           <div className="mx-auto max-w-7xl">
             <div className="mb-11 max-w-3xl">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Healthcare solutions</p>
-              <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Explore by product type.</h2>
+              <ScrollRevealText as="h2" text="Explore by product type." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
             </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {liveSolutions.map((s) => (
@@ -274,7 +276,7 @@ export default async function HealthcareLandingPage() {
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="max-w-3xl">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">Security and privacy</p>
-              <h2 className="mt-3 font-display text-2xl font-bold tracking-tight sm:text-4xl">Responsibilities agreed before any data moves.</h2>
+              <ScrollRevealText as="h2" text="Responsibilities agreed before any data moves." className="mt-3 font-display text-2xl font-bold tracking-tight sm:text-4xl" />
               <p className="mt-4 leading-7 text-[#5D6980]">
                 We plan access control, audit logging, encryption and data handling as part of the architecture, agree who is responsible for what during the workflow review, and build and test with synthetic data wherever we can.
               </p>
@@ -291,7 +293,7 @@ export default async function HealthcareLandingPage() {
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">FAQ</p>
-            <h2 className="mt-3 font-display text-3xl font-bold sm:text-5xl">Questions about healthcare software.</h2>
+            <ScrollRevealText as="h2" text="Questions about healthcare software." className="mt-3 font-display text-3xl font-bold sm:text-5xl" />
             <p className="mt-4 text-[#6B7891]">
               Something else? <Link className="font-semibold text-[#1C2BFF]" href="/contact-us">Ask an engineer.</Link>
             </p>
@@ -311,11 +313,11 @@ export default async function HealthcareLandingPage() {
       </section>
 
       {/* CTA */}
-      <section id="contact" className="px-5 pb-16 sm:pb-24">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#1C2BFF] via-[#394DFF] to-[#7590FF] px-7 py-12 text-white sm:px-12 sm:py-16">
+      <ScrollPanel id="contact" tone="gradient" className="py-16 sm:py-24">
+        <div className={`${PANEL_CONTAINER} relative`}>
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-white/75">Show us the workflow</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Tell us what your healthcare product needs next.</h2>
+            <ScrollRevealText as="h2" text="Tell us what your healthcare product needs next." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
             <p className="mt-4 max-w-2xl leading-7 text-white/90">
               An integration your customers keep asking for, an AI feature on the roadmap, or a module that needs modernising. Talk it through with an engineer and get a practical next step.
             </p>
@@ -328,9 +330,9 @@ export default async function HealthcareLandingPage() {
               Discuss your HealthTech product <ArrowUpRight size={17} />
             </Link>
           </div>
-          <ConversationDoodle className="pointer-events-none absolute bottom-10 right-10 hidden w-64 lg:block xl:w-72" />
+          <ConversationDoodle className="pointer-events-none absolute bottom-0 right-10 hidden w-64 lg:block xl:w-72" />
         </div>
-      </section>
+      </ScrollPanel>
     </main>
   );
 }

@@ -10,6 +10,8 @@ import {
   findCategoryBySlug,
   getCategorySlugForBlog,
 } from "@/lib/blog-categories";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 import { SCHEMA_IDS } from "@/lib/site";
 
 export const revalidate = 300;
@@ -135,16 +137,16 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
           </Link>
         </div>
 
-        <div className="mb-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md">
-          <span className="w-2 h-2 rounded-full bg-[#1C2BFF]" />
-          <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">
-            Category Hub
-          </span>
+        <div className="mb-4">
+          <EyebrowPill>Category Hub</EyebrowPill>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-tight text-[#0B0F19] mb-4">
-          {category.name}
-        </h1>
+        <ScrollRevealText
+          as="h1"
+          text={category.name}
+          accentLastWord
+          className="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-[-0.03em] leading-[1.06] text-[#0B0F19] mb-4"
+        />
         <p className="text-base sm:text-lg text-[#4A5670] max-w-2xl leading-relaxed">
           {category.description}
         </p>

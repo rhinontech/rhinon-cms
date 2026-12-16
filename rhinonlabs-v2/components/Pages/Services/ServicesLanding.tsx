@@ -2,6 +2,8 @@
 
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Sparkles } from 'lucide-react';
 import Link from 'next/link';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+import { PANEL_CONTAINER, ScrollPanel } from '@/components/motion/ScrollPanel';
 import { CaseStudies } from '@/components/Pages/Home/CaseStudy/CaseStudies';
 import type { CaseStudy } from '@/lib/api';
 
@@ -53,7 +55,12 @@ export default function ServicesLanding({ heading, caseStudies }: { heading: str
         <div className="mx-auto max-w-7xl">
           <div className="max-w-4xl">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#DDE4FF] bg-white/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]"><Sparkles size={14}/> Product engineering services</div>
-            <h1 className="max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.045em] sm:text-6xl lg:text-7xl">{heading}</h1>
+            <ScrollRevealText
+              as="h1"
+              text={heading}
+              accentLastWord
+              className="max-w-4xl font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.045em] text-[#0B0F19] sm:text-6xl lg:text-7xl"
+            />
             <p className="mt-6 max-w-2xl text-lg leading-8 text-[#4A5670]">One senior team for AI, mobile, web, cloud and QA. Clear scope, a fixed price before the build, and ownership of the work we create together.</p>
             <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center"><Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#1C2BFF] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#1522D9]">Get a fixed-price estimate <ArrowUpRight size={17}/></Link><span className="text-sm text-[#6B7891]">A senior engineer will follow up about your project.</span></div>
           </div>
@@ -82,7 +89,7 @@ export default function ServicesLanding({ heading, caseStudies }: { heading: str
 
       <section className="px-5 py-16 sm:py-24"><div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]"><div><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#1C2BFF]">FAQ</p><h2 className="mt-3 font-display text-3xl font-bold sm:text-5xl">Questions about our services.</h2><p className="mt-4 text-[#6B7891]">Have a question about a specific project? <Link className="font-semibold text-[#1C2BFF]" href="/contact-us">Talk with our team.</Link></p></div><div className="divide-y divide-[#E3E8F2] border-y border-[#E3E8F2]">{faqs.map(([q, a]) => <details key={q} className="group py-5"><summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">{q}<ChevronDown className="shrink-0 text-[#1C2BFF] transition-transform group-open:rotate-180" size={18}/></summary><p className="max-w-3xl pt-3 pr-8 text-sm leading-7 text-[#6B7891]">{a}</p></details>)}</div></div></section>
 
-      <section id="contact" className="px-5 pb-16 sm:pb-24"><div className="mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#1C2BFF] via-[#394DFF] to-[#7590FF] px-7 py-12 text-white sm:px-12 sm:py-16"><div className="max-w-3xl"><p className="text-xs font-bold uppercase tracking-[0.16em] text-white/75">Let’s talk about your project</p><h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Tell us what you’re building.</h2><p className="mt-4 max-w-2xl leading-7 text-white/85">Start with a conversation with a senior engineer. We’ll help clarify scope, approach, timing and cost so you can decide what to do next.</p><ul className="mt-6 grid gap-2 text-sm text-white/90 sm:grid-cols-2">{['A senior engineer involved from the start', 'A written scope and clear estimate', 'NDA available for confidential discussions', 'No obligation to proceed'].map((item) => <li className="flex items-center gap-2" key={item}><Check size={16}/>{item}</li>)}</ul><Link href="/contact-us" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-[#1725D9] transition hover:bg-[#EEF1FF]">Discuss your project <ArrowUpRight size={17}/></Link></div></div></section>
+      <ScrollPanel id="contact" tone="gradient" className="py-16 sm:py-24"><div className={PANEL_CONTAINER}><div className="max-w-3xl"><p className="text-xs font-bold uppercase tracking-[0.16em] text-white/75">Let’s talk about your project</p><ScrollRevealText as="h2" text="Tell us what you’re building." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" /><p className="mt-4 max-w-2xl leading-7 text-white/85">Start with a conversation with a senior engineer. We’ll help clarify scope, approach, timing and cost so you can decide what to do next.</p><ul className="mt-6 grid gap-2 text-sm text-white/90 sm:grid-cols-2">{['A senior engineer involved from the start', 'A written scope and clear estimate', 'NDA available for confidential discussions', 'No obligation to proceed'].map((item) => <li className="flex items-center gap-2" key={item}><Check size={16}/>{item}</li>)}</ul><Link href="/contact-us" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-[#1725D9] transition hover:bg-[#EEF1FF]">Discuss your project <ArrowUpRight size={17}/></Link></div></div></ScrollPanel>
     </div>
   );
 }

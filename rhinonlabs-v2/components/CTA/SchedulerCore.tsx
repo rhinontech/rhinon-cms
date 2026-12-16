@@ -2,17 +2,42 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
-import { X, Calendar, Clock, Globe, CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
-import { format, addMonths, subMonths, isBefore, startOfMonth, getDay, getDaysInMonth } from "date-fns";
-import { bookScheduleCall, getScheduleCallAvailability, type AvailabilitySlot } from "@/lib/api";
+import { motion, AnimatePresence } from "motion/react";
+import {
+  Calendar,
+  Clock,
+  Globe,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
+  Loader2,
+} from "lucide-react";
+import {
+  format,
+  addMonths,
+  subMonths,
+  isBefore,
+  startOfMonth,
+  getDay,
+  getDaysInMonth,
+} from "date-fns";
+import {
+  bookScheduleCall,
+  getScheduleCallAvailability,
+  type AvailabilitySlot,
+} from "@/lib/api";
 import { CustomSelect } from "./CustomSelect";
-import { trackBookCallOpen, trackGenerateLead, getUtmParams } from "@/lib/analytics-events";
+import {
+  trackBookCallOpen,
+  trackGenerateLead,
+  getUtmParams,
+} from "@/lib/analytics-events";
 
 interface SchedulerCoreProps {
-  /** Present when embedded in the SchedulerModal overlay — shows the X button and
-   *  makes the success screen's button close the modal instead of linking home. */
+  /** Present when embedded in the SchedulerModal overlay — makes the success screen's button close the modal instead of linking home. */
   onClose?: () => void;
+  headingLevel?: "h1" | "h2" | "h3";
 }
 
 /** Slots arrive as UTC instants; render them in whichever zone the visitor is in. */
@@ -24,8 +49,10 @@ const slotLabel = (iso: string, timezone: string, is24h: boolean) =>
     timeZone: timezone,
   });
 
-export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }: SchedulerCoreProps & { heading?: string; headingLevel?: "h1" | "h3" }) {
-  // The standalone /schedule-call page needs this as its <h1>; inside the modal it stays an h3
+export default function SchedulerCore({
+  onClose,
+  headingLevel = "h3",
+}: SchedulerCoreProps) {
   const Heading = headingLevel;
   const [step, setStep] = useState(1); // 1: Date & Time, 2: Form, 3: Success
   const [currentDate, setCurrentDate] = useState(new Date());
@@ -42,7 +69,6 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
   const [meetLink, setMeetLink] = useState<string | null>(null);
   const [booked, setBooked] = useState(true);
 
-  // Form State matching product studio / MVP discovery call
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -54,20 +80,19 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
     teamSize: "",
   });
 
-  // Detect the visitor's timezone once on mount & fire book_call_open for standalone /schedule-call page (Audit H-08)
   useEffect(() => {
     try {
-      setTimezone(Intl.DateTimeFormat().resolvedOptions().timeZone || "Asia/Kolkata");
-    } catch (e) {
+      setTimezone(
+        Intl.DateTimeFormat().resolvedOptions().timeZone || "Asia/Kolkata"
+      );
+    } catch {
       setTimezone("Asia/Kolkata");
     }
-    if (headingLevel === "h1") {
+    if (headingLevel === "h1" || headingLevel === "h2") {
       trackBookCallOpen("/schedule-call");
     }
   }, [headingLevel]);
 
-  // Pull real availability off the Rhinon calendar whenever the date changes, so slots that
-  // are already booked (from here or from the internal Meetings tab) show as unavailable.
   useEffect(() => {
     if (!selectedDate) {
       setSlots([]);
@@ -100,7 +125,6 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
     };
   }, [selectedDate]);
 
-  // Calendar calculations
   const year = currentDate.getFullYear();
   const month = currentDate.getMonth();
 
@@ -127,16 +151,18 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
 
     if (isBefore(selected, today)) return;
     setSelectedDate(selected);
-    setSelectedSlot(null); // Reset time when date changes
+    setSelectedSlot(null);
   };
 
   const handleTimeSelect = (slot: AvailabilitySlot) => {
     if (!slot.available) return;
     setSelectedSlot(slot);
-    setStep(2); // Go to form
+    setStep(2);
   };
 
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
+  const handleInputChange = (
+    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
+  ) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
@@ -146,10 +172,12 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
   const refreshSlots = async () => {
     if (!selectedDate) return;
     try {
-      const res = await getScheduleCallAvailability(format(selectedDate, "yyyy-MM-dd"));
+      const res = await getScheduleCallAvailability(
+        format(selectedDate, "yyyy-MM-dd")
+      );
       setSlots(res.slots);
     } catch {
-      /* the banner on step 1 already covers a failed refresh */
+      /* handled by step 1 error state */
     }
   };
 
@@ -161,9 +189,10 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
 
     try {
       const normalizedWebsite = formData.website
-        ? (formData.website.startsWith("http://") || formData.website.startsWith("https://")
-            ? formData.website
-            : `https://${formData.website}`)
+        ? formData.website.startsWith("http://") ||
+          formData.website.startsWith("https://")
+          ? formData.website
+          : `https://${formData.website}`
         : undefined;
 
       const utms = getUtmParams();
@@ -176,7 +205,6 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
         buildTarget: formData.buildTarget,
         budgetRange: formData.budgetRange,
         idealStartDate: formData.idealStartDate,
-        // Backward compatibility for existing backend handlers if they expect institutionType/annualLeadVolume
         institutionType: formData.buildTarget,
         annualLeadVolume: formData.budgetRange,
         teamSize: formData.teamSize,
@@ -192,25 +220,26 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
 
       setMeetLink(result.booking.meetLink);
       setBooked(result.booked);
-      setStep(3); // Success Screen
+      setStep(3);
 
-      // Track key conversion event in GA4 (Audit H-08)
       trackGenerateLead({
         lead_type: "call_booked",
         source: utms.utmSource || utms.landingPath || "schedule-call",
         category: formData.buildTarget || "discovery_call",
       });
-    } catch (err: any) {
+    } catch (err: unknown) {
+      const eObj = err as { code?: string; message?: string };
       console.error("Failed to submit scheduled call:", err);
-      if (err.code === "SLOT_TAKEN") {
-        // Somebody grabbed it while the form was open — send them back to a fresh grid.
+      if (eObj.code === "SLOT_TAKEN") {
         setSelectedSlot(null);
         setSubmitError(null);
         setStep(1);
         await refreshSlots();
         setSlotsError("That time was just taken. Please choose another slot.");
       } else {
-        setSubmitError(err.message || "Something went wrong. Please try again.");
+        setSubmitError(
+          eObj.message || "Something went wrong. Please try again."
+        );
       }
     } finally {
       setSubmitting(false);
@@ -233,13 +262,11 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
     );
   };
 
-  // Calls are Mon–Fri only, so weekends are never selectable.
   const isWeekend = (day: number) => {
     const weekday = new Date(year, month, day).getDay();
     return weekday === 0 || weekday === 6;
   };
 
-  // Grid layout helper - Pad cells to exactly 42 (6 rows * 7 columns) to prevent height jumps
   const blanks = Array(startDayOfWeek).fill(null);
   const days = Array.from({ length: daysInMonth }, (_, i) => i + 1);
   const tempCells = [...blanks, ...days];
@@ -248,100 +275,102 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
 
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 0.95, y: 15 }}
+      initial={{ opacity: 0, scale: 0.97, y: 12 }}
       animate={{ opacity: 1, scale: 1, y: 0 }}
-      exit={{ opacity: 0, scale: 0.95, y: 15 }}
-      transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-      // overflow-hidden clips the tinted left column to the card's rounded corners
-      className="bg-white border border-gray-200 rounded-3xl overflow-hidden w-full max-w-6xl shadow-2xl relative flex flex-col md:flex-row text-[#0B0F19] font-body md:min-h-[620px]"
+      exit={{ opacity: 0, scale: 0.97, y: 12 }}
+      transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+      className="bg-white/95 backdrop-blur-sm border border-gray-200/80 rounded-3xl w-full max-w-6xl shadow-[0_28px_70px_-34px_rgba(11,15,25,0.22)] relative flex flex-col md:flex-row text-[#0B0F19] overflow-hidden md:min-h-[620px]"
     >
-      {/* Left Column: Event Metadata Info */}
-      <div className="w-full md:w-[30%] bg-[#F2F5FC] p-5 md:p-8 border-b md:border-b-0 md:border-r border-gray-200 flex flex-col justify-between select-none">
+      {/* Left Column: Event Metadata Info — Sleek Dark Panel */}
+      <div className="w-full md:w-[32%] bg-[#0B0F19] text-white p-6 md:p-8 border-b md:border-b-0 md:border-r border-white/10 flex flex-col justify-between select-none">
         <div>
           <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-xl p-[1px] flex items-center justify-center ">
-              <div className="w-full h-full rounded-[10px] flex items-center justify-center overflow-hidden">
-                <img
-                  src="/images/photos/RhinonLabs_Transparent.png"
-                  alt="Rhinon Labs"
-                  className="w-full h-full object-cover"
-                />
-              </div>
+            <div className="w-10 h-10 rounded-xl bg-white border border-white/15 p-1 flex items-center justify-center overflow-hidden shrink-0">
+              <img
+                src="/images/photos/RhinonLabs_Transparent.png"
+                alt="RhinonLabs"
+                className="w-full h-full object-contain"
+              />
             </div>
             <div>
-              <p className="text-[11px] font-semibold text-[#6B7891] tracking-wider uppercase leading-none mb-1">
-                Organizer
+              <p className="font-label text-[10px] font-semibold text-[#8EA2FF] tracking-[0.16em] uppercase leading-none mb-1">
+                ORGANIZER
               </p>
-              <p className="text-sm font-bold text-[#0B0F19] uppercase tracking-wider">Rhinon Labs</p>
+              <p className="font-display text-sm font-bold text-white">
+                RhinonLabs
+              </p>
             </div>
           </div>
 
-          <Heading className="text-xl md:text-2xl font-bold tracking-tight text-[#0B0F19] mb-4">
-            {step === 3 ? "Call Scheduled!" : heading ?? "Pick Your Time. See Rhinon Labs in Action"}
+          <Heading className="font-display text-xl md:text-2xl font-extrabold tracking-[-0.02em] text-white mb-3">
+            {step === 3
+              ? "Call Scheduled!"
+              : "See RhinonLabs in Action"}
           </Heading>
-          <p className="text-[#4A5670] text-sm leading-relaxed mb-6">
-            See our purpose-built, high-performance dashboards, AI integrations, and MVP build workflows in action, customized exactly for your business needs.
+          <p className="text-white/75 text-sm leading-relaxed mb-6">
+            Walk through your product roadmap, AI integrations, or MVP build with a senior engineer and get a practical scope.
           </p>
 
-          <div className="space-y-4 pt-6 border-t border-gray-200/80">
-            {/* Selected Slot Information */}
+          <div className="space-y-3.5 pt-6 border-t border-white/10">
             {selectedDate && selectedSlot && (
-              <div className="flex items-start gap-3 text-sm text-[#0B0F19]">
-                <Calendar size={16} className="text-primary mt-0.5 shrink-0" />
+              <div className="flex items-start gap-3 text-sm text-white rounded-2xl bg-white/[0.06] border border-white/15 p-3.5">
+                <Calendar size={16} className="text-[#8EA2FF] mt-0.5 shrink-0" />
                 <div>
-                  <span className="font-semibold text-[#0B0F19] block">
+                  <span className="font-semibold text-white block">
                     {format(selectedDate, "eeee, MMMM d, yyyy")}
                   </span>
-                  <span className="text-xs text-[#6B7891]">
-                    {slotLabel(selectedSlot.startTime, timezone, is24h)} – {slotLabel(selectedSlot.endTime, timezone, is24h)}
+                  <span className="text-xs text-white/65 tabular-nums">
+                    {slotLabel(selectedSlot.startTime, timezone, is24h)} –{" "}
+                    {slotLabel(selectedSlot.endTime, timezone, is24h)}
                   </span>
                 </div>
               </div>
             )}
 
-            <div className="flex items-center gap-3 text-sm text-[#4A5670]">
-              <Clock size={16} className="text-primary shrink-0" />
-              <span>30 min Call</span>
+            <div className="flex items-center gap-3 text-sm text-white/80">
+              <Clock size={16} className="text-[#8EA2FF] shrink-0" />
+              <span>30 min Discovery Call</span>
             </div>
-            <div className="flex items-center gap-3 text-sm text-[#4A5670]">
-              <CheckCircle2 size={16} className="text-primary shrink-0" />
+            <div className="flex items-center gap-3 text-sm text-white/80">
+              <CheckCircle2 size={16} className="text-[#8EA2FF] shrink-0" />
               <span>Google Meet / Video Call</span>
             </div>
-            <div className="flex items-center gap-3 text-sm text-[#4A5670]">
-              <Globe size={16} className="text-primary shrink-0" />
+            <div className="flex items-center gap-3 text-sm text-white/80">
+              <Globe size={16} className="text-[#8EA2FF] shrink-0" />
               <span className="truncate">{timezone}</span>
             </div>
           </div>
         </div>
 
-        <div className="mt-8 text-[11px] text-[#4A5670]">
-          © 2026 Rhinon Labs. All rights reserved.
+        <div className="mt-8 pt-6 border-t border-white/10 text-xs text-white/55">
+          NDA available on request · No obligation
         </div>
       </div>
 
       {/* Right Column: Dynamic Steps */}
-      <div className="flex-1 p-5 md:p-8 flex flex-col justify-center overflow-y-auto">
+      <div className="flex-1 p-6 md:p-8 flex flex-col justify-center overflow-y-auto bg-white/95">
         <AnimatePresence mode="wait">
           {step === 1 && (
             <motion.div
               key="step1"
-              initial={{ opacity: 0, x: 20 }}
+              initial={{ opacity: 0, x: 16 }}
               animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: -20 }}
+              exit={{ opacity: 0, x: -16 }}
               className="flex flex-col lg:flex-row gap-6 lg:gap-10 w-full items-stretch"
             >
-              {/* Calendar Panel (Takes more width to be bigger) */}
+              {/* Calendar Panel */}
               <div className="flex-[2.2] flex flex-col justify-between">
                 <div>
-                  <div className="flex items-center justify-between mb-8">
-                    <span className="font-bold text-lg text-[#0B0F19]">
+                  <div className="flex items-center justify-between mb-7">
+                    <span className="font-display font-bold text-lg text-[#0B0F19]">
                       {format(currentDate, "MMMM yyyy")}
                     </span>
                     <div className="flex items-center gap-2">
                       <button
+                        type="button"
                         onClick={prevMonth}
                         aria-label="Previous month"
-                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200 hover:bg-gray-200/70 hover:border-gray-300 transition-all text-[#4A5670] hover:text-[#0B0F19] disabled:opacity-30 disabled:pointer-events-none"
+                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200/80 hover:border-[#1C2BFF]/50 hover:text-[#1C2BFF] transition-all text-[#4A5670] disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
                         disabled={
                           year === new Date().getFullYear() &&
                           month <= new Date().getMonth()
@@ -350,17 +379,18 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                         <ChevronLeft size={18} />
                       </button>
                       <button
+                        type="button"
                         onClick={nextMonth}
                         aria-label="Next month"
-                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200 hover:bg-gray-200/70 hover:border-gray-300 transition-all text-[#4A5670] hover:text-[#0B0F19]"
+                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200/80 hover:border-[#1C2BFF]/50 hover:text-[#1C2BFF] transition-all text-[#4A5670] cursor-pointer"
                       >
                         <ChevronRight size={18} />
                       </button>
                     </div>
                   </div>
 
-                  {/* Calendar Grid Header (Upper case, tracking spacing) */}
-                  <div className="grid grid-cols-7 gap-1.5 sm:gap-3 text-center text-[10px] font-bold text-[#4A5670] uppercase tracking-widest mb-4">
+                  {/* Calendar Grid Header */}
+                  <div className="grid grid-cols-7 gap-1.5 sm:gap-2.5 text-center font-label text-[10px] font-semibold text-[#6B7891] uppercase tracking-[0.14em] mb-3.5">
                     <span>Sun</span>
                     <span>Mon</span>
                     <span>Tue</span>
@@ -370,11 +400,16 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                     <span>Sat</span>
                   </div>
 
-                  {/* Calendar Days - Bigger grid and cells */}
-                  <div className="grid grid-cols-7 gap-1.5 sm:gap-3">
+                  {/* Calendar Days */}
+                  <div className="grid grid-cols-7 gap-1.5 sm:gap-2.5">
                     {calendarCells.map((cell, idx) => {
                       if (cell === null) {
-                        return <div key={`empty-${idx}`} className="w-full aspect-square" />;
+                        return (
+                          <div
+                            key={`empty-${idx}`}
+                            className="w-full aspect-square"
+                          />
+                        );
                       }
 
                       const active = !isPastDate(cell) && !isWeekend(cell);
@@ -383,18 +418,16 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                       return (
                         <button
                           key={`day-${cell}`}
+                          type="button"
                           onClick={() => active && handleDateSelect(cell)}
                           disabled={!active}
-                          className={`
-                            w-full aspect-square rounded-lg sm:rounded-xl text-sm sm:text-base font-bold flex items-center justify-center transition-all
-                            ${
-                              selected
-                                ? "bg-white text-black shadow-glow scale-[1.05]"
-                                : active
-                                ? "bg-[#F2F5FC] border border-gray-200/80 text-[#0B0F19] hover:bg-[#1C2BFF]/10 hover:border-[#1C2BFF]/40 active:scale-95"
-                                : "text-[#0B0F19]/10 bg-transparent border-transparent cursor-not-allowed"
-                            }
-                          `}
+                          className={`w-full aspect-square rounded-xl text-sm sm:text-base font-bold tabular-nums flex items-center justify-center transition-all ${
+                            selected
+                              ? "bg-[#1C2BFF] text-white shadow-md shadow-[#1C2BFF]/25 scale-[1.04] cursor-pointer"
+                              : active
+                              ? "bg-[#F2F5FC] border border-gray-200/80 text-[#0B0F19] hover:bg-[#EEF2FF] hover:border-[#1C2BFF]/60 hover:text-[#1C2BFF] active:scale-95 cursor-pointer"
+                              : "text-[#0B0F19]/20 bg-transparent border border-transparent cursor-not-allowed"
+                          }`}
                         >
                           {cell}
                         </button>
@@ -404,23 +437,39 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                 </div>
               </div>
 
-              {/* Time Slots Panel - Width fixed to lg:w-72, hides scrollbar */}
-              <div className={`w-full lg:w-72 flex-col border-t lg:border-t-0 lg:border-l border-gray-200 pt-6 lg:pt-0 lg:pl-10 ${selectedDate ? 'flex' : 'hidden lg:flex'}`}>
+              {/* Time Slots Panel */}
+              <div
+                className={`w-full lg:w-72 flex-col border-t lg:border-t-0 lg:border-l border-gray-200/80 pt-6 lg:pt-0 lg:pl-8 ${
+                  selectedDate ? "flex" : "hidden lg:flex"
+                }`}
+              >
                 <div className="flex items-center justify-between mb-4 border-b border-gray-200/80 pb-3">
-                  <span className="font-bold text-sm text-[#0B0F19]">
-                    {selectedDate ? format(selectedDate, "eeee, d MMMM") : "Select Date"}
+                  <span className="font-display font-bold text-sm text-[#0B0F19]">
+                    {selectedDate
+                      ? format(selectedDate, "eeee, d MMMM")
+                      : "Select Date"}
                   </span>
                   {selectedDate && (
-                    <div className="flex items-center gap-1 bg-[#F2F5FC] p-1 rounded-lg border border-gray-200 text-[10px]">
+                    <div className="flex items-center gap-1 bg-[#F2F5FC] p-1 rounded-lg border border-gray-200/80 text-[11px]">
                       <button
+                        type="button"
                         onClick={() => setIs24h(false)}
-                        className={`px-2 py-1 rounded font-bold transition-all ${!is24h ? "bg-white/10 text-[#0B0F19]" : "text-gray-400 hover:text-[#0B0F19]"}`}
+                        className={`px-2 py-0.5 rounded-md font-semibold transition-all cursor-pointer ${
+                          !is24h
+                            ? "bg-[#1C2BFF] text-white"
+                            : "text-[#6B7891] hover:text-[#0B0F19]"
+                        }`}
                       >
                         12h
                       </button>
                       <button
+                        type="button"
                         onClick={() => setIs24h(true)}
-                        className={`px-2 py-1 rounded font-bold transition-all ${is24h ? "bg-white/10 text-[#0B0F19]" : "text-gray-400 hover:text-[#0B0F19]"}`}
+                        className={`px-2 py-0.5 rounded-md font-semibold transition-all cursor-pointer ${
+                          is24h
+                            ? "bg-[#1C2BFF] text-white"
+                            : "text-[#6B7891] hover:text-[#0B0F19]"
+                        }`}
                       >
                         24h
                       </button>
@@ -428,70 +477,74 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                   )}
                 </div>
 
-                {/* Time slots container - fixed height, scrollbar completely hidden */}
                 <div className="h-[360px] lg:h-[400px] overflow-y-auto space-y-2 pr-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-                  {selectedDate ? (() => {
-                    if (loadingSlots) {
-                      return (
-                        <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                          <span className="w-5 h-5 border-2 border-white/20 border-t-white/60 rounded-full animate-spin mb-3" />
-                          <p className="text-xs text-[#4A5670]">Checking availability…</p>
-                        </div>
-                      );
-                    }
+                  {selectedDate ? (
+                    (() => {
+                      if (loadingSlots) {
+                        return (
+                          <div className="h-full flex flex-col items-center justify-center py-16 text-center">
+                            <Loader2 className="w-6 h-6 text-[#1C2BFF] animate-spin mb-3" />
+                            <p className="text-xs text-[#4A5670]">
+                              Checking availability…
+                            </p>
+                          </div>
+                        );
+                      }
 
-                    if (slotsError) {
-                      return (
-                        <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                          <Clock className="w-8 h-8 text-[#0B0F19]/10 mb-3" />
-                          <p className="text-xs text-[#4A5670] max-w-[190px]">{slotsError}</p>
-                        </div>
-                      );
-                    }
+                      if (slotsError) {
+                        return (
+                          <div className="h-full flex flex-col items-center justify-center py-16 text-center">
+                            <Clock className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                            <p className="text-xs text-[#4A5670] max-w-[190px]">
+                              {slotsError}
+                            </p>
+                          </div>
+                        );
+                      }
 
-                    if (slots.length === 0) {
-                      return (
-                        <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                          <Clock className="w-8 h-8 text-[#0B0F19]/10 mb-3" />
-                          <p className="text-xs text-[#4A5670] max-w-[170px]">
-                            No slots on this date. Please pick another day.
-                          </p>
-                        </div>
-                      );
-                    }
+                      if (slots.length === 0) {
+                        return (
+                          <div className="h-full flex flex-col items-center justify-center py-16 text-center">
+                            <Clock className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                            <p className="text-xs text-[#4A5670] max-w-[170px]">
+                              No slots on this date. Please pick another day.
+                            </p>
+                          </div>
+                        );
+                      }
 
-                    if (slots.every((s) => !s.available)) {
-                      return (
-                        <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                          <Clock className="w-8 h-8 text-[#0B0F19]/10 mb-3" />
-                          <p className="text-xs text-[#4A5670] max-w-[180px]">
-                            Fully booked on this date. Please pick another day.
-                          </p>
-                        </div>
-                      );
-                    }
+                      if (slots.every((s) => !s.available)) {
+                        return (
+                          <div className="h-full flex flex-col items-center justify-center py-16 text-center">
+                            <Clock className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                            <p className="text-xs text-[#4A5670] max-w-[180px]">
+                              Fully booked on this date. Please pick another day.
+                            </p>
+                          </div>
+                        );
+                      }
 
-                    // Booked slots stay visible but disabled, so it's obvious the day is
-                    // filling up rather than the times silently vanishing.
-                    return slots.map((slot) => (
-                      <button
-                        key={slot.startTime}
-                        onClick={() => handleTimeSelect(slot)}
-                        disabled={!slot.available}
-                        title={slot.available ? undefined : "Already booked"}
-                        className={`w-full py-3 px-4 rounded-xl border text-sm font-semibold text-center transition-all duration-200 ${
-                          slot.available
-                            ? "border-gray-200/80 bg-[#F2F5FC] hover:bg-gray-200/70 hover:border-primary/50 text-[#0B0F19] hover:text-[#0B0F19] active:scale-[0.98]"
-                            : "border-gray-200/80 bg-transparent text-gray-400 line-through cursor-not-allowed"
-                        }`}
-                      >
-                        {slotLabel(slot.startTime, timezone, is24h)}
-                      </button>
-                    ));
-                  })() : (
+                      return slots.map((slot) => (
+                        <button
+                          key={slot.startTime}
+                          type="button"
+                          onClick={() => handleTimeSelect(slot)}
+                          disabled={!slot.available}
+                          title={slot.available ? undefined : "Already booked"}
+                          className={`w-full py-3 px-4 rounded-xl border text-sm font-semibold tabular-nums text-center transition-all duration-200 ${
+                            slot.available
+                              ? "border-gray-200/80 bg-[#F2F5FC] hover:bg-[#1C2BFF] hover:border-[#1C2BFF] text-[#0B0F19] hover:text-white active:scale-[0.98] cursor-pointer"
+                              : "border-gray-200/60 bg-gray-50 text-gray-400 line-through cursor-not-allowed"
+                          }`}
+                        >
+                          {slotLabel(slot.startTime, timezone, is24h)}
+                        </button>
+                      ));
+                    })()
+                  ) : (
                     <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                      <Calendar className="w-8 h-8 text-[#0B0F19]/10 mb-3" />
-                      <p className="text-xs text-[#4A5670] max-w-[170px]">
+                      <Calendar className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                      <p className="text-xs text-[#4A5670] max-w-[180px]">
                         Select a date from the calendar to view available slots.
                       </p>
                     </div>
@@ -504,73 +557,90 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
           {step === 2 && (
             <motion.div
               key="step2"
-              initial={{ opacity: 0, x: 20 }}
+              initial={{ opacity: 0, x: 16 }}
               animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: -20 }}
+              exit={{ opacity: 0, x: -16 }}
               className="w-full max-w-lg mx-auto"
             >
-              <form onSubmit={handleFormSubmit} className="space-y-2">
+              <form onSubmit={handleFormSubmit} className="space-y-4">
                 {submitError && (
-                  <div className="p-3 bg-red-500/10 border border-red-500/20 text-red-400 text-xs rounded-xl select-none">
+                  <div className="p-3.5 bg-red-50 border border-red-200 text-red-700 text-xs font-medium rounded-xl">
                     {submitError}
                   </div>
                 )}
-                {/* Your name * */}
-                <div className="space-y-2">
-                  <label htmlFor="name" className="text-[13px] font-medium text-[#0B0F19] select-none">
-                    Your name *
-                  </label>
-                  <input
-                    type="text"
-                    name="name"
-                    id="name"
-                    required
-                    value={formData.name}
-                    onChange={handleInputChange}
-                    className="w-full px-3 py-2 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:outline-none rounded-[10px] text-sm text-[#0B0F19] transition-all placeholder-gray-400"
-                  />
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div className="space-y-1.5">
+                    <label
+                      htmlFor="name"
+                      className="text-xs font-semibold text-[#0B0F19]"
+                    >
+                      Your name *
+                    </label>
+                    <input
+                      type="text"
+                      name="name"
+                      id="name"
+                      required
+                      placeholder="Full name"
+                      value={formData.name}
+                      onChange={handleInputChange}
+                      className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:ring-2 focus:ring-[#1C2BFF]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
+                    />
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <label
+                      htmlFor="email"
+                      className="text-xs font-semibold text-[#0B0F19]"
+                    >
+                      Email address *
+                    </label>
+                    <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      required
+                      placeholder="you@company.com"
+                      value={formData.email}
+                      onChange={handleInputChange}
+                      className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:ring-2 focus:ring-[#1C2BFF]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
+                    />
+                  </div>
                 </div>
 
-                {/* Email address * */}
-                <div className="space-y-2">
-                  <label htmlFor="email" className="text-[13px] font-medium text-[#0B0F19] select-none">
-                    Email address *
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    id="email"
-                    required
-                    value={formData.email}
-                    onChange={handleInputChange}
-                    className="w-full px-3 py-2 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:outline-none rounded-[10px] text-sm text-[#0B0F19] transition-all placeholder-gray-400"
-                  />
-                </div>
-
-                {/* Phone Number * */}
-                <div className="space-y-2">
-                  <label htmlFor="phone" className="text-[13px] font-medium text-[#0B0F19] flex items-center gap-1.5 select-none">
+                {/* Phone Number */}
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="phone"
+                    className="text-xs font-semibold text-[#0B0F19] flex items-center gap-1.5"
+                  >
                     Phone Number *
-                    <span className="w-3.5 h-3.5 rounded-full border border-white/30 text-[9px] flex items-center justify-center font-bold text-[#6B7891] cursor-pointer hover:border-gray-200/800 hover:text-[#0B0F19] transition-colors" title="For calendar and meeting notifications">
+                    <span
+                      className="w-4 h-4 rounded-full border border-gray-300 text-[10px] flex items-center justify-center font-bold text-[#6B7891]"
+                      title="For calendar and meeting notifications"
+                    >
                       i
                     </span>
                   </label>
-                  <div className="flex rounded-[10px] border border-gray-200 bg-white focus-within:border-[#1C2BFF] transition-all overflow-hidden">
-                    <div className="relative flex items-center bg-[#F8FAFC] border-r border-gray-200">
+                  <div className="flex rounded-xl border border-gray-200 bg-white focus-within:border-[#1C2BFF] focus-within:ring-2 focus-within:ring-[#1C2BFF]/15 transition-all overflow-hidden">
+                    <div className="relative flex items-center bg-[#F2F5FC] border-r border-gray-200">
                       <select
                         value={countryCode}
                         onChange={(e) => setCountryCode(e.target.value)}
-                        className="bg-transparent text-xs font-medium text-[#0B0F19]/90 pl-3 pr-6 py-2.5 focus:outline-none cursor-pointer appearance-none tracking-wide"
+                        className="bg-transparent text-xs font-semibold text-[#0B0F19] pl-3 pr-6 py-2.5 focus:outline-none cursor-pointer appearance-none"
                       >
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+91">IN (+91)</option>
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+1">US (+1)</option>
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+44">UK (+44)</option>
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+61">AU (+61)</option>
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+49">DE (+49)</option>
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+65">SG (+65)</option>
-                        <option className="bg-[#F8FAFC] text-[#0B0F19] py-1" value="+971">AE (+971)</option>
+                        <option value="+91">IN (+91)</option>
+                        <option value="+1">US (+1)</option>
+                        <option value="+44">UK (+44)</option>
+                        <option value="+61">AU (+61)</option>
+                        <option value="+49">DE (+49)</option>
+                        <option value="+65">SG (+65)</option>
+                        <option value="+971">AE (+971)</option>
                       </select>
-                      <span className="absolute right-2 pointer-events-none text-[9px] text-[#6B7891]">▼</span>
+                      <span className="absolute right-2 pointer-events-none text-[9px] text-[#6B7891]">
+                        ▼
+                      </span>
                     </div>
                     <input
                       type="tel"
@@ -580,14 +650,17 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                       placeholder="Phone number"
                       value={formData.phone}
                       onChange={handleInputChange}
-                      className="flex-1 px-3 py-2 bg-transparent focus:outline-none text-sm text-[#0B0F19] placeholder-gray-400"
+                      className="flex-1 px-3.5 py-2.5 bg-transparent focus:outline-none text-sm text-[#0B0F19] placeholder:text-gray-400"
                     />
                   </div>
                 </div>
 
                 {/* Website / LinkedIn */}
-                <div className="space-y-2">
-                  <label htmlFor="website" className="text-[13px] font-medium text-[#0B0F19] select-none">
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="website"
+                    className="text-xs font-semibold text-[#0B0F19]"
+                  >
                     Website or LinkedIn
                   </label>
                   <input
@@ -597,20 +670,25 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                     placeholder="e.g. yourcompany.com or linkedin.com/in/..."
                     value={formData.website}
                     onChange={handleInputChange}
-                    className="w-full px-3 py-2 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:outline-none rounded-[10px] text-sm text-[#0B0F19] transition-all placeholder-gray-400"
+                    className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:ring-2 focus:ring-[#1C2BFF]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
                   />
                 </div>
 
-                {/* What do you want to build? * */}
-                <div className="space-y-2">
-                  <label htmlFor="buildTarget" className="text-[13px] font-medium text-[#0B0F19] select-none">
+                {/* What do you want to build? */}
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="buildTarget"
+                    className="text-xs font-semibold text-[#0B0F19]"
+                  >
                     What do you want to build? *
                   </label>
                   <CustomSelect
                     id="buildTarget"
                     required
                     value={formData.buildTarget}
-                    onChange={(val) => setFormData((prev) => ({ ...prev, buildTarget: val }))}
+                    onChange={(val) =>
+                      setFormData((prev) => ({ ...prev, buildTarget: val }))
+                    }
                     placeholder="Select an option"
                     options={[
                       { value: "MVP", label: "MVP" },
@@ -624,16 +702,20 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                   />
                 </div>
 
-                {/* Budget range & Ideal start date */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div className="space-y-2">
-                    <label htmlFor="budgetRange" className="text-[13px] font-medium text-[#0B0F19] select-none">
+                  <div className="space-y-1.5">
+                    <label
+                      htmlFor="budgetRange"
+                      className="text-xs font-semibold text-[#0B0F19]"
+                    >
                       Budget Range
                     </label>
                     <CustomSelect
                       id="budgetRange"
                       value={formData.budgetRange}
-                      onChange={(val) => setFormData((prev) => ({ ...prev, budgetRange: val }))}
+                      onChange={(val) =>
+                        setFormData((prev) => ({ ...prev, budgetRange: val }))
+                      }
                       placeholder="Select range"
                       options={[
                         { value: "Under 10k", label: "Under 10k" },
@@ -645,34 +727,50 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                     />
                   </div>
 
-                  <div className="space-y-2">
-                    <label htmlFor="idealStartDate" className="text-[13px] font-medium text-[#0B0F19] select-none">
+                  <div className="space-y-1.5">
+                    <label
+                      htmlFor="idealStartDate"
+                      className="text-xs font-semibold text-[#0B0F19]"
+                    >
                       Ideal Start Date
                     </label>
                     <CustomSelect
                       id="idealStartDate"
                       value={formData.idealStartDate}
-                      onChange={(val) => setFormData((prev) => ({ ...prev, idealStartDate: val }))}
+                      onChange={(val) =>
+                        setFormData((prev) => ({ ...prev, idealStartDate: val }))
+                      }
                       placeholder="Select timeframe"
                       options={[
-                        { value: "Immediately (within 1-2 weeks)", label: "Immediately (within 1-2 weeks)" },
+                        {
+                          value: "Immediately (within 1-2 weeks)",
+                          label: "Immediately (within 1-2 weeks)",
+                        },
                         { value: "Within 1 month", label: "Within 1 month" },
                         { value: "1 - 3 months", label: "1 - 3 months" },
-                        { value: "Just exploring options", label: "Just exploring options" },
+                        {
+                          value: "Just exploring options",
+                          label: "Just exploring options",
+                        },
                       ]}
                     />
                   </div>
                 </div>
 
                 {/* Team Size */}
-                <div className="space-y-2">
-                  <label htmlFor="teamSize" className="text-[13px] font-medium text-[#0B0F19] select-none">
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="teamSize"
+                    className="text-xs font-semibold text-[#0B0F19]"
+                  >
                     Team Size
                   </label>
                   <CustomSelect
                     id="teamSize"
                     value={formData.teamSize}
-                    onChange={(val) => setFormData((prev) => ({ ...prev, teamSize: val }))}
+                    onChange={(val) =>
+                      setFormData((prev) => ({ ...prev, teamSize: val }))
+                    }
                     placeholder="Select option"
                     options={[
                       { value: "Just me (1)", label: "Just me (1)" },
@@ -685,39 +783,49 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                 </div>
 
                 {/* Terms and Bottom Buttons */}
-                <div className="pt-6 flex flex-col gap-5 border-t border-gray-200/80 mt-6">
-                  <p className="text-[13px] text-[#4A5670] leading-relaxed select-none">
-                    By proceeding, you agree to Rhinon Labs'{" "}
-                    <Link href="/privacy-terms" className="font-semibold text-[#0B0F19] underline hover:text-[#0B0F19] transition-colors">
+                <div className="pt-5 flex flex-col gap-4 border-t border-gray-200/80 mt-5">
+                  <p className="text-xs text-[#6B7891] leading-relaxed">
+                    By proceeding, you agree to RhinonLabs&apos;{" "}
+                    <Link
+                      href="/privacy-terms"
+                      className="font-semibold text-[#1C2BFF] hover:underline"
+                    >
                       Terms
                     </Link>{" "}
                     and{" "}
-                    <Link href="/privacy-terms" className="font-semibold text-[#0B0F19] underline hover:text-[#0B0F19] transition-colors">
+                    <Link
+                      href="/privacy-terms"
+                      className="font-semibold text-[#1C2BFF] hover:underline"
+                    >
                       Privacy Policy
-                    </Link>.
+                    </Link>
+                    .
                   </p>
 
-                  <div className="flex items-center justify-end gap-6">
+                  <div className="flex items-center justify-end gap-4">
                     <button
                       type="button"
                       onClick={() => setStep(1)}
                       disabled={submitting}
-                      className="text-[#4A5670] hover:text-[#0B0F19] font-semibold text-sm transition-all disabled:opacity-50"
+                      className="px-5 py-2.5 rounded-full bg-[#F2F5FC] hover:bg-gray-200/80 border border-gray-200 text-[#0B0F19] font-semibold text-sm transition-colors disabled:opacity-50 cursor-pointer"
                     >
                       Back
                     </button>
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="px-6 py-2 rounded-full bg-white text-black font-semibold text-sm hover:bg-white/90 active:scale-95 transition-all shadow-glow-sm disabled:opacity-50 flex items-center justify-center gap-2"
+                      className="px-7 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold text-sm transition-colors disabled:opacity-60 inline-flex items-center justify-center gap-2 cursor-pointer"
                     >
                       {submitting ? (
                         <>
-                          <span className="w-3.5 h-3.5 border-2 border-black border-t-transparent rounded-full animate-spin"></span>
+                          <Loader2 className="w-4 h-4 animate-spin" />
                           Confirming...
                         </>
                       ) : (
-                        "Confirm"
+                        <>
+                          Confirm Booking
+                          <ArrowUpRight className="w-4 h-4" />
+                        </>
                       )}
                     </button>
                   </div>
@@ -729,14 +837,14 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
           {step === 3 && (
             <motion.div
               key="step3"
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 0, scale: 0.96 }}
               animate={{ opacity: 1, scale: 1 }}
               className="w-full max-w-md mx-auto text-center py-12 px-4 flex flex-col items-center justify-center"
             >
-              <div className="w-16 h-16 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-6 shadow-glow">
+              <div className="w-16 h-16 rounded-full bg-[#EEF2FF] border border-[#1C2BFF]/20 flex items-center justify-center text-[#1C2BFF] mb-6">
                 <CheckCircle2 size={32} />
               </div>
-              <h3 className="text-2xl font-bold text-[#0B0F19] mb-2">
+              <h3 className="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">
                 {booked ? "Booking Confirmed!" : "Request Received"}
               </h3>
               <p className="text-[#4A5670] text-sm mb-6 leading-relaxed max-w-sm">
@@ -746,9 +854,10 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
               </p>
 
               {booked && selectedSlot && (
-                <p className="text-[#0B0F19] text-sm font-semibold mb-4">
+                <p className="text-[#0B0F19] text-sm font-semibold tabular-nums mb-5 px-4 py-2 rounded-full bg-[#F2F5FC] border border-gray-200/80">
                   {format(new Date(selectedSlot.startTime), "eeee, MMMM d")} ·{" "}
-                  {slotLabel(selectedSlot.startTime, timezone, is24h)} – {slotLabel(selectedSlot.endTime, timezone, is24h)}
+                  {slotLabel(selectedSlot.startTime, timezone, is24h)} –{" "}
+                  {slotLabel(selectedSlot.endTime, timezone, is24h)}
                 </p>
               )}
 
@@ -757,24 +866,25 @@ export default function SchedulerCore({ onClose, heading, headingLevel = "h3" }:
                   href={meetLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mb-8 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary/15 border border-primary/30 text-sm font-semibold text-[#0B0F19] hover:bg-primary/25 transition-all"
+                  className="mb-6 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-sm font-semibold text-white transition-colors"
                 >
                   Join with Google Meet
+                  <ArrowUpRight className="w-4 h-4" />
                 </a>
               )}
-              {!meetLink && <div className="mb-8" />}
 
               {onClose ? (
                 <button
+                  type="button"
                   onClick={onClose}
-                  className="px-8 py-3 rounded-xl border border-gray-200 bg-[#F2F5FC] hover:bg-gray-200/70 text-sm font-semibold transition-all"
+                  className="px-7 py-2.5 rounded-full border border-gray-200 bg-[#F2F5FC] hover:bg-gray-200/70 text-sm font-semibold text-[#0B0F19] transition-colors cursor-pointer"
                 >
                   Close Window
                 </button>
               ) : (
                 <Link
                   href="/"
-                  className="px-8 py-3 rounded-xl border border-gray-200 bg-[#F2F5FC] hover:bg-gray-200/70 text-sm font-semibold transition-all"
+                  className="px-7 py-2.5 rounded-full border border-gray-200 bg-[#F2F5FC] hover:bg-gray-200/70 text-sm font-semibold text-[#0B0F19] transition-colors"
                 >
                   Back to Home
                 </Link>

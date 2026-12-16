@@ -77,7 +77,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             <ResilientImage
               src={STITCH_IMAGES.logoDark}
               alt="RhinonLabs Logo"
-              className="h-7 sm:h-8 w-auto object-contain"
+              className="h-7 sm:h-15 w-auto object-contain"
               fallbackTitle="RhinonLabs"
               fallbackSubtitle=""
             />
@@ -85,16 +85,16 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
 
           <nav
             aria-label="Primary Navigation"
-            className="hidden lg:flex items-center gap-1 text-sm font-medium text-[#0B0F19]"
+            className="hidden xl:flex items-center gap-1 text-sm font-medium text-[#0B0F19]"
           >
             {leadingMenus.map((menu) => {
               const isOpen = activeMenu === menu.id;
               return (
-                <button
+                <Link
                   key={menu.id}
-                  type="button"
+                  href={menu.viewAllHref}
                   onMouseEnter={() => handleMouseEnter(menu.id)}
-                  onClick={() => setActiveMenu(isOpen ? null : menu.id)}
+                  onClick={() => setActiveMenu(null)}
                   aria-expanded={isOpen}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                     isOpen
@@ -109,7 +109,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                     }`}
                     aria-hidden="true"
                   />
-                </button>
+                </Link>
               );
             })}
 
@@ -165,7 +165,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             aria-label="Toggle Menu"
             aria-expanded={mobileOpen}
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="lg:hidden p-2.5 rounded-full border border-gray-200 text-[#0B0F19] hover:bg-gray-50 transition-colors cursor-pointer"
+            className="xl:hidden p-2.5 rounded-full border border-gray-200 text-[#0B0F19] hover:bg-gray-50 transition-colors cursor-pointer"
           >
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>

@@ -8,6 +8,8 @@ import { TableOfContents } from "@/components/Common/Blog/TableOfContents";
 import { BlogSideRail } from "@/components/Common/Blog/BlogSideRail";
 import { extractToc } from "@/components/Common/Blog/blocks";
 import StickyCallButton from "@/components/Common/CTA/StickyCallButton";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
 import { SCHEMA_IDS } from "@/lib/site";
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
@@ -80,14 +82,17 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
 
           {/* Middle — scrollable article */}
           <article className="min-w-0">
-            <span className="mb-5 inline-block text-xs font-black uppercase tracking-[0.2em] text-[#4A5670]">
-              {category}
-            </span>
+            <div className="mb-5">
+              <EyebrowPill>{category}</EyebrowPill>
+            </div>
 
             {/* Title + description */}
-            <h1 className="text-2xl md:text-[2.4rem] font-black text-foreground leading-[1.08] tracking-tight mb-7">
-              {caseStudy.title}
-            </h1>
+            <ScrollRevealText
+              as="h1"
+              text={caseStudy.title}
+              accentLastWord
+              className="font-display text-2xl md:text-[2.5rem] font-extrabold text-[#0B0F19] leading-[1.08] tracking-[-0.03em] mb-7"
+            />
             <p className="text-md md:text-lg text-[#4A5670] leading-relaxed mb-10">
               {caseStudy.description}
             </p>

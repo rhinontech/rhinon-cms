@@ -630,7 +630,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                 <Link
                   key={item.slug}
                   href={`/blogs/${item.slug}`}
-                  className="group flex flex-col rounded-2xl border border-gray-200 bg-white hover:bg-[#F2F5FC] hover:border-gray-300 transition-all overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)]"
+                  className="group flex flex-col rounded-2xl border border-[#E3E8F2] bg-white hover:bg-[#F2F5FC] hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)]"
                 >
                   {item.coverImage && (
                     <div className="relative aspect-16/10 w-full overflow-hidden bg-[#F2F5FC]">
@@ -650,7 +650,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                         {item.category}
                       </span>
                     )}
-                    <h3 className="text-base font-semibold text-[#0B0F19] group-hover:text-[#0B0F19] transition-colors line-clamp-2 leading-snug mb-2">
+                    <h3 className="text-base font-semibold text-[#0B0F19] group-hover:text-[#1C2BFF] group-active:text-[#1C2BFF] transition-colors line-clamp-2 leading-snug mb-2">
                       {item.title}
                     </h3>
                     <p className="text-xs text-[#6B7891] line-clamp-2 mb-4 leading-relaxed">

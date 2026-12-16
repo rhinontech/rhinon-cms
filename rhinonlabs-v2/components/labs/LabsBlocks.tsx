@@ -71,17 +71,35 @@ export function WorkCarousel({ cards }: { cards: WorkCard[] }) {
               </div>
               <div className="flex flex-1 flex-col p-6 text-white" style={{ background: PANELS[i % PANELS.length] }}>
                 <span className="w-fit rounded-lg bg-white px-3 py-1.5 font-display text-base font-extrabold tracking-tight text-[#0B0F19]">{c.name}</span>
-                <p className="mt-5 line-clamp-3 min-h-[5.25rem] text-[21px] leading-7 text-white">{c.headline}</p>
-                {c.facts.length > 0 && (
-                  <div className="mt-6 grid grid-cols-2 gap-4 border-y border-white/20 py-5">
-                    {c.facts.slice(0, 2).map((f) => (
+                <p className="mt-5 line-clamp-3 min-h-[5.25rem] text-[21px] leading-7 text-white">
+                  {c.name === "SR Fitout" && c.headline === "Turnkey Studio, Online"
+                    ? "Marketing site, client project-intake portal, and admin dashboard."
+                    : c.headline}
+                </p>
+                {/* hardcoded data here for 1 case study named srfitout other data fetched from backend */}
+                {(() => {
+                  const facts =
+                    c.facts.length > 0
+                      ? c.facts
+                      : c.name === "SR Fitout"
+                        ? [
+                            { value: "srfitout.com", label: "Live in production" },
+                            { value: "4 Weeks", label: "From kick-off to launch" },
+                          ]
+                        : [];
+                  return (
+                    facts.length > 0 && (
+                      <div className="mt-6 grid grid-cols-2 gap-4 border-y border-white/20 py-5">
+                        {facts.slice(0, 2).map((f) => (
                       <div key={f.label}>
                         <p className="font-display text-[22px] font-extrabold leading-tight">{f.value}</p>
                         <p className="mt-1 text-xs leading-5 text-white/75">{f.label}</p>
                       </div>
-                    ))}
-                  </div>
-                )}
+                        ))}
+                      </div>
+                    )
+                  );
+                })()}
                 <p className="mt-auto pt-5 text-[11px] font-semibold uppercase tracking-[0.12em] text-white/80">{c.tags.slice(0, 3).join("  •  ")}</p>
               </div>
             </>

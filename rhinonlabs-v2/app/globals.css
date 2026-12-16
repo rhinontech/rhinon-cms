@@ -11,7 +11,7 @@
   --color-obsidian: #0B0F19;         /* navy: panels, footer, ink */
   --color-obsidian-surface: #111726;
   --color-ink-primary: #0B0F19;
-  --color-ink-secondary: #4A5670;
+  --color-ink-secondary: #1F2937;
   --color-off-white: #F2F5FC;
   --color-border-subtle: #E3E8F2;
 
@@ -19,7 +19,7 @@
   --color-light-on-primary: #FFFFFF;
   --color-light-primary-container: #5B7BFF;
   --color-light-on-primary-container: #FFFFFF;
-  --color-light-secondary: #4A5670;
+  --color-light-secondary: #1F2937;
   --color-light-on-secondary: #FFFFFF;
   --color-light-surface: #FFFFFF;
   --color-light-surface-container: #F2F5FC;
@@ -433,4 +433,81 @@ section[id],
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Editorial typography for blog & case-study article bodies */
+.article-html {
+  color: #0B0F19;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.article-html p {
+  margin-bottom: 1.35rem;
+}
+
+.article-html h2 {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #0B0F19;
+  margin-top: 2.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.article-html h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #0B0F19;
+  margin-top: 1.85rem;
+  margin-bottom: 0.65rem;
+}
+
+.article-html ul,
+.article-html ol {
+  margin-bottom: 1.35rem;
+  padding-left: 1.5rem;
+}
+
+.article-html ul {
+  list-style-type: disc;
+}
+
+.article-html ol {
+  list-style-type: decimal;
+}
+
+.article-html li {
+  margin-bottom: 0.5rem;
+}
+
+.article-html strong {
+  color: #0B0F19;
+  font-weight: 700;
+}
+
+.article-html a {
+  color: #1C2BFF;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.article-html blockquote {
+  margin: 1.75rem 0;
+  padding: 0.75rem 1.25rem;
+  border-left: 3px solid #1C2BFF;
+  background: #F5F7FC;
+  border-radius: 0 0.75rem 0.75rem 0;
+  color: #0B0F19;
+}
+
+::selection {
+  background-color: #1C2BFF;
+  color: #FFFFFF;
 }
