@@ -100,7 +100,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   <h3 className={`font-display text-lg font-bold tracking-tight ${p.h}`}>{a.title}</h3>
-                  <p className={`text-base font-medium leading-relaxed ${p.p}`}>{a.text}</p>
+                  <p className={`text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${p.p}`}>{a.text}</p>
                 </div>
               </TemplateSpotlightCard>
             ))}
@@ -355,7 +355,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <Card key={c.title} d={d}>
               <div className={`font-label text-xs font-bold tabular-nums ${pal(d).ac}`}>{String(i + 1).padStart(2, "0")}</div>
               <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{c.title}</h3>
-              <p className={`mt-2 text-base font-medium leading-relaxed ${pal(d).p}`}>{c.text}</p>
+              <p className={`mt-2 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${pal(d).p}`}>{c.text}</p>
             </Card>
           ))}
         </Grid>
@@ -519,7 +519,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               </div>
             )}
             <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{m.title}</h3>
-            <p className={`mt-2 text-base font-medium leading-relaxed ${pal(d).p}`}>{m.text}</p>
+            <p className={`mt-2 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${pal(d).p}`}>{m.text}</p>
             <p className={`mt-3 pt-3 border-t ${d ? "border-[#1F2A44]" : "border-[#E3E8F2]"} text-sm ${pal(d).p}`}>
               <b className={pal(d).h}>Best for: </b>{m.bestFor}
             </p>
@@ -659,7 +659,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
 
       {items(s.proof).length > 0 && (
         <div className="border-b border-[#E3E8F2] bg-white/85 backdrop-blur-md px-5 py-8">
-          <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
+          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
             {items(s.proof).map((x) => (
               <div key={x.name}>
                 <div className="text-sm text-[#0B0F19]">{x.name}</div>
@@ -680,7 +680,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             className={`relative overflow-hidden scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : sectionTint(i / 2)}`}
           >
             <SectionDoodles seed={`${s.slug}-${x.key}`} palette={themeFor(s.category)} dark={d} />
-            <div className="relative mx-auto max-w-6xl">
+            <div className="relative mx-auto max-w-7xl">
               {x.eyebrow && (
                 <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}
@@ -701,7 +701,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
 
       {badges.length > 0 && (
         <div className="bg-[#0B0F19] border-t border-[#1F2A44] px-5 py-7">
-          <div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
+          <div className="mx-auto flex max-w-7xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
             {badges.map((b, i) => (
               <span key={b} className="inline-flex items-center gap-2">
                 {i > 0 && <span aria-hidden="true" className="text-[#2A3555]">·</span>}

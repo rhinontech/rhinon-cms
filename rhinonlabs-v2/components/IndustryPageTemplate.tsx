@@ -62,7 +62,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   <h3 className={`font-display text-lg font-bold tracking-tight ${p.h}`}>{a.title}</h3>
-                  <p className={`text-base font-medium leading-relaxed ${p.p}`}>{a.text}</p>
+                  <p className={`text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${p.p}`}>{a.text}</p>
                 </div>
               </TemplateSpotlightCard>
             ))}
@@ -175,7 +175,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
               {String(idx + 1).padStart(2, "0")}
             </span>
             <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{item.title}</h3>
-            <p className={`mt-2 text-base font-medium leading-relaxed ${pal(d).p}`}>{item.text}</p>
+            <p className={`mt-2 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${pal(d).p}`}>{item.text}</p>
           </TemplateSpotlightCard>
         ))}
       </div>
@@ -304,7 +304,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
             className={`relative overflow-hidden scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : sectionTint(i / 2)}`}
           >
             <SectionDoodles seed={`${s.slug}-${x.key}`} palette={themeFor("industries")} dark={d} />
-            <div className="relative mx-auto max-w-6xl">
+            <div className="relative mx-auto max-w-7xl">
               {x.eyebrow && (
                 <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}

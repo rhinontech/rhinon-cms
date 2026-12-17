@@ -219,7 +219,7 @@ export function SecurityAndContact({
                 <span>No obligation, and nothing to pay to find out</span>
               </li>
             </ul>
-            <div className="flex flex-col items-start gap-3 pt-2">
+            <div className="flex flex-col items-center w-full sm:w-fit gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => onOpenScheduler?.()}
