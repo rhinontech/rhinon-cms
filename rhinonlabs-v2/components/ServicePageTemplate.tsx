@@ -79,7 +79,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
           <div className="flex flex-wrap gap-3">
             <Link
               href="/schedule-call"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] hover:-translate-y-0.5 active:translate-y-0 hover:shadow-[0_12px_28px_-10px_rgba(28,43,255,0.55)] transition-all text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
             >
               Get my quote <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </Link>
@@ -211,7 +211,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
         {s.pilot?.cta && (
           <Link
             href="/schedule-call"
-            className="inline-flex items-center gap-2 justify-center px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-2 justify-center px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] hover:-translate-y-0.5 active:translate-y-0 hover:shadow-[0_12px_28px_-10px_rgba(28,43,255,0.55)] transition-all text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
           >
             {s.pilot.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </Link>
@@ -395,7 +395,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
                 href="/schedule-call"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold shadow-[0_12px_28px_-10px_rgba(28,43,255,0.45)] transition-colors whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] hover:-translate-y-0.5 active:translate-y-0 hover:shadow-[0_12px_28px_-10px_rgba(28,43,255,0.55)] transition-all text-white text-sm font-semibold shadow-[0_12px_28px_-10px_rgba(28,43,255,0.45)] transition-colors whitespace-nowrap shrink-0"
               >
                 {s.hero.ctaLabel || 'Book a Free Discovery Call'}
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -478,7 +478,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
                   href={wa}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-xs font-semibold transition-colors w-fit whitespace-nowrap shrink-0"
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] hover:-translate-y-0.5 active:translate-y-0 hover:shadow-[0_12px_28px_-10px_rgba(28,43,255,0.55)] transition-all text-white text-xs font-semibold transition-colors w-fit whitespace-nowrap shrink-0"
                 >
                   Chat on WhatsApp
                 </a>

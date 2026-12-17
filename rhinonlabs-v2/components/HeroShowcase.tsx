@@ -103,7 +103,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.35, ease: EASE_OUT }}
-              className="text-lg sm:text-xl text-[#4A5670] max-w-xl leading-relaxed"
+              className="text-lg sm:text-xl text-[#1F2937] max-w-xl leading-relaxed"
             >
               We design, build, and run autonomous AI agents, mobile apps, and web platforms across
               the USA, UK, UAE, and India. Fixed scope, fixed price, and 100% IP ownership.
@@ -179,7 +179,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                   </div>
                   <div className="text-sm whitespace-nowrap">
                     <span className="font-semibold text-[#0B0F19]">{item.name}</span>
-                    <span className="text-[#4A5670] ml-1.5 text-xs">{item.tag}</span>
+                    <span className="text-[#1F2937] ml-1.5 text-xs">{item.tag}</span>
                   </div>
                   <div className="text-sm font-semibold ml-2 text-[#0B0F19] tabular-nums whitespace-nowrap">
                     {`${item.stat} `}
@@ -223,7 +223,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                   className={`relative overflow-hidden px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                     isSelected
                       ? 'text-white'
-                      : 'bg-[#F2F5FC] text-[#4A5670] hover:text-[#0B0F19]'
+                      : 'bg-[#F2F5FC] text-[#1F2937] hover:text-[#0B0F19]'
                   }`}
                 >
                   {isSelected && (
@@ -265,17 +265,17 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                       <span className="uppercase text-[#1C2BFF] font-semibold">
                         {activeItem.tag}
                       </span>
-                      <span aria-hidden="true" className="text-[#4A5670]">
+                      <span aria-hidden="true" className="text-[#1F2937]">
                         ·
                       </span>
-                      <span className="text-[#4A5670] uppercase">BUILT BY RHINONLABS</span>
+                      <span className="text-[#1F2937] uppercase">BUILT BY RHINONLABS</span>
                     </div>
 
                     <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-[#0B0F19]">
                       {activeItem.title}
                     </h2>
 
-                    <p className="text-base text-[#4A5670] leading-relaxed">{activeItem.desc}</p>
+                    <p className="text-base text-[#1F2937] leading-relaxed">{activeItem.desc}</p>
 
                     <ul className="flex flex-col gap-2 text-sm text-[#0B0F19] pt-1">
                       {activeItem.highlights.map((hl, i) => (
@@ -299,14 +299,14 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                         value={activeItem.s1}
                         className="block font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tabular-nums"
                       />
-                      <p className="text-sm text-[#4A5670] mt-0.5">{activeItem.l1}</p>
+                      <p className="text-sm text-[#1F2937] mt-0.5">{activeItem.l1}</p>
                     </div>
                     <div>
                       <CountUp
                         value={activeItem.s2}
                         className="block font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tabular-nums"
                       />
-                      <p className="text-sm text-[#4A5670] mt-0.5">{activeItem.l2}</p>
+                      <p className="text-sm text-[#1F2937] mt-0.5">{activeItem.l2}</p>
                     </div>
                   </div>
                 </div>

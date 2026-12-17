@@ -201,7 +201,7 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
       {
         title: 'ABOUT',
         items: [
-          { label: 'About Us', href: '/about-us' },
+          { label: 'About Us', href: '/about' },
           { label: 'Build Your MVP', href: '/build' },
           { label: 'How We Work', href: '/how-we-work' },
           { label: 'Fixed-Scope Development', href: '/how-we-work/fixed-scope-development' },

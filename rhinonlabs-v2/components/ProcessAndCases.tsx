@@ -59,7 +59,7 @@ function ProcessStep({
           {step.step}
         </span>
         <h3 className="mt-2 font-display text-2xl font-bold text-[#0B0F19]">{step.title}</h3>
-        <p className="mt-2 text-base text-[#4A5670] leading-relaxed">{step.desc}</p>
+        <p className="mt-2 text-base text-[#1F2937] leading-relaxed">{step.desc}</p>
       </div>
     </li>
   );
@@ -122,7 +122,7 @@ export function ProcessAndCases({
                 text="AI Velocity Pods: Pay for outcomes, not hours"
                 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
               />
-              <p className="text-lg text-[#4A5670] leading-relaxed">
+              <p className="text-lg text-[#1F2937] leading-relaxed">
                 AI writes the first draft, senior engineers review and own every line, and tests run
                 on every commit. You know the full price before we start.
               </p>
@@ -209,7 +209,7 @@ export function ProcessAndCases({
                 text="Products we built, launched and still support"
                 className="font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.08] text-[#0B0F19]"
               />
-              <p className="text-lg text-[#4A5670]">
+              <p className="text-lg text-[#1F2937]">
                 Each case study shows the problem, what we built, and the results—with figures
                 reported by each client.
               </p>
@@ -274,7 +274,7 @@ export function ProcessAndCases({
                     {c.cat}
                   </span>
                   <h3 className="font-display text-2xl font-bold text-[#0B0F19]">{c.name}</h3>
-                  <p className="text-sm text-[#4A5670] leading-relaxed">{c.desc}</p>
+                  <p className="text-base text-[#1F2937] leading-relaxed">{c.desc}</p>
                 </div>
                 <div className="flex flex-col gap-1.5 pt-4 border-t border-gray-100 text-sm font-semibold text-[#0B0F19] tabular-nums">
                   <span>{c.m1}</span>

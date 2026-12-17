@@ -16,6 +16,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { trackGenerateLead, getUtmParams } from "@/lib/analytics-events";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
@@ -49,7 +50,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
 
     try {
       const utm = getUtmParams();
-      const res = await fetch(`${API_BASE}/api/leads`, {
+      const res = await fetch(`${API_BASE}/public/web-leads`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -137,9 +138,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                 <div className="w-12 h-12 rounded-2xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center shrink-0">
                   <Mail className="w-6 h-6" aria-hidden="true" />
                 </div>
-                <h2 className="font-display text-xl font-bold text-[#0B0F19]">
-                  Email Us
-                </h2>
+                <ScrollRevealText as="h2" text="Email Us" className="font-display text-xl font-bold text-[#0B0F19]" />
               </div>
               <p className="text-sm sm:text-base text-[#4A5670] leading-relaxed mb-5">
                 Facing technical challenges or exploring a new build? Our engineering
@@ -147,7 +146,16 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
               </p>
               <a
                 href="mailto:info@rhinonlabs.com"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline"
+                className="inline-flex sm:hidden items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline"
+              >
+                <span>info@rhinonlabs.com</span>
+                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+              </a>
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF] hover:underline"
               >
                 <span>info@rhinonlabs.com</span>
                 <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
@@ -166,9 +174,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                 <div className="w-12 h-12 rounded-2xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center shrink-0">
                   <User className="w-6 h-6" aria-hidden="true" />
                 </div>
-                <h2 className="font-display text-xl font-bold text-[#0B0F19]">
-                  Contact Sales
-                </h2>
+                <ScrollRevealText as="h2" text="Contact Sales" className="font-display text-xl font-bold text-[#0B0F19]" />
               </div>
               <p className="text-sm sm:text-base text-[#4A5670] leading-relaxed mb-5">
                 Let&apos;s collaborate on custom AI agents, MVPs, or dedicated
@@ -194,7 +200,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                   <Instagram className="w-4 h-4" />
                 </a>
                 <a
-                  href="https://www.linkedin.com/company/rhinonlabs/"
+                  href="https://www.linkedin.com/company/rhinon-labs"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="RhinonLabs on LinkedIn"
@@ -219,9 +225,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                 <Headphones className="w-6 h-6" aria-hidden="true" />
               </div>
               <div>
-                <h2 className="font-display text-2xl font-bold text-[#0B0F19]">
-                  Send us your query
-                </h2>
+                <ScrollRevealText as="h2" text="Send us your query" className="font-display text-2xl font-bold text-[#0B0F19]" />
                 <p className="text-sm text-[#6B7891]">
                   Response guaranteed within 12 hours.
                 </p>

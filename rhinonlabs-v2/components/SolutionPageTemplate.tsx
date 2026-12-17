@@ -32,7 +32,7 @@ const pal = (d: boolean) => ({
 
 function Btn({ href, d, ghost, children }: { href: string; d?: boolean; ghost?: boolean; children: ReactNode }) {
   const cls = `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 ${
-    ghost ? `border ${pal(!!d).ghost}` : "bg-[#1C2BFF] hover:bg-[#1522D9] text-white shadow-sm"
+    ghost ? `border ${pal(!!d).ghost}` : "bg-[#1C2BFF] hover:bg-[#1522D9] hover:-translate-y-0.5 active:translate-y-0 hover:shadow-[0_12px_28px_-10px_rgba(28,43,255,0.55)] transition-all text-white shadow-sm"
   }`;
   return href.startsWith("/") || href.startsWith("#")
     ? <Link href={href} className={cls}>{children}</Link>
@@ -100,7 +100,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   <h3 className={`font-display text-lg font-bold tracking-tight ${p.h}`}>{a.title}</h3>
-                  <p className={`text-sm leading-relaxed ${p.p}`}>{a.text}</p>
+                  <p className={`text-base font-medium leading-relaxed ${p.p}`}>{a.text}</p>
                 </div>
               </TemplateSpotlightCard>
             ))}
@@ -355,7 +355,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <Card key={c.title} d={d}>
               <div className={`font-label text-xs font-bold tabular-nums ${pal(d).ac}`}>{String(i + 1).padStart(2, "0")}</div>
               <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{c.title}</h3>
-              <p className={`mt-2 text-sm leading-relaxed ${pal(d).p}`}>{c.text}</p>
+              <p className={`mt-2 text-base font-medium leading-relaxed ${pal(d).p}`}>{c.text}</p>
             </Card>
           ))}
         </Grid>
@@ -519,7 +519,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               </div>
             )}
             <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{m.title}</h3>
-            <p className={`mt-2 text-sm leading-relaxed ${pal(d).p}`}>{m.text}</p>
+            <p className={`mt-2 text-base font-medium leading-relaxed ${pal(d).p}`}>{m.text}</p>
             <p className={`mt-3 pt-3 border-t ${d ? "border-[#1F2A44]" : "border-[#E3E8F2]"} text-sm ${pal(d).p}`}>
               <b className={pal(d).h}>Best for: </b>{m.bestFor}
             </p>
@@ -597,7 +597,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <Btn href={wa} d={d} ghost>Chat on WhatsApp</Btn>
           </div>
         </div>
-        <div className="rounded-2xl border border-[#E3E8F2] bg-white p-6 sm:p-7 shadow-[0_18px_42px_-28px_rgba(11,15,25,0.28)]">
+        <div className="rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 sm:p-7 shadow-[0_18px_42px_-28px_rgba(11,15,25,0.28)]">
           <SolutionLeadForm needs={[s.nav]} current={s.nav} />
         </div>
       </div>
