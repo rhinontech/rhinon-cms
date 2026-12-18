@@ -2,6 +2,7 @@
 
 import { X } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   CASE_STUDIES,
   CaseStudy,
@@ -19,6 +20,12 @@ interface ModalWrapperProps {
 }
 
 function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapperProps) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -28,11 +35,11 @@ function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapper
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
-  if (!open) return null;
+  if (!open || !mounted) return null;
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/70 backdrop-blur-sm"
+      className="fixed inset-0 z-[100] flex items-start sm:items-center justify-center p-4 pt-6 pb-8 bg-obsidian/70 backdrop-blur-sm overflow-y-auto"
       role="dialog"
       aria-modal="true"
       onClick={onClose}
@@ -63,7 +70,8 @@ function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapper
         </div>
         {children}
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
 

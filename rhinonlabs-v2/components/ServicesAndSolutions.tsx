@@ -365,7 +365,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                 />
               </div>
 
-              <div className="lg:col-span-8 relative">
+              <div className="lg:col-span-8 relative lg:-mt-6">
                 <AnimatePresence mode="popLayout" initial={false}>
                   <motion.div
                     key={activeSol.id}
@@ -384,27 +384,27 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                         <ResilientImage
                           src={activeSol.image}
                           alt={`${activeSol.label} 3D visual`}
-                          className="showcase-card-image w-full h-48 sm:h-52 xl:h-56 object-cover"
+                          className="showcase-card-image w-full h-56 sm:h-64 lg:h-auto object-cover object-center"
                           fallbackTitle={activeSol.label}
                           fallbackSubtitle={activeSol.tagline}
                           darkFallback
                         />
                       </motion.div>
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0B0F19] via-[#0B0F19]/40 to-transparent" />
-                      <div className="absolute bottom-4 left-4 right-4 flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                      <div className="absolute bottom-3 left-4 right-4 sm:bottom-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2 sm:gap-3">
                         <div>
-                          <span className="font-label text-xs uppercase tracking-wider text-[#5B7BFF]">
+                          <span className="font-label text-[10px] sm:text-xs uppercase tracking-wider text-[#5B7BFF]">
                             Autonomous Agent Pipeline
                           </span>
-                          <h3 className="font-display text-2xl font-bold text-white mt-0.5">
+                          <h3 className="font-display text-lg sm:text-xl lg:text-2xl font-bold text-white mt-0.5">
                             {activeSol.label}
                           </h3>
                         </div>
                         <div className="sm:text-right shrink-0">
-                          <p className="font-display text-3xl sm:text-4xl font-extrabold text-[#AFC0FF] tabular-nums leading-none">
+                          <p className="font-display text-base sm:text-xl lg:text-4xl font-extrabold text-[#AFC0FF] tabular-nums leading-none">
                             {activeSol.outcomeStat}
                           </p>
-                          <p className="text-sm text-white mt-1">{activeSol.outcomeLabel}</p>
+                          <p className="text-xs lg:text-sm text-white/90 mt-0.5 sm:mt-1">{activeSol.outcomeLabel}</p>
                         </div>
                       </div>
                     </div>
@@ -461,7 +461,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                             `Looking to deploy ${activeSol.label} inside our workflows.`
                           )
                         }
-                        className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex items-center justify-center gap-1.5 sm:gap-2 w-full sm:w-auto max-w-full px-4 sm:px-6 py-2.5 sm:py-3 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-[11px] sm:text-sm whitespace-nowrap transition-colors cursor-pointer"
                       >
                         <span>Deploy {activeSol.label}</span>
                         <ArrowRight className="w-4 h-4" aria-hidden="true" />

@@ -110,7 +110,7 @@ export default function PrivacyTermsClient() {
           ))}
         </div>
 
-      <div className="mt-16 sm:mt-20">
+      <div className="mt-16 sm:mt-20 w-screen relative left-1/2 -translate-x-1/2">
         <ScrollPanel tone="gradient" className="py-8 sm:py-10">
           <div className={`${PANEL_CONTAINER} text-center text-white`}>
             <Lock className="w-8 h-8 text-white mx-auto mb-4" />

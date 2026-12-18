@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowUpRight, Check, } from 'lucide-react';
+import { ArrowUpRight, Bot, Check, Code2, Rocket, ShieldCheck } from 'lucide-react';
 import {
   AnimatePresence,
   motion,
@@ -9,6 +9,7 @@ import {
   useTransform,
 } from 'motion/react';
 import { Fragment, useRef, useState } from 'react';
+import Link from 'next/link';
 import { IMPACT_TICKER, SHOWCASE_ITEMS } from '../data/rhinonData';
 import { HeroProductShowcase } from './HeroProductShowcase';
 import { CloudPartners } from './CloudPartners';
@@ -118,7 +119,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               <button
                 type="button"
                 onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
-                className="group bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold pl-7 pr-10 py-4 rounded-full text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
+                className="group bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold px-5 py-3 sm:pl-7 sm:pr-10 sm:py-4 rounded-full text-sm sm:text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Book A 30-Minute Call</span>
                 <ArrowUpRight
@@ -130,7 +131,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                 href="#work"
                 className="bg-[#F2F5FC] hover:bg-gray-200/80 text-[#0B0F19] font-semibold px-7 py-4 rounded-full text-base transition-colors"
               >
-                Explore 13 Case Studies
+                Explore Case Studies
               </a>
             </motion.div>
 
@@ -168,15 +169,51 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
           </span>
           <div className="marquee-mask overflow-hidden flex-1 py-1">
             <div className="marquee-track">
-              {[...IMPACT_TICKER, ...IMPACT_TICKER].map((item, idx) => (
-                <div
+              {[...IMPACT_TICKER, ...IMPACT_TICKER].map((item, idx) => {
+                const hrefMap: Record<string, string> = {
+                  'Apexis Pro': '/case-studies/apexispro',
+                  FurrCircle: 'case-studies/furrcircle-the-all-in-one-app-for-pet-parents',
+                  'SR Fitout': '/case-studies/srfitout',
+                  MVPs: 'services/mvp-development',
+                  Ownership: '/ip-protection',
+                  'AI Agents': '/solutions',
+                  Developers: '/hire-developers',
+                };
+                return (
+                <Link
                   key={`${item.name}-${idx}`}
+                  href={hrefMap[item.name] || '/case-studies'}
                   aria-hidden={idx >= IMPACT_TICKER.length ? 'true' : undefined}
                   className="mr-3 flex items-center gap-3 bg-[#F2F5FC] hover:bg-gray-200/70 transition-colors rounded-full pl-3 pr-5 py-2.5 shrink-0"
                 >
-                  <div className="w-8 h-8 rounded-full brand-gradient flex items-center justify-center text-white text-xs font-bold shrink-0">
-                    {item.name[0]}
-                  </div>
+                  {(() => {
+                    const logos: Record<string, { src: string; dark?: boolean }> = {
+                      'Apexis Pro': { src: '/images/photos/apexispro.png' },
+                      FurrCircle: { src: '/images/photos/furrcircle-light.png' },
+                      'SR Fitout': { src: '/images/photos/sr-fitout-white.png', dark: true },
+                    };
+                    const logo = logos[item.name];
+                    if (logo) {
+                      return (
+                        <div className={`w-11 h-11 rounded-full flex items-center justify-center shrink-0 overflow-hidden ${logo.dark ? 'bg-[#0B0F19]' : 'bg-white border border-gray-200'}`}>
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={logo.src} alt={item.name} className="w-full h-full object-cover" />
+                        </div>
+                      );
+                    }
+                    const icons: Record<string, typeof Rocket> = {
+                      MVPs: Rocket,
+                      Ownership: ShieldCheck,
+                      'AI Agents': Bot,
+                      Developers: Code2,
+                    };
+                    const Icon = icons[item.name];
+                    return (
+                      <div className="w-11 h-11 rounded-full brand-gradient flex items-center justify-center text-white shrink-0">
+                        {Icon ? <Icon className="w-5 h-5" aria-hidden="true" /> : <span className="text-xs font-bold">{item.name[0]}</span>}
+                      </div>
+                    );
+                  })()}
                   <div className="text-sm whitespace-nowrap">
                     <span className="font-semibold text-[#0B0F19]">{item.name}</span>
                     <span className="text-[#1F2937] ml-1.5 text-xs">{item.tag}</span>
@@ -185,8 +222,9 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                     {`${item.stat} `}
                     <span className="text-[#1C2BFF] ml-1 font-medium">{item.delta}</span>
                   </div>
-                </div>
-              ))}
+                </Link>
+                );
+              })}
             </div>
           </div>
         </motion.div>
@@ -320,7 +358,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                     <ResilientImage
                       src={activeItem.image}
                       alt={`${activeItem.title} 3D architectural visualization`}
-                      className="w-full h-64 sm:h-80 lg:h-[380px] object-cover transition-transform duration-500 hover:scale-[1.03]"
+                      className="w-full h-auto sm:aspect-[16/9] lg:aspect-auto lg:h-[380px] object-contain sm:object-cover transition-transform duration-500 hover:scale-[1.03]"
                       fallbackTitle={activeItem.title}
                       fallbackSubtitle={activeItem.desc}
                     />

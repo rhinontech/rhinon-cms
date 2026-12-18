@@ -223,7 +223,7 @@ export function SecurityAndContact({
               <button
                 type="button"
                 onClick={() => onOpenScheduler?.()}
-                className="inline-flex items-center justify-center w-full sm:w-auto min-w-[320px] px-10 py-4 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-base font-semibold text-white shadow-lg shadow-blue-900/15 transition-all cursor-pointer"
+                className="inline-flex items-center justify-center w-full sm:w-auto sm:min-w-[320px] px-5 py-3 sm:px-10 sm:py-4 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-sm sm:text-base font-semibold text-white shadow-lg shadow-blue-900/15 transition-all cursor-pointer"
               >
                 Schedule 30-Min Call
               </button>
@@ -243,7 +243,7 @@ export function SecurityAndContact({
               </a>
             </div>
           </div>
-          <div className="lg:col-span-7 flex items-center justify-center">
+          <div className="hidden lg:flex lg:col-span-7 items-center justify-center">
             <svg
               viewBox="0 0 360 240"
               fill="none"
