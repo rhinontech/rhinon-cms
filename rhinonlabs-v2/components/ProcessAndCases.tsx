@@ -295,16 +295,17 @@ export function ProcessAndCases({
             transition={{ duration: 0.7, ease: EASE_OUT }}
             className="flex md:grid md:grid-cols-2 lg:flex lg:justify-center gap-3 items-stretch overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2 md:pb-0"
           >
-            {sourceCases.map((c, idx) => {
-              const rotatedIdx = (idx - caseIdx + sourceCases.length) % sourceCases.length;
+            {[...Array(sourceCases.length)].map((_, i) => {
+              const actualIdx = (caseIdx + i) % sourceCases.length;
+              const c = sourceCases[actualIdx];
               const desktopVisibility =
-                rotatedIdx === 2 ? 'md:hidden lg:flex' : rotatedIdx >= 3 ? 'md:hidden' : '';
+                i === 2 ? 'md:hidden lg:flex' : i >= 3 ? 'md:hidden' : '';
               return (
               <motion.article
-                key={`${c.name}-${caseIdx}`}
+                key={c.name}
                 initial={{ opacity: 0, x: direction * 48 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.45, delay: idx * 0.06, ease: EASE_OUT }}
+                transition={{ duration: 0.45, delay: Math.min(i, 2) * 0.06, ease: EASE_OUT }}
                 onClick={() => {
                   if (c.slug) {
                     window.location.href = `/case-studies/${c.slug}`;
@@ -345,7 +346,7 @@ export function ProcessAndCases({
                 )}
                 <div
                   className="flex flex-1 flex-col justify-between gap-4 p-6 text-white"
-                  style={{ background: ['#7A1747', '#1C2BFF', '#4E23B2', '#17145A'][(caseIdx + idx) % 4] }}
+                  style={{ background: ['#7A1747', '#1C2BFF', '#4E23B2', '#17145A'][actualIdx % 4] }}
                 >
                   <div>
                     <span className="inline-block w-fit rounded-lg bg-white px-3 py-1.5 font-display text-sm font-extrabold tracking-tight text-[#0B0F19]">
