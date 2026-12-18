@@ -25,7 +25,7 @@ function TemplateProjectImage({ src, title }: { src?: string; title: string }) {
 
   return (
     <div className="grid h-full w-full place-items-center bg-gradient-to-br from-[#EEF2FF] via-white to-[#DDE5FF] px-5 text-center">
-      <span className="font-display text-lg font-bold text-[#26335C]">{title}</span>
+      <span className="font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold text-[#26335C]">{title}</span>
     </div>
   );
 }
@@ -121,8 +121,8 @@ export function TemplateProjectSlider({
                     <span className="uppercase tracking-wide">{project.category}</span>
                     {project.live && <span className="font-semibold text-emerald-300">Live</span>}
                   </div>
-                  <h3 className="mt-2 font-display text-xl font-bold leading-snug">{project.title}</h3>
-                  {project.description && <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/80">{project.description}</p>}
+                  <h3 className="mt-2 font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold leading-snug">{project.title}</h3>
+                  {project.description && <p className="mt-2 line-clamp-3 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] leading-relaxed text-white/80">{project.description}</p>}
                 </div>
                 {(project.stats.length > 0 || project.tags.length > 0) && (
                   <div className="space-y-3 border-t border-white/15 pt-3">
@@ -130,7 +130,7 @@ export function TemplateProjectSlider({
                       <div className="flex gap-6 tabular-nums">
                         {project.stats.slice(0, 2).map((stat) => (
                           <div key={stat.label}>
-                            <div className="font-display text-xl font-bold">{stat.value}</div>
+                            <div className="font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold">{stat.value}</div>
                             <div className="text-[11px] text-white/75">{stat.label}</div>
                           </div>
                         ))}
@@ -306,7 +306,7 @@ export function TemplateInteractiveSteps({
                 </div>
                 <h3
                   className={cn(
-                    'font-display text-lg font-bold tracking-tight',
+                    'font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold tracking-tight',
                     dark ? 'text-white' : 'text-[#0B0F19]',
                   )}
                 >
@@ -314,7 +314,7 @@ export function TemplateInteractiveSteps({
                 </h3>
                 <p
                   className={cn(
-                    'text-sm leading-relaxed',
+                    'text-[15px] sm:text-base lg:text-[17px] leading-[1.75] leading-relaxed',
                     dark ? 'text-[#A3B8CC]' : 'text-[#4A5670]',
                   )}
                 >
@@ -376,7 +376,7 @@ export function TemplateFaqList({
             >
               <span
                 className={cn(
-                  'font-display text-base sm:text-lg font-semibold tracking-tight',
+                  'font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] sm:text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-semibold tracking-tight',
                   dark ? 'text-white' : 'text-[#0B0F19]',
                 )}
               >
@@ -408,7 +408,7 @@ export function TemplateFaqList({
               <div className="overflow-hidden">
                 <p
                   className={cn(
-                    'px-5 sm:px-6 pb-5 pt-3 border-t text-sm sm:text-[15px] leading-relaxed',
+                    'px-5 sm:px-6 pb-5 pt-3 border-t text-[15px] sm:text-base lg:text-[17px] leading-[1.75] sm:text-[15px] sm:text-base lg:text-[17px] leading-relaxed',
                     dark
                       ? 'border-[#1F2A44] text-[#A3B8CC]'
                       : 'border-[#E3E8F2] text-[#4A5670]',
