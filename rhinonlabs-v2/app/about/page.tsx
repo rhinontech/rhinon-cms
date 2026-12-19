@@ -259,7 +259,13 @@ export default function AboutPage() {
                 <EyebrowPill tone="dark">Leadership</EyebrowPill>
               </div>
               <div className="flex flex-col sm:flex-row items-start gap-7 sm:gap-9">
-                <div className="relative h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-2xl border border-white/20 ring-4 ring-[#1C2BFF]/20">
+                <a
+                  href={COMPANY.founder.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Prabhat Patra on LinkedIn"
+                  className="relative h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-2xl border border-white/20 ring-4 ring-[#1C2BFF]/20 transition-transform hover:scale-105 hover:ring-[#1C2BFF]/50"
+                >
                   <Image
                     src="/images/photos/founder.jfif"
                     alt="Prabhat Patra — Founder & Product Builder at Rhinon Labs"
@@ -268,7 +274,7 @@ export default function AboutPage() {
                     className="object-cover"
                     priority
                   />
-                </div>
+                </a>
                 <div className="space-y-4">
                   <div>
                     <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight">

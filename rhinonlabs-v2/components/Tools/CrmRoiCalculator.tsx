@@ -153,7 +153,7 @@ export default function CrmRoiCalculator() {
             </div>
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white text-black font-bold hover:bg-white/90 transition-all shadow-[0_0_30px_rgba(255,255,255,0.15)]"
+              className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1C2BFF] text-white font-bold hover:bg-[#1522D9] transition-all shadow-lg shadow-[#1C2BFF]/20"
             >
               Calculate My ROI
               <ArrowRight className="w-4 h-4" />

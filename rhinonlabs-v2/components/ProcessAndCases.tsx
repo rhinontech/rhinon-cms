@@ -345,30 +345,30 @@ export function ProcessAndCases({
                   </div>
                 )}
                 <div
-                  className="flex flex-1 flex-col justify-between gap-4 p-6 text-white"
+                  className="flex flex-1 flex-col justify-between gap-3 sm:gap-4 p-4 sm:p-6 text-white"
                   style={{ background: ['#7A1747', '#1C2BFF', '#4E23B2', '#17145A'][actualIdx % 4] }}
                 >
-                  <div>
-                    <span className="inline-block w-fit rounded-lg bg-white px-3 py-1.5 font-display text-sm font-extrabold tracking-tight text-[#0B0F19]">
+                  <div className="min-w-0">
+                    <span className="inline-block w-fit rounded-lg bg-white px-2.5 sm:px-3 py-1 sm:py-1.5 font-display text-xs sm:text-sm font-extrabold tracking-tight text-[#0B0F19]">
                       {c.name.split('—')[0].trim()}
                     </span>
-                    <p className="mt-4 line-clamp-3 min-h-[5.25rem] text-lg font-medium leading-7 text-white">
+                    <p className="mt-3 sm:mt-4 line-clamp-3 min-h-[4.25rem] sm:min-h-[5.25rem] text-sm sm:text-lg font-medium leading-6 sm:leading-7 text-white">
                       {c.desc}
                     </p>
-                    <div className="mt-5 grid grid-cols-2 gap-4 border-y border-white/20 py-4">
-                      <div>
-                        <p className="font-display text-lg font-extrabold leading-tight text-white">{c.m1}</p>
-                        <p className="mt-0.5 text-xs text-white/75">Timeline / Scope</p>
+                    <div className="mt-4 sm:mt-5 grid grid-cols-2 gap-3 sm:gap-4 border-y border-white/20 py-3 sm:py-4">
+                      <div className="min-w-0">
+                        <p className="font-display text-sm sm:text-lg font-extrabold leading-tight text-white break-words">{c.m1}</p>
+                        <p className="mt-0.5 text-[11px] sm:text-xs text-white/75">Timeline / Scope</p>
                       </div>
-                      <div>
-                        <p className="font-display text-lg font-extrabold leading-tight text-white">{c.m2}</p>
-                        <p className="mt-0.5 text-xs text-white/75">Live in production</p>
+                      <div className="min-w-0">
+                        <p className="font-display text-sm sm:text-lg font-extrabold leading-tight text-white truncate" title={c.m2}>{c.m2}</p>
+                        <p className="mt-0.5 text-[11px] sm:text-xs text-white/75">Live in production</p>
                       </div>
                     </div>
                   </div>
-                  <div className="flex items-center justify-between gap-2 border-t border-white/20 pt-4 text-xs text-white/85">
-                    <span className="font-label truncate uppercase tracking-wider">{c.tags}</span>
-                    <span className="font-semibold text-white whitespace-nowrap transition-transform duration-300 group-hover:translate-x-1">
+                  <div className="flex items-center justify-between gap-2 border-t border-white/20 pt-3 sm:pt-4 text-[11px] sm:text-xs text-white/85">
+                    <span className="font-label min-w-0 truncate uppercase tracking-wider">{c.tags}</span>
+                    <span className="shrink-0 font-semibold text-white whitespace-nowrap transition-transform duration-300 group-hover:translate-x-1">
                       Read details →
                     </span>
                   </div>
