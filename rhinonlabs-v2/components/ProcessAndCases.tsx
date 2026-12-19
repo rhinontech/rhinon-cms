@@ -3,13 +3,17 @@
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'motion/react';
 import { useRef, useState } from 'react';
+import Link from 'next/link';
 import { CASE_STUDIES, CaseStudy, VELOCITY_STEPS } from '../data/rhinonData';
+import type { CaseStudy as ApiCaseStudy } from '@/lib/api';
 import { ScrollRevealText } from './motion/ScrollRevealText';
+import { conceptsFor } from './doodles/TemplateDoodles';
 
 interface ProcessAndCasesProps {
   onOpenEstimator: () => void;
   onOpenAllCases: () => void;
   onSelectCase: (cs: CaseStudy) => void;
+  caseStudies?: ApiCaseStudy[];
 }
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
@@ -69,6 +73,7 @@ export function ProcessAndCases({
   onOpenEstimator,
   onOpenAllCases,
   onSelectCase,
+  caseStudies = [],
 }: ProcessAndCasesProps) {
   const [caseIdx, setCaseIdx] = useState(0);
   const [direction, setDirection] = useState<1 | -1>(1);
@@ -92,20 +97,53 @@ export function ProcessAndCases({
     setActiveStep((prev) => (prev === next ? prev : next));
   });
 
+  const conceptCards = conceptsFor('services').map((c) => ({
+    name: c.name,
+    cat: c.what,
+    desc: c.pitch || c.what,
+    m1: c.facts?.[0]?.value || 'Concept',
+    m2: c.facts?.[1]?.value || 'Design',
+    tags: 'CONCEPT · PRODUCT DESIGN',
+    problem: c.pitch || c.what,
+    built: c.pitch || c.what,
+    sector: 'Construction' as const,
+    slug: undefined as string | undefined,
+    image: c.src,
+  }));
+
+  const liveCards =
+    caseStudies.length > 0
+      ? caseStudies.map((cs) => ({
+          name: cs.title,
+          cat: cs.category || cs.industry || 'Case Study',
+          desc: cs.description,
+          m1: cs.timeline || '4 Weeks',
+          m2: cs.liveLink ? cs.liveLink.replace(/^https?:\/\/(www\.)?/, '').split('/')[0] : cs.client || 'Production',
+          tags: Array.from(new Set([cs.category, cs.industry].filter(Boolean))).join(' · '),
+          problem: cs.description,
+          built: cs.description,
+          sector: 'Construction' as const,
+          slug: cs.slug as string | undefined,
+          image: cs.image || cs.images?.[0] || '/images/background/q3lzdr4u88731.jpg',
+        }))
+      : CASE_STUDIES.map((c) => ({ ...c, slug: undefined as string | undefined, image: undefined as string | undefined }));
+
+  const sourceCases = [...liveCards, ...conceptCards].slice(0, 8);
+
   const visibleCases = [
-    CASE_STUDIES[caseIdx % CASE_STUDIES.length],
-    CASE_STUDIES[(caseIdx + 1) % CASE_STUDIES.length],
-    CASE_STUDIES[(caseIdx + 2) % CASE_STUDIES.length],
+    sourceCases[caseIdx % sourceCases.length],
+    sourceCases[(caseIdx + 1) % sourceCases.length],
+    sourceCases[(caseIdx + 2) % sourceCases.length],
   ];
 
   const handlePrev = () => {
     setDirection(-1);
-    setCaseIdx((prev) => (prev - 1 + CASE_STUDIES.length) % CASE_STUDIES.length);
+    setCaseIdx((prev) => (prev - 1 + sourceCases.length) % sourceCases.length);
   };
 
   const handleNext = () => {
     setDirection(1);
-    setCaseIdx((prev) => (prev + 1) % CASE_STUDIES.length);
+    setCaseIdx((prev) => (prev + 1) % sourceCases.length);
   };
 
   return (
@@ -220,7 +258,7 @@ export function ProcessAndCases({
                 id="case-counter"
                 className="font-label text-sm font-semibold text-[#0B0F19] tabular-nums mr-1"
               >
-                {caseIdx + 1} / {CASE_STUDIES.length}
+                {caseIdx + 1} / {sourceCases.length}
               </span>
               <button
                 id="case-prev"
@@ -240,13 +278,12 @@ export function ProcessAndCases({
               >
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
-              <button
-                type="button"
-                onClick={onOpenAllCases}
+              <Link
+                href="/case-studies"
                 className="bg-[#0B0F19] hover:bg-[#1A2238] text-white text-sm font-semibold px-5 py-3 rounded-full ml-1 cursor-pointer whitespace-nowrap transition-colors"
               >
-                All 13 case studies
-              </button>
+                All case studies
+              </Link>
             </div>
           </div>
 
@@ -256,38 +293,89 @@ export function ProcessAndCases({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.7, ease: EASE_OUT }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"
+            className="flex md:grid md:grid-cols-2 lg:flex lg:justify-center gap-3 items-stretch overflow-x-auto md:overflow-visible snap-x snap-mandatory no-scrollbar pb-2 md:pb-0"
           >
-            {visibleCases.map((c, idx) => (
+            {[...Array(sourceCases.length)].map((_, i) => {
+              const actualIdx = (caseIdx + i) % sourceCases.length;
+              const c = sourceCases[actualIdx];
+              const desktopVisibility =
+                i === 2 ? 'md:hidden lg:flex' : i >= 3 ? 'md:hidden' : '';
+              return (
               <motion.article
-                key={`${c.name}-${caseIdx}`}
+                key={c.name}
                 initial={{ opacity: 0, x: direction * 48 }}
                 animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.45, delay: idx * 0.06, ease: EASE_OUT }}
-                onClick={() => onSelectCase(c)}
-                className={`group h-full p-7 rounded-3xl bg-white border border-gray-200/80 hover:border-[#1C2BFF]/60 hover:shadow-[0_30px_60px_-35px_rgba(11,15,25,0.35)] hover:-translate-y-1 transition-[border-color,box-shadow,translate] duration-300 flex flex-col justify-between gap-5 cursor-pointer ${
-                  idx === 2 ? 'hidden lg:flex' : ''
+                transition={{ duration: 0.45, delay: Math.min(i, 2) * 0.06, ease: EASE_OUT }}
+                onClick={() => {
+                  if (c.slug) {
+                    window.location.href = `/case-studies/${c.slug}`;
+                  } else {
+                    onSelectCase(c);
+                  }
+                }}
+                className={`group h-[560px] w-full max-w-[340px] mx-auto min-w-[85%] sm:min-w-[70%] md:min-w-0 snap-center overflow-hidden rounded-3xl bg-white border border-gray-200/80 hover:border-[#1C2BFF]/60 hover:shadow-[0_30px_60px_-35px_rgba(11,15,25,0.35)] hover:-translate-y-1 transition-[border-color,box-shadow,translate] duration-300 flex flex-col justify-between cursor-pointer ${
+                  desktopVisibility
                 }`}
               >
-                <div className="space-y-2">
-                  <span className="font-label text-xs uppercase tracking-wider text-[#1C2BFF]">
-                    {c.cat}
-                  </span>
-                  <h3 className="font-display text-2xl font-bold text-[#0B0F19]">{c.name}</h3>
-                  <p className="text-base text-[#1F2937] leading-relaxed">{c.desc}</p>
-                </div>
-                <div className="flex flex-col gap-1.5 pt-4 border-t border-gray-100 text-sm font-semibold text-[#0B0F19] tabular-nums">
-                  <span>{c.m1}</span>
-                  <span>{c.m2}</span>
-                </div>
-                <div className="flex items-center justify-between gap-2 text-xs">
-                  <span className="font-label text-[#6B7891]">{c.tags}</span>
-                  <span className="font-semibold text-[#0B0F19] transition-transform duration-300 group-hover:translate-x-1">
-                    Read details →
-                  </span>
+                {c.image && (
+                  <div className="relative h-[230px] shrink-0 overflow-hidden bg-gradient-to-br from-[#FDECE4] via-[#F7F2FF] to-[#E8EEFF] px-3 pt-12 pb-0">
+                    <div className="absolute inset-x-4 top-4 z-10 flex items-center justify-between gap-2">
+                      <span className="min-w-0 truncate rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#0B0F19] shadow-sm">
+                        {c.cat}
+                      </span>
+                      <span className="shrink-0 inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#1C2BFF] shadow-sm">
+                        <span className={`h-1.5 w-1.5 rounded-full ${c.slug ? 'bg-[#1C2BFF]' : 'bg-[#F5B700]'}`} />
+                        {c.slug ? 'Live' : 'Concept'}
+                      </span>
+                    </div>
+                    <div className="flex h-full w-full flex-col overflow-hidden rounded-t-xl border border-black/10 bg-white shadow-sm">
+                      <div className="flex items-center gap-1.5 border-b border-black/5 bg-[#F8FAFC] px-3 py-2">
+                        <span className="h-2 w-2 rounded-full bg-[#FF5F56]" />
+                        <span className="h-2 w-2 rounded-full bg-[#FFBD2E]" />
+                        <span className="h-2 w-2 rounded-full bg-[#27C93F]" />
+                      </div>
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={c.image}
+                        alt={c.name}
+                        loading="lazy"
+                        className="min-h-0 flex-1 w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
+                      />
+                    </div>
+                  </div>
+                )}
+                <div
+                  className="flex flex-1 flex-col justify-between gap-4 p-6 text-white"
+                  style={{ background: ['#7A1747', '#1C2BFF', '#4E23B2', '#17145A'][actualIdx % 4] }}
+                >
+                  <div>
+                    <span className="inline-block w-fit rounded-lg bg-white px-3 py-1.5 font-display text-sm font-extrabold tracking-tight text-[#0B0F19]">
+                      {c.name.split('—')[0].trim()}
+                    </span>
+                    <p className="mt-4 line-clamp-3 min-h-[5.25rem] text-lg font-medium leading-7 text-white">
+                      {c.desc}
+                    </p>
+                    <div className="mt-5 grid grid-cols-2 gap-4 border-y border-white/20 py-4">
+                      <div>
+                        <p className="font-display text-lg font-extrabold leading-tight text-white">{c.m1}</p>
+                        <p className="mt-0.5 text-xs text-white/75">Timeline / Scope</p>
+                      </div>
+                      <div>
+                        <p className="font-display text-lg font-extrabold leading-tight text-white">{c.m2}</p>
+                        <p className="mt-0.5 text-xs text-white/75">Live in production</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="flex items-center justify-between gap-2 border-t border-white/20 pt-4 text-xs text-white/85">
+                    <span className="font-label truncate uppercase tracking-wider">{c.tags}</span>
+                    <span className="font-semibold text-white whitespace-nowrap transition-transform duration-300 group-hover:translate-x-1">
+                      Read details →
+                    </span>
+                  </div>
                 </div>
               </motion.article>
-            ))}
+              );
+            })}
           </motion.div>
         </div>
       </section>

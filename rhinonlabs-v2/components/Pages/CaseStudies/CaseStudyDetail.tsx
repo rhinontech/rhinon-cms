@@ -61,7 +61,7 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      <div className="max-w-[1400px] mx-auto px-16 pt-28 pb-24 relative">
+      <div className="max-w-[1400px] mx-auto px-5 sm:px-8 pt-28 pb-24 relative">
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="mb-12 flex items-center gap-2 text-sm">
           <Link href="/case-studies" className="font-bold text-foreground transition-opacity hover:opacity-70">
@@ -241,7 +241,7 @@ function ContactCta() {
   return (
     <div className="relative mt-20 flex flex-col items-center justify-between gap-8 overflow-hidden rounded-3xl border border-gray-200 bg-[#F2F5FC] p-8 md:flex-row md:p-10">
       <div className="pointer-events-none absolute top-0 left-0 p-8 opacity-[0.04]">
-        <Sparkles size={200} className="text-[#0B0F19]" />
+        <Sparkles className="w-24 h-24 sm:w-[200px] sm:h-[200px] text-[#0B0F19]" />
       </div>
 
       <div className="space-y-4 text-center md:text-left">

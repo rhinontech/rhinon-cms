@@ -123,7 +123,7 @@ export function LabsAndIndustries({
                 />
               </div>
 
-              <div className="lg:col-span-9 relative">
+              <div className="lg:col-span-9 relative lg:-mt-6">
                 <AnimatePresence mode="popLayout" initial={false}>
                   <motion.div
                     key={activeLab.id}
@@ -131,7 +131,7 @@ export function LabsAndIndustries({
                     animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                     exit={{ opacity: 0, y: -28, filter: 'blur(8px)' }}
                     transition={{ duration: 0.45, ease: EASE_OUT }}
-                    className="showcase-card labs-showcase-card rounded-3xl bg-[#0B0F19] border border-white/15 p-5 sm:p-6 flex flex-col gap-4 shadow-[0_24px_70px_-36px_rgba(0,0,0,0.9)]"
+                    className="showcase-card labs-showcase-card rounded-3xl bg-[#0B0F19] border border-white/15 p-6 sm:p-8 lg:px-10 flex flex-col gap-4 shadow-[0_24px_70px_-36px_rgba(0,0,0,0.9)]"
                   >
                     <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0B0F19]">
                       <motion.div
@@ -142,7 +142,7 @@ export function LabsAndIndustries({
                         <ResilientImage
                           src={activeLab.image}
                           alt={`${activeLab.title} sculptural 3D product art`}
-                          className="showcase-card-image w-full h-48 sm:h-52 lg:h-48 xl:h-52 object-cover"
+                          className="showcase-card-image w-full h-56 sm:h-64 lg:h-auto object-cover object-center"
                           fallbackTitle={activeLab.title}
                           fallbackSubtitle={activeLab.desc}
                           darkFallback
@@ -163,18 +163,18 @@ export function LabsAndIndustries({
                         </span>
                       </div>
 
-                      <div className="absolute bottom-4 left-5 right-5">
-                        <div className="flex items-center gap-2 font-label text-xs uppercase">
+                      <div className="absolute bottom-3 left-4 right-4 sm:bottom-4 sm:left-5 sm:right-5">
+                        <div className="flex items-center gap-2 font-label text-[10px] sm:text-xs uppercase">
                           <span className="text-[#5B7BFF] font-semibold">{activeLab.badge1}</span>
                           <span aria-hidden="true" className="text-[#7D8DA8]">
                             ·
                           </span>
                           <span className="text-[#AFC0FF] font-semibold">{activeLab.badge2}</span>
                         </div>
-                        <h3 className="font-display text-2xl sm:text-3xl font-bold text-white mt-1">
+                        <h3 className="font-display text-lg sm:text-xl lg:text-3xl font-bold text-white mt-0.5 sm:mt-1">
                           {activeLab.title}
                         </h3>
-                        <p className="text-sm sm:text-base text-white mt-1">{activeLab.subtitle}</p>
+                        <p className="text-xs lg:text-sm text-white/90 mt-0.5 sm:mt-1">{activeLab.subtitle}</p>
                       </div>
                     </div>
 
@@ -196,7 +196,7 @@ export function LabsAndIndustries({
                       ))}
                     </div>
 
-                    <div className="showcase-card-metrics grid grid-cols-3 gap-3 sm:gap-5 pt-4 border-t border-white/10">
+                    <div className="showcase-card-metrics grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 pt-4 border-t border-white/10">
                       <div>
                         <CountUp
                           value={activeLab.s1}

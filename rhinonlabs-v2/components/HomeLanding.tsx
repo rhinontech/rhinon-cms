@@ -15,8 +15,9 @@ import { SecurityAndContact } from '@/components/SecurityAndContact';
 import { ServicesAndSolutions } from '@/components/ServicesAndSolutions';
 import SchedulerModal from '@/components/CTA/SchedulerModal';
 import { CaseStudy, TestimonialItem } from '@/data/rhinonData';
+import type { CaseStudy as ApiCaseStudy } from '@/lib/api';
 
-export default function HomeLanding({ heading }: { heading: string }) {
+export default function HomeLanding({ heading, caseStudies = [] }: { heading: string; caseStudies?: ApiCaseStudy[] }) {
   const [presetTopic, setPresetTopic] = useState<string>('New product or MVP');
   const [presetRequest, setPresetRequest] = useState<string>('');
   const [estimatorOpen, setEstimatorOpen] = useState(false);
@@ -56,6 +57,7 @@ export default function HomeLanding({ heading }: { heading: string }) {
           <ProcessAndCases
             onOpenEstimator={() => setEstimatorOpen(true)}
             onOpenAllCases={() => setAllCasesOpen(true)}
+            caseStudies={caseStudies}
             onSelectCase={(cs) => setSelectedCase(cs)}
           />
 

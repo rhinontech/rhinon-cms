@@ -353,7 +353,7 @@ export default function AboutPage() {
 
       {/* CTA Banner */}
       <ScrollPanel tone="gradient" className="py-16 sm:py-24">
-        <div className={`${PANEL_CONTAINER} text-center text-white space-y-5`}>
+        <div className={`${PANEL_CONTAINER} px-4 sm:px-6 text-center text-white space-y-5`}>
           <ScrollRevealText
             as="h2"
             text="Ready to automate your operations?"
