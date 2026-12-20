@@ -78,22 +78,25 @@ export function HeroProductShowcase() {
     <div
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className="flex flex-col gap-5"
+      className="flex flex-col gap-4 sm:gap-5"
     >
       <div
         ref={frameRef}
         role="img"
-        aria-label={`Example ${item.label.toLowerCase()} product built by Rhinon Labs: web dashboard and companion mobile app`}
+        aria-label={`Illustrative ${item.label.toLowerCase()} product concept with sample interface data`}
         className="relative w-full"
         style={{ aspectRatio: `${CANVAS_W} / ${CANVAS_H}` }}
       >
+        <span className="absolute left-3 top-3 z-20 rounded-full border border-[#D5DCEB] bg-white/90 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#4A5670] shadow-sm sm:left-4 sm:top-4">
+          Illustrative concept · sample data
+        </span>
         <div
           className="absolute left-0 top-0 origin-top-left"
           style={{ width: CANVAS_W, height: CANVAS_H, transform: `scale(${scale})` }}
         >
           {/* Frosted backdrop band behind the devices */}
-          <div className="absolute left-0 top-0 h-[300px] w-full rounded-[40px] border border-white bg-gradient-to-b from-[#E6EBFF] via-[#F1F4FF] to-transparent" />
-          <div className="absolute left-[420px] top-[-30px] h-[160px] w-[420px] rounded-full bg-[#5B7BFF]/20 blur-3xl" />
+          <div className="absolute left-0 top-0 h-[300px] w-full rounded-[40px] border border-white bg-gradient-to-b from-[#E6EBFF] via-[#F1F4FF] to-transparent shadow-[0_28px_50px_-32px_rgba(67,87,220,0.42)]" />
+          <div className="absolute left-[420px] top-[-30px] h-[160px] w-[420px] rounded-full bg-[#5B7BFF]/25 blur-3xl" />
 
           <AnimatePresence mode="popLayout" initial={false}>
             <motion.div
@@ -161,7 +164,7 @@ export function HeroProductShowcase() {
 function DashboardMock({ item }: { item: IndustryShowcase }) {
   const d = item.dashboard;
   return (
-    <div className="absolute left-[48px] top-[86px] h-[604px] w-[880px] overflow-hidden rounded-[20px] border border-[#E3E8F2] bg-white shadow-[0_40px_80px_-30px_rgba(11,15,25,0.35)]">
+    <div className="absolute left-[48px] top-[86px] h-[604px] w-[880px] overflow-hidden rounded-[20px] border border-[#E3E8F2] bg-white shadow-[0_42px_78px_-30px_rgba(11,15,25,0.34),0_22px_46px_-30px_rgba(63,82,220,0.5)]">
       <div className="flex h-10 items-center gap-2 border-b border-[#EEF1F7] px-4">
         <span className="h-3 w-3 rounded-full bg-[#FF5F57]" />
         <span className="h-3 w-3 rounded-full bg-[#FEBC2E]" />

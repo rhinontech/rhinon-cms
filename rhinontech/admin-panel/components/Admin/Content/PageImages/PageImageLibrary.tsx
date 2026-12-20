@@ -53,7 +53,11 @@ interface PageImage {
   uploadedAt: string | null;
 }
 
-const ACCEPT = "image/jpeg,image/png,image/webp,image/gif";
+const ACCEPT = "image/*,video/*";
+// Same caps the backend enforces (routes/pageImages.ts).
+const MAX_IMAGE_MB = 50;
+const MAX_VIDEO_MB = 1024;
+const isVideoName = (name: string) => /\.(mp4|webm|mov|m4v|mkv|avi|ogv|3gp|wmv|flv|mpe?g)$/i.test(name);
 const pageId = (p: Pick<PageFolder, "category" | "slug">) => `${p.category}/${p.slug}`;
 const formatSize = (bytes: number) => (bytes < 1024 * 1024 ? `${Math.max(1, Math.round(bytes / 1024))} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`);
 
@@ -427,8 +431,10 @@ function SectionFolder({
   const [dragging, setDragging] = useState(false);
 
   const upload = async (files: File[]) => {
-    const valid = files.filter((f) => ACCEPT.split(",").includes(f.type));
-    if (valid.length < files.length) toast.error("Only JPEG, PNG, WebP or GIF images can be uploaded");
+    const media = files.filter((f) => f.type.startsWith("image/") || f.type.startsWith("video/"));
+    if (media.length < files.length) toast.error("Only images or videos can be uploaded");
+    const valid = media.filter((f) => f.size <= (f.type.startsWith("video/") ? MAX_VIDEO_MB : MAX_IMAGE_MB) * 1024 * 1024);
+    if (valid.length < media.length) toast.error(`Images must be under ${MAX_IMAGE_MB} MB and videos under ${MAX_VIDEO_MB / 1024} GB`);
     if (!valid.length) return;
     setUploading(true);
     try {
@@ -438,7 +444,7 @@ function SectionFolder({
         "images"
       );
       onAdded(saved);
-      toast.success(`${saved.length} image${saved.length === 1 ? "" : "s"} uploaded to ${section.label}`);
+      toast.success(`${saved.length} file${saved.length === 1 ? "" : "s"} uploaded to ${section.label}`);
     } catch (e) {
       toast.error(e instanceof Error ? e.message : "Upload failed");
     } finally {
@@ -486,7 +492,7 @@ function SectionFolder({
 
       {images.length === 0 ? (
         <div className="flex items-center justify-center gap-2 px-4 py-6 text-xs text-muted-foreground">
-          <TbPhoto size={16} /> No images yet. Drop images here or click Upload.
+          <TbPhoto size={16} /> No files yet. Drop images or videos here, or click Upload.
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-3 p-4 sm:grid-cols-2 xl:grid-cols-3">
@@ -534,8 +540,12 @@ function ImageCard({ image, onRemoved }: { image: PageImage; onRemoved: () => vo
   return (
     <div className="overflow-hidden rounded-lg border border-border">
       <a href={image.url} target="_blank" rel="noreferrer" className="block bg-muted/40">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={image.url} alt={image.name} loading="lazy" className="aspect-video w-full object-contain" />
+        {isVideoName(image.name) ? (
+          <video src={image.url} muted playsInline preload="metadata" className="aspect-video w-full object-contain" />
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={image.url} alt={image.name} loading="lazy" className="aspect-video w-full object-contain" />
+        )}
       </a>
       <div className="space-y-2 p-2.5">
         <div className="flex items-center justify-between gap-2 text-xs">

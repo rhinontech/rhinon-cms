@@ -19,7 +19,7 @@ export interface NavPromoCard {
 }
 
 export interface MegaMenuConfig {
-  id: 'services' | 'solutions' | 'industries' | 'company';
+  id: 'services' | 'solutions' | 'industries' | 'ai-platforms' | 'company';
   label: string;
   subtitle: string;
   viewAllHref: string;
@@ -190,6 +190,56 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
       ],
       ctaLabel: 'Security and Compliance',
       ctaHref: '/security-and-compliance',
+    },
+  },
+  {
+    id: 'ai-platforms',
+    label: 'AI Platforms',
+    subtitle: 'Choose the right models, frameworks and infrastructure for your product.',
+    viewAllHref: '/ai-platforms',
+    columns: [
+      {
+        title: 'MODELS & PROVIDERS',
+        items: [
+          { label: 'OpenAI Consulting', href: '/ai-platforms/openai-consulting-services' },
+          { label: 'Anthropic Claude Integration', href: '/ai-platforms/anthropic-claude-integration-services' },
+          { label: 'Google Gemini Integration', href: '/ai-platforms/google-gemini-integration-services' },
+          { label: 'Azure OpenAI Integration', href: '/ai-platforms/azure-openai-integration-services' },
+          { label: 'Amazon Bedrock Development', href: '/ai-platforms/amazon-bedrock-development-services' },
+          { label: 'DeepSeek Integration', href: '/ai-platforms/deepseek-integration-services' },
+        ],
+      },
+      {
+        title: 'FRAMEWORKS & AGENTS',
+        items: [
+          { label: 'LangChain Development', href: '/ai-platforms/langchain-development-services' },
+          { label: 'LangGraph Development', href: '/ai-platforms/langgraph-development-services' },
+          { label: 'CrewAI Development', href: '/ai-platforms/crewai-development-services' },
+          { label: 'LlamaIndex Development', href: '/ai-platforms/llamaindex-development-services' },
+          { label: 'MCP Server Development', href: '/ai-platforms/mcp-server-development-services' },
+          { label: 'Hugging Face Development', href: '/ai-platforms/hugging-face-development-services' },
+          { label: 'Open-Source LLM Development', href: '/ai-platforms/open-source-llm-development-services' },
+        ],
+      },
+      {
+        title: 'DATA & OPERATIONS',
+        items: [
+          { label: 'Vector Database Services', href: '/ai-platforms/vector-database-services' },
+          { label: 'LLMOps Services', href: '/ai-platforms/llmops-services' },
+          { label: 'Data Integration Services', href: '/ai-platforms/data-integration-services' },
+          { label: 'Databricks Consulting', href: '/ai-platforms/databricks-consulting-services' },
+          { label: 'Snowflake Consulting', href: '/ai-platforms/snowflake-consulting-services' },
+          { label: 'Supabase Development', href: '/ai-platforms/supabase-development-services' },
+          { label: 'Workflow Automation Platform', href: '/ai-platforms/workflow-automation-platform' },
+        ],
+      },
+    ],
+    promo: {
+      title: 'Build on the right AI stack',
+      description: 'Get help choosing models, frameworks and data tools that fit your product.',
+      bullets: ['Architecture matched to your use case', 'Production-ready integrations', 'A clear path from prototype to launch'],
+      ctaLabel: 'Explore AI Platforms',
+      ctaHref: '/ai-platforms',
     },
   },
   {

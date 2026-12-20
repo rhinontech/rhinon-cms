@@ -10,6 +10,7 @@ interface ResilientImageProps {
   fallbackTitle?: string;
   fallbackSubtitle?: string;
   darkFallback?: boolean;
+  loading?: 'eager' | 'lazy';
 }
 
 export function ResilientImage({
@@ -19,6 +20,7 @@ export function ResilientImage({
   fallbackTitle = 'RhinonLabs',
   fallbackSubtitle = 'AI-Native Product Engineering',
   darkFallback = false,
+  loading = 'eager',
 }: ResilientImageProps) {
   const [failed, setFailed] = useState(false);
 
@@ -53,6 +55,8 @@ export function ResilientImage({
       src={src}
       alt={alt}
       referrerPolicy="no-referrer"
+      loading={loading}
+      decoding="async"
       onError={() => setFailed(true)}
       className={className}
     />
