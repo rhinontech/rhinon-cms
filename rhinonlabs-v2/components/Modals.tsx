@@ -201,7 +201,7 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
               Indicative Fixed Price
             </span>
             <p className="font-headline text-title-lg text-light-primary tabular-nums mt-0.5">
-              {activeEst.price}
+              {/* {activeEst.price} */}
             </p>
           </div>
           <div>
