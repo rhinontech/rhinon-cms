@@ -3,6 +3,7 @@
 import { MotionConfig } from 'motion/react';
 import { useRef, useState } from 'react';
 import { HeroShowcase } from '@/components/HeroShowcase';
+import { BuiltWorkShowcase } from '@/components/BuiltWorkShowcase';
 import { LabsAndIndustries } from '@/components/LabsAndIndustries';
 import {
   CaseStudyModal,
@@ -15,13 +16,11 @@ import { SecurityAndContact } from '@/components/SecurityAndContact';
 import { ServicesAndSolutions } from '@/components/ServicesAndSolutions';
 import SchedulerModal from '@/components/CTA/SchedulerModal';
 import { CaseStudy, TestimonialItem } from '@/data/rhinonData';
-import type { CaseStudy as ApiCaseStudy } from '@/lib/api';
 
-export default function HomeLanding({ heading, caseStudies = [] }: { heading: string; caseStudies?: ApiCaseStudy[] }) {
+export default function HomeLanding({ heading }: { heading: string }) {
   const [presetTopic, setPresetTopic] = useState<string>('New product or MVP');
   const [presetRequest, setPresetRequest] = useState<string>('');
   const [estimatorOpen, setEstimatorOpen] = useState(false);
-  const [allCasesOpen, setAllCasesOpen] = useState(false);
   const [selectedCase, setSelectedCase] = useState<CaseStudy | null>(null);
   const [selectedTestimonial, setSelectedTestimonial] = useState<TestimonialItem | null>(null);
   const [securityOpen, setSecurityOpen] = useState(false);
@@ -54,11 +53,10 @@ export default function HomeLanding({ heading, caseStudies = [] }: { heading: st
             onOpenScheduler={() => setSchedulerOpen(true)}
           />
 
+          <BuiltWorkShowcase />
+
           <ProcessAndCases
             onOpenEstimator={() => setEstimatorOpen(true)}
-            onOpenAllCases={() => setAllCasesOpen(true)}
-            caseStudies={caseStudies}
-            onSelectCase={(cs) => setSelectedCase(cs)}
           />
 
           <LabsAndIndustries
@@ -83,10 +81,9 @@ export default function HomeLanding({ heading, caseStudies = [] }: { heading: st
 
         <CaseStudyModal
           selectedCase={selectedCase}
-          showAll={allCasesOpen}
+          showAll={false}
           onClose={() => {
             setSelectedCase(null);
-            setAllCasesOpen(false);
           }}
           onSelectCase={(cs) => setSelectedCase(cs)}
           onNavigateContact={handleNavigateContact}

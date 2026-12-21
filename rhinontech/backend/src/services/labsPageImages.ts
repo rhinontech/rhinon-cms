@@ -22,7 +22,7 @@ import path from "path";
 import crypto from "crypto";
 import sharp from "sharp";
 import { currentOrganizationId } from "./tenantContext";
-import { deleteObject, listObjects, publicUrl, uploadFixedObject, type StoredObject } from "./storage";
+import { deleteObject, listObjects, publicUrl, uploadFileObject, uploadFixedObject, type StoredObject } from "./storage";
 
 export type LabsPageKind = "service" | "solution" | "industry";
 
@@ -152,7 +152,14 @@ const PAGE_MARKER = /^\.page\.([a-z-]+)\.([a-z0-9-]+)$/;
 const SECTION_MARKER = ".folder";
 const isMarker = (name: string) => name.startsWith(".");
 
-export const ALLOWED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp", "image/gif"];
+/** Any image or video format is accepted; images are re-encoded to WebP when sharp can read them. */
+export const MAX_IMAGE_MB = 50;
+export const MAX_VIDEO_MB = 1024;
+export type MediaKind = "image" | "video";
+export const mediaKind = (mimetype: string): MediaKind | null =>
+  mimetype.startsWith("image/") ? "image" : mimetype.startsWith("video/") ? "video" : null;
+/** Kept as uploaded: animation (GIF) or vectors (SVG) would be lost by re-encoding. */
+const KEEP_AS_IS = new Set(["image/gif", "image/svg+xml"]);
 /** Wide enough for full-bleed hero images; anything larger is scaled down. */
 const MAX_WIDTH = 2400;
 
@@ -293,25 +300,32 @@ export async function uploadPageImages(
   category: string,
   slug: string,
   section: string,
-  files: { buffer: Buffer; originalname: string; mimetype: string }[]
+  files: { path: string; originalname: string; mimetype: string; size: number }[]
 ): Promise<PageImage[]> {
   const folder = await findFolder(category, slug);
   if (!folder || !folder.sections.some((s) => s.key === section)) throw new FolderError(404, "Page or section not found");
 
   const saved: PageImage[] = [];
   for (const file of files) {
-    let body = file.buffer;
-    let ext = ".gif";
-    let contentType = file.mimetype;
-    if (file.mimetype !== "image/gif") {
-      body = await sharp(file.buffer).rotate().resize({ width: MAX_WIDTH, withoutEnlargement: true }).webp({ quality: 85 }).toBuffer();
-      ext = ".webp";
-      contentType = "image/webp";
-    }
     const id = crypto.randomBytes(4).toString("hex");
-    const key = `${rootPrefix()}${category}/${slug}/${section}/${baseName(file.originalname)}-${id}${ext}`;
-    await uploadFixedObject(key, body, contentType);
-    saved.push({ key, url: publicUrl(key), name: key.slice(key.lastIndexOf("/") + 1), size: body.length, uploadedAt: new Date().toISOString() });
+    const original = path.extname(file.originalname).toLowerCase().replace(/[^.a-z0-9]/g, "") || "";
+    const keyFor = (ext: string) => `${rootPrefix()}${category}/${slug}/${section}/${baseName(file.originalname)}-${id}${ext}`;
+    let key: string;
+    let size = file.size;
+    let webp: Buffer | null = null;
+    if (mediaKind(file.mimetype) === "image" && !KEEP_AS_IS.has(file.mimetype)) {
+      // Formats sharp can't decode (e.g. some HEIC/RAW) fall through and are stored as uploaded.
+      webp = await sharp(file.path).rotate().resize({ width: MAX_WIDTH, withoutEnlargement: true }).webp({ quality: 85 }).toBuffer().catch(() => null);
+    }
+    if (webp) {
+      key = keyFor(".webp");
+      size = webp.length;
+      await uploadFixedObject(key, webp, "image/webp");
+    } else {
+      key = keyFor(original);
+      await uploadFileObject(key, file.path, file.mimetype, file.size);
+    }
+    saved.push({ key, url: publicUrl(key), name: key.slice(key.lastIndexOf("/") + 1), size, uploadedAt: new Date().toISOString() });
   }
   return saved;
 }

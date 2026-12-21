@@ -1,9 +1,13 @@
 import { Router, Response } from "express";
+import fs from "fs";
+import os from "os";
 import multer from "multer";
 import { authorize, AuthRequest } from "../middleware/authenticate";
 import { keepTenantContext } from "../services/tenantContext";
 import {
-  ALLOWED_IMAGE_TYPES,
+  MAX_IMAGE_MB,
+  MAX_VIDEO_MB,
+  mediaKind,
   FolderError,
   LIBRARY_SCREENS,
   createPageFolder,
@@ -25,8 +29,11 @@ import {
 const router = Router();
 
 const MAX_FILES = 20;
-const MAX_MB = 15;
-const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_MB * 1024 * 1024, files: MAX_FILES } });
+const MB = 1024 * 1024;
+// Files go to temp disk, not memory: a 1 GB video must not sit in RAM on a 4 GB server.
+// Multer enforces the larger (video) cap; the per-type image cap is checked after upload.
+const upload = multer({ dest: os.tmpdir(), limits: { fileSize: MAX_VIDEO_MB * MB, files: MAX_FILES } });
+const removeTemp = (files: Express.Multer.File[]) => files.forEach((f) => fs.promises.unlink(f.path).catch(() => {}));
 
 const SEGMENT = /^[a-z0-9][a-z0-9-]{0,99}$/;
 /** JSON section keys are camelCase ("finalCta"); created folders are kebab-case ("team-photos"). */
@@ -135,7 +142,7 @@ router.post(
   keepTenantContext((req, res, next) =>
     upload.array("images", MAX_FILES)(req, res, (err?: unknown) => {
       if (err instanceof multer.MulterError) {
-        const message = err.code === "LIMIT_FILE_SIZE" ? `Each image must be under ${MAX_MB} MB` : err.code === "LIMIT_FILE_COUNT" ? `Upload at most ${MAX_FILES} images at a time` : err.message;
+        const message = err.code === "LIMIT_FILE_SIZE" ? `Videos must be under ${MAX_VIDEO_MB / 1024} GB` : err.code === "LIMIT_FILE_COUNT" ? `Upload at most ${MAX_FILES} files at a time` : err.message;
         (res as Response).status(400).json({ message });
         return;
       }
@@ -145,23 +152,30 @@ router.post(
   async (req: AuthRequest, res: Response) => {
     const { category, slug, section } = req.params;
     const files = (req.files as Express.Multer.File[] | undefined) ?? [];
-    if (!SEGMENT.test(category) || !SEGMENT.test(slug) || !SECTION.test(section)) {
-      res.status(400).json({ message: "Invalid folder" });
-      return;
-    }
-    if (!files.length) {
-      res.status(400).json({ message: "No images provided" });
-      return;
-    }
-    const rejected = files.find((f) => !ALLOWED_IMAGE_TYPES.includes(f.mimetype));
-    if (rejected) {
-      res.status(400).json({ message: `${rejected.originalname}: only JPEG, PNG, WebP or GIF images are allowed` });
-      return;
-    }
     try {
+      if (!SEGMENT.test(category) || !SEGMENT.test(slug) || !SECTION.test(section)) {
+        res.status(400).json({ message: "Invalid folder" });
+        return;
+      }
+      if (!files.length) {
+        res.status(400).json({ message: "No files provided" });
+        return;
+      }
+      const notMedia = files.find((f) => !mediaKind(f.mimetype));
+      if (notMedia) {
+        res.status(400).json({ message: `${notMedia.originalname}: only images or videos can be uploaded` });
+        return;
+      }
+      const tooBig = files.find((f) => mediaKind(f.mimetype) === "image" && f.size > MAX_IMAGE_MB * MB);
+      if (tooBig) {
+        res.status(413).json({ message: `${tooBig.originalname}: images must be under ${MAX_IMAGE_MB} MB` });
+        return;
+      }
       res.status(201).json({ images: await uploadPageImages(category, slug, section, files) });
     } catch (err) {
-      fail(res, err, "image upload");
+      fail(res, err, "upload");
+    } finally {
+      removeTemp(files);
     }
   }
 );

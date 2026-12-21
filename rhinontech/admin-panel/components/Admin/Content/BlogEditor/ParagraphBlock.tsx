@@ -291,7 +291,7 @@ function InsertImageButton({ editor }: { editor: Editor }) {
   );
 }
 
-const MAX_VIDEO_MB = 100;
+const MAX_VIDEO_MB = 1024;
 
 function InsertVideoButton({ editor }: { editor: Editor }) {
   const [open, setOpen] = useState(false);
@@ -304,7 +304,7 @@ function InsertVideoButton({ editor }: { editor: Editor }) {
     const file = e.target.files?.[0];
     if (!file) return;
     if (file.size > MAX_VIDEO_MB * 1024 * 1024) {
-      setError(`Video exceeds the ${MAX_VIDEO_MB} MB limit`);
+      setError(`Video exceeds the ${MAX_VIDEO_MB / 1024} GB limit`);
       if (fileRef.current) fileRef.current.value = "";
       return;
     }
@@ -359,8 +359,8 @@ function InsertVideoButton({ editor }: { editor: Editor }) {
               {uploading ? <TbLoader size={15} className="animate-spin text-muted-foreground" /> : <TbUpload size={15} />}
               {uploading ? "Uploading..." : "Upload from Computer"}
             </button>
-            <input ref={fileRef} type="file" accept="video/mp4,video/webm,video/quicktime" onChange={handleFile} className="hidden" />
-            <p className="text-2xs text-muted-foreground">MP4, WebM or MOV — up to {MAX_VIDEO_MB} MB.</p>
+            <input ref={fileRef} type="file" accept="video/*" onChange={handleFile} className="hidden" />
+            <p className="text-2xs text-muted-foreground">Any video format, up to {MAX_VIDEO_MB / 1024} GB. MP4 plays in every browser.</p>
             {error && <p className="text-2xs text-red-500 dark:text-red-400">{error}</p>}
 
             <div className="relative flex items-center py-1">

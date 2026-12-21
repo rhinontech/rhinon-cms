@@ -1,22 +1,11 @@
 'use client';
 
-import { ArrowUpRight, Bot, Check, Code2, Rocket, ShieldCheck } from 'lucide-react';
-import {
-  AnimatePresence,
-  motion,
-  useInView,
-  useScroll,
-  useTransform,
-} from 'motion/react';
-import { Fragment, useRef, useState } from 'react';
+import { ArrowUpRight, Bot, Code2, Rocket, ShieldCheck } from 'lucide-react';
+import { motion, useScroll, useTransform } from 'motion/react';
+import { Fragment, useRef } from 'react';
 import Link from 'next/link';
-import { IMPACT_TICKER, SHOWCASE_ITEMS } from '../data/rhinonData';
+import { IMPACT_TICKER } from '../data/rhinonData';
 import { HeroProductShowcase } from './HeroProductShowcase';
-import { CloudPartners } from './CloudPartners';
-import { CountUp } from './motion/CountUp';
-import { ScrollRevealText } from './motion/ScrollRevealText';
-import { useAutoCycle } from './motion/useAutoCycle';
-import { ResilientImage } from './ResilientImage';
 
 interface HeroShowcaseProps {
   onNavigateContact: (presetTopic?: string) => void;
@@ -26,7 +15,6 @@ interface HeroShowcaseProps {
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 /** Line set in rhinonlabs' italic serif accent (blue gradient). */
 const ACCENT_LINE = 1;
-const SHOWCASE_INTERVAL_MS = 6000;
 
 export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: HeroShowcaseProps & { heading: string }) {
   const heroRef = useRef<HTMLElement>(null);
@@ -36,32 +24,26 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
   });
   const frameY = useTransform(heroProgress, [0, 1], [0, -70]);
 
-  const showcaseRef = useRef<HTMLDivElement>(null);
-  const showcaseInView = useInView(showcaseRef, { amount: 0.35 });
-  const [hovered, setHovered] = useState(false);
-  const { index: activeIdx, select, progress } = useAutoCycle(
-    SHOWCASE_ITEMS.length,
-    SHOWCASE_INTERVAL_MS,
-    showcaseInView && !hovered
-  );
-  const activeItem = SHOWCASE_ITEMS[activeIdx] ?? SHOWCASE_ITEMS[0];
-
-  const { scrollYProgress } = useScroll({
-    target: showcaseRef,
-    offset: ['start end', 'center center'],
-  });
-  const cardScale = useTransform(scrollYProgress, [0, 1], [0.92, 1]);
-  const cardY = useTransform(scrollYProgress, [0, 1], [60, 0]);
-  const cardRotateX = useTransform(scrollYProgress, [0, 1], [8, 0]);
-
   let wordIdx = 0;
 
   return (
     <>
       {/* Hero Section */}
-      <section ref={heroRef} className="max-w-7xl mx-auto px-5 sm:px-8 pt-10 sm:pt-14 pb-14">
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-          <div className="lg:col-span-5 space-y-6">
+      <section ref={heroRef} className="relative isolate mx-auto max-w-[1520px] overflow-hidden px-5 pt-10 pb-14 sm:px-8 sm:pt-14">
+        <svg aria-hidden="true" viewBox="0 0 900 760" preserveAspectRatio="none" className="pointer-events-none absolute -right-24 top-0 -z-10 h-full w-[72%] opacity-65">
+          <g fill="none" stroke="#D9DFFF" strokeWidth="1">
+            <ellipse cx="540" cy="380" rx="210" ry="360" />
+            <ellipse cx="540" cy="380" rx="310" ry="360" />
+            <ellipse cx="540" cy="380" rx="410" ry="360" />
+            <path d="M120 380H960M188 190C420 330 660 430 900 570M188 570C420 430 660 330 900 190" />
+          </g>
+          <g fill="#AAB7FF">
+            <circle cx="330" cy="20" r="3"/><circle cx="640" cy="80" r="3"/><circle cx="820" cy="170" r="3"/>
+            <circle cx="230" cy="380" r="3"/><circle cx="855" cy="380" r="3"/><circle cx="680" cy="690" r="3"/>
+          </g>
+        </svg>
+        <div className="relative grid items-center lg:grid-cols-12 lg:gap-0">
+          <div className="space-y-6 lg:col-span-5 lg:pr-2">
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -72,11 +54,11 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                 <span className="absolute inline-flex h-full w-full rounded-full bg-[#1C2BFF] opacity-60 animate-ping" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#1C2BFF]" />
               </span>
-              Building for startups and growing businesses in the US, UK, UAE and India
+              For startups and growing businesses
             </motion.p>
 
             <h1 className="font-display text-5xl sm:text-6xl xl:text-[4rem] font-extrabold tracking-[-0.04em] leading-[1.02] text-[#0B0F19]">
-              {[heading, "Ship in weeks."].map((line, lineIdx) => (
+              {[heading, "Make room for what’s next."].map((line, lineIdx) => (
                 <span key={line} className="block">
                   {line.split(' ').map((word, i) => {
                     const delay = 0.08 + wordIdx++ * 0.07;
@@ -106,8 +88,10 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               transition={{ duration: 0.6, delay: 0.35, ease: EASE_OUT }}
               className="text-lg sm:text-xl text-[#1F2937] max-w-xl leading-relaxed"
             >
-              We design, build, and run autonomous AI agents, mobile apps, and web platforms across
-              the USA, UK, UAE, and India. Fixed scope, fixed price, and 100% IP ownership.
+              We build operations software for growing businesses—custom software that scales
+              operations, from web and mobile apps to dashboards and thoughtful AI automation.
+              Bring us one recurring handoff and explore how a smoother workflow could help your
+              team focus on what comes next.
             </motion.p>
 
             <motion.div
@@ -121,7 +105,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                 onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
                 className="group bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold px-5 py-3 sm:pl-7 sm:pr-10 sm:py-4 rounded-full text-sm sm:text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
-                <span>Book A 30-Minute Call</span>
+                <span>Explore your next step</span>
                 <ArrowUpRight
                   className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden="true"
@@ -141,7 +125,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               transition={{ duration: 0.6, delay: 0.55 }}
               className="text-sm text-[#6B7891]"
             >
-              Senior architect replies within 12 hours. NDA first if you prefer.
+              A relaxed 30-minute conversation with an engineer. NDA before project details.
             </motion.p>
           </div>
 
@@ -149,7 +133,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
             initial={{ opacity: 0, scale: 0.96, y: 24 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.15, ease: EASE_OUT }}
-            className="lg:col-span-7 relative"
+            className="relative lg:col-span-7 lg:-ml-1"
           >
             <motion.div style={{ y: frameY }}>
               <HeroProductShowcase />
@@ -157,15 +141,15 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
           </motion.div>
         </div>
 
-        {/* Live production impact strip — infinite marquee with faded edges */}
+        {/* Selected proof */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.7 }}
-          className="mt-14 pt-8 border-t border-gray-100 flex items-center gap-6"
+          className="mt-14 pt-8 border-t border-gray-100 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6"
         >
-          <span className="hidden md:block shrink-0 font-label text-xs uppercase tracking-[0.14em] text-[#6B7891]">
-            Live in production
+          <span className="shrink-0 font-label text-xs uppercase tracking-[0.14em] text-[#6B7891]">
+            Built and shipped
           </span>
           <div className="marquee-mask overflow-hidden flex-1 py-1">
             <div className="marquee-track">
@@ -230,147 +214,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
         </motion.div>
       </section>
 
-      {/* Interactive Product & Client Showcase Frame */}
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 pt-10 pb-16">
-        <ScrollRevealText
-          text={'Built by RhinonLabs,\nrunning in production today'}
-          className="text-center font-display text-4xl sm:text-5xl font-extrabold tracking-[-0.035em] leading-[1.06] text-[#0B0F19] mb-8"
-        />
-        <div
-          ref={showcaseRef}
-          onMouseEnter={() => setHovered(true)}
-          onMouseLeave={() => setHovered(false)}
-          onFocusCapture={() => setHovered(true)}
-          onBlurCapture={() => setHovered(false)}
-          className="flex flex-col items-center gap-6 [perspective:1400px]"
-        >
-          <div
-            role="tablist"
-            aria-label="Built by RhinonLabs showcase"
-            className="flex flex-wrap justify-center gap-2"
-          >
-            {SHOWCASE_ITEMS.map((item, idx) => {
-              const isSelected = idx === activeIdx;
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={isSelected}
-                  onClick={() => select(idx)}
-                  className={`relative overflow-hidden px-4 sm:px-5 py-2.5 rounded-full text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-                    isSelected
-                      ? 'text-white'
-                      : 'bg-[#F2F5FC] text-[#1F2937] hover:text-[#0B0F19]'
-                  }`}
-                >
-                  {isSelected && (
-                    <motion.span
-                      layoutId="heroShowcasePill"
-                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
-                      className="absolute inset-0 rounded-full bg-[#0B0F19]"
-                    >
-                      <span className="absolute inset-x-4 bottom-1 h-[2px] rounded-full bg-white/20 overflow-hidden">
-                        <motion.span
-                          style={{ scaleX: progress }}
-                          className="absolute inset-0 origin-left bg-[#5B7BFF]"
-                        />
-                      </span>
-                    </motion.span>
-                  )}
-                  <span className="relative z-10">{item.pillLabel}</span>
-                </button>
-              );
-            })}
-          </div>
 
-          <motion.div
-            style={{ scale: cardScale, y: cardY, rotateX: cardRotateX }}
-            className="w-full brand-card-glow rounded-3xl border border-gray-200/80 p-6 sm:p-10 shadow-[0_30px_80px_-40px_rgba(11,15,25,0.25)] origin-top"
-          >
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={activeItem.id}
-                initial={{ opacity: 0, y: 14, filter: 'blur(6px)' }}
-                animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                exit={{ opacity: 0, y: -10, filter: 'blur(6px)' }}
-                transition={{ duration: 0.32, ease: EASE_OUT }}
-                className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center text-left"
-              >
-                <div className="lg:col-span-5 flex flex-col justify-between gap-5">
-                  <div className="flex flex-col gap-3">
-                    <div className="flex flex-wrap items-center gap-2 text-xs font-label">
-                      <span className="uppercase text-[#1C2BFF] font-semibold">
-                        {activeItem.tag}
-                      </span>
-                      <span aria-hidden="true" className="text-[#1F2937]">
-                        ·
-                      </span>
-                      <span className="text-[#1F2937] uppercase">BUILT BY RHINONLABS</span>
-                    </div>
-
-                    <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] text-[#0B0F19]">
-                      {activeItem.title}
-                    </h2>
-
-                    <p className="text-base text-[#1F2937] leading-relaxed">{activeItem.desc}</p>
-
-                    <ul className="flex flex-col gap-2 text-sm text-[#0B0F19] pt-1">
-                      {activeItem.highlights.map((hl, i) => (
-                        <motion.li
-                          key={hl}
-                          initial={{ opacity: 0, x: -8 }}
-                          animate={{ opacity: 1, x: 0 }}
-                          transition={{ duration: 0.3, delay: 0.12 + i * 0.07, ease: EASE_OUT }}
-                          className="flex items-center gap-2.5"
-                        >
-                          <Check className="w-4 h-4 text-[#1C2BFF] shrink-0" aria-hidden="true" />
-                          <span>{hl}</span>
-                        </motion.li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-4 pt-5 border-t border-gray-200/80">
-                    <div>
-                      <CountUp
-                        value={activeItem.s1}
-                        className="block font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tabular-nums"
-                      />
-                      <p className="text-sm text-[#1F2937] mt-0.5">{activeItem.l1}</p>
-                    </div>
-                    <div>
-                      <CountUp
-                        value={activeItem.s2}
-                        className="block font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tabular-nums"
-                      />
-                      <p className="text-sm text-[#1F2937] mt-0.5">{activeItem.l2}</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="lg:col-span-7 overflow-hidden rounded-2xl border border-gray-200/80 bg-white">
-                  <motion.div
-                    initial={{ scale: 1.08 }}
-                    animate={{ scale: 1 }}
-                    transition={{ duration: 1.1, ease: EASE_OUT }}
-                  >
-                    <ResilientImage
-                      src={activeItem.image}
-                      alt={`${activeItem.title} 3D architectural visualization`}
-                      className="w-full h-auto sm:aspect-[16/9] lg:aspect-auto lg:h-[380px] object-contain sm:object-cover transition-transform duration-500 hover:scale-[1.03]"
-                      fallbackTitle={activeItem.title}
-                      fallbackSubtitle={activeItem.desc}
-                    />
-                  </motion.div>
-                </div>
-              </motion.div>
-            </AnimatePresence>
-          </motion.div>
-
-          <CloudPartners />
-        </div>
-      </section>
     </>
   );
 }

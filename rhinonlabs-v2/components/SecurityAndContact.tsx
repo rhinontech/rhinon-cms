@@ -225,7 +225,7 @@ export function SecurityAndContact({
                 onClick={() => onOpenScheduler?.()}
                 className="inline-flex items-center justify-center w-full sm:w-auto sm:min-w-[320px] px-5 py-3 sm:px-10 sm:py-4 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-sm sm:text-base font-semibold text-white shadow-lg shadow-blue-900/15 transition-all cursor-pointer"
               >
-                Schedule 30-Min Call
+                Let’s map out your next move
               </button>
               <a
                 href="mailto:info@rhinonlabs.com"
@@ -245,33 +245,68 @@ export function SecurityAndContact({
           </div>
           <div className="hidden lg:flex lg:col-span-7 items-center justify-center">
             <svg
-              viewBox="0 0 360 240"
+              viewBox="0 0 560 460"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
               aria-hidden="true"
-              className="w-full max-w-md"
+              className="w-full max-w-xl"
             >
-              {/* Outer dashed orbit */}
-              <rect x="24" y="24" width="312" height="192" rx="28" stroke="#C7D4FF" strokeWidth="1.5" strokeDasharray="6 6" />
-              {/* Left chat / scope card */}
-              <rect x="44" y="52" width="136" height="92" rx="16" stroke="#1C2BFF" strokeWidth="2" />
-              <circle cx="66" cy="76" r="8" fill="#1C2BFF" fillOpacity="0.15" stroke="#1C2BFF" strokeWidth="1.8" />
-              <path d="M84 72H154M84 82H132" stroke="#0B0F19" strokeWidth="2" strokeLinecap="round" />
-              <path d="M60 106H160M60 120H136" stroke="#5B7BFF" strokeWidth="2" strokeLinecap="round" />
-              {/* Right timeline / deliverable card */}
-              <rect x="196" y="88" width="120" height="100" rx="16" stroke="#0B0F19" strokeWidth="2" />
-              <circle cx="218" cy="114" r="6" fill="#2DD4BF" />
-              <path d="M232 114H294" stroke="#0B0F19" strokeWidth="2" strokeLinecap="round" />
-              <circle cx="218" cy="138" r="6" fill="#1C2BFF" />
-              <path d="M232 138H286" stroke="#5B7BFF" strokeWidth="2" strokeLinecap="round" />
-              <circle cx="218" cy="162" r="6" fill="#8FA6FF" />
-              <path d="M232 162H276" stroke="#0B0F19" strokeWidth="2" strokeLinecap="round" />
-              {/* Connecting squiggle */}
-              <path d="M180 96C192 96 184 128 196 128" stroke="#2DD4BF" strokeWidth="2.5" strokeLinecap="round" />
-              {/* Sparkle accents */}
-              <path d="M294 48L298 58L308 62L298 66L294 76L290 66L280 62L290 58L294 48Z" fill="#1C2BFF" />
-              <circle cx="68" cy="176" r="5" fill="#2DD4BF" />
-              <circle cx="92" cy="186" r="3" fill="#5B7BFF" />
+              <defs>
+                <linearGradient id="contact-doodle-panel" x1="84" y1="62" x2="382" y2="373" gradientUnits="userSpaceOnUse">
+                  <stop stopColor="#F5F7FF" />
+                  <stop offset="1" stopColor="#DCE5FF" />
+                </linearGradient>
+                <pattern id="contact-doodle-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+                  <circle cx="2" cy="2" r="1.5" fill="#6579D8" fillOpacity=".2" />
+                </pattern>
+              </defs>
+              <rect x="55" y="64" width="360" height="290" rx="23" transform="rotate(-3 55 64)" fill="url(#contact-doodle-panel)" stroke="#AAB8E8" strokeWidth="3" />
+              <rect x="70" y="78" width="326" height="258" rx="16" transform="rotate(-3 70 78)" fill="url(#contact-doodle-dots)" />
+              <rect x="92" y="113" width="100" height="99" rx="13" fill="#FFFFFF" fillOpacity=".55" stroke="#526BFF" strokeWidth="2.5" strokeDasharray="7 6" />
+              <circle cx="116" cy="139" r="10" stroke="#526BFF" strokeWidth="3" />
+              <path d="M135 134H174M135 146H167" stroke="#526BFF" strokeWidth="3" strokeLinecap="round" />
+              <rect x="105" y="162" width="75" height="35" rx="8" stroke="#526BFF" strokeWidth="2.5" />
+              <path d="M108 166L177 193M177 166L108 193" stroke="#8998D0" strokeWidth="1.5" />
+              <rect x="214" y="108" width="152" height="102" rx="13" fill="#FFFFFF" fillOpacity=".45" stroke="#526BFF" strokeWidth="2.5" strokeDasharray="7 6" />
+              <path d="M230 185H348M239 182V165M262 182V150M285 182V169M308 182V140M331 182V157" stroke="#8FA6FF" strokeWidth="5" strokeLinecap="round" />
+              <path d="M230 151C254 129 267 153 287 131C307 109 322 136 348 119" stroke="#FF7668" strokeWidth="3.5" strokeLinecap="round" />
+              <rect x="96" y="231" width="116" height="91" rx="14" fill="#FFFFFF" fillOpacity=".45" stroke="#526BFF" strokeWidth="2.5" strokeDasharray="7 6" />
+              <rect x="111" y="247" width="59" height="19" rx="9.5" stroke="#526BFF" strokeWidth="2.5" />
+              <rect x="137" y="278" width="59" height="19" rx="9.5" fill="#DCE5FF" stroke="#5974FF" strokeWidth="2.5" />
+              <path d="M299 224C292 254 316 258 329 270C342 283 317 304 306 291C293 276 319 259 332 276L351 302" stroke="#FFB800" strokeWidth="3" strokeLinecap="round" />
+              <path d="M342 293L351 302L356 289" stroke="#FFB800" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+              <g transform="rotate(8 405 275)">
+                <rect x="365" y="215" width="112" height="195" rx="27" fill="#5974FF" />
+                <rect x="357" y="207" width="112" height="195" rx="27" fill="#0A0C13" stroke="#E5E7EB" strokeWidth="3" />
+                <rect x="369" y="220" width="88" height="169" rx="21" fill="#171923" />
+                <rect x="399" y="229" width="29" height="5" rx="2.5" fill="#747781" />
+                <rect x="380" y="244" width="50" height="18" rx="9" stroke="#10B9A9" strokeWidth="2" />
+                <circle cx="390" cy="253" r="3.5" fill="#10B9A9" />
+                <path d="M400 253H419" stroke="#10B9A9" strokeWidth="2" strokeLinecap="round" />
+                <circle cx="405" cy="291" r="6" fill="#FF7668" />
+                <circle cx="423" cy="291" r="6" fill="#FF7668" />
+                <circle cx="389" cy="304" r="6" fill="#FF7668" />
+                <circle cx="439" cy="304" r="6" fill="#FF7668" />
+                <ellipse cx="414" cy="322" rx="17" ry="12" fill="#FF7668" />
+                <path d="M386 350H439M394 362H431" stroke="#777B85" strokeWidth="4" strokeLinecap="round" />
+                <rect x="384" y="374" width="60" height="17" rx="8.5" fill="#5974FF" />
+              </g>
+              <g transform="rotate(-32 111 354)">
+                <rect x="76" y="343" width="135" height="20" rx="5" fill="#F6B900" stroke="#F9FAFB" strokeWidth="2" />
+                <path d="M87 353H193" stroke="#C78600" strokeWidth="2" />
+                <path d="M211 343L232 353L211 363V343Z" fill="#F5D7A0" stroke="#F9FAFB" strokeWidth="2" />
+                <path d="M232 353L221 353" stroke="#0B0F19" strokeWidth="2" />
+                <rect x="64" y="343" width="13" height="20" rx="4" fill="#FF7668" stroke="#F9FAFB" strokeWidth="2" />
+              </g>
+              <g transform="rotate(8 401 76)">
+                <rect x="363" y="48" width="78" height="70" rx="7" fill="#F1B800" />
+                <path d="M378 68H425M378 80H420M378 92H412" stroke="#8A6300" strokeWidth="3" strokeLinecap="round" />
+              </g>
+              <path d="M54 156L58 165L67 169L58 173L54 182L50 173L41 169L50 165L54 156Z" fill="#FF7668" />
+              <path d="M482 170L487 182L499 187L487 192L482 204L477 192L465 187L477 182L482 170Z" stroke="#10B9A9" strokeWidth="2.5" />
+              <circle cx="48" cy="279" r="4" fill="#F6B900" />
+              <circle cx="464" cy="239" r="4" fill="#5974FF" />
+              <circle cx="348" cy="421" r="3.5" fill="#10B9A9" />
             </svg>
           </div>
         </div>

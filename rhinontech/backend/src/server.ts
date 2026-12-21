@@ -182,6 +182,9 @@ async function bootstrap() {
 function listen() {
   const server = app.listen(env.port, () => {
     console.log(`Server running on http://localhost:${env.port}`);
+    // Node aborts any request longer than 5 min by default; a 1 GB video upload on a
+    // normal connection takes longer. 30 min still cuts off clients that stall forever.
+    server.requestTimeout = 30 * 60 * 1000;
     startPerfMonitor();
     // Live chat for the website widget rides on the same port, so nginx only
     // needs to allow the WebSocket upgrade on the API host.

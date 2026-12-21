@@ -23,14 +23,24 @@ import { visibleOffices } from "@/lib/utils";
  */
 
 type T = { title: string; text: string };
+/** A card that can link its title to a deeper page (descriptive anchor text, no "learn more"). */
+type LinkedT = T & { href?: string };
+type PageLink = { label: string; href: string };
+/** Per-page override for a section's eyebrow / heading / intro; anything left out keeps the template default. */
+type Heading = { eyebrow?: string; title?: string; intro?: string };
+type HeadingKey = "offerings" | "work" | "how" | "process" | "tech" | "industries" | "models" | "faqs";
+/** Per-page CTA wording, so one page can use a single primary message everywhere. Omitted => template defaults. */
+type PageCta = { primary?: string; href?: string; secondary?: PageLink; band?: { title?: string; text?: string } };
 const has = <X,>(a?: X[] | null): a is X[] => Array.isArray(a) && a.length > 0;
 const BLUE = "#1C2BFF";
+/** Booking page; /schedule-call permanently redirects here, so link to it directly. */
+const BOOK_CALL = "/book-a-discovery-call";
 
 export type LabsFamily =
   | "services" | "solutions" | "industries" | "healthcare" | "ai-ml" | "ai-platforms"
   | "hire-developers" | "technologies" | "regional";
 
-const CRUMB: Record<LabsFamily, { label: string; href: string }> = {
+export const CRUMB: Record<LabsFamily, { label: string; href: string }> = {
   services: { label: "Services", href: "/services" },
   "ai-ml": { label: "AI Solutions", href: "/solutions" },
   solutions: { label: "AI Solutions", href: "/solutions" },
@@ -158,14 +168,89 @@ function CtaButton({ href = "/schedule-call", children, light }: { href?: string
   );
 }
 
-function Callout({ title, text, cta }: { title: string; text?: string; cta?: string }) {
+function SecondaryCta({ href, label }: PageLink) {
+  return (
+    <Link href={href} className="inline-flex items-center gap-2 rounded-full border border-[#0B0F19]/15 bg-white/80 px-5 py-2.5 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF] hover:text-[#1C2BFF]">
+      {label} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+    </Link>
+  );
+}
+
+/** Title that links to a deeper page when the item names one. */
+function MaybeLink({ href, children }: { href?: string; children: ReactNode }) {
+  return href ? <Link href={href} className="hover:text-[#1C2BFF] hover:underline">{children}</Link> : <>{children}</>;
+}
+
+function ReadMore({ links }: { links?: PageLink[] }) {
+  if (!has(links)) return null;
+  return (
+    <ul className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+      {links.map((l) => (
+        <li key={l.href}>
+          <Link href={l.href} className="inline-flex items-center gap-1 font-semibold text-[#1C2BFF] hover:underline">{l.label} <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Callout({ title, text, cta, href }: { title: string; text?: string; cta?: string; href?: string }) {
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 shadow-[0_10px_30px_-20px_rgba(26,31,54,0.35)] sm:flex-row sm:items-center sm:justify-between">
       <div className="space-y-1">
         <p className="font-display text-base font-bold">{title}</p>
         {text && <p className="text-[15px] sm:text-base lg:text-[17px] leading-[1.75] text-[#1F2937]">{text}</p>}
       </div>
-      <CtaButton>{cta || "Talk to an engineer"}</CtaButton>
+      <CtaButton href={href}>{cta || "Talk to an engineer"}</CtaButton>
+    </div>
+  );
+}
+
+/**
+ * Comparison with no ✗/✓ judgement marks: each option described in its own words, so
+ * alternatives (freelancers, agencies) are compared fairly. Last column is Rhinon Labs.
+ */
+function NeutralMatrix({ columns, rows }: { columns: string[]; rows: string[][] }) {
+  const last = columns.length - 1;
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full min-w-[760px] border-separate border-spacing-0 text-sm">
+        <thead>
+          <tr>
+            {columns.map((c, ci) => (
+              <th
+                key={ci}
+                scope="col"
+                className={`p-3 text-left text-xs font-semibold ${ci === 0 ? "w-[19%]" : ""} ${ci === last ? "rounded-t-xl bg-[#1C2BFF] text-white" : "text-[#374151]"}`}
+              >
+                {c || <span className="sr-only">Compared on</span>}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, ri) => (
+            <tr key={ri} className="align-top">
+              {r.map((cell, ci) =>
+                ci === 0 ? (
+                  <th key={ci} scope="row" className="border-t border-[#E3E8F2] p-3 text-left font-display font-bold">{cell}</th>
+                ) : (
+                  <td
+                    key={ci}
+                    className={
+                      ci === last
+                        ? `border-x border-t border-[#1C2BFF]/25 bg-[#F3F5FF] p-3 ${ri === rows.length - 1 ? "rounded-b-xl border-b" : ""}`
+                        : "border-t border-[#E3E8F2] p-3 text-[#374151]"
+                    }
+                  >
+                    {cell}
+                  </td>
+                )
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   );
 }
@@ -179,17 +264,30 @@ function normalize(p: any) {
     answers: (p.answers ?? []) as T[],
     overview: p.overview as { title: string; paragraphs: string[]; callout?: { title?: string; text?: string; cta?: string } } | undefined,
     workflow: p.workflow as { title: string; steps: T[] } | undefined,
-    offerings: (p.offerings ?? p.capabilities) as { title: string; intro?: string; items: T[] } | undefined,
+    offerings: (p.offerings ?? p.capabilities) as { title: string; intro?: string; items: LinkedT[] } | undefined,
     edge: p.edge as { title: string; items: T[] } | undefined,
-    process: (p.process ?? p.delivery?.stages ?? []) as { title: string; text: string; deliverable?: string }[],
+    process: (p.process ?? p.delivery?.stages ?? []) as { title: string; text: string; deliverable?: string; href?: string }[],
     tech: (p.tech ?? []) as { name: string }[],
-    industries: (p.industries ?? []) as string[],
-    matrix: p.matrix as { title: string; intro?: string; columns: string[]; rows: string[][] } | undefined,
+    /** Optional "why this tool matters to you" notes shown under the logo tiles. */
+    techNotes: (p.techNotes ?? []) as T[],
+    // Plain names link to the industries hub; { name, href } links to that sector's own page.
+    industries: ((p.industries ?? []) as (string | { name: string; href?: string })[]).map((i) => (typeof i === "string" ? { name: i } : i)),
+    // neutral: every column described plainly (no ✗/✓ marks); any number of option columns.
+    matrix: p.matrix as { title: string; intro?: string; columns: string[]; rows: string[][]; neutral?: boolean; readMore?: PageLink[] } | undefined,
     rules: p.rulesAndStandards as { title: string; intro?: string; rows: { rule: string; requirement: string; whatWeBuild: string }[] } | undefined,
-    pricing: p.pricing as { title: string; range?: string; intro?: string; paragraphs?: string[]; factors?: T[] } | undefined,
-    models: (p.models ?? []) as { title: string; text: string; bestFor: string; featured?: boolean }[],
+    pricing: p.pricing as {
+      title: string; range?: string; intro?: string; paragraphs?: string[]; factors?: T[];
+      box?: { title?: string; text?: string }; readMore?: PageLink[];
+    } | undefined,
+    models: (p.models ?? []) as { title: string; text: string; bestFor: string; featured?: boolean; href?: string }[],
     faqs: (p.faqs ?? []) as { q: string; a: string }[],
     finalCta: p.finalCta as { title: string; text?: string; bullets?: string[] } | undefined,
+    cta: (p.cta ?? {}) as PageCta,
+    heads: (p.heads ?? {}) as Partial<Record<HeadingKey, Heading>>,
+    /** Page-level trust line; overrides the shared badges when a page must not repeat them. */
+    trustBadges: p.trustBadges as string[] | undefined,
+    /** Short written summaries of the live case studies, shown under the work carousel. */
+    deliveredNotes: (p.deliveredNotes ?? []) as { name: string; kind: string; meta?: string; text: string; href?: string }[],
   };
 }
 
@@ -207,6 +305,14 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
   const wa = `https://wa.me/${shared.contact?.whatsapp ?? ""}`;
   const founder = shared.founder;
   const proof = (shared.projects ?? []).flatMap((p) => (p.stats ?? []).slice(0, 1).map((st) => ({ name: p.title, ...st }))).slice(0, 5);
+  const cta = s.cta;
+  const ctaHref = cta.href || BOOK_CALL;
+  /** Primary CTA wording: the page's single message when set, else the template's wording for that spot. */
+  const ctaLabel = (fallback: string) => cta.primary || fallback;
+  const head = (key: HeadingKey, fallback: Required<Pick<Heading, "eyebrow" | "title">> & Heading) => ({ ...fallback, ...s.heads[key] });
+  const trustBadges = s.trustBadges ?? shared.trustBadges;
+  const portfolio = cta.secondary ?? { label: "View portfolio", href: "/case-studies" };
+  const techHead = head("tech", { eyebrow: "Technology", title: "The tools we work with." });
 
   return (
     <div className="bg-white font-body text-[#0B0F19]">
@@ -311,14 +417,14 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <ExplainerDoodle palette={themeFor(fam)} />
             </div>
           </div>
-          {s.overview.callout?.title && <Callout title={s.overview.callout.title} text={s.overview.callout.text} cta={s.overview.callout.cta} />}
+          {s.overview.callout?.title && <Callout title={s.overview.callout.title} text={s.overview.callout.text} cta={cta.primary || s.overview.callout.cta} href={ctaHref} />}
         </Section>
       )}
 
       {/* ── Offerings grid ── */}
       {s.offerings && has(s.offerings.items) && (
         <Section id="offerings" tone="white" seed={s.slug} family={fam}>
-          <Head eyebrow={crumb.label} title={s.offerings.title} intro={s.offerings.intro} />
+          <Head {...head("offerings", { eyebrow: crumb.label, title: s.offerings.title, intro: s.offerings.intro })} />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {s.offerings.items.map((o, i) => (
               <div key={o.title} className="rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 transition-shadow hover:shadow-[0_20px_40px_-28px_rgba(26,31,54,0.45)]">
@@ -335,13 +441,32 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       <Section id="work" tone="mist" seed={s.slug} family={fam}>
         <div className="flex flex-wrap items-end justify-between gap-4">
           <Head
-            eyebrow="Delivered work"
-            title="Products we have built, and the ones we are designing."
-            intro={`Live products with a full case study behind each, plus product concepts our team designs. It is the clearest way to judge a ${s.nav.toLowerCase()} partner.`}
+            {...head("work", {
+              eyebrow: "Delivered work",
+              title: "Products we have built, and the ones we are designing.",
+              intro: `Live products with a full case study behind each, plus product concepts our team designs. It is the clearest way to judge a ${s.nav.toLowerCase()} partner.`,
+            })}
           />
           <Link href="/case-studies" className="inline-flex items-center gap-1 text-base font-semibold text-[#1C2BFF]">View portfolio <ArrowRight className="h-4 w-4" /></Link>
         </div>
         <WorkCarousel cards={workCards(shared, fam, blocks.heroConcepts)} />
+        {has(s.deliveredNotes) && (
+          <div className="grid gap-5 md:grid-cols-3">
+            {s.deliveredNotes.map((n) => (
+              <article key={n.name} className="flex flex-col rounded-2xl border border-[#E3E8F2] bg-white p-6">
+                <p className="text-xs font-semibold text-[#1C2BFF]">{n.kind}</p>
+                <h3 className="mt-2 font-display text-lg font-bold">{n.name}</h3>
+                {n.meta && <p className="mt-1 text-xs font-medium text-[#374151]">{n.meta}</p>}
+                <p className="mt-3 flex-1 text-sm leading-6 text-[#374151]">{n.text}</p>
+                {n.href && (
+                  <Link href={n.href} className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[#1C2BFF] hover:underline">
+                    Read the {n.name} case study <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                )}
+              </article>
+            ))}
+          </div>
+        )}
       </Section>
 
       {/* ── Client references (common) ── */}
@@ -371,7 +496,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {/* ── How we build: dark timeline + side panel ── */}
       {s.workflow && has(s.workflow.steps) && (
         <Section id="how" tone="dark" seed={s.slug} family={fam}>
-          <Head dark eyebrow="How we build" title={s.workflow.title} />
+          <Head dark {...head("how", { eyebrow: "How we build", title: s.workflow.title })} />
           <div className="grid items-start gap-10 lg:grid-cols-[1.4fr_1fr]">
             <ol>
               {s.workflow.steps.map((st, i, all) => (
@@ -393,7 +518,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                     </li>
                   ))}
                 </ul>
-                <div className="mt-6"><CtaButton light>Ask us how we build</CtaButton></div>
+                <div className="mt-6"><CtaButton light href={ctaHref}>{ctaLabel("Ask us how we build")}</CtaButton></div>
               </aside>
             )}
           </div>
@@ -403,7 +528,13 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {/* ── Process stages with deliverables ── */}
       {has(s.process) && (
         <Section id="process" tone="mist" seed={s.slug} family={fam}>
-          <Head eyebrow="Our process" title={`${s.process.length} stages, from the first call to a release you trust.`} intro="Each stage ends with something running that you can check, not a slide deck." />
+          <Head
+            {...head("process", {
+              eyebrow: "Our process",
+              title: `${s.process.length} stages, from the first call to a release you trust.`,
+              intro: "Each stage ends with something running that you can check, not a slide deck.",
+            })}
+          />
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {s.process.map((p, i) => (
               <div key={p.title} className="flex flex-col rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-5">
@@ -423,8 +554,9 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {has(s.tech) && (
         <Section id="tech" tone="white" seed={s.slug} family={fam}>
           <div className="mx-auto max-w-3xl space-y-3 text-center">
-            <Eyebrow>Technology</Eyebrow>
-            <ScrollRevealText as="h2" text="The tools we work with." accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
+            <Eyebrow>{techHead.eyebrow}</Eyebrow>
+            <ScrollRevealText as="h2" text={techHead.title} accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
+            {techHead.intro && <p className="text-[15px] leading-7 text-[#374151]">{techHead.intro}</p>}
           </div>
           <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-3">
             {s.tech.map((t, i) => {
@@ -444,18 +576,28 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               );
             })}
           </div>
+          {has(s.techNotes) && (
+            <div className="grid gap-x-8 gap-y-6 border-t border-[#E3E8F2] pt-8 sm:grid-cols-2 lg:grid-cols-3">
+              {s.techNotes.map((n) => (
+                <div key={n.title} className="border-b border-[#E3E8F2] pb-5">
+                  <h3 className="font-display text-base font-bold">{n.title}</h3>
+                  <p className="mt-1 text-sm leading-6 text-[#374151]">{n.text}</p>
+                </div>
+              ))}
+            </div>
+          )}
         </Section>
       )}
 
       {/* ── Industries tiles ── */}
       {has(s.industries) && (
         <Section id="industries" tone="white" seed={s.slug} family={fam}>
-          <Head eyebrow="Industries" title={`${s.nav} for the sectors we know.`} />
+          <Head {...head("industries", { eyebrow: "Industries", title: `${s.nav} for the sectors we know.` })} />
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-            {s.industries.map((name) => {
+            {s.industries.map(({ name, href }) => {
               const Icon = iconFor(name);
               return (
-                <Link key={name} href="/industries" className="flex flex-col items-center gap-3 rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 text-center transition-shadow hover:shadow-[0_18px_40px_-28px_rgba(26,31,54,0.45)]">
+                <Link key={name} href={href ?? "/industries"} className="flex flex-col items-center gap-3 rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 text-center transition-shadow hover:shadow-[0_18px_40px_-28px_rgba(26,31,54,0.45)]">
                   <Icon className="h-7 w-7 text-[#0B0F19]" strokeWidth={1.5} aria-hidden="true" />
                   <span className="font-display text-base font-bold">{name}</span>
                 </Link>
@@ -470,6 +612,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {s.matrix && has(s.matrix.rows) && (
         <Section id="compare" tone="white" seed={s.slug} family={fam}>
           <Head eyebrow="Why it matters" title={s.matrix.title} intro={s.matrix.intro} />
+          {s.matrix.neutral ? <NeutralMatrix columns={s.matrix.columns} rows={s.matrix.rows} /> : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[640px] border-separate border-spacing-0 text-sm">
               <thead>
@@ -490,6 +633,8 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               </tbody>
             </table>
           </div>
+          )}
+          <ReadMore links={s.matrix.readMore} />
         </Section>
       )}
 
@@ -549,7 +694,13 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
 
       {/* ── Engagement models ── */}
       <Section id="models" tone="white" seed={s.slug} family={fam}>
-        <Head eyebrow="Ways to work together" title={`Three ways to start with our ${s.nav} team.`} intro="Pick by how clear the problem is. Most clients start with the assessment." />
+        <Head
+          {...head("models", {
+            eyebrow: "Ways to work together",
+            title: `Three ways to start with our ${s.nav} team.`,
+            intro: "Pick by how clear the problem is. Most clients start with the assessment.",
+          })}
+        />
         <div className="grid gap-5 md:grid-cols-3">
           {models.slice(0, 3).map((m) => (
             <div key={m.title} className={`relative flex flex-col rounded-2xl p-6 ${m.featured ? "border-2 border-[#1C2BFF] shadow-[0_24px_50px_-30px_rgba(28,43,255,0.55)]" : "border border-[#E3E8F2]"}`}>
@@ -569,7 +720,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {/* ── FAQ (dark) ── */}
       {has(s.faqs) && (
         <Section id="faqs" tone="dark" seed={s.slug} family={fam}>
-          <Head dark eyebrow="FAQs" title="Frequently asked questions." />
+          <Head dark {...head("faqs", { eyebrow: "FAQs", title: "Frequently asked questions." })} />
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-20">
             <div className="lg:col-span-8"><TemplateFaqList items={s.faqs} dark /></div>
             <aside className="hidden self-start lg:col-span-4 lg:block lg:-mt-8 lg:pl-6" aria-label="Ask your own question">
@@ -597,7 +748,10 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                 ))}
               </ul>
             )}
-            <CtaButton>Book a 30-minute call</CtaButton>
+            <div className="flex flex-wrap items-center gap-3">
+              <CtaButton href={ctaHref}>{ctaLabel("Book a 30-minute call")}</CtaButton>
+              {cta.secondary && <SecondaryCta {...cta.secondary} />}
+            </div>
           </div>
           {has(visibleOffices(shared.offices)) && (
             <div className="grid content-center gap-3">
