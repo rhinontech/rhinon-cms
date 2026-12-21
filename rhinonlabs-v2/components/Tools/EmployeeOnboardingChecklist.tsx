@@ -145,10 +145,10 @@ export default function EmployeeOnboardingChecklist() {
                 </div>
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1C2BFF] text-white font-bold hover:bg-[#1522D9] transition-all shadow-lg shadow-[#1C2BFF]/20"
+                  className="w-full inline-flex items-center justify-center gap-2 whitespace-nowrap px-4 py-4 text-sm sm:px-8 sm:text-base rounded-full bg-[#1C2BFF] text-white font-bold hover:bg-[#1522D9] transition-all shadow-lg shadow-[#1C2BFF]/20"
                 >
                   Generate My Checklist
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-4 h-4 shrink-0" />
                 </button>
               </motion.form>
             ) : (
@@ -159,14 +159,14 @@ export default function EmployeeOnboardingChecklist() {
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
                 className="space-y-6"
               >
-                <div className="flex items-center justify-between gap-4 print:hidden">
+                <div className="flex flex-col items-start gap-3 print:hidden sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                   <p className="text-sm text-[#4A5670]">
                     Onboarding checklist for <strong className="text-[#0B0F19]">{companyName}</strong>
                     {hires && ` · ${hires} ${hires === "1" ? "hire" : "hires"}`}
                   </p>
                   <button
                     onClick={handlePrint}
-                    className="flex items-center gap-1.5 rounded-full border border-gray-300 px-4 py-2 text-xs font-medium text-[#0B0F19] hover:border-white/40 hover:text-[#0B0F19] transition-all"
+                    className="inline-flex shrink-0 items-center gap-2 rounded-full border border-gray-300 px-6 py-2 text-sm font-medium whitespace-nowrap text-[#0B0F19] hover:border-white/40 hover:text-[#0B0F19] transition-all"
                   >
                     <Download className="h-3.5 w-3.5" />
                     Print / Save PDF
