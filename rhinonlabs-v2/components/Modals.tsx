@@ -65,7 +65,7 @@ function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapper
             aria-label="Close dialog"
             className="w-9 h-9 rounded-full border border-border-subtle flex items-center justify-center text-ink-primary hover:bg-off-white cursor-pointer shrink-0"
           >
-            <X className="w-4 h-4" aria-hidden="true" />
+            <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
         {children}

@@ -22,7 +22,7 @@ interface HomePageProps {
 
 const HomePage = ({ caseStudies, blogs }: HomePageProps) => {
   return (
-    <div className="relative flex flex-col gap-10 selection:bg-[#1c2bff]/50">
+    <div className="relative flex flex-col gap-10 selection:bg-[#002C70]/50">
       <Hero1 />
       <MetricCards />
       <Problem />

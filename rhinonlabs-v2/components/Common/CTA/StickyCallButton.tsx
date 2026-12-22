@@ -11,7 +11,7 @@ export default function StickyCallButton() {
     <>
       <button
         onClick={() => setIsOpen(true)}
-        className="fixed right-0 top-1/2 -translate-y-1/2 z-40 bg-[#1c2bff] hover:bg-[#131ecc] text-white font-bold tracking-wider text-[10px] sm:text-[11px] uppercase px-2 py-5 rounded-l-xl shadow-[0_10px_30px_rgba(28,43,255,0.3)] transition-all duration-300 hover:-translate-x-1 group flex justify-center items-center gap-1.5 border-l border-y border-white/20 select-none cursor-pointer"
+        className="fixed right-0 top-1/2 -translate-y-1/2 z-40 bg-[#002C70] hover:bg-[#001F52] text-white font-bold tracking-wider text-[10px] sm:text-[11px] uppercase px-2 py-5 rounded-l-xl shadow-[0_10px_30px_rgba(0,44,112,0.3)] transition-all duration-300 hover:-translate-x-1 group flex justify-center items-center gap-1.5 border-l border-y border-white/20 select-none cursor-pointer"
         style={{
           writingMode: "vertical-rl",
           textOrientation: "mixed",

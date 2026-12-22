@@ -31,7 +31,7 @@ export function TeamProfileCard({ member, index }: { member: TeamMemberProfile; 
       {/* Sticky Hero Profile Card */}
       <motion.div
         style={{ scale: heroScale, opacity: heroOpacity }}
-        className="sticky top-24 z-10 flex flex-col-reverse items-start justify-between gap-8 overflow-hidden rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-sm will-change-transform transition-colors duration-300 hover:border-[#1C2BFF]/40 sm:p-10 md:flex-row md:items-center"
+        className="sticky top-24 z-10 flex flex-col-reverse items-start justify-between gap-8 overflow-hidden rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-sm will-change-transform transition-colors duration-300 hover:border-[#002C70]/40 sm:p-10 md:flex-row md:items-center"
       >
         <div className="flex-1">
           <div className="flex items-center gap-3">
@@ -43,23 +43,23 @@ export function TeamProfileCard({ member, index }: { member: TeamMemberProfile; 
                 className="h-6 w-auto object-contain"
               />
             </Link>
-            <span className="inline-block rounded-lg bg-[#EEF3FF] px-3 py-1 font-label text-[11px] font-bold uppercase tracking-[0.1em] text-[#1C2BFF]">
+            <span className="inline-block rounded-lg bg-[#EEF3FF] px-3 py-1 font-label text-[11px] font-bold uppercase tracking-[0.1em] text-[#002C70]">
               {member.badge}
             </span>
           </div>
           <h3 className="mt-4 font-display text-3xl font-extrabold tracking-[-0.03em] text-[#0B0F19] sm:text-4xl">
             {member.name}
           </h3>
-          <p className="mt-1 text-sm font-semibold text-[#1C2BFF]">{member.role}</p>
+          <p className="mt-1 text-sm font-semibold text-[#002C70]">{member.role}</p>
           <p className="mt-3 max-w-md text-base leading-relaxed text-[#1F2937]">{member.bio}</p>
 
           <a
             href={member.linkedinUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0B0F19] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1C2BFF] hover:shadow-lg hover:shadow-[#1C2BFF]/25"
+            className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0B0F19] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#002C70] hover:shadow-lg hover:shadow-[#002C70]/25"
           >
-            <Linkedin className="h-4 w-4" aria-hidden="true" />
+            <Linkedin className="h-5 w-5" aria-hidden="true" />
             <span>Connect on LinkedIn</span>
           </a>
         </div>
@@ -71,7 +71,7 @@ export function TeamProfileCard({ member, index }: { member: TeamMemberProfile; 
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${member.name} on LinkedIn`}
-            className="block aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DDE4FF] bg-gradient-to-br from-[#1C2BFF] to-[#5B7BFF] shadow-[0_18px_36px_rgba(28,43,255,0.18)] transition-transform hover:scale-[1.02] md:aspect-[16/11]"
+            className="block aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#DDE4FF] bg-gradient-to-br from-[#002C70] to-[#5B7BFF] shadow-[0_18px_36px_rgba(28,43,255,0.18)] transition-transform hover:scale-[1.02] md:aspect-[16/11]"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -89,7 +89,7 @@ export function TeamProfileCard({ member, index }: { member: TeamMemberProfile; 
         whileInView={{ opacity: 1, y: 0, scale: 1 }}
         viewport={{ once: true, amount: 0.15 }}
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-20 rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-md transition-colors duration-300 hover:border-[#1C2BFF]/40 sm:p-8"
+        className="relative z-20 rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-md transition-colors duration-300 hover:border-[#002C70]/40 sm:p-8"
       >
         <h4 className="font-display text-lg font-bold tracking-tight text-[#0B0F19]">
           Core Focus &amp; Highlights
@@ -104,7 +104,7 @@ export function TeamProfileCard({ member, index }: { member: TeamMemberProfile; 
               {item.checked ? (
                 <span
                   aria-label="Yes"
-                  className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#EEF3FF] text-[#1C2BFF]"
+                  className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#EEF3FF] text-[#002C70]"
                 >
                   <Check className="h-3.5 w-3.5 stroke-[2.8]" aria-hidden="true" />
                 </span>

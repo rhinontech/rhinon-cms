@@ -71,11 +71,11 @@ export default function EmployeeOnboardingChecklistPage() {
       <main className="mx-auto max-w-7xl space-y-12 px-4 py-12 sm:space-y-16 sm:px-6 sm:py-16 lg:px-8">
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-            <Link href="/" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
               Home
             </Link>{" "}
             /{" "}
-            <Link href="/tools" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/tools" className="transition-colors hover:text-[#002C70]">
               Tools
             </Link>{" "}
             / Employee Onboarding Checklist
@@ -133,10 +133,10 @@ export default function EmployeeOnboardingChecklistPage() {
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/schedule-call"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-all hover:-translate-y-0.5 hover:shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
           </div>
         </div>

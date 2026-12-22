@@ -39,7 +39,7 @@ export default async function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#1C2BFF] selection:text-white" suppressHydrationWarning>
+      <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#002C70] selection:text-white" suppressHydrationWarning>
         <SiteShell menus={menus}>{children}</SiteShell>
       </body>
     </html>

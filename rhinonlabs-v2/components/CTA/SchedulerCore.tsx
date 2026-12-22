@@ -293,7 +293,7 @@ export default function SchedulerCore({
               />
             </div>
             <div>
-              <p className="font-label text-[10px] font-semibold text-[#8EA2FF] tracking-[0.16em] uppercase leading-none mb-1">
+              <p className="font-label text-[10px] font-semibold text-[#8FB3FF] tracking-[0.16em] uppercase leading-none mb-1">
                 ORGANIZER
               </p>
               <p className="font-display text-sm font-bold text-white">
@@ -314,7 +314,7 @@ export default function SchedulerCore({
           <div className="space-y-3.5 pt-6 border-t border-white/10">
             {selectedDate && selectedSlot && (
               <div className="flex items-start gap-3 text-sm text-white rounded-2xl bg-white/[0.06] border border-white/15 p-3.5">
-                <Calendar size={16} className="text-[#8EA2FF] mt-0.5 shrink-0" />
+                <Calendar size={22} className="text-[#8FB3FF] mt-0.5 shrink-0" />
                 <div>
                   <span className="font-semibold text-white block">
                     {format(selectedDate, "eeee, MMMM d, yyyy")}
@@ -328,15 +328,15 @@ export default function SchedulerCore({
             )}
 
             <div className="flex items-center gap-3 text-sm text-white/80">
-              <Clock size={16} className="text-[#8EA2FF] shrink-0" />
+              <Clock size={22} className="text-[#8FB3FF] shrink-0" />
               <span>30 min Discovery Call</span>
             </div>
             <div className="flex items-center gap-3 text-sm text-white/80">
-              <CheckCircle2 size={16} className="text-[#8EA2FF] shrink-0" />
+              <CheckCircle2 size={22} className="text-[#8FB3FF] shrink-0" />
               <span>Google Meet / Video Call</span>
             </div>
             <div className="flex items-center gap-3 text-sm text-white/80">
-              <Globe size={16} className="text-[#8EA2FF] shrink-0" />
+              <Globe size={22} className="text-[#8FB3FF] shrink-0" />
               <span className="truncate">{timezone}</span>
             </div>
           </div>
@@ -370,7 +370,7 @@ export default function SchedulerCore({
                         type="button"
                         onClick={prevMonth}
                         aria-label="Previous month"
-                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200/80 hover:border-[#1C2BFF]/50 hover:text-[#1C2BFF] transition-all text-[#4A5670] disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
+                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200/80 hover:border-[#002C70]/50 hover:text-[#002C70] transition-all text-[#4A5670] disabled:opacity-30 disabled:pointer-events-none cursor-pointer"
                         disabled={
                           year === new Date().getFullYear() &&
                           month <= new Date().getMonth()
@@ -382,7 +382,7 @@ export default function SchedulerCore({
                         type="button"
                         onClick={nextMonth}
                         aria-label="Next month"
-                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200/80 hover:border-[#1C2BFF]/50 hover:text-[#1C2BFF] transition-all text-[#4A5670] cursor-pointer"
+                        className="p-2.5 rounded-xl bg-[#F2F5FC] border border-gray-200/80 hover:border-[#002C70]/50 hover:text-[#002C70] transition-all text-[#4A5670] cursor-pointer"
                       >
                         <ChevronRight size={18} />
                       </button>
@@ -423,9 +423,9 @@ export default function SchedulerCore({
                           disabled={!active}
                           className={`w-full aspect-square rounded-xl text-sm sm:text-base font-bold tabular-nums flex items-center justify-center transition-all ${
                             selected
-                              ? "bg-[#1C2BFF] text-white shadow-md shadow-[#1C2BFF]/25 scale-[1.04] cursor-pointer"
+                              ? "bg-[#002C70] text-white shadow-md shadow-[#002C70]/25 scale-[1.04] cursor-pointer"
                               : active
-                              ? "bg-[#F2F5FC] border border-gray-200/80 text-[#0B0F19] hover:bg-[#EEF2FF] hover:border-[#1C2BFF]/60 hover:text-[#1C2BFF] active:scale-95 cursor-pointer"
+                              ? "bg-[#F2F5FC] border border-gray-200/80 text-[#0B0F19] hover:bg-[#EEF2FF] hover:border-[#002C70]/60 hover:text-[#002C70] active:scale-95 cursor-pointer"
                               : "text-[#0B0F19]/20 bg-transparent border border-transparent cursor-not-allowed"
                           }`}
                         >
@@ -456,7 +456,7 @@ export default function SchedulerCore({
                         onClick={() => setIs24h(false)}
                         className={`px-2 py-0.5 rounded-md font-semibold transition-all cursor-pointer ${
                           !is24h
-                            ? "bg-[#1C2BFF] text-white"
+                            ? "bg-[#002C70] text-white"
                             : "text-[#6B7891] hover:text-[#0B0F19]"
                         }`}
                       >
@@ -467,7 +467,7 @@ export default function SchedulerCore({
                         onClick={() => setIs24h(true)}
                         className={`px-2 py-0.5 rounded-md font-semibold transition-all cursor-pointer ${
                           is24h
-                            ? "bg-[#1C2BFF] text-white"
+                            ? "bg-[#002C70] text-white"
                             : "text-[#6B7891] hover:text-[#0B0F19]"
                         }`}
                       >
@@ -483,7 +483,7 @@ export default function SchedulerCore({
                       if (loadingSlots) {
                         return (
                           <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                            <Loader2 className="w-6 h-6 text-[#1C2BFF] animate-spin mb-3" />
+                            <Loader2 className="w-6 h-6 text-[#002C70] animate-spin mb-3" />
                             <p className="text-xs text-[#4A5670]">
                               Checking availability…
                             </p>
@@ -494,7 +494,7 @@ export default function SchedulerCore({
                       if (slotsError) {
                         return (
                           <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                            <Clock className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                            <Clock className="w-8 h-8 text-[#002C70]/30 mb-3" />
                             <p className="text-xs text-[#4A5670] max-w-[190px]">
                               {slotsError}
                             </p>
@@ -505,7 +505,7 @@ export default function SchedulerCore({
                       if (slots.length === 0) {
                         return (
                           <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                            <Clock className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                            <Clock className="w-8 h-8 text-[#002C70]/30 mb-3" />
                             <p className="text-xs text-[#4A5670] max-w-[170px]">
                               No slots on this date. Please pick another day.
                             </p>
@@ -516,7 +516,7 @@ export default function SchedulerCore({
                       if (slots.every((s) => !s.available)) {
                         return (
                           <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                            <Clock className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                            <Clock className="w-8 h-8 text-[#002C70]/30 mb-3" />
                             <p className="text-xs text-[#4A5670] max-w-[180px]">
                               Fully booked on this date. Please pick another day.
                             </p>
@@ -533,7 +533,7 @@ export default function SchedulerCore({
                           title={slot.available ? undefined : "Already booked"}
                           className={`w-full py-3 px-4 rounded-xl border text-sm font-semibold tabular-nums text-center transition-all duration-200 ${
                             slot.available
-                              ? "border-gray-200/80 bg-[#F2F5FC] hover:bg-[#1C2BFF] hover:border-[#1C2BFF] text-[#0B0F19] hover:text-white active:scale-[0.98] cursor-pointer"
+                              ? "border-gray-200/80 bg-[#F2F5FC] hover:bg-[#002C70] hover:border-[#002C70] text-[#0B0F19] hover:text-white active:scale-[0.98] cursor-pointer"
                               : "border-gray-200/60 bg-gray-50 text-gray-400 line-through cursor-not-allowed"
                           }`}
                         >
@@ -543,7 +543,7 @@ export default function SchedulerCore({
                     })()
                   ) : (
                     <div className="h-full flex flex-col items-center justify-center py-16 text-center">
-                      <Calendar className="w-8 h-8 text-[#1C2BFF]/30 mb-3" />
+                      <Calendar className="w-8 h-8 text-[#002C70]/30 mb-3" />
                       <p className="text-xs text-[#4A5670] max-w-[180px]">
                         Select a date from the calendar to view available slots.
                       </p>
@@ -585,7 +585,7 @@ export default function SchedulerCore({
                       placeholder="Full name"
                       value={formData.name}
                       onChange={handleInputChange}
-                      className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:ring-2 focus:ring-[#1C2BFF]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
+                      className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#002C70] focus:ring-2 focus:ring-[#002C70]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
                     />
                   </div>
 
@@ -604,7 +604,7 @@ export default function SchedulerCore({
                       placeholder="you@company.com"
                       value={formData.email}
                       onChange={handleInputChange}
-                      className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:ring-2 focus:ring-[#1C2BFF]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
+                      className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#002C70] focus:ring-2 focus:ring-[#002C70]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
                     />
                   </div>
                 </div>
@@ -617,13 +617,13 @@ export default function SchedulerCore({
                   >
                     Phone Number *
                     <span
-                      className="w-4 h-4 rounded-full border border-gray-300 text-[10px] flex items-center justify-center font-bold text-[#6B7891]"
+                      className="w-5 h-5 rounded-full border border-gray-300 text-[10px] flex items-center justify-center font-bold text-[#6B7891]"
                       title="For calendar and meeting notifications"
                     >
                       i
                     </span>
                   </label>
-                  <div className="flex rounded-xl border border-gray-200 bg-white focus-within:border-[#1C2BFF] focus-within:ring-2 focus-within:ring-[#1C2BFF]/15 transition-all overflow-hidden">
+                  <div className="flex rounded-xl border border-gray-200 bg-white focus-within:border-[#002C70] focus-within:ring-2 focus-within:ring-[#002C70]/15 transition-all overflow-hidden">
                     <div className="relative flex items-center bg-[#F2F5FC] border-r border-gray-200">
                       <select
                         value={countryCode}
@@ -670,7 +670,7 @@ export default function SchedulerCore({
                     placeholder="e.g. yourcompany.com or linkedin.com/in/..."
                     value={formData.website}
                     onChange={handleInputChange}
-                    className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#1C2BFF] focus:ring-2 focus:ring-[#1C2BFF]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
+                    className="w-full px-3.5 py-2.5 bg-white border border-gray-200 focus:border-[#002C70] focus:ring-2 focus:ring-[#002C70]/15 focus:outline-none rounded-xl text-sm text-[#0B0F19] transition-all placeholder:text-gray-400"
                   />
                 </div>
 
@@ -788,14 +788,14 @@ export default function SchedulerCore({
                     By proceeding, you agree to RhinonLabs&apos;{" "}
                     <Link
                       href="/privacy-terms"
-                      className="font-semibold text-[#1C2BFF] hover:underline"
+                      className="font-semibold text-[#002C70] hover:underline"
                     >
                       Terms
                     </Link>{" "}
                     and{" "}
                     <Link
                       href="/privacy-terms"
-                      className="font-semibold text-[#1C2BFF] hover:underline"
+                      className="font-semibold text-[#002C70] hover:underline"
                     >
                       Privacy Policy
                     </Link>
@@ -814,17 +814,17 @@ export default function SchedulerCore({
                     <button
                       type="submit"
                       disabled={submitting}
-                      className="px-7 py-2.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold text-sm transition-colors disabled:opacity-60 inline-flex items-center justify-center gap-2 cursor-pointer"
+                      className="px-7 py-2.5 rounded-full bg-[#002C70] hover:bg-[#001F52] text-white font-semibold text-sm transition-colors disabled:opacity-60 inline-flex items-center justify-center gap-2 cursor-pointer"
                     >
                       {submitting ? (
                         <>
-                          <Loader2 className="w-4 h-4 animate-spin" />
+                          <Loader2 className="w-5 h-5 animate-spin" />
                           Confirming...
                         </>
                       ) : (
                         <>
                           Confirm Booking
-                          <ArrowUpRight className="w-4 h-4" />
+                          <ArrowUpRight className="w-5 h-5" />
                         </>
                       )}
                     </button>
@@ -841,7 +841,7 @@ export default function SchedulerCore({
               animate={{ opacity: 1, scale: 1 }}
               className="w-full max-w-md mx-auto text-center py-12 px-4 flex flex-col items-center justify-center"
             >
-              <div className="w-16 h-16 rounded-full bg-[#EEF2FF] border border-[#1C2BFF]/20 flex items-center justify-center text-[#1C2BFF] mb-6">
+              <div className="w-16 h-16 rounded-full bg-[#EEF2FF] border border-[#002C70]/20 flex items-center justify-center text-[#002C70] mb-6">
                 <CheckCircle2 size={32} />
               </div>
               <h3 className="font-display text-2xl font-extrabold text-[#0B0F19] mb-2">
@@ -866,10 +866,10 @@ export default function SchedulerCore({
                   href={meetLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mb-6 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-sm font-semibold text-white transition-colors"
+                  className="mb-6 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#002C70] hover:bg-[#001F52] text-sm font-semibold text-white transition-colors"
                 >
                   Join with Google Meet
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-5 h-5" />
                 </a>
               )}
 

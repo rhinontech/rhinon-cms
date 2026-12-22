@@ -96,7 +96,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
   };
 
   return (
-    <div className="landing-polish blog-theme min-h-screen bg-white relative selection:bg-[#1C2BFF]/50 flex flex-col pt-32 pb-24 overflow-hidden">
+    <div className="landing-polish blog-theme min-h-screen bg-white relative selection:bg-[#002C70]/50 flex flex-col pt-32 pb-24 overflow-hidden">
       {/* Background Image with Mask matching Home Page theme */}
       <div className="absolute inset-0 top-64 max-sm:top-52 -z-10 opacity-30 pointer-events-none">
         <div className="mask-[linear-gradient(to_bottom,transparent,white_30%,white_60%,transparent)] mask-mode:luminance relative w-full h-full">
@@ -136,7 +136,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
             <Button
               onClick={() => setIsSchedulerOpen(true)}
               size="lg"
-              className="rounded-2xl max-sm:py-5 px-8 bg-[#1C2BFF] hover:bg-[#1522D9] text-white max-sm:text-sm font-medium mb-8"
+              className="rounded-2xl max-sm:py-5 px-8 bg-[#002C70] hover:bg-[#001F52] text-white max-sm:text-sm font-medium mb-8"
             >
               Book a Free Discovery Call
             </Button>
@@ -173,7 +173,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                 <Link
                   key={blog.id}
                   href={`/blogs/${blog.slug}`}
-                  className="group flex flex-col rounded-[20px] border border-[#E3E8F2] bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
+                  className="group flex flex-col rounded-[20px] border border-[#E3E8F2] bg-white/50 backdrop-blur-md overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.15)] hover:border-[#002C70]/40 active:border-[#002C70]/40 hover:shadow-lg transition-all duration-300"
                 >
                   <div className="aspect-[21/9] overflow-hidden relative bg-[#F2F5FC]">
                     <Image
@@ -203,7 +203,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                       <div className="h-1 w-1 rounded-full bg-white/20" />
                       <span>{blog.readTime}</span>
                     </div>
-                    <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] group-active:text-[#1C2BFF] transition-colors leading-tight">
+                    <h3 className="text-xl md:text-2xl font-semibold text-[#0B0F19] mb-2 group-hover:text-[#002C70] group-active:text-[#002C70] transition-colors leading-tight">
                       {blog.title}
                     </h3>
                     <p className="text-[#4A5670] text-sm line-clamp-2 mb-4 leading-relaxed">
@@ -224,7 +224,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                           <p className="text-[9px] text-[#4A5670] uppercase tracking-wider">{blog.authorRole || "Author"}</p>
                         </div>
                       </div>
-                      <div className="w-9 h-9 rounded-full bg-[#F2F5FC] flex items-center justify-center group-hover:bg-[#1C2BFF] group-hover:text-white transition-all">
+                      <div className="w-9 h-9 rounded-full bg-[#F2F5FC] flex items-center justify-center group-hover:bg-[#002C70] group-hover:text-white transition-all">
                         <ArrowRight size={16} />
                       </div>
                     </div>
@@ -244,7 +244,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
 
             {/* Search Input */}
             <div className="relative w-full max-w-sm">
-              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#4A5670]" />
+              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-5 h-5 text-[#4A5670]" />
               <input
                 type="text"
                 placeholder="Search articles..."
@@ -262,7 +262,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                   <Link
                     key={blog.id}
                     href={`/blogs/${blog.slug}`}
-                    className="group flex flex-col rounded-[16px] border border-[#E3E8F2] bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all duration-300"
+                    className="group flex flex-col rounded-[16px] border border-[#E3E8F2] bg-white/30 overflow-hidden shadow-[inset_0_2px_1px_rgba(207,231,255,0.1)] hover:border-[#002C70]/40 active:border-[#002C70]/40 hover:shadow-lg transition-all duration-300"
                   >
                     <div className="aspect-[16/10] overflow-hidden relative bg-[#F2F5FC]">
                       <Image
@@ -283,7 +283,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
                           {blog.category}
                         </span>
                       )}
-                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#1C2BFF] group-active:text-[#1C2BFF] transition-colors leading-tight">
+                      <h3 className="text-lg font-semibold text-[#0B0F19] mb-2 group-hover:text-[#002C70] group-active:text-[#002C70] transition-colors leading-tight">
                         {blog.title}
                       </h3>
                       <p className="text-sm text-[#6B7891] line-clamp-2 mb-4 leading-relaxed">{blog.excerpt}</p>

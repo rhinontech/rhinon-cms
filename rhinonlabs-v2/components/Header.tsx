@@ -138,14 +138,14 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                   aria-expanded={isOpen}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                     isOpen
-                      ? 'bg-[#F2F5FC] text-[#1C2BFF] font-semibold'
-                      : 'text-[#0B0F19] hover:text-[#1C2BFF] hover:bg-gray-50'
+                      ? 'bg-[#F2F5FC] text-[#002C70] font-semibold'
+                      : 'text-[#0B0F19] hover:text-[#002C70] hover:bg-gray-50'
                   }`}
                 >
                   <span>{menu.label}</span>
                   <ChevronDown
                     className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 text-[#1C2BFF]' : 'text-[#6B7891]'
+                      isOpen ? 'rotate-180 text-[#002C70]' : 'text-[#6B7891]'
                     }`}
                     aria-hidden="true"
                   />
@@ -164,14 +164,14 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                   aria-expanded={isOpen}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                     isOpen
-                      ? 'bg-[#F2F5FC] text-[#1C2BFF] font-semibold'
-                      : 'text-[#0B0F19] hover:text-[#1C2BFF] hover:bg-gray-50'
+                      ? 'bg-[#F2F5FC] text-[#002C70] font-semibold'
+                      : 'text-[#0B0F19] hover:text-[#002C70] hover:bg-gray-50'
                   }`}
                 >
                   <span>{menu.label}</span>
                   <ChevronDown
                     className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 text-[#1C2BFF]' : 'text-[#6B7891]'
+                      isOpen ? 'rotate-180 text-[#002C70]' : 'text-[#6B7891]'
                     }`}
                     aria-hidden="true"
                   />
@@ -185,7 +185,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
           <button
             type="button"
             onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact?.())}
-            className="text-sm font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
+            className="text-sm font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-[#002C70] hover:bg-[#001F52] text-white transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
           >
             <span className="sm:hidden">Let’s talk</span>
             <span className="hidden sm:inline">Talk through your project</span>
@@ -199,7 +199,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             onClick={() => setMobileOpen((prev) => !prev)}
             className="lg:hidden p-2.5 rounded-full border border-gray-200 text-[#0B0F19] hover:bg-gray-50 transition-colors cursor-pointer"
           >
-            {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+            {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
@@ -228,7 +228,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                 <Link
                   href={currentMenu.viewAllHref}
                   onClick={() => setActiveMenu(null)}
-                  className="text-sm font-semibold text-[#1C2BFF] hover:underline"
+                  className="text-sm font-semibold text-[#002C70] hover:underline"
                 >
                   View all
                 </Link>
@@ -243,20 +243,20 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                 >
                   {currentMenu.columns.map((col, i) => (
                     <div key={`${col.title}-${i}`} className={`space-y-3 ${i < currentMenu.columns.length - 1 ? 'border-r border-[#E4E8F2] pr-5' : ''}`}>
-                      <div className="mb-4 flex min-h-[58px] items-start gap-3">
-                        <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#DCDFFF] bg-[#F0F1FF] text-[#1C2BFF]">
+                      <div className="mb-4 flex flex-col items-start gap-2.5">
+                        <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#DCDFFF] bg-[#F0F1FF] text-[#002C70]">
                           {i === 0 ? (
-                            <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5"><rect x="5" y="7" width="14" height="12" rx="4" stroke="currentColor" strokeWidth="1.8"/><path d="M12 4v3M8.5 12h.01M15.5 12h.01M9 16h6M3 12h2M19 12h2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>
+                            <svg viewBox="0 0 24 24" fill="none" className="h-6 w-6"><rect x="5" y="7" width="14" height="12" rx="4" stroke="currentColor" strokeWidth="1.8"/><path d="M12 4v3M8.5 12h.01M15.5 12h.01M9 16h6M3 12h2M19 12h2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"/></svg>
                           ) : i === 1 ? (
-                            <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg>
+                            <svg viewBox="0 0 24 24" fill="none" className="h-6 w-6"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"/></svg>
                           ) : (
-                            <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" stroke="currentColor" strokeWidth="1.8"/><path d="m19 13 2 1-2 3-2-1a7 7 0 0 1-2 1l-.3 2h-3.4L11 17a7 7 0 0 1-2-1l-2 1-2-3 2-1a7 7 0 0 1 0-2l-2-1 2-3 2 1a7 7 0 0 1 2-1l.3-2h3.4L15 7a7 7 0 0 1 2 1l2-1 2 3-2 1a7 7 0 0 1 0 2Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/></svg>
+                            <svg viewBox="0 0 24 24" fill="none" className="h-6 w-6"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" stroke="currentColor" strokeWidth="1.8"/><path d="m19 13 2 1-2 3-2-1a7 7 0 0 1-2 1l-.3 2h-3.4L11 17a7 7 0 0 1-2-1l-2 1-2-3 2-1a7 7 0 0 1 0-2l-2-1 2-3 2 1a7 7 0 0 1 2-1l.3-2h3.4L15 7a7 7 0 0 1 2 1l2-1 2 3-2 1a7 7 0 0 1 0 2Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"/></svg>
                           )}
                         </span>
                         <div>
                           <h3 className="font-display text-sm font-bold leading-tight text-[#0B0F19]">
                             {col.href ? (
-                              <Link href={col.href} onClick={() => setActiveMenu(null)} className="hover:text-[#1C2BFF] transition-colors">
+                              <Link href={col.href} onClick={() => setActiveMenu(null)} className="hover:text-[#002C70] transition-colors">
                                 {col.title}
                               </Link>
                             ) : col.title || "\u00A0"}
@@ -272,15 +272,15 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                             <Link
                               href={item.href}
                               onClick={() => setActiveMenu(null)}
-                              className={`group flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition-all duration-150 hover:bg-[#F0F1FF] hover:font-bold hover:text-[#1C2BFF] ${FEATURED_SERVICE_LINKS.has(item.label) ? 'font-semibold text-[#1C2BFF]' : 'font-normal text-[#0B0F19]'}`}
+                              className={`group flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm transition-all duration-150 hover:bg-[#F0F1FF] hover:font-bold hover:text-[#002C70] ${FEATURED_SERVICE_LINKS.has(item.label) ? 'font-semibold text-[#002C70]' : 'font-normal text-[#0B0F19]'}`}
                             >
                               <span className="inline-flex items-center gap-2">
                                 {FEATURED_SERVICE_LINKS.has(item.label) && (
-                                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#1C2BFF]" />
+                                  <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#002C70]" />
                                 )}
                                 {item.label}
                               </span>
-                              <span aria-hidden="true" className="ml-2 text-[#9AA5C3] transition-transform group-hover:translate-x-0.5 group-hover:text-[#1C2BFF]">›</span>
+                              <span aria-hidden="true" className="ml-2 text-[#9AA5C3] transition-transform group-hover:translate-x-0.5 group-hover:text-[#002C70]">›</span>
                             </Link>
                           </li>
                         ))}
@@ -291,7 +291,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
 
                 {/* Right Promo Card */}
                 <div className="col-span-3">
-                  <div className="relative isolate h-full overflow-hidden rounded-2xl border border-[#29328C] bg-[#0B0D4A] p-5 text-white shadow-[0_20px_45px_-30px_rgba(11,13,74,0.8)] flex flex-col justify-between gap-4">
+                  <div className="group relative isolate min-h-[430px] overflow-hidden rounded-2xl border border-[#29328C] bg-[#0B0D4A] p-5 text-white shadow-[0_20px_45px_-30px_rgba(11,13,74,0.8)] transition-all duration-300 hover:-translate-y-1 hover:border-[#4D63FF] hover:bg-[#101466] hover:shadow-[0_24px_55px_-20px_rgba(28,43,255,0.55)] flex flex-col justify-between gap-3">
                     <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-12 -z-10 h-40 w-56 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(64,91,255,0.45),transparent_68%)]" />
                     <svg aria-hidden="true" viewBox="0 0 260 120" className="pointer-events-none absolute right-0 top-0 h-28 w-56 opacity-70">
                       <path d="M18 92C55 20 100 30 132 60S204 86 248 22M80 0C92 42 143 52 182 28S224 20 256 58" fill="none" stroke="#19C3E6" strokeWidth="1.4" />
@@ -311,17 +311,26 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                             key={bullet}
                             className="flex items-start gap-2 text-xs text-white/90"
                           >
-                            <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#D8DEFF] text-[10px] font-bold text-[#1C2BFF]">✓</span>
+                            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#D8DEFF] text-[10px] font-bold text-[#002C70]">✓</span>
                             <span>{bullet}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
 
+                    <div className="relative flex justify-center py-1">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src="/images/photos/mascot.webp"
+                        alt="Rhinon AI Mascot"
+                        className="h-24 w-auto object-contain drop-shadow-[0_12px_24px_rgba(28,43,255,0.45)] transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+
                     <Link
                       href={currentMenu.promo.ctaHref}
                       onClick={() => setActiveMenu(null)}
-                      className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full border border-white bg-white hover:bg-[#E8EBFF] text-[#1725D9] text-xs font-bold transition-colors text-center"
+                      className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full border border-white bg-white hover:bg-[#E8EBFF] text-[#001F52] text-xs font-bold transition-colors text-center"
                     >
                       {currentMenu.promo.ctaLabel}
                       <span aria-hidden="true">→</span>
@@ -354,8 +363,8 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                   >
                     <span>{menu.label}</span>
                     <ChevronDown
-                      className={`w-4 h-4 text-[#6B7891] transition-transform ${
-                        isExpanded ? 'rotate-180 text-[#1C2BFF]' : ''
+                      className={`w-5 h-5 text-[#6B7891] transition-transform ${
+                        isExpanded ? 'rotate-180 text-[#002C70]' : ''
                       }`}
                     />
                   </button>
@@ -374,7 +383,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                                 key={item.href}
                                 href={item.href}
                                 onClick={() => setMobileOpen(false)}
-                                className="text-sm text-[#4A5670] hover:text-[#1C2BFF] py-0.5"
+                                className="text-sm text-[#4A5670] hover:text-[#002C70] py-0.5"
                               >
                                 {item.label}
                               </Link>
@@ -385,7 +394,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                       <Link
                         href={menu.viewAllHref}
                         onClick={() => setMobileOpen(false)}
-                        className="inline-block text-xs font-semibold text-[#1C2BFF]"
+                        className="inline-block text-xs font-semibold text-[#002C70]"
                       >
                         View all {menu.label} →
                       </Link>

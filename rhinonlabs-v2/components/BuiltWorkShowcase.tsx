@@ -37,11 +37,11 @@ export function BuiltWorkShowcase() {
             </p>
           </div>
           <div className="flex shrink-0 gap-2">
-            <button type="button" onClick={() => move(-1)} aria-label="Previous products" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDE3F0] bg-white text-[#0B0F19] transition hover:border-[#1C2BFF] hover:text-[#1C2BFF]">
-              <ChevronLeft className="h-5 w-5" aria-hidden="true" />
+            <button type="button" onClick={() => move(-1)} aria-label="Previous products" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDE3F0] bg-white text-[#0B0F19] transition hover:border-[#002C70] hover:text-[#002C70]">
+              <ChevronLeft className="h-6 w-6" aria-hidden="true" />
             </button>
-            <button type="button" onClick={() => move(1)} aria-label="Next products" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDE3F0] bg-white text-[#0B0F19] transition hover:border-[#1C2BFF] hover:text-[#1C2BFF]">
-              <ChevronRight className="h-5 w-5" aria-hidden="true" />
+            <button type="button" onClick={() => move(1)} aria-label="Next products" className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDE3F0] bg-white text-[#0B0F19] transition hover:border-[#002C70] hover:text-[#002C70]">
+              <ChevronRight className="h-6 w-6" aria-hidden="true" />
             </button>
           </div>
         </div>

@@ -12,7 +12,7 @@ export default async function ContentDirectory({ category }: { category: Directo
         {pages.length ? (
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {pages.map(({ nav, slug }) => (
-              <li key={slug}><Link className="block rounded-xl border border-[#E3E8F2] p-4 font-semibold hover:border-[#AAB8FF] hover:text-[#1C2BFF]" href={contentPagePath(category, slug)}>{nav}</Link></li>
+              <li key={slug}><Link className="block rounded-xl border border-[#E3E8F2] p-4 font-semibold hover:border-[#AAB8FF] hover:text-[#002C70]" href={contentPagePath(category, slug)}>{nav}</Link></li>
             ))}
           </ul>
         ) : <p className="text-[#4A5670]">Contact us to discuss your requirements.</p>}

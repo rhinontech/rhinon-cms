@@ -72,7 +72,7 @@ export function SecurityAndContact({
                 <button
                   type="button"
                   onClick={onOpenSecurityModal}
-                  className="font-body text-sm font-semibold text-[#1C2BFF] hover:underline cursor-pointer"
+                  className="font-body text-sm font-semibold text-[#002C70] hover:underline cursor-pointer"
                 >
                   How we protect your data →
                 </button>
@@ -89,9 +89,9 @@ export function SecurityAndContact({
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{ duration: 0.6, delay: (idx % 2) * 0.1 + Math.floor(idx / 2) * 0.06, ease: EASE_OUT }}
                   onClick={onOpenSecurityModal}
-                  className="text-left p-6 rounded-3xl brand-card-glow border border-gray-200/80 hover:border-[#1C2BFF]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.4)] transition-[border-color,box-shadow,translate] duration-300 flex flex-col gap-2 cursor-pointer"
+                  className="text-left p-6 rounded-3xl brand-card-glow border border-gray-200/80 hover:border-[#002C70]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.4)] transition-[border-color,box-shadow,translate] duration-300 flex flex-col gap-2 cursor-pointer"
                 >
-                  <span className="font-label text-xs font-semibold text-[#1C2BFF] tabular-nums">
+                  <span className="font-label text-xs font-semibold text-[#002C70] tabular-nums">
                     {pillar.num}
                   </span>
                   <span className="font-display text-lg font-bold text-[#0B0F19]">
@@ -106,7 +106,7 @@ export function SecurityAndContact({
           <div className="pt-10 border-t border-gray-100 flex flex-col gap-6 overflow-hidden">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div className="space-y-1">
-                <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
+                <span className="font-label text-xs uppercase tracking-[0.14em] text-[#002C70]">
                   Awards and recognition
                 </span>
                 <h3 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0B0F19]">
@@ -116,7 +116,7 @@ export function SecurityAndContact({
               <button
                 type="button"
                 onClick={onOpenSecurityModal}
-                className="self-start sm:self-auto text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] cursor-pointer whitespace-nowrap"
+                className="self-start sm:self-auto text-sm font-semibold text-[#0B0F19] hover:text-[#002C70] cursor-pointer whitespace-nowrap"
               >
                 All commitments →
               </button>
@@ -162,7 +162,7 @@ export function SecurityAndContact({
                 className="bg-white hover:bg-[#E8EDFF] text-[#0B0F19] font-semibold px-8 py-4 rounded-full text-base inline-flex items-center gap-2 transition-colors shadow-[0_12px_30px_-10px_rgba(4,7,13,0.45)]"
               >
                 <span>Start Project Discussion</span>
-                <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                <ArrowUpRight className="w-5 h-5" aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -203,19 +203,19 @@ export function SecurityAndContact({
             </p>
             <ul className="flex flex-col gap-3 text-base text-[#0B0F19]">
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-6 h-6 text-[#002C70] shrink-0" aria-hidden="true" />
                 <span>NDA signed before we look at anything</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-6 h-6 text-[#002C70] shrink-0" aria-hidden="true" />
                 <span>A senior engineer on the call, not a salesperson</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-6 h-6 text-[#002C70] shrink-0" aria-hidden="true" />
                 <span>A written scope, price, and date after the call</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="w-5 h-5 text-[#1C2BFF] shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="w-6 h-6 text-[#002C70] shrink-0" aria-hidden="true" />
                 <span>No obligation, and nothing to pay to find out</span>
               </li>
             </ul>
@@ -223,13 +223,13 @@ export function SecurityAndContact({
               <button
                 type="button"
                 onClick={() => onOpenScheduler?.()}
-                className="inline-flex items-center justify-center w-full sm:w-auto sm:min-w-[320px] px-5 py-3 sm:px-10 sm:py-4 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-sm sm:text-base font-semibold text-white shadow-lg shadow-blue-900/15 transition-all cursor-pointer"
+                className="inline-flex items-center justify-center w-full sm:w-auto sm:min-w-[320px] px-5 py-3 sm:px-10 sm:py-4 rounded-full bg-[#002C70] hover:bg-[#001F52] text-sm sm:text-base font-semibold text-white shadow-lg shadow-blue-900/15 transition-all cursor-pointer"
               >
                 Let’s map out your next move
               </button>
               <a
                 href="mailto:info@rhinonlabs.com"
-                className="sm:hidden text-sm font-medium text-[#1F2937] hover:text-[#1C2BFF] underline underline-offset-4 transition-colors"
+                className="sm:hidden text-sm font-medium text-[#1F2937] hover:text-[#002C70] underline underline-offset-4 transition-colors"
               >
                 info@rhinonlabs.com
               </a>
@@ -237,7 +237,7 @@ export function SecurityAndContact({
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden sm:inline text-sm font-medium text-[#1F2937] hover:text-[#1C2BFF] underline underline-offset-4 transition-colors"
+                className="hidden sm:inline text-sm font-medium text-[#1F2937] hover:text-[#002C70] underline underline-offset-4 transition-colors"
               >
                 info@rhinonlabs.com
               </a>
@@ -316,7 +316,7 @@ export function SecurityAndContact({
       <section id="faqs" className="bg-transparent py-14 sm:py-20 border-t border-gray-100">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="text-center space-y-3">
-            <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <span className="font-label text-xs uppercase tracking-[0.14em] text-[#002C70]">
               FAQs
             </span>
             <ScrollRevealText
@@ -355,8 +355,8 @@ export function SecurityAndContact({
                       {item.q}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 shrink-0 text-[#0B0F19] transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-[#1C2BFF]' : ''
+                      className={`w-6 h-6 shrink-0 text-[#0B0F19] transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#002C70]' : ''
                       }`}
                       aria-hidden="true"
                     />

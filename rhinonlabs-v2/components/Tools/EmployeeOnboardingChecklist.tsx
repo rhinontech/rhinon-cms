@@ -80,7 +80,7 @@ export default function EmployeeOnboardingChecklist() {
   }
 
   return (
-    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip">
+    <div className="landing-polish relative flex flex-col selection:bg-[#002C70]/50 overflow-x-clip">
       {/* Hero */}
       <section className="relative overflow-hidden print:hidden">
         <motion.div
@@ -90,8 +90,8 @@ export default function EmployeeOnboardingChecklist() {
           className="pt-40 max-sm:pt-28 pb-10 px-5 max-w-4xl mx-auto w-full flex flex-col items-center"
         >
           <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-            <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tool</span>
+            <span className="w-2 h-2 rounded-full bg-[#002C70] animate-pulse" />
+            <span className="text-xs font-medium tracking-widest text-[#002C70] uppercase font-sans">Free Tool</span>
           </div>
           <h1 className="text-[36px] text-center sm:text-5xl md:text-[56px] font-display font-extrabold leading-[1.06] tracking-[-0.04em] py-2 text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6">
             Employee Onboarding <br className="hidden sm:block" />
@@ -134,7 +134,7 @@ export default function EmployeeOnboardingChecklist() {
                     id="hires"
                     value={hires}
                     onChange={(e) => setHires(e.target.value)}
-                    className={`${inputClass} appearance-none [&>option]:bg-[#F2F5FC] text-[#1C2BFF] [&>option]:text-[#0B0F19]`}
+                    className={`${inputClass} appearance-none [&>option]:bg-[#F2F5FC] text-[#002C70] [&>option]:text-[#0B0F19]`}
                   >
                     <option value="">Select…</option>
                     <option value="1">1 person</option>
@@ -145,10 +145,10 @@ export default function EmployeeOnboardingChecklist() {
                 </div>
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 whitespace-nowrap px-4 py-4 text-sm sm:px-8 sm:text-base rounded-full bg-[#1C2BFF] text-white font-bold hover:bg-[#1522D9] transition-all shadow-lg shadow-[#1C2BFF]/20"
+                  className="w-full inline-flex items-center justify-center gap-2 whitespace-nowrap px-4 py-4 text-sm sm:px-8 sm:text-base rounded-full bg-[#002C70] text-white font-bold hover:bg-[#001F52] transition-all shadow-lg shadow-[#002C70]/20"
                 >
                   Generate My Checklist
-                  <ArrowRight className="w-4 h-4 shrink-0" />
+                  <ArrowRight className="w-6 h-6 shrink-0" />
                 </button>
               </motion.form>
             ) : (
@@ -178,13 +178,13 @@ export default function EmployeeOnboardingChecklist() {
                     key={section.phase}
                     className="p-6 rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] text-[#0B0F19] print:border-black/20 print:shadow-none print:bg-white"
                   >
-                    <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-[#1C2BFF] print:text-black">
+                    <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-[#002C70] print:text-black">
                       {section.phase}
                     </h2>
                     <ul className="space-y-3">
                       {section.items.map((item) => (
                         <li key={item} className="flex items-start gap-3 text-[15px] font-medium leading-relaxed text-[#0B0F19] print:text-black">
-                          <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1C2BFF] print:text-black" />
+                          <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#002C70] print:text-black" />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -193,8 +193,8 @@ export default function EmployeeOnboardingChecklist() {
                 ))}
 
                 {/* Email capture — mirrors the home LeadMagnet card */}
-                <div className="relative p-6 sm:p-8 rounded-2xl bg-linear-to-b from-[#1c2bff]/10 to-transparent border border-[#1c2bff]/20 overflow-hidden print:hidden">
-                  <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-[#1c2bff]/5 blur-[80px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
+                <div className="relative p-6 sm:p-8 rounded-2xl bg-linear-to-b from-[#002C70]/10 to-transparent border border-[#002C70]/20 overflow-hidden print:hidden">
+                  <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-[#002C70]/5 blur-[80px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
                   {!sent ? (
                     <div className="relative z-10">
                       <p className="text-lg font-semibold text-[#0B0F19]">
@@ -211,21 +211,21 @@ export default function EmployeeOnboardingChecklist() {
                           placeholder="your@email.com"
                           required
                           aria-label="Your email"
-                          className="flex-1 border border-[#DCE3F2] rounded-full px-5 py-3 text-sm text-[#0B0F19] placeholder:text-[#4A5670] focus:outline-none focus:border-[#1C2BFF] transition-colors bg-white"
+                          className="flex-1 border border-[#DCE3F2] rounded-full px-5 py-3 text-sm text-[#0B0F19] placeholder:text-[#4A5670] focus:outline-none focus:border-[#002C70] transition-colors bg-white"
                         />
                         <button
                           type="submit"
                           disabled={sending}
-                          className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] text-white font-bold text-sm hover:bg-[#1522D9] transition-all disabled:opacity-50"
+                          className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#002C70] text-white font-bold text-sm hover:bg-[#001F52] transition-all disabled:opacity-50"
                         >
-                          {sending ? <Loader2 className="h-4 w-4 animate-spin" /> : <><Mail className="h-4 w-4" /> Send</>}
+                          {sending ? <Loader2 className="h-6 w-6 animate-spin" /> : <><Mail className="h-6 w-6" /> Send</>}
                         </button>
                       </form>
                       {error && <p className="mt-2 text-xs text-red-600">{error}</p>}
                     </div>
                   ) : (
                     <div className="relative z-10 flex items-center gap-2.5 text-sm font-medium text-[#0B0F19]">
-                      <CheckCircle2 className="h-5 w-5 text-[#1C2BFF]" />
+                      <CheckCircle2 className="h-6 w-6 text-[#002C70]" />
                       Sent! Check your inbox. We&apos;ll be in touch shortly.
                     </div>
                   )}

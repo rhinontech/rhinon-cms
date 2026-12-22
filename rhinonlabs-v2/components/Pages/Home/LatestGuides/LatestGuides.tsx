@@ -12,7 +12,7 @@ export function LatestGuides({ blogs }: { blogs?: Blog[] }) {
         {/* Header Section */}
         <div className="flex flex-col items-center text-center mb-16">
           <div className="mb-6 inline-flex items-center px-4 py-1.5 rounded-full border border-gray-200 bg-[#0F131C] backdrop-blur-md">
-            <BookOpen className="w-3.5 h-3.5 text-[#1C2BFF] mr-2" />
+            <BookOpen className="w-3.5 h-3.5 text-[#002C70] mr-2" />
             <span className="text-[11px] font-semibold tracking-wider text-[#0B0F19] uppercase font-sans">
               INSIGHTS & GUIDES
             </span>
@@ -54,7 +54,7 @@ export function LatestGuides({ blogs }: { blogs?: Blog[] }) {
               <div className="p-6 flex flex-col flex-1 justify-between">
                 <div>
                   {blog.category && (
-                    <span className="text-[10px] font-bold uppercase tracking-widest text-[#1C2BFF] mb-2 block">
+                    <span className="text-[10px] font-bold uppercase tracking-widest text-[#002C70] mb-2 block">
                       {blog.category}
                     </span>
                   )}
@@ -84,7 +84,7 @@ export function LatestGuides({ blogs }: { blogs?: Blog[] }) {
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-gray-200 bg-[#F2F5FC] text-sm font-semibold text-[#0B0F19] hover:bg-gray-100 hover:border-gray-300 transition-all active:scale-95"
           >
             <span>Explore all 26 guides</span>
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="w-5 h-5" />
           </Link>
         </div>
       </div>

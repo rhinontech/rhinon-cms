@@ -2,7 +2,7 @@
 
 @theme {
   /* Rhinon Labs palette — same values as the live rhinonlabs.com site. */
-  --color-brand-blue: #1C2BFF;       /* primary: CTAs, accents on light */
+  --color-brand-blue: #002C70;       /* primary: CTAs, accents on light */
   --color-brand-indigo: #5B7BFF;     /* secondary blue; accent on navy */
   --color-brand-periwinkle: #8FA6FF;
   --color-brand-mist: #C7D4FF;
@@ -15,7 +15,7 @@
   --color-off-white: #F2F5FC;
   --color-border-subtle: #E3E8F2;
 
-  --color-light-primary: #1C2BFF;
+  --color-light-primary: #002C70;
   --color-light-on-primary: #FFFFFF;
   --color-light-primary-container: #5B7BFF;
   --color-light-on-primary-container: #FFFFFF;
@@ -51,9 +51,9 @@
   --spacing-section-lg: 96px;
 }
 
-/* Electric-blue brand gradient (rhinonlabs #1C2BFF → #8FA6FF). */
+/* Electric-blue brand gradient (rhinonlabs #002C70 → #8FA6FF). */
 .brand-gradient {
-  background: linear-gradient(125deg, #1C2BFF 0%, #3A4BFF 40%, #5B7BFF 72%, #8FA6FF 100%);
+  background: linear-gradient(125deg, #001B47 0%, #002C70 50%, #0A4099 100%);
 }
 
 /* Faint blue-tinted card surface for light sections. */
@@ -68,7 +68,7 @@
   font-style: italic;
   font-weight: 400;
   letter-spacing: -0.01em;
-  background: linear-gradient(100deg, #1C2BFF 0%, #3D50FF 55%, #5B7BFF 100%);
+  background: linear-gradient(100deg, #001B47 0%, #002C70 55%, #0A4099 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -289,7 +289,7 @@ section[id],
 .gradient-ring {
   background:
     linear-gradient(#fff, #fff) padding-box,
-    conic-gradient(from var(--ring-angle), #1C2BFF, #5B7BFF, #8FA6FF, #2DD4BF, #5B7BFF, #1C2BFF) border-box;
+    conic-gradient(from var(--ring-angle), #002C70, #5B7BFF, #8FA6FF, #2DD4BF, #5B7BFF, #002C70) border-box;
   border: 1.5px solid transparent;
   animation: ringSpin 3s linear infinite;
 }
@@ -492,7 +492,7 @@ section[id],
 }
 
 .article-html a {
-  color: #1C2BFF;
+  color: #002C70;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -501,13 +501,13 @@ section[id],
 .article-html blockquote {
   margin: 1.75rem 0;
   padding: 0.75rem 1.25rem;
-  border-left: 3px solid #1C2BFF;
+  border-left: 3px solid #002C70;
   background: #F5F7FC;
   border-radius: 0 0.75rem 0.75rem 0;
   color: #0B0F19;
 }
 
 ::selection {
-  background-color: #1C2BFF;
+  background-color: #002C70;
   color: #FFFFFF;
 }

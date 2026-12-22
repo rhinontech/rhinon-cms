@@ -13,7 +13,7 @@ export default async function HubDirectory({ hub, title }: { hub: "services" | "
           <div key={group.title} id={groupAnchor(group.title)} className="scroll-mt-28">
             <h3 className="mb-4 font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#6B7891]">
               {group.href && !group.href.includes("#") ? (
-                <Link href={group.href} className="hover:text-[#1C2BFF]">{group.title} →</Link>
+                <Link href={group.href} className="hover:text-[#002C70]">{group.title} →</Link>
               ) : (
                 group.title
               )}
@@ -23,7 +23,7 @@ export default async function HubDirectory({ hub, title }: { hub: "services" | "
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="block rounded-xl border border-[#E3E8F2] p-4 font-semibold text-[#0B0F19] hover:border-[#AAB8FF] hover:text-[#1C2BFF]"
+                    className="block rounded-xl border border-[#E3E8F2] p-4 font-semibold text-[#0B0F19] hover:border-[#AAB8FF] hover:text-[#002C70]"
                   >
                     {item.label}
                   </Link>

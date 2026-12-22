@@ -41,14 +41,14 @@ export function CaseStudies({ slugs, items }: CaseStudiesProps = {}) {
 
                 {/* Header Section */}
                 <div className="flex flex-col items-center text-center mb-16">
-                    <div className="mb-6 inline-flex items-center px-4 py-1.5 rounded-full border border-[#1C2BFF]/15 bg-[#F2F5FC]">
-                        <div className="w-1.5 h-1.5 rounded-full bg-[#1C2BFF] mr-2" />
-                        <span className="font-label text-[11px] font-semibold tracking-[0.14em] text-[#1C2BFF] uppercase">
+                    <div className="mb-6 inline-flex items-center px-4 py-1.5 rounded-full border border-[#002C70]/15 bg-[#F2F5FC]">
+                        <div className="w-1.5 h-1.5 rounded-full bg-[#002C70] mr-2" />
+                        <span className="font-label text-[11px] font-semibold tracking-[0.14em] text-[#002C70] uppercase">
                             OUR CLIENTS
                         </span>
                     </div>
                     <h2 className="text-4xl md:text-5xl font-display font-bold tracking-tight text-[#0B0F19] mb-4">
-                        Real Results. <span className="text-[#1C2BFF]">Real Impact</span>
+                        Real Results. <span className="text-[#002C70]">Real Impact</span>
                     </h2>
                     <p className="opacity-60 text-sm md:text-base">
                         Discover how businesses and creators achieve results

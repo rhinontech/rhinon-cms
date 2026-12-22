@@ -54,9 +54,9 @@ const TOOLS = [
 
 function ToolIcon({ kind }: { kind: 'calculator' | 'checklist' }) {
   if (kind === 'calculator') {
-    return <Calculator className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+    return <Calculator className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
   }
-  return <ListChecks className="h-5 w-5 text-[#4E23B2]" aria-hidden="true" />;
+  return <ListChecks className="h-6 w-6 text-[#4E23B2]" aria-hidden="true" />;
 }
 
 export default function ToolsPage() {
@@ -66,7 +66,7 @@ export default function ToolsPage() {
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-            <Link href="/" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
               Home
             </Link>{' '}
             / Tools
@@ -92,13 +92,13 @@ export default function ToolsPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#all-tools"
-              className="rounded-full bg-[#1C2BFF] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1522D9] hover:shadow-lg hover:shadow-[#1C2BFF]/25"
+              className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Browse Tools
             </a>
             <Link
               href="/resources"
-              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF]/40 hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
             >
               All Resources →
             </Link>
@@ -122,7 +122,7 @@ export default function ToolsPage() {
         {/* All Tools & Calculators */}
         <section id="all-tools" className="scroll-mt-24 space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               All Tools
             </p>
             <ScrollRevealText
@@ -137,25 +137,25 @@ export default function ToolsPage() {
               <Link
                 key={tool.href}
                 href={tool.href}
-                className="group flex h-full min-w-0 flex-col justify-between rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1C2BFF]/40 hover:bg-white hover:shadow-lg active:scale-[0.99]"
+                className="group flex h-full min-w-0 flex-col justify-between rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#002C70]/40 hover:bg-white hover:shadow-lg active:scale-[0.99]"
               >
                 <div className="min-w-0">
                   <div className="flex items-start justify-between gap-3">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105">
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105 [&_svg]:h-7 [&_svg]:w-7">
                       <ToolIcon kind={tool.icon} />
                     </div>
-                    <span className="shrink-0 rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF] ring-1 ring-[#E3E8F2]">
+                    <span className="shrink-0 rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#002C70] ring-1 ring-[#E3E8F2]">
                       {tool.badge}
                     </span>
                   </div>
-                  <h3 className="mt-5 font-display text-xl font-bold text-[#0B0F19] transition-colors group-hover:text-[#1C2BFF]">
+                  <h3 className="mt-5 font-display text-xl font-bold text-[#0B0F19] transition-colors group-hover:text-[#002C70]">
                     {tool.title}
                   </h3>
                   <p className="mt-2 break-words text-sm leading-relaxed text-[#1F2937]">
                     {tool.description}
                   </p>
                 </div>
-                <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#1C2BFF] group-hover:underline">
+                <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#002C70] group-hover:underline">
                   {tool.cta} →
                 </span>
               </Link>
@@ -166,10 +166,10 @@ export default function ToolsPage() {
         {/* Supporting Hub Overview Content */}
         <section className="space-y-6">
           <div className="rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-xs sm:p-10">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#DDE4FF] bg-[#EEF3FF] text-[#1C2BFF]">
-              <ListChecks className="h-5 w-5" aria-hidden="true" />
+            <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#DDE4FF] bg-[#EEF3FF] text-[#002C70]">
+              <ListChecks className="h-7 w-7" aria-hidden="true" />
             </div>
-            <p className="mt-5 font-label text-[11px] font-bold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="mt-5 font-label text-[11px] font-bold uppercase tracking-[0.14em] text-[#002C70]">
               Built For Lean Founders
             </p>
             <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#0B0F19] sm:text-3xl">
@@ -189,10 +189,10 @@ export default function ToolsPage() {
           </div>
 
           <div className="rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-xs sm:p-10">
-            <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#DDE4FF] bg-[#EEF3FF] text-[#1C2BFF]">
-              <Calculator className="h-5 w-5" aria-hidden="true" />
+            <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#DDE4FF] bg-[#EEF3FF] text-[#002C70]">
+              <Calculator className="h-7 w-7" aria-hidden="true" />
             </div>
-            <p className="mt-5 font-label text-[11px] font-bold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="mt-5 font-label text-[11px] font-bold uppercase tracking-[0.14em] text-[#002C70]">
               Scalable Infrastructure
             </p>
             <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#0B0F19] sm:text-3xl">
@@ -209,10 +209,10 @@ export default function ToolsPage() {
             </p>
             <Link
               href="/services"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#1C2BFF] hover:underline"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#002C70] hover:underline"
             >
               <span>Explore our custom engineering services</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
           </div>
         </section>
@@ -220,7 +220,7 @@ export default function ToolsPage() {
         {/* FAQs */}
         <section className="space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               Got Questions?
             </p>
             <ScrollRevealText
@@ -262,10 +262,10 @@ export default function ToolsPage() {
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/schedule-call"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-all hover:-translate-y-0.5 hover:shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
           </div>
         </div>

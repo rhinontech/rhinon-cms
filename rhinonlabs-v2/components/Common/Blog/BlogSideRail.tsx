@@ -76,7 +76,7 @@ export function BlogSideRail({
 
         <Link
           href="/contact-us"
-          className="group flex w-full items-center justify-center gap-2 rounded-full bg-[#1C2BFF] px-5 py-3.5 text-sm font-bold text-white shadow-md shadow-[#1C2BFF]/20 transition-all hover:bg-[#1522D9]"
+          className="group flex w-full items-center justify-center gap-2 rounded-full bg-[#002C70] px-5 py-3.5 text-sm font-bold text-white shadow-md shadow-[#002C70]/20 transition-all hover:bg-[#001F52]"
         >
           {ctaLabel}
           <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />

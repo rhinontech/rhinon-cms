@@ -143,7 +143,7 @@ export function ScrollTabList({
         <span aria-hidden="true" className="relative w-px shrink-0 rounded-full bg-white/10">
           <motion.span
             style={{ scaleY: progress }}
-            className="absolute inset-0 origin-top bg-gradient-to-b from-white via-[#8FA6FF] to-[#5B7BFF]"
+            className="absolute inset-0 origin-top bg-gradient-to-b from-[#002C70] via-[#002C70] to-[#38BDF8]"
           />
         </span>
         <div role="tablist" aria-label={ariaLabel} aria-orientation="vertical" className="flex-1 flex flex-col gap-1">

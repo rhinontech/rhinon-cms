@@ -59,8 +59,8 @@ export function Hero() {
                 >
                     {/* Badge */}
                     <motion.div variants={fadeUpVariant} className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-                        <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-                        <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">
+                        <span className="w-2 h-2 rounded-full bg-[#002C70] animate-pulse" />
+                        <span className="text-xs font-medium tracking-widest text-[#002C70] uppercase font-sans">
                             Your Go-To Operations Scaling Partner
                         </span>
                     </motion.div>
@@ -84,9 +84,9 @@ export function Hero() {
 
                     {/* CTA Buttons */}
                     <motion.div variants={fadeUpVariant} className="flex flex-col sm:flex-row items-center gap-4 relative z-20">
-                        <Button size="lg" className="w-full sm:w-auto group rounded-full px-8 bg-[#1c2bff] hover:bg-blue-700 text-white border-0">
+                        <Button size="lg" className="w-full sm:w-auto group rounded-full px-8 bg-[#002C70] hover:bg-[#001F52] text-white border-0">
                             Book Your Free Automation Audit
-                            <ArrowUpRight className="ml-2 w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                            <ArrowUpRight className="ml-2 w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                         </Button>
                         <Link href="/#our_products" className="w-full sm:w-auto">
                             <Button size="lg" variant="outline" className="w-full group rounded-full px-8 border-gray-300 text-[#0B0F19] hover:bg-[#F2F5FC]">
@@ -96,10 +96,10 @@ export function Hero() {
                     </motion.div>
 
                     {/* Objection Handling */}
-                    <motion.div variants={fadeUpVariant} className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-6 mt-10 text-sm md:text-base text-[#1C2BFF] font-medium px-4">
-                        <div className="flex items-center gap-2"><Check className="w-5 h-5 text-[#e4fe00]" /> Zero technical complexity</div>
-                        <div className="flex items-center gap-2"><Check className="w-5 h-5 text-[#e4fe00]" /> Predictable ROI</div>
-                        <div className="flex items-center gap-2"><Check className="w-5 h-5 text-[#e4fe00]" /> Flexible and structured process</div>
+                    <motion.div variants={fadeUpVariant} className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-6 mt-10 text-sm md:text-base text-[#002C70] font-medium px-4">
+                        <div className="flex items-center gap-2"><Check className="w-6 h-6 text-[#e4fe00]" /> Zero technical complexity</div>
+                        <div className="flex items-center gap-2"><Check className="w-6 h-6 text-[#e4fe00]" /> Predictable ROI</div>
+                        <div className="flex items-center gap-2"><Check className="w-6 h-6 text-[#e4fe00]" /> Flexible and structured process</div>
                     </motion.div>
                 </motion.div>
 
@@ -114,7 +114,7 @@ export function Hero() {
                         WebkitMaskImage: 'linear-gradient(to right, transparent, black 15%, black 85%, transparent)'
                     }}
                 >
-                    <div className="mb-6 sm:mb-8 text-xs sm:text-sm font-medium tracking-widest text-[#1C2BFF] uppercase font-sans text-center">
+                    <div className="mb-6 sm:mb-8 text-xs sm:text-sm font-medium tracking-widest text-[#002C70] uppercase font-sans text-center">
                         Our Tech Stack Partners
                     </div>
 
@@ -135,8 +135,8 @@ export function Hero() {
                                     { name: 'Zenith', icon: InfinityIcon }
                                 ].map((Company, i) => (
                                     <div key={i} className="flex items-center gap-3 opacity-50 hover:opacity-100 transition-opacity duration-300">
-                                        <Company.icon className="w-6 h-6 sm:w-8 sm:h-8 text-[#1C2BFF]" />
-                                        <span className="text-xl sm:text-2xl font-bold tracking-tight font-sans text-[#1C2BFF]">{Company.name}</span>
+                                        <Company.icon className="w-6 h-6 sm:w-8 sm:h-8 text-[#002C70]" />
+                                        <span className="text-xl sm:text-2xl font-bold tracking-tight font-sans text-[#002C70]">{Company.name}</span>
                                     </div>
                                 ))}
                             </div>
@@ -151,8 +151,8 @@ export function Hero() {
                                     { name: 'Zenith', icon: InfinityIcon }
                                 ].map((Company, i) => (
                                     <div key={`dup-${i}`} className="flex items-center gap-3 opacity-50 hover:opacity-100 transition-opacity duration-300">
-                                        <Company.icon className="w-6 h-6 sm:w-8 sm:h-8 text-[#1C2BFF]" />
-                                        <span className="text-xl sm:text-2xl font-bold tracking-tight font-sans text-[#1C2BFF]">{Company.name}</span>
+                                        <Company.icon className="w-6 h-6 sm:w-8 sm:h-8 text-[#002C70]" />
+                                        <span className="text-xl sm:text-2xl font-bold tracking-tight font-sans text-[#002C70]">{Company.name}</span>
                                     </div>
                                 ))}
                             </div>

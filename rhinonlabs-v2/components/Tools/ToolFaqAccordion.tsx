@@ -38,17 +38,17 @@ export function ToolFaqAccordion({ items }: { items: FAQItem[] }) {
               className="w-full flex items-center justify-between text-left group cursor-pointer"
               aria-expanded={isOpen}
             >
-              <span className="text-base sm:text-lg font-[450] tracking-tight transition-colors pr-6 text-[#0B0F19] group-hover:text-[#1C2BFF]">
+              <span className="text-base sm:text-lg font-[450] tracking-tight transition-colors pr-6 text-[#0B0F19] group-hover:text-[#002C70]">
                 {faq.q}
               </span>
               <div
                 className={`w-8 h-8 rounded-full border flex items-center justify-center shrink-0 ml-2 transition-colors ${
                   isOpen
-                    ? "border-[#1C2BFF] bg-[#1C2BFF] text-white"
+                    ? "border-[#002C70] bg-[#002C70] text-white"
                     : "border-gray-200 text-[#6B7891] group-hover:bg-[#F2F5FC] group-hover:text-[#0B0F19]"
                 }`}
               >
-                {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                {isOpen ? <Minus className="w-6 h-6" /> : <Plus className="w-6 h-6" />}
               </div>
             </button>
 

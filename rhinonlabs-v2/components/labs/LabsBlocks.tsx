@@ -51,8 +51,8 @@ export function WorkCarousel({ cards }: { cards: WorkCard[] }) {
             <>
               <div className="relative h-[230px] overflow-hidden" style={{ background: TOPS[i % TOPS.length] }}>
                 <span className="absolute left-4 top-4 z-10 rounded-md bg-white px-2.5 py-1 text-xs font-medium text-[#0B0F19] shadow-sm">{c.category}</span>
-                <span className="absolute right-4 top-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#1C2BFF] shadow-sm">
-                  <span className={`h-1.5 w-1.5 rounded-full ${c.kind === "live" ? "bg-[#1C2BFF]" : "bg-[#F5B700]"}`} />
+                <span className="absolute right-4 top-4 z-10 inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#002C70] shadow-sm">
+                  <span className={`h-1.5 w-1.5 rounded-full ${c.kind === "live" ? "bg-[#002C70]" : "bg-[#F5B700]"}`} />
                   {c.kind === "live" ? "Live" : "Concept"}
                 </span>
                 {c.image &&
@@ -113,12 +113,12 @@ export function WorkCarousel({ cards }: { cards: WorkCard[] }) {
         })}
       </div>
       <div className="flex items-center justify-center gap-6">
-        <button type="button" aria-label="Previous" onClick={() => step(-1)} className="grid h-11 w-11 place-items-center rounded-full border border-[#D9DEEA] bg-white hover:border-[#1C2BFF] disabled:opacity-40" disabled={index === 0}>
-          <ArrowLeft className="h-4 w-4" />
+        <button type="button" aria-label="Previous" onClick={() => step(-1)} className="grid h-11 w-11 place-items-center rounded-full border border-[#D9DEEA] bg-white hover:border-[#002C70] disabled:opacity-40" disabled={index === 0}>
+          <ArrowLeft className="h-5 w-5" />
         </button>
         <span className="text-sm tabular-nums text-[#4A5670]">{Math.min(index + 1, cards.length)} / {cards.length}</span>
-        <button type="button" aria-label="Next" onClick={() => step(1)} className="grid h-11 w-11 place-items-center rounded-full border border-[#D9DEEA] bg-white hover:border-[#1C2BFF] disabled:opacity-40" disabled={index >= cards.length - 1}>
-          <ArrowRight className="h-4 w-4" />
+        <button type="button" aria-label="Next" onClick={() => step(1)} className="grid h-11 w-11 place-items-center rounded-full border border-[#D9DEEA] bg-white hover:border-[#002C70] disabled:opacity-40" disabled={index >= cards.length - 1}>
+          <ArrowRight className="h-5 w-5" />
         </button>
       </div>
     </div>
@@ -134,7 +134,7 @@ export type Reference = {
 
 function LinkedIn() {
   return (
-    <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0A66C2" /><path fill="#fff" d="M7.1 9.5h2.6V18H7.1zM8.4 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3M11.3 9.5h2.5v1.2c.4-.7 1.2-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18H17v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.2V18h-2.6z" /></svg>
+    <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0A66C2" /><path fill="#fff" d="M7.1 9.5h2.6V18H7.1zM8.4 5.6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3M11.3 9.5h2.5v1.2c.4-.7 1.2-1.4 2.6-1.4 2.7 0 3.2 1.8 3.2 4.1V18H17v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.2V18h-2.6z" /></svg>
   );
 }
 
@@ -171,12 +171,12 @@ export function ReferenceList({ items }: { items: Reference[] }) {
               </figcaption>
               {t.rating ? (
                 <span className="flex gap-0.5 text-[#F5B700]" aria-label={`${t.rating} out of 5`}>
-                  {Array.from({ length: Math.round(t.rating) }).map((_, k) => <Star key={k} className="h-4 w-4 fill-current" />)}
+                  {Array.from({ length: Math.round(t.rating) }).map((_, k) => <Star key={k} className="h-5 w-5 fill-current" />)}
                 </span>
               ) : null}
             </div>
             <blockquote className="text-[15px] leading-7 text-[#2A3450]">{t.quote}</blockquote>
-            <div className="mt-auto flex justify-end gap-5 text-xs font-semibold text-[#1C2BFF]">
+            <div className="mt-auto flex justify-end gap-5 text-xs font-semibold text-[#002C70]">
               {t.referenceUrl && <a href={t.referenceUrl} target="_blank" rel="noopener noreferrer">Read the reference</a>}
               {t.projectUrl && <a href={t.projectUrl}>See the project</a>}
             </div>
@@ -188,7 +188,7 @@ export function ReferenceList({ items }: { items: Reference[] }) {
                 <img src={t.videoThumb} alt="" className="absolute inset-0 h-full w-full object-cover opacity-90 transition-transform group-hover:scale-105" />
               )}
               <span className="absolute inset-0 grid place-items-center">
-                <span className="grid h-14 w-14 place-items-center rounded-full bg-[#1C2BFF] text-white shadow-lg"><Play className="ml-0.5 h-5 w-5 fill-current" /></span>
+                <span className="grid h-14 w-14 place-items-center rounded-full bg-[#002C70] text-white shadow-lg"><Play className="ml-0.5 h-6 w-6 fill-current" /></span>
               </span>
               <span className="absolute bottom-4 left-1/2 -translate-x-1/2 rounded-md bg-black/60 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white">Watch story</span>
             </a>
@@ -197,7 +197,7 @@ export function ReferenceList({ items }: { items: Reference[] }) {
       ))}
       {items.length > shown && (
         <div className="flex justify-center pt-2">
-          <button type="button" onClick={() => setShown((n) => n + 5)} className="rounded-full border border-[#1C2BFF] px-5 py-2 text-sm font-semibold text-[#1C2BFF] hover:bg-[#1C2BFF] hover:text-white">Show more</button>
+          <button type="button" onClick={() => setShown((n) => n + 5)} className="rounded-full border border-[#002C70] px-5 py-2 text-sm font-semibold text-[#002C70] hover:bg-[#002C70] hover:text-white">Show more</button>
         </div>
       )}
     </div>

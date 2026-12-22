@@ -69,7 +69,7 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
       {/* Hero */}
       <header className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
         <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-          <Link href="/" className="hover:text-[#1C2BFF] transition-colors">
+          <Link href="/" className="hover:text-[#002C70] transition-colors">
             Home
           </Link>{" "}
           / FAQs
@@ -134,7 +134,7 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
           <label className="relative flex-1">
             <span className="sr-only">Search the FAQs</span>
             <Search
-              className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6B7891]"
+              className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[#6B7891]"
               aria-hidden="true"
             />
             <input
@@ -142,13 +142,13 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Try RAG, SEO, NDA or sprints"
-              className="w-full rounded-full border border-[#E3E8F2] bg-white py-3 pl-11 pr-5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:border-[#1C2BFF] focus:outline-none transition-colors"
+              className="w-full rounded-full border border-[#E3E8F2] bg-white py-3 pl-11 pr-5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:border-[#002C70] focus:outline-none transition-colors"
             />
           </label>
           <button
             type="button"
             onClick={toggleExpandAll}
-            className="whitespace-nowrap rounded-full border border-[#1C2BFF] px-6 py-3 text-sm font-semibold text-[#1C2BFF] transition-colors hover:bg-[#EEF3FF] cursor-pointer"
+            className="whitespace-nowrap rounded-full border border-[#002C70] px-6 py-3 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF3FF] cursor-pointer"
           >
             {allExpanded ? "Collapse all" : "Expand all"}
           </button>
@@ -169,9 +169,9 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
           {brief.map((row) => (
             <div
               key={row.label}
-              className="rounded-2xl border border-[#E3E8F2] bg-white p-5 transition-all hover:border-[#1C2BFF]/40 hover:shadow-md"
+              className="rounded-2xl border border-[#E3E8F2] bg-white p-5 transition-all hover:border-[#002C70]/40 hover:shadow-md"
             >
-              <dt className="font-label text-[11px] font-semibold uppercase tracking-[0.12em] text-[#1C2BFF]">
+              <dt className="font-label text-[11px] font-semibold uppercase tracking-[0.12em] text-[#002C70]">
                 {row.label}
               </dt>
               <dd className="mt-1.5 text-sm font-semibold leading-snug text-[#0B0F19]">
@@ -204,15 +204,15 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
                         onClick={() => setActiveCategoryId(cat.id)}
                         className={`flex items-center justify-between rounded-xl px-3 py-2.5 text-sm transition-colors ${
                           isActive
-                            ? "border-l-2 border-[#1C2BFF] bg-[#EEF3FF] font-semibold text-[#1C2BFF]"
-                            : "text-[#1F2937] hover:bg-[#F5F7FC] hover:text-[#1C2BFF]"
+                            ? "border-l-2 border-[#002C70] bg-[#EEF3FF] font-semibold text-[#002C70]"
+                            : "text-[#1F2937] hover:bg-[#F5F7FC] hover:text-[#002C70]"
                         }`}
                       >
                         <span>{cat.title}</span>
                         <span
                           className={`ml-2 rounded-full px-2 py-0.5 text-xs ${
                             isActive
-                              ? "bg-[#1C2BFF]/10 text-[#1C2BFF]"
+                              ? "bg-[#002C70]/10 text-[#002C70]"
                               : "bg-[#F2F5FC] text-[#4A5670]"
                           }`}
                         >
@@ -226,7 +226,7 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
             </nav>
 
             {/* Blue Support Card */}
-            <div className="rounded-2xl bg-[#1C2BFF] p-8 text-white shadow-lg shadow-[#1C2BFF]/20">
+            <div className="rounded-2xl bg-[#002C70] p-8 text-white shadow-lg shadow-[#002C70]/20">
               <h2 className="font-display text-xl font-bold">Need a quick answer?</h2>
               <p className="mt-2 text-sm leading-relaxed text-white/85">
                 Our engineering team replies within 12 business hours.
@@ -234,10 +234,10 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
               <div className="mt-5 flex flex-col gap-2.5">
                 <Link
                   href="/schedule-call"
-                  className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-center text-sm font-semibold text-[#1C2BFF] transition-all hover:bg-[#EEF1FF]"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-center text-sm font-semibold text-[#002C70] transition-all hover:bg-[#EEF1FF]"
                 >
                   <span>Book a 30 minute call</span>
-                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                  <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
                 </Link>
                 <a
                   href="mailto:info@rhinonlabs.com"
@@ -268,7 +268,7 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
               <button
                 type="button"
                 onClick={() => setQuery("")}
-                className="mt-3 text-sm font-semibold text-[#1C2BFF] underline underline-offset-4 cursor-pointer"
+                className="mt-3 text-sm font-semibold text-[#002C70] underline underline-offset-4 cursor-pointer"
               >
                 Reset search
               </button>
@@ -301,8 +301,8 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
                         id={item.id}
                         className={`scroll-mt-28 rounded-2xl border bg-white p-5 sm:p-6 transition-all ${
                           isOpen
-                            ? "border-[#1C2BFF]/40 shadow-md"
-                            : "border-[#E3E8F2] hover:border-[#1C2BFF]/40 hover:shadow-md"
+                            ? "border-[#002C70]/40 shadow-md"
+                            : "border-[#E3E8F2] hover:border-[#002C70]/40 hover:shadow-md"
                         }`}
                       >
                         <button
@@ -318,11 +318,11 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
                             aria-hidden="true"
                             className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full transition-colors ${
                               isOpen
-                                ? "bg-[#1C2BFF] text-white"
-                                : "bg-[#EEF3FF] text-[#1C2BFF]"
+                                ? "bg-[#002C70] text-white"
+                                : "bg-[#EEF3FF] text-[#002C70]"
                             }`}
                           >
-                            {isOpen ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
+                            {isOpen ? <Minus className="h-5 w-5" /> : <Plus className="h-5 w-5" />}
                           </span>
                         </button>
 
@@ -373,7 +373,7 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
             className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-[#0B0F19] shadow-lg transition-all hover:bg-[#EEF1FF] hover:-translate-y-0.5"
           >
             <span>Talk to Our Experts</span>
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
           </Link>
         </div>
       </div>

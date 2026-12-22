@@ -51,8 +51,8 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               className="gradient-ring inline-flex max-w-full xl:max-w-none items-center gap-2 rounded-2xl sm:rounded-full px-3.5 py-1.5 font-label text-[10px] sm:text-[11px] xl:text-[10px] uppercase tracking-[0.05em] xl:tracking-[0.04em] xl:whitespace-nowrap text-[#0B0F19]"
             >
               <span className="relative flex h-2 w-2" aria-hidden="true">
-                <span className="absolute inline-flex h-full w-full rounded-full bg-[#1C2BFF] opacity-60 animate-ping" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#1C2BFF]" />
+                <span className="absolute inline-flex h-full w-full rounded-full bg-[#002C70] opacity-60 animate-ping" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[#002C70]" />
               </span>
               For startups and growing businesses
             </motion.p>
@@ -103,11 +103,11 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               <button
                 type="button"
                 onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
-                className="group bg-[#1C2BFF] hover:bg-[#1522D9] text-white font-semibold px-5 py-3 sm:pl-7 sm:pr-10 sm:py-4 rounded-full text-sm sm:text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
+                className="group bg-[#002C70] hover:bg-[#001F52] text-white font-semibold px-5 py-3 sm:pl-7 sm:pr-10 sm:py-4 rounded-full text-sm sm:text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Explore your next step</span>
                 <ArrowUpRight
-                  className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden="true"
                 />
               </button>
@@ -168,7 +168,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                   key={`${item.name}-${idx}`}
                   href={hrefMap[item.name] || '/case-studies'}
                   aria-hidden={idx >= IMPACT_TICKER.length ? 'true' : undefined}
-                  className="mr-3 flex items-center gap-3 bg-[#F2F5FC] hover:bg-gray-200/70 transition-colors rounded-full pl-3 pr-5 py-2.5 shrink-0"
+                  className="mr-3 flex items-center gap-3 bg-[#F2F5FC] hover:bg-gray-200/70 transition-colors rounded-full pl-1.5 pr-4 py-1 shrink-0"
                 >
                   {(() => {
                     const logos: Record<string, { src: string; dark?: boolean }> = {
@@ -179,7 +179,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                     const logo = logos[item.name];
                     if (logo) {
                       return (
-                        <div className={`w-11 h-11 rounded-full flex items-center justify-center shrink-0 overflow-hidden ${logo.dark ? 'bg-[#0B0F19]' : 'bg-white border border-gray-200'}`}>
+                        <div className={`w-16 h-16 rounded-full flex items-center justify-center shrink-0 overflow-hidden ${logo.dark ? 'bg-[#0B0F19]' : 'bg-white border border-gray-200'}`}>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
                           <img src={logo.src} alt={item.name} className="w-full h-full object-cover" />
                         </div>
@@ -193,8 +193,8 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                     };
                     const Icon = icons[item.name];
                     return (
-                      <div className="w-11 h-11 rounded-full brand-gradient flex items-center justify-center text-white shrink-0">
-                        {Icon ? <Icon className="w-5 h-5" aria-hidden="true" /> : <span className="text-xs font-bold">{item.name[0]}</span>}
+                      <div className="w-16 h-16 rounded-full brand-gradient flex items-center justify-center text-white shrink-0">
+                        {Icon ? <Icon className="w-8 h-8" aria-hidden="true" /> : <span className="text-xs font-bold">{item.name[0]}</span>}
                       </div>
                     );
                   })()}
@@ -204,7 +204,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                   </div>
                   <div className="text-sm font-semibold ml-2 text-[#0B0F19] tabular-nums whitespace-nowrap">
                     {`${item.stat} `}
-                    <span className="text-[#1C2BFF] ml-1 font-medium">{item.delta}</span>
+                    <span className="text-[#002C70] ml-1 font-medium">{item.delta}</span>
                   </div>
                 </Link>
                 );

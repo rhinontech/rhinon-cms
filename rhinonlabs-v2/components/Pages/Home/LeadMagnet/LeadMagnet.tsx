@@ -8,14 +8,14 @@ export function LeadMagnet() {
     return (
         <section className="py-24 relative overflow-hidden">
             <div className="max-w-[1200px] mx-auto px-6 relative z-10">
-                <div className="relative p-12 rounded-[2rem] bg-linear-to-b from-[#1c2bff]/10 to-transparent border border-[#1c2bff]/20 overflow-hidden group">
+                <div className="relative p-12 rounded-[2rem] bg-linear-to-b from-[#002C70]/10 to-transparent border border-[#002C70]/20 overflow-hidden group">
                     {/* Background Decorative Elements */}
-                    <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#1c2bff]/5 blur-[100px] -translate-y-1/2 translate-x-1/2" />
+                    <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-[#002C70]/5 blur-[100px] -translate-y-1/2 translate-x-1/2" />
                     <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-500/5 blur-[100px] translate-y-1/2 -translate-x-1/2" />
                     
                     <div className="flex flex-col lg:flex-row items-center justify-between gap-12 relative z-10">
                         <div className="flex-1 text-center lg:text-left">
-                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1c2bff]/10 border border-[#1c2bff]/20 text-[#1C2BFF] text-xs font-bold tracking-widest uppercase mb-6">
+                            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#002C70]/10 border border-[#002C70]/20 text-[#002C70] text-xs font-bold tracking-widest uppercase mb-6">
                                 <Sparkles className="w-3 h-3" />
                                 <span>Limited Availability</span>
                             </div>
@@ -31,11 +31,11 @@ export function LeadMagnet() {
                             
                             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 mb-8 text-sm text-[#6B7891]">
                                 <div className="flex items-center gap-2">
-                                    <Shield className="w-4 h-4 text-[#e4fe00]" />
+                                    <Shield className="w-5 h-5 text-[#e4fe00]" />
                                     <span>Zero-Risk Consultation</span>
                                 </div>
                                 <div className="flex items-center gap-2">
-                                    <Shield className="w-4 h-4 text-[#e4fe00]" />
+                                    <Shield className="w-5 h-5 text-[#e4fe00]" />
                                     <span>Custom Roadmap Included</span>
                                 </div>
                             </div>
@@ -46,7 +46,7 @@ export function LeadMagnet() {
                                     className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-black font-bold hover:bg-white/90 transition-all shadow-[0_0_30px_rgba(255,255,255,0.2)] group"
                                 >
                                     Claim Your Free Audit
-                                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                    <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
                                 </a>
                                 <a
                                     href="/tools"
@@ -59,7 +59,7 @@ export function LeadMagnet() {
                         </div>
                         
                         <div className="lg:w-1/3 w-full">
-                            <div className="relative aspect-square rounded-3xl bg-[#F2F5FC] text-[#1C2BFF] border border-gray-200 p-8 flex flex-col justify-center gap-6 shadow-2xl">
+                            <div className="relative aspect-square rounded-3xl bg-[#F2F5FC] text-[#002C70] border border-gray-200 p-8 flex flex-col justify-center gap-6 shadow-2xl">
                                 <div className="w-full h-2 rounded-full bg-[#F2F5FC] overflow-hidden">
                                     <motion.div 
                                         initial={{ width: 0 }}
@@ -72,7 +72,7 @@ export function LeadMagnet() {
                                     {[1, 2, 3].map((i) => (
                                         <div key={i} className="flex items-center gap-4">
                                             <div className="w-10 h-10 rounded-xl bg-[#F2F5FC] flex items-center justify-center">
-                                                <div className="w-4 h-4 rounded-full border-2 border-primary/40" />
+                                                <div className="w-5 h-5 rounded-full border-2 border-primary/40" />
                                             </div>
                                             <div className="flex-1 space-y-2">
                                                 <div className="w-2/3 h-2 rounded-sm bg-gray-100" />
@@ -83,7 +83,7 @@ export function LeadMagnet() {
                                 </div>
                                 <div className="mt-4 pt-6 border-t border-gray-200 flex items-center justify-between">
                                     <div className="text-xs text-[#4A5670] uppercase tracking-widest">Efficiency Gain</div>
-                                    <div className="text-xl font-bold font-display font-bold text-[#1C2BFF]">+82%</div>
+                                    <div className="text-xl font-bold font-display font-bold text-[#002C70]">+82%</div>
                                 </div>
                             </div>
                         </div>

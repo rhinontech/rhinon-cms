@@ -106,7 +106,7 @@ export function TemplateProjectSlider({
         aria-label="Project examples"
       >
         {projects.map((project, index) => {
-          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
+          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#002C70]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
           const panelBg = panelColors[index % panelColors.length];
           const card = (
             <div className={cn('flex h-[455px] flex-col overflow-hidden rounded-2xl border border-white/15 shadow-sm transition hover:-translate-y-1 hover:shadow-xl', panelBg)}>
@@ -160,7 +160,7 @@ export function TemplateProjectSlider({
           aria-label="Previous project"
           disabled={lastStartIndex === 0 || activeIndex === 0}
           onClick={() => goTo(Math.max(0, activeIndex - 1))}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#002C70] disabled:cursor-not-allowed disabled:opacity-40"
         >
           <ArrowLeft size={16} />
         </button>
@@ -172,7 +172,7 @@ export function TemplateProjectSlider({
           aria-label="Next project"
           disabled={lastStartIndex === 0 || activeIndex >= lastStartIndex}
           onClick={() => goTo(Math.min(lastStartIndex, activeIndex + 1))}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#002C70] disabled:cursor-not-allowed disabled:opacity-40"
         >
           <ArrowRight size={16} />
         </button>
@@ -210,7 +210,7 @@ export function TemplateSpotlightCard({
         'group/card relative overflow-hidden rounded-2xl border transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5',
         dark
           ? 'border-[#1F2A44] bg-[#111827]/92 backdrop-blur-md hover:border-[#4F6BFF]/50 shadow-[0_18px_48px_-32px_rgba(0,0,0,0.85)]'
-          : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#1C2BFF]/35 shadow-[0_14px_38px_-28px_rgba(11,15,25,0.22)]',
+          : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#002C70]/35 shadow-[0_14px_38px_-28px_rgba(11,15,25,0.22)]',
         className,
       )}
     >
@@ -269,7 +269,7 @@ export function TemplateInteractiveSteps({
                 isSelected
                   ? dark
                     ? 'border-[#5B7BFF] bg-[#141D33] shadow-[0_14px_34px_-22px_rgba(91,123,255,0.5)]'
-                    : 'border-[#1C2BFF] bg-white shadow-[0_16px_38px_-24px_rgba(28,43,255,0.28)]'
+                    : 'border-[#002C70] bg-white shadow-[0_16px_38px_-24px_rgba(28,43,255,0.28)]'
                   : dark
                     ? 'border-[#1F2A44] bg-[#0F1626]/90 hover:border-[#3B4B72]'
                     : 'border-[#E3E8F2] bg-white/88 backdrop-blur-md hover:border-[#B9C5FF]',
@@ -283,7 +283,7 @@ export function TemplateInteractiveSteps({
                       isSelected
                         ? dark
                           ? 'text-[#8FA6FF]'
-                          : 'text-[#1C2BFF]'
+                          : 'text-[#002C70]'
                         : dark
                           ? 'text-[#7D8DA8]'
                           : 'text-[#6B7891]',
@@ -298,7 +298,7 @@ export function TemplateInteractiveSteps({
                       isSelected
                         ? dark
                           ? 'text-[#8FA6FF] translate-x-0.5 -translate-y-0.5'
-                          : 'text-[#1C2BFF] translate-x-0.5 -translate-y-0.5'
+                          : 'text-[#002C70] translate-x-0.5 -translate-y-0.5'
                         : 'opacity-30',
                     )}
                     aria-hidden="true"
@@ -364,7 +364,7 @@ export function TemplateFaqList({
                   ? 'border-[#5B7BFF]/60 bg-[#141D33]'
                   : 'border-[#1F2A44] bg-[#111827]/90 hover:border-[#3B4B72]'
                 : isOpen
-                  ? 'border-[#1C2BFF]/35 bg-white shadow-[0_12px_32px_-24px_rgba(28,43,255,0.28)]'
+                  ? 'border-[#002C70]/35 bg-white shadow-[0_12px_32px_-24px_rgba(28,43,255,0.28)]'
                   : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#B9C5FF]',
             )}
           >
@@ -386,16 +386,16 @@ export function TemplateFaqList({
                 className={cn(
                   'w-8 h-8 rounded-full border flex items-center justify-center shrink-0 transition-colors',
                   isOpen
-                    ? 'border-[#1C2BFF] bg-[#1C2BFF] text-white'
+                    ? 'border-[#002C70] bg-[#002C70] text-white'
                     : dark
                       ? 'border-[#2A3555] text-[#A3B8CC]'
                       : 'border-[#E3E8F2] text-[#4A5670]',
                 )}
               >
                 {isOpen ? (
-                  <Minus className="w-4 h-4" aria-hidden="true" />
+                  <Minus className="w-5 h-5" aria-hidden="true" />
                 ) : (
-                  <Plus className="w-4 h-4" aria-hidden="true" />
+                  <Plus className="w-5 h-5" aria-hidden="true" />
                 )}
               </span>
             </button>

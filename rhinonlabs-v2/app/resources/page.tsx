@@ -51,17 +51,17 @@ const TOOLS_AND_CALCULATORS = [
   },
 ];
 
-const PANEL_COLORS = ['#7A1747', '#1C2BFF', '#4E23B2', '#17145A'];
-const CASE_PANEL_COLORS = ['#17145A', '#4E23B2', '#1C2BFF', '#7A1747'];
+const PANEL_COLORS = ['#7A1747', '#002C70', '#4E23B2', '#17145A'];
+const CASE_PANEL_COLORS = ['#17145A', '#4E23B2', '#002C70', '#7A1747'];
 
 function ToolIcon({ kind }: { kind: 'calculator' | 'wrench' | 'file' }) {
   if (kind === 'calculator') {
-    return <Calculator className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+    return <Calculator className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
   }
   if (kind === 'wrench') {
-    return <Wrench className="h-5 w-5 text-[#4E23B2]" aria-hidden="true" />;
+    return <Wrench className="h-6 w-6 text-[#4E23B2]" aria-hidden="true" />;
   }
-  return <FileText className="h-5 w-5 text-[#7A1747]" aria-hidden="true" />;
+  return <FileText className="h-6 w-6 text-[#7A1747]" aria-hidden="true" />;
 }
 
 export default async function ResourcesPage() {
@@ -79,7 +79,7 @@ export default async function ResourcesPage() {
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-            <Link href="/" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
               Home
             </Link>{' '}
             / Resources
@@ -106,13 +106,13 @@ export default async function ResourcesPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#tools"
-              className="rounded-full bg-[#1C2BFF] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1522D9] hover:shadow-lg hover:shadow-[#1C2BFF]/25"
+              className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Explore Tools
             </a>
             <a
               href="#articles"
-              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF]/40 hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
             >
               Read Articles →
             </a>
@@ -137,7 +137,7 @@ export default async function ResourcesPage() {
         <section id="tools" className="scroll-mt-24 space-y-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
                 Tools &amp; Calculators
               </p>
               <ScrollRevealText
@@ -148,7 +148,7 @@ export default async function ResourcesPage() {
             </div>
             <Link
               href="/tools"
-              className="inline-flex items-center gap-1.5 rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-4 py-2 text-xs font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF]/40 hover:text-[#1C2BFF]"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-4 py-2 text-xs font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:text-[#002C70]"
             >
               <span>See all tools</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -160,25 +160,25 @@ export default async function ResourcesPage() {
               <Link
                 key={tool.href}
                 href={tool.href}
-                className="group flex h-full min-w-0 flex-col justify-between rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1C2BFF]/40 hover:bg-white hover:shadow-lg active:scale-[0.99] sm:p-6"
+                className="group flex h-full min-w-0 flex-col justify-between rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#002C70]/40 hover:bg-white hover:shadow-lg active:scale-[0.99] sm:p-6"
               >
                 <div className="min-w-0">
                   <div className="flex items-start justify-between gap-3">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105">
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105 [&_svg]:h-7 [&_svg]:w-7">
                       <ToolIcon kind={tool.icon} />
                     </div>
-                    <span className="shrink-0 rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF] ring-1 ring-[#E3E8F2]">
+                    <span className="shrink-0 rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#002C70] ring-1 ring-[#E3E8F2]">
                       {tool.badge}
                     </span>
                   </div>
-                  <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F19] transition-colors group-hover:text-[#1C2BFF] sm:text-xl">
+                  <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F19] transition-colors group-hover:text-[#002C70] sm:text-xl">
                     {tool.title}
                   </h3>
                   <p className="mt-2 break-words text-sm leading-relaxed text-[#1F2937]">
                     {tool.description}
                   </p>
                 </div>
-                <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#1C2BFF] group-hover:underline">
+                <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#002C70] group-hover:underline">
                   Open {tool.title} →
                 </span>
               </Link>
@@ -190,7 +190,7 @@ export default async function ResourcesPage() {
         <section id="articles" className="scroll-mt-24 space-y-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
                 Engineering Articles
               </p>
               <ScrollRevealText
@@ -201,7 +201,7 @@ export default async function ResourcesPage() {
             </div>
             <Link
               href="/blogs"
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#1C2BFF] px-5 py-2.5 text-xs font-semibold text-white transition-all hover:bg-[#1522D9]"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#002C70] px-5 py-2.5 text-xs font-semibold text-white transition-all hover:bg-[#001F52]"
             >
               <span>See all articles</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -216,7 +216,7 @@ export default async function ResourcesPage() {
                   <Link
                     key={blog.slug}
                     href={`/blogs/${blog.slug}`}
-                    className="group flex h-full w-[82vw] max-w-[320px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#E3E8F2] bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-[#1C2BFF]/40 hover:shadow-lg active:scale-[0.99] lg:w-auto lg:max-w-none"
+                    className="group flex h-full w-[82vw] max-w-[320px] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#E3E8F2] bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-[#002C70]/40 hover:shadow-lg active:scale-[0.99] lg:w-auto lg:max-w-none"
                   >
                     <div className="relative h-48 w-full overflow-hidden bg-[#F5F7FC]">
                       {imgSrc ? (
@@ -227,17 +227,17 @@ export default async function ResourcesPage() {
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                         />
                       ) : (
-                        <div className="flex h-full w-full items-center justify-center bg-[#EEF3FF] px-4 text-center font-display text-sm font-bold text-[#1C2BFF]">
+                        <div className="flex h-full w-full items-center justify-center bg-[#EEF3FF] px-4 text-center font-display text-sm font-bold text-[#002C70]">
                           Rhinon Labs Article
                         </div>
                       )}
                     </div>
                     <div className="flex min-w-0 flex-1 flex-col justify-between p-5">
                       <div className="min-w-0">
-                        <span className="inline-block max-w-full truncate rounded-full bg-[#EEF3FF] px-2.5 py-0.5 text-[11px] font-semibold text-[#1C2BFF]">
+                        <span className="inline-block max-w-full truncate rounded-full bg-[#EEF3FF] px-2.5 py-0.5 text-[11px] font-semibold text-[#002C70]">
                           {blog.category || 'Engineering'}
                         </span>
-                        <h3 className="mt-3 line-clamp-2 break-words font-display text-lg font-bold leading-snug text-[#0B0F19] transition-colors group-hover:text-[#1C2BFF]">
+                        <h3 className="mt-3 line-clamp-2 break-words font-display text-lg font-bold leading-snug text-[#0B0F19] transition-colors group-hover:text-[#002C70]">
                           {blog.title}
                         </h3>
                         {blog.excerpt && (
@@ -246,7 +246,7 @@ export default async function ResourcesPage() {
                           </p>
                         )}
                       </div>
-                      <span className="mt-5 inline-flex items-center text-sm font-semibold text-[#1C2BFF] group-hover:underline">
+                      <span className="mt-5 inline-flex items-center text-sm font-semibold text-[#002C70] group-hover:underline">
                         Read article →
                       </span>
                     </div>
@@ -257,7 +257,7 @@ export default async function ResourcesPage() {
           ) : (
             <div className="rounded-2xl border border-[#E3E8F2] bg-[#F5F7FC] p-6 text-sm text-[#4A5670]">
               Articles are coming soon. Visit{' '}
-              <Link href="/blogs" className="font-semibold text-[#1C2BFF] hover:underline">
+              <Link href="/blogs" className="font-semibold text-[#002C70] hover:underline">
                 /blogs
               </Link>{' '}
               for updates.
@@ -269,7 +269,7 @@ export default async function ResourcesPage() {
         <section id="case-studies" className="scroll-mt-24 space-y-6">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
                 Case Studies
               </p>
               <ScrollRevealText
@@ -280,7 +280,7 @@ export default async function ResourcesPage() {
             </div>
             <Link
               href="/case-studies"
-              className="inline-flex items-center gap-1.5 rounded-full bg-[#1C2BFF] px-5 py-2.5 text-xs font-semibold text-white transition-all hover:bg-[#1522D9]"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#002C70] px-5 py-2.5 text-xs font-semibold text-white transition-all hover:bg-[#001F52]"
             >
               <span>See all case studies</span>
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -326,8 +326,8 @@ export default async function ResourcesPage() {
                         <span className="min-w-0 truncate rounded-md bg-white px-2.5 py-1 text-[11px] font-semibold text-[#0B0F19] shadow-xs">
                           {sector}
                         </span>
-                        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#1C2BFF] shadow-xs">
-                          <span className="h-1.5 w-1.5 rounded-full bg-[#1C2BFF]" />
+                        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#002C70] shadow-xs">
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#002C70]" />
                           Live
                         </span>
                       </div>
@@ -347,7 +347,7 @@ export default async function ResourcesPage() {
                               className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                             />
                           ) : (
-                            <div className="flex h-full w-full items-center justify-center bg-[#EEF3FF] px-3 text-center font-display text-xs font-bold text-[#1C2BFF]">
+                            <div className="flex h-full w-full items-center justify-center bg-[#EEF3FF] px-3 text-center font-display text-xs font-bold text-[#002C70]">
                               {cs.title}
                             </div>
                           )}
@@ -391,7 +391,7 @@ export default async function ResourcesPage() {
           ) : (
             <div className="rounded-2xl border border-[#E3E8F2] bg-[#F5F7FC] p-6 text-sm text-[#4A5670]">
               Case studies are coming soon. Visit{' '}
-              <Link href="/case-studies" className="font-semibold text-[#1C2BFF] hover:underline">
+              <Link href="/case-studies" className="font-semibold text-[#002C70] hover:underline">
                 /case-studies
               </Link>{' '}
               for updates.
@@ -413,10 +413,10 @@ export default async function ResourcesPage() {
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/schedule-call"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-all hover:-translate-y-0.5 hover:shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
           </div>
         </div>

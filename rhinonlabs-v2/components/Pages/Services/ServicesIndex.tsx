@@ -30,7 +30,7 @@ const fadeUp: Variants = {
 
 export default function ServicesIndex() {
   return (
-    <div className="relative flex flex-col gap-10 selection:bg-[#1c2bff]/50 overflow-x-clip">
+    <div className="relative flex flex-col gap-10 selection:bg-[#002C70]/50 overflow-x-clip">
       <section className="overflow-hidden relative flex flex-col justify-center">
         <motion.div
           className="absolute inset-0 top-40 -z-10"
@@ -51,8 +51,8 @@ export default function ServicesIndex() {
 
         <motion.div initial="hidden" animate="visible" variants={fadeUp} className="pt-40 max-sm:pt-28 pb-10 px-5 max-w-5xl mx-auto w-full flex flex-col items-center">
           <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-            <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Our Services</span>
+            <span className="w-2 h-2 rounded-full bg-[#002C70] animate-pulse" />
+            <span className="text-xs font-medium tracking-widest text-[#002C70] uppercase font-sans">Our Services</span>
           </div>
           <h1 className="text-[40px] text-center sm:text-5xl md:text-[72px] font-sans font-normal leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6">
             Everything you need to <br className="hidden sm:block" />
@@ -92,8 +92,8 @@ export default function ServicesIndex() {
                           loading={i < 2 ? "eager" : "lazy"}
                           className="object-cover group-hover:scale-105 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
                         />
-                        <div className="absolute left-3 top-3 z-10 rounded-xl border-t-2 border-gray-200 bg-[#F2F5FC] text-[#1C2BFF]/80 backdrop-blur-sm p-2.5">
-                          <Icon className="w-5 h-5 text-[#0B0F19]" />
+                        <div className="absolute left-3 top-3 z-10 rounded-xl border-t-2 border-gray-200 bg-[#F2F5FC] text-[#002C70]/80 backdrop-blur-sm p-2.5">
+                          <Icon className="w-6 h-6 text-[#0B0F19]" />
                         </div>
                         <div
                           className="absolute top-0 right-0 pointer-events-none"
@@ -105,7 +105,7 @@ export default function ServicesIndex() {
                         <h2 className="text-[22px] font-semibold text-[#0B0F19] mb-2 tracking-tight">{s.name}</h2>
                         <p className="text-[#6B7891] text-[15px] leading-relaxed mb-6">{s.headline} {s.headlineAccent}.</p>
                         <span className="mt-auto inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] group-hover:text-[#0B0F19] transition-colors">
-                          Learn more <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                          Learn more <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
                         </span>
                       </div>
                     </div>

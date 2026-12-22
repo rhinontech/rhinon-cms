@@ -57,7 +57,7 @@ export function CustomSelect({
         aria-expanded={open}
         className={`w-full px-3.5 py-2.5 bg-white border rounded-xl text-sm flex items-center justify-between gap-2 transition-all cursor-pointer text-left ${
           open
-            ? 'border-[#1C2BFF] ring-2 ring-[#1C2BFF]/15'
+            ? 'border-[#002C70] ring-2 ring-[#002C70]/15'
             : 'border-gray-200 hover:border-gray-300'
         }`}
       >
@@ -65,8 +65,8 @@ export function CustomSelect({
           {selectedOption ? selectedOption.label : placeholder}
         </span>
         <ChevronDown
-          className={`w-4 h-4 text-[#6B7891] shrink-0 transition-transform duration-200 ${
-            open ? 'rotate-180 text-[#1C2BFF]' : ''
+          className={`w-5 h-5 text-[#6B7891] shrink-0 transition-transform duration-200 ${
+            open ? 'rotate-180 text-[#002C70]' : ''
           }`}
           aria-hidden="true"
         />
@@ -90,12 +90,12 @@ export function CustomSelect({
                 }}
                 className={`px-3.5 py-2 text-sm flex items-center justify-between cursor-pointer transition-colors ${
                   isSelected
-                    ? 'bg-[#F2F5FC] text-[#1C2BFF] font-semibold'
+                    ? 'bg-[#F2F5FC] text-[#002C70] font-semibold'
                     : 'text-[#0B0F19] hover:bg-gray-50'
                 }`}
               >
                 <span>{opt.label}</span>
-                {isSelected && <Check className="w-4 h-4 text-[#1C2BFF] shrink-0" />}
+                {isSelected && <Check className="w-5 h-5 text-[#002C70] shrink-0" />}
               </li>
             );
           })}

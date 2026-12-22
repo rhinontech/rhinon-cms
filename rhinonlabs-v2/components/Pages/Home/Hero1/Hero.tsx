@@ -33,8 +33,8 @@ const Hero1 = () => {
         <div className="flex flex-col gap-5 items-center">
           {/* Badge */}
           <div className="mb-8 text-center inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-            <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">
+            <span className="w-2 h-2 rounded-full bg-[#002C70] animate-pulse" />
+            <span className="text-xs font-medium tracking-widest text-[#002C70] uppercase font-sans">
               Your Go-To Operations Scaling Partner
             </span>
           </div>

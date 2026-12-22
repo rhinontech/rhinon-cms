@@ -220,9 +220,9 @@ function DashboardMock({ item }: { item: IndustryShowcase }) {
                   {d.kpi.value}
                 </motion.span>
                 {d.kpi.up ? (
-                  <TrendingUp className="mb-1 h-5 w-5" style={{ color: item.accent }} aria-hidden="true" />
+                  <TrendingUp className="mb-1 h-6 w-6" style={{ color: item.accent }} aria-hidden="true" />
                 ) : (
-                  <TrendingDown className="mb-1 h-5 w-5" style={{ color: item.accent }} aria-hidden="true" />
+                  <TrendingDown className="mb-1 h-6 w-6" style={{ color: item.accent }} aria-hidden="true" />
                 )}
               </div>
               <p className="mt-2 text-[10.5px] leading-snug text-[#4A5670]">{d.kpi.caption}</p>
@@ -405,7 +405,7 @@ function PhoneMock({ item }: { item: IndustryShowcase }) {
           <div className="mt-3 flex items-center justify-between">
             <span className="flex items-center gap-2">
               <span className="flex h-7 w-7 items-center justify-center rounded-lg" style={{ background: item.accent }}>
-                <Icon name={item.dashboard.nav[0].icon} className="h-4 w-4 text-white" />
+                <Icon name={item.dashboard.nav[0].icon} className="h-5 w-5 text-white" />
               </span>
               <span className="text-[13px] font-bold text-[#0B0F19]">{p.title}</span>
             </span>
