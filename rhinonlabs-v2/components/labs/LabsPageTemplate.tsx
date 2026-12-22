@@ -34,7 +34,7 @@ type PageCta = { primary?: string; href?: string; secondary?: PageLink; band?: {
 const has = <X,>(a?: X[] | null): a is X[] => Array.isArray(a) && a.length > 0;
 const BLUE = "#002C70";
 /** Booking page; /schedule-call permanently redirects here, so link to it directly. */
-const BOOK_CALL = "/book-a-discovery-call";
+const BOOK_CALL = "/schedule-call";
 
 export type LabsFamily =
   | "services" | "solutions" | "industries" | "healthcare" | "ai-ml" | "ai-platforms"
