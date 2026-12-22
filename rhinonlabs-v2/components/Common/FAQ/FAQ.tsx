@@ -26,7 +26,7 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
           transition={{ duration: 0.5, ease: EASE_OUT }}
           className="text-center space-y-3 mb-12 sm:mb-16"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF]">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F2F5FC] border border-[#002C70]/15 text-[#002C70]">
             <MessageSquareMore className="w-3.5 h-3.5" aria-hidden="true" />
             <span className="font-label text-[11px] uppercase tracking-[0.14em] font-semibold">
               FAQs
@@ -46,8 +46,8 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
             transition={{ duration: 0.5, ease: EASE_OUT }}
             className="lg:col-span-4 lg:sticky lg:top-28"
           >
-            <div className="p-8 rounded-3xl bg-[#F2F5FC] border border-[#1C2BFF]/15 text-center space-y-4">
-              <div className="w-12 h-12 rounded-2xl bg-white border border-gray-200 text-[#1C2BFF] flex items-center justify-center mx-auto shadow-sm">
+            <div className="p-8 rounded-3xl bg-[#F2F5FC] border border-[#002C70]/15 text-center space-y-4">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-gray-200 text-[#002C70] flex items-center justify-center mx-auto shadow-sm">
                 <HelpCircle className="w-6 h-6" aria-hidden="true" />
               </div>
               <h3 className="font-display text-2xl font-bold text-[#0B0F19]">
@@ -62,10 +62,10 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                   onClick={() => trackClickWhatsApp('faq_section')}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold shadow-sm transition-colors"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#002C70] hover:bg-[#001F52] text-white text-sm font-semibold shadow-sm transition-colors"
                 >
                   <span>Ask a Question</span>
-                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  <ArrowUpRight className="w-5 h-5" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -84,7 +84,7 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                   transition={{ duration: 0.35, delay: Math.min(idx * 0.04, 0.2), ease: EASE_OUT }}
                   className={`rounded-2xl border transition-colors ${
                     isOpen
-                      ? 'bg-[#F2F5FC] border-[#1C2BFF]/30'
+                      ? 'bg-[#F2F5FC] border-[#002C70]/30'
                       : 'bg-white border-gray-200 hover:border-gray-300'
                   }`}
                 >
@@ -98,8 +98,8 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                       {item.question}
                     </span>
                     <ChevronDown
-                      className={`w-5 h-5 shrink-0 text-[#4A5670] transition-transform duration-200 ${
-                        isOpen ? 'rotate-180 text-[#1C2BFF]' : ''
+                      className={`w-6 h-6 shrink-0 text-[#4A5670] transition-transform duration-200 ${
+                        isOpen ? 'rotate-180 text-[#002C70]' : ''
                       }`}
                       aria-hidden="true"
                     />
@@ -129,7 +129,7 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
                 <button
                   type="button"
                   onClick={() => setShowAll((prev) => !prev)}
-                  className="px-6 py-2.5 rounded-full border border-gray-200 bg-white hover:border-[#1C2BFF] text-sm font-semibold text-[#0B0F19] hover:text-[#1C2BFF] transition-colors cursor-pointer"
+                  className="px-6 py-2.5 rounded-full border border-gray-200 bg-white hover:border-[#002C70] text-sm font-semibold text-[#0B0F19] hover:text-[#002C70] transition-colors cursor-pointer"
                 >
                   {showAll ? 'Show Fewer Questions' : `View All ${items.length} Questions`}
                 </button>

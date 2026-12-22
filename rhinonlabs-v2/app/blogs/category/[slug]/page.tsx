@@ -122,7 +122,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   };
 
   return (
-    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip min-h-screen">
+    <div className="landing-polish relative flex flex-col selection:bg-[#002C70]/50 overflow-x-clip min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
 
@@ -133,7 +133,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             href="/blogs"
             className="inline-flex items-center gap-2 text-sm text-[#4A5670] hover:text-[#0B0F19] transition-colors"
           >
-            <ArrowLeft className="w-4 h-4" /> Back to all articles
+            <ArrowLeft className="w-5 h-5" /> Back to all articles
           </Link>
         </div>
 

@@ -99,7 +99,7 @@ export default function AboutPage() {
                 key={label}
                 className="inline-flex items-center gap-2 rounded-full border border-gray-200/90 bg-white/85 backdrop-blur-sm px-4 py-2 text-xs font-semibold text-[#0B0F19]"
               >
-                <Icon className="w-3.5 h-3.5 text-[#1C2BFF]" />
+                <Icon className="w-3.5 h-3.5 text-[#002C70]" />
                 <span>{label}</span>
               </div>
             ))}
@@ -111,7 +111,7 @@ export default function AboutPage() {
       <section className="py-12 px-5 sm:px-8">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="rounded-3xl brand-card-glow border border-gray-200/80 p-8 sm:p-10 space-y-4">
-            <div className="inline-flex items-center gap-2 font-label text-xs font-semibold uppercase tracking-[0.16em] text-[#1C2BFF]">
+            <div className="inline-flex items-center gap-2 font-label text-xs font-semibold uppercase tracking-[0.16em] text-[#002C70]">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Our Story</span>
             </div>
@@ -125,7 +125,7 @@ export default function AboutPage() {
           </div>
 
           <div className="rounded-3xl brand-card-glow border border-gray-200/80 p-8 sm:p-10 space-y-4">
-            <div className="inline-flex items-center gap-2 font-label text-xs font-semibold uppercase tracking-[0.16em] text-[#1C2BFF]">
+            <div className="inline-flex items-center gap-2 font-label text-xs font-semibold uppercase tracking-[0.16em] text-[#002C70]">
               <Target className="w-3.5 h-3.5" />
               <span>Our Mission</span>
             </div>
@@ -177,9 +177,9 @@ export default function AboutPage() {
             ].map((item, idx) => (
               <div
                 key={item.title}
-                className="rounded-3xl border border-gray-200/80 bg-white/95 p-6 space-y-2.5 transition-all hover:border-[#1C2BFF]/50 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-24px_rgba(28,43,255,0.2)]"
+                className="rounded-3xl border border-gray-200/80 bg-white/95 p-6 space-y-2.5 transition-all hover:border-[#002C70]/50 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-24px_rgba(28,43,255,0.2)]"
               >
-                <span className="font-label text-xs font-semibold text-[#1C2BFF] tabular-nums">
+                <span className="font-label text-xs font-semibold text-[#002C70] tabular-nums">
                   0{idx + 1}
                 </span>
                 <h3 className="font-display text-base font-extrabold text-[#0B0F19]">
@@ -224,17 +224,17 @@ export default function AboutPage() {
               <Link
                 key={cap.title}
                 href={cap.href}
-                className="group rounded-3xl border border-gray-200/80 bg-white/95 p-7 flex flex-col justify-between space-y-4 transition-all hover:border-[#1C2BFF]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.28)]"
+                className="group rounded-3xl border border-gray-200/80 bg-white/95 p-7 flex flex-col justify-between space-y-4 transition-all hover:border-[#002C70]/60 hover:-translate-y-1 hover:shadow-[0_24px_50px_-30px_rgba(28,43,255,0.28)]"
               >
                 <div className="space-y-2.5">
-                  <h3 className="font-display text-lg font-extrabold text-[#0B0F19] group-hover:text-[#1C2BFF] transition-colors">
+                  <h3 className="font-display text-lg font-extrabold text-[#0B0F19] group-hover:text-[#002C70] transition-colors">
                     {cap.title}
                   </h3>
                   <p className="text-sm text-[#1F2937] leading-relaxed">{cap.desc}</p>
                 </div>
-                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1C2BFF]">
+                <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#002C70]">
                   Learn more
-                  <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </span>
               </Link>
             ))}
@@ -264,7 +264,7 @@ export default function AboutPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Prabhat Patra on LinkedIn"
-                  className="relative h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-2xl border border-white/20 ring-4 ring-[#1C2BFF]/20 transition-transform hover:scale-105 hover:ring-[#1C2BFF]/50"
+                  className="relative h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-2xl border border-white/20 ring-4 ring-[#002C70]/20 transition-transform hover:scale-105 hover:ring-[#002C70]/50"
                 >
                   <Image
                     src="/images/photos/founder.jfif"
@@ -303,7 +303,7 @@ export default function AboutPage() {
                       href={COMPANY.founder.linkedin}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] px-4 py-1.5 text-xs font-semibold text-white transition-colors"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-[#002C70] hover:bg-[#001F52] px-4 py-1.5 text-xs font-semibold text-white transition-colors"
                     >
                       <Linkedin className="w-3.5 h-3.5" />
                       LinkedIn
@@ -318,7 +318,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="rounded-3xl border border-gray-200/80 bg-white/95 p-7 space-y-3">
               <div className="flex items-center gap-2.5 text-[#0B0F19] font-display font-bold">
-                <Building2 className="w-4 h-4 text-[#1C2BFF]" />
+                <Building2 className="w-5 h-5 text-[#002C70]" />
                 <span>Legal Entity</span>
               </div>
               <p className="font-display text-lg text-[#0B0F19] font-extrabold">{COMPANY.legalName}</p>
@@ -329,7 +329,7 @@ export default function AboutPage() {
 
             <div className="rounded-3xl border border-gray-200/80 bg-white/95 p-7 space-y-3">
               <div className="flex items-center gap-2.5 text-[#0B0F19] font-display font-bold">
-                <MapPin className="w-4 h-4 text-[#1C2BFF]" />
+                <MapPin className="w-5 h-5 text-[#002C70]" />
                 <span>Registered Office</span>
               </div>
               <p className="text-sm text-[#1F2937] leading-relaxed">
@@ -337,19 +337,19 @@ export default function AboutPage() {
                 {COMPANY.address.postalCode}, {COMPANY.address.countryName}
               </p>
               <div className="flex flex-wrap gap-5 pt-1 text-sm font-medium text-[#0B0F19]">
-                <a href={`tel:${COMPANY.phoneE164}`} className="inline-flex items-center gap-1.5 hover:text-[#1C2BFF] transition-colors">
-                  <Phone className="w-3.5 h-3.5 text-[#1C2BFF]" /> {COMPANY.phone}
+                <a href={`tel:${COMPANY.phoneE164}`} className="inline-flex items-center gap-1.5 hover:text-[#002C70] transition-colors">
+                  <Phone className="w-3.5 h-3.5 text-[#002C70]" /> {COMPANY.phone}
                 </a>
-                <a href={`mailto:${COMPANY.email}`} className="inline-flex sm:hidden items-center gap-1.5 hover:text-[#1C2BFF] transition-colors">
-                  <Mail className="w-3.5 h-3.5 text-[#1C2BFF]" /> {COMPANY.email}
+                <a href={`mailto:${COMPANY.email}`} className="inline-flex sm:hidden items-center gap-1.5 hover:text-[#002C70] transition-colors">
+                  <Mail className="w-3.5 h-3.5 text-[#002C70]" /> {COMPANY.email}
                 </a>
                 <a
                   href={`https://mail.google.com/mail/?view=cm&fs=1&to=${COMPANY.email}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hidden sm:inline-flex items-center gap-1.5 hover:text-[#1C2BFF] transition-colors"
+                  className="hidden sm:inline-flex items-center gap-1.5 hover:text-[#002C70] transition-colors"
                 >
-                  <Mail className="w-3.5 h-3.5 text-[#1C2BFF]" /> {COMPANY.email}
+                  <Mail className="w-3.5 h-3.5 text-[#002C70]" /> {COMPANY.email}
                 </a>
               </div>
             </div>
@@ -371,10 +371,10 @@ export default function AboutPage() {
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
               href="/schedule-call"
-              className="group inline-flex items-center gap-2 rounded-full bg-white hover:bg-[#F2F5FC] px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-colors"
+              className="group inline-flex items-center gap-2 rounded-full bg-white hover:bg-[#F2F5FC] px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-colors"
             >
               Book a Free Discovery Call
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+              <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5" />
             </Link>
             <Link
               href="/case-studies"

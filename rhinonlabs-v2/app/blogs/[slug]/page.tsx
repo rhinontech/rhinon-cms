@@ -336,7 +336,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
       : null;
 
   return (
-    <div className="landing-polish blog-theme relative min-h-screen bg-white selection:bg-[#1C2BFF]/20 overflow-x-clip">
+    <div className="landing-polish blog-theme relative min-h-screen bg-white selection:bg-[#002C70]/20 overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogPostingSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {faqSchema && (
@@ -528,7 +528,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
             {matchingCaseStudy && (
               <div className="my-10 rounded-2xl border border-gray-200 bg-linear-to-r from-white/[0.03] to-white/[0.01] p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#1C2BFF]">
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-[#002C70]">
                     Real-World Implementation
                   </span>
                   <h4 className="text-base font-semibold text-[#0B0F19]">
@@ -554,7 +554,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                 {blog.tags.map((tag: string) => (
                   <span
                     key={tag}
-                    className="rounded-xl border border-gray-200 bg-[#F2F5FC] px-4 py-2 text-xs font-bold text-[#4A5670] transition-colors hover:border-[#1C2BFF]/40 cursor-default"
+                    className="rounded-xl border border-gray-200 bg-[#F2F5FC] px-4 py-2 text-xs font-bold text-[#4A5670] transition-colors hover:border-[#002C70]/40 cursor-default"
                   >
                     #{tag}
                   </span>
@@ -568,7 +568,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
             {matchingService && (
               <div className="mt-14 w-full rounded-2xl border border-gray-200 bg-linear-to-br from-white/[0.04] to-white/[0.01] p-6 sm:p-8 shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)] flex flex-col gap-5">
                 <div className="space-y-2">
-                  <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C2BFF] block">
+                  <span className="text-[11px] font-bold uppercase tracking-widest text-[#002C70] block">
                     Matching Solution
                   </span>
                   <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold text-[#0B0F19] tracking-tight leading-snug">
@@ -584,7 +584,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                     className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-slate-950 transition-all hover:bg-white/90 hover:translate-y-[-1px] group"
                   >
                     <span>Explore {matchingService.name}</span>
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                    <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
                   </Link>
                 </div>
               </div>
@@ -609,7 +609,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
           <section className="mt-20 pt-16 border-t border-gray-200">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
               <div>
-                <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase">
+                <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase">
                   Keep Reading
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-medium tracking-tight text-[#0B0F19] mt-1">
@@ -630,7 +630,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                 <Link
                   key={item.slug}
                   href={`/blogs/${item.slug}`}
-                  className="group flex flex-col rounded-2xl border border-[#E3E8F2] bg-white hover:bg-[#F2F5FC] hover:border-[#1C2BFF]/40 active:border-[#1C2BFF]/40 hover:shadow-lg transition-all overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)]"
+                  className="group flex flex-col rounded-2xl border border-[#E3E8F2] bg-white hover:bg-[#F2F5FC] hover:border-[#002C70]/40 active:border-[#002C70]/40 hover:shadow-lg transition-all overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.05)]"
                 >
                   {item.coverImage && (
                     <div className="relative aspect-16/10 w-full overflow-hidden bg-[#F2F5FC]">
@@ -646,11 +646,11 @@ export default async function BlogDetailsPage({ params }: PageProps) {
                   )}
                   <div className="p-5 flex flex-col flex-1">
                     {item.category && (
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#1C2BFF] mb-2">
+                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#002C70] mb-2">
                         {item.category}
                       </span>
                     )}
-                    <h3 className="text-base font-semibold text-[#0B0F19] group-hover:text-[#1C2BFF] group-active:text-[#1C2BFF] transition-colors line-clamp-2 leading-snug mb-2">
+                    <h3 className="text-base font-semibold text-[#0B0F19] group-hover:text-[#002C70] group-active:text-[#002C70] transition-colors line-clamp-2 leading-snug mb-2">
                       {item.title}
                     </h3>
                     <p className="text-xs text-[#6B7891] line-clamp-2 mb-4 leading-relaxed">

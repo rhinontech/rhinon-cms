@@ -49,11 +49,11 @@ function ProcessStep({
       <div
         className={`p-7 sm:p-8 rounded-3xl border transition-all duration-500 ${
           isActive
-            ? 'bg-white border-[#1C2BFF]/40 shadow-[0_30px_60px_-35px_rgba(28,43,255,0.45)] lg:translate-x-0'
+            ? 'bg-white border-[#002C70]/40 shadow-[0_30px_60px_-35px_rgba(28,43,255,0.45)] lg:translate-x-0'
             : 'bg-[#F2F5FC] border-gray-200/70 lg:opacity-45 lg:translate-x-2'
         }`}
       >
-        <span className="font-label text-xs uppercase tracking-wider text-[#1C2BFF] tabular-nums">
+        <span className="font-label text-xs uppercase tracking-wider text-[#002C70] tabular-nums">
           {step.step}
         </span>
         <h3 className="mt-2 font-display text-2xl font-bold text-[#0B0F19]">{step.title}</h3>
@@ -93,7 +93,7 @@ export function ProcessAndCases({
           {/* Pinned intro — holds while the steps scroll past (ClickUp's sticky frame) */}
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28 flex flex-col gap-5">
-              <span className="font-label text-xs uppercase tracking-[0.14em] text-[#1C2BFF]">
+              <span className="font-label text-xs uppercase tracking-[0.14em] text-[#002C70]">
                 How we deliver
               </span>
               <ScrollRevealText
@@ -133,7 +133,7 @@ export function ProcessAndCases({
                 >
                   <span>Estimate an AI build in two minutes</span>
                   <ArrowUpRight
-                    className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                     aria-hidden="true"
                   />
                 </button>
@@ -156,7 +156,7 @@ export function ProcessAndCases({
             >
               <motion.div
                 style={{ scaleY: railProgress }}
-                className="absolute inset-0 origin-top bg-gradient-to-b from-[#1C2BFF] via-[#8FA6FF] to-[#5B7BFF]"
+                className="absolute inset-0 origin-top bg-gradient-to-b from-[#002C70] via-[#8FA6FF] to-[#5B7BFF]"
               />
             </div>
             <ol className="flex flex-col gap-6 lg:gap-[14vh] lg:py-[8vh]">

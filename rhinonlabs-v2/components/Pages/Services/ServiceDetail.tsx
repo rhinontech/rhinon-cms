@@ -37,7 +37,7 @@ function SectionHeader({ badge, lead, accent, sub }: { badge: string; lead: stri
   return (
     <motion.div {...inView} className="flex flex-col items-center text-center mb-16">
       <div className="mb-6 inline-flex items-center px-4 py-2 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md">
-        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">{badge}</span>
+        <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans">{badge}</span>
       </div>
       <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] pb-1">
         {lead} <span className="font-display font-bold text-transparent bg-clip-text">{accent}</span>
@@ -64,7 +64,7 @@ function SectionGlow() {
 
 function IconTile({ children }: { children: React.ReactNode }) {
   return (
-    <div className="rounded-xl border-t-2 border-gray-200 bg-[#F2F5FC] text-[#1C2BFF] p-3.5 group-hover:scale-110 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]">
+    <div className="rounded-xl border-t-2 border-gray-200 bg-[#F2F5FC] text-[#002C70] p-3.5 group-hover:scale-110 transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]">
       {children}
     </div>
   );
@@ -75,7 +75,7 @@ export default function ServiceDetail({ service, blogs, caseStudies }: { service
   const others = services.filter((s) => s.slug !== service.slug);
 
   return (
-    <div className="relative flex flex-col gap-10 selection:bg-[#1c2bff]/50 overflow-x-clip">
+    <div className="relative flex flex-col gap-10 selection:bg-[#002C70]/50 overflow-x-clip">
       {/* ── Hero — same composition as the homepage hero ─────────────────── */}
       <section className="overflow-hidden relative flex flex-col justify-center">
         <motion.div
@@ -106,8 +106,8 @@ export default function ServiceDetail({ service, blogs, caseStudies }: { service
 
           <motion.div initial="hidden" animate="visible" variants={fadeUp} className="flex flex-col items-center">
             <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-              <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-              <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">{service.eyebrow}</span>
+              <span className="w-2 h-2 rounded-full bg-[#002C70] animate-pulse" />
+              <span className="text-xs font-medium tracking-widest text-[#002C70] uppercase font-sans">{service.eyebrow}</span>
             </div>
             <h1 className="text-[38px] text-center sm:text-5xl md:text-[64px] font-sans font-normal leading-[1.1] tracking-[-0.02em] max-w-5xl mx-auto text-balance py-2 text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6">
               {service.headline} <br className="hidden sm:block" />
@@ -123,7 +123,7 @@ export default function ServiceDetail({ service, blogs, caseStudies }: { service
                 Book a Free Discovery Call
               </Button>
               <Link href="/case-studies" className="inline-flex items-center gap-2 text-[#0B0F19] hover:text-[#0B0F19] text-sm font-medium transition-colors">
-                See our work <ArrowRight className="w-4 h-4" />
+                See our work <ArrowRight className="w-5 h-5" />
               </Link>
             </div>
           </motion.div>
@@ -150,7 +150,7 @@ export default function ServiceDetail({ service, blogs, caseStudies }: { service
               <motion.div key={item} {...inView}>
                 <SpotlightCard className="group h-full">
                   <div className="flex items-center gap-5 p-6 md:p-8 h-full">
-                    <IconTile><CheckCircle2 className="w-5 h-5 text-[#e4fe00]" /></IconTile>
+                    <IconTile><CheckCircle2 className="w-6 h-6 text-[#e4fe00]" /></IconTile>
                     <p className="text-[16px] leading-relaxed text-[#0B0F19]">{item}</p>
                   </div>
                 </SpotlightCard>
@@ -225,9 +225,9 @@ export default function ServiceDetail({ service, blogs, caseStudies }: { service
             <div className="relative mt-12 flex justify-center">
               <button
                 onClick={() => setIsSchedulerOpen(true)}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#1c2bff] text-white text-sm font-medium hover:bg-[#1c2bff]/90 transition-colors shadow-[0_8px_30px_-8px_rgba(28,43,255,0.8)]"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#002C70] text-white text-sm font-medium hover:bg-[#002C70]/90 transition-colors shadow-[0_8px_30px_-8px_rgba(28,43,255,0.8)]"
               >
-                Book a free discovery call <ArrowRight className="w-4 h-4" />
+                Book a free discovery call <ArrowRight className="w-5 h-5" />
               </button>
             </div>
           </motion.div>
@@ -317,7 +317,7 @@ export default function ServiceDetail({ service, blogs, caseStudies }: { service
       {/* ── Other services — internal links ──────────────────────────────── */}
       <section className="pb-24 relative">
         <div className="max-w-[1200px] mx-auto px-6 text-center">
-          <p className="mb-6 text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase">Explore other services</p>
+          <p className="mb-6 text-xs font-semibold tracking-widest text-[#002C70] uppercase">Explore other services</p>
           <div className="flex flex-wrap justify-center gap-3">
             {others.map((s) => (
               <Link

@@ -26,7 +26,7 @@ export default function AiPlatformPage() {
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-xs sm:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-            <Link href="/" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
               Home
             </Link>{" "}
             / AI Platforms
@@ -54,13 +54,13 @@ export default function AiPlatformPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               href="/schedule-call"
-              className="rounded-full bg-[#1C2BFF] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1522D9] hover:shadow-lg hover:shadow-[#1C2BFF]/25"
+              className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Get My AI Platform Plan
             </Link>
             <a
               href="#models-clouds"
-              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF]/40 hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
             >
               Browse platforms →
             </a>
@@ -112,7 +112,7 @@ export default function AiPlatformPage() {
                 <p className="mt-1.5 text-sm leading-relaxed text-[#1F2937]">
                   Focused integrations ship in 2–4 weeks with a fixed price agreed upfront. Estimate
                   yours with our{" "}
-                  <Link href="/ai-cost-calculator" className="font-semibold text-[#1C2BFF] underline">
+                  <Link href="/ai-cost-calculator" className="font-semibold text-[#002C70] underline">
                     AI cost calculator
                   </Link>
                   .
@@ -122,7 +122,7 @@ export default function AiPlatformPage() {
                 <h3 className="font-display text-lg font-bold text-[#0B0F19]">Ownership</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-[#1F2937]">
                   100% of code, prompts, evals, and dashboards belong to you under{" "}
-                  <Link href="/ip-protection" className="font-semibold text-[#1C2BFF] underline">
+                  <Link href="/ip-protection" className="font-semibold text-[#002C70] underline">
                     full IP ownership
                   </Link>
                   .
@@ -142,7 +142,7 @@ export default function AiPlatformPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${COMPANY.founder.name} on LinkedIn`}
-                  className="h-14 w-14 shrink-0 overflow-hidden rounded-full border border-white/20 bg-[#1C2BFF] transition-transform hover:scale-105"
+                  className="h-14 w-14 shrink-0 overflow-hidden rounded-full border border-white/20 bg-[#002C70] transition-transform hover:scale-105"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
@@ -162,15 +162,15 @@ export default function AiPlatformPage() {
               </p>
               <ul className="mt-5 space-y-2 border-t border-white/10 pt-5 text-xs text-white/80">
                 <li className="flex items-start gap-2">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#1C2BFF]" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#002C70]" />
                   <span>Evaluates model accuracy, latency, and unit economics before build.</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#1C2BFF]" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#002C70]" />
                   <span>Mutual NDA signed prior to reviewing specs or proprietary data.</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#1C2BFF]" />
+                  <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-[#002C70]" />
                   <span>Scoped plan and architecture outline delivered within 12 business hours.</span>
                 </li>
               </ul>
@@ -179,7 +179,7 @@ export default function AiPlatformPage() {
               href={COMPANY.founder.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-[#1C2BFF] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#1522D9]"
+              className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-[#002C70] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#001F52]"
             >
               <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Connect on LinkedIn</span>
@@ -190,7 +190,7 @@ export default function AiPlatformPage() {
         {/* Start from the job */}
         <section className="space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               Start from the job
             </p>
             <ScrollRevealText
@@ -203,9 +203,9 @@ export default function AiPlatformPage() {
             {JOB_CATEGORIES.map((job) => (
               <div
                 key={job.eyebrow}
-                className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#1C2BFF]/40 hover:shadow-lg"
+                className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#002C70]/40 hover:shadow-lg"
               >
-                <p className="font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#1C2BFF]">
+                <p className="font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#002C70]">
                   {job.eyebrow}
                 </p>
                 <h3 className="mt-2 font-display text-xl font-bold text-[#0B0F19]">
@@ -217,7 +217,7 @@ export default function AiPlatformPage() {
                     <Link
                       key={link.label}
                       href={link.href}
-                      className="text-xs font-semibold text-[#1C2BFF] hover:underline"
+                      className="text-xs font-semibold text-[#002C70] hover:underline"
                     >
                       {link.label}
                     </Link>
@@ -231,7 +231,7 @@ export default function AiPlatformPage() {
         {/* AI Models and Clouds */}
         <section id="models-clouds" className="scroll-mt-24 space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               AI models &amp; clouds
             </p>
             <ScrollRevealText
@@ -256,7 +256,7 @@ export default function AiPlatformPage() {
         {/* Data and Vector Platforms */}
         <section className="space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               Data &amp; vector platforms
             </p>
             <ScrollRevealText
@@ -281,7 +281,7 @@ export default function AiPlatformPage() {
         {/* Automation and Operations */}
         <section className="space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               Automation &amp; operations
             </p>
             <ScrollRevealText
@@ -318,10 +318,10 @@ export default function AiPlatformPage() {
           <div className="pt-2">
             <Link
               href="/schedule-call"
-              className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-colors hover:bg-[#EEF1FF]"
+              className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF1FF]"
             >
               <span>Book a Free Discovery Call</span>
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </div>
         </div>

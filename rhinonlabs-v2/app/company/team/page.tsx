@@ -80,19 +80,19 @@ export default function TeamPage() {
           <div className="mt-7 flex flex-wrap gap-3">
             <Link
               href="/about"
-              className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#1C2BFF] transition-colors hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF3FF]"
             >
               About Rhinon Labs
             </Link>
             <Link
               href="/hire-developers"
-              className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#1C2BFF] transition-colors hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF3FF]"
             >
               Hire developers
             </Link>
             <Link
               href="/company/careers"
-              className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#1C2BFF] transition-colors hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF3FF]"
             >
               Careers
             </Link>
@@ -117,10 +117,10 @@ export default function TeamPage() {
               return (
                 <div
                   key={pillar.title}
-                  className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#1C2BFF]/40 hover:shadow-lg"
+                  className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#002C70]/40 hover:shadow-lg"
                 >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF3FF] text-[#1C2BFF]">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EEF3FF] text-[#002C70]">
+                    <Icon className="h-6 w-6" aria-hidden="true" />
                   </div>
                   <h3 className="mt-4 font-display text-lg font-bold text-[#0B0F19]">
                     {pillar.title}
@@ -165,10 +165,10 @@ export default function TeamPage() {
           <div className="pt-2">
             <Link
               href="/schedule-call"
-              className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-colors hover:bg-[#EEF1FF]"
+              className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF1FF]"
             >
               <span>Book a Free Discovery Call</span>
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </div>
         </div>

@@ -101,10 +101,10 @@ function BrandLogo({ id }: { id: string }) {
       );
     case 'data-integration':
       return (
-        <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="#1C2BFF" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
-          <circle cx="6" cy="6" r="2.2" fill="#1C2BFF" />
-          <circle cx="18" cy="6" r="2.2" fill="#1C2BFF" />
-          <circle cx="12" cy="18" r="2.2" fill="#1C2BFF" />
+        <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="#002C70" strokeWidth="1.9" strokeLinecap="round" aria-hidden="true">
+          <circle cx="6" cy="6" r="2.2" fill="#002C70" />
+          <circle cx="18" cy="6" r="2.2" fill="#002C70" />
+          <circle cx="12" cy="18" r="2.2" fill="#002C70" />
           <path d="M6 8.2V11c0 1.7 1.3 3 3 3h6c1.7 0 3-1.3 3-3V8.2M12 14v1.8" />
         </svg>
       );
@@ -126,25 +126,25 @@ function BrandLogo({ id }: { id: string }) {
       );
     default:
       return (
-        <span className="font-display text-xs font-bold text-[#1C2BFF]">AI</span>
+        <span className="font-display text-xs font-bold text-[#002C70]">AI</span>
       );
   }
 }
 
 export function PlatformCard({ item }: { item: PlatformItem }) {
   return (
-    <article className="group flex h-full flex-col justify-between rounded-2xl border border-[#E3E8F2] bg-white p-6 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1C2BFF]/40 hover:shadow-lg">
+    <article className="group flex h-full flex-col justify-between rounded-2xl border border-[#E3E8F2] bg-white p-6 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#002C70]/40 hover:shadow-lg">
       <div>
         <div className="flex items-start justify-between gap-3">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105">
+          <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#E3E8F2] bg-white p-1.5 shadow-xs transition-transform group-hover:scale-105 [&_svg]:h-full [&_svg]:w-full">
             <BrandLogo id={item.id} />
           </div>
-          <span className="rounded-full bg-[#F2F5FC] px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF]">
+          <span className="rounded-full bg-[#F2F5FC] px-3 py-1 font-label text-[11px] font-semibold text-[#002C70]">
             {item.serviceTitle}
           </span>
         </div>
 
-        <h3 className="mt-5 font-display text-xl font-bold text-[#0B0F19] transition-colors group-hover:text-[#1C2BFF]">
+        <h3 className="mt-5 font-display text-xl font-bold text-[#0B0F19] transition-colors group-hover:text-[#002C70]">
           {item.name}
         </h3>
         <p className="mt-2 text-sm leading-relaxed text-[#1F2937]">{item.summary}</p>
@@ -163,7 +163,7 @@ export function PlatformCard({ item }: { item: PlatformItem }) {
 
       <Link
         href={item.href}
-        className="mt-6 inline-flex items-center text-sm font-semibold text-[#1C2BFF] hover:underline"
+        className="mt-6 inline-flex items-center text-sm font-semibold text-[#002C70] hover:underline"
       >
         Explore {item.name} →
       </Link>
@@ -183,13 +183,13 @@ export function NeedAHandCard({
   ctaHref: string;
 }) {
   return (
-    <aside className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-[#1C2BFF]/40 bg-[#EEF3FF]/60 p-6 transition-all hover:border-[#1C2BFF]">
+    <aside className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-[#002C70]/40 bg-[#EEF3FF]/60 p-6 transition-all hover:border-[#002C70]">
       <div>
         <div className="flex items-start justify-between gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#1C2BFF] text-white">
-            <HelpCircle className="h-5 w-5" aria-hidden="true" />
+          <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#002C70] text-white">
+            <HelpCircle className="h-7 w-7" aria-hidden="true" />
           </div>
-          <span className="rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF] ring-1 ring-[#DDE4FF]">
+          <span className="rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#002C70] ring-1 ring-[#DDE4FF]">
             Need a hand?
           </span>
         </div>
@@ -200,7 +200,7 @@ export function NeedAHandCard({
 
       <Link
         href={ctaHref}
-        className="mt-6 inline-flex w-fit items-center rounded-full bg-[#1C2BFF] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#1522D9]"
+        className="mt-6 inline-flex w-fit items-center rounded-full bg-[#002C70] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#001F52]"
       >
         {ctaLabel} →
       </Link>

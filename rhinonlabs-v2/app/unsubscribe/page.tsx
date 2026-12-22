@@ -17,7 +17,7 @@ export default function UnsubscribePage() {
       fallback={
         <div className="min-h-screen flex items-center justify-center bg-black text-white px-4">
           <div className="flex items-center space-x-3 text-neutral-400">
-            <div className="w-5 h-5 border-2 border-neutral-500 border-t-white rounded-full animate-spin" />
+            <div className="w-6 h-6 border-2 border-neutral-500 border-t-white rounded-full animate-spin" />
             <span>Loading...</span>
           </div>
         </div>

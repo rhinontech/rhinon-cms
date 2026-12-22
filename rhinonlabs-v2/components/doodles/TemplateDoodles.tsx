@@ -11,7 +11,7 @@ const INK = "#1A1F36";
 
 type Palette = { a: string; aL: string; b: string; bL: string; c: string; cL: string; glow: [string, string] };
 
-const BLUE = { s: "#1C2BFF", l: "#DDE4FF" };
+const BLUE = { s: "#002C70", l: "#DDE4FF" };
 const TEAL = { s: "#14B8A6", l: "#CCF5EE" };
 const CORAL = { s: "#FF7A66", l: "#FFE0DA" };
 const YELLOW = { s: "#F5B700", l: "#FFF1C9" };

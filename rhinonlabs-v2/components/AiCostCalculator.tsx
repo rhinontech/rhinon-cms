@@ -14,7 +14,7 @@ const fields = [
 const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 
 const inputClass =
-  "w-full border border-[#DCE3F2] rounded-full px-5 py-3.5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:outline-none focus:border-[#1C2BFF] transition-colors bg-[#F2F5FC]";
+  "w-full border border-[#DCE3F2] rounded-full px-5 py-3.5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:outline-none focus:border-[#002C70] transition-colors bg-[#F2F5FC]";
 
 export default function AiCostCalculator() {
   const [estimate, setEstimate] = useState<number | null>(null);
@@ -38,7 +38,7 @@ export default function AiCostCalculator() {
   return (
     <section className="mx-auto max-w-3xl px-2 py-4 sm:px-4">
       <div className="mb-8 text-center">
-        <span className="mb-2 block text-xs font-semibold uppercase tracking-widest text-[#1C2BFF]">
+        <span className="mb-2 block text-xs font-semibold uppercase tracking-widest text-[#002C70]">
           Monthly Token Estimate
         </span>
         <h2 className="font-display text-2xl font-extrabold tracking-tight text-[#0B0F19] sm:text-3xl">
@@ -80,10 +80,10 @@ export default function AiCostCalculator() {
 
         <button
           type="submit"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#1C2BFF] px-8 py-4 text-sm font-bold text-white shadow-lg shadow-[#1C2BFF]/20 transition-all hover:bg-[#1522D9]"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#002C70] px-8 py-4 text-sm font-bold text-white shadow-lg shadow-[#002C70]/20 transition-all hover:bg-[#001F52]"
         >
           <span>Calculate Estimate</span>
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          <ArrowRight className="h-5 w-5" aria-hidden="true" />
         </button>
 
         {error && (
@@ -95,9 +95,9 @@ export default function AiCostCalculator() {
         {estimate !== null && !error && (
           <div
             role="status"
-            className="rounded-2xl border border-[#1C2BFF]/20 bg-[#EEF3FF] p-6 text-center"
+            className="rounded-2xl border border-[#002C70]/20 bg-[#EEF3FF] p-6 text-center"
           >
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#1C2BFF]">
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#002C70]">
               Estimated Monthly Spend
             </p>
             <p className="mt-1 font-display text-3xl font-extrabold text-[#0B0F19] sm:text-4xl">

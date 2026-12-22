@@ -120,7 +120,7 @@ export default function PrivacyTermsClient() {
             </p>
             <a 
               href="mailto:info@rhinonlabs.com"
-              className="inline-flex sm:hidden items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#1C2BFF] text-sm font-semibold hover:bg-[#EEF1FF] transition-all active:scale-95"
+              className="inline-flex sm:hidden items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#002C70] text-sm font-semibold hover:bg-[#EEF1FF] transition-all active:scale-95"
             >
               Contact Legal Dept
             </a>
@@ -128,7 +128,7 @@ export default function PrivacyTermsClient() {
               href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#1C2BFF] text-sm font-semibold hover:bg-[#EEF1FF] transition-all active:scale-95"
+              className="hidden sm:inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#002C70] text-sm font-semibold hover:bg-[#EEF1FF] transition-all active:scale-95"
             >
               Contact Legal Dept
             </a>

@@ -53,11 +53,11 @@ export default function AiCostCalculatorPage() {
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-            <Link href="/" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
               Home
             </Link>{' '}
             /{' '}
-            <Link href="/tools" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/tools" className="transition-colors hover:text-[#002C70]">
               Tools
             </Link>{' '}
             / AI Cost Calculator
@@ -84,13 +84,13 @@ export default function AiCostCalculatorPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#calculator"
-              className="rounded-full bg-[#1C2BFF] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1522D9] hover:shadow-lg hover:shadow-[#1C2BFF]/25"
+              className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Launch Calculator
             </a>
             <Link
               href="/get-a-proposal"
-              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF]/40 hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
             >
               Get a Scoped Estimate →
             </Link>
@@ -122,7 +122,7 @@ export default function AiCostCalculatorPage() {
         {/* How AI Costs Break Down */}
         <section className="space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               What Drives Cost
             </p>
             <ScrollRevealText
@@ -137,12 +137,12 @@ export default function AiCostCalculatorPage() {
               return (
                 <div
                   key={item.eyebrow}
-                  className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#1C2BFF]/40 hover:bg-white hover:shadow-lg"
+                  className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#002C70]/40 hover:bg-white hover:shadow-lg"
                 >
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white text-[#1C2BFF]">
-                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white text-[#002C70]">
+                    <Icon className="h-7 w-7" aria-hidden="true" />
                   </div>
-                  <p className="mt-5 font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#1C2BFF]">
+                  <p className="mt-5 font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#002C70]">
                     {item.eyebrow}
                   </p>
                   <h3 className="mt-2 font-display text-xl font-bold text-[#0B0F19]">
@@ -170,10 +170,10 @@ export default function AiCostCalculatorPage() {
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/schedule-call"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-all hover:-translate-y-0.5 hover:shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
           </div>
         </div>

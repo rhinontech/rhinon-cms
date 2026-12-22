@@ -27,7 +27,7 @@ export function CrmGuideContent() {
     <article className="mt-8 border-t border-[#E3E8F2] pt-12 max-w-6xl mx-auto px-2 sm:px-4 text-[#0B0F19] font-body">
       {/* Overview */}
       <div className="mb-14 text-center max-w-3xl mx-auto">
-        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-3 block">
+        <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans mb-3 block">
           Sales Operations Math
         </span>
         <h2 className="font-display text-2xl sm:text-4xl font-extrabold text-[#0B0F19] tracking-tight mb-5">
@@ -44,7 +44,7 @@ export function CrmGuideContent() {
       {/* The Math & Methodology */}
       <div className="mb-14">
         <div className="mb-8 text-center sm:text-left">
-          <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-2 block">
+          <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans mb-2 block">
             How The Numbers Work
           </span>
           <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tracking-tight">
@@ -52,12 +52,12 @@ export function CrmGuideContent() {
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div className="border border-[#DCE3F2] bg-[#F0F3FA] hover:bg-white hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 sm:p-7 rounded-2xl flex flex-col gap-4">
-            <div className="w-fit p-3 rounded-xl bg-white border border-[#E3E8F2] text-[#1C2BFF] flex items-center justify-center">
-              <TrendingUp className="w-5 h-5" />
+          <div className="border border-[#DCE3F2] bg-[#F0F3FA] hover:bg-white hover:border-[#002C70]/40 hover:shadow-lg transition-all p-6 sm:p-7 rounded-2xl flex flex-col gap-4">
+            <div className="h-14 w-14 rounded-xl bg-white border border-[#E3E8F2] text-[#002C70] flex items-center justify-center [&_svg]:h-7 [&_svg]:w-7">
+              <TrendingUp className="w-6 h-6" />
             </div>
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C2BFF] mb-1.5 block">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#002C70] mb-1.5 block">
                 Factor 01
               </span>
               <h3 className="font-display text-lg font-bold text-[#0B0F19] mb-2">Win Rate Uplift</h3>
@@ -67,12 +67,12 @@ export function CrmGuideContent() {
             </div>
           </div>
 
-          <div className="border border-[#DCE3F2] bg-[#F0F3FA] hover:bg-white hover:border-[#1C2BFF]/40 hover:shadow-lg transition-all p-6 sm:p-7 rounded-2xl flex flex-col gap-4">
-            <div className="w-fit p-3 rounded-xl bg-white border border-[#E3E8F2] text-[#1C2BFF] flex items-center justify-center">
-              <Clock className="w-5 h-5" />
+          <div className="border border-[#DCE3F2] bg-[#F0F3FA] hover:bg-white hover:border-[#002C70]/40 hover:shadow-lg transition-all p-6 sm:p-7 rounded-2xl flex flex-col gap-4">
+            <div className="h-14 w-14 rounded-xl bg-white border border-[#E3E8F2] text-[#002C70] flex items-center justify-center [&_svg]:h-7 [&_svg]:w-7">
+              <Clock className="w-6 h-6" />
             </div>
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-widest text-[#1C2BFF] mb-1.5 block">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#002C70] mb-1.5 block">
                 Factor 02
               </span>
               <h3 className="font-display text-lg font-bold text-[#0B0F19] mb-2">Reclaimed Hours</h3>
@@ -83,8 +83,8 @@ export function CrmGuideContent() {
           </div>
 
           <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <Calculator className="w-5 h-5 text-[#0B0F19]" />
+            <div className="h-14 w-14 rounded-xl bg-white border border-[#E3E8F2] text-[#002C70] flex items-center justify-center [&_svg]:h-7 [&_svg]:w-7">
+              <Calculator className="w-6 h-6 text-[#0B0F19]" />
             </div>
             <div>
               <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
@@ -107,15 +107,15 @@ export function CrmGuideContent() {
         </p>
         <ul className="space-y-3 text-sm text-[#4A5670] mb-4">
           <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
+            <CheckCircle2 className="w-6 h-6 text-[#4A5670] shrink-0" />
             <span>Win rate lifts from 20% to ~25.8% through prompt multi-touch follow-ups.</span>
           </li>
           <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
+            <CheckCircle2 className="w-6 h-6 text-[#4A5670] shrink-0" />
             <span>Over 1,200 annual manual reporting hours are redirected toward active deal discovery.</span>
           </li>
           <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
+            <CheckCircle2 className="w-6 h-6 text-[#4A5670] shrink-0" />
             <span>Generates over ₹75 Lakhs in incremental pipeline revenue within 12 months.</span>
           </li>
         </ul>
@@ -131,7 +131,7 @@ export function CrmGuideContent() {
           href="/services/internal-dashboards"
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gray-100 hover:bg-white/20 text-[#0B0F19] text-sm font-medium transition-colors shrink-0"
         >
-          Explore Dashboards <ArrowRight className="w-4 h-4" />
+          Explore Dashboards <ArrowRight className="w-6 h-6" />
         </Link>
       </div>
 

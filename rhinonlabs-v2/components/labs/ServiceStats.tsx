@@ -35,7 +35,7 @@ function StatCard({ stat }: { stat: (typeof STATS_WITH_LOGOS)[number] }) {
         <img
           src={stat.logo}
           alt={stat.brand}
-          className="h-16 w-auto max-w-[180px] shrink-0 object-contain sm:h-14 sm:max-w-[88px] lg:h-20 lg:max-w-[140px]"
+          className="h-28 w-auto max-w-[260px] shrink-0 object-contain sm:h-24 sm:max-w-[160px] lg:h-32 lg:max-w-[260px]"
         />
         <div className="min-w-0">
           <dd className="font-display text-xl font-extrabold leading-tight tracking-[-0.02em] text-[#0B0F19] lg:text-3xl">

@@ -98,7 +98,7 @@ export default async function TechnologiesPage() {
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
-            <Link href="/" className="transition-colors hover:text-[#1C2BFF]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
               Home
             </Link>{' '}
             / Technologies
@@ -125,13 +125,13 @@ export default async function TechnologiesPage() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
               href="/schedule-call"
-              className="rounded-full bg-[#1C2BFF] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#1522D9] hover:shadow-lg hover:shadow-[#1C2BFF]/25"
+              className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Discuss Your Stack
             </Link>
             <a
               href={techPages.length ? '#all-technologies' : '#capabilities'}
-              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#1C2BFF]/40 hover:bg-[#EEF3FF]"
+              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
             >
               Browse technologies →
             </a>
@@ -159,7 +159,7 @@ export default async function TechnologiesPage() {
         {techPages.length > 0 && (
           <section id="all-technologies" className="scroll-mt-24 space-y-6">
             <div>
-              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+              <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
                 All Technologies
               </p>
               <ScrollRevealText
@@ -173,18 +173,18 @@ export default async function TechnologiesPage() {
                 <Link
                   key={slug}
                   href={contentPagePath('technologies', slug)}
-                  className="group flex h-full flex-col justify-between rounded-2xl border border-[#E3E8F2] bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1C2BFF]/40 hover:shadow-lg active:scale-[0.99] sm:p-6"
+                  className="group flex h-full flex-col justify-between rounded-2xl border border-[#E3E8F2] bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#002C70]/40 hover:shadow-lg active:scale-[0.99] sm:p-6"
                 >
                   <div>
                     <div className="flex items-start justify-between gap-3">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105">
+                      <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105 [&_svg]:h-full [&_svg]:w-full">
                         <TechLogo name={nav} />
                       </div>
-                      <span className="rounded-full bg-[#F2F5FC] px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF]">
+                      <span className="rounded-full bg-[#F2F5FC] px-3 py-1 font-label text-[11px] font-semibold text-[#002C70]">
                         Technology
                       </span>
                     </div>
-                    <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F19] transition-colors group-hover:text-[#1C2BFF] sm:text-xl">
+                    <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F19] transition-colors group-hover:text-[#002C70] sm:text-xl">
                       {nav}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-[#1F2937]">
@@ -192,7 +192,7 @@ export default async function TechnologiesPage() {
                       roadmap and scale.
                     </p>
                   </div>
-                  <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#1C2BFF] group-hover:underline">
+                  <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#002C70] group-hover:underline">
                     Explore {nav} →
                   </span>
                 </Link>
@@ -204,7 +204,7 @@ export default async function TechnologiesPage() {
         {/* Core Capabilities */}
         <section id="capabilities" className="scroll-mt-24 space-y-6">
           <div>
-            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#1C2BFF]">
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               Core Capabilities
             </p>
             <ScrollRevealText
@@ -217,9 +217,9 @@ export default async function TechnologiesPage() {
             {TECH_CATEGORIES.map((item) => (
               <div
                 key={item.eyebrow}
-                className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#1C2BFF]/40 hover:shadow-lg"
+                className="rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all hover:border-[#002C70]/40 hover:shadow-lg"
               >
-                <p className="font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#1C2BFF]">
+                <p className="font-label text-xs font-semibold uppercase tracking-[0.12em] text-[#002C70]">
                   {item.eyebrow}
                 </p>
                 <h3 className="mt-2 font-display text-xl font-bold text-[#0B0F19]">
@@ -231,7 +231,7 @@ export default async function TechnologiesPage() {
                     <Link
                       key={link.label}
                       href={link.href}
-                      className="text-xs font-semibold text-[#1C2BFF] hover:underline"
+                      className="text-xs font-semibold text-[#002C70] hover:underline"
                     >
                       {link.label}
                     </Link>
@@ -257,10 +257,10 @@ export default async function TechnologiesPage() {
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/schedule-call"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#1C2BFF] transition-all hover:-translate-y-0.5 hover:shadow-lg"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </Link>
           </div>
         </div>

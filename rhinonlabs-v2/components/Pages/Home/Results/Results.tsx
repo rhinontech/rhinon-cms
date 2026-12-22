@@ -72,7 +72,7 @@ export function Results() {
                             <span className="rx-pulse absolute inline-flex h-full w-full rounded-full bg-[#2dd4bf]" />
                             <span className="relative inline-flex h-2 w-2 rounded-full bg-[#2dd4bf]" />
                         </span>
-                        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">Measurable Impact</span>
+                        <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans">Measurable Impact</span>
                     </div>
                     <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670]">
                         What changes after <span className="font-display font-bold text-transparent bg-clip-text bg-linear-to-r from-[#c7d4ff] via-[#8fa6ff] to-[#5b7bff] pr-1">we work together</span>
@@ -159,7 +159,7 @@ export function Results() {
                             <div className="flex -space-x-2" aria-hidden="true">
                                 {LOGOS.map((l) => (
                                     <span key={l.slug} className="flex h-8 w-8 items-center justify-center rounded-full bg-white ring-2 ring-[#070a14]">
-                                        <svg viewBox="0 0 24 24" className="h-4 w-4" fill={`#${l.hex}`}><path d={l.path} /></svg>
+                                        <svg viewBox="0 0 24 24" className="h-5 w-5" fill={`#${l.hex}`}><path d={l.path} /></svg>
                                     </span>
                                 ))}
                             </div>
@@ -172,7 +172,7 @@ export function Results() {
                     {shifts.map((s) => (
                         <li key={s.to} className="flex items-center justify-center gap-3 rounded-2xl border border-gray-200 bg-white/2 px-5 py-5 text-center backdrop-blur-sm">
                             <span className="text-[15px] text-[#6B7891] line-through decoration-white/30">{s.from}</span>
-                            <ArrowRight className="h-4 w-4 shrink-0 text-[#8fa6ff]" />
+                            <ArrowRight className="h-5 w-5 shrink-0 text-[#8fa6ff]" />
                             <span className="text-[15px] font-medium text-[#0B0F19]">{s.to}</span>
                         </li>
                     ))}

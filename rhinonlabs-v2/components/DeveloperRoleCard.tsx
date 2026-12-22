@@ -18,23 +18,23 @@ import type { DeveloperRoleItem } from '@/data/hire-developers';
 function RoleIcon({ id }: { id: string }) {
   switch (id) {
     case 'ai-engineer':
-      return <Bot className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+      return <Bot className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
     case 'rag-engineer':
-      return <Database className="h-5 w-5 text-[#6C5CE7]" aria-hidden="true" />;
+      return <Database className="h-6 w-6 text-[#6C5CE7]" aria-hidden="true" />;
     case 'automation-engineer':
-      return <Workflow className="h-5 w-5 text-[#EA4B71]" aria-hidden="true" />;
+      return <Workflow className="h-6 w-6 text-[#EA4B71]" aria-hidden="true" />;
     case 'nextjs-dev':
-      return <Code2 className="h-5 w-5 text-[#0B0F19]" aria-hidden="true" />;
+      return <Code2 className="h-6 w-6 text-[#0B0F19]" aria-hidden="true" />;
     case 'fullstack-dev':
-      return <Layers className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+      return <Layers className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
     case 'mobile-dev':
-      return <Smartphone className="h-5 w-5 text-[#0F766E]" aria-hidden="true" />;
+      return <Smartphone className="h-6 w-6 text-[#0F766E]" aria-hidden="true" />;
     case 'backend-dev':
-      return <Cpu className="h-5 w-5 text-[#D97706]" aria-hidden="true" />;
+      return <Cpu className="h-6 w-6 text-[#D97706]" aria-hidden="true" />;
     case 'cloud-devops':
-      return <Cloud className="h-5 w-5 text-[#0284C7]" aria-hidden="true" />;
+      return <Cloud className="h-6 w-6 text-[#0284C7]" aria-hidden="true" />;
     default:
-      return <Code2 className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+      return <Code2 className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
   }
 }
 
@@ -204,40 +204,95 @@ export function TechLogo({ name }: { name: string }) {
     );
   }
   if (n.includes('aws') || n.includes('cloud') || n.includes('devops')) {
-    return <Cloud className="h-5 w-5 text-[#FF9900]" aria-hidden="true" />;
+    return <Cloud className="h-6 w-6 text-[#FF9900]" aria-hidden="true" />;
   }
   if (n.includes('android') || n.includes('ios') || n.includes('mobile')) {
-    return <Smartphone className="h-5 w-5 text-[#3DDC84]" aria-hidden="true" />;
+    return <Smartphone className="h-6 w-6 text-[#3DDC84]" aria-hidden="true" />;
   }
   if (n.includes('ai') || n.includes('ml') || n.includes('llm') || n.includes('gpt') || n.includes('gen')) {
-    return <Bot className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+    return <Bot className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
   }
   if (n.includes('data') || n.includes('sql') || n.includes('rag')) {
-    return <Database className="h-5 w-5 text-[#6C5CE7]" aria-hidden="true" />;
+    return <Database className="h-6 w-6 text-[#6C5CE7]" aria-hidden="true" />;
   }
   if (n.includes('automation') || n.includes('n8n')) {
-    return <Workflow className="h-5 w-5 text-[#EA4B71]" aria-hidden="true" />;
+    return <Workflow className="h-6 w-6 text-[#EA4B71]" aria-hidden="true" />;
   }
-  return <Code2 className="h-5 w-5 text-[#1C2BFF]" aria-hidden="true" />;
+  if (n.includes('rust')) {
+    return (
+      <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="4" fill="#0B0F19" />
+        <text x="12" y="15.5" textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="800" fontFamily="sans-serif">
+          RS
+        </text>
+      </svg>
+    );
+  }
+  if (n.includes('django')) {
+    return (
+      <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="4" fill="#092E20" />
+        <text x="12" y="15.5" textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="800" fontFamily="sans-serif">
+          dj
+        </text>
+      </svg>
+    );
+  }
+  if (n.includes('spring')) {
+    return (
+      <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="4" fill="#6DB33F" />
+        <text x="12" y="15" textAnchor="middle" fill="#fff" fontSize="7.5" fontWeight="800" fontFamily="sans-serif">
+          SP
+        </text>
+      </svg>
+    );
+  }
+  if (n.includes('mern') || n.includes('mean')) {
+    return (
+      <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="4" fill="#002C70" />
+        <text x="12" y="14.8" textAnchor="middle" fill="#fff" fontSize="6.5" fontWeight="800" fontFamily="sans-serif">
+          {n.includes('mern') ? 'MERN' : 'MEAN'}
+        </text>
+      </svg>
+    );
+  }
+  const initials = name
+    .replace(/hire|developers?|engineers?/gi, '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((w) => w[0]?.toUpperCase() ?? '')
+    .join('') || 'DEV';
+  return (
+    <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="4" fill="#002C70" />
+      <text x="12" y="15" textAnchor="middle" fill="#fff" fontSize="7.5" fontWeight="800" fontFamily="sans-serif">
+        {initials}
+      </text>
+    </svg>
+  );
 }
 
 export function DeveloperRoleCard({ item }: { item: DeveloperRoleItem }) {
   return (
     <Link
       href={item.href}
-      className="group flex h-full flex-col justify-between rounded-2xl border border-[#E3E8F2] bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#1C2BFF]/40 hover:shadow-lg active:scale-[0.99] sm:p-6"
+      className="group flex h-full flex-col justify-between rounded-2xl border border-[#E3E8F2] bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#002C70]/40 hover:shadow-lg active:scale-[0.99] sm:p-6"
     >
       <div>
         <div className="flex items-start justify-between gap-3">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-[#F5F7FC] transition-transform group-hover:scale-105">
+          <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-[#E3E8F2] bg-[#F5F7FC] transition-transform group-hover:scale-105 [&_svg]:h-7 [&_svg]:w-7">
             <RoleIcon id={item.id} />
           </div>
-          <span className="rounded-full bg-[#F2F5FC] px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF]">
+          <span className="rounded-full bg-[#F2F5FC] px-3 py-1 font-label text-[11px] font-semibold text-[#002C70]">
             {item.badgeLabel}
           </span>
         </div>
 
-        <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F19] transition-colors group-hover:text-[#1C2BFF] sm:text-xl">
+        <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F19] transition-colors group-hover:text-[#002C70] sm:text-xl">
           {item.name}
         </h3>
         <p className="mt-2 text-sm leading-relaxed text-[#1F2937]">{item.summary}</p>
@@ -254,7 +309,7 @@ export function DeveloperRoleCard({ item }: { item: DeveloperRoleItem }) {
         </div>
       </div>
 
-      <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#1C2BFF] group-hover:underline">
+      <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#002C70] group-hover:underline">
         Hire {item.name} →
       </span>
     </Link>
@@ -273,13 +328,13 @@ export function NeedARoleCard({
   ctaHref: string;
 }) {
   return (
-    <aside className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-[#1C2BFF]/40 bg-[#EEF3FF]/60 p-6 transition-all hover:border-[#1C2BFF]">
+    <aside className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-[#002C70]/40 bg-[#EEF3FF]/60 p-6 transition-all hover:border-[#002C70]">
       <div>
         <div className="flex items-start justify-between gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#1C2BFF] text-white">
-            <HelpCircle className="h-5 w-5" aria-hidden="true" />
+          <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#002C70] text-white">
+            <HelpCircle className="h-7 w-7" aria-hidden="true" />
           </div>
-          <span className="rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#1C2BFF] ring-1 ring-[#DDE4FF]">
+          <span className="rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#002C70] ring-1 ring-[#DDE4FF]">
             Need a hand?
           </span>
         </div>
@@ -290,7 +345,7 @@ export function NeedARoleCard({
 
       <Link
         href={ctaHref}
-        className="mt-6 inline-flex w-fit items-center rounded-full bg-[#1C2BFF] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#1522D9]"
+        className="mt-6 inline-flex w-fit items-center rounded-full bg-[#002C70] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#001F52]"
       >
         {ctaLabel} →
       </Link>

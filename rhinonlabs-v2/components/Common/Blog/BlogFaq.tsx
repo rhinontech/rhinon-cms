@@ -22,7 +22,7 @@ export function BlogFaq({ faqs }: { faqs: BlogFaqItem[] }) {
             <div
               key={index}
               className={`rounded-2xl border transition-colors ${
-                isOpen ? "border-[#1C2BFF]/40 bg-[#F2F5FC]" : "border-gray-200 bg-white hover:border-gray-300"
+                isOpen ? "border-[#002C70]/40 bg-[#F2F5FC]" : "border-gray-200 bg-white hover:border-gray-300"
               }`}
             >
               <button

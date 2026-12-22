@@ -60,7 +60,7 @@ export function Examples() {
                     className="flex flex-col items-center text-center mb-16"
                 >
                     <div className="mb-6 inline-flex items-center px-4 py-2 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md">
-                        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">
+                        <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans">
                             Our Products
                         </span>
                     </div>

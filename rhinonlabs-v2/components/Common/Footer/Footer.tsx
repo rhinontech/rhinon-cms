@@ -116,7 +116,7 @@ export function Footer() {
                     </div>
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
                         <a href="mailto:prabhat@rhinontech.com" className="text-white/80 font-medium flex items-center gap-2 hover:text-white transition-colors">
-                            <Mail className='h-4 w-4' /> prabhat@rhinontech.com
+                            <Mail className='h-5 w-5' /> prabhat@rhinontech.com
                         </a>
                     </div>
                 </div>

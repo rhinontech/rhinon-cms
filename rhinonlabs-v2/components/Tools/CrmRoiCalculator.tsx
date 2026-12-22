@@ -71,7 +71,7 @@ export default function CrmRoiCalculator() {
   }
 
   return (
-    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip">
+    <div className="landing-polish relative flex flex-col selection:bg-[#002C70]/50 overflow-x-clip">
       {/* Hero */}
       <section className="relative overflow-hidden">
         <motion.div
@@ -81,8 +81,8 @@ export default function CrmRoiCalculator() {
           className="pt-40 max-sm:pt-28 pb-10 px-5 max-w-4xl mx-auto w-full flex flex-col items-center"
         >
           <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF] animate-pulse" />
-            <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tool</span>
+            <span className="w-2 h-2 rounded-full bg-[#002C70] animate-pulse" />
+            <span className="text-xs font-medium tracking-widest text-[#002C70] uppercase font-sans">Free Tool</span>
           </div>
           <h1 className="text-[36px] text-center sm:text-5xl md:text-[56px] font-display font-extrabold leading-[1.06] tracking-[-0.04em] py-2 text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670] mb-6">
             CRM <span className="font-display font-bold">ROI Calculator</span>
@@ -153,10 +153,10 @@ export default function CrmRoiCalculator() {
             </div>
             <button
               type="submit"
-              className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1C2BFF] text-white font-bold hover:bg-[#1522D9] transition-all shadow-lg shadow-[#1C2BFF]/20"
+              className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#002C70] text-white font-bold hover:bg-[#001F52] transition-all shadow-lg shadow-[#002C70]/20"
             >
               Calculate My ROI
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-6 h-6" />
             </button>
           </form>
 
@@ -180,9 +180,9 @@ export default function CrmRoiCalculator() {
                   ].map(({ icon: Icon, value, label }) => (
                     <div
                       key={label}
-                      className="rounded-2xl border border-gray-200 shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 text-center bg-[#F2F5FC] text-[#1C2BFF]/40"
+                      className="rounded-2xl border border-gray-200 shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 text-center bg-[#F2F5FC] text-[#002C70]/40"
                     >
-                      <Icon className="mx-auto mb-3 h-5 w-5 text-[#e4fe00]" />
+                      <Icon className="mx-auto mb-3 h-6 w-6 text-[#e4fe00]" />
                       <div className="text-3xl font-display font-bold text-[#0B0F19]">{value}</div>
                       <div className="mt-2 text-xs text-[#6B7891] uppercase tracking-widest">{label}</div>
                     </div>
@@ -194,8 +194,8 @@ export default function CrmRoiCalculator() {
                 </p>
 
                 {/* CTA — mirrors the home LeadMagnet card */}
-                <div className="relative p-8 rounded-2xl bg-linear-to-b from-[#1c2bff]/10 to-transparent border border-[#1c2bff]/20 overflow-hidden">
-                  <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-[#1c2bff]/5 blur-[80px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
+                <div className="relative p-8 rounded-2xl bg-linear-to-b from-[#002C70]/10 to-transparent border border-[#002C70]/20 overflow-hidden">
+                  <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-[#002C70]/5 blur-[80px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
                   <p className="text-lg font-medium text-[#0B0F19]">
                     See how Rhinon Labs can deliver this for your team
                   </p>
@@ -207,7 +207,7 @@ export default function CrmRoiCalculator() {
                       href="/schedule-call"
                       className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-black font-bold text-sm hover:bg-white/90 transition-all"
                     >
-                      Book a free call <ArrowRight className="w-4 h-4" />
+                      Book a free call <ArrowRight className="w-6 h-6" />
                     </Link>
                     <Link
                       href="/services/mvp-development"

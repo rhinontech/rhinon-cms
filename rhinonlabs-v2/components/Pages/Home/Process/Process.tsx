@@ -57,7 +57,7 @@ function CallVisual() {
             <div className="relative z-10 w-[min(400px,88%)] rounded-2xl border border-gray-200 bg-[#0b0f1c]/90 p-6 backdrop-blur-xl shadow-[0_30px_60px_-20px_rgba(0,0,0,.8)]">
                 <div className="flex items-center gap-3">
                     <span className="flex h-11 w-11 items-center justify-center rounded-full bg-linear-to-br from-[#5b7bff] to-[#a26bff] shadow-[0_0_30px_rgba(91,123,255,.6)]">
-                        <Phone className="h-5 w-5 text-[#0B0F19]" />
+                        <Phone className="h-6 w-6 text-[#0B0F19]" />
                     </span>
                     <div>
                         <p className="text-sm font-medium text-[#0B0F19]">Discovery call</p>
@@ -96,7 +96,7 @@ function StrategyVisual() {
                 ))}
                 {nodes.map((n, i) => (
                     <g key={n.label}>
-                        <rect x={n.x - 44} y={n.y - 20} width="88" height="40" rx="12" fill={i === 2 ? '#1c2bff' : '#0b0f1c'} stroke={i === 2 ? '#8fa6ff' : 'rgba(255,255,255,.15)'} />
+                        <rect x={n.x - 44} y={n.y - 20} width="88" height="40" rx="12" fill={i === 2 ? '#002C70' : '#0b0f1c'} stroke={i === 2 ? '#8fa6ff' : 'rgba(255,255,255,.15)'} />
                         <text x={n.x} y={n.y + 4} textAnchor="middle" fill="#fff" fontSize="12" fontFamily="ui-monospace, monospace">{n.label}</text>
                     </g>
                 ))}
@@ -139,7 +139,7 @@ function DeployVisual() {
                 <ul className="space-y-2.5">
                     {checks.map((c, i) => (
                         <motion.li key={c} initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.3 + i * 0.45 }} className="flex items-center gap-2 text-[#0B0F19]">
-                            <span className="flex h-4 w-4 items-center justify-center rounded-full bg-[#2dd4bf]/20"><Check className="h-3 w-3 text-[#2dd4bf]" /></span>{c}
+                            <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#2dd4bf]/20"><Check className="h-3 w-3 text-[#2dd4bf]" /></span>{c}
                         </motion.li>
                     ))}
                 </ul>
@@ -175,7 +175,7 @@ export function Process() {
                         <span className="px-ring absolute h-full w-full rounded-full bg-[#8fa6ff]" />
                         <span className="relative h-2 w-2 rounded-full bg-[#8fa6ff]" />
                     </span>
-                    <span className="text-[11px] font-bold tracking-[0.2em] text-[#1C2BFF] uppercase font-sans">Our Process</span>
+                    <span className="text-[11px] font-bold tracking-[0.2em] text-[#002C70] uppercase font-sans">Our Process</span>
                 </div>
                 <h2 className="text-4xl md:text-5xl font-medium tracking-tight text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670]">
                     How we <span className="font-display font-bold text-transparent bg-clip-text bg-linear-to-r from-[#c7d4ff] via-[#8fa6ff] to-[#5b7bff] pr-1">work</span>
@@ -218,9 +218,9 @@ export function Process() {
                     <button
                         type="button"
                         onClick={() => setIsSchedulerOpen(true)}
-                        className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#1c2bff] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_40px_-10px_rgba(28,43,255,0.9)] transition-colors hover:bg-[#1c2bff]/90"
+                        className="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-[#002C70] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_10px_40px_-10px_rgba(28,43,255,0.9)] transition-colors hover:bg-[#002C70]/90"
                     >
-                        Book a free discovery call <ArrowRight className="h-4 w-4" />
+                        Book a free discovery call <ArrowRight className="h-5 w-5" />
                     </button>
                 </div>
 

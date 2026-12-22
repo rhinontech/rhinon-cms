@@ -63,7 +63,7 @@ function Copy({ accent, Icon, title, subtitle, body, outcome, href }: {
     return (
         <div className="mt-auto p-7 md:p-8">
             <div className="flex items-center gap-3">
-                <span className={`flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-[#F2F5FC] ${accent.text}`}><Icon className="h-5 w-5" /></span>
+                <span className={`flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-[#F2F5FC] ${accent.text}`}><Icon className="h-6 w-6" /></span>
                 <h3 className="text-[22px] font-semibold tracking-tight text-[#0B0F19]">{title}</h3>
             </div>
             <p className={`mt-3 text-[15px] font-medium ${accent.text}`}>{subtitle}</p>
@@ -71,7 +71,7 @@ function Copy({ accent, Icon, title, subtitle, body, outcome, href }: {
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
                 <span className={`rounded-full border px-3 py-1 font-mono text-[11px] uppercase tracking-wider ${accent.chip}`}>{outcome}</span>
                 <Link href={href} aria-label={`Explore ${title}`} className="group inline-flex items-center gap-1.5 text-sm font-medium text-[#0B0F19] transition-colors hover:text-[#0B0F19]">
-                    Explore <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                    Explore <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
                 </Link>
             </div>
         </div>
@@ -92,8 +92,8 @@ function AutomationVisual() {
             <div className="sv-cycle flex flex-col gap-3 pt-6">
                 {TASKS.map((t, i) => (
                     <div key={i} className="flex items-center justify-between rounded-xl border border-gray-200 bg-[#0b0f1c]/90 px-4 py-3 shadow-lg">
-                        <span className="flex items-center gap-3 text-sm text-[#0B0F19]/85"><t.Icon className="h-4 w-4 text-[#4A5670]" />{t.name}</span>
-                        <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#2dd4bf]/20"><Check className="h-3.5 w-3.5 text-[#2dd4bf]" /></span>
+                        <span className="flex items-center gap-3 text-sm text-[#0B0F19]/85"><t.Icon className="h-5 w-5 text-[#4A5670]" />{t.name}</span>
+                        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#2dd4bf]/20"><Check className="h-3.5 w-3.5 text-[#2dd4bf]" /></span>
                     </div>
                 ))}
             </div>
@@ -106,7 +106,7 @@ function AgentVisual() {
         <div className="mx-auto mt-8 w-[88%] space-y-3">
             <div className="rounded-xl border border-gray-200 bg-[#0b0f1c]/90 p-4">
                 <div className="flex items-center justify-between">
-                    <span className="flex items-center gap-2 text-[13px] text-[#0B0F19]/85"><Mail className="h-4 w-4 text-[#4A5670]" />Priya · &ldquo;Can we move our demo to Friday?&rdquo;</span>
+                    <span className="flex items-center gap-2 text-[13px] text-[#0B0F19]/85"><Mail className="h-5 w-5 text-[#4A5670]" />Priya · &ldquo;Can we move our demo to Friday?&rdquo;</span>
                     <span className="sv-pop rounded-full border border-[#a26bff]/40 bg-[#a26bff]/15 px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[#c4a7ff]">Sales · urgent</span>
                 </div>
             </div>
@@ -115,7 +115,7 @@ function AgentVisual() {
                 <p className="sv-type overflow-hidden whitespace-nowrap text-[13px] text-[#0B0F19]">Hi Priya — Friday 11am works. I&apos;ve updated the invite.</p>
             </div>
             <div className="flex items-center justify-between rounded-xl border border-gray-200 bg-[#0b0f1c]/90 p-4">
-                <span className="flex items-center gap-2 text-[13px] text-[#0B0F19]/85"><Users className="h-4 w-4 text-[#4A5670]" />New lead · Arjun, Ops Head @ Finlytix</span>
+                <span className="flex items-center gap-2 text-[13px] text-[#0B0F19]/85"><Users className="h-5 w-5 text-[#4A5670]" />New lead · Arjun, Ops Head @ Finlytix</span>
                 <span className="flex items-center gap-2 font-mono text-[11px] text-[#c4a7ff]">
                     Fit score
                     <span className="relative h-1.5 w-16 overflow-hidden rounded-full bg-gray-100"><span className="absolute inset-y-0 left-0 w-[87%] rounded-full bg-linear-to-r from-[#5b7bff] to-[#a26bff]" /></span>
@@ -160,7 +160,7 @@ export function Services() {
             <div className="max-w-[1200px] mx-auto px-6 relative z-10">
                 <div className="flex flex-col items-center text-center mb-16">
                     <div className="mb-6 inline-flex items-center px-4 py-2 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md">
-                        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">Scale Without The Friction</span>
+                        <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans">Scale Without The Friction</span>
                     </div>
                     <h2 className="text-4xl md:text-5xl font-medium tracking-tighter text-transparent bg-clip-text bg-linear-to-b from-[#0B0F19] to-[#4A5670]">
                         Instead of adding more tools or headcount, <br className="hidden md:block" />
@@ -203,9 +203,9 @@ export function Services() {
                 <div className="mt-12 flex flex-col items-center gap-3">
                     <button
                         onClick={() => setIsSchedulerOpen(true)}
-                        className="inline-flex items-center gap-2 rounded-xl bg-[#1c2bff] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_40px_-10px_rgba(28,43,255,0.9)] transition-colors hover:bg-[#1c2bff]/90"
+                        className="inline-flex items-center gap-2 rounded-xl bg-[#002C70] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_40px_-10px_rgba(28,43,255,0.9)] transition-colors hover:bg-[#002C70]/90"
                     >
-                        Book a free discovery call <ArrowRight className="h-4 w-4" />
+                        Book a free discovery call <ArrowRight className="h-5 w-5" />
                     </button>
                     <Link href="/services" className="text-sm text-[#4A5670] transition-colors hover:text-[#0B0F19]">or see all services</Link>
                 </div>

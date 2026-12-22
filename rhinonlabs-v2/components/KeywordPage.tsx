@@ -28,7 +28,7 @@ export function KeywordPage({ path, children, links }: {
           {links?.length ? (
             <ul className="mt-8 flex flex-wrap gap-3">
               {links.map(({ href, label }) => (
-                <li key={href}><Link href={href} className="inline-flex rounded-full border border-[#C8D2FF] bg-white px-4 py-2 font-semibold text-[#1C2BFF] hover:bg-[#EDF1FF]">{label}</Link></li>
+                <li key={href}><Link href={href} className="inline-flex rounded-full border border-[#C8D2FF] bg-white px-4 py-2 font-semibold text-[#002C70] hover:bg-[#EDF1FF]">{label}</Link></li>
               ))}
             </ul>
           ) : null}
