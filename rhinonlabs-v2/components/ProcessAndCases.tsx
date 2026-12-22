@@ -175,8 +175,6 @@ export function ProcessAndCases({
           </div>
         </div>
       </section>
-
-
     </>
   );
 }

@@ -47,8 +47,8 @@ export function BuiltWorkShowcase() {
         </div>
       </div>
 
-      <div ref={trackRef} role="region" aria-label="RhinonLabs products" className="mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain px-5 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-8 lg:mt-10">
-        <div aria-hidden="true" className="hidden shrink-0 xl:block xl:w-[max(0px,calc((100vw-80rem)/2))]" />
+      <div ref={trackRef} role="region" aria-label="RhinonLabs products" className="mt-8 overflow-x-auto overscroll-x-contain px-5 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-8 lg:mt-10">
+        <div className="mx-auto flex w-max snap-x snap-mandatory gap-5">
         {SHOWCASE_ITEMS.map((item) => {
           const isConcept = item.tag.startsWith('CONCEPT');
           const accent = CARD_ACCENTS[item.id] ?? item.accentColor;
@@ -66,21 +66,21 @@ export function BuiltWorkShowcase() {
                   <h3 style={{ color: accent }} className="mt-2 font-display text-2xl font-extrabold tracking-[-0.035em] transition-colors">{item.title}</h3>
                 </div>
                 <p style={{ borderColor: `${accent}30`, backgroundColor: `${accent}0A` }} className="mt-4 min-h-[4.5rem] rounded-xl border px-3.5 py-3 text-sm leading-relaxed text-[#1F2937] shadow-sm">{item.desc}</p>
-                <div className="mt-4">
+                <div className="mt-auto pt-4">
                   <p style={{ color: accent }} className="mb-2 font-label text-[10px] font-bold uppercase tracking-[0.12em]">What it includes</p>
                   <ul className="flex flex-wrap gap-2">
                     {item.highlights.map((highlight) => <li key={highlight} style={{ borderColor: `${accent}40`, backgroundColor: `${accent}0A` }} className="rounded-full border px-2.5 py-1 text-[11px] font-medium text-[#344054]">{highlight}</li>)}
                   </ul>
                 </div>
-                <div className="mt-5 grid grid-cols-2 gap-3 border-t border-[#DDE3F0] pt-4">
-                  <div style={{ borderColor: `${accent}40`, backgroundColor: `${accent}0D` }} className="rounded-xl border px-3 py-2.5 shadow-sm"><p style={{ color: accent }} className="font-display text-lg font-extrabold">{item.s1}</p><p className="mt-0.5 text-xs text-[#4B5563]">{item.l1}</p></div>
-                  <div style={{ borderColor: `${accent}40`, backgroundColor: `${accent}0D` }} className="rounded-xl border px-3 py-2.5 shadow-sm"><p style={{ color: accent }} className="font-display text-lg font-extrabold">{item.s2}</p><p className="mt-0.5 text-xs text-[#4B5563]">{item.l2}</p></div>
+                <div className="mt-auto grid grid-cols-2 items-stretch gap-2.5 border-t border-[#DDE3F0] pt-4 sm:gap-3">
+                  <div style={{ borderColor: `${accent}40`, backgroundColor: `${accent}0D` }} className="flex min-h-[96px] flex-col justify-center rounded-xl border px-2.5 py-2.5 shadow-sm sm:min-h-[82px] sm:px-3"><p style={{ color: accent }} className="font-display text-base font-extrabold leading-tight sm:text-lg">{item.s1}</p><p className="mt-0.5 text-[11px] leading-snug text-[#4B5563] sm:text-xs">{item.l1}</p></div>
+                  <div style={{ borderColor: `${accent}40`, backgroundColor: `${accent}0D` }} className="flex min-h-[96px] flex-col justify-center rounded-xl border px-2.5 py-2.5 shadow-sm sm:min-h-[82px] sm:px-3"><p style={{ color: accent }} className="font-display text-base font-extrabold leading-tight sm:text-lg">{item.s2}</p><p className="mt-0.5 text-[11px] leading-snug text-[#4B5563] sm:text-xs">{item.l2}</p></div>
                 </div>
               </div>
             </article>
           );
         })}
-        <div aria-hidden="true" className="hidden shrink-0 xl:block xl:w-[max(0px,calc((100vw-80rem)/2))]" />
+        </div>
       </div>
     </section>
   );
