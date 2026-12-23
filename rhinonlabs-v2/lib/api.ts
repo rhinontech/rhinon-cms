@@ -240,7 +240,21 @@ export async function getScheduleCallAvailability(dateStr: string): Promise<Avai
   return res.json();
 }
 
-export interface ScheduleCallPayload extends Omit<PlatformLeadPayload, "source"> {
+/** Where a lead came from on the site. Every field is optional; the backend ignores what it doesn't know. */
+export interface LeadContextPayload {
+  /** Form variant id, e.g. "demo". */
+  form?: string;
+  /** Stable id of the button that opened it, e.g. "home.products.demo". */
+  cta?: string;
+  ctaLabel?: string;
+  /** Page path it was opened on. */
+  page?: string;
+  interest?: string;
+  /** The form's own answers, keyed by their label. */
+  details?: Record<string, string>;
+}
+
+export interface ScheduleCallPayload extends Omit<PlatformLeadPayload, "source">, LeadContextPayload {
   /** ISO start of the chosen slot. */
   startTime: string;
   timezone: string;
@@ -273,6 +287,36 @@ export async function bookScheduleCall(payload: ScheduleCallPayload): Promise<Sc
 }
 
 
+
+export interface LeadFormPayload extends LeadContextPayload {
+  name: string;
+  /** "+91 98765 43210". Required by the lead forms; the backend accepts phone or email. */
+  phone: string;
+  email?: string;
+  company?: string;
+  message?: string;
+  /** CRM source, e.g. "Website · Demo request". */
+  source: string;
+  utmSource?: string;
+  utmMedium?: string;
+  utmCampaign?: string;
+  utmTerm?: string;
+  utmContent?: string;
+  referrer?: string;
+}
+
+/** A lead-form enquiry. Saved before anything else happens, so closing the modal afterwards loses nothing. */
+export async function submitLeadForm(payload: LeadFormPayload): Promise<void> {
+  const res = await fetch(`${API_BASE}/public/web-leads`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!res.ok) {
+    const errData = await res.json().catch(() => ({}));
+    throw new Error(errData.message || "We couldn't send that. Please try again.");
+  }
+}
 
 export interface UnsubscribePayload {
   email: string;

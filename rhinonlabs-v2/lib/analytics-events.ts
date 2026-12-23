@@ -25,7 +25,7 @@ export function trackGAEvent(eventName: string, params: Record<string, any> = {}
  * Fires when a discovery call is booked or contact form submitted (Primary Conversion Key Event)
  */
 export function trackGenerateLead(params: {
-  lead_type: "call_booked" | "contact_submitted" | "idea_submitted" | "tool_lead";
+  lead_type: "call_booked" | "contact_submitted" | "idea_submitted" | "tool_lead" | "lead_form";
   source?: string;
   category?: string;
   value?: number;
@@ -35,6 +35,33 @@ export function trackGenerateLead(params: {
     event_label: params.lead_type,
     lead_source: params.source || "website",
     ...params,
+  });
+}
+
+/**
+ * Fires when a visitor clicks any lead button: which button, which form it opens, on which page.
+ * With generate_lead's `cta`, this shows which buttons actually turn into enquiries.
+ */
+export function trackCtaClick(params: { cta: string; label?: string; form: string; page: string }) {
+  trackGAEvent("cta_click", {
+    event_category: "Leads",
+    event_label: params.cta,
+    cta_id: params.cta,
+    cta_label: params.label,
+    form: params.form,
+    page_path: params.page,
+  });
+}
+
+/**
+ * Fires when a lead form modal opens (KPI: opened vs submitted, per form).
+ */
+export function trackLeadFormOpen(params: { form: string; cta: string }) {
+  trackGAEvent("lead_modal_open", {
+    event_category: "Leads",
+    event_label: params.form,
+    form: params.form,
+    cta_id: params.cta,
   });
 }
 

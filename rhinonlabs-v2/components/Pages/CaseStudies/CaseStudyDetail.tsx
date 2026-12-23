@@ -8,6 +8,7 @@ import { TableOfContents } from "@/components/Common/Blog/TableOfContents";
 import { BlogSideRail } from "@/components/Common/Blog/BlogSideRail";
 import { extractToc } from "@/components/Common/Blog/blocks";
 import StickyCallButton from "@/components/Common/CTA/StickyCallButton";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
@@ -21,6 +22,9 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
   const cover = caseStudy.image || caseStudy.images?.[0];
   const gallery = (caseStudy.images || []).filter((img) => img !== cover);
   const pageUrl = `${SITE_URL}/case-studies/${caseStudy.slug}`;
+  // "Start a Project" enquiries say which case study prompted them: the client, or our own product's name.
+  const ownProduct = !caseStudy.client || /in-house|rhinon labs/i.test(caseStudy.client);
+  const similarTo = `Similar to ${ownProduct ? caseStudy.title.split(/\s[—–-]\s/)[0] : caseStudy.client}`;
   const stats = caseStudy.stats || [];
 
   const caseStudySchema = {
@@ -206,10 +210,11 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
                 heading="Want results like this for your product?"
                 subheading="Tell us what you're building — we'll tell you what it'll take to ship it."
                 ctaLabel="Start a Project"
+                lead={{ cta: "case-study.side-rail", interest: similarTo }}
               />
             </div>
 
-            <ContactCta />
+            <ContactCta interest={similarTo} />
           </article>
 
           {/* Right — CTA card (sticky) */}
@@ -219,6 +224,7 @@ export default function CaseStudyDetail({ caseStudy }: { caseStudy: CaseStudy })
               heading="Want results like this for your product?"
               subheading="Tell us what you're building — we'll tell you what it'll take to ship it."
               ctaLabel="Start a Project"
+              lead={{ cta: "case-study.side-rail", interest: similarTo }}
             />
           </aside>
         </div>
@@ -237,7 +243,7 @@ function Fact({ label, value }: { label: string; value: string }) {
   );
 }
 
-function ContactCta() {
+function ContactCta({ interest }: { interest: string }) {
   return (
     <div className="relative mt-20 flex flex-col items-center justify-between gap-8 overflow-hidden rounded-3xl border border-gray-200 bg-[#F2F5FC] p-8 md:flex-row md:p-10">
       <div className="pointer-events-none absolute top-0 left-0 p-8 opacity-[0.04]">
@@ -253,12 +259,13 @@ function ContactCta() {
       </div>
 
       <div className="flex gap-4">
-        <Link
-          href="/contact-us"
+        <LeadTrigger
+          cta="case-study.contact"
+          interest={interest}
           className="flex h-14 items-center rounded-2xl bg-white px-10 text-xs font-black uppercase tracking-widest text-slate-950 transition-all hover:bg-white/90 hover:translate-y-[-2px]"
         >
           Start a Project
-        </Link>
+        </LeadTrigger>
       </div>
     </div>
   );

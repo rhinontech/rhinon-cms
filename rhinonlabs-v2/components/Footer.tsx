@@ -6,6 +6,7 @@ import { MessageSquare } from 'lucide-react';
 import { STITCH_IMAGES } from '../data/rhinonData';
 import { ResilientImage } from './ResilientImage';
 import type { MegaMenuConfig } from '@/data/navData';
+import { LeadTrigger } from './lead/LeadTrigger';
 
 const FOOTER_LINKS_PER_MENU = 6;
 /** Desktop link-grid columns by column count (CMS menus + Company + Trust), so no empty column is left over. */
@@ -20,11 +21,9 @@ const LG_COLS: Record<number, string> = {
 interface FooterProps {
   /** Header menus; the CMS-driven ones (services/solutions/industries) become footer columns. */
   menus?: MegaMenuConfig[];
-  onNavigateContact?: (presetTopic?: string) => void;
-  onOpenSecurityModal?: () => void;
 }
 
-export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: FooterProps) {
+export function Footer({ menus = [] }: FooterProps) {
   const cmsMenus = menus.filter((m) => m.id !== "company");
   return (
     <>
@@ -42,12 +41,18 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
               />
               <h3 className="font-display text-2xl font-bold text-white">Let&apos;s Connect!</h3>
               <div className="flex flex-col gap-1.5 text-sm text-[#A3B8CC]">
-                <a href="#contact" className="hover:text-white transition-colors">
+                {/* These jumped to #contact, which exists only on the homepage. */}
+                <LeadTrigger form="project" cta="footer.idea" className="hover:text-white transition-colors">
                   Have an idea? Let&apos;s talk
-                </a>
-                <a href="#contact" className="hover:text-white transition-colors">
+                </LeadTrigger>
+                <LeadTrigger
+                  form="project"
+                  cta="footer.workshop"
+                  interest="Discovery workshop"
+                  className="hover:text-white transition-colors"
+                >
                   Validate your roadmap in a Discovery Workshop
-                </a>
+                </LeadTrigger>
                 <a
                   href="mailto:info@rhinonlabs.com"
                   className="sm:hidden text-[#5B7BFF] hover:underline font-medium"

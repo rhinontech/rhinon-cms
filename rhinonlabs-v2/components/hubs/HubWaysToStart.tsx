@@ -1,14 +1,17 @@
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { DrawIn } from '@/components/doodles/DrawIn';
 import { SpotDoodle, type SpotIcon } from '@/components/doodles/HubDoodles';
+import { LeadLink } from '@/components/lead/LeadLink';
+import type { LeadFormId } from '@/lib/leadForms';
 
 export interface HubStart {
   label: string;
   title: string;
   text: string;
   meta: string;
+  /** A link to the contact or booking page opens `form` or the scheduler in place. */
   href: string;
+  form?: LeadFormId;
   icon: SpotIcon;
 }
 
@@ -34,9 +37,12 @@ export function HubWaysToStart({ title, intro, items }: { title: string; intro: 
           {items.map((item) => {
             const colours = SPOT_COLOURS[item.icon];
             return (
-              <Link
+              <LeadLink
                 href={item.href}
                 key={item.title}
+                cta={`hub.start.${item.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                form={item.form}
+                ctaLabel={item.meta}
                 className="group flex min-h-72 flex-col rounded-3xl border border-[#E3E8F2] bg-white p-6 transition hover:-translate-y-1 hover:border-[#C9D3F2] hover:shadow-[0_24px_50px_-30px_rgba(11,15,25,0.35)]"
               >
                 <DrawIn className="-ml-1 h-20 w-20">
@@ -49,7 +55,7 @@ export function HubWaysToStart({ title, intro, items }: { title: string; intro: 
                   {item.meta}
                   <ArrowRight size={16} className="text-[#002C70] transition-transform group-hover:translate-x-1" />
                 </span>
-              </Link>
+              </LeadLink>
             );
           })}
         </div>

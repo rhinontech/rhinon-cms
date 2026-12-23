@@ -7,7 +7,7 @@ import { ArrowRight, Search } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 import type { CaseStudy } from "@/lib/api";
 import { Button } from "@/components/ui/button";
-import SchedulerModal from "@/components/CTA/SchedulerModal";
+import { useLeadCapture } from "@/components/lead/LeadCaptureProvider";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 
@@ -32,7 +32,7 @@ const staggerContainer: Variants = {
 
 export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStudy[] }) {
   const [searchQuery, setSearchQuery] = useState("");
-  const [isSchedulerOpen, setIsSchedulerOpen] = useState(false);
+  const { openScheduler } = useLeadCapture();
 
   const filteredAll = caseStudies.filter((cs) => {
     const query = searchQuery.toLowerCase();
@@ -112,7 +112,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
           </motion.div>
           <motion.div variants={fadeUpVariant}>
             <Button
-              onClick={() => setIsSchedulerOpen(true)}
+              onClick={() => openScheduler({ cta: "case-studies.index.book-call", ctaLabel: "Book a Free Discovery Call" })}
               size="lg"
               className="rounded-2xl max-sm:py-5 px-8 bg-[#002C70] hover:bg-[#001F52] text-white max-sm:text-sm font-medium"
             >
@@ -297,7 +297,6 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
           zIndex: 1,
         }}
       />
-      <SchedulerModal isOpen={isSchedulerOpen} onClose={() => setIsSchedulerOpen(false)} />
     </div>
   );
 }

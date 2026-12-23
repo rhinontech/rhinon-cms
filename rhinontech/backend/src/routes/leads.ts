@@ -855,7 +855,15 @@ router.put("/:id", writeAccess, async (req: AuthRequest, res: Response) => {
   if (patch.instagramUrl !== undefined) patch.instagramUrl = normalizeInstagram(patch.instagramUrl);
   if (patch.email !== undefined) {
     const email = normalizeEmail(patch.email);
-    if (!isValidEmail(email)) {
+    if (email === null) {
+      // Website enquiries may leave only a phone number, so a blank email is
+      // allowed as long as the lead can still be reached by phone.
+      const phone = patch.phone !== undefined ? patch.phone : lead.phone;
+      if (!String(phone ?? "").trim()) {
+        res.status(400).json({ message: "A lead needs an email address or a phone number." });
+        return;
+      }
+    } else if (!isValidEmail(email)) {
       res.status(400).json({ message: `"${patch.email}" is not a valid email address.` });
       return;
     }

@@ -40,6 +40,7 @@ import {
   useScrollTabs,
 } from './motion/ScrollTabs';
 import { ResilientImage } from './ResilientImage';
+import { useLeadCapture } from './lead/LeadCaptureProvider';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 /** Pinned scroll spent on each AI solution before the next one takes over. */
@@ -58,10 +59,7 @@ function ParallaxMedia({ children }: { children: ReactNode }) {
   );
 }
 
-interface ServicesAndSolutionsProps {
-  onNavigateContact: (presetTopic?: string, presetRequest?: string) => void;
-  onOpenScheduler?: () => void;
-}
+const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function BentoIcon({ name }: { name: 'bot' | 'smartphone' | 'globe' | 'rocket' }) {
   switch (name) {
@@ -127,7 +125,8 @@ function SolutionIcon({ name, className }: { name: string; className: string }) 
   }
 }
 
-export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: ServicesAndSolutionsProps) {
+export function ServicesAndSolutions() {
+  const { openLead, openScheduler } = useLeadCapture();
   const solutionTabs = useScrollTabs(AUTOMATION_SOLUTIONS.length);
   const activeSol = AUTOMATION_SOLUTIONS[solutionTabs.index] ?? AUTOMATION_SOLUTIONS[0];
 
@@ -164,7 +163,9 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.7, delay: (idx % 2) * 0.12, ease: EASE_OUT }}
-              onClick={() => onNavigateContact(card.formOption, `Interested in ${card.title}: `)}
+              onClick={() =>
+                openLead('project', { cta: `home.services.${card.id}`, ctaLabel: card.ctaLabel, interest: card.title })
+              }
               className="text-left brand-card-glow rounded-3xl p-8 sm:p-10 border border-gray-200/80 hover:border-[#002C70]/50 hover:shadow-[0_30px_60px_-30px_rgba(28,43,255,0.35)] flex flex-col justify-between transition-[border-color,box-shadow,translate] duration-300 hover:-translate-y-1 cursor-pointer group"
             >
               <div>
@@ -242,7 +243,11 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.55, delay: (idx % 3) * 0.08, ease: EASE_OUT }}
               onClick={() =>
-                onNavigateContact(service.formOption, `Interested in ${service.title}: `)
+                openLead('project', {
+                  cta: `home.services-list.${slug(service.title)}`,
+                  ctaLabel: service.title,
+                  interest: service.title,
+                })
               }
               className="relative text-left p-7 bg-white hover:bg-[#F7F9FE] transition-colors flex flex-col justify-between gap-3 cursor-pointer group overflow-hidden"
             >
@@ -456,10 +461,11 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
                       <button
                         type="button"
                         onClick={() =>
-                          onNavigateContact(
-                            'AI or AI agents',
-                            `Looking to deploy ${activeSol.label} inside our workflows.`
-                          )
+                          openLead('automation', {
+                            cta: `home.solutions.${activeSol.id}`,
+                            ctaLabel: `Deploy ${activeSol.label}`,
+                            interest: activeSol.label,
+                          })
                         }
                         className="inline-flex items-center justify-center gap-1.5 sm:gap-2 w-full sm:w-auto max-w-full px-4 sm:px-6 py-2.5 sm:py-3 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-[11px] sm:text-sm whitespace-nowrap transition-colors cursor-pointer"
                       >
@@ -500,12 +506,11 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
               <button
                 type="button"
                 onClick={() =>
-                  onOpenScheduler
-                    ? onOpenScheduler()
-                    : onNavigateContact(
-                      'AI or AI agents',
-                      'Requesting an AI Automation Discovery Call to identify highest-ROI agent workflows.'
-                    )
+                  openScheduler({
+                    cta: 'home.solutions.discovery-call',
+                    ctaLabel: 'Book A Discovery Call',
+                    interest: 'AI automation discovery call',
+                  })
                 }
                 className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
               >

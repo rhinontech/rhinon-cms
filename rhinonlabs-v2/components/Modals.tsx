@@ -10,6 +10,7 @@ import {
   SECURITY_PILLARS,
   TestimonialItem,
 } from '../data/rhinonData';
+import { useLeadCapture } from './lead/LeadCaptureProvider';
 
 interface ModalWrapperProps {
   open: boolean;
@@ -78,10 +79,10 @@ function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapper
 interface EstimatorModalProps {
   open: boolean;
   onClose: () => void;
-  onApplyEstimate: (topic: string, summary: string) => void;
 }
 
-export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModalProps) {
+export function EstimatorModal({ open, onClose }: EstimatorModalProps) {
+  const { openLead } = useLeadCapture();
   const [buildType, setBuildType] = useState<
     'AI or AI agents' | 'New product or MVP' | 'Mobile app' | 'Web app or platform'
   >('AI or AI agents');
@@ -227,11 +228,15 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
           <button
             type="button"
             onClick={() => {
-              onApplyEstimate(
-                buildType,
-                `Velocity Pod Estimate: ${buildType} · ${scope} · ${compliance} (Indicative range: ${activeEst.price}).`
-              );
               onClose();
+              // The estimate travels with the enquiry; the form then offers the 30-minute call.
+              openLead('estimate', {
+                cta: 'home.estimator.lock-scope',
+                ctaLabel: 'Lock Scope on a 30-Min Call',
+                title: 'Lock this scope on a 30-minute call',
+                interest: `Velocity Pod: ${buildType}`,
+                message: `Velocity Pod estimate: ${buildType} · ${scope} · ${compliance}. Indicative range: ${activeEst.price}.`,
+              });
             }}
             className="px-6 py-3 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer whitespace-nowrap"
           >
@@ -248,7 +253,6 @@ interface CaseStudyModalProps {
   showAll: boolean;
   onClose: () => void;
   onSelectCase: (cs: CaseStudy) => void;
-  onNavigateContact: (topic?: string, request?: string) => void;
 }
 
 export function CaseStudyModal({
@@ -256,8 +260,8 @@ export function CaseStudyModal({
   showAll,
   onClose,
   onSelectCase,
-  onNavigateContact,
 }: CaseStudyModalProps) {
+  const { openLead } = useLeadCapture();
   const [sectorFilter, setSectorFilter] = useState<string>('All');
   const sectors = ['All', 'Construction', 'Consumer'];
 
@@ -319,10 +323,11 @@ export function CaseStudyModal({
               type="button"
               onClick={() => {
                 onClose();
-                onNavigateContact(
-                  'New product or MVP',
-                  `Building a platform similar to ${selectedCase.name} (${selectedCase.cat}).`
-                );
+                openLead('project', {
+                  cta: 'home.case-study.similar',
+                  ctaLabel: 'Build Something Similar',
+                  interest: `Similar to ${selectedCase.name} (${selectedCase.cat})`,
+                });
               }}
               className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
             >
@@ -385,16 +390,13 @@ export function CaseStudyModal({
 interface TestimonialModalProps {
   testimonial: TestimonialItem | null;
   onClose: () => void;
-  onNavigateContact: (topic?: string, request?: string) => void;
-  onOpenScheduler?: () => void;
 }
 
 export function TestimonialModal({
   testimonial,
   onClose,
-  onNavigateContact,
-  onOpenScheduler,
 }: TestimonialModalProps) {
+  const { openScheduler } = useLeadCapture();
   if (!testimonial) return null;
 
   return (
@@ -424,8 +426,7 @@ export function TestimonialModal({
             type="button"
             onClick={() => {
               onClose();
-              if (onOpenScheduler) onOpenScheduler();
-              else onNavigateContact('New product or MVP', `Inspired by ${testimonial.role} engagement.`);
+              openScheduler({ cta: 'home.testimonial.book-call', ctaLabel: 'Book A 30-Minute Call' });
             }}
             className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >
@@ -440,14 +441,13 @@ export function TestimonialModal({
 interface SecurityPressModalProps {
   open: boolean;
   onClose: () => void;
-  onNavigateContact: (topic?: string, request?: string) => void;
 }
 
 export function SecurityPressModal({
   open,
   onClose,
-  onNavigateContact,
 }: SecurityPressModalProps) {
+  const { openLead } = useLeadCapture();
   return (
     <ModalWrapper
       open={open}
@@ -490,10 +490,7 @@ export function SecurityPressModal({
             type="button"
             onClick={() => {
               onClose();
-              onNavigateContact(
-                'AI or AI agents',
-                'Requesting your security practices and an NDA.'
-              );
+              openLead('nda', { cta: 'home.security.nda', ctaLabel: 'Request an NDA' });
             }}
             className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >
