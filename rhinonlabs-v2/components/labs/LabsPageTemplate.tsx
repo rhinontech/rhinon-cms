@@ -371,8 +371,8 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <CtaButton action={act("hero", heroCta)}>{heroCta}</CtaButton>
               {(s.hero.ndaNote || s.hero.auditNote) && <span className="text-xs text-[#1F2937]">{s.hero.ndaNote || s.hero.auditNote}</span>}
             </div>
-            {has(shared.trustBadges) && (
-              <p className="text-xs font-medium text-[#1F2937]">{shared.trustBadges.join("  ·  ")}</p>
+            {has(trustBadges) && (
+              <p className="text-xs font-medium text-[#1F2937]">{trustBadges.join("  ·  ")}</p>
             )}
           </div>
           {has(s.hero.pillars) && (
