@@ -1,7 +1,8 @@
 "use client";
 
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
+import type { LeadContext } from "@/lib/leadForms";
 
 /* Monochrome brand-ish marks for the AI tools (simple inline glyphs, white theme). */
 function GptGlyph() {
@@ -47,12 +48,15 @@ export function BlogSideRail({
   heading = "Get an honest MVP assessment in 5 minutes.",
   subheading = "We tell you what to build, what to skip, and what it'll actually cost. No fluff.",
   ctaLabel = "Assess My Idea",
+  lead = { cta: "blog.side-rail.assess", title: "Get an honest MVP assessment", interest: "MVP assessment" },
 }: {
   title?: string;
   url: string;
   heading?: string;
   subheading?: string;
   ctaLabel?: string;
+  /** What the button opens: the project form, tagged with this context. */
+  lead?: Omit<LeadContext, "ctaLabel">;
 }) {
   const summarizePrompt = encodeURIComponent(`Summarize this article for me: ${url}`);
 
@@ -74,13 +78,13 @@ export function BlogSideRail({
           {subheading}
         </p>
 
-        <Link
-          href="/contact-us"
+        <LeadTrigger
+          {...lead}
           className="group flex w-full items-center justify-center gap-2 rounded-full bg-[#002C70] px-5 py-3.5 text-sm font-bold text-white shadow-md shadow-[#002C70]/20 transition-all hover:bg-[#001F52]"
         >
           {ctaLabel}
           <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
-        </Link>
+        </LeadTrigger>
 
         <div className="mt-6 border-t border-gray-200 pt-4">
           <p className="text-xs text-[#4A5670]">Free · 5 minutes · No obligation</p>

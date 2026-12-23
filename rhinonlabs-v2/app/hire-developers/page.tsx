@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { LeadTrigger } from '@/components/lead/LeadTrigger';
 import { ArrowRight } from 'lucide-react';
 import {
   AI_ML_ROLES,
@@ -60,12 +61,13 @@ export default async function HireDevelopersPage() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              form="hire"
+              cta="hub.hire.hero"
               className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Hire Developers
-            </Link>
+            </LeadTrigger>
             <a
               href={cmsRoles.length ? '#all-roles' : '#ai-ml-roles'}
               className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
@@ -238,6 +240,7 @@ export default async function HireDevelopersPage() {
               description="Tell us the role, seniority, and timeline you need and our team will share a vetted shortlist within 48 hours."
               ctaLabel="Request a Shortlist"
               ctaHref="/contact-us"
+              lead={{ cta: "hub.hire.shortlist", form: "hire", title: "Request a shortlist", interest: "A stack not listed here" }}
             />
           </div>
         </section>
@@ -254,13 +257,15 @@ export default async function HireDevelopersPage() {
             Book a 30-minute discovery call to discuss your roadmap, stack, and ideal start date.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule
+              cta="hub.hire.final"
+              interest="Hiring developers"
               className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
-            </Link>
+            </LeadTrigger>
           </div>
         </div>
       </ScrollPanel>

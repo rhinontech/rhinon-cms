@@ -1,7 +1,6 @@
 'use client';
 
 import {
-  AnimatePresence,
   motion,
   MotionValue,
   useMotionValue,
@@ -24,6 +23,10 @@ export function useScrollTabs(count: number) {
   const progress = useMotionValue(0);
   const [index, setIndex] = useState(0);
   const { scrollY } = useScroll();
+  // Set while a tab click glides the page to that tab's slice: the clicked tab stays active
+  // for the whole glide instead of the panel flashing through every tab in between.
+  const heldRef = useRef<number | null>(null);
+  const releaseTimer = useRef<number | undefined>(undefined);
 
   const pinnedDistance = useCallback(() => {
     const track = trackRef.current;
@@ -40,35 +43,62 @@ export function useScrollTabs(count: number) {
     const stickyTop = parseFloat(getComputedStyle(frame).top) || 0;
     const p = Math.min(1, Math.max(0, (stickyTop - track.getBoundingClientRect().top) / total));
     progress.set(p);
+    if (heldRef.current !== null) return;
     const next = Math.min(count - 1, Math.floor(p * count));
     setIndex((prev) => (prev === next ? prev : next));
   }, [count, pinnedDistance, progress]);
+
+  /** Hands the active tab back to the scroll position: the glide ended, or the reader took over. */
+  const release = useCallback(() => {
+    if (heldRef.current === null) return;
+    heldRef.current = null;
+    window.clearTimeout(releaseTimer.current);
+    measure();
+  }, [measure]);
 
   useMotionValueEvent(scrollY, 'change', measure);
   useEffect(() => {
     measure();
     window.addEventListener('resize', measure);
-    return () => window.removeEventListener('resize', measure);
-  }, [measure]);
+    document.addEventListener('scrollend', release);
+    // Wheel, touch or keys mid-glide cancel the browser's smooth scroll, so follow the reader.
+    window.addEventListener('wheel', release, { passive: true });
+    window.addEventListener('touchstart', release, { passive: true });
+    window.addEventListener('keydown', release);
+    return () => {
+      window.removeEventListener('resize', measure);
+      document.removeEventListener('scrollend', release);
+      window.removeEventListener('wheel', release);
+      window.removeEventListener('touchstart', release);
+      window.removeEventListener('keydown', release);
+      window.clearTimeout(releaseTimer.current);
+    };
+  }, [measure, release]);
 
-  /** Tab click: when pinned, scroll to that tab's slice so scroll and state stay in sync. */
+  /**
+   * Tab click: switch straight to that tab. When pinned, also glide the page to the tab's
+   * slice so scroll and state agree, holding the tab until the glide ends.
+   */
   const select = useCallback(
     (next: number) => {
+      setIndex(next);
       const track = trackRef.current;
       const frame = frameRef.current;
       const total = pinnedDistance();
-      if (!track || !frame || total <= 1) {
-        setIndex(next);
-        return;
-      }
+      if (!track || !frame || total <= 1) return;
       const stickyTop = parseFloat(getComputedStyle(frame).top) || 0;
       const trackTop = track.getBoundingClientRect().top + window.scrollY;
-      window.scrollTo({
-        top: trackTop - stickyTop + ((next + 0.15) / count) * total,
-        behavior: 'smooth',
-      });
+      // Middle of the slice, so a small scroll either way doesn't flip straight to a neighbour.
+      const top = trackTop - stickyTop + ((next + 0.5) / count) * total;
+      if (Math.abs(top - window.scrollY) < 2) return;
+      heldRef.current = next;
+      window.clearTimeout(releaseTimer.current);
+      // Fallback for browsers without 'scrollend' (Safari before 26).
+      releaseTimer.current = window.setTimeout(release, 1200);
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top, behavior: reduceMotion ? 'instant' : 'smooth' });
     },
-    [count, pinnedDistance]
+    [count, pinnedDistance, release]
   );
 
   return { trackRef, frameRef, index, progress, select };
@@ -148,7 +178,7 @@ export function ScrollTabList({
         </span>
         <div role="tablist" aria-label={ariaLabel} aria-orientation="vertical" className="flex-1 flex flex-col gap-1">
           {prompt && (
-            <p className="px-5 pb-3 font-label text-sm uppercase tracking-[0.12em] text-[#B8C7DC]">
+            <p className="showcase-tab-prompt px-5 pb-3 font-label text-sm uppercase tracking-[0.12em] text-[#B8C7DC]">
               {prompt}
             </p>
           )}
@@ -161,7 +191,7 @@ export function ScrollTabList({
                 role="tab"
                 aria-selected={active}
                 onClick={() => onSelect(i)}
-                className="relative text-left rounded-2xl px-5 py-4 cursor-pointer group"
+                className="showcase-tab relative text-left rounded-2xl px-5 py-4 cursor-pointer group"
               >
                 {active && (
                   <motion.span
@@ -171,27 +201,25 @@ export function ScrollTabList({
                   />
                 )}
                 <span
-                  className={`relative flex items-center gap-3 text-base xl:text-lg font-semibold transition-colors duration-300 ${
+                  className={`showcase-tab-label relative flex items-center gap-3 text-base xl:text-lg font-semibold transition-colors duration-300 ${
                     active ? 'text-white' : 'text-[#B8C7DC] group-hover:text-white'
                   }`}
                 >
                   {item.icon}
                   {item.label}
                 </span>
-                <AnimatePresence initial={false}>
-                  {active && (
-                    <motion.span
-                      key="note"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-                      className="relative block overflow-hidden"
-                    >
-                      <span className="block pt-2 text-base leading-relaxed text-[#D4DFED]">{item.note}</span>
-                    </motion.span>
-                  )}
-                </AnimatePresence>
+                {/* CSS grid-rows expand, not Motion's height:'auto': Motion measures 'auto' by
+                    calling window.scrollTo, which cancelled the glide a tab click starts. */}
+                <span
+                  aria-hidden={!active}
+                  className={`relative grid transition-[grid-template-rows,opacity] duration-350 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${
+                    active ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                  }`}
+                >
+                  <span className="min-h-0 overflow-hidden">
+                    <span className="showcase-tab-note block pt-2 text-base leading-relaxed text-[#D4DFED]">{item.note}</span>
+                  </span>
+                </span>
               </button>
             );
           })}

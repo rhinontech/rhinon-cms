@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from 'react';
 import { MEGA_MENUS, type MegaMenuConfig } from "@/data/navData";
 import { STITCH_IMAGES } from '@/data/rhinonData';
 import { ResilientImage } from './ResilientImage';
+import { useLeadCapture } from './lead/LeadCaptureProvider';
 
 const FEATURED_SERVICE_LINKS = new Set([
   'AI Agents',
@@ -51,12 +52,10 @@ const MENU_COLUMN_DESCRIPTIONS: Record<string, string> = {
 interface HeaderProps {
   /** Built server-side from published CMS pages; falls back to the static config. */
   menus?: MegaMenuConfig[];
-  onNavigateContact?: (presetTopic?: string) => void;
-  onOpenSecurityModal?: () => void;
-  onOpenScheduler?: () => void;
 }
 
-export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler }: HeaderProps) {
+export function Header({ menus = MEGA_MENUS }: HeaderProps) {
+  const { openLead } = useLeadCapture();
   // Company always sits after the "AI Platforms" link; the CMS menus come before it.
   const leadingMenus = menus.filter((m) => m.id !== "company");
   const trailingMenus = menus.filter((m) => m.id === "company");
@@ -184,7 +183,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
         <div className="flex items-center gap-2.5 shrink-0">
           <button
             type="button"
-            onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact?.())}
+            onClick={() => openLead('project', { cta: 'header.talk', ctaLabel: 'Talk through your project' })}
             className="text-sm font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-[#002C70] hover:bg-[#001F52] text-white transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer shadow-sm"
           >
             <span className="sm:hidden">Let’s talk</span>

@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 import { ArrowRight } from "lucide-react";
 import EmployeeOnboardingChecklist from "@/components/Tools/EmployeeOnboardingChecklist";
 import { OnboardingGuideContent } from "@/components/Tools/OnboardingGuideContent";
@@ -131,13 +132,13 @@ export default function EmployeeOnboardingChecklistPage() {
             2–4 weeks.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule cta="tools.onboarding.final" interest="Onboarding automation"
               className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
-            </Link>
+            </LeadTrigger>
           </div>
         </div>
       </ScrollPanel>

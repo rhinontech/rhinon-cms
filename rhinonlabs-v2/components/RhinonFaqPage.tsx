@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 import { ArrowUpRight, Minus, Plus, Search } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import type { FaqCategory } from "@/data/rhinon-faqs";
@@ -232,13 +233,13 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
                 Our engineering team replies within 12 business hours.
               </p>
               <div className="mt-5 flex flex-col gap-2.5">
-                <Link
-                  href="/schedule-call"
+                <LeadTrigger
+                  schedule cta="faqs.quick-answer"
                   className="inline-flex items-center justify-center gap-1.5 rounded-full bg-white px-4 py-2.5 text-center text-sm font-semibold text-[#002C70] transition-all hover:bg-[#EEF1FF]"
                 >
                   <span>Book a 30 minute call</span>
                   <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
-                </Link>
+                </LeadTrigger>
                 <a
                   href="mailto:info@rhinonlabs.com"
                   className="sm:hidden pt-1 text-center text-sm font-semibold text-white underline underline-offset-4 transition-opacity hover:opacity-80"
@@ -368,13 +369,13 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
           Ask a senior engineer directly. The first discovery call is free, with no obligation.
         </p>
         <div className="pt-2">
-          <Link
-            href="/schedule-call"
+          <LeadTrigger
+            form="question" cta="faqs.final"
             className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-[#0B0F19] shadow-lg transition-all hover:bg-[#EEF1FF] hover:-translate-y-0.5"
           >
             <span>Talk to Our Experts</span>
             <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
-          </Link>
+          </LeadTrigger>
         </div>
       </div>
     </ScrollPanel>

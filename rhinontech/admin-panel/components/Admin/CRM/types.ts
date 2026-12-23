@@ -27,7 +27,8 @@ export interface Lead {
   name: string;
   company: string;
   title: string | null;
-  email: string;
+  /** Null for website enquiries that left only a phone number. */
+  email: string | null;
   phone?: string | null;
   linkedinUrl: string | null;
   instagramUrl?: string | null;

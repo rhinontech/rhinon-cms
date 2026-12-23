@@ -50,6 +50,10 @@ router.post("/send", authorize("outreach:write"), async (req: AuthRequest, res: 
       res.status(404).json({ message: "Lead not found" });
       return;
     }
+    if (!lead.email) {
+      res.status(400).json({ message: "This lead has no email address yet. Add one before emailing them." });
+      return;
+    }
 
     // Check if lead has unsubscribed
     // const isUnsubscribed = await Unsubscribe.findOne({

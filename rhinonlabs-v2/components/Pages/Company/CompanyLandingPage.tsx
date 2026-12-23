@@ -4,6 +4,9 @@ import { useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, Compass, Layers3, LockKeyhole, ShieldCheck, Sparkles, Workflow } from 'lucide-react';
 import Link from 'next/link';
+import type { ReactNode } from 'react';
+import { LeadTrigger } from '@/components/lead/LeadTrigger';
+import type { LeadFormId } from '@/lib/leadForms';
 import { PANEL_CONTAINER, ScrollPanel } from '@/components/motion/ScrollPanel';
 
 type Card = { title: string; text: string; tag?: string };
@@ -64,6 +67,29 @@ const flow = [
   { label: 'Protect', text: 'Plan for ownership, security and handover.', icon: ShieldCheck, color: '#17845D' },
 ];
 
+/**
+ * The form each page's buttons open, so a security or IP question reaches the CRM as one.
+ * Careers is for job seekers, not clients, so it keeps its plain link to the contact page.
+ */
+const PAGE_LEADS: Partial<Record<keyof typeof pages, { form: LeadFormId; values?: Record<string, string> }>> = {
+  'how-we-work': { form: 'project' },
+  'fixed-scope-development': { form: 'estimate' },
+  'security-and-compliance': { form: 'compliance' },
+  'hipaa-compliance': { form: 'compliance', values: { requirement: 'HIPAA' } },
+  'gdpr-compliance': { form: 'compliance', values: { requirement: 'GDPR' } },
+  'ip-protection': { form: 'nda' },
+};
+
+function PageCta({ pageKey, spot, className, children }: { pageKey: keyof typeof pages; spot: 'hero' | 'final'; className: string; children: ReactNode }) {
+  const lead = PAGE_LEADS[pageKey];
+  if (!lead) return <Link href="/contact-us" className={className}>{children}</Link>;
+  return (
+    <LeadTrigger form={lead.form} values={lead.values} cta={`company.${pageKey}.${spot}`} className={className}>
+      {children}
+    </LeadTrigger>
+  );
+}
+
 export default function CompanyLandingPage({ pageKey, heading }: { pageKey: keyof typeof pages; heading?: string }) {
   const content = pages[pageKey];
   const [activeStep, setActiveStep] = useState(0);
@@ -81,7 +107,7 @@ export default function CompanyLandingPage({ pageKey, heading }: { pageKey: keyo
             <div className="inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[.045] px-3.5 py-2 font-label text-[10px] uppercase tracking-[.13em] text-[#B6C0D5] sm:text-[11px]"><span className="company-live-dot" /><Sparkles size={13} className="text-[#9BAAFF]" />{content.label}</div>
             <h1 className="mt-7 max-w-3xl font-display text-[2.65rem] font-extrabold leading-[1.02] tracking-[-.055em] text-[#0B0F19] sm:text-6xl xl:text-[4.65rem]">{heading ?? <>{content.title}<span className="serif-accent block">{content.accent}</span></>}</h1>
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#4A5670] sm:text-lg">{content.intro}</p>
-            <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center"><Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#002C70] hover:bg-[#001F52] px-6 py-3.5 font-semibold text-white whitespace-nowrap shrink-0 shadow-lg shadow-blue-900/15 transition-all">{content.cta}<ArrowUpRight size={17} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></Link><span className="max-w-xs text-xs leading-5 text-[#4A5670]">{content.note}</span></div>
+            <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center"><PageCta pageKey={pageKey} spot="hero" className="inline-flex items-center gap-2 rounded-full bg-[#002C70] hover:bg-[#001F52] px-6 py-3.5 font-semibold text-white whitespace-nowrap shrink-0 shadow-lg shadow-blue-900/15 transition-all">{content.cta}<ArrowUpRight size={17} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></PageCta><span className="max-w-xs text-xs leading-5 text-[#4A5670]">{content.note}</span></div>
             <a href="#page-content" className="mt-9 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[.15em] text-[#002C70] transition hover:text-[#0B0F19]">See how we can help <ArrowDown size={14} /></a>
           </motion.div>
           <motion.div initial={reduceMotion ? false : { opacity: 0, scale: .96, y: 16 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: .8, delay: .1, ease: [.2, .7, .2, 1] }} className="relative mx-auto w-full max-w-[36rem]">
@@ -103,7 +129,7 @@ export default function CompanyLandingPage({ pageKey, heading }: { pageKey: keyo
     <section className="bg-[#F5F7FC] px-5 py-16 sm:px-8 sm:py-24"><div className="mx-auto grid max-w-8xl gap-10 lg:grid-cols-[.75fr_1.25fr] lg:gap-16"><div><p className="font-label text-[10px] font-semibold uppercase tracking-[.19em] text-[#5268E8] sm:text-xs">Good to know</p><h2 className="mt-4 font-display text-3xl font-bold leading-[1.08] tracking-[-.04em] text-[#0B0F19] sm:text-5xl">Clear answers.<br /><span className="company-serif">No guesswork.</span></h2><p className="mt-5 max-w-sm text-sm font-medium leading-7 text-[#1F2937]">A few things teams often ask before getting started.</p></div><div className="divide-y divide-[#DDE3EF] border-y border-[#DDE3EF]">{content.faqs.map(([question, answer], index) => <details key={question} className="company-faq group py-5"><summary className="flex cursor-pointer list-none items-center justify-between gap-5 text-sm font-semibold leading-6 text-[#172033] sm:text-base">{question}<ChevronDown size={18} className="shrink-0 text-[#4B5EE4] transition-transform duration-300 group-open:rotate-180" /></summary><p className="max-w-3xl pt-3 pr-8 text-sm font-medium leading-7 text-[#1F2937]">{answer}</p></details>)}</div></div></section>
 
   </main>
-    <ScrollPanel tone="gradient" className="py-16 sm:py-24"><div className={`${PANEL_CONTAINER} relative`}><div className="relative max-w-3xl"><p className="font-label text-[10px] uppercase tracking-[.18em] text-[#D4FF8A]">Rhinon Labs · Product engineering</p><h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-.04em] text-white sm:text-5xl">Let’s make the next move a smart one.</h2><p className="mt-5 max-w-2xl text-base leading-7 text-white/90">{content.closing}</p><div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center"><Link href="/contact-us" className="group inline-flex w-fit items-center gap-2 rounded-full bg-white hover:bg-[#EEF1FF] px-6 py-3.5 font-semibold text-[#002C70] shadow-sm transition-colors">Talk with our team<ArrowRight size={17} className="transition-transform group-hover:translate-x-1" /></Link><span className="flex items-center gap-2 text-xs text-white/85"><Check size={15} className="text-[#8AE8CE]" />NDA available for confidential discussions</span></div></div><div className="company-contact-mark absolute bottom-5 right-7 hidden font-display text-8xl font-black text-[#0B0F19]/40 lg:block"></div></div></ScrollPanel>
+    <ScrollPanel tone="gradient" className="py-16 sm:py-24"><div className={`${PANEL_CONTAINER} relative`}><div className="relative max-w-3xl"><p className="font-label text-[10px] uppercase tracking-[.18em] text-[#D4FF8A]">Rhinon Labs · Product engineering</p><h2 className="mt-4 font-display text-3xl font-bold leading-tight tracking-[-.04em] text-white sm:text-5xl">Let’s make the next move a smart one.</h2><p className="mt-5 max-w-2xl text-base leading-7 text-white/90">{content.closing}</p><div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center"><PageCta pageKey={pageKey} spot="final" className="group inline-flex w-fit items-center gap-2 rounded-full bg-white hover:bg-[#EEF1FF] px-6 py-3.5 font-semibold text-[#002C70] shadow-sm transition-colors">Talk with our team<ArrowRight size={17} className="transition-transform group-hover:translate-x-1" /></PageCta><span className="flex items-center gap-2 text-xs text-white/85"><Check size={15} className="text-[#8AE8CE]" />NDA available for confidential discussions</span></div></div><div className="company-contact-mark absolute bottom-5 right-7 hidden font-display text-8xl font-black text-[#0B0F19]/40 lg:block"></div></div></ScrollPanel>
     {/* Breathing room between the last panel and the footer */}
     <div aria-hidden="true" className="h-16 sm:h-24" />
   </>;

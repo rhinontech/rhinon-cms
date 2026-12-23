@@ -33,11 +33,19 @@ import {
   trackGenerateLead,
   getUtmParams,
 } from "@/lib/analytics-events";
+import type { LeadContext } from "@/lib/leadForms";
+import type { SchedulerPrefill } from "@/components/lead/LeadForm";
 
 interface SchedulerCoreProps {
   /** Present when embedded in the SchedulerModal overlay — makes the success screen's button close the modal instead of linking home. */
   onClose?: () => void;
   headingLevel?: "h1" | "h2" | "h3";
+  /** The button that opened the scheduler and what the visitor was looking at; sent with the booking. */
+  context?: LeadContext;
+  /** Details already given in a lead form, so they aren't typed twice. */
+  prefill?: SchedulerPrefill;
+  /** Page the scheduler was opened on. */
+  page?: string;
 }
 
 /** Slots arrive as UTC instants; render them in whichever zone the visitor is in. */
@@ -52,6 +60,9 @@ const slotLabel = (iso: string, timezone: string, is24h: boolean) =>
 export default function SchedulerCore({
   onClose,
   headingLevel = "h3",
+  context,
+  prefill,
+  page,
 }: SchedulerCoreProps) {
   const Heading = headingLevel;
   const [step, setStep] = useState(1); // 1: Date & Time, 2: Form, 3: Success
@@ -63,16 +74,16 @@ export default function SchedulerCore({
   const [slotsError, setSlotsError] = useState<string | null>(null);
   const [is24h, setIs24h] = useState(false);
   const [timezone, setTimezone] = useState("Asia/Kolkata");
-  const [countryCode, setCountryCode] = useState("+91");
+  const [countryCode, setCountryCode] = useState(prefill?.countryCode || "+91");
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [meetLink, setMeetLink] = useState<string | null>(null);
   const [booked, setBooked] = useState(true);
 
   const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    phone: "",
+    name: prefill?.name ?? "",
+    email: prefill?.email ?? "",
+    phone: prefill?.phone ?? "",
     website: "",
     buildTarget: "",
     budgetRange: "",
@@ -216,6 +227,16 @@ export default function SchedulerCore({
         utmTerm: utms.utmTerm,
         utmContent: utms.utmContent,
         referrer: utms.referrer,
+        // Which button opened the scheduler, so the booking arrives tagged in the CRM.
+        ...(context
+          ? {
+              form: "scheduler",
+              cta: context.cta,
+              ctaLabel: context.ctaLabel,
+              page: page ?? window.location.pathname,
+              interest: context.interest,
+            }
+          : {}),
       });
 
       setMeetLink(result.booking.meetLink);
@@ -224,7 +245,7 @@ export default function SchedulerCore({
 
       trackGenerateLead({
         lead_type: "call_booked",
-        source: utms.utmSource || utms.landingPath || "schedule-call",
+        source: context?.cta || utms.utmSource || utms.landingPath || "schedule-call",
         category: formData.buildTarget || "discovery_call",
       });
     } catch (err: unknown) {
@@ -310,6 +331,12 @@ export default function SchedulerCore({
           <p className="text-white/75 text-sm leading-relaxed mb-6">
             Walk through your product roadmap, AI integrations, or MVP build with a senior engineer and get a practical scope.
           </p>
+          {context?.interest && (
+            <p className="-mt-2 mb-6 flex items-baseline gap-2 rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-xs text-white/85">
+              <span className="font-label text-[10px] uppercase tracking-[0.14em] text-[#8FB3FF] shrink-0">About</span>
+              <span>{context.interest}</span>
+            </p>
+          )}
 
           <div className="space-y-3.5 pt-6 border-t border-white/10">
             {selectedDate && selectedSlot && (

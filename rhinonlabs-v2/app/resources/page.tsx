@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { LeadTrigger } from '@/components/lead/LeadTrigger';
 import { ArrowRight, Calculator, FileText, Wrench } from 'lucide-react';
 import { EyebrowPill } from '@/components/ui/eyebrow-pill';
 import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
@@ -411,13 +412,13 @@ export default async function ResourcesPage() {
             Book a 30-minute discovery call and get a clear architecture plan and sprint estimate.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule cta="resources.final"
               className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
-            </Link>
+            </LeadTrigger>
           </div>
         </div>
       </ScrollPanel>

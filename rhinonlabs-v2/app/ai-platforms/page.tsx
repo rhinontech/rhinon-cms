@@ -12,6 +12,8 @@ import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import { PANEL_CONTAINER, ScrollPanel } from "@/components/motion/ScrollPanel";
 import { COMPANY } from "@/lib/site";
+import { LeadLink } from "@/components/lead/LeadLink";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 
 export const metadata = {
   title: "AI Platforms & Integration Services | Rhinon Labs",
@@ -52,12 +54,13 @@ export default function AiPlatformPage() {
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              cta="hub.ai-platforms.hero"
+              interest="AI platform integration"
               className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
             >
               Get My AI Platform Plan
-            </Link>
+            </LeadTrigger>
             <a
               href="#models-clouds"
               className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
@@ -214,13 +217,15 @@ export default function AiPlatformPage() {
                 <p className="mt-2 text-sm leading-relaxed text-[#1F2937]">{job.description}</p>
                 <div className="mt-4 flex flex-wrap gap-4">
                   {job.links.map((link) => (
-                    <Link
+                    <LeadLink
                       key={link.label}
                       href={link.href}
+                      cta={`hub.ai-platforms.job.${job.eyebrow.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                      interest={job.title}
                       className="text-xs font-semibold text-[#002C70] hover:underline"
                     >
                       {link.label}
-                    </Link>
+                    </LeadLink>
                   ))}
                 </div>
               </div>
@@ -249,6 +254,7 @@ export default function AiPlatformPage() {
               description="We benchmark candidates on a sample of your real workflow so you see accuracy, latency, and cost before committing."
               ctaLabel="Book a Model Test"
               ctaHref="/schedule-call"
+              lead={{ cta: "hub.ai-platforms.model-test", title: "Book a model test", interest: "Comparing models on a sample of our workflow" }}
             />
           </div>
         </section>
@@ -274,6 +280,7 @@ export default function AiPlatformPage() {
               description="We map your sources and build the pipelines first so every AI response reads clean, permissioned data."
               ctaLabel="Discuss Your Stack"
               ctaHref="/contact-us"
+              lead={{ cta: "hub.ai-platforms.data-stack", interest: "Data and vector platforms" }}
             />
           </div>
         </section>
@@ -299,6 +306,7 @@ export default function AiPlatformPage() {
               description="Share your stack and our engineering team will reply within 12 hours with a practical integration plan."
               ctaLabel="Ask About My Stack"
               ctaHref="/contact-us"
+              lead={{ cta: "hub.ai-platforms.other-tool", form: "question", title: "Ask about your tool stack", interest: "A tool not listed here" }}
             />
           </div>
         </section>
@@ -316,13 +324,15 @@ export default function AiPlatformPage() {
             engineers.
           </p>
           <div className="pt-2">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule
+              cta="hub.ai-platforms.final"
+              interest="AI platform integration"
               className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF1FF]"
             >
               <span>Book a Free Discovery Call</span>
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
-            </Link>
+            </LeadTrigger>
           </div>
         </div>
       </ScrollPanel>

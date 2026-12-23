@@ -7,17 +7,14 @@ import Link from 'next/link';
 import { IMPACT_TICKER } from '../data/rhinonData';
 import { CloudPartners } from './CloudPartners';
 import { HeroProductShowcase } from './HeroProductShowcase';
-
-interface HeroShowcaseProps {
-  onNavigateContact: (presetTopic?: string) => void;
-  onOpenScheduler?: () => void;
-}
+import { useLeadCapture } from './lead/LeadCaptureProvider';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 /** Line set in rhinonlabs' italic serif accent (blue gradient). */
 const ACCENT_LINE = 1;
 
-export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: HeroShowcaseProps & { heading: string }) {
+export function HeroShowcase({ heading }: { heading: string }) {
+  const { openLead } = useLeadCapture();
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroProgress } = useScroll({
     target: heroRef,
@@ -103,7 +100,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
             >
               <button
                 type="button"
-                onClick={() => (onOpenScheduler ? onOpenScheduler() : onNavigateContact())}
+                onClick={() => openLead('project', { cta: 'home.hero.next-step', ctaLabel: 'Explore your next step' })}
                 className="group bg-[#002C70] hover:bg-[#001F52] text-white font-semibold px-5 py-3 sm:pl-7 sm:pr-10 sm:py-4 rounded-full text-sm sm:text-base transition-all duration-300 hover:shadow-[0_12px_30px_-10px_rgba(28,43,255,0.6)] inline-flex items-center gap-2 cursor-pointer"
               >
                 <span>Explore your next step</span>
