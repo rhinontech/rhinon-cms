@@ -612,7 +612,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
       <section className="relative overflow-hidden bg-[#EEF8FF] border-b border-[#E3E8F2] px-5 py-24 sm:py-32 text-[#0B0F19]">
         <HeroBackdrop seed={s.slug} palette={themeFor(s.category)} family={s.category} image={s.hero.image || undefined} />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-8xl">
           <div className="grid gap-10 items-center">
             <div className="max-w-2xl">
               <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#002C70]">
@@ -659,7 +659,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
 
       {items(s.proof).length > 0 && (
         <div className="border-b border-[#E3E8F2] bg-white/85 backdrop-blur-md px-5 py-8">
-          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
+          <div className="mx-auto grid max-w-8xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
             {items(s.proof).map((x) => (
               <div key={x.name}>
                 <div className="text-sm text-[#0B0F19]">{x.name}</div>
@@ -680,7 +680,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             className={`relative overflow-hidden scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : sectionTint(i / 2)}`}
           >
             <SectionDoodles seed={`${s.slug}-${x.key}`} palette={themeFor(s.category)} dark={d} />
-            <div className="relative mx-auto max-w-7xl">
+            <div className="relative mx-auto max-w-8xl">
               {x.eyebrow && (
                 <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}
@@ -701,7 +701,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
 
       {badges.length > 0 && (
         <div className="bg-[#0B0F19] border-t border-[#1F2A44] px-5 py-7">
-          <div className="mx-auto flex max-w-7xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
+          <div className="mx-auto flex max-w-8xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
             {badges.map((b, i) => (
               <span key={b} className="inline-flex items-center gap-2">
                 {i > 0 && <span aria-hidden="true" className="text-[#2A3555]">·</span>}

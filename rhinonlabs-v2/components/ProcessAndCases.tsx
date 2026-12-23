@@ -88,7 +88,7 @@ export function ProcessAndCases({
 
   return (
     <>
-      <section id="process" className="max-w-7xl mx-auto px-5 sm:px-8 py-20 sm:py-28">
+      <section id="process" className="max-w-8xl box-content mx-auto px-5 sm:px-8 py-20 sm:py-28">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
           {/* Pinned intro — holds while the steps scroll past (ClickUp's sticky frame) */}
           <div className="lg:col-span-5">

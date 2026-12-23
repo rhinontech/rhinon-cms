@@ -37,7 +37,7 @@ export function CaseStudies({ slugs, items }: CaseStudiesProps = {}) {
 
     return (
         <section id="case-studies" className="py-24 relative overflow-hidden">
-            <div className="max-w-[1200px] mx-auto px-6 relative z-10 flex flex-col items-center">
+            <div className="max-w-8xl box-content mx-auto px-6 relative z-10 flex flex-col items-center">
 
                 {/* Header Section */}
                 <div className="flex flex-col items-center text-center mb-16">
@@ -119,7 +119,7 @@ export function CaseStudies({ slugs, items }: CaseStudiesProps = {}) {
 
             {/* Background Glows */}
             <div
-                className="absolute bottom-0 left-0 right-0 mx-auto w-full max-w-[1200px] h-[4px]"
+                className="absolute bottom-0 left-0 right-0 mx-auto w-full max-w-8xl h-[4px]"
                 style={{
                     background: 'radial-gradient(50% 50% at 50% 50%, rgba(216, 231, 242, 0.07) 0%, rgba(216, 231, 242, 0) 100%)'
                 }}

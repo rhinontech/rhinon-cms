@@ -65,7 +65,7 @@ export function RhinonFaqPage({ categories, brief }: RhinonFaqPageProps) {
 
   return (
     <>
-    <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16">
+    <main className="mx-auto max-w-8xl box-content px-5 py-12 sm:px-8 sm:py-16">
       {/* Hero */}
       <header className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
         <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">

@@ -88,7 +88,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
   return (
     <div className="landing-polish bg-white text-[#0B0F19]">
       {/* Hero Section */}
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-10 text-center">
+      <section className="max-w-8xl box-content mx-auto px-5 sm:px-8 pt-14 sm:pt-20 pb-10 text-center">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -122,7 +122,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
       </section>
 
       {/* Main Content Grid */}
-      <section className="max-w-7xl mx-auto px-5 sm:px-8 pb-20">
+      <section className="max-w-8xl box-content mx-auto px-5 sm:px-8 pb-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Contact Cards */}
           <div className="lg:col-span-5 flex flex-col gap-6">
@@ -185,7 +185,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                   href="https://x.com/rhinonlabs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="RhinonLabs on X"
+                  aria-label="Rhinon Labs on X"
                   className="w-10 h-10 rounded-full bg-[#F2F5FC] border border-gray-200 hover:border-[#002C70] text-[#0B0F19] hover:text-[#002C70] flex items-center justify-center transition-colors"
                 >
                   <CustomXIcon />
@@ -194,7 +194,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                   href="https://www.instagram.com/rhinonlabs/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="RhinonLabs on Instagram"
+                  aria-label="Rhinon Labs on Instagram"
                   className="w-10 h-10 rounded-full bg-[#F2F5FC] border border-gray-200 hover:border-[#002C70] text-[#0B0F19] hover:text-[#002C70] flex items-center justify-center transition-colors"
                 >
                   <Instagram className="w-5 h-5" />
@@ -203,7 +203,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
                   href="https://www.linkedin.com/company/rhinon-labs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="RhinonLabs on LinkedIn"
+                  aria-label="Rhinon Labs on LinkedIn"
                   className="w-10 h-10 rounded-full bg-[#F2F5FC] border border-gray-200 hover:border-[#002C70] text-[#0B0F19] hover:text-[#002C70] flex items-center justify-center transition-colors"
                 >
                   <Linkedin className="w-5 h-5" />

@@ -77,7 +77,7 @@ export default function AboutPage() {
 
       {/* Hero */}
       <section className="pt-14 sm:pt-20 pb-16 px-5 sm:px-8">
-        <div className="max-w-7xl mx-auto text-center space-y-6">
+        <div className="max-w-8xl mx-auto text-center space-y-6">
           <EyebrowPill>About Rhinon Labs</EyebrowPill>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-[-0.04em] leading-[1.05] text-[#0B0F19] max-w-3xl mx-auto">
@@ -109,7 +109,7 @@ export default function AboutPage() {
 
       {/* Story & Mission Bento */}
       <section className="py-12 px-5 sm:px-8">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="max-w-8xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="rounded-3xl brand-card-glow border border-gray-200/80 p-8 sm:p-10 space-y-4">
             <div className="inline-flex items-center gap-2 font-label text-xs font-semibold uppercase tracking-[0.16em] text-[#002C70]">
               <Sparkles className="w-3.5 h-3.5" />
@@ -142,7 +142,7 @@ export default function AboutPage() {
 
       {/* What We Do & How We Work */}
       <section className="py-16 sm:py-20 px-5 sm:px-8 bg-[#F2F5FC]/70 border-y border-gray-200/70">
-        <div className="max-w-7xl mx-auto space-y-10">
+        <div className="max-w-8xl mx-auto space-y-10">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="space-y-3">
               <EyebrowPill>How We Operate</EyebrowPill>
@@ -194,7 +194,7 @@ export default function AboutPage() {
 
       {/* What We Build */}
       <section className="py-16 sm:py-20 px-5 sm:px-8">
-        <div className="max-w-7xl mx-auto space-y-10">
+        <div className="max-w-8xl mx-auto space-y-10">
           <div className="space-y-3">
             <EyebrowPill>Core Capabilities</EyebrowPill>
             <ScrollRevealText
@@ -244,7 +244,7 @@ export default function AboutPage() {
 
       {/* Founder Spotlight (Sleek Dark Contrast Card) */}
       <section className="py-10 px-5 sm:px-8">
-        <div className="max-w-7xl mx-auto space-y-8">
+        <div className="max-w-8xl mx-auto space-y-8">
           <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#0B0F19] p-8 sm:p-12 text-white shadow-[0_28px_70px_-36px_rgba(11,15,25,0.65)]">
             <div
               aria-hidden="true"
@@ -385,6 +385,8 @@ export default function AboutPage() {
           </div>
         </div>
       </ScrollPanel>
+      {/* Breathing room between the CTA panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </div>
   );
 }

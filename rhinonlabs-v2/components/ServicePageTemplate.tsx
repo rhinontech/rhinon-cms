@@ -380,7 +380,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
       <section className="relative overflow-hidden bg-[#EEF8FF] text-[#0B0F19] border-b border-[#E3E8F2]">
         <HeroBackdrop seed={s.slug} palette={themeFor("services")} family={s.category === "ai-ml" ? "ai-ml" : "services"} image={s.hero.image || undefined} />
 
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 sm:py-32 relative z-10">
+        <div className="max-w-8xl box-content mx-auto px-5 sm:px-8 py-24 sm:py-32 relative z-10">
           <div className="max-w-2xl space-y-6">
             <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#002C70]">
               Services · {s.nav}
@@ -428,7 +428,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
             }`}
           >
             <SectionDoodles seed={`${s.slug}-${sec.key}`} palette={themeFor("services")} dark={isDark} />
-            <div className="relative max-w-7xl mx-auto px-5 sm:px-8 space-y-8 sm:space-y-10">
+            <div className="relative max-w-8xl box-content mx-auto px-5 sm:px-8 space-y-8 sm:space-y-10">
               <div className="space-y-2.5 max-w-2xl">
                 {sec.eyebrow && (
                   <span
@@ -455,7 +455,7 @@ export default function ServicePageTemplate({ s, shared }: { s: ServicePageData;
       {/* Offices & Direct Contact */}
       {has(shared.offices) && (
         <section className="py-14 bg-[#F2F5FC]/80 backdrop-blur-xs border-t border-[#E3E8F2] text-[#0B0F19]">
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="max-w-8xl box-content mx-auto px-5 sm:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
             {shared.offices.map((office) => (
               <TemplateSpotlightCard key={office.city} className="p-6">
                 <div className="space-y-1.5">

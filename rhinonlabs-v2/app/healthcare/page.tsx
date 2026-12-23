@@ -11,7 +11,7 @@ import { PANEL_CONTAINER, ScrollPanel } from '@/components/motion/ScrollPanel';
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: 'Healthcare Software Development for HealthTech Companies | RhinonLabs',
+  title: 'Healthcare Software Development for HealthTech Companies | Rhinon Labs',
   description:
     'Product engineering for HealthTech companies: FHIR and EHR integrations, healthcare SaaS features, revenue-cycle workflows and AI with human review.',
   alternates: { canonical: '/healthcare' },
@@ -103,7 +103,7 @@ export default async function HealthcareLandingPage() {
       {/* Hero */}
       <section className="relative isolate px-5 pb-14 pt-16 sm:pb-20 sm:pt-24">
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_70%_10%,rgba(45,212,191,0.16),transparent_45%),radial-gradient(ellipse_at_20%_0%,rgba(91,123,255,0.14),transparent_40%),linear-gradient(180deg,#F7F9FF,white_80%)]" />
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-8xl">
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#DDE4FF] bg-white/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
@@ -139,7 +139,7 @@ export default async function HealthcareLandingPage() {
 
       {/* Problems */}
       <section className="bg-[#F5F7FC] px-5 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-8xl">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">The challenge</p>
             <ScrollRevealText as="h2" text="Selling software into healthcare is an engineering problem." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
@@ -162,7 +162,7 @@ export default async function HealthcareLandingPage() {
 
       {/* Capabilities */}
       <section id="capabilities" className="scroll-mt-24 px-5 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-8xl">
           <div className="mb-11 max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">What we help build</p>
             <ScrollRevealText as="h2" text="Product engineering across the healthcare stack." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
@@ -182,7 +182,7 @@ export default async function HealthcareLandingPage() {
 
       {/* Interoperability */}
       <section className="bg-[#0B0F19] px-5 py-16 text-white sm:py-24">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-8xl gap-10 lg:grid-cols-2">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#8FA6FF]">Interoperability</p>
             <ScrollRevealText as="h2" text="Connected by standards, not by spreadsheets." className="mt-3 font-display text-3xl font-bold sm:text-5xl" />
@@ -203,7 +203,7 @@ export default async function HealthcareLandingPage() {
 
       {/* AI */}
       <section className="px-5 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-8xl">
           <div className="grid items-center gap-10 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">Healthcare AI</p>
@@ -227,7 +227,7 @@ export default async function HealthcareLandingPage() {
 
       {/* How we work */}
       <section className="bg-[#F5F7FC] px-5 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-8xl">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">How we work</p>
             <ScrollRevealText as="h2" text="Start small, prove the hard part first." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
@@ -250,7 +250,7 @@ export default async function HealthcareLandingPage() {
       {/* Published healthcare sub-pages */}
       {liveSolutions.length > 0 && (
         <section className="px-5 py-16 sm:py-24">
-          <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-8xl">
             <div className="mb-11 max-w-3xl">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">Healthcare solutions</p>
               <ScrollRevealText as="h2" text="Explore by product type." className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl" />
@@ -272,7 +272,7 @@ export default async function HealthcareLandingPage() {
 
       {/* Security */}
       <section className="px-5 py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl rounded-3xl border border-[#E3E8F2] bg-white p-7 sm:p-10">
+        <div className="mx-auto max-w-8xl rounded-3xl border border-[#E3E8F2] bg-white p-7 sm:p-10">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div className="max-w-3xl">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">Security and privacy</p>
@@ -290,7 +290,7 @@ export default async function HealthcareLandingPage() {
 
       {/* FAQ */}
       <section className="px-5 pb-16 sm:pb-24">
-        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
+        <div className="mx-auto grid max-w-8xl gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">FAQ</p>
             <ScrollRevealText as="h2" text="Questions about healthcare software." className="mt-3 font-display text-3xl font-bold sm:text-5xl" />
@@ -333,6 +333,8 @@ export default async function HealthcareLandingPage() {
           <ConversationDoodle className="pointer-events-none absolute bottom-0 right-10 hidden w-64 lg:block xl:w-72" />
         </div>
       </ScrollPanel>
+      {/* Breathing room between the last panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </main>
   );
 }

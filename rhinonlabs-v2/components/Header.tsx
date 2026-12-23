@@ -107,25 +107,25 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
           : 'bg-white/90 backdrop-blur-md border-b border-gray-100'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
+      <div className="max-w-8xl box-content mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-6">
         <div className="flex items-center gap-8">
           <Link
             href="/"
-            aria-label="RhinonLabs Home"
+            aria-label="Rhinon Labs Home"
             className="flex items-center shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0F19] rounded-md"
           >
             <ResilientImage
               src={STITCH_IMAGES.logoDark}
-              alt="RhinonLabs Logo"
+              alt="Rhinon Labs Logo"
               className="h-7 sm:h-15 w-auto object-contain"
-              fallbackTitle="RhinonLabs"
+              fallbackTitle="Rhinon Labs"
               fallbackSubtitle=""
             />
           </Link>
 
           <nav
             aria-label="Primary Navigation"
-            className="hidden lg:flex items-center gap-0.5 xl:gap-1 text-xs xl:text-sm font-medium text-[#0B0F19]"
+            className="hidden lg:flex items-center gap-0.5 xl:gap-1 text-base xl:text-lg font-semibold text-[#0B0F19]"
           >
             {leadingMenus.map((menu) => {
               const isOpen = activeMenu === menu.id;
@@ -138,7 +138,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                   aria-expanded={isOpen}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                     isOpen
-                      ? 'bg-[#F2F5FC] text-[#002C70] font-semibold'
+                      ? 'bg-[#F2F5FC] text-[#002C70] font-bold'
                       : 'text-[#0B0F19] hover:text-[#002C70] hover:bg-gray-50'
                   }`}
                 >
@@ -164,7 +164,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
                   aria-expanded={isOpen}
                   className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap ${
                     isOpen
-                      ? 'bg-[#F2F5FC] text-[#002C70] font-semibold'
+                      ? 'bg-[#F2F5FC] text-[#002C70] font-bold'
                       : 'text-[#0B0F19] hover:text-[#002C70] hover:bg-gray-50'
                   }`}
                 >
@@ -216,7 +216,7 @@ export function Header({ menus = MEGA_MENUS, onNavigateContact, onOpenScheduler 
             onMouseEnter={() => handleMouseEnter(currentMenu.id)}
             className="hidden lg:block absolute left-0 right-0 top-full bg-white border-b border-gray-200 shadow-2xl z-40"
           >
-            <div className="max-w-7xl mx-auto px-8 py-8">
+            <div className="max-w-8xl box-content mx-auto px-8 py-8">
               {/* Header Row */}
               <div className="flex items-center justify-between pb-5 mb-6 border-b border-gray-100">
                 <div className="flex items-baseline gap-3">

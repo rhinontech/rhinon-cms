@@ -262,7 +262,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
       <section className="relative overflow-hidden bg-[#EEF8FF] border-b border-[#E3E8F2] px-5 py-24 sm:py-32 text-[#0B0F19]">
         <HeroBackdrop seed={s.slug} palette={themeFor("industries")} family="industries" image={s.hero.image || undefined} />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-8xl">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#002C70]">
               Home · Industries · {s.nav}
@@ -304,7 +304,7 @@ export default function IndustryPageTemplate({ s, shared }: { s: IndustryPageDat
             className={`relative overflow-hidden scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : sectionTint(i / 2)}`}
           >
             <SectionDoodles seed={`${s.slug}-${x.key}`} palette={themeFor("industries")} dark={d} />
-            <div className="relative mx-auto max-w-7xl">
+            <div className="relative mx-auto max-w-8xl">
               {x.eyebrow && (
                 <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}

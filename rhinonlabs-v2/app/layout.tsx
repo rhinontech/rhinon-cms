@@ -5,11 +5,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rhinonlabs.com"),
-  title: "RhinonLabs — AI-Native Product Engineering Company",
+  title: "Rhinon Labs — AI-Native Product Engineering Company",
   description:
     "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and growing businesses in the US, UK, UAE and India.",
   openGraph: {
-    title: "RhinonLabs — AI-Native Product Engineering Company",
+    title: "Rhinon Labs — AI-Native Product Engineering Company",
     description:
       "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and growing businesses in the US, UK, UAE and India.",
     type: "website",

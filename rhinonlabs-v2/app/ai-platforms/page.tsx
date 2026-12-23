@@ -22,7 +22,7 @@ export const metadata = {
 export default function AiPlatformPage() {
   return (
     <>
-      <main className="mx-auto max-w-7xl space-y-20 px-5 py-12 sm:px-8 sm:py-16">
+      <main className="mx-auto max-w-8xl box-content space-y-20 px-5 py-12 sm:px-8 sm:py-16">
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-xs sm:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
@@ -326,6 +326,8 @@ export default function AiPlatformPage() {
           </div>
         </div>
       </ScrollPanel>
+      {/* Breathing room between the last panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </>
   );
 }

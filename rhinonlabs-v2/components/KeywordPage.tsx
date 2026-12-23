@@ -23,7 +23,7 @@ export function KeywordPage({ path, children, links }: {
   return (
     <main>
       <section className="bg-[#F5F7FC] px-5 pb-12 pt-20 sm:px-8 sm:pb-16 sm:pt-24">
-        <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-8xl">
           <ScrollRevealText as="h1" text={pages[path].heading} className="max-w-4xl font-display text-4xl font-extrabold tracking-tight sm:text-6xl" />
           {links?.length ? (
             <ul className="mt-8 flex flex-wrap gap-3">

@@ -68,7 +68,7 @@ export default function EmployeeOnboardingChecklistPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(toolSchema) }} />
 
-      <main className="mx-auto max-w-7xl space-y-12 px-4 py-12 sm:space-y-16 sm:px-6 sm:py-16 lg:px-8">
+      <main className="mx-auto max-w-8xl box-content space-y-12 px-4 py-12 sm:space-y-16 sm:px-6 sm:py-16 lg:px-8">
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
             <Link href="/" className="transition-colors hover:text-[#002C70]">
@@ -141,6 +141,8 @@ export default function EmployeeOnboardingChecklistPage() {
           </div>
         </div>
       </ScrollPanel>
+      {/* Breathing room between the last panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </div>
   );
 }

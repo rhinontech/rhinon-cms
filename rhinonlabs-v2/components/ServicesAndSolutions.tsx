@@ -134,7 +134,7 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
   return (
     <>
       {/* Core Capabilities — 2x2 Bento Grid matching MetaMask Section 2 */}
-      <section id="services" className="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
+      <section id="services" className="max-w-8xl box-content mx-auto px-5 sm:px-8 py-14 sm:py-20">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -269,11 +269,11 @@ export function ServicesAndSolutions({ onNavigateContact, onOpenScheduler }: Ser
         </div>
       </section>
 
-      {/* Why RhinonLabs — 4-Column Pillar Strip */}
-      <section id="why-us" className="max-w-7xl mx-auto px-5 sm:px-8 py-12">
+      {/* Why Rhinon Labs — 4-Column Pillar Strip */}
+      <section id="why-us" className="max-w-8xl box-content mx-auto px-5 sm:px-8 py-12">
         <div className="max-w-2xl mb-8 space-y-3">
           <span className="font-label text-xs uppercase tracking-[0.14em] text-[#002C70]">
-            Why RhinonLabs
+            Why Rhinon Labs
           </span>
           <ScrollRevealText
             text="Engineering that ships in weeks, not quarters"

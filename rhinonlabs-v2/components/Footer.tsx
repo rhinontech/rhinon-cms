@@ -29,14 +29,14 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
   return (
     <>
       <footer data-nav-theme="dark" className="relative z-10 bg-[#0B0F19] text-white pt-14 pb-10 border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
+        <div className="max-w-8xl box-content mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
             <div className="md:col-span-4 flex flex-col gap-3">
               <ResilientImage
                 src={STITCH_IMAGES.logoLight}
-                alt="RhinonLabs Logo"
+                alt="Rhinon Labs Logo"
                 className="h-8 sm:h-9 w-auto object-contain self-start"
-                fallbackTitle="RhinonLabs"
+                fallbackTitle="Rhinon Labs"
                 fallbackSubtitle=""
                 darkFallback
               />
@@ -100,7 +100,7 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Company</span>
               <Link href="/about" className="hover:text-white">
-                About RhinonLabs
+                About Rhinon Labs
               </Link>
               <Link href="/company/careers" className="hover:text-white">
                 Careers
@@ -152,7 +152,7 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
           </div>
 
           <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#7D8DA8]">
-            <span>© 2026 RhinonLabs. All rights reserved.</span>
+            <span>© 2026 Rhinon Labs. All rights reserved.</span>
             <div className="flex flex-wrap items-center gap-4">
               <Link href="/services" className="hover:text-white">
                 All Services

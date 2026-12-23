@@ -73,7 +73,7 @@ export function ServiceStats() {
 
   return (
     <section aria-label="Rhinon Labs in numbers" className="border-b border-[#E3E8F2] bg-white">
-      <div className="mx-auto max-w-7xl px-5 py-8 sm:px-4 sm:py-12 lg:px-8">
+      <div className="mx-auto max-w-8xl box-content px-5 py-8 sm:px-4 sm:py-12 lg:px-8">
         <dl className="sm:grid sm:grid-cols-3 sm:divide-x sm:divide-[#E3E8F2]">
           <div className="sm:hidden">
             <div className="relative min-h-32 overflow-hidden">

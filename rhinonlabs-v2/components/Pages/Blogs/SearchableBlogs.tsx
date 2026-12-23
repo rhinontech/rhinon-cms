@@ -161,7 +161,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
 
         {/* Recent Articles Section (Only visible when no search query is active) */}
         {!searchQuery && recentBlogs.length > 0 && (
-          <div className="w-full max-w-7xl mx-auto px-6 mb-20 relative z-10">
+          <div className="w-full max-w-[calc(87.5rem+3rem)] mx-auto px-6 mb-20 relative z-10">
             <ScrollRevealText
               as="h2"
               text="Recent Articles"
@@ -236,7 +236,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
         )}
 
         {/* All Articles Section */}
-        <div id="all-articles-section" className="w-full max-w-7xl mx-auto px-6 relative z-10 scroll-mt-32">
+        <div id="all-articles-section" className="w-full max-w-[calc(87.5rem+3rem)] mx-auto px-6 relative z-10 scroll-mt-32">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-8 border-b border-gray-200 pb-6">
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19]">
               {searchQuery ? `Search Results (${filteredAll.length})` : "All Articles"}
@@ -361,7 +361,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
 
       {/* Decorative Bottom Glow Elements matching the overall website design */}
       <div
-        className="absolute bottom-0 left-0 right-0 mx-auto w-full max-w-7xl h-[4px] pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 mx-auto w-full max-w-8xl h-[4px] pointer-events-none"
         style={{
           background: "radial-gradient(50% 50% at 50% 50%, rgba(216, 231, 242, 0.07) 0%, rgba(216, 231, 242, 0) 100%)",
         }}

@@ -58,7 +58,7 @@ export function LabsAndIndustries({
 
   return (
     <>
-      {/* RhinonLabs Labs — narrow card → full-bleed; inside, scroll steps through the products
+      {/* Rhinon Labs products — narrow card → full-bleed; inside, scroll steps through the products
           while the showcase stays pinned (ClickUp-style). */}
       <ScrollPanel id="labs" tone="dark">
         <div className={`${PANEL_CONTAINER} pt-24 sm:pt-36 lg:pt-44 lg:min-h-[640px] grid grid-cols-1 lg:grid-cols-[40%_55%] lg:gap-[5%] content-start items-center`}>
@@ -99,7 +99,7 @@ export function LabsAndIndustries({
         >
           <div className={PANEL_CONTAINER}>
             <div className="mb-6 lg:mb-8 flex items-center justify-between gap-4 font-label text-xs uppercase tracking-[0.14em] text-[#7D8DA8]">
-              <span>Built and operated by RhinonLabs</span>
+              <span>Built and operated by Rhinon Labs</span>
               <span className="tabular-nums">
                 <span className="text-white">{pad2(labTabs.index + 1)}</span> /{' '}
                 {pad2(LABS_PRODUCTS.length)}
@@ -117,7 +117,7 @@ export function LabsAndIndustries({
                   index={labTabs.index}
                   progress={labTabs.progress}
                   onSelect={labTabs.select}
-                  ariaLabel="RhinonLabs Labs Products"
+                  ariaLabel="Rhinon Labs products"
                   prompt="Delegate any task..."
                   layoutId="labsTabSurface"
                 />
@@ -265,7 +265,7 @@ export function LabsAndIndustries({
       </ScrollPanel>
 
       {/* Industries Section */}
-      <section id="industries" className="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
+      <section id="industries" className="max-w-8xl box-content mx-auto px-5 sm:px-8 py-14 sm:py-20">
         <div className="flex flex-col gap-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-3xl space-y-3">
@@ -397,7 +397,7 @@ export function LabsAndIndustries({
       {/* Client Voices: hidden until there are real, client-approved quotes. */}
       {TESTIMONIALS.length > 0 && (
         <section id="voices" className="bg-[#F2F5FC] py-14 sm:py-20 border-y border-gray-200/70">
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
+          <div className="max-w-8xl box-content mx-auto px-5 sm:px-8 flex flex-col gap-10">
             <div className="max-w-3xl space-y-2">
               <span className="font-label text-xs uppercase tracking-[0.14em] text-[#002C70]">
                 Client voices

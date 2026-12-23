@@ -368,7 +368,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
           </aside>
 
           {/* Middle — scrollable article */}
-          <article className="min-w-0">
+          <article className="blog-article min-w-0">
             {/* Title + excerpt */}
             <h1 className="font-display text-3xl md:text-[2.8rem] font-bold text-[#0B0F19] leading-[1.08] tracking-tight mb-7">
               {displayTitle}

@@ -61,7 +61,7 @@ const STUDIO_PILLARS = [
 export default function TeamPage() {
   return (
     <>
-      <main className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-16">
+      <main className="mx-auto max-w-8xl box-content px-5 py-12 sm:px-8 sm:py-16">
         {/* Hero */}
         <header className="max-w-3xl">
           <EyebrowPill>Our Team</EyebrowPill>
@@ -173,6 +173,8 @@ export default function TeamPage() {
           </div>
         </div>
       </ScrollPanel>
+      {/* Breathing room between the last panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </>
   );
 }

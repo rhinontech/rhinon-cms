@@ -30,7 +30,7 @@ export function SecurityAndContact({
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
   return (
     <>
-      <section id="security" className="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-20">
+      <section id="security" className="max-w-8xl box-content mx-auto px-5 sm:px-8 py-14 sm:py-20">
         <div className="flex flex-col gap-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <motion.div
@@ -176,9 +176,9 @@ export function SecurityAndContact({
             <div className="float-y rounded-3xl overflow-hidden bg-white/85 backdrop-blur-sm p-2 shadow-2xl">
               <ResilientImage
                 src={PHOTOS.cta}
-                alt="RhinonLabs 3D AI velocity engineering visual"
+                alt="Rhinon Labs 3D AI velocity engineering visual"
                 className="w-full h-64 lg:h-72 object-cover rounded-2xl"
-                fallbackTitle="RhinonLabs Engineering"
+                fallbackTitle="Rhinon Labs Engineering"
               />
             </div>
           </motion.div>
@@ -189,7 +189,7 @@ export function SecurityAndContact({
       <section id="contact" className="bg-[#F2F5FC] py-14 sm:py-20 border-t border-gray-200/70">
         <div
           id="contact-form"
-          className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start"
+          className="max-w-8xl box-content mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start"
         >
           <div className="lg:col-span-5 flex flex-col gap-6">
             <ScrollRevealText

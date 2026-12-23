@@ -17,7 +17,7 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
 
   return (
     <section id="faqs" className="bg-white py-16 sm:py-24 border-t border-gray-100">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8">
+      <div className="max-w-8xl box-content mx-auto px-5 sm:px-8">
         {/* Section Header */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}

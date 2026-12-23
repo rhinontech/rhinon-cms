@@ -288,7 +288,7 @@ export default function SchedulerCore({
             <div className="w-10 h-10 rounded-xl bg-white border border-white/15 p-1 flex items-center justify-center overflow-hidden shrink-0">
               <img
                 src="/images/photos/RhinonLabs_Transparent.png"
-                alt="RhinonLabs"
+                alt="Rhinon Labs"
                 className="w-full h-full object-contain"
               />
             </div>
@@ -297,7 +297,7 @@ export default function SchedulerCore({
                 ORGANIZER
               </p>
               <p className="font-display text-sm font-bold text-white">
-                RhinonLabs
+                Rhinon Labs
               </p>
             </div>
           </div>
@@ -305,7 +305,7 @@ export default function SchedulerCore({
           <Heading className="font-display text-xl md:text-2xl font-extrabold tracking-[-0.02em] text-white mb-3">
             {step === 3
               ? "Call Scheduled!"
-              : "See RhinonLabs in Action"}
+              : "See Rhinon Labs in Action"}
           </Heading>
           <p className="text-white/75 text-sm leading-relaxed mb-6">
             Walk through your product roadmap, AI integrations, or MVP build with a senior engineer and get a practical scope.
@@ -785,7 +785,7 @@ export default function SchedulerCore({
                 {/* Terms and Bottom Buttons */}
                 <div className="pt-5 flex flex-col gap-4 border-t border-gray-200/80 mt-5">
                   <p className="text-xs text-[#6B7891] leading-relaxed">
-                    By proceeding, you agree to RhinonLabs&apos;{" "}
+                    By proceeding, you agree to Rhinon Labs&apos;{" "}
                     <Link
                       href="/privacy-terms"
                       className="font-semibold text-[#002C70] hover:underline"

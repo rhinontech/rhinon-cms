@@ -147,7 +147,7 @@ function Section({ id, tone, seed, family, children }: { id: string; tone: "whit
   return (
     <section id={id} className={`relative overflow-hidden scroll-mt-28 py-16 sm:py-20 ${cls}`}>
       <SectionDoodles seed={`${seed}-${id}`} palette={themeFor(family)} dark={tone === "dark"} />
-      <div className="relative mx-auto max-w-7xl px-5 sm:px-8 space-y-10">{children}</div>
+      <div className="relative mx-auto max-w-8xl box-content px-5 sm:px-8 space-y-10">{children}</div>
     </section>
   );
 }
@@ -318,8 +318,8 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
     <div className="bg-white font-body text-[#0B0F19]">
       {/* ── Hero: pastel landscape + concept collage ── */}
       <section className="relative overflow-hidden border-b border-[#E3E8F2]">
-        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} images={Array.isArray(s.hero.images) ? s.hero.images : undefined} concepts={blocks.heroConcepts} backgroundImage={bg} frame="max-w-7xl px-5 sm:px-8" />
-        <div className="relative z-10 mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24">
+        <HeroBackdrop seed={s.slug} palette={themeFor(fam)} family={fam} image={s.hero.image || undefined} images={Array.isArray(s.hero.images) ? s.hero.images : undefined} concepts={blocks.heroConcepts} backgroundImage={bg} frame="max-w-8xl px-5 sm:px-8" />
+        <div className="relative z-10 mx-auto max-w-8xl box-content px-5 py-20 sm:px-8 sm:py-24">
           <div className="max-w-xl space-y-6 lg:max-w-[46%]">
             <nav aria-label="Breadcrumb" className="text-xs text-[#1F2937]">
               <Link href="/" className="hover:text-[#002C70]">Home</Link> <span aria-hidden="true">/</span>{" "}
@@ -354,7 +354,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
       {/* ── Proof strip: real case-study numbers ── */}
       {has(proof) && (
         <section className="border-b border-[#E3E8F2] bg-white py-10">
-          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-5 sm:px-8 md:grid-cols-5">
+          <div className="mx-auto grid max-w-8xl box-content grid-cols-2 gap-4 px-5 sm:px-8 md:grid-cols-5">
             {proof.map((p) => (
               <div key={p.name + p.label} className="rounded-2xl border border-[#E3E8F2] p-5">
                 <p className="text-xs font-semibold text-[#1F2937]">{p.name}</p>
@@ -479,7 +479,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
 
       {/* ── Mid-page CTA band ── */}
       <section className="bg-white py-10">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <div className="mx-auto max-w-8xl box-content px-5 sm:px-8">
           <div className="flex flex-col gap-5 rounded-2xl bg-gradient-to-r from-[#0E1A5C] via-[#002C70] to-[#3B4BFF] p-8 text-white sm:flex-row sm:items-center sm:justify-between">
             <div className="max-w-xl space-y-2">
               <p className="font-display text-xl font-extrabold sm:text-2xl">Find out what your {s.nav.toLowerCase()} project would cost.</p>
@@ -737,7 +737,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
 
       {/* ── Final CTA + offices ── */}
       <section className="bg-[#F5F7FC] py-16">
-        <div className="mx-auto grid max-w-7xl gap-8 px-5 sm:px-8 lg:grid-cols-[1.3fr_1fr]">
+        <div className="mx-auto grid max-w-8xl box-content gap-8 px-5 sm:px-8 lg:grid-cols-[1.3fr_1fr]">
           <div className="space-y-4">
             <ScrollRevealText as="h2" text={s.finalCta?.title || `Start your ${s.nav} project.`} accentLastWord className="font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl" />
             {s.finalCta?.text && <p className="text-[15px] leading-7 text-[#1F2937]">{s.finalCta.text}</p>}

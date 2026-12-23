@@ -7,7 +7,7 @@ export default async function ContentDirectory({ category }: { category: Directo
   const pages = await fetchAllPublishedSolutions(category);
   return (
     <KeywordPage path={`/${category}`} links={[{ href: "/schedule-call", label: "Book a discovery call" }]}>
-      <section className="mx-auto max-w-7xl px-5 py-12 sm:px-8">
+      <section className="mx-auto max-w-8xl box-content px-5 py-12 sm:px-8">
         <h2 className="mb-5 font-display text-2xl font-bold">Explore {category === "hire-developers" ? "developer roles" : category === "ai-platforms" ? "AI platforms" : "technologies"}</h2>
         {pages.length ? (
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

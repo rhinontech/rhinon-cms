@@ -25,11 +25,11 @@ export function BuiltWorkShowcase() {
 
   return (
     <section id="built-work" className="overflow-hidden py-16 sm:py-20">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      <div className="mx-auto max-w-8xl box-content px-5 sm:px-8">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="max-w-5xl font-display text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0B0F19] sm:text-6xl lg:text-7xl">
-              Built by RhinonLabs,
+              Built by Rhinon Labs,
               <br className="hidden sm:block" /> running in production today
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#4B5563] sm:text-lg">
@@ -47,7 +47,7 @@ export function BuiltWorkShowcase() {
         </div>
       </div>
 
-      <div ref={trackRef} role="region" aria-label="RhinonLabs products" className="mt-8 overflow-x-auto overscroll-x-contain px-5 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-8 lg:mt-10">
+      <div ref={trackRef} role="region" aria-label="Rhinon Labs products" className="mt-6 overflow-x-auto overscroll-x-contain px-5 pt-2 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:px-8 lg:mt-8">
         <div className="mx-auto flex w-max snap-x snap-mandatory gap-5">
         {SHOWCASE_ITEMS.map((item) => {
           const isConcept = item.tag.startsWith('CONCEPT');

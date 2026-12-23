@@ -305,7 +305,7 @@ export function CaseStudyModal({
             </div>
             <div>
               <h4 className="font-headline text-title-md text-ink-primary">
-                What RhinonLabs Built
+                What Rhinon Labs Built
               </h4>
               <p className="font-body text-body-md text-ink-secondary mt-1">
                 {selectedCase.built}

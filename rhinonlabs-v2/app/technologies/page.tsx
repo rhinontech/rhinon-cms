@@ -94,7 +94,7 @@ export default async function TechnologiesPage() {
 
   return (
     <div className="min-h-screen bg-white text-[#0B0F19]">
-      <main className="mx-auto max-w-7xl space-y-16 px-4 py-12 sm:space-y-20 sm:px-6 sm:py-16 lg:px-8">
+      <main className="mx-auto max-w-8xl box-content space-y-16 px-4 py-12 sm:space-y-20 sm:px-6 sm:py-16 lg:px-8">
         {/* Hero */}
         <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
           <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
@@ -265,6 +265,8 @@ export default async function TechnologiesPage() {
           </div>
         </div>
       </ScrollPanel>
+      {/* Breathing room between the last panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </div>
   );
 }

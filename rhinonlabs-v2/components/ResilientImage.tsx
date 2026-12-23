@@ -17,7 +17,7 @@ export function ResilientImage({
   src,
   alt,
   className = '',
-  fallbackTitle = 'RhinonLabs',
+  fallbackTitle = 'Rhinon Labs',
   fallbackSubtitle = 'AI-Native Product Engineering',
   darkFallback = false,
   loading = 'eager',

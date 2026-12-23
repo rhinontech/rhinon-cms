@@ -29,7 +29,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
   return (
     <>
       {/* Hero Section */}
-      <section ref={heroRef} className="relative isolate mx-auto max-w-[1520px] overflow-hidden px-5 pt-10 pb-14 sm:px-8 sm:pt-14">
+      <section ref={heroRef} className="relative isolate mx-auto max-w-8xl box-content overflow-hidden px-5 pt-10 pb-14 sm:px-8 sm:pt-14">
         <svg aria-hidden="true" viewBox="0 0 900 760" preserveAspectRatio="none" className="pointer-events-none absolute -right-24 top-0 -z-10 h-full w-[72%] opacity-65">
           <g fill="none" stroke="#D9DFFF" strokeWidth="1">
             <ellipse cx="540" cy="380" rx="210" ry="360" />
@@ -57,7 +57,7 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
               For startups and growing businesses
             </motion.p>
 
-            <h1 className="font-display text-5xl sm:text-6xl xl:text-[4rem] font-extrabold tracking-[-0.04em] leading-[1.02] text-[#0B0F19]">
+            <h1 className="font-display text-5xl sm:text-6xl xl:text-[62px] font-extrabold tracking-[-0.04em] leading-[1.02] text-[#0B0F19]">
               {[heading, "Make room for what’s next."].map((line, lineIdx) => (
                 <span key={line} className="block">
                   {line.split(' ').map((word, i) => {
