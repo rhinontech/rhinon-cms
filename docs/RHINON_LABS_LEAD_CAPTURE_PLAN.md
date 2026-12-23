@@ -1,6 +1,6 @@
 # Rhinon Labs website: lead capture plan
 
-**Status (23 Dec 2026):** all three phases are built and tested on a local copy. Nothing is committed or deployed. The decisions and what changed from this plan are in [What was built](#what-was-built) at the end. The plan below is kept as written.
+**Status (23 Dec 2026):** all three phases are built, tested and committed to `beta`, but not deployed. The production `leads` table already accepts leads with no email. The decisions and what changed from this plan are in [What was built](#what-was-built) at the end. The plan below is kept as written.
 
 **How this was researched (23 Dec 2026):**
 - **Pages:** a headless browser opened every page of the local site, which runs the same code as `main` after the beta merge. That covered all 193 URLs in the sitemap plus 7 sample pages (blog posts, case studies and the about page): 200 pages in total.
@@ -323,6 +323,8 @@ Every enquiry is saved the moment it's sent, with the button's ID, its label, th
 
 ### Still to do
 
-1. **Approve the schema change.** `leads.email` must allow empty values before phone-only leads can be saved. Deploy the backend before the site: until then, phone-only enquiries are rejected.
+1. ~~**Approve the schema change.**~~ **Done on 23 Dec 2026, with approval.** The production `leads.email` column now accepts empty values. No existing lead changed.
+   - **How it was applied:** a startup migration in `syncDatabase` (`rhinontech/backend/src/models/index.ts`). Changing the model alone does nothing to an existing table: `sync({ alter: { drop: false } })` only adds new columns and tables, and never alters existing ones.
+   - The migration is committed. It runs only while the column still requires an email, so other databases such as beta pick it up the first time this code starts there.
 2. **Add analytics to the site.** Every button sends `cta_click`, `lead_modal_open` and `generate_lead` events, but rhinonlabs-v2 loads no analytics script, so today they go nowhere. The CRM still gets the context, because it travels with each lead.
-3. **Commit and deploy** once the above is settled.
+3. **Deploy the backend before the site.** The live backend still runs the old code, which requires an email, so phone-only enquiries are rejected until the new backend is out.

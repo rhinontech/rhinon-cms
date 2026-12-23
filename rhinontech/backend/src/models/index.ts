@@ -656,6 +656,26 @@ export async function syncDatabase(force = false) {
     console.warn("[syncDatabase] Pre-sync migration check:", preSyncErr);
   }
 
+  // Sequelize only changes existing columns when drops are allowed, so with
+  // drop: false a model switching to allowNull: true never reaches the table.
+  // leads.email went optional for website enquiries that leave only a phone.
+  try {
+    const [stillRequired] = await sequelize.query(
+      `SELECT 1 FROM information_schema.columns
+       WHERE table_schema = 'public' AND table_name = 'leads' AND column_name = 'email' AND is_nullable = 'NO'`
+    );
+    if (stillRequired.length) {
+      await sequelize.transaction(async (t) => {
+        // Give up rather than queue behind a long transaction on a live table.
+        await sequelize.query(`SET LOCAL lock_timeout = '5s'`, { transaction: t });
+        await sequelize.query(`ALTER TABLE public.leads ALTER COLUMN email DROP NOT NULL`, { transaction: t });
+      });
+      console.log("[syncDatabase] leads.email now accepts empty values");
+    }
+  } catch (err) {
+    console.warn("[syncDatabase] Could not make leads.email optional:", err);
+  }
+
   // alter: { drop: false } — adds new columns/tables but never drops constraints,
   // avoiding the SequelizeUnknownConstraintError on PostgreSQL when FK constraints
   // don't already exist and Sequelize tries to DROP them before re-adding.

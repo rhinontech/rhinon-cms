@@ -125,7 +125,8 @@ Lead.init(
     name: { type: DataTypes.STRING, allowNull: false },
     company: { type: DataTypes.STRING, allowNull: false },
     title: { type: DataTypes.STRING, allowNull: true },
-    email: { type: DataTypes.STRING, allowNull: false },
+    // Nullable: website lead forms ask for a name and phone, with email optional.
+    email: { type: DataTypes.STRING, allowNull: true },
     linkedinUrl: { type: DataTypes.STRING, allowNull: true },
     instagramUrl: { type: DataTypes.STRING, allowNull: true },
     phone: { type: DataTypes.STRING, allowNull: true },
