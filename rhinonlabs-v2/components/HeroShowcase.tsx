@@ -5,6 +5,7 @@ import { motion, useScroll, useTransform } from 'motion/react';
 import { Fragment, useRef } from 'react';
 import Link from 'next/link';
 import { IMPACT_TICKER } from '../data/rhinonData';
+import { CloudPartners } from './CloudPartners';
 import { HeroProductShowcase } from './HeroProductShowcase';
 
 interface HeroShowcaseProps {
@@ -137,6 +138,15 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
           >
             <motion.div style={{ y: frameY }}>
               <HeroProductShowcase />
+              {/* Inside the parallax frame so the logos travel with the industry tabs above them */}
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.8, delay: 0.7 }}
+                className="mt-7 sm:mt-8"
+              >
+                <CloudPartners className="lg:justify-end" />
+              </motion.div>
             </motion.div>
           </motion.div>
         </div>
