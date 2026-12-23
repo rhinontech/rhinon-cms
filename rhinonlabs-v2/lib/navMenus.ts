@@ -1,8 +1,9 @@
 import { MEGA_MENUS, type MegaMenuConfig, type NavColumn, type NavLinkItem } from "@/data/navData";
 
 import { contentPagePath } from "@/lib/contentPaths";
+import { listLabsPages, type LabsPageKind } from "@/lib/labsPages";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
+// const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
 
 /** Menus whose links come from the CMS; anything else in MEGA_MENUS stays hand-written. */
 type CmsMenuId = "services" | "solutions" | "industries";
@@ -36,19 +37,24 @@ const COLUMN_LINKS: Record<string, string> = {
 /** Column for pages with no (or an unknown) menu group, so nothing silently disappears. */
 const UNGROUPED_TITLE = "MORE";
 
+const LIST_KIND: Record<string, LabsPageKind> = { services: "service", solutions: "solution", industries: "industry" };
+
+// Menus now list the JSON pages in data/labsPages (see lib/labsPages.ts); the old backend call is kept commented out.
 async function fetchPublished(path: string, key: string): Promise<PublishedPage[]> {
-  try {
-    const res = await fetch(`${API_BASE}/content/${path}`, {
-      next: { revalidate: 60, tags: ["content", "nav-menus"] },
-    });
-    if (!res.ok) return [];
-    const data = await res.json();
-    const rows: unknown = data?.[key];
-    if (!Array.isArray(rows)) return [];
-    return rows.filter((r): r is PublishedPage => typeof r?.slug === "string" && typeof r?.nav === "string");
-  } catch {
-    return [];
-  }
+  // try {
+  //   const res = await fetch(`${API_BASE}/content/${path}`, {
+  //     next: { revalidate: 60, tags: ["content", "nav-menus"] },
+  //   });
+  //   if (!res.ok) return [];
+  //   const data = await res.json();
+  //   const rows: unknown = data?.[key];
+  //   if (!Array.isArray(rows)) return [];
+  //   return rows.filter((r): r is PublishedPage => typeof r?.slug === "string" && typeof r?.nav === "string");
+  // } catch {
+  //   return [];
+  // }
+  void key;
+  return listLabsPages(LIST_KIND[path]);
 }
 
 /**

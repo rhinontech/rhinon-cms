@@ -25,7 +25,7 @@ function TemplateProjectImage({ src, title }: { src?: string; title: string }) {
 
   return (
     <div className="grid h-full w-full place-items-center bg-gradient-to-br from-[#EEF2FF] via-white to-[#DDE5FF] px-5 text-center">
-      <span className="font-display text-lg font-bold text-[#26335C]">{title}</span>
+      <span className="font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold text-[#26335C]">{title}</span>
     </div>
   );
 }
@@ -106,7 +106,7 @@ export function TemplateProjectSlider({
         aria-label="Project examples"
       >
         {projects.map((project, index) => {
-          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#1C2BFF]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
+          const panelColors = ['bg-[#0D4F4B]', 'bg-[#3730A3]', 'bg-[#1E293B]', 'bg-[#002C70]', 'bg-[#0F766E]', 'bg-[#5B21B6]'];
           const panelBg = panelColors[index % panelColors.length];
           const card = (
             <div className={cn('flex h-[455px] flex-col overflow-hidden rounded-2xl border border-white/15 shadow-sm transition hover:-translate-y-1 hover:shadow-xl', panelBg)}>
@@ -121,8 +121,8 @@ export function TemplateProjectSlider({
                     <span className="uppercase tracking-wide">{project.category}</span>
                     {project.live && <span className="font-semibold text-emerald-300">Live</span>}
                   </div>
-                  <h3 className="mt-2 font-display text-xl font-bold leading-snug">{project.title}</h3>
-                  {project.description && <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/80">{project.description}</p>}
+                  <h3 className="mt-2 font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold leading-snug">{project.title}</h3>
+                  {project.description && <p className="mt-2 line-clamp-3 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] leading-relaxed text-white/80">{project.description}</p>}
                 </div>
                 {(project.stats.length > 0 || project.tags.length > 0) && (
                   <div className="space-y-3 border-t border-white/15 pt-3">
@@ -130,7 +130,7 @@ export function TemplateProjectSlider({
                       <div className="flex gap-6 tabular-nums">
                         {project.stats.slice(0, 2).map((stat) => (
                           <div key={stat.label}>
-                            <div className="font-display text-xl font-bold">{stat.value}</div>
+                            <div className="font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold">{stat.value}</div>
                             <div className="text-[11px] text-white/75">{stat.label}</div>
                           </div>
                         ))}
@@ -160,7 +160,7 @@ export function TemplateProjectSlider({
           aria-label="Previous project"
           disabled={lastStartIndex === 0 || activeIndex === 0}
           onClick={() => goTo(Math.max(0, activeIndex - 1))}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#002C70] disabled:cursor-not-allowed disabled:opacity-40"
         >
           <ArrowLeft size={16} />
         </button>
@@ -172,7 +172,7 @@ export function TemplateProjectSlider({
           aria-label="Next project"
           disabled={lastStartIndex === 0 || activeIndex >= lastStartIndex}
           onClick={() => goTo(Math.min(lastStartIndex, activeIndex + 1))}
-          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#1C2BFF] disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid h-10 w-10 place-items-center rounded-full border border-[#DCE2EF] bg-white text-[#0B0F19] transition hover:border-[#AAB8FF] hover:text-[#002C70] disabled:cursor-not-allowed disabled:opacity-40"
         >
           <ArrowRight size={16} />
         </button>
@@ -210,7 +210,7 @@ export function TemplateSpotlightCard({
         'group/card relative overflow-hidden rounded-2xl border transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5',
         dark
           ? 'border-[#1F2A44] bg-[#111827]/92 backdrop-blur-md hover:border-[#4F6BFF]/50 shadow-[0_18px_48px_-32px_rgba(0,0,0,0.85)]'
-          : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#1C2BFF]/35 shadow-[0_14px_38px_-28px_rgba(11,15,25,0.22)]',
+          : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#002C70]/35 shadow-[0_14px_38px_-28px_rgba(11,15,25,0.22)]',
         className,
       )}
     >
@@ -269,7 +269,7 @@ export function TemplateInteractiveSteps({
                 isSelected
                   ? dark
                     ? 'border-[#5B7BFF] bg-[#141D33] shadow-[0_14px_34px_-22px_rgba(91,123,255,0.5)]'
-                    : 'border-[#1C2BFF] bg-white shadow-[0_16px_38px_-24px_rgba(28,43,255,0.28)]'
+                    : 'border-[#002C70] bg-white shadow-[0_16px_38px_-24px_rgba(28,43,255,0.28)]'
                   : dark
                     ? 'border-[#1F2A44] bg-[#0F1626]/90 hover:border-[#3B4B72]'
                     : 'border-[#E3E8F2] bg-white/88 backdrop-blur-md hover:border-[#B9C5FF]',
@@ -283,7 +283,7 @@ export function TemplateInteractiveSteps({
                       isSelected
                         ? dark
                           ? 'text-[#8FA6FF]'
-                          : 'text-[#1C2BFF]'
+                          : 'text-[#002C70]'
                         : dark
                           ? 'text-[#7D8DA8]'
                           : 'text-[#6B7891]',
@@ -298,7 +298,7 @@ export function TemplateInteractiveSteps({
                       isSelected
                         ? dark
                           ? 'text-[#8FA6FF] translate-x-0.5 -translate-y-0.5'
-                          : 'text-[#1C2BFF] translate-x-0.5 -translate-y-0.5'
+                          : 'text-[#002C70] translate-x-0.5 -translate-y-0.5'
                         : 'opacity-30',
                     )}
                     aria-hidden="true"
@@ -306,7 +306,7 @@ export function TemplateInteractiveSteps({
                 </div>
                 <h3
                   className={cn(
-                    'font-display text-lg font-bold tracking-tight',
+                    'font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-bold tracking-tight',
                     dark ? 'text-white' : 'text-[#0B0F19]',
                   )}
                 >
@@ -314,7 +314,7 @@ export function TemplateInteractiveSteps({
                 </h3>
                 <p
                   className={cn(
-                    'text-sm leading-relaxed',
+                    'text-[15px] sm:text-base lg:text-[17px] leading-[1.75] leading-relaxed',
                     dark ? 'text-[#A3B8CC]' : 'text-[#4A5670]',
                   )}
                 >
@@ -364,7 +364,7 @@ export function TemplateFaqList({
                   ? 'border-[#5B7BFF]/60 bg-[#141D33]'
                   : 'border-[#1F2A44] bg-[#111827]/90 hover:border-[#3B4B72]'
                 : isOpen
-                  ? 'border-[#1C2BFF]/35 bg-white shadow-[0_12px_32px_-24px_rgba(28,43,255,0.28)]'
+                  ? 'border-[#002C70]/35 bg-white shadow-[0_12px_32px_-24px_rgba(28,43,255,0.28)]'
                   : 'border-[#E3E8F2] bg-white/90 backdrop-blur-md hover:border-[#B9C5FF]',
             )}
           >
@@ -376,7 +376,7 @@ export function TemplateFaqList({
             >
               <span
                 className={cn(
-                  'font-display text-base sm:text-lg font-semibold tracking-tight',
+                  'font-display text-[15px] sm:text-base lg:text-[17px] leading-[1.75] sm:text-[15px] sm:text-base lg:text-[17px] leading-[1.75] font-semibold tracking-tight',
                   dark ? 'text-white' : 'text-[#0B0F19]',
                 )}
               >
@@ -386,16 +386,16 @@ export function TemplateFaqList({
                 className={cn(
                   'w-8 h-8 rounded-full border flex items-center justify-center shrink-0 transition-colors',
                   isOpen
-                    ? 'border-[#1C2BFF] bg-[#1C2BFF] text-white'
+                    ? 'border-[#002C70] bg-[#002C70] text-white'
                     : dark
                       ? 'border-[#2A3555] text-[#A3B8CC]'
                       : 'border-[#E3E8F2] text-[#4A5670]',
                 )}
               >
                 {isOpen ? (
-                  <Minus className="w-4 h-4" aria-hidden="true" />
+                  <Minus className="w-5 h-5" aria-hidden="true" />
                 ) : (
-                  <Plus className="w-4 h-4" aria-hidden="true" />
+                  <Plus className="w-5 h-5" aria-hidden="true" />
                 )}
               </span>
             </button>
@@ -408,7 +408,7 @@ export function TemplateFaqList({
               <div className="overflow-hidden">
                 <p
                   className={cn(
-                    'px-5 sm:px-6 pb-5 pt-3 border-t text-sm sm:text-[15px] leading-relaxed',
+                    'px-5 sm:px-6 pb-5 pt-3 border-t text-[15px] sm:text-base lg:text-[17px] leading-[1.75] sm:text-[15px] sm:text-base lg:text-[17px] leading-relaxed',
                     dark
                       ? 'border-[#1F2A44] text-[#A3B8CC]'
                       : 'border-[#E3E8F2] text-[#4A5670]',

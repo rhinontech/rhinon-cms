@@ -2,6 +2,7 @@ import { sequelize } from "./database";
 import { IndustryPage, ServicePage, SolutionPage } from "../models";
 import { seedServiceDrafts } from "./seedServiceDrafts";
 import { seedLabsPages } from "./seedLabsPages";
+import { seedCaseStudies } from "./seedCaseStudies";
 
 // SEED_SAMPLE_PROOF=1 → create the development-only placeholder project/testimonial.
 const sampleProof = process.env.SEED_SAMPLE_PROOF === "1";
@@ -16,6 +17,8 @@ async function run() {
   // never overwrites a page edited in admin. limit=0 → shared settings only.
   await seedServiceDrafts(0, sampleProof);
   await seedLabsPages();
+  // Create-only: adds missing Rhinon Labs case studies as Drafts, never edits existing ones.
+  await seedCaseStudies();
   console.log(`Labs pages + shared settings seeded (sampleProof=${sampleProof})`);
   process.exit(0);
 }

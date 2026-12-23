@@ -3,6 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Lets a second dev/build run beside a running dev server without clobbering .next.
   distDir: process.env.NEXT_DIST_DIR || ".next",
+  // Service/solution/industry pages are read from these JSON files at request time (lib/labsPages.ts),
+  // so ship them with every server route.
+  outputFileTracingIncludes: {
+    "/**": ["./data/labsPages/**/*.json"],
+  },
   // Blog / case-study covers live in the public S3 bucket (content/ prefix).
   images: {
     unoptimized: true,
@@ -17,8 +22,6 @@ const nextConfig: NextConfig = {
   // Permanent redirects for renamed URLs, so links and Google's index carry over.
   async redirects() {
     return [
-      { source: "/about", destination: "/about-us", permanent: true },
-      { source: "/schedule-call", destination: "/book-a-discovery-call", permanent: true },
       { source: "/build", destination: "/services/mvp-development", permanent: true },
       {
         source: "/:path*",

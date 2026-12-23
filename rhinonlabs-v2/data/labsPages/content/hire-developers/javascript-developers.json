@@ -1,0 +1,350 @@
+{
+  "n": 179,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "javascript-developers",
+  "nav": "JavaScript Developers",
+  "menuGroup": "FRONTEND",
+  "seo": {
+    "metaTitle": "JavaScript Development Companies: What to Check | Rhinon Labs",
+    "metaDesc": "Full-stack JavaScript and TypeScript developers for Node.js, React and React Native. US and UK overlap, from $23 an hour, no minimum commitment."
+  },
+  "hero": {
+    "title": "A JavaScript Development Company for One-Language Product Teams",
+    "intro": "With JavaScript and TypeScript, one language runs your API, web app and mobile app. They can share the same data types. Rhinon Labs places developers who work across Node.js, React and React Native. They also clean up the untyped old code most products carry. Dedicated developers start at $23 an hour.",
+    "ctaLabel": "Talk Through My JS Hire",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "TypeScript by default",
+        "text": "Strict mode, shared types between API and client, and no new any without a reason in the pull request."
+      },
+      {
+        "title": "Full-stack range",
+        "text": "Express or NestJS APIs, React and Next.js frontends, React Native apps."
+      },
+      {
+        "title": "Legacy friendly",
+        "text": "jQuery, AngularJS and plain ES5 code modernized in steps, not rewritten in one go."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get a JavaScript developer who works across your API and front end. They write tests with Vitest or Jest and Playwright, and ship through your CI."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Startups that want one stack for web, API and mobile. Also SaaS teams with a Node.js and React product, and companies with an old JavaScript codebase."
+    },
+    {
+      "title": "Timeline",
+      "text": "Interviews take a few days. The developer usually merges a first change in week one. By week three they own a feature area."
+    },
+    {
+      "title": "Team",
+      "text": "Start with one full-stack developer. Add a front-end specialist, a React Native developer or QA as the product grows."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, npm packages, cloud accounts and IP."
+    },
+    {
+      "title": "Stack",
+      "text": "Node.js, TypeScript, React, Next.js, React Native and Expo, PostgreSQL, and AWS or Vercel for hosting."
+    }
+  ],
+  "overview": {
+    "title": "Hire JavaScript Developers Who Work Front to Back",
+    "paragraphs": [
+      "Most JavaScript developers say they are full-stack. In practice, many are strong on React and shaky on database queries, or the reverse. We test both sides: a Node.js API with a real schema and transactions, and a React screen with forms, loading states and errors. You get someone who can take a feature from migration to UI without a handoff.",
+      "The javascript developers hiring process with us is short. You tell us the stack and the work, we shortlist engineers we have already tested, you interview them, and they start on a real ticket. There is no minimum term, so if your needs change you can scale hours down or stop with notice.",
+      "We work mostly with B2B SaaS, construction software and HealthTech SaaS products. Typical work is customer portals, admin dashboards, real-time features with WebSockets, third-party API integrations and adding AI features such as document parsing or a support assistant through the OpenAI or Claude APIs. Where an AI feature writes data, the developer adds an approval step so a person confirms the change first.",
+      "A common hiring gap in JavaScript teams is the product that looks good and has no safety underneath. The React screens are polished, but the API accepts anything, money is rounded in the browser, and the mobile app copies the web code with small changes. Our developers work across the stack so types are shared from database to screen: a Zod schema validates the request on the server and drives the form on the client. React Native screens reuse the same API client rather than a second copy of the rules."
+    ],
+    "callout": {
+      "title": "One language, but two teams not talking?",
+      "text": "Book a call and we will look at where your web, API and mobile code diverge.",
+      "cta": "Review your stack"
+    }
+  },
+  "workflow": {
+    "title": "What a JavaScript Developer Does in the First Weeks",
+    "steps": [
+      {
+        "title": "Day one: running locally",
+        "text": "Clone, install, seed the database and get the test suite green. Missing setup steps get written into the README."
+      },
+      {
+        "title": "Week one: a full-stack ticket",
+        "text": "A change that touches the API, the database and the UI, so you see their range early."
+      },
+      {
+        "title": "Weeks two and three: tighten types",
+        "text": "Shared types between API and client in the area they own, so the next change is safer."
+      },
+      {
+        "title": "Week four: own a module",
+        "text": "The developer takes a part of the product, such as billing or notifications, and plans changes there."
+      }
+    ],
+    "banner": {
+      "text": "Send us your package.json files and the top of your backlog. We will shortlist developers who fit.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "JavaScript Developers for Hire by Role and Stage",
+    "items": [
+      {
+        "title": "Dedicated JavaScript Developers for Product Teams",
+        "text": "A developer who works only on your product, in your standups and tools. They learn the domain once and keep that context, which is what makes week ten faster than week one."
+      },
+      {
+        "title": "JavaScript Developers in India With US and UK Overlap",
+        "text": "Our India-based engineers overlap US mornings or most of the UK day. Standups, design reviews and pairing happen live, and the rest of the day is focused build time."
+      },
+      {
+        "title": "JavaScript Developers for Startups Building an MVP",
+        "text": "One TypeScript codebase for a Next.js web app, a Node.js API and an Expo mobile app. Focused MVPs typically ship in 4 to 10 weeks with weekly demos on staging."
+      },
+      {
+        "title": "Moving Legacy JavaScript to TypeScript",
+        "text": "We add TypeScript file by file with allowJs, type the most-used modules first, and replace jQuery or AngularJS screens with React one route at a time."
+      },
+      {
+        "title": "Node.js APIs and Background Workers",
+        "text": "REST or GraphQL APIs in Express, Fastify or NestJS, with validation, auth, rate limits and queue workers on BullMQ or SQS."
+      },
+      {
+        "title": "Rates You Can Plan Around",
+        "text": "The javascript developers hourly rate starts at $23 for a dedicated developer. Senior engineers who lead architecture, performance work or a TypeScript migration cost more, and you see the rate before the interview."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Sets Our JavaScript Developers Apart",
+    "items": [
+      {
+        "title": "Tested on both sides of the stack",
+        "text": "Our screen covers API and database work as well as React, not just one."
+      },
+      {
+        "title": "Tech lead review",
+        "text": "A Rhinon tech lead can review risky changes such as auth, payments and migrations."
+      },
+      {
+        "title": "AI features in reach",
+        "text": "The same team builds LLM features with approval steps and logging when your product needs them."
+      },
+      {
+        "title": "Free replacement",
+        "text": "If the developer is not right, we replace them at no cost with a handover."
+      },
+      {
+        "title": "You own everything",
+        "text": "Code, repos, packages and cloud accounts stay in your name."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "Your stack, hosting, working hours and the work waiting.",
+      "deliverable": "Role brief and skills checklist"
+    },
+    {
+      "title": "Shortlist",
+      "text": "Developers matched on your mix of Node.js, React, Next.js or React Native.",
+      "deliverable": "One to three developer profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You meet the developer and can set your own technical exercise.",
+      "deliverable": "Hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access, local setup and a first full-stack ticket.",
+      "deliverable": "First merged pull request"
+    },
+    {
+      "title": "Ongoing review",
+      "text": "Monthly check-ins on output, code quality and fit.",
+      "deliverable": "Check-in notes and staffing changes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "JavaScript"
+    },
+    {
+      "name": "TypeScript"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Next.js"
+    },
+    {
+      "name": "NestJS"
+    },
+    {
+      "name": "Express"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Expo"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Playwright"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Construction",
+    "HealthTech SaaS",
+    "Marketplaces"
+  ],
+  "pricing": {
+    "title": "What JavaScript Developers Cost",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated developer. No placement fee and no minimum commitment.",
+    "paragraphs": [
+      "Feature work on an existing Node.js and React product fits the starting rate. Architecture, performance tuning, real-time systems and large TypeScript migrations need senior developers, and we price that before you interview anyone."
+    ],
+    "factors": [
+      {
+        "title": "Breadth of stack",
+        "text": "Frontend only, full-stack, or full-stack plus mobile."
+      },
+      {
+        "title": "Codebase state",
+        "text": "Untyped legacy code takes more senior time than a typed modern app."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time or part-time, and how much overlap with US hours you need."
+      },
+      {
+        "title": "Team size",
+        "text": "One developer, or a small team with a tech lead and QA."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated full-stack developer",
+      "text": "One JavaScript engineer full-time on your API and frontend.",
+      "bestFor": "SaaS products with a mixed backlog",
+      "featured": true
+    },
+    {
+      "title": "Part-time developer",
+      "text": "Fixed weekly hours for fixes, dependency updates and small features.",
+      "bestFor": "Stable products with light changes",
+      "featured": false
+    },
+    {
+      "title": "MVP team",
+      "text": "Two JavaScript developers, a designer and a tech lead for a fixed-scope first version.",
+      "bestFor": "Startups going from idea to launch",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do your developers write TypeScript or plain JavaScript?",
+      "a": "TypeScript for new code. In older JavaScript code we follow what is there and add types where we make changes."
+    },
+    {
+      "q": "Can one developer handle both the API and the frontend?",
+      "a": "Yes, for most product work. If your frontend is large or design-heavy, we suggest adding a frontend specialist."
+    },
+    {
+      "q": "Can you also build the mobile app in JavaScript?",
+      "a": "Yes, with React Native and Expo. Business logic and types can be shared with your web app."
+    },
+    {
+      "q": "How does billing work?",
+      "a": "Monthly, by hours worked, with timesheets tied to tickets. There is no minimum commitment."
+    },
+    {
+      "q": "What happens to the code if we stop working together?",
+      "a": "Nothing changes. It is already in your repos and cloud accounts, and we write handover notes."
+    },
+    {
+      "q": "Do you sign an NDA?",
+      "a": "Yes, before we look at your code or plans."
+    }
+  ],
+  "relatedSlugs": [
+    "reactjs-developers",
+    "nextjs-developers",
+    "vuejs-developers",
+    "frontend-developers"
+  ],
+  "finalCta": {
+    "title": "Hire a JavaScript Developer Who Covers the Full Stack",
+    "text": "Tell us your stack and what needs building. We will send a shortlist.",
+    "bullets": [
+      "From $23 an hour, no minimum term",
+      "TypeScript, tests and CI from week one",
+      "Replacement at no cost if the match is off"
+    ]
+  },
+  "matrix": {
+    "title": "JavaScript hiring: split specialists vs one-language developers",
+    "intro": "Compare separate front-end and back-end hires with developers who span the TypeScript stack.",
+    "columns": [
+      "On",
+      "Separate front and back specialists",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Contract between layers",
+        "Documented in a wiki and drifting.",
+        "Shared types and validation schemas across API and client."
+      ],
+      [
+        "Mobile",
+        "A separate team and codebase.",
+        "React Native sharing the API client and models."
+      ],
+      [
+        "Vetting",
+        "Framework trivia.",
+        "A Node.js API with a real schema plus a React screen to build."
+      ],
+      [
+        "Handoffs",
+        "Tickets bounce between teams.",
+        "One developer takes a feature from table to screen."
+      ],
+      [
+        "Rate",
+        "Two sets of hires to manage.",
+        "From $23 per hour per developer, no minimum commitment."
+      ],
+      [
+        "Replacement",
+        "Rehire and retrain.",
+        "Free replacement guarantee."
+      ]
+    ]
+  }
+}

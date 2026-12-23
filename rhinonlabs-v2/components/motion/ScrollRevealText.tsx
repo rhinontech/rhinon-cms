@@ -12,6 +12,8 @@ interface ScrollRevealTextProps {
   dimOpacity?: number;
   /** Optional trailing node (e.g. a superscript) rendered after the last word. */
   suffix?: ReactNode;
+  /** Render the final word in Rhinon Labs' italic serif blue-gradient accent. */
+  accentLastWord?: boolean;
 }
 
 /**
@@ -25,6 +27,7 @@ export function ScrollRevealText({
   className = '',
   dimOpacity = 0.16,
   suffix,
+  accentLastWord = false,
 }: ScrollRevealTextProps) {
   const ref = useRef<HTMLHeadingElement>(null);
   const reduceMotion = useReducedMotion();
@@ -69,13 +72,15 @@ function RevealWord({
   progress,
   range,
   dimOpacity,
+  className,
   children,
 }: {
   progress: MotionValue<number>;
   range: [number, number];
   dimOpacity: number;
+  className?: string;
   children: string;
 }) {
   const opacity = useTransform(progress, range, [dimOpacity, 1]);
-  return <motion.span style={{ opacity }}>{children}</motion.span>;
+  return <motion.span className={className} style={{ opacity }}>{children}</motion.span>;
 }

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ac44def0-efb1-4439-8cf0-992b3e8bfe51",
+    "title": "FurrCircle — The All-in-One App for Pet Parents",
+    "description": "Our own flagship product — an all-in-one app for pet parents that blends a pet-first social network, a digital health passport, and a local pet community, shipped across web, iOS, and Android.",
+    "slug": "furrcircle-the-all-in-one-app-for-pet-parents",
+    "client": "Rhinon Labs (in-house product)",
+    "industry": "Consumer / Pet Tech",
+    "category": "Flagship Product — Social, Health & Community",
+    "timeline": null,
+    "liveLink": "https://furrcircle.com",
+    "date": "2026",
+    "result": null,
+    "image": "https://rhinontech-assets.s3.ap-south-1.amazonaws.com/content/c4e6b20e-146e-444c-8e1f-22fe35adbb7d.png",
+    "images": [],
+    "stats": [],
+    "displayOrder": 0
+  },
+  {
+    "id": "f096c537-14dc-4522-bf1c-51c3befbc809",
+    "title": "SR Fitout — Turnkey Studio, Online",
+    "description": "A turnkey digital front door for a Bengaluru interior & civil construction studio — a fast marketing site with an online project-intake portal and an admin dashboard to manage every enquiry.",
+    "slug": "srfitout",
+    "client": "SR Fitout",
+    "industry": "Interior Design & Civil Construction",
+    "category": "Marketing Site + Intake Portal",
+    "timeline": null,
+    "liveLink": "https://sr-fitout.vercel.app/",
+    "date": "2025",
+    "result": null,
+    "image": "https://rhinontech-assets.s3.ap-south-1.amazonaws.com/content/3d9c4828-0385-4d44-a077-f5175fab3630.png",
+    "images": [],
+    "stats": [],
+    "displayOrder": 0
+  },
+  {
+    "id": "2f5d5e7a-2b32-40cb-99c4-bee808e3601d",
+    "title": "Apexis Pro",
+    "description": "A mobile-first SaaS that gives construction teams one controlled place for drawings, snags, RFIs, and signed-off handover — across web and native mobile.",
+    "slug": "apexispro",
+    "client": "Apexis Pro",
+    "industry": "Architecture",
+    "category": "Architecture",
+    "timeline": "3 Months",
+    "liveLink": "https://www.apexis.in/",
+    "date": "2026",
+    "result": null,
+    "image": "https://rhinontech-assets.s3.ap-south-1.amazonaws.com/content/d4247460-5f13-4b3e-9829-7cf8113e51b8.png",
+    "images": [],
+    "stats": [],
+    "displayOrder": 0
+  }
+]

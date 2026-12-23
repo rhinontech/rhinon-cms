@@ -11,7 +11,7 @@ const INK = "#1A1F36";
 
 type Palette = { a: string; aL: string; b: string; bL: string; c: string; cL: string; glow: [string, string] };
 
-const BLUE = { s: "#1C2BFF", l: "#DDE4FF" };
+const BLUE = { s: "#002C70", l: "#DDE4FF" };
 const TEAL = { s: "#14B8A6", l: "#CCF5EE" };
 const CORAL = { s: "#FF7A66", l: "#FFE0DA" };
 const YELLOW = { s: "#F5B700", l: "#FFF1C9" };
@@ -399,7 +399,18 @@ export function conceptsFor(family?: string, concepts?: HeroConcept[]): Concept[
   return [...CONCEPTS[key], ...Object.values(CONCEPTS).flat()].filter((c) => !seen.has(c.src) && seen.add(c.src));
 }
 
-function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: string; p: Palette; concepts?: HeroConcept[] }) {
+/** A hero image from the page's JSON (hero.images): a URL, or a URL with an optional caption. */
+export type HeroImage = string | { src: string; name?: string; caption?: string };
+
+/** The page's own hero images as collage cards, skipping blanks. No name/caption = no caption strip. */
+export function pageHeroCards(images?: HeroImage[]): Concept[] {
+  return (images ?? [])
+    .map((img) => (typeof img === "string" ? { src: img, name: "", what: "" } : { src: img?.src ?? "", name: img?.name ?? "", what: img?.caption ?? "" }))
+    .filter((c) => c.src.trim() !== "");
+}
+
+function HeroCollage({ seed, family, p, concepts, pageCards }: { seed: string; family?: string; p: Palette; concepts?: HeroConcept[]; pageCards?: Concept[] }) {
+  if (pageCards && pageCards.length >= 2) return <CollageCards cards={pageCards.slice(0, 2)} seed={seed} p={p} isConcept={false} />;
   const key = FAMILY_CONCEPTS[family ?? ""] ?? "services";
   const fromAdmin = (concepts ?? [])
     .filter((c) => c.image && (!c.families?.length || c.families.includes(key) || c.families.includes(family ?? "")))
@@ -413,6 +424,11 @@ function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: str
   const lead = score(ranked[0]) > 0 ? ranked[0] : set[Math.floor(r() * set.length)];
   const rest = set.filter((c) => c !== lead);
   const cards = [lead, rest[Math.floor(r() * rest.length)]];
+  return <CollageCards cards={cards} seed={seed} p={p} isConcept rng={r} />;
+}
+
+/** Two tilted cards. Concepts are labelled "Concept"; the page's own images are not. */
+function CollageCards({ cards, seed, p, isConcept, rng: r = rng(`${seed}-collage`) }: { cards: Concept[]; seed: string; p: Palette; isConcept: boolean; rng?: () => number }) {
   const spots = [
     { cls: "left-0 top-0 w-[74%]", rot: -3 },
     { cls: "right-0 top-[36%] w-[58%]", rot: 3 },
@@ -426,13 +442,12 @@ function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: str
           style={{ transform: `rotate(${spots[i].rot + Math.round(r() * 2 - 1)}deg)`, zIndex: i + 1 }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={c.src} alt={`${c.name} ${c.what} concept screens`} loading={i === 0 ? "eager" : "lazy"} className="aspect-[4/3] w-full rounded-2xl object-cover" />
-          <figcaption className="px-2 pb-1 pt-2.5 text-[13px] text-[#4A5670]">
-            <span className="font-display font-bold text-[#0B0F19]">{c.name}</span> {c.what}
-            <span className="ml-2 rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider" style={{ background: p.aL, color: INK }}>
-              Concept
-            </span>
-          </figcaption>
+          <img src={c.src} alt={isConcept ? `${c.name} ${c.what} concept screens` : `${c.name} ${c.what}`.trim()} loading={i === 0 ? "eager" : "lazy"} className="aspect-[4/3] w-full rounded-2xl object-cover" />
+          {(isConcept || c.name || c.what) && (
+            <figcaption className="px-2 pb-1 pt-2.5 text-[13px] text-[#4A5670]">
+              <span className="font-display font-bold text-[#0B0F19]">{c.name}</span> {c.what}
+            </figcaption>
+          )}
         </figure>
       ))}
     </div>
@@ -443,10 +458,30 @@ function HeroCollage({ seed, family, p, concepts }: { seed: string; family?: str
  * Hero background: soft colour glow + doodles. With a hero image the image sits in a
  * framed, tilted card on the right; without one, the built-in illustration takes its place.
  */
-export function HeroBackdrop({ seed, palette, image, family, concepts, backgroundImage }: {
+export function HeroBackdrop({ seed, palette, image: singleImage, images, family, concepts, backgroundImage, frame }: {
   seed: string; palette: Palette; image?: string; family?: string; concepts?: HeroConcept[]; backgroundImage?: string;
+  /** The page's own hero images (hero.images): two or more fill the collage in place of the concepts, one shows framed. */
+  images?: HeroImage[];
+  /** Container classes matching the hero text (e.g. "max-w-6xl px-5 sm:px-8"), so the art lines up with it instead of the viewport edge. */
+  frame?: string;
 }) {
   const [g1, g2] = palette.glow;
+  const pageCards = pageHeroCards(images);
+  // Priority: page's hero.images (2+ → collage, 1 → framed) → hero.image → built-in concept collage
+  const image = pageCards.length === 1 ? pageCards[0].src : singleImage;
+  const art = (
+    <div className={`absolute right-0 top-0 hidden h-[78%] w-[46%] items-center justify-center pt-10 lg:flex ${frame ? "justify-end" : "pr-6"}`}>
+      {image && pageCards.length < 2 ? (
+        <div className="relative w-full max-w-[520px]">
+          <div className="absolute -inset-3 rotate-3 rounded-[28px]" style={{ background: palette.aL }} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={image} alt="" className="relative aspect-[4/3] w-full -rotate-1 rounded-3xl border-[3px] border-[#1A1F36] object-cover shadow-[10px_10px_0_0_#1A1F36]" />
+        </div>
+      ) : (
+        <HeroCollage seed={seed} family={family} p={palette} concepts={concepts} pageCards={pageCards} />
+      )}
+    </div>
+  );
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
       <div
@@ -459,19 +494,71 @@ export function HeroBackdrop({ seed, palette, image, family, concepts, backgroun
         // eslint-disable-next-line @next/next/no-img-element
         <img src={backgroundImage} alt="" className="absolute inset-x-0 bottom-0 h-full w-full object-cover object-bottom opacity-90" />
       )}
-      <div className="absolute right-0 top-0 hidden h-[78%] w-[46%] items-center justify-center pr-6 pt-10 lg:flex">
-        {image ? (
-          <div className="relative w-full max-w-[520px]">
-            <div className="absolute -inset-3 rotate-3 rounded-[28px]" style={{ background: palette.aL }} />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={image} alt="" className="relative aspect-[4/3] w-full -rotate-1 rounded-3xl border-[3px] border-[#1A1F36] object-cover shadow-[10px_10px_0_0_#1A1F36]" />
-          </div>
-        ) : (
-          <HeroCollage seed={seed} family={family} p={palette} concepts={concepts} />
-        )}
-      </div>
+      {frame ? (
+        <div className={`absolute inset-0 mx-auto ${frame}`}>
+          <div className="relative h-full">{art}</div>
+        </div>
+      ) : (
+        art
+      )}
       <SectionDoodles seed={`${seed}-hero`} palette={palette} />
     </div>
+  );
+}
+
+/**
+ * Explainer side illustration: a document being checked — highlighted lines, a checklist,
+ * a magnifier and the idea lighting up. Ink outlines with off-register pastel fills,
+ * coloured from the page family, drawn for the light overview section.
+ */
+export function ExplainerDoodle({ palette: p }: { palette: Palette }) {
+  const line = { stroke: INK, strokeWidth: 2.5, strokeLinecap: "round", strokeLinejoin: "round" } as const;
+  return (
+    <svg viewBox="0 0 320 360" className="h-auto w-full" aria-hidden="true" focusable="false">
+      {/* soft backdrop blob */}
+      <path d="M70 70 C110 10 250 20 290 90 C330 160 300 290 220 330 C140 370 40 330 24 250 C10 180 30 120 70 70Z" fill={p.aL} fillOpacity="0.55" />
+
+      {/* the document */}
+      <g transform="rotate(-4 140 170)">
+        <rect x="58" y="62" width="168" height="214" rx="16" fill={p.bL} />
+        <rect x="48" y="52" width="168" height="214" rx="16" fill="#FFFFFF" {...line} />
+        <path d="M68 80 H150" stroke={p.a} strokeWidth="7" strokeLinecap="round" />
+        <path d="M68 100 H196 M68 116 H184" stroke={INK} strokeOpacity="0.22" strokeWidth="5" strokeLinecap="round" />
+        <rect x="62" y="128" width="112" height="14" rx="5" fill={p.cL} />
+        <path d="M68 135 H168" stroke={INK} strokeOpacity="0.35" strokeWidth="5" strokeLinecap="round" />
+
+        {/* checklist */}
+        {[166, 196, 226].map((y, i) => (
+          <g key={y}>
+            <circle cx="76" cy={y} r="9" fill={i < 2 ? p.b : "#FFFFFF"} {...line} strokeWidth={2} />
+            {i < 2 && <path d={`M71.5 ${y} L75 ${y + 3.5} L81 ${y - 3.5}`} fill="none" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />}
+            <path d={`M94 ${y} H${i === 1 ? 170 : 190}`} stroke={INK} strokeOpacity="0.22" strokeWidth="5" strokeLinecap="round" />
+          </g>
+        ))}
+      </g>
+
+      {/* the magnifier */}
+      <path d="M246 276 L282 314" stroke={INK} strokeWidth="13" strokeLinecap="round" />
+      <path d="M248 278 L280 312" stroke={p.c} strokeWidth="7" strokeLinecap="round" />
+      <circle cx="222" cy="250" r="40" fill={p.aL} />
+      <circle cx="216" cy="244" r="40" fill="#FFFFFF" fillOpacity="0.75" {...line} strokeWidth={3.5} />
+      <path d="M196 260 V246 M208 260 V234 M220 260 V240 M232 260 V226" stroke={p.a} strokeWidth="6" strokeLinecap="round" />
+      <path d="M192 230 C200 222 210 236 220 226 S234 218 238 214" fill="none" stroke={p.c} strokeWidth="2.5" strokeLinecap="round" />
+
+      {/* the idea */}
+      <circle cx="268" cy="84" r="24" fill={p.cL} />
+      <circle cx="264" cy="80" r="24" fill="#FFFFFF" {...line} />
+      <path d="M256 86 C256 76 272 76 272 86 M264 86 V96" fill="none" stroke={p.c} strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M254 106 H274 M257 114 H271" {...line} />
+      <path d="M264 44 V36 M236 56 L230 50 M292 56 L298 50 M228 82 H220 M300 82 H308" stroke={p.c} strokeWidth="3" strokeLinecap="round" />
+
+      {/* sparkles + squiggle */}
+      <path d="M30 120 Q32 130 42 132 Q32 134 30 144 Q28 134 18 132 Q28 130 30 120Z" fill={p.b} stroke={INK} strokeWidth="2" strokeLinejoin="round" />
+      <path d="M140 316 q8 -14 16 0 t16 0 t16 0" fill="none" stroke={p.a} strokeWidth="3.5" strokeLinecap="round" />
+      <path d="M302 200 Q303 206 309 207 Q303 208 302 214 Q301 208 295 207 Q301 206 302 200Z" fill={p.a} />
+      <circle cx="40" cy="296" r="4" fill={p.c} />
+      <circle cx="196" cy="24" r="3" fill={p.b} />
+    </svg>
   );
 }
 

@@ -8,6 +8,14 @@ import { ResilientImage } from './ResilientImage';
 import type { MegaMenuConfig } from '@/data/navData';
 
 const FOOTER_LINKS_PER_MENU = 6;
+/** Desktop link-grid columns by column count (CMS menus + Company + Trust), so no empty column is left over. */
+const LG_COLS: Record<number, string> = {
+  2: 'lg:grid-cols-2',
+  3: 'lg:grid-cols-3',
+  4: 'lg:grid-cols-4',
+  5: 'lg:grid-cols-5',
+  6: 'lg:grid-cols-6',
+};
 
 interface FooterProps {
   /** Header menus; the CMS-driven ones (services/solutions/industries) become footer columns. */
@@ -21,14 +29,14 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
   return (
     <>
       <footer data-nav-theme="dark" className="relative z-10 bg-[#0B0F19] text-white pt-14 pb-10 border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col gap-10">
+        <div className="max-w-8xl box-content mx-auto px-5 sm:px-8 flex flex-col gap-10">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
             <div className="md:col-span-4 flex flex-col gap-3">
               <ResilientImage
                 src={STITCH_IMAGES.logoLight}
-                alt="RhinonLabs Logo"
+                alt="Rhinon Labs Logo"
                 className="h-8 sm:h-9 w-auto object-contain self-start"
-                fallbackTitle="RhinonLabs"
+                fallbackTitle="Rhinon Labs"
                 fallbackSubtitle=""
                 darkFallback
               />
@@ -41,36 +49,35 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
                   Validate your roadmap in a Discovery Workshop
                 </a>
                 <a
-                  href="mailto:hello@rhinonlabs.com"
-                  className="text-[#5B7BFF] hover:underline font-medium"
+                  href="mailto:info@rhinonlabs.com"
+                  className="sm:hidden text-[#5B7BFF] hover:underline font-medium"
                 >
-                  hello@rhinonlabs.com
+                  info@rhinonlabs.com
+                </a>
+                <a
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hidden sm:inline text-[#5B7BFF] hover:underline font-medium"
+                >
+                  info@rhinonlabs.com
                 </a>
               </div>
             </div>
 
-            <div className="md:col-span-4 flex flex-col gap-1.5">
+            <div className="md:col-span-4 md:col-start-9 md:justify-self-end flex flex-col gap-1.5">
               <span className="font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
-                North America &amp; Europe
+                Office
               </span>
-              <p className="text-sm text-[#A3B8CC]">
-                Dedicated Staff-Level Engineering Pods operating across US &amp; UK timezones
-              </p>
-              <p className="text-sm font-medium text-white">San Francisco · New York · London</p>
-            </div>
-
-            <div className="md:col-span-4 flex flex-col gap-1.5">
-              <span className="font-label text-xs uppercase tracking-wider text-[#7D8DA8]">
-                Middle East &amp; APAC
-              </span>
-              <p className="text-sm text-[#A3B8CC]">
-                AI Architecture &amp; Delivery Centers serving Enterprise Clients in 22+ Countries
-              </p>
-              <p className="text-sm font-medium text-white">Dubai · Bengaluru · Singapore</p>
+              <p className="text-sm font-medium text-white">Bengaluru</p>
+              <p className="text-sm text-[#A3B8CC]">HSR Layout, Sector 2, Bengaluru, India</p>
+              <a href="tel:+918249291789" className="text-sm text-[#5B7BFF] hover:underline">
+                +91 82492 91789
+              </a>
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 text-sm text-[#A3B8CC]">
+          <div className={`grid grid-cols-2 sm:grid-cols-3 ${LG_COLS[cmsMenus.length + 2] ?? 'lg:grid-cols-6'} gap-6 text-sm text-[#A3B8CC]`}>
             {cmsMenus.map((menu) => {
               const links = menu.columns.flatMap((col) => col.items);
               return (
@@ -93,7 +100,7 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Company</span>
               <Link href="/about" className="hover:text-white">
-                About RhinonLabs
+                About Rhinon Labs
               </Link>
               <Link href="/company/careers" className="hover:text-white">
                 Careers
@@ -145,7 +152,7 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
           </div>
 
           <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#7D8DA8]">
-            <span>© 2026 RhinonLabs. All rights reserved.</span>
+            <span>© 2026 Rhinon Labs. All rights reserved.</span>
             <div className="flex flex-wrap items-center gap-4">
               <Link href="/services" className="hover:text-white">
                 All Services
@@ -159,7 +166,7 @@ export function Footer({ menus = [], onNavigateContact, onOpenSecurityModal }: F
               <Link href="/privacy-terms" className="hover:text-white">
                 Terms and Conditions
               </Link>
-              <span>USA · UK · UAE · India</span>
+              <span>Bengaluru, India</span>
             </div>
           </div>
         </div>

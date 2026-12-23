@@ -217,11 +217,11 @@ export async function seedServiceDrafts(limit = Infinity, sampleProof = true) {
         ship: ["Bi-weekly feature iterations", "Performance & query optimization", "New AI workflow integrations"],
       },
       offices: [
-        { city: "Bengaluru", address: "HSR Layout, Sector 2, Bengaluru, India", phone: "+91 82492 91789", email: "hello@rhinonlabs.com" },
-        { city: "Dover", address: "8 The Green, Dover, DE 19901, USA", phone: "+1 (415) 890-4210", email: "hello@rhinonlabs.com" },
+        { city: "Bengaluru", address: "HSR Layout, Sector 2, Bengaluru, India", phone: "+91 82492 91789", email: "info@rhinonlabs.com" },
+        { city: "Dover", address: "8 The Green, Dover, DE 19901, USA", phone: "+1 (415) 890-4210", email: "info@rhinonlabs.com" },
       ],
       contact: {
-        email: "hello@rhinonlabs.com",
+        email: "info@rhinonlabs.com",
         phone: "+91 82492 91789",
         whatsapp: "918249291789",
       },

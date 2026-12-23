@@ -61,7 +61,7 @@ const CanvasRays = () => {
                 const widthAtEnd = ray.endWidth;
 
                 // Primary color fading out to transparent
-                const r = 28, g = 43, b = 255; // Matches #1c2bff
+                const r = 28, g = 43, b = 255; // Matches #002C70
                 const pulse = Math.sin(time * ray.speed * 2 + ray.phase) * 0.05;
                 const finalOpacity = Math.max(0, ray.opacity + pulse);
 
@@ -134,8 +134,8 @@ export function ElevateCTA() {
                     {/* Content */}
                     <div className="relative z-10 flex flex-col items-center max-w-3xl mx-auto">
                         <motion.div variants={fadeUpVariant} className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-md">
-                            <CheckCircle2 className="w-4 h-4 text-[#1C2BFF]" />
-                            <span className="text-xs font-medium tracking-widest text-[#1C2BFF]">
+                            <CheckCircle2 className="w-5 h-5 text-[#002C70]" />
+                            <span className="text-xs font-medium tracking-widest text-[#002C70]">
                                 Work With Us
                             </span>
                         </motion.div>
@@ -153,7 +153,7 @@ export function ElevateCTA() {
                             <Button 
                                 onClick={() => setIsSchedulerOpen(true)}
                                 size="lg" 
-                                className="rounded-2xl max-sm:py-5 px-8 bg-[#1C2BFF] hover:bg-[#1C2BFF]/90 text-white max-sm:text-sm font-medium"
+                                className="rounded-2xl max-sm:py-5 px-8 bg-[#002C70] hover:bg-[#002C70]/90 text-white max-sm:text-sm font-medium"
                             >
                                 Get a Custom System Built for Your Business
                             </Button>

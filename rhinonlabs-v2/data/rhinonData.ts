@@ -32,14 +32,14 @@ export const PHOTOS = {
 export const STITCH_IMAGES = {
   /** White rhino + RHINON LABS wordmark — for dark backgrounds. */
     logoLight: '/images/photos/Logo_Rhinon_Labs_Light.png',
-  logoDark: '/images/photos/RhinonLabs_black.png',
+  logoDark: '/images/photos/Rhinon Labs Blue Logo.png',
   /** Square blue rhino mark on black. */
   brandMark: '/images/photos/RhinonLabs_Transparent.png',
 };
 
 export const IMPACT_TICKER = [
-  { name: 'FurrCircle', tag: 'PET TECH', stat: 'Web + iOS + Android', delta: 'Our own product' },
   { name: 'Apexis Pro', tag: 'CONSTRUCTION', stat: '3 months', delta: 'Web and mobile build' },
+  { name: 'FurrCircle', tag: 'PET TECH', stat: 'Web + iOS + Android', delta: 'Our own product' },
   { name: 'SR Fitout', tag: 'FIT-OUT', stat: 'Site + portal', delta: 'Intake and admin' },
   { name: 'MVPs', tag: 'TIMELINE', stat: '4 to 10 weeks', delta: 'Typical focused build' },
   { name: 'Ownership', tag: 'IP', stat: '100%', delta: 'Your code and cloud' },
@@ -72,7 +72,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Build timeline',
     s2: 'Web + mobile',
     l2: 'Platforms shipped',
-    accentColor: '#1C2BFF',
+    accentColor: '#002C70',
     image: 'https://rhinontech-assets.s3.ap-south-1.amazonaws.com/content/d4247460-5f13-4b3e-9829-7cf8113e51b8.png',
     highlights: ['Drawings and snags', 'RFIs in one place', 'Signed-off handover'],
   },
@@ -100,7 +100,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Marketing and intake',
     s2: 'Admin',
     l2: 'Dashboard for enquiries',
-    accentColor: '#1C2BFF',
+    accentColor: '#002C70',
     image: 'https://rhinontech-assets.s3.ap-south-1.amazonaws.com/content/3d9c4828-0385-4d44-a077-f5175fab3630.png',
     highlights: ['Online project intake', 'Enquiry dashboard', 'Fast marketing site'],
   },
@@ -128,7 +128,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
     l1: 'Designed, not shipped',
     s2: 'Approval',
     l2: 'Before anything is sent',
-    accentColor: '#1C2BFF',
+    accentColor: '#002C70',
     image: '/images/concepts/solutions-1.webp',
     highlights: ['Drafts from your data', 'Person approves', 'Every action logged'],
   },
@@ -144,13 +144,13 @@ export const METRICS_STRIP = [
 export const VALUE_STRIP = [
   {
     iconName: 'bolt' as const,
-    iconBg: 'bg-[#1C2BFF]/10 text-[#1C2BFF]',
+    iconBg: 'bg-[#002C70]/10 text-[#002C70]',
     title: 'Weekly staging demos',
     desc: 'You see working software every week, with CI/CD in place from week one.',
   },
   {
     iconName: 'key' as const,
-    iconBg: 'bg-[#5B7BFF]/15 text-[#3A4BFF]',
+    iconBg: 'bg-[#5B7BFF]/15 text-[#002C70]',
     title: '100% IP ownership',
     desc: 'Your code, repositories, cloud accounts and IP stay yours. NDA signed before we look at anything.',
   },
@@ -224,7 +224,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
 export const WHY_PILLARS = [
   {
     iconName: 'bolt' as const,
-    iconColor: 'text-[#1C2BFF]',
+    iconColor: 'text-[#002C70]',
     title: 'Working software every week',
     desc: 'Weekly demos on staging and CI/CD from week one, so you judge progress by what runs.',
   },
@@ -236,7 +236,7 @@ export const WHY_PILLARS = [
   },
   {
     iconName: 'key' as const,
-    iconColor: 'text-[#1C2BFF]',
+    iconColor: 'text-[#002C70]',
     title: '100% IP ownership',
     desc: 'Your code, your repositories, your cloud accounts. NDA signed before we look at anything.',
   },
@@ -266,7 +266,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     iconName: 'bot',
-    iconColor: 'text-[#1C2BFF]',
+    iconColor: 'text-[#002C70]',
     title: 'AI agents and automation',
     desc: 'Autonomous agents that read, decide and act inside your CRM, ERP and documents, with a human approving every production write.',
     formOption: 'AI or AI agents',
@@ -280,7 +280,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     iconName: 'globe',
-    iconColor: 'text-[#1C2BFF]',
+    iconColor: 'text-[#002C70]',
     title: 'Web apps and platforms',
     desc: 'Customer portals, B2B SaaS architectures and real-time operational consoles built to grow cleanly from beta to a busy product.',
     formOption: 'Web app or platform',
@@ -294,7 +294,7 @@ export const SERVICES: ServiceItem[] = [
   },
   {
     iconName: 'userPlus',
-    iconColor: 'text-[#1C2BFF]',
+    iconColor: 'text-[#002C70]',
     title: 'Hire dedicated developers',
     desc: 'Dedicated developers from $23 per hour, with US and UK hours overlap, no minimum term and a free replacement guarantee.',
     formOption: 'Extend my team with developers',
@@ -327,7 +327,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'bpa',
     iconName: 'gitBranch',
-    color: 'text-[#1C2BFF]',
+    color: 'text-[#002C70]',
     label: 'Business process automation',
     tagline: 'Replace brittle manual handoffs across finance, rev-ops, and procurement.',
     trigger: 'ERP Invoice / PO Event',
@@ -353,7 +353,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'idp',
     iconName: 'fileText',
-    color: 'text-[#1C2BFF]',
+    color: 'text-[#002C70]',
     label: 'Intelligent document processing',
     tagline: 'Extract, validate, and structure PDFs, contracts, bills of lading, and claims.',
     trigger: 'Unstructured PDF / Scan Upload',
@@ -379,7 +379,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'scribe',
     iconName: 'stethoscope',
-    color: 'text-[#1C2BFF]',
+    color: 'text-[#002C70]',
     label: 'AI scribe for clinical notes',
     tagline: 'Ambient consultation capture formatted directly into structured EHR SOAP notes.',
     trigger: 'Clinician-Patient Encounter',
@@ -405,7 +405,7 @@ export const AUTOMATION_SOLUTIONS: AutomationSolutionItem[] = [
   {
     id: 'regulatory',
     iconName: 'scale',
-    color: 'text-[#1C2BFF]',
+    color: 'text-[#002C70]',
     label: 'AI regulatory documents',
     tagline: 'Draft and trace compliance filings, with every statement linked to its source.',
     trigger: 'Policy Update or Filing Cycle',

@@ -160,9 +160,18 @@ export async function getBlog(slug: string): Promise<Blog | null> {
   return normalizeBlog(await getJSON<Blog>(`/public/blogs/${encodeURIComponent(slug)}?domain=rhinonlabs`));
 }
 
+/** Apexis Pro is the flagship case study: it leads every list, whatever order the CMS returns. */
+const FLAGSHIP_CASE_STUDY_SLUG = "apexispro";
+
+/** Moves the flagship to the front. sort() is stable, so the rest keep their order (CMS: displayOrder, then newest first). */
+export function flagshipFirst<T extends { slug: string }>(caseStudies: T[]): T[] {
+  const isFlagship = (cs: T) => (cs.slug === FLAGSHIP_CASE_STUDY_SLUG ? 1 : 0);
+  return [...caseStudies].sort((a, b) => isFlagship(b) - isFlagship(a));
+}
+
 export async function getCaseStudies(): Promise<CaseStudy[]> {
   const caseStudies = (await getJSON<CaseStudy[]>("/public/case-studies", 60)) ?? [];
-  return caseStudies.map((cs) => normalizeBlog(cs) as CaseStudy);
+  return flagshipFirst(caseStudies.map((cs) => normalizeBlog(cs) as CaseStudy));
 }
 
 export async function getCaseStudy(slug: string): Promise<CaseStudy | null> {

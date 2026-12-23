@@ -1,4 +1,5 @@
 import { HeroBackdrop, SectionDoodles, sectionTint, themeFor } from "@/components/doodles/TemplateDoodles";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import type { ReactNode } from "react";
 import { inAnswers } from '@/lib/utils';
 import Link from "next/link";
@@ -23,15 +24,15 @@ const CAT: Record<string, string> = { solutions: "Solutions", healthcare: "Healt
 
 const pal = (d: boolean) => ({
   h: d ? "text-white" : "text-[#0B0F19]",
-  p: d ? "text-[#A3B8CC]" : "text-[#4A5670]",
-  ac: d ? "text-[#8FA6FF]" : "text-[#1C2BFF]",
+  p: d ? "text-[#A3B8CC]" : "text-[#0B0F19]",
+  ac: d ? "text-[#8FA6FF]" : "text-[#002C70]",
   ghost: d ? "border-[#2A3555] text-white hover:bg-white/5" : "border-[#CBD5E1] text-[#0B0F19] hover:bg-[#F2F5FC]",
   tint: d ? "bg-[#0F1626]/90 border-[#1F2A44]" : "bg-white/88 backdrop-blur-md border-[#E3E8F2]",
 });
 
 function Btn({ href, d, ghost, children }: { href: string; d?: boolean; ghost?: boolean; children: ReactNode }) {
   const cls = `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 ${
-    ghost ? `border ${pal(!!d).ghost}` : "bg-[#1C2BFF] hover:bg-[#1522D9] text-white shadow-sm"
+    ghost ? `border ${pal(!!d).ghost}` : "bg-[#002C70] hover:bg-[#001F52] hover:-translate-y-0.5 active:translate-y-0 hover:shadow-[0_12px_28px_-10px_rgba(28,43,255,0.55)] transition-all text-white shadow-sm"
   }`;
   return href.startsWith("/") || href.startsWith("#")
     ? <Link href={href} className={cls}>{children}</Link>
@@ -52,7 +53,7 @@ function Checks({ d, list }: { d: boolean; list: string[] }) {
     <ul className={`mt-3 space-y-2 text-sm ${pal(d).p}`}>
       {items(list).map((i) => (
         <li key={i} className="flex items-start gap-2.5">
-          <Check className={`w-4 h-4 shrink-0 mt-0.5 ${pal(d).ac}`} aria-hidden="true" />
+          <Check className={`w-5 h-5 shrink-0 mt-0.5 ${pal(d).ac}`} aria-hidden="true" />
           <span>{i}</span>
         </li>
       ))}
@@ -99,14 +100,14 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   <h3 className={`font-display text-lg font-bold tracking-tight ${p.h}`}>{a.title}</h3>
-                  <p className={`text-sm leading-relaxed ${p.p}`}>{a.text}</p>
+                  <p className={`text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${p.p}`}>{a.text}</p>
                 </div>
               </TemplateSpotlightCard>
             ))}
           </div>
           <div className={`mt-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border p-5 sm:p-6 ${p.tint}`}>
             <div className="flex items-center gap-3.5">
-              <span className="grid h-13 w-13 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] font-bold text-white shrink-0">
+              <span className="grid h-13 w-13 place-items-center overflow-hidden rounded-full bg-[#002C70] font-bold text-white shrink-0">
                 {shared.founder.photo ? (
                   <img src={shared.founder.photo} alt={shared.founder.name} referrerPolicy="no-referrer" className="h-full w-full object-cover" />
                 ) : (
@@ -170,7 +171,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             </p>
             {t.cta && (
               <Link href="#contact" className={`mt-3 inline-flex items-center gap-1.5 text-sm font-semibold ${pal(d).ac} hover:underline`}>
-                {t.cta} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                {t.cta} <ArrowRight className="w-5 h-5" aria-hidden="true" />
               </Link>
             )}
           </Card>
@@ -192,7 +193,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <tr>
               <th className={`p-4 font-display ${pal(d).h}`}>Step</th>
               <th className={`p-4 font-display ${pal(d).h}`}>Today</th>
-              <th className="bg-[#1C2BFF] p-4 font-display text-white">With {ba?.withLabel || s.nav}</th>
+              <th className="bg-[#002C70] p-4 font-display text-white">With {ba?.withLabel || s.nav}</th>
             </tr>
           </thead>
           <tbody>
@@ -207,7 +208,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
                 <td className={`p-4 ${pal(d).p}`}>{r.today}</td>
                 <td className={`p-4 ${pal(d).h}`}>
                   <span className="inline-flex items-start gap-2">
-                    <Check className={`w-4 h-4 shrink-0 mt-0.5 ${pal(d).ac}`} aria-hidden="true" />
+                    <Check className={`w-5 h-5 shrink-0 mt-0.5 ${pal(d).ac}`} aria-hidden="true" />
                     <span>{r.withUs}</span>
                   </span>
                 </td>
@@ -276,7 +277,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <Card key={c.title} d={d} title={c.title} text={c.text}>
               {c.linkLabel && c.linkHref && (
                 <Link href={c.linkHref} className={`mt-3 inline-flex items-center gap-1.5 text-sm font-semibold ${pal(d).ac} hover:underline`}>
-                  {c.linkLabel} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  {c.linkLabel} <ArrowRight className="w-5 h-5" aria-hidden="true" />
                 </Link>
               )}
             </Card>
@@ -312,7 +313,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             )}
             {c.url && (
               <Link href={c.url} className={`mt-4 inline-flex items-center gap-1.5 text-sm font-semibold ${pal(d).ac} hover:underline`}>
-                Read the case study <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                Read the case study <ArrowRight className="w-5 h-5" aria-hidden="true" />
               </Link>
             )}
           </Card>
@@ -354,12 +355,12 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <Card key={c.title} d={d}>
               <div className={`font-label text-xs font-bold tabular-nums ${pal(d).ac}`}>{String(i + 1).padStart(2, "0")}</div>
               <h3 className={`mt-1.5 font-display text-lg font-bold ${pal(d).h}`}>{c.title}</h3>
-              <p className={`mt-2 text-sm leading-relaxed ${pal(d).p}`}>{c.text}</p>
+              <p className={`mt-2 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${pal(d).p}`}>{c.text}</p>
             </Card>
           ))}
         </Grid>
         {filled(co?.wontDo) && (
-          <div className="mt-8 rounded-2xl border border-dashed border-[#1C2BFF]/60 p-6">
+          <div className="mt-8 rounded-2xl border border-dashed border-[#002C70]/60 p-6">
             <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{co!.wontDo!.title || "What we will not do"}</h3>
             <Checks d={d} list={co!.wontDo!.items} />
           </div>
@@ -439,7 +440,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           <Card key={t.name + t.role} d={d}>
             <p className={`leading-relaxed ${pal(d).h}`}>“{t.quote}”</p>
             <div className="mt-4 flex items-center gap-3">
-              <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-full bg-[#1C2BFF] text-sm font-bold text-white shrink-0">
+              <span className="grid h-10 w-10 place-items-center overflow-hidden rounded-full bg-[#002C70] text-sm font-bold text-white shrink-0">
                 {t.photo ? (
                   <img src={t.photo} alt={t.name} loading="lazy" referrerPolicy="no-referrer" className="h-full w-full object-cover" />
                 ) : (
@@ -510,7 +511,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
           <TemplateSpotlightCard
             key={m.title}
             dark={d}
-            className={`p-6 sm:p-7 ${m.featured ? "!border-[#1C2BFF]" : ""}`}
+            className={`p-6 sm:p-7 ${m.featured ? "!border-[#002C70]" : ""}`}
           >
             {m.featured && (
               <div className={`text-[11px] font-semibold uppercase tracking-wider mb-1 ${pal(d).ac}`}>
@@ -518,7 +519,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               </div>
             )}
             <h3 className={`font-display text-lg font-bold ${pal(d).h}`}>{m.title}</h3>
-            <p className={`mt-2 text-sm leading-relaxed ${pal(d).p}`}>{m.text}</p>
+            <p className={`mt-2 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] ${pal(d).p}`}>{m.text}</p>
             <p className={`mt-3 pt-3 border-t ${d ? "border-[#1F2A44]" : "border-[#E3E8F2]"} text-sm ${pal(d).p}`}>
               <b className={pal(d).h}>Best for: </b>{m.bestFor}
             </p>
@@ -596,7 +597,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             <Btn href={wa} d={d} ghost>Chat on WhatsApp</Btn>
           </div>
         </div>
-        <div className="rounded-2xl border border-[#E3E8F2] bg-white p-6 sm:p-7 shadow-[0_18px_42px_-28px_rgba(11,15,25,0.28)]">
+        <div className="rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#002C70]/40 active:border-[#002C70]/40 hover:shadow-lg transition-all p-6 sm:p-7 shadow-[0_18px_42px_-28px_rgba(11,15,25,0.28)]">
           <SolutionLeadForm needs={[s.nav]} current={s.nav} />
         </div>
       </div>
@@ -611,32 +612,35 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
       <section className="relative overflow-hidden bg-[#EEF8FF] border-b border-[#E3E8F2] px-5 py-24 sm:py-32 text-[#0B0F19]">
         <HeroBackdrop seed={s.slug} palette={themeFor(s.category)} family={s.category} image={s.hero.image || undefined} />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-8xl">
           <div className="grid gap-10 items-center">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#1C2BFF]">
+              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#002C70]">
                 Home · {CAT[s.category] ?? "Solutions"} · {s.nav}
               </p>
-              <h1 className="mt-4 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-[48px] text-[#0B0F19] text-balance">
-                {s.hero.title}
-              </h1>
-              <p className="mt-5 max-w-xl text-lg leading-8 text-[#4A5670]">{s.hero.intro}</p>
+              <ScrollRevealText
+                as="h1"
+                text={s.hero.title}
+                accentLastWord
+                className="mt-4 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-4xl lg:text-[48px] text-[#0B0F19] text-balance"
+              />
+              <p className="mt-5 max-w-xl text-lg leading-8 text-[#0B0F19]">{s.hero.intro}</p>
               {items(s.hero.badges).length > 0 && (
                 <div className="mt-6 flex flex-wrap gap-6 tabular-nums">
                   {items(s.hero.badges).map((b) => (
                     <div key={b.label} className="text-sm text-[#0B0F19]">
-                      <b className="text-[#1C2BFF] font-bold">{b.value}</b>{" "}
-                      <span className="text-[#4A5670]">{b.label}</span>
+                      <b className="text-[#002C70] font-bold">{b.value}</b>{" "}
+                      <span className="text-[#0B0F19]">{b.label}</span>
                     </div>
                   ))}
                 </div>
               )}
               <div className="mt-7 flex flex-wrap items-center gap-3">
                 <Btn href="#contact">
-                  {s.hero.ctaLabel} <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                  {s.hero.ctaLabel} <ArrowUpRight className="w-5 h-5" aria-hidden="true" />
                 </Btn>
               </div>
-              {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#4A5670]">{s.hero.auditNote}</p>}
+              {s.hero.auditNote && <p className="mt-3 max-w-xl text-sm text-[#0B0F19]">{s.hero.auditNote}</p>}
             </div>
           </div>
 
@@ -645,7 +649,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
               {items(s.hero.pillars).map((p) => (
                 <TemplateSpotlightCard key={p.title} className="p-5">
                   <b className="font-display text-[#0B0F19] block">{p.title}</b>
-                  <p className="mt-1.5 text-sm text-[#4A5670] leading-relaxed">{p.text}</p>
+                  <p className="mt-1.5 text-sm text-[#0B0F19] leading-relaxed">{p.text}</p>
                 </TemplateSpotlightCard>
               ))}
             </div>
@@ -655,12 +659,12 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
 
       {items(s.proof).length > 0 && (
         <div className="border-b border-[#E3E8F2] bg-white/85 backdrop-blur-md px-5 py-8">
-          <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
+          <div className="mx-auto grid max-w-8xl grid-cols-2 gap-6 md:grid-cols-5 tabular-nums">
             {items(s.proof).map((x) => (
               <div key={x.name}>
-                <div className="text-sm text-[#4A5670]">{x.name}</div>
-                <b className="font-display text-3xl text-[#1C2BFF]">{x.value}</b>
-                <div className="text-xs text-[#4A5670]">{x.label}</div>
+                <div className="text-sm text-[#0B0F19]">{x.name}</div>
+                <b className="font-display text-3xl text-[#002C70]">{x.value}</b>
+                <div className="text-xs text-[#0B0F19]">{x.label}</div>
               </div>
             ))}
           </div>
@@ -676,15 +680,18 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
             className={`relative overflow-hidden scroll-mt-32 px-5 py-20 ${d ? "bg-[#0B0F19]" : sectionTint(i / 2)}`}
           >
             <SectionDoodles seed={`${s.slug}-${x.key}`} palette={themeFor(s.category)} dark={d} />
-            <div className="relative mx-auto max-w-6xl">
+            <div className="relative mx-auto max-w-8xl">
               {x.eyebrow && (
                 <span className={`font-label text-xs uppercase tracking-[0.14em] font-semibold block ${pal(d).ac}`}>
                   {String(i + 1).padStart(2, "0")} · {x.eyebrow}
                 </span>
               )}
-              <h2 className={`mt-3 max-w-3xl font-display text-2xl font-extrabold leading-tight tracking-[-0.03em] sm:text-3xl lg:text-[36px] text-balance ${pal(d).h}`}>
-                {x.title}
-              </h2>
+              <ScrollRevealText
+                as="h2"
+                text={x.title}
+                accentLastWord
+                className={`mt-3 max-w-3xl font-display text-2xl font-extrabold leading-tight tracking-[-0.03em] sm:text-3xl lg:text-[36px] text-balance ${pal(d).h}`}
+              />
               {x.intro && <p className={`mt-3 max-w-3xl leading-relaxed ${pal(d).p}`}>{x.intro}</p>}
               <div className="mt-8">{x.body(d)}</div>
             </div>
@@ -694,7 +701,7 @@ export default function SolutionPageTemplate({ s, shared }: { s: SolutionPageDat
 
       {badges.length > 0 && (
         <div className="bg-[#0B0F19] border-t border-[#1F2A44] px-5 py-7">
-          <div className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
+          <div className="mx-auto flex max-w-8xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-[#A3B8CC]">
             {badges.map((b, i) => (
               <span key={b} className="inline-flex items-center gap-2">
                 {i > 0 && <span aria-hidden="true" className="text-[#2A3555]">·</span>}

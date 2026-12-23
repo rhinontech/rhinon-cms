@@ -8,7 +8,7 @@ import type { ReactNode } from 'react';
  */
 
 const INK = '#1A1F36';
-const BLUE = '#1C2BFF';
+const BLUE = '#002C70';
 const BLUE_L = '#DDE4FF';
 const TEAL = '#2DD4BF';
 const TEAL_L = '#CCF5EE';

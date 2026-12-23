@@ -1,208 +1,277 @@
-import keywordPages from "@/data/keywordPages.json";
-import { KeywordGuide, keywordMetadata } from "@/components/KeywordPage";
-import { Metadata } from "next";
-import Link from "next/link";
-import { ArrowRight, Calculator, ListChecks } from "lucide-react";
-import { SCHEMA_IDS } from "@/lib/site";
-import { SpotlightCard } from "@/components/ui/spotlight-card";
-import { ToolFaqAccordion } from "@/components/Tools/ToolFaqAccordion";
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.rhinonlabs.com";
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { ArrowRight, Calculator, ListChecks } from 'lucide-react';
+import { EyebrowPill } from '@/components/ui/eyebrow-pill';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+import { PANEL_CONTAINER, ScrollPanel } from '@/components/motion/ScrollPanel';
+import { ToolFaqAccordion } from '@/components/Tools/ToolFaqAccordion';
+import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
-  ...keywordMetadata("/tools"),
+  title: 'Free Tools & Calculators | Rhinon Labs',
   description:
-    "Free calculators and generators to help you automate onboarding, measure CRM ROI, and scale your operations without adding headcount.",
+    'Free AI cost calculator, CRM ROI calculator, and employee onboarding checklist generator built by Rhinon Labs — no login required.',
   alternates: { canonical: `${SITE_URL}/tools` },
-  openGraph: {
-    title: "Free Tools — Rhinon Labs",
-    description: "Free calculators and generators for founders and small teams.",
-    url: `${SITE_URL}/tools`,
-    type: "website",
-    images: [{ url: `${SITE_URL}/og-image.jpg`, width: 1200, height: 630, alt: "Rhinon Labs Free Tools" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Free Tools — Rhinon Labs",
-    description: "Free calculators and generators for founders and small teams.",
-    images: [`${SITE_URL}/og-image.jpg`],
-  },
 };
+
+const TOOL_METRICS = [
+  { value: 'Free', label: 'No login required' },
+  { value: '3', label: 'Interactive tools' },
+  { value: 'AI', label: 'Token & cost model' },
+  { value: 'ROI', label: 'CRM savings estimator' },
+  { value: '12 h', label: 'Senior architect reply' },
+];
 
 const TOOLS = [
   {
-    slug: "employee-onboarding-checklist",
-    icon: ListChecks,
-    eyebrow: "HR & Operations",
-    title: "Employee Onboarding Checklist Generator",
+    href: '/ai-cost-calculator',
+    badge: 'AI Planning',
+    title: 'AI Cost Calculator',
     description:
-      "Generate a complete, phase-by-phase onboarding checklist for your new hire. Enter your company name and get a printable checklist in seconds.",
-    cta: "Generate checklist",
+      'Estimate monthly token usage, model routing costs, and hosting budgets for your AI agent or RAG pipeline before you build.',
+    cta: 'Calculate AI cost',
+    icon: 'calculator' as const,
   },
   {
-    slug: "crm-roi-calculator",
-    icon: Calculator,
-    eyebrow: "Sales & Revenue",
-    title: "CRM ROI Calculator",
+    href: '/tools/crm-roi-calculator',
+    badge: 'Sales & Revenue',
+    title: 'CRM ROI Calculator',
     description:
-      "See how much revenue your sales team is leaving on the table without a proper CRM. Enter your numbers and get an instant ROI estimate.",
-    cta: "Calculate ROI",
+      'See how much revenue your sales team is leaving on the table without a proper CRM. Enter your numbers and get an instant ROI estimate.',
+    cta: 'Calculate ROI',
+    icon: 'calculator' as const,
+  },
+  {
+    href: '/tools/employee-onboarding-checklist',
+    badge: 'HR & Operations',
+    title: 'Employee Onboarding Checklist Generator',
+    description:
+      'Generate a complete, phase-by-phase onboarding checklist for your new hire. Enter your company name and get a printable checklist in seconds.',
+    cta: 'Generate checklist',
+    icon: 'checklist' as const,
   },
 ];
 
+function ToolIcon({ kind }: { kind: 'calculator' | 'checklist' }) {
+  if (kind === 'calculator') {
+    return <Calculator className="h-6 w-6 text-[#002C70]" aria-hidden="true" />;
+  }
+  return <ListChecks className="h-6 w-6 text-[#4E23B2]" aria-hidden="true" />;
+}
+
 export default function ToolsPage() {
-  const breadcrumb = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-      { "@type": "ListItem", position: 2, name: "Free Tools", item: `${SITE_URL}/tools` },
-    ],
-  };
-
-  const collectionSchema = {
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "@id": `${SITE_URL}/tools#webpage`,
-    url: `${SITE_URL}/tools`,
-    name: "Free Tools for Founders & Small Teams",
-    isPartOf: { "@id": SCHEMA_IDS.website },
-    about: { "@id": SCHEMA_IDS.organization },
-  };
-
   return (
-    <>
-    <div className="landing-polish relative flex flex-col text-[#0B0F19] selection:bg-[#1c2bff]/20 overflow-x-clip">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
-
-      {/* Hero */}
-      <section className="relative z-10 overflow-hidden">
-        <div className="pt-40 max-sm:pt-28 pb-10 px-5 max-w-5xl mx-auto w-full flex flex-col items-center">
-          <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC]/90 backdrop-blur-sm">
-            <span className="w-2 h-2 rounded-full bg-[#1C2BFF]" />
-            <span className="text-xs font-medium tracking-widest text-[#1C2BFF] uppercase font-sans">Free Tools</span>
-          </div>
-          <h1 className="text-[40px] text-center sm:text-5xl md:text-[64px] font-display font-bold leading-[1.1] tracking-[-0.02em] max-w-4xl py-2 text-[#0B0F19] mb-6">{keywordPages["/tools"].heading}</h1>
-          <p className="text-[#4A5670] text-center sm:text-lg max-w-2xl bg-white/65 backdrop-blur-[2px] rounded-xl px-4 py-1">
-            Free calculators and generators to help you automate operations, measure ROI, and make faster decisions — no login required.
+    <div className="min-h-screen bg-white text-[#0B0F19]">
+      <main className="mx-auto max-w-8xl box-content space-y-16 px-4 py-12 sm:space-y-20 sm:px-6 sm:py-16 lg:px-8">
+        {/* Hero */}
+        <section className="rounded-3xl border border-[#E3E8F2] bg-white p-6 sm:p-10 lg:p-12">
+          <p className="font-label text-xs uppercase tracking-[0.12em] text-[#4A5670]">
+            <Link href="/" className="transition-colors hover:text-[#002C70]">
+              Home
+            </Link>{' '}
+            / Tools
           </p>
-        </div>
-      </section>
 
-      {/* Tool cards */}
-      <section className="pb-16 pt-6 relative z-10">
-        <div className="max-w-[1000px] mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-          {TOOLS.map((tool) => {
-            const Icon = tool.icon;
-            return (
-              <Link key={tool.slug} href={`/tools/${tool.slug}`} className="block h-full">
-                <SpotlightCard className="group h-full bg-white/90 backdrop-blur-md border-gray-200/90 hover:border-[#1C2BFF]/30 shadow-[0_12px_36px_rgba(11,15,25,0.06)] transition-colors">
-                  <div className="p-8 flex flex-col gap-5 h-full">
-                    <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 flex items-center justify-center">
-                      <Icon className="w-5 h-5 text-[#1C2BFF]" />
+          <div className="mt-5">
+            <EyebrowPill>Free Tools &amp; Calculators</EyebrowPill>
+          </div>
+
+          <ScrollRevealText
+            as="h1"
+            text="Free Calculators and Tools for Founders and Teams"
+            accentLastWord
+            className="mt-4 max-w-4xl font-display text-3xl font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0B0F19] sm:text-5xl lg:text-6xl"
+          />
+
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#1F2937] sm:text-lg">
+            Estimate <strong className="font-semibold text-[#0B0F19]">AI operating costs</strong>,
+            measure <strong className="font-semibold text-[#0B0F19]">CRM ROI</strong>, and generate
+            ready-to-use operations checklists — completely free with no login required.
+          </p>
+
+          <div className="mt-7 flex flex-wrap items-center gap-3">
+            <a
+              href="#all-tools"
+              className="rounded-full bg-[#002C70] px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-0.5 hover:bg-[#001F52] hover:shadow-lg hover:shadow-[#002C70]/25"
+            >
+              Browse Tools
+            </a>
+            <Link
+              href="/resources"
+              className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
+            >
+              All Resources →
+            </Link>
+          </div>
+
+          <div className="mt-8 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
+            {TOOL_METRICS.map((m) => (
+              <div
+                key={m.label}
+                className="rounded-2xl bg-[#0B0F19] p-3.5 text-white last:col-span-2 sm:p-4 sm:last:col-span-1"
+              >
+                <div className="font-display text-lg font-extrabold sm:text-2xl">{m.value}</div>
+                <div className="mt-0.5 text-[11px] leading-snug text-white/75 sm:mt-1 sm:text-xs">
+                  {m.label}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* All Tools & Calculators */}
+        <section id="all-tools" className="scroll-mt-24 space-y-6">
+          <div>
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
+              All Tools
+            </p>
+            <ScrollRevealText
+              as="h2"
+              text="Interactive estimators and generators ready to use."
+              className="mt-2 font-display text-2xl font-extrabold tracking-[-0.03em] text-[#0B0F19] sm:text-3xl"
+            />
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-3">
+            {TOOLS.map((tool) => (
+              <Link
+                key={tool.href}
+                href={tool.href}
+                className="group flex h-full min-w-0 flex-col justify-between rounded-2xl border border-[#DCE3F2] bg-[#F0F3FA] p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#002C70]/40 hover:bg-white hover:shadow-lg active:scale-[0.99]"
+              >
+                <div className="min-w-0">
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-[#E3E8F2] bg-white shadow-xs transition-transform group-hover:scale-105 [&_svg]:h-7 [&_svg]:w-7">
+                      <ToolIcon kind={tool.icon} />
                     </div>
-                    <div className="flex flex-col flex-1">
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#4A5670] mb-2">{tool.eyebrow}</span>
-                      <h2 className="text-[22px] font-semibold text-[#0B0F19] mb-2 tracking-tight">{tool.title}</h2>
-                      <p className="text-[#4A5670] text-[15px] leading-relaxed mb-6">{tool.description}</p>
-                      <span className="mt-auto inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] group-hover:text-[#1C2BFF] transition-colors">
-                        {tool.cta} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                      </span>
-                    </div>
+                    <span className="shrink-0 rounded-full bg-white px-3 py-1 font-label text-[11px] font-semibold text-[#002C70] ring-1 ring-[#E3E8F2]">
+                      {tool.badge}
+                    </span>
                   </div>
-                </SpotlightCard>
+                  <h3 className="mt-5 font-display text-xl font-bold text-[#0B0F19] transition-colors group-hover:text-[#002C70]">
+                    {tool.title}
+                  </h3>
+                  <p className="mt-2 break-words text-sm leading-relaxed text-[#1F2937]">
+                    {tool.description}
+                  </p>
+                </div>
+                <span className="mt-6 inline-flex items-center text-sm font-semibold text-[#002C70] group-hover:underline">
+                  {tool.cta} →
+                </span>
               </Link>
-            );
-          })}
-        </div>
-      </section>
+            ))}
+          </div>
+        </section>
 
-      {/* Supporting Hub Overview Content */}
-      <section className="relative z-10 pb-28 pt-12 border-t border-gray-200 max-w-[1000px] mx-auto px-6">
-        {/* Stacked Cards Layout matching SpotlightCard aesthetic */}
-        <div className="flex flex-col gap-6 mb-16">
-          <SpotlightCard className="group bg-white/90 backdrop-blur-md border-gray-200/90 shadow-[0_12px_36px_rgba(11,15,25,0.06)]">
-            <div className="p-8 sm:p-10 flex flex-col gap-5">
-              <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 flex items-center justify-center">
-                <ListChecks className="w-5 h-5 text-[#1C2BFF]" />
-              </div>
-              <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-2 block">
-                  Built For Lean Founders
-                </span>
-                <h3 className="text-2xl sm:text-[26px] font-semibold text-[#0B0F19] tracking-tight mb-3">
-                  Why We Built These Free Tools
-                </h3>
-                <p className="text-[#4A5670] text-[15px] sm:text-base leading-relaxed mb-4">
-                  Early-stage startups and small businesses often waste hundreds of hours manually running processes across spreadsheets, messy Notion docs, and unorganized email chains. We built these lightweight calculators and generators to give founders immediate operational clarity — without requiring signups, sales demos, or paywalls.
-                </p>
-                <p className="text-[#4A5670] text-[15px] sm:text-base leading-relaxed">
-                  Every tool reflects real-world engineering and systems data gathered across our client deployments — from pipeline velocity benchmarks to structured 90-day onboarding milestones.
-                </p>
-              </div>
+        {/* Supporting Hub Overview Content */}
+        <section className="space-y-6">
+          <div className="rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-xs sm:p-10">
+            <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#DDE4FF] bg-[#EEF3FF] text-[#002C70]">
+              <ListChecks className="h-7 w-7" aria-hidden="true" />
             </div>
-          </SpotlightCard>
+            <p className="mt-5 font-label text-[11px] font-bold uppercase tracking-[0.14em] text-[#002C70]">
+              Built For Lean Founders
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#0B0F19] sm:text-3xl">
+              Why We Built These Free Tools
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#1F2937] sm:text-base">
+              Early-stage startups and small businesses often waste hundreds of hours manually
+              running processes across spreadsheets, messy Notion docs, and unorganized email
+              chains. We built these lightweight calculators and generators to give founders
+              immediate operational clarity — without requiring signups, sales demos, or paywalls.
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-[#1F2937] sm:text-base">
+              Every tool reflects real-world engineering and systems data gathered across our
+              client deployments — from pipeline velocity benchmarks to structured 90-day
+              onboarding milestones.
+            </p>
+          </div>
 
-          <SpotlightCard className="group bg-white/90 backdrop-blur-md border-gray-200/90 shadow-[0_12px_36px_rgba(11,15,25,0.06)]">
-            <div className="p-8 sm:p-10 flex flex-col gap-5">
-              <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 flex items-center justify-center">
-                <Calculator className="w-5 h-5 text-[#1C2BFF]" />
-              </div>
-              <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-2 block">
-                  Scalable Infrastructure
-                </span>
-                <h3 className="text-2xl sm:text-[26px] font-semibold text-[#0B0F19] tracking-tight mb-3">
-                  Moving Beyond Spreadsheets &amp; Disconnected Tools
-                </h3>
-                <p className="text-[#4A5670] text-[15px] sm:text-base leading-relaxed mb-4">
-                  When an operational process outgrows manual spreadsheets, teams usually face two bad extremes: paying steep recurring per-seat SaaS bills for bloated software they barely use, or hiring extra operations headcount to manage the administrative chaos.
-                </p>
-                <p className="text-[#4A5670] text-[15px] sm:text-base leading-relaxed mb-6">
-                  At Rhinon Labs, we engineer custom internal tools, tailored CRM portals, and automated AI agent workflows that your team completely owns from day one.
-                </p>
-                <Link
-                  href="/services"
-                  className="inline-flex items-center gap-2 text-sm font-medium text-[#0B0F19] hover:text-[#1C2BFF] transition-colors"
-                >
-                  Explore our custom engineering services <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </Link>
-              </div>
+          <div className="rounded-3xl border border-[#E3E8F2] bg-white p-6 shadow-xs sm:p-10">
+            <div className="flex h-14 w-14 items-center justify-center rounded-xl border border-[#DDE4FF] bg-[#EEF3FF] text-[#002C70]">
+              <Calculator className="h-7 w-7" aria-hidden="true" />
             </div>
-          </SpotlightCard>
-        </div>
+            <p className="mt-5 font-label text-[11px] font-bold uppercase tracking-[0.14em] text-[#002C70]">
+              Scalable Infrastructure
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-[#0B0F19] sm:text-3xl">
+              Moving Beyond Spreadsheets &amp; Disconnected Tools
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-[#1F2937] sm:text-base">
+              When an operational process outgrows manual spreadsheets, teams usually face two bad
+              extremes: paying steep recurring per-seat SaaS bills for bloated software they barely
+              use, or hiring extra operations headcount to manage the administrative chaos.
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-[#1F2937] sm:text-base">
+              At Rhinon Labs, we engineer custom internal tools, tailored CRM portals, and automated
+              AI agent workflows that your team completely owns from day one.
+            </p>
+            <Link
+              href="/services"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#002C70] hover:underline"
+            >
+              <span>Explore our custom engineering services</span>
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
+            </Link>
+          </div>
+        </section>
 
         {/* FAQs */}
-        <div className="pt-6">
-          <div className="mb-8">
-            <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-2 block">
+        <section className="space-y-6">
+          <div>
+            <p className="font-label text-xs font-semibold uppercase tracking-[0.14em] text-[#002C70]">
               Got Questions?
-            </span>
-            <h3 className="text-2xl sm:text-3xl font-semibold text-[#0B0F19] tracking-tight">
-              Frequently Asked Questions
-            </h3>
+            </p>
+            <ScrollRevealText
+              as="h2"
+              text="Frequently Asked Questions"
+              className="mt-2 font-display text-2xl font-extrabold tracking-[-0.03em] text-[#0B0F19] sm:text-3xl"
+            />
           </div>
           <ToolFaqAccordion
             items={[
               {
-                q: "Are these tools completely free to use?",
-                a: "Yes. All tools on this hub are 100% free with no credit card, login, or subscription required. You can generate checklists and calculate ROI models as often as you need.",
+                q: 'Are these tools completely free to use?',
+                a: 'Yes. All tools on this hub are 100% free with no credit card, login, or subscription required. You can generate checklists and calculate ROI models as often as you need.',
               },
               {
-                q: "Is my company data stored or shared?",
-                a: "No. Calculations run client-side directly in your web browser. We never sell, track, or share your proprietary pipeline metrics or hiring numbers.",
+                q: 'Is my company data stored or shared?',
+                a: 'No. Calculations run client-side directly in your web browser. We never sell, track, or share your proprietary pipeline metrics or hiring numbers.',
               },
               {
-                q: "Can Rhinon Labs build a dedicated custom tool for our team?",
-                a: "Yes. If your business requires custom customer portals, internal KPI dashboards, or automated AI agent workflows, we scope, build, and deploy production systems in 2–4 weeks.",
+                q: 'Can Rhinon Labs build a dedicated custom tool for our team?',
+                a: 'Yes. If your business requires custom customer portals, internal KPI dashboards, or automated AI agent workflows, we scope, build, and deploy production systems in 2–4 weeks.',
               },
             ]}
           />
+        </section>
+      </main>
+
+      <ScrollPanel tone="gradient" className="py-14 sm:py-20">
+        <div className={`${PANEL_CONTAINER} px-4 text-center sm:px-6`}>
+          <ScrollRevealText
+            as="h2"
+            text="Want a Custom Calculator or Internal Tool?"
+            className="font-display text-2xl font-extrabold tracking-[-0.03em] text-white sm:text-4xl"
+          />
+          <p className="mx-auto mt-3 max-w-xl text-sm text-white/85 sm:text-base">
+            We build tailored estimators, portals, and workflow automations for startups and
+            operations teams in 2–4 week sprints.
+          </p>
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <Link
+              href="/schedule-call"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              <span>Schedule 30-Min Call</span>
+              <ArrowRight className="h-5 w-5" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
-      </section>
+      </ScrollPanel>
+      {/* Breathing room between the last panel and the footer */}
+      <div aria-hidden="true" className="h-16 sm:h-24" />
     </div>
-      <KeywordGuide path="/tools" />
-    </>
   );
 }

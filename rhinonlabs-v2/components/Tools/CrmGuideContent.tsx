@@ -24,67 +24,67 @@ export function CrmGuideContent() {
   ];
 
   return (
-    <article className="landing-polish mt-16 border-t border-[#E3E8F2] pt-16 max-w-4xl mx-auto px-5 text-[#0B0F19] font-body">
+    <article className="mt-8 border-t border-[#E3E8F2] pt-12 max-w-6xl mx-auto px-2 sm:px-4 text-[#0B0F19] font-body">
       {/* Overview */}
-      <div className="mb-16 text-center max-w-3xl mx-auto">
-        <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-3 block">
+      <div className="mb-14 text-center max-w-3xl mx-auto">
+        <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans mb-3 block">
           Sales Operations Math
         </span>
-        <h2 className="text-3xl sm:text-4xl font-semibold text-[#0B0F19] tracking-tight mb-6">
+        <h2 className="font-display text-2xl sm:text-4xl font-extrabold text-[#0B0F19] tracking-tight mb-5">
           The Hidden Cost of Managing Deals in Spreadsheets
         </h2>
-        <p className="text-[#4A5670] leading-relaxed mb-4 text-base sm:text-lg">
+        <p className="text-[#1F2937] leading-7 mb-4 text-base sm:text-lg">
           In early-stage companies and boutique agencies, sales often start in Google Sheets or Notion. While free and flexible initially, spreadsheets quickly become an invisible revenue leak as deal volume expands. Without automated triggers, status stages depend entirely on individual rep memory.
         </p>
-        <p className="text-[#4A5670] leading-relaxed text-sm sm:text-base">
+        <p className="text-[#1F2937] leading-7 text-sm sm:text-base">
           This calculator measures two crucial dimensions of sales operational loss: <strong className="text-[#0B0F19]">unrealized revenue from dropped leads</strong> and <strong className="text-[#0B0F19]">wasted rep hours spent on repetitive reporting</strong> instead of talking to qualified prospects.
         </p>
       </div>
 
       {/* The Math & Methodology */}
-      <div className="mb-16">
+      <div className="mb-14">
         <div className="mb-8 text-center sm:text-left">
-          <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans mb-2 block">
+          <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans mb-2 block">
             How The Numbers Work
           </span>
-          <h2 className="text-2xl sm:text-3xl font-semibold text-[#0B0F19] tracking-tight">
+          <h2 className="font-display text-2xl sm:text-3xl font-extrabold text-[#0B0F19] tracking-tight">
             The ROI Calculation Methodology
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <TrendingUp className="w-5 h-5 text-[#0B0F19]" />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="border border-[#DCE3F2] bg-[#F0F3FA] hover:bg-white hover:border-[#002C70]/40 hover:shadow-lg transition-all p-6 sm:p-7 rounded-2xl flex flex-col gap-4">
+            <div className="h-14 w-14 rounded-xl bg-white border border-[#E3E8F2] text-[#002C70] flex items-center justify-center [&_svg]:h-7 [&_svg]:w-7">
+              <TrendingUp className="w-6 h-6" />
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#002C70] mb-1.5 block">
                 Factor 01
               </span>
-              <h3 className="text-lg font-semibold text-[#0B0F19] mb-2">Win Rate Uplift</h3>
-              <p className="text-[#4A5670] text-sm leading-relaxed">
+              <h3 className="font-display text-lg font-bold text-[#0B0F19] mb-2">Win Rate Uplift</h3>
+              <p className="text-[#1F2937] text-sm leading-6">
                 Based on enterprise sales benchmarks, automated reminders and stage clarity boost deal closure by an average of 25% to 29% across mid-market and SMB sales cycles.
               </p>
             </div>
           </div>
 
-          <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <Clock className="w-5 h-5 text-[#0B0F19]" />
+          <div className="border border-[#DCE3F2] bg-[#F0F3FA] hover:bg-white hover:border-[#002C70]/40 hover:shadow-lg transition-all p-6 sm:p-7 rounded-2xl flex flex-col gap-4">
+            <div className="h-14 w-14 rounded-xl bg-white border border-[#E3E8F2] text-[#002C70] flex items-center justify-center [&_svg]:h-7 [&_svg]:w-7">
+              <Clock className="w-6 h-6" />
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
+              <span className="text-[11px] font-bold uppercase tracking-widest text-[#002C70] mb-1.5 block">
                 Factor 02
               </span>
-              <h3 className="text-lg font-semibold text-[#0B0F19] mb-2">Reclaimed Hours</h3>
-              <p className="text-[#4A5670] text-sm leading-relaxed">
+              <h3 className="font-display text-lg font-bold text-[#0B0F19] mb-2">Reclaimed Hours</h3>
+              <p className="text-[#1F2937] text-sm leading-6">
                 Sales reps spend an average of 10+ hours weekly logging status updates, updating sheets, and compiling status emails. Modern CRM integrations automate up to 60% of this manual entry.
               </p>
             </div>
           </div>
 
           <div className="border border-gray-200 bg-white shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)] p-6 sm:p-7 rounded-[12px] flex flex-col gap-4">
-            <div className="w-fit px-3 py-3 rounded-lg bg-[#F2F5FC] border border-[#1C2BFF]/15 text-[#1C2BFF] flex items-center justify-center">
-              <Calculator className="w-5 h-5 text-[#0B0F19]" />
+            <div className="h-14 w-14 rounded-xl bg-white border border-[#E3E8F2] text-[#002C70] flex items-center justify-center [&_svg]:h-7 [&_svg]:w-7">
+              <Calculator className="w-6 h-6 text-[#0B0F19]" />
             </div>
             <div>
               <span className="text-[10px] font-bold uppercase tracking-widest text-[#6B7891] mb-1.5 block">
@@ -107,15 +107,15 @@ export function CrmGuideContent() {
         </p>
         <ul className="space-y-3 text-sm text-[#4A5670] mb-4">
           <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
+            <CheckCircle2 className="w-6 h-6 text-[#4A5670] shrink-0" />
             <span>Win rate lifts from 20% to ~25.8% through prompt multi-touch follow-ups.</span>
           </li>
           <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
+            <CheckCircle2 className="w-6 h-6 text-[#4A5670] shrink-0" />
             <span>Over 1,200 annual manual reporting hours are redirected toward active deal discovery.</span>
           </li>
           <li className="flex items-center gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-[#4A5670] shrink-0" />
+            <CheckCircle2 className="w-6 h-6 text-[#4A5670] shrink-0" />
             <span>Generates over ₹75 Lakhs in incremental pipeline revenue within 12 months.</span>
           </li>
         </ul>
@@ -131,7 +131,7 @@ export function CrmGuideContent() {
           href="/services/internal-dashboards"
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gray-100 hover:bg-white/20 text-[#0B0F19] text-sm font-medium transition-colors shrink-0"
         >
-          Explore Dashboards <ArrowRight className="w-4 h-4" />
+          Explore Dashboards <ArrowRight className="w-6 h-6" />
         </Link>
       </div>
 

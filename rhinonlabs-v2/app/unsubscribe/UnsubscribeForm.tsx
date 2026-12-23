@@ -110,7 +110,7 @@ export default function UnsubscribeForm() {
               {/* Header Badge & Title */}
               <div className="flex items-center space-x-2 text-xs uppercase tracking-widest text-neutral-400 font-medium mb-3">
                 <span className="inline-flex items-center justify-center p-1.5 rounded-lg bg-red-500/10 text-red-400 border border-red-500/20">
-                  <MailX className="w-4 h-4" />
+                  <MailX className="w-5 h-5" />
                 </span>
                 <span>Email Preferences</span>
               </div>
@@ -131,7 +131,7 @@ export default function UnsubscribeForm() {
 
                   {isEditingEmail ? (
                     <div className="relative">
-                      <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400" />
+                      <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 w-5 h-5 text-neutral-400" />
                       <input
                         type="email"
                         required
@@ -144,7 +144,7 @@ export default function UnsubscribeForm() {
                   ) : (
                     <div className="flex items-center justify-between bg-[#161B22] border border-neutral-800 px-4 py-3 rounded-xl">
                       <div className="flex items-center space-x-3 truncate">
-                        <Mail className="w-4 h-4 text-blue-400 shrink-0" />
+                        <Mail className="w-5 h-5 text-blue-400 shrink-0" />
                         <span className="text-sm font-medium text-neutral-200 truncate">
                           {email}
                         </span>
@@ -181,7 +181,7 @@ export default function UnsubscribeForm() {
                         >
                           <div className="flex items-center space-x-3 text-sm">
                             <div
-                              className={`w-4 h-4 rounded-full border flex items-center justify-center transition-colors ${
+                              className={`w-5 h-5 rounded-full border flex items-center justify-center transition-colors ${
                                 isSelected
                                   ? "border-blue-400 bg-blue-500"
                                   : "border-neutral-600 bg-transparent"
@@ -199,7 +199,7 @@ export default function UnsubscribeForm() {
                               animate={{ scale: 1 }}
                               className="text-blue-400"
                             >
-                              <ChevronRight className="w-4 h-4" />
+                              <ChevronRight className="w-5 h-5" />
                             </motion.span>
                           )}
                         </label>
@@ -236,7 +236,7 @@ export default function UnsubscribeForm() {
                     animate={{ opacity: 1, y: 0 }}
                     className="flex items-start space-x-2.5 p-3.5 bg-red-500/10 border border-red-500/20 rounded-xl text-red-300 text-xs leading-relaxed"
                   >
-                    <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-400" />
+                    <AlertCircle className="w-5 h-5 shrink-0 mt-0.5 text-red-400" />
                     <span>{error}</span>
                   </motion.div>
                 )}
@@ -250,13 +250,13 @@ export default function UnsubscribeForm() {
                   >
                     {loading ? (
                       <div className="flex items-center space-x-2">
-                        <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                        <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                         <span>Processing...</span>
                       </div>
                     ) : (
                       <>
                         <span>Unsubscribe</span>
-                        <ArrowRight className="w-4 h-4" />
+                        <ArrowRight className="w-5 h-5" />
                       </>
                     )}
                   </button>

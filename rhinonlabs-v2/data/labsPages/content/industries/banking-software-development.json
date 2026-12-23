@@ -1,0 +1,360 @@
+{
+  "n": 68,
+  "type": "industry",
+  "category": null,
+  "slug": "banking-software-development",
+  "nav": "Banking Software Development",
+  "menuGroup": "FINANCE & CONSUMER",
+  "seo": {
+    "metaTitle": "Banking Software Development Company | Rhinon Labs",
+    "metaDesc": "Mobile banking apps, core and BaaS integrations, card controls and staff portals for neobanks, credit unions and banks. Layered security and audit logs built in."
+  },
+  "hero": {
+    "title": "Mobile Banking App Development Services for Neobanks, Credit Unions and Banks",
+    "intro": "Your customers judge your bank by an app they open several times a week. Our mobile banking app developers build that app and the layer behind it. It connects to your core, card processor and BaaS partner. You do not have to replace any of them.",
+    "ctaLabel": "Plan My Banking App",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Core stays in place",
+        "text": "We put an API layer in front of your core banking system instead of asking you to migrate it."
+      },
+      {
+        "title": "Layered authentication",
+        "text": "Biometrics, device binding and step-up checks on risky actions such as adding a payee."
+      },
+      {
+        "title": "Staff tools included",
+        "text": "Support and operations staff get a portal to see what the customer sees, with every lookup logged."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "iOS and Android banking apps. You also get a web banking portal if you need one, a layer that links your core and partners, and a staff portal."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Neobanks built on banking-as-a-service, and credit unions and community banks updating digital channels. Also fintechs adding accounts or cards."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first release covers login, balances, transactions, transfers and card controls. It usually takes 8 to 10 weeks once core or partner sandbox access is ready."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead for integration and security design, mobile engineers and a backend engineer. QA covers device and accessibility testing."
+    },
+    {
+      "title": "Ownership",
+      "text": "Source code, app store accounts, cloud infrastructure and keys are in your name. We document the code for your IT team."
+    },
+    {
+      "title": "Core systems",
+      "text": "We connect to cores and partners through their published APIs or middleware. That includes Temenos, Finacle, Unit, Treasury Prime, Marqeta and Plaid."
+    }
+  ],
+  "overview": {
+    "title": "Banking IT Services That Start at the Core Integration",
+    "paragraphs": [
+      "Most banking IT services projects stall in the same place: the core. It speaks a batch file format, or a SOAP interface designed for branch terminals, and the new app needs real-time balances. We start by building a thin API layer that translates between the two, caches what is safe to cache, and queues writes such as transfers so they are posted exactly once.",
+      "Custom banking software development on top of that layer is mostly about trust. Customers need to see a pending card transaction within seconds, freeze a lost card without calling, and understand why a transfer is on hold. Staff need to see the same view when the customer calls. We design both sides together, so support never has to guess what the app is showing.",
+      "Security is layered rather than bolted on. Device binding at enrollment, biometric sign-in, step-up authentication for new payees and large transfers, session limits, certificate pinning and a full audit log of customer and staff actions. Your compliance team reviews the controls against the rules that apply to you, and that scope is written down before the build.",
+      "Behind every banking app is a core that was built decades ago and speaks ISO 8583, SOAP or a nightly file. Product teams that ignore this ship an app that cannot show a balance without a timeout. We start at the core integration: an adapter layer that caches safely, retries without double-posting and exposes clean APIs to the mobile app. The app is then built on that layer, with step-up authentication on transfers."
+    ],
+    "callout": {
+      "title": "Core system blocking the app?",
+      "text": "Book a call and tell us which core you run. We will outline the adapter first.",
+      "cta": "Scope My Adapter"
+    }
+  },
+  "workflow": {
+    "title": "What Happens When a Customer Sends Money",
+    "steps": [
+      {
+        "title": "Authenticate",
+        "text": "The app checks the bound device and biometrics, and asks for step-up if the payee is new."
+      },
+      {
+        "title": "Validate",
+        "text": "The integration layer checks balance, limits and fraud rules before anything posts."
+      },
+      {
+        "title": "Post",
+        "text": "The transfer is sent to the core or BaaS partner with an idempotency key and tracked to completion."
+      },
+      {
+        "title": "Notify and log",
+        "text": "The customer gets a push notification, and the event is logged for staff and audit."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which core and partners you run on. We will outline the integration layer with you on the first call.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Mobile Application Development for Banking, Screen by Screen",
+    "items": [
+      {
+        "title": "Customer Banking Apps",
+        "text": "Accounts, transactions with merchant names and categories, transfers, bill pay, statements and alerts in React Native or native Swift and Kotlin. Accessibility is tested with VoiceOver and TalkBack."
+      },
+      {
+        "title": "Integrations With Banking API Providers",
+        "text": "We connect to BaaS platforms such as Unit, Treasury Prime, Synctera or your core's API, and to Plaid for external account linking. Each integration gets retry handling, monitoring and a sandbox test suite."
+      },
+      {
+        "title": "Fintech Banking Apps on Banking-as-a-Service",
+        "text": "For fintechs launching accounts or cards, we build the app, onboarding and ledger mirror on top of a BaaS partner, so you can launch without building a bank."
+      },
+      {
+        "title": "Card Controls and Card Issuing",
+        "text": "Freeze and unfreeze, spending limits, merchant category blocks, virtual cards and PIN reset through issuing processors such as Marqeta or Lithic."
+      },
+      {
+        "title": "Staff and Support Portals",
+        "text": "A web portal for support and operations staff to view accounts, reverse fees, reset devices and open disputes, with role-based permissions and an audit trail on every action."
+      },
+      {
+        "title": "Releases From Your Mobile Banking App Development Company",
+        "text": "We run staged rollouts, app store submissions, crash monitoring and forced-upgrade logic for old app versions, so a fix reaches customers without a support spike."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What a Bank App Must Get Right on Day One",
+    "items": [
+      {
+        "title": "No core replacement",
+        "text": "We modernize the channel and keep the core you already trust."
+      },
+      {
+        "title": "Security reviewed per release",
+        "text": "Dependency scans, static analysis and a security checklist run before each release."
+      },
+      {
+        "title": "Staff view matches customer view",
+        "text": "Support sees exactly what the customer sees, which shortens calls."
+      },
+      {
+        "title": "Documentation for your examiners",
+        "text": "Architecture, data flow and access control documents your compliance team can work from."
+      },
+      {
+        "title": "Weekly demos on staging",
+        "text": "Your product and risk teams review real builds every week."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We review your core, partners, current app and compliance scope in a 2 or 4 week workshop.",
+      "deliverable": "Integration architecture and fixed estimate"
+    },
+    {
+      "title": "Security design",
+      "text": "We define authentication, session, logging and data handling controls with your risk team.",
+      "deliverable": "Security design document"
+    },
+    {
+      "title": "Build",
+      "text": "We build the API layer and apps in two-week cycles with weekly demos.",
+      "deliverable": "Staging apps on TestFlight and Play internal track"
+    },
+    {
+      "title": "Testing",
+      "text": "We run functional, accessibility and penetration testing with your chosen testing firm.",
+      "deliverable": "Test reports and remediation log"
+    },
+    {
+      "title": "Launch and support",
+      "text": "We launch to a pilot group, then to all customers, and support releases after.",
+      "deliverable": "Release runbook and monitoring"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Swift"
+    },
+    {
+      "name": "Kotlin"
+    },
+    {
+      "name": "React Native"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Plaid"
+    },
+    {
+      "name": "Marqeta"
+    },
+    {
+      "name": "Unit"
+    },
+    {
+      "name": "AWS"
+    },
+    {
+      "name": "Sentry"
+    }
+  ],
+  "industries": [
+    "Neobanks",
+    "Credit unions",
+    "Community banks",
+    "Embedded finance in SaaS"
+  ],
+  "pricing": {
+    "title": "What a Banking App Costs",
+    "range": "",
+    "intro": "The core and partner integrations set the cost more than the app screens do.",
+    "paragraphs": [
+      "An app on a modern BaaS partner with good APIs is the smaller build. A bank with a legacy core that needs a translation layer, batch file handling and staff tools is larger. Card issuing, bill pay and lending each add a module. We give a fixed estimate after discovery, with the discovery fee credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Core access",
+        "text": "Modern REST APIs are quicker to integrate than batch files or legacy interfaces."
+      },
+      {
+        "title": "Feature modules",
+        "text": "Cards, bill pay, check deposit and lending each bring their own partner and flows."
+      },
+      {
+        "title": "Security testing",
+        "text": "Third-party penetration tests and remediation cycles add time before launch."
+      },
+      {
+        "title": "Staff tooling",
+        "text": "Support, dispute and back-office portals are often as large as the customer app."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Rules That Shape Banking Software",
+    "intro": "Banks and their partners carry the regulatory obligations. We build safeguards that support them and agree the scope in writing.",
+    "rows": [
+      {
+        "rule": "FFIEC authentication guidance (US)",
+        "requirement": "Financial institutions are expected to use layered security and risk-based authentication, including multi-factor authentication where risk warrants.",
+        "whatWeBuild": "Device binding, biometrics, step-up checks for risky actions and session controls."
+      },
+      {
+        "rule": "GLBA (US)",
+        "requirement": "Financial institutions must safeguard customers' nonpublic personal information and give privacy notices.",
+        "whatWeBuild": "Encryption in transit and at rest, role-based staff access, audit logs and privacy notice screens."
+      },
+      {
+        "rule": "PSD2 and UK Open Banking",
+        "requirement": "Banks must offer secure access to account data and payments for authorized third parties, with strong customer authentication.",
+        "whatWeBuild": "Consent screens, token-based third-party access and strong authentication flows."
+      },
+      {
+        "rule": "PCI DSS",
+        "requirement": "Card data must be protected wherever it is stored, processed or transmitted.",
+        "whatWeBuild": "Card details displayed through the issuing processor's secure components, so the app backend never stores full card numbers."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we have to replace our core banking system?",
+      "a": "No. We build an API layer in front of it. Core replacement is a separate, much larger decision we can advise on later."
+    },
+    {
+      "q": "Native or React Native for a banking app?",
+      "a": "Both work. React Native shares most code across iOS and Android. Native Swift and Kotlin suit teams with existing native code or very specific security tooling needs."
+    },
+    {
+      "q": "How do you handle penetration testing?",
+      "a": "We plan for it in the schedule, support your chosen testing firm, and fix findings before launch. We do not mark our own homework."
+    },
+    {
+      "q": "Can you work with our existing app?",
+      "a": "Yes. We often take over an existing app, stabilize it, add tests, and then add features."
+    },
+    {
+      "q": "Which banking API providers do you use?",
+      "a": "Whichever your bank or partner already uses. Common ones include Unit, Treasury Prime, Synctera, Marqeta, Lithic and Plaid."
+    }
+  ],
+  "relatedSlugs": [
+    "fintech-software-development",
+    "insurance-software-development",
+    "wearable-app-development"
+  ],
+  "finalCta": {
+    "title": "Modernize the App Without Touching the Core",
+    "text": "Tell us your core, partners and the complaints your support team hears most. We will scope the first release around them.",
+    "bullets": [
+      "API layer over your existing core",
+      "Security design agreed before build",
+      "Code and accounts in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Custom banking software vs a white-label banking app",
+    "intro": "How much of the experience and the integration you control.",
+    "columns": [
+      "On",
+      "Off-the-shelf banking app",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Core integration",
+        "Limited to the vendor's supported cores",
+        "Adapter built to your core, including legacy interfaces"
+      ],
+      [
+        "User journey",
+        "Fixed screens, brand colors only",
+        "Flows designed around your customers and products"
+      ],
+      [
+        "Security",
+        "Defined by the vendor",
+        "MFA, device binding and audit logs; compliance scope agreed in writing"
+      ],
+      [
+        "Roadmap",
+        "Vendor's priority list",
+        "Your backlog, built to your milestones"
+      ],
+      [
+        "Ownership",
+        "Licence, recurring fees",
+        "You own the code and cloud accounts"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two to four weeks to map the core, payment rails, security design and screens, ending with a fixed estimate.",
+      "bestFor": "Banks and fintechs with an unclear core integration.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the adapter layer, mobile apps and admin console to a fixed scope.",
+      "bestFor": "Neobanks and credit unions with a defined first release.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who extend products, rails and reporting after launch.",
+      "bestFor": "Teams with a long product backlog.",
+      "featured": false
+    }
+  ]
+}

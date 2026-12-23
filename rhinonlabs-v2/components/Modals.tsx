@@ -2,6 +2,7 @@
 
 import { X } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   CASE_STUDIES,
   CaseStudy,
@@ -19,6 +20,12 @@ interface ModalWrapperProps {
 }
 
 function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapperProps) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -28,11 +35,11 @@ function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapper
     return () => window.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
-  if (!open) return null;
+  if (!open || !mounted) return null;
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-obsidian/70 backdrop-blur-sm"
+      className="fixed inset-0 z-[100] flex items-start sm:items-center justify-center p-4 pt-6 pb-8 bg-obsidian/70 backdrop-blur-sm overflow-y-auto"
       role="dialog"
       aria-modal="true"
       onClick={onClose}
@@ -58,12 +65,13 @@ function ModalWrapper({ open, onClose, title, subtitle, children }: ModalWrapper
             aria-label="Close dialog"
             className="w-9 h-9 rounded-full border border-border-subtle flex items-center justify-center text-ink-primary hover:bg-off-white cursor-pointer shrink-0"
           >
-            <X className="w-4 h-4" aria-hidden="true" />
+            <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
         {children}
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
 
@@ -193,7 +201,7 @@ export function EstimatorModal({ open, onClose, onApplyEstimate }: EstimatorModa
               Indicative Fixed Price
             </span>
             <p className="font-headline text-title-lg text-light-primary tabular-nums mt-0.5">
-              {activeEst.price}
+              {/* {activeEst.price} */}
             </p>
           </div>
           <div>
@@ -297,7 +305,7 @@ export function CaseStudyModal({
             </div>
             <div>
               <h4 className="font-headline text-title-md text-ink-primary">
-                What RhinonLabs Built
+                What Rhinon Labs Built
               </h4>
               <p className="font-body text-body-md text-ink-secondary mt-1">
                 {selectedCase.built}
@@ -378,12 +386,14 @@ interface TestimonialModalProps {
   testimonial: TestimonialItem | null;
   onClose: () => void;
   onNavigateContact: (topic?: string, request?: string) => void;
+  onOpenScheduler?: () => void;
 }
 
 export function TestimonialModal({
   testimonial,
   onClose,
   onNavigateContact,
+  onOpenScheduler,
 }: TestimonialModalProps) {
   if (!testimonial) return null;
 
@@ -414,7 +424,8 @@ export function TestimonialModal({
             type="button"
             onClick={() => {
               onClose();
-              onNavigateContact('New product or MVP', `Inspired by ${testimonial.role} engagement.`);
+              if (onOpenScheduler) onOpenScheduler();
+              else onNavigateContact('New product or MVP', `Inspired by ${testimonial.role} engagement.`);
             }}
             className="px-6 py-2.5 rounded-full bg-[#0B0F19] text-white font-body text-label-lg hover:bg-[#1A2238] transition-colors cursor-pointer"
           >

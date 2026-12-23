@@ -527,7 +527,7 @@
       }
     ]
   },
-  "/book-a-discovery-call": {
+  "/schedule-call": {
     "title": "Book a Software Consultation",
     "heading": "Free Discovery Call Software",
     "intro": "A startup tech consultation can cover what to build first, which integration to test or where automation might remove repeated work.",

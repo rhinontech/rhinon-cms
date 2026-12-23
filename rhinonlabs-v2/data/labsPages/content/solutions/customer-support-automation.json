@@ -1,0 +1,338 @@
+{
+  "n": 51,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "customer-support-automation",
+  "nav": "Customer Support Automation",
+  "menuGroup": "HR & OPERATIONS",
+  "seo": {
+    "metaTitle": "AI Support Bot and Help Desk Automation | Rhinon Labs",
+    "metaDesc": "AI support bots, ticket triage and help desk automation built on your docs and tools, with clean handoff to human agents. For SaaS and service companies."
+  },
+  "hero": {
+    "title": "Customer Support Automation That Answers, Routes and Knows When to Hand Off",
+    "intro": "We build a knowledge base support bot that answers from your help center and past tickets. It cites its sources. It passes the chat to a person when it is unsure. Behind it, tickets get tagged, ranked and routed before an agent opens the queue.",
+    "ctaLabel": "Plan My Support Automation",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Answers with sources",
+        "text": "Every bot reply links the article or policy it came from, so customers and agents can check it."
+      },
+      {
+        "title": "Human handoff built in",
+        "text": "The bot passes full context to an agent instead of making the customer repeat themselves."
+      },
+      {
+        "title": "Inside your help desk",
+        "text": "We work with Zendesk, Intercom, Freshdesk, Help Scout or your own ticket table."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A support bot for your site or app. Automatic ticket sorting in your help desk. Drafted replies for agents. A dashboard of what the bot solved and what it passed on."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies, HealthTech software vendors and service businesses whose agents answer the same questions every day."
+    },
+    {
+      "title": "Timeline",
+      "text": "A bot answering from your help center typically goes live in 3 to 6 weeks. Sorting and drafting inside the help desk adds 2 to 4 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer for search and testing, a full-stack engineer for the widget and help desk link, and a lead who works with your support manager."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the bot code, the prompts, the test sets and the search index, all running in your cloud account."
+    },
+    {
+      "title": "Escalation rules",
+      "text": "Refunds, account changes, outages and angry customers go straight to a person. You set the list, and we test it before launch."
+    }
+  ],
+  "overview": {
+    "title": "Support Ticket Routing Automation That Reads the Ticket First",
+    "paragraphs": [
+      "Keyword rules route a ticket that says \"billing\" to billing, even when the customer is actually reporting a login bug on the invoices page. Routing by meaning works better. A classifier reads the subject, body, customer plan and recent history, then sets category, priority, language and owner. It explains its choice in an internal note, and agents can correct it in one click, which feeds the next round of evaluation.",
+      "When teams ask about customer support automation cost, the honest answer depends on how much of the workload is answerable from documents you already have. We measure that first. We pull a sample of recent tickets, mark which ones a bot could resolve from your help center, and show you the gap. Sometimes the best first step is writing ten missing help articles, not building a bot.",
+      "Keyword rules send a ticket that says billing to the billing queue, even when the customer is reporting a login bug on the invoices page. Without understanding the message, agents re-route by hand and first replies slip. We build automation that classifies by meaning, suggests a draft from your help center, assigns by skill and load, and tracks response targets. Low-confidence or upset messages go straight to a person. The queue shows why each ticket was routed."
+    ],
+    "callout": {
+      "title": "Tickets landing in the wrong queue?",
+      "text": "Book a call and bring your last 100 tickets; we will test routing on them.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "What happens to a customer question",
+    "steps": [
+      {
+        "title": "Customer asks",
+        "text": "In the chat widget, by email or through the in-app help panel."
+      },
+      {
+        "title": "Bot retrieves and answers",
+        "text": "It searches your help center, product docs and resolved tickets, then answers with links, or asks one clarifying question."
+      },
+      {
+        "title": "Escalate when needed",
+        "text": "Low confidence, a sensitive topic or a request for a person opens a ticket with the transcript and a summary attached."
+      },
+      {
+        "title": "Agent finishes",
+        "text": "The ticket arrives tagged and prioritized, with a drafted reply the agent can edit and send."
+      }
+    ],
+    "banner": {
+      "text": "Export a month of tickets and we will show you which ones a bot could have answered.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Customer Service Automation Software We Build",
+    "items": [
+      {
+        "title": "AI Customer Support Agent for Your Website and App",
+        "text": "A chat agent grounded in your documentation that answers questions, looks up order or account status through your API and collects details before handoff. It refuses to guess on topics you mark as off-limits."
+      },
+      {
+        "title": "Help Desk Automation in Zendesk, Intercom or Freshdesk",
+        "text": "Auto-tagging, priority setting, SLA timers, macros suggested per ticket and merge detection for duplicate reports. It runs as an app or webhook service inside the help desk you already pay for."
+      },
+      {
+        "title": "Support Inbox Triage Automation for Shared Email",
+        "text": "For teams that still work from support@ in Gmail or Outlook, we classify, label and assign each email and draft a first reply. Urgent messages ping the on-call person in Slack."
+      },
+      {
+        "title": "Agent Reply Drafting",
+        "text": "Agents open a ticket and find a drafted answer built from your macros and docs, with the sources listed. They edit and send, and the edits are logged to improve the drafts."
+      },
+      {
+        "title": "Help Center Gap Reports",
+        "text": "Questions the bot could not answer are clustered weekly into topics. Your team sees exactly which articles to write next."
+      },
+      {
+        "title": "Live Handoff and Ticket Creation",
+        "text": "When the bot hands over, the agent gets the transcript, the customer record and a two-line summary. The customer stays in the same chat window."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Happens When the Bot Knows When to Stop",
+    "items": [
+      {
+        "title": "Evaluation before launch",
+        "text": "We test the bot on a set of real past questions with known good answers and share the results with you."
+      },
+      {
+        "title": "Source-grounded answers",
+        "text": "Replies come from your content, and the bot says it does not know when nothing relevant is found."
+      },
+      {
+        "title": "Every conversation logged",
+        "text": "Transcripts, retrieved sources and handoff reasons are stored for review."
+      },
+      {
+        "title": "Monitoring after launch",
+        "text": "We watch escalation rates and flagged answers and adjust retrieval or prompts when they drift."
+      },
+      {
+        "title": "Sensitive data handling",
+        "text": "PII redaction in logs, role-based access to transcripts and encryption at rest and in transit."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Ticket audit",
+      "text": "We sample recent tickets and label what was answerable, what needed account access and what needed a person.",
+      "deliverable": "Ticket analysis and automation plan"
+    },
+    {
+      "title": "Content prep",
+      "text": "We index your help center, docs and resolved tickets and flag outdated or missing articles.",
+      "deliverable": "Vector index and content gap list"
+    },
+    {
+      "title": "Build",
+      "text": "Widget, retrieval, handoff and help desk integration built on staging with weekly demos.",
+      "deliverable": "Working bot and triage in staging"
+    },
+    {
+      "title": "Evaluate",
+      "text": "The bot is scored against an agreed question set, and your support lead reviews the misses.",
+      "deliverable": "Evaluation report and launch sign-off"
+    },
+    {
+      "title": "Launch",
+      "text": "Rollout to a share of traffic, then full rollout, with weekly monitoring reports.",
+      "deliverable": "Live bot, dashboard and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "LlamaIndex"
+    },
+    {
+      "name": "PostgreSQL with pgvector"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "React"
+    },
+    {
+      "name": "Socket.IO"
+    },
+    {
+      "name": "Zendesk API"
+    },
+    {
+      "name": "Intercom API"
+    },
+    {
+      "name": "Slack API"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Ecommerce",
+    "Construction and ConTech"
+  ],
+  "pricing": {
+    "title": "What support automation costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "We price each piece separately: the bot, the triage, and agent drafting.",
+    "paragraphs": [
+      "A bot answering from a clean help center is at the lower end. A bot that also looks up account data, handles several languages and hands off into a custom help desk sits higher. Model usage and hosting are billed to your own accounts, and we estimate them during discovery from your ticket volume."
+    ],
+    "factors": [
+      {
+        "title": "State of your documentation",
+        "text": "Outdated or missing articles need fixing before a bot can answer well."
+      },
+      {
+        "title": "Account actions",
+        "text": "Looking up orders or changing settings through your API adds integration and permission work."
+      },
+      {
+        "title": "Languages and channels",
+        "text": "Each extra language and channel, such as WhatsApp or email, needs its own testing."
+      },
+      {
+        "title": "Volume",
+        "text": "High conversation volume affects model cost and may justify caching or a smaller model for simple questions."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Will the bot make things up?",
+      "a": "It is built to answer only from your content and to say when it cannot find an answer. We test this before launch on real questions and monitor flagged answers after."
+    },
+    {
+      "q": "Can it work with our existing help desk?",
+      "a": "Yes. We integrate with Zendesk, Intercom, Freshdesk and Help Scout through their APIs, or with a custom ticket system."
+    },
+    {
+      "q": "What if a customer wants a human?",
+      "a": "They get one. The bot hands over on request, on low confidence or on topics you mark as human-only, and the agent sees the full transcript."
+    },
+    {
+      "q": "Can the bot handle health or account data?",
+      "a": "It can, with safeguards: redaction in logs, role-based access, encryption and data residency choices. The compliance scope is agreed in writing for each project."
+    },
+    {
+      "q": "How do we keep answers current?",
+      "a": "The index re-syncs when help articles change. The weekly gap report shows which questions need new content."
+    }
+  ],
+  "relatedSlugs": [
+    "sales-automation",
+    "employee-onboarding-automation",
+    "lead-qualification-agent"
+  ],
+  "finalCta": {
+    "title": "See which tickets a bot could close",
+    "text": "Share a sample of recent tickets under NDA. We will show you the answerable share and what it would take to automate it.",
+    "bullets": [
+      "Answers grounded in your own docs",
+      "Clean handoff to your agents",
+      "Evaluated before launch, monitored after"
+    ]
+  },
+  "matrix": {
+    "title": "Helpdesk keyword rules vs meaning-based support automation",
+    "intro": "This compares built-in helpdesk rules with automation that reads each ticket.",
+    "columns": [
+      "On",
+      "Helpdesk keyword rules",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Per-agent upgrades for automation tiers",
+        "Fixed build price on top of your current helpdesk"
+      ],
+      [
+        "Routing",
+        "Matches words in the subject",
+        "Classifies by meaning and shows its reason"
+      ],
+      [
+        "Draft replies",
+        "Canned macros",
+        "Drafts grounded in your help center articles"
+      ],
+      [
+        "Escalation",
+        "Manual flagging",
+        "Upset or low-confidence tickets sent to a person"
+      ],
+      [
+        "Workload",
+        "Round-robin",
+        "Assignment by skill and current load"
+      ],
+      [
+        "Tuning",
+        "Edit rules one at a time",
+        "Tested against your past tickets before each change"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Support discovery",
+      "text": "A 2 or 4 week workshop sorting ticket types and routes, with a fixed estimate.",
+      "bestFor": "Teams unsure what to automate",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price automation build",
+      "text": "Classification, drafts, routing and dashboard in milestones, indicative $4,000 to $39,000.",
+      "bestFor": "A support team on one helpdesk",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour to extend channels and rules.",
+      "bestFor": "Growing support operations",
+      "featured": false
+    }
+  ]
+}

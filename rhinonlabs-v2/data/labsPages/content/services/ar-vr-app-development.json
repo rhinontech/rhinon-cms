@@ -1,0 +1,328 @@
+{
+  "n": 34,
+  "type": "service",
+  "category": "services",
+  "slug": "ar-vr-app-development",
+  "nav": "AR/VR App Development",
+  "menuGroup": "PRODUCT ENGINEERING",
+  "seo": {
+    "metaTitle": "AR VR Development Company | Rhinon Labs",
+    "metaDesc": "ARKit, ARCore, Unity and WebXR apps for product visualization, site walkthroughs and training. Scoped pilots for startups and B2B teams, with code you own."
+  },
+  "hero": {
+    "title": "Augmented Reality Development Company for Practical Use Cases",
+    "intro": "We build AR and VR where it answers a real question. Will this fit in the room? Where does this duct run? How do I assemble this part? Custom AR VR app development starts with your 3D assets and the devices your users own. A small pilot then proves tracking and speed.",
+    "ctaLabel": "Scope My AR Pilot",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Use case before headset",
+        "text": "We pick phone AR, WebXR or a headset based on who uses it and where."
+      },
+      {
+        "title": "Asset pipeline",
+        "text": "CAD, BIM or product models are cleaned, decimated and exported to USDZ and glTF for real-time use."
+      },
+      {
+        "title": "Tested in real rooms",
+        "text": "Plane detection and anchors are checked in poor light and cluttered spaces, not just the office."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A working AR or VR app and the pipeline for your 3D assets. You also get an admin to swap models and analytics on how people use it."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Product, construction and training teams. Also ar vr app development for startups that need a convincing pilot before a sales push."
+    },
+    {
+      "title": "Timeline",
+      "text": "A scoped pilot for one use case typically ships in 4 to 10 weeks. Preparing the assets is often the longest step."
+    },
+    {
+      "title": "Team",
+      "text": "A Unity or native AR engineer, a 3D artist who optimizes assets, a backend engineer and a tester with target devices."
+    },
+    {
+      "title": "Ownership",
+      "text": "The source, the Unity project, the optimized assets and the cloud accounts all belong to you."
+    },
+    {
+      "title": "Devices",
+      "text": "iPhone and iPad with LiDAR, ARCore Android phones, Meta Quest, Apple Vision Pro and browsers with WebXR."
+    }
+  ],
+  "overview": {
+    "title": "What an AR App Development Company Should Ask First",
+    "paragraphs": [
+      "The first questions are physical. Will people stand in a showroom, a half-built floor or a warehouse? Do they hold a phone in one hand while working with the other? How heavy are the models? A furniture configurator and an MEP overlay on a job site share almost nothing beyond the word AR.",
+      "Most failures come from assets and tracking, not code. A 2 million polygon CAD export will stutter on a phone. A glossy floor confuses plane detection. We set polygon and texture budgets per device, test anchors in the real setting, and decide early whether image markers, QR anchors or geospatial anchors are needed for stable placement.",
+      "AR and VR projects fail when the use case is vague. A furniture viewer needs accurate scale and floor detection. A maintenance guide needs anchored steps that survive a worker moving around a machine. A VR training scenario needs comfort settings and a way to score the trainee. We prototype the single moment that matters on a real device in the first two weeks, then decide whether to build it native, in Unity or on the web."
+    ],
+    "callout": {
+      "title": "AR idea still a sketch?",
+      "text": "Book a call and we will prototype the one moment that has to work on a real device.",
+      "cta": "Prototype It"
+    }
+  },
+  "workflow": {
+    "title": "How an AR or VR Pilot Runs",
+    "steps": [
+      {
+        "title": "Scenario and device choice",
+        "text": "We define one task the user must finish and choose phone, headset or browser to match."
+      },
+      {
+        "title": "Asset preparation",
+        "text": "Your CAD, BIM or product files are reduced and textured for real-time rendering."
+      },
+      {
+        "title": "Interaction prototype",
+        "text": "Placement, scale, measuring or step-by-step overlays are tested with real users on site."
+      },
+      {
+        "title": "Pilot release",
+        "text": "TestFlight, Play internal track or a Quest build goes to your pilot group with session analytics."
+      }
+    ],
+    "banner": {
+      "text": "Send one model file and the room it should appear in. We will tell you what it takes to make it work on a phone.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Augmented Reality App Development Company Services",
+    "items": [
+      {
+        "title": "AR VR App Development Services for Product Visualization",
+        "text": "Place furniture, fixtures or equipment at true scale with ARKit and ARCore, switch finishes, and share a snapshot with a sales rep. Web AR via model-viewer avoids an app install for shoppers."
+      },
+      {
+        "title": "Site and Construction Overlays From an AR VR App Development Company",
+        "text": "Overlay BIM models from Revit or IFC files on a site to check ducting, sleeves and fixture positions. Anchoring uses survey points or QR markers so the model lines up with the slab."
+      },
+      {
+        "title": "Augmented Reality Developer for Guided Procedures",
+        "text": "Step-by-step overlays for assembly, maintenance or inspections, with checklists saved back to your system. Works hands-free on headsets where gloves make phones awkward."
+      },
+      {
+        "title": "VR Training Simulations",
+        "text": "Unity scenes on Meta Quest for safety drills or equipment practice, with scoring logged to a dashboard so supervisors see who finished what."
+      },
+      {
+        "title": "3D Asset Optimization Pipeline",
+        "text": "Scripts in Blender convert CAD and FBX files into lightweight glTF and USDZ, keeping a content admin where your team uploads new models without a developer."
+      },
+      {
+        "title": "Spatial Apps for Vision Pro",
+        "text": "RealityKit and SwiftUI apps for review sessions where several people inspect a design or model together."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Makes AR Work Outside the Demo Room",
+    "items": [
+      {
+        "title": "Device budgets set early",
+        "text": "Polygon, texture and draw-call limits are agreed per device before modeling starts."
+      },
+      {
+        "title": "Real-room testing",
+        "text": "We test tracking in low light, reflective floors and cluttered sites."
+      },
+      {
+        "title": "Content without developers",
+        "text": "An admin lets your team swap models and labels after launch."
+      },
+      {
+        "title": "Honest scope",
+        "text": "If a plain 3D viewer solves the problem, we say so before building AR."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Agree the user task, location, devices and source assets.",
+      "deliverable": "Scenario brief and device choice"
+    },
+    {
+      "title": "Asset audit",
+      "text": "Check models, set budgets and convert a sample.",
+      "deliverable": "Optimized sample asset on device"
+    },
+    {
+      "title": "Prototype",
+      "text": "Build placement and interaction for the core task.",
+      "deliverable": "Testable prototype build"
+    },
+    {
+      "title": "Pilot",
+      "text": "Release to a pilot group with session analytics.",
+      "deliverable": "Pilot build and usage report"
+    },
+    {
+      "title": "Rollout",
+      "text": "Store release, content admin and support plan.",
+      "deliverable": "Production app and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Unity"
+    },
+    {
+      "name": "ARKit"
+    },
+    {
+      "name": "ARCore"
+    },
+    {
+      "name": "RealityKit"
+    },
+    {
+      "name": "WebXR"
+    },
+    {
+      "name": "three.js"
+    },
+    {
+      "name": "Blender"
+    },
+    {
+      "name": "glTF"
+    },
+    {
+      "name": "Meta Quest SDK"
+    },
+    {
+      "name": "Node.js"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "Interior Design and Fit-Out",
+    "Retail"
+  ],
+  "pricing": {
+    "title": "What Drives AR and VR Cost",
+    "range": "",
+    "intro": "Asset volume and device count move the price more than screen count.",
+    "paragraphs": [
+      "We usually start with a discovery workshop that produces a fixed estimate for the pilot. The fee is credited to the build if you continue."
+    ],
+    "factors": [
+      {
+        "title": "Asset preparation",
+        "text": "Clean low-poly models cost little to adapt; dense CAD files need hours of reduction each."
+      },
+      {
+        "title": "Target devices",
+        "text": "Supporting phones, a headset and the browser means separate testing and tuning."
+      },
+      {
+        "title": "Anchoring accuracy",
+        "text": "Survey-grade alignment on a site needs more work than tabletop placement."
+      },
+      {
+        "title": "Backend and content admin",
+        "text": "User accounts, model libraries and analytics add backend scope."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do users need a headset?",
+      "a": "Usually not. Most business AR runs on phones and tablets, and web AR needs no install. Headsets suit hands-free tasks and training."
+    },
+    {
+      "q": "Can you use our Revit or SolidWorks files?",
+      "a": "Yes. We export and reduce them for real-time use, keeping the layers and metadata your users need."
+    },
+    {
+      "q": "How accurate is AR placement?",
+      "a": "It depends on anchoring. Tabletop placement is fine for visualization; aligning to building elements needs markers or survey points, and we test accuracy on your site."
+    },
+    {
+      "q": "Is a pilot worth it before a full build?",
+      "a": "Yes. A pilot shows whether tracking and performance hold up in the real environment before you fund more content."
+    },
+    {
+      "q": "Can the app work offline?",
+      "a": "Yes, models can be cached on the device for sites without signal."
+    }
+  ],
+  "relatedSlugs": [
+    "mobile-app-development",
+    "native-application-development",
+    "iot-development-services"
+  ],
+  "finalCta": {
+    "title": "Test Your AR Idea in a Real Room",
+    "text": "Share the task, the place and a sample model. We will scope a pilot that answers whether it works.",
+    "bullets": [
+      "Device and asset budgets agreed up front",
+      "Pilot tested on site",
+      "Code and assets owned by you"
+    ]
+  },
+  "matrix": {
+    "title": "Practical AR and VR delivery vs a showreel build",
+    "intro": "Whether it works on a real device in a real room.",
+    "columns": [
+      "On",
+      "Agency showreel build",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Starting point",
+        "Concept art and renders",
+        "Device prototype of the key interaction in two weeks"
+      ],
+      [
+        "Platform",
+        "Chosen by the agency's habits",
+        "ARKit, ARCore, Unity or WebXR chosen for the use case"
+      ],
+      [
+        "Content",
+        "Heavy models, slow to load",
+        "Optimized assets and a content pipeline you can use"
+      ],
+      [
+        "Testing",
+        "Office demo",
+        "Tested on target devices and lighting conditions"
+      ],
+      [
+        "Ownership",
+        "Closed project files",
+        "You own the source, assets and builds"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to prototype the key interaction on real devices and choose the platform.",
+      "bestFor": "Teams with an idea and no proof it works.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the AR or VR app, asset pipeline and tracking to a fixed scope.",
+      "bestFor": "Products with a proven prototype to ship.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who add scenes, content and device support.",
+      "bestFor": "Teams producing content and scenes continuously.",
+      "featured": false
+    }
+  ]
+}

@@ -101,7 +101,7 @@ export default function HeroShowcase() {
                 <div
                   className={`overflow-hidden rounded-xl border bg-[#0b0e18] p-1.5 transition-shadow duration-500 ${
                     isFront
-                      ? "border-[#1C2BFF]/40 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.95),0_0_60px_-10px_rgba(91,123,255,0.55)]"
+                      ? "border-[#002C70]/40 shadow-[0_40px_100px_-20px_rgba(0,0,0,0.95),0_0_60px_-10px_rgba(91,123,255,0.55)]"
                       : "border-gray-200 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.9)]"
                   }`}
                 >

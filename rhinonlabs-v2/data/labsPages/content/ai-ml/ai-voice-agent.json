@@ -1,0 +1,335 @@
+{
+  "n": 108,
+  "type": "solution",
+  "category": "ai-ml",
+  "slug": "ai-voice-agent",
+  "nav": "AI Voice Agent",
+  "menuGroup": "BUSINESS AUTOMATION",
+  "seo": {
+    "metaTitle": "Voice AI Platform Agents for Real Phone Calls | Rhinon Labs",
+    "metaDesc": "Phone agents that answer, book, qualify and transfer calls, built on Vapi, Retell, LiveKit or Twilio and wired into your calendar and CRM. You own it all."
+  },
+  "hero": {
+    "title": "Comparing Voice AI Companies? Hire the Team That Builds Your Agent",
+    "intro": "A voice agent has to answer in about one second. It needs a phone line, speech software, a language model and your booking system working together. Our AI voice agent services cover all of it. That includes call handling, calendar and CRM lookups, handoff to a person and call logs so you can fix mistakes.",
+    "ctaLabel": "Map My Phone Agent",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Latency budgets",
+        "text": "We measure every hop from caller speech to agent reply and cut the slow ones."
+      },
+      {
+        "title": "Warm transfer",
+        "text": "When the caller needs a person, the agent hands over with a spoken summary."
+      },
+      {
+        "title": "Every call logged",
+        "text": "Recording, transcript, tool calls and outcome are stored for review."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A phone agent on your own number. It connects to your calendar, CRM or ticketing tool. You get a call review dashboard and rules for when it hands over to a person."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Service businesses, field service teams, SaaS companies and software vendors serving clinics. It fits you if calls go unanswered after hours or staff spend time on repeat booking calls."
+    },
+    {
+      "title": "Timeline",
+      "text": "A single-purpose agent, such as booking or after-hours intake, usually ships in 4 to 10 weeks. That includes time for test calls."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead, a backend engineer for phone lines and integrations, and an AI engineer. The AI engineer owns prompts, turn-taking and the set of test calls."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own the code, prompts, phone numbers and platform accounts. The voice platform bills you directly."
+    },
+    {
+      "title": "Telephony",
+      "text": "Twilio, Telnyx or your existing SIP trunk. We add call recording and transfer to your team's phones or queue."
+    }
+  ],
+  "overview": {
+    "title": "From Voice Chatbot to Phone Agent: What Changes on a Real Call",
+    "paragraphs": [
+      "A voice chatbot in a demo hears clean audio and waits politely for you to finish. Real callers interrupt, talk over hold music, spell their surname twice and say \"yeah no\" when they mean no. The engineering work is in turn detection, barge-in handling, confirmation of names and numbers, and knowing when to stop and transfer.",
+      "We build an AI voice agent for startups and SMBs around one call type first. Booking calls, for example, need the agent to read live availability, offer two slots, confirm by reading back the date, write the appointment and send a text confirmation. Each of those steps is a tool call we test separately before testing the whole call.",
+      "After launch, every call is stored with its transcript and tool calls. Your team reviews flagged calls in a dashboard and marks what should have happened, and those calls join the test set for the next prompt change.",
+      "Missed calls are the quiet cost: the plumber's phone rings during a job, the clinic front desk is on hold with another patient, and the caller books with whoever answers. We build voice agents that pick up, ask the right questions, check live availability in your booking system and write the appointment back. When the caller asks something outside the script, the agent hands the call to a person with the transcript so far, instead of guessing."
+    ],
+    "callout": {
+      "title": "Losing callers to voicemail?",
+      "text": "Book a call and we will walk through one of your real call flows end to end.",
+      "cta": "Plan My Agent"
+    }
+  },
+  "workflow": {
+    "title": "What happens on a booking call",
+    "steps": [
+      {
+        "title": "Answer and identify",
+        "text": "The agent greets the caller and matches their number to a record in your CRM."
+      },
+      {
+        "title": "Understand the request",
+        "text": "It asks what they need and confirms anything it is unsure of by reading it back."
+      },
+      {
+        "title": "Act through tools",
+        "text": "It checks availability, books the slot and sends a confirmation text through your systems."
+      },
+      {
+        "title": "Transfer or close",
+        "text": "Complex or upset callers are warm-transferred. Every call ends with a summary in your CRM."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which call type eats your team's day. We will scope an agent for it.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Voice Agents We Build on AI Voice Platforms",
+    "items": [
+      {
+        "title": "Inbound Agents From an AI Voice Agent Company That Writes the Integrations",
+        "text": "After-hours answering, booking and intake agents that write directly into your calendar, CRM or field service tool. The integration work is where most voice projects stall, and it is where we spend our time."
+      },
+      {
+        "title": "Choosing the Best AI Voice Agent Platform for Your Call Volume",
+        "text": "Vapi, Retell, LiveKit Agents and a custom Twilio stack each trade off speed to launch, per-minute cost and control. We compare them on your call type and expected minutes before you commit."
+      },
+      {
+        "title": "Moving Over From Other AI Voice Agent Companies",
+        "text": "If you have an agent built on a closed platform, we move prompts, call flows and integrations into accounts you own. You keep your numbers and your call history."
+      },
+      {
+        "title": "Outbound Reminder and Confirmation Calls",
+        "text": "Appointment reminders, payment reminders and order status calls to contacts who have given consent. The agent handles reschedules and logs each outcome."
+      },
+      {
+        "title": "Lead Qualification by Phone",
+        "text": "The agent calls back inbound leads, asks your qualifying questions and books a sales call for the ones that fit. Answers land on the CRM record as structured fields."
+      },
+      {
+        "title": "Call Review and QA Dashboard",
+        "text": "Search calls by outcome, listen to the recording beside the transcript and tool log, and flag calls for prompt fixes. Flagged calls become test cases."
+      }
+    ]
+  },
+  "edge": {
+    "title": "Why our voice agents hold up",
+    "items": [
+      {
+        "title": "Test calls before launch",
+        "text": "We run scripted calls with interruptions, accents, background noise and wrong inputs against every release."
+      },
+      {
+        "title": "Confirmation on writes",
+        "text": "Names, dates and amounts are read back before the agent books or changes anything."
+      },
+      {
+        "title": "Platform-neutral",
+        "text": "We build on whichever voice platform fits, and keep your logic portable."
+      },
+      {
+        "title": "Cost visibility",
+        "text": "Per-minute costs for telephony, speech and model usage are tracked from day one."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Call audit",
+      "text": "We listen to a sample of your real calls and pick the call type to automate first.",
+      "deliverable": "Call type map and success criteria"
+    },
+    {
+      "title": "Platform choice",
+      "text": "Compare voice platforms on latency, cost per minute and control for your use case.",
+      "deliverable": "Platform recommendation with cost model"
+    },
+    {
+      "title": "Build",
+      "text": "Telephony, conversation flow, tool calls and transfer rules, with weekly test calls you can dial.",
+      "deliverable": "Agent on a staging number"
+    },
+    {
+      "title": "Call testing",
+      "text": "Scripted and live test calls covering edge cases, plus fixes to prompts and turn-taking.",
+      "deliverable": "Test call report and launch checklist"
+    },
+    {
+      "title": "Go live",
+      "text": "Route a share of real calls to the agent, review daily, then widen.",
+      "deliverable": "Production agent and review dashboard"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Twilio"
+    },
+    {
+      "name": "Vapi"
+    },
+    {
+      "name": "Retell AI"
+    },
+    {
+      "name": "LiveKit Agents"
+    },
+    {
+      "name": "Deepgram"
+    },
+    {
+      "name": "ElevenLabs"
+    },
+    {
+      "name": "OpenAI Realtime API"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "PostgreSQL"
+    }
+  ],
+  "industries": [
+    "Construction",
+    "HealthTech SaaS",
+    "Home services"
+  ],
+  "pricing": {
+    "title": "What a voice agent costs",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Build cost depends on the call type and the number of systems the agent must read and write.",
+    "paragraphs": [
+      "An after-hours message-taking agent sits at the lower end. A booking agent that reads live availability across several staff calendars, sends payment links by text and transfers to a queue sits higher.",
+      "Running cost is per minute: telephony, speech-to-text, text-to-speech and model tokens. We model it on your expected call minutes before you choose a platform."
+    ],
+    "factors": [
+      {
+        "title": "Integrations",
+        "text": "Each calendar, CRM or ticketing system the agent writes to adds build and test time."
+      },
+      {
+        "title": "Call complexity",
+        "text": "Branching calls with many outcomes need more test cases."
+      },
+      {
+        "title": "Platform choice",
+        "text": "Hosted platforms launch faster; a custom stack costs more upfront and less per minute at volume."
+      },
+      {
+        "title": "Languages",
+        "text": "Each language needs its own voices, prompts and test calls."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which voice platform should we use?",
+      "a": "It depends on call volume and how much control you need. Vapi and Retell are quick to launch, LiveKit gives more control, and a custom Twilio stack can be cheaper at high volume. We compare them on your call type before deciding."
+    },
+    {
+      "q": "Can callers tell it is an AI?",
+      "a": "Often yes, and we recommend the agent says so at the start of the call. Being upfront reduces frustration and helps with disclosure rules in some places."
+    },
+    {
+      "q": "Can it make outbound calls?",
+      "a": "Yes, to contacts who have consented. In the US, the FCC treats AI-generated voices as artificial voices under the TCPA, so we build consent checks into the call list and your counsel agrees the scope in writing."
+    },
+    {
+      "q": "What happens when the agent gets stuck?",
+      "a": "It transfers to a person with a short summary, or takes a message if nobody is available. Stuck calls are flagged in the dashboard for review."
+    },
+    {
+      "q": "How fast does it respond?",
+      "a": "We aim for replies that feel like a natural pause and measure the latency of every hop during testing. Actual speed depends on the platform, model and network path you choose."
+    },
+    {
+      "q": "Do we own the agent if we stop working with you?",
+      "a": "Yes. The code, prompts, phone numbers and platform accounts are in your name from the start."
+    }
+  ],
+  "relatedSlugs": [
+    "booking-intake-system",
+    "crm-tool-integration",
+    "ecommerce-customer-service-automation",
+    "operations-automation"
+  ],
+  "finalCta": {
+    "title": "Put one call type on autopilot first",
+    "text": "Send us a few recorded calls and tell us which systems the agent would need. We will recommend a platform and give you a fixed estimate.",
+    "bullets": [
+      "Platform compared on your real call type",
+      "Per-minute running cost modeled upfront",
+      "Numbers, code and accounts in your name"
+    ]
+  },
+  "matrix": {
+    "title": "Custom voice agent vs a call answering service",
+    "intro": "What happens to the caller after the greeting.",
+    "columns": [
+      "On",
+      "Answering service",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Booking",
+        "Takes a message, someone calls back later",
+        "Checks live slots and books during the call"
+      ],
+      [
+        "After hours",
+        "Script reading with no access to your systems",
+        "Same agent, full calendar and CRM access, any hour"
+      ],
+      [
+        "Handoff",
+        "Warm transfer rarely available",
+        "Transfers with transcript and caller details on screen"
+      ],
+      [
+        "Quality review",
+        "Occasional sampled recordings",
+        "Every call logged, transcribed and searchable"
+      ],
+      [
+        "Changes",
+        "Request a script edit and wait",
+        "You own the prompts and flows, edited in the repo"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Discovery Workshop",
+      "text": "Two weeks to record real calls, define intents, pick telephony and speech providers, and fix a latency target.",
+      "bestFor": "Owners who have not listened to their own call recordings yet.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-Price Build",
+      "text": "We build the telephony hookup, speech pipeline, booking integration and handoff rules to a fixed scope.",
+      "bestFor": "Businesses with a clear booking or intake call.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated Engineers, From $23 per Hour",
+      "text": "Engineers who tune prompts, add intents and review call logs each week after launch.",
+      "bestFor": "Teams running several lines or languages.",
+      "featured": false
+    }
+  ]
+}

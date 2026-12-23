@@ -9,6 +9,7 @@ import {
 } from "@aws-sdk/client-s3";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
 import crypto from "crypto";
+import fs from "fs";
 import path from "path";
 import sharp from "sharp";
 import { currentOrganizationId, runAsSystem } from "./tenantContext";
@@ -127,13 +128,18 @@ export async function uploadBuffer(
     mimeType !== "image/svg+xml" &&
     mimeType !== "image/gif"
   ) {
-    body = await sharp(buffer)
+    // Formats sharp can't decode (some HEIC/RAW/TIFF variants) are stored as uploaded.
+    const webp = await sharp(buffer)
       .rotate()
       .resize({ width: 1600, withoutEnlargement: true })
       .webp({ quality: 82 })
-      .toBuffer();
-    ext = ".webp";
-    contentType = "image/webp";
+      .toBuffer()
+      .catch(() => null);
+    if (webp) {
+      body = webp;
+      ext = ".webp";
+      contentType = "image/webp";
+    }
   }
 
   const key = namespacedKey(folder, ext);
@@ -147,6 +153,19 @@ export async function uploadBuffer(
     })
   );
 
+  return key;
+}
+
+/** Like uploadBuffer for a file already on disk, streamed as-is (large videos). */
+export async function uploadFile(
+  filePath: string,
+  originalName: string,
+  folder: "content" | "pages",
+  mimeType: string,
+  size: number
+): Promise<string> {
+  const key = namespacedKey(folder, path.extname(originalName).toLowerCase() || "");
+  await uploadFileObject(key, filePath, mimeType, size);
   return key;
 }
 
@@ -175,6 +194,17 @@ export async function deleteObject(key: string): Promise<void> {
 // a company signature, as opposed to uploadBuffer's random per-upload keys.
 export async function uploadFixedObject(key: string, buffer: Buffer, mimeType: string): Promise<string> {
   await s3.send(new PutObjectCommand({ Bucket: BUCKET, Key: key, Body: buffer, ContentType: mimeType }));
+  return key;
+}
+
+/**
+ * Streams a file from disk to S3 without loading it into memory (large videos).
+ * A single PUT accepts up to 5 GB, so no multipart upload is needed below that.
+ */
+export async function uploadFileObject(key: string, filePath: string, mimeType: string, size: number): Promise<string> {
+  await s3.send(
+    new PutObjectCommand({ Bucket: BUCKET, Key: key, Body: fs.createReadStream(filePath), ContentLength: size, ContentType: mimeType })
+  );
   return key;
 }
 
@@ -223,4 +253,24 @@ export async function deleteOrgObjects(organizationId: string): Promise<number> 
     } while (token);
   }
   return deleted;
+}
+
+export interface StoredObject {
+  key: string;
+  size: number;
+  lastModified: string | null;
+}
+
+/** Every object under `prefix` (follows pagination). Callers build the prefix; never pass client input unchecked. */
+export async function listObjects(prefix: string): Promise<StoredObject[]> {
+  const objects: StoredObject[] = [];
+  let token: string | undefined;
+  do {
+    const page = await s3.send(new ListObjectsV2Command({ Bucket: BUCKET, Prefix: prefix, ContinuationToken: token }));
+    for (const o of page.Contents ?? []) {
+      if (o.Key) objects.push({ key: o.Key, size: o.Size ?? 0, lastModified: o.LastModified?.toISOString() ?? null });
+    }
+    token = page.IsTruncated ? page.NextContinuationToken : undefined;
+  } while (token);
+  return objects;
 }

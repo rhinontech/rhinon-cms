@@ -1,0 +1,355 @@
+{
+  "n": 101,
+  "type": "solution",
+  "category": "healthcare",
+  "slug": "hl7-fhir-integration-services",
+  "nav": "HL7 FHIR Integration Services",
+  "menuGroup": "HEALTHCARE",
+  "seo": {
+    "metaTitle": "HL7 FHIR Integration Company for HealthTech SaaS | Rhinon Labs",
+    "metaDesc": "FHIR R4 APIs, SMART on FHIR apps and HL7 v2 interfaces for HealthTech software vendors connecting their product to EHRs, labs and payer systems."
+  },
+  "hero": {
+    "title": "HL7 FHIR Integration Services for HealthTech Software Vendors",
+    "intro": "Your product needs patient, visit and lab data from EHRs. Those systems speak FHIR R4, HL7 v2 or both. FHIR and HL7 are the standard formats health systems use to share records. We build the link between them and your product. That means FHIR clients and servers, SMART on FHIR launch and v2 message parsing. We also build the mapping that turns it all into clean records in your database.",
+    "ctaLabel": "Plan My EHR Integration",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "FHIR R4 resources",
+        "text": "Patient, Encounter, Observation, Condition and MedicationRequest read and written through tested clients."
+      },
+      {
+        "title": "HL7 v2 feeds",
+        "text": "ADT, ORM and ORU messages parsed, acknowledged and mapped into your data model."
+      },
+      {
+        "title": "Sandbox first",
+        "text": "Integrations built and tested against HAPI FHIR and SMART sandboxes before any live EHR."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "Working hl7 fhir integration solutions between your product and EHRs, labs or payers. You get mapping notes, message logs and tools to replay messages."
+    },
+    {
+      "title": "Who it is for",
+      "text": "HealthTech SaaS vendors and digital health startups. We work for software companies, not directly for hospitals."
+    },
+    {
+      "title": "Timeline",
+      "text": "A first interface against a public test server can run in a few weeks. Go-live depends on each EHR's own onboarding steps."
+    },
+    {
+      "title": "Team",
+      "text": "A tech lead with interface experience, backend developers and QA. QA tests with synthetic patient data."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, mappings, interface settings and cloud accounts."
+    },
+    {
+      "title": "Compliance",
+      "text": "We build encryption in transit and at rest, role-based access and audit logs. The compliance scope is agreed in writing for each project."
+    }
+  ],
+  "overview": {
+    "title": "HL7 FHIR Integration for Startups Selling Into Health Systems",
+    "paragraphs": [
+      "Early-stage digital health companies usually hit integration in their first enterprise deal. The buyer says 'we use Epic' or 'we send HL7', and the product has no interface yet. The fastest path is to build a SMART on FHIR app that launches from the EHR with the patient in context, read the few FHIR resources your workflow needs, and accept a v2 ADT feed for admissions where FHIR does not cover it.",
+      "Our hl7 fhir integration process starts with the questions your buyer's interface team will ask: which resources, which version, read or write, which auth flow, how errors are reported. We build against public sandboxes like HAPI FHIR and the SMART Health IT launcher, publish a short interface spec, and only then connect to a customer's test environment.",
+      "Your first enterprise deal stalls when the buyer says they send HL7 v2 ADT messages and expect FHIR R4 for everything else. Without an integration layer, each hospital means custom code and a month of testing. We build an interface that parses HL7 v2 feeds, maps them to FHIR resources like Patient, Encounter and Observation, supports SMART on FHIR launch, and is tested against public sandboxes such as HAPI FHIR. Each connection has monitoring, a replay queue and logs."
+    ],
+    "callout": {
+      "title": "Deal stuck on an HL7 or FHIR ask?",
+      "text": "Book a call and tell us the systems on the buyer's side; we will outline the interface.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How an EHR Interface Goes Live",
+    "steps": [
+      {
+        "title": "Scope the data",
+        "text": "List the resources or message types, fields, direction and frequency your product needs."
+      },
+      {
+        "title": "Build on sandboxes",
+        "text": "FHIR client or server and v2 listener developed against HAPI FHIR and synthetic data."
+      },
+      {
+        "title": "Customer test environment",
+        "text": "Connect to the health system's test EHR, run test scripts and fix mapping gaps."
+      },
+      {
+        "title": "Production cutover",
+        "text": "Go live with message monitoring, alerting and a replay tool for failed messages."
+      }
+    ],
+    "banner": {
+      "text": "Tell us which EHRs your buyers run. We will outline the interfaces your product needs first.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "HL7 FHIR Integration for Business Systems and Products",
+    "items": [
+      {
+        "title": "HL7 FHIR Integration Strategy",
+        "text": "We decide with you where FHIR fits, where HL7 v2 is still required, and whether an integration engine or an aggregator API is cheaper than direct connections."
+      },
+      {
+        "title": "SMART on FHIR Apps",
+        "text": "Apps that launch inside the EHR using OAuth 2.0 with patient and user context, reading only the scopes your workflow needs."
+      },
+      {
+        "title": "HL7 v2 Interfaces",
+        "text": "MLLP listeners, ACK handling, segment parsing and mapping for ADT, ORM, ORU and SIU messages, with a message store you can search and replay."
+      },
+      {
+        "title": "FHIR Server for Your Product",
+        "text": "Expose your own data as FHIR resources with HAPI FHIR or a cloud healthcare API, so partners can integrate with you in a standard way."
+      },
+      {
+        "title": "HL7 FHIR Integration Cost Factors",
+        "text": "Cost depends on the number of EHRs, read versus write, v2 versus FHIR, and how much mapping custom fields need. Write-back to an EHR is always the larger piece."
+      },
+      {
+        "title": "HL7 FHIR Integration Firm in India",
+        "text": "Our India-based team overlaps with US and UK hours for interface calls with health system IT teams, and works under NDA from the first conversation."
+      }
+    ]
+  },
+  "edge": {
+    "title": "The Parts of EHR Integration That Take Longest",
+    "items": [
+      {
+        "title": "Both standards",
+        "text": "We handle FHIR R4 and HL7 v2 side by side, since most real deployments need both."
+      },
+      {
+        "title": "Logs you can audit",
+        "text": "Every inbound and outbound message is stored with status, so support can answer 'did we receive it?'."
+      },
+      {
+        "title": "Synthetic data only in development",
+        "text": "We use Synthea and sandbox data, never live patient data, while building."
+      },
+      {
+        "title": "Clear interface specs",
+        "text": "A short document your buyer's interface team can review and sign off."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Workflow review, data needs, target EHRs and deployment model.",
+      "deliverable": "Interface scope and data mapping sheet"
+    },
+    {
+      "title": "Design",
+      "text": "Auth flows, resource profiles, message specs and error handling.",
+      "deliverable": "Interface specification"
+    },
+    {
+      "title": "Build",
+      "text": "Clients, servers, listeners and mapping code against sandboxes.",
+      "deliverable": "Sandbox-tested interface"
+    },
+    {
+      "title": "Validation",
+      "text": "Test scripts in customer test environments and mapping fixes.",
+      "deliverable": "Signed-off test results"
+    },
+    {
+      "title": "Go-live and support",
+      "text": "Production connection, monitoring and message replay.",
+      "deliverable": "Interface runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "HAPI FHIR"
+    },
+    {
+      "name": "SMART on FHIR"
+    },
+    {
+      "name": "Mirth Connect"
+    },
+    {
+      "name": "Synthea"
+    },
+    {
+      "name": "Node.js"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "AWS HealthLake"
+    },
+    {
+      "name": "Google Cloud Healthcare API"
+    }
+  ],
+  "industries": [
+    "HealthTech SaaS",
+    "Digital Health"
+  ],
+  "pricing": {
+    "title": "What Drives the Cost of an EHR Interface",
+    "range": "",
+    "intro": "We give a fixed estimate per interface once data needs and target systems are clear.",
+    "paragraphs": [
+      "Reading data through a modern FHIR API is the smaller piece. Writing back, supporting several EHR vendors, or normalising inconsistent v2 feeds is where effort grows."
+    ],
+    "factors": [
+      {
+        "title": "Number of target systems",
+        "text": "Each EHR vendor and customer instance has its own onboarding and quirks."
+      },
+      {
+        "title": "Direction",
+        "text": "Read-only integrations are simpler than write-back."
+      },
+      {
+        "title": "Standard",
+        "text": "FHIR R4 APIs versus HL7 v2 feeds that need an interface engine."
+      },
+      {
+        "title": "Mapping complexity",
+        "text": "Custom codes and local fields need terminology mapping to LOINC, SNOMED CT or RxNorm."
+      }
+    ]
+  },
+  "rulesAndStandards": {
+    "title": "Standards and Rules We Build Against",
+    "intro": "These are the standards these interfaces rely on. The compliance scope for each project is agreed in writing.",
+    "rows": [
+      {
+        "rule": "HL7 FHIR R4",
+        "requirement": "Standard REST API and resource definitions for exchanging health data.",
+        "whatWeBuild": "FHIR clients and servers with resource validation against profiles."
+      },
+      {
+        "rule": "US Core Implementation Guide",
+        "requirement": "US-specific FHIR profiles that define which elements must be supported.",
+        "whatWeBuild": "Mappings and validation against US Core profiles where US EHRs are targeted."
+      },
+      {
+        "rule": "SMART App Launch",
+        "requirement": "OAuth 2.0 based launch of apps from an EHR with patient and user context.",
+        "whatWeBuild": "Launch flows, scope handling and token refresh."
+      },
+      {
+        "rule": "HL7 v2.x",
+        "requirement": "Pipe-delimited messaging widely used for ADT, orders and results.",
+        "whatWeBuild": "MLLP listeners, ACKs, parsers and message replay tools."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Do we need FHIR or HL7 v2?",
+      "a": "Often both. FHIR is the standard for app access and newer APIs, while many hospitals still send admissions, orders and results as HL7 v2 messages. We design for whatever your target customers actually run."
+    },
+    {
+      "q": "Can you connect to Epic or Cerner?",
+      "a": "We build to their published FHIR APIs and work through their developer programs with you. Production access depends on your agreements with them and with each customer."
+    },
+    {
+      "q": "Do you use real patient data during development?",
+      "a": "No. We develop with Synthea-generated data and public sandboxes. Real data is only handled in environments you control, under the safeguards agreed for the project."
+    },
+    {
+      "q": "Should we use an integration engine?",
+      "a": "If you have many v2 feeds, an engine like Mirth Connect saves time. For a few FHIR APIs, direct code is simpler to maintain."
+    },
+    {
+      "q": "Do you work with hospitals directly?",
+      "a": "Our clients are software vendors. We join calls with your customers' interface teams on your behalf."
+    }
+  ],
+  "relatedSlugs": [
+    "emr-and-ehr-software-development",
+    "healthtech-app-development",
+    "telemedicine-app-development"
+  ],
+  "finalCta": {
+    "title": "Get Your Product Talking to EHRs",
+    "text": "Share the data your workflow needs and the systems your buyers use. We will reply with an interface plan and the questions to settle with their IT teams.",
+    "bullets": [
+      "FHIR R4 and HL7 v2 covered",
+      "Built on sandboxes first",
+      "Compliance scope agreed in writing"
+    ]
+  },
+  "matrix": {
+    "title": "One-off interface per hospital vs a reusable FHIR integration layer",
+    "intro": "Custom code per site is the usual path; this is how a reusable layer differs.",
+    "columns": [
+      "On",
+      "Custom code per site",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "New project fee for every connection",
+        "One build, then small mapping work per new site"
+      ],
+      [
+        "Standards",
+        "Whatever the first hospital needed",
+        "HL7 v2 in, FHIR R4 resources out, mapped explicitly"
+      ],
+      [
+        "Testing",
+        "Live trials with the customer",
+        "Tested on HAPI FHIR and SMART sandboxes first"
+      ],
+      [
+        "Failures",
+        "Dropped messages found by users",
+        "Replay queue, alerts and message-level logs"
+      ],
+      [
+        "Auth",
+        "Hard-coded credentials",
+        "SMART on FHIR launch and managed secrets"
+      ],
+      [
+        "Compliance scope",
+        "Assumed",
+        "Agreed in writing for each project"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Integration discovery",
+      "text": "A 2 or 4 week workshop mapping systems, messages and resources, with a fixed estimate.",
+      "bestFor": "Teams unsure which standards the buyer needs",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price interface build",
+      "text": "HL7 parser, FHIR mapping, monitoring and sandbox tests in milestones.",
+      "bestFor": "A defined first customer connection",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "Integration engineers from $23 per hour to onboard each new site.",
+      "bestFor": "Vendors adding hospitals regularly",
+      "featured": false
+    }
+  ]
+}

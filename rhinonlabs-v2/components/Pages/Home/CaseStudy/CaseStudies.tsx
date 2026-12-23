@@ -37,18 +37,18 @@ export function CaseStudies({ slugs, items }: CaseStudiesProps = {}) {
 
     return (
         <section id="case-studies" className="py-24 relative overflow-hidden">
-            <div className="max-w-[1200px] mx-auto px-6 relative z-10 flex flex-col items-center">
+            <div className="max-w-8xl box-content mx-auto px-6 relative z-10 flex flex-col items-center">
 
                 {/* Header Section */}
                 <div className="flex flex-col items-center text-center mb-16">
-                    <div className="mb-6 inline-flex items-center px-4 py-1.5 rounded-full border border-[#1C2BFF]/15 bg-[#F2F5FC]">
-                        <div className="w-1.5 h-1.5 rounded-full bg-[#1C2BFF] mr-2" />
-                        <span className="font-label text-[11px] font-semibold tracking-[0.14em] text-[#1C2BFF] uppercase">
+                    <div className="mb-6 inline-flex items-center px-4 py-1.5 rounded-full border border-[#002C70]/15 bg-[#F2F5FC]">
+                        <div className="w-1.5 h-1.5 rounded-full bg-[#002C70] mr-2" />
+                        <span className="font-label text-[11px] font-semibold tracking-[0.14em] text-[#002C70] uppercase">
                             OUR CLIENTS
                         </span>
                     </div>
                     <h2 className="text-4xl md:text-5xl font-display font-bold tracking-tight text-[#0B0F19] mb-4">
-                        Real Results. <span className="text-[#1C2BFF]">Real Impact</span>
+                        Real Results. <span className="text-[#002C70]">Real Impact</span>
                     </h2>
                     <p className="opacity-60 text-sm md:text-base">
                         Discover how businesses and creators achieve results
@@ -119,7 +119,7 @@ export function CaseStudies({ slugs, items }: CaseStudiesProps = {}) {
 
             {/* Background Glows */}
             <div
-                className="absolute bottom-0 left-0 right-0 mx-auto w-full max-w-[1200px] h-[4px]"
+                className="absolute bottom-0 left-0 right-0 mx-auto w-full max-w-8xl h-[4px]"
                 style={{
                     background: 'radial-gradient(50% 50% at 50% 50%, rgba(216, 231, 242, 0.07) 0%, rgba(216, 231, 242, 0) 100%)'
                 }}

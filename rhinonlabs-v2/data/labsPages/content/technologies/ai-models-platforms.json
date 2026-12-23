@@ -1,0 +1,341 @@
+{
+  "n": 144,
+  "type": "solution",
+  "category": "technologies",
+  "slug": "ai-models-platforms",
+  "nav": "AI Models and Platforms",
+  "menuGroup": "TECHNOLOGIES",
+  "seo": {
+    "metaTitle": "Which LLM Should I Use? Claude, GPT, Gemini | Rhinon Labs",
+    "metaDesc": "How we choose between Claude, GPT, Gemini and open models for your product: tested on your tasks, priced at your volume, swappable behind one gateway."
+  },
+  "hero": {
+    "title": "AI Models and Platforms: How We Pick the Right One for Each Job",
+    "intro": "Claude, GPT, Gemini, Llama, Mistral, DeepSeek: the list changes every quarter. Each vendor's benchmark says it wins. Our AI model integration services start from your task instead. We test a shortlist on your real inputs and price it at your volume. Then we put it behind a gateway, so the next switch is cheap.",
+    "ctaLabel": "Compare Models for My Task",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Tested on your data",
+        "text": "Every candidate model runs the same evaluation set built from your real inputs."
+      },
+      {
+        "title": "Priced at your volume",
+        "text": "Token costs, latency and hosting compared at the load you actually expect."
+      },
+      {
+        "title": "Never locked in",
+        "text": "A gateway layer means changing models is a config change and an evaluation run."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A written model recommendation for each feature, backed by test scores, cost estimates and speed numbers. Plus the integration itself."
+    },
+    {
+      "title": "Who it is for",
+      "text": "Founders and product teams adding AI to a SaaS product or internal workflow who do not want to bet on one vendor blindly."
+    },
+    {
+      "title": "Timeline",
+      "text": "A model comparison for one feature takes one to two weeks inside a discovery workshop. The full feature typically ships in 4 to 10 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "An AI engineer who designs tests and integrations, with backend support for gateways and logging."
+    },
+    {
+      "title": "Ownership",
+      "text": "API accounts, keys, prompts, test sets and gateway code are all yours, so you keep the vendor relationship."
+    },
+    {
+      "title": "Providers",
+      "text": "We work with Anthropic, OpenAI and Google directly. We also use AWS Bedrock, Azure and Vertex AI, or self-hosted open models."
+    }
+  ],
+  "overview": {
+    "title": "Claude, GPT and Gemini Integration for Business Products",
+    "paragraphs": [
+      "The three big hosted families each have a profile. Claude is widely used for long documents, careful writing, coding and agents that follow detailed instructions. OpenAI's GPT models bring a broad ecosystem, structured outputs and realtime voice. Gemini offers very long context windows, native handling of images, audio and video, and a good fit if you already run on Google Cloud. Each has cheaper, faster tiers for high-volume tasks.",
+      "Open models are the fourth option. A private LLM deployment of Llama, Qwen, Mistral or DeepSeek in your own cloud makes sense when data cannot leave your network or when volume is high enough that fixed GPU cost beats per-token pricing. It also means you run the infrastructure, so we only recommend it when one of those reasons is real.",
+      "The three big hosted model families each have a profile. Claude is widely used for long documents, careful writing, coding and agents that follow detailed instructions. OpenAI offers a broad toolset including voice and structured output. Gemini handles long context and video well. Without testing on your own data, teams pick by reputation and discover the bill or failure later. We run your real inputs through two or three candidates, compare accuracy, latency and cost, and keep the model swappable behind one interface."
+    ],
+    "callout": {
+      "title": "Choosing a model by reputation?",
+      "text": "Book a call with a sample task and we will compare candidates on it.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "How We Choose a Model",
+    "steps": [
+      {
+        "title": "Define the task",
+        "text": "We write down inputs, the expected output, acceptable latency and the cost ceiling per request."
+      },
+      {
+        "title": "Build the test set",
+        "text": "Fifty to a few hundred real examples with expected outcomes, including the hard cases."
+      },
+      {
+        "title": "Run the shortlist",
+        "text": "Three or four models are scored on quality, latency and cost, side by side."
+      },
+      {
+        "title": "Decide and wire up",
+        "text": "The winner goes behind a gateway, with the runner-up configured as a fallback."
+      }
+    ],
+    "banner": {
+      "text": "Picked a model because it was first in the news? Let us test it against two alternatives on your data.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Choosing an LLM for Your Product, Feature by Feature",
+    "items": [
+      {
+        "title": "Claude vs GPT for Business Tasks",
+        "text": "We run both on your actual work, such as summarising contracts, drafting customer replies or calling tools in an agent, and compare accuracy, tone, latency and cost. Often the answer differs by feature."
+      },
+      {
+        "title": "AI Model Selection for Business Workflows",
+        "text": "For each step in a workflow we match the model to the job: a small fast model for classification, a stronger one for reasoning, an embedding model for search. Mixing tiers usually cuts cost without hurting quality."
+      },
+      {
+        "title": "Multi LLM Architecture With a Gateway",
+        "text": "One gateway in front of every provider handles routing, retries, fallbacks, rate limits, caching and logging. Your app calls one API, and a provider outage switches traffic instead of taking you down."
+      },
+      {
+        "title": "Cloud Platform Choice: Bedrock, Azure or Vertex AI",
+        "text": "If your company already runs on AWS, Azure or Google Cloud, calling models through that platform keeps billing, identity and networking in one place. We compare model availability and pricing per platform."
+      },
+      {
+        "title": "Embeddings and Retrieval Models",
+        "text": "Answer quality often depends more on retrieval than on the chat model. We test embedding models and rerankers on your documents alongside the main model choice."
+      },
+      {
+        "title": "Re-Evaluation When Models Change",
+        "text": "New versions arrive and old ones are retired. We keep your evaluation set in CI so a new model can be tested and adopted, or rejected, within days."
+      }
+    ]
+  },
+  "edge": {
+    "title": "How to Pick an AI Model Without Trusting Benchmarks",
+    "items": [
+      {
+        "title": "No vendor incentives",
+        "text": "We are paid for the build, not for steering you to a provider."
+      },
+      {
+        "title": "Evidence you keep",
+        "text": "The evaluation set and scores are yours, so you can rerun them without us."
+      },
+      {
+        "title": "Approval gates on actions",
+        "text": "Whatever model you choose, agents pause for a person before important writes, and everything is logged."
+      },
+      {
+        "title": "Cost in the decision",
+        "text": "Every recommendation shows monthly cost at your volume, not just quality."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "We list the AI features you want and the constraints on data, latency and cost.",
+      "deliverable": "Feature list with requirements"
+    },
+    {
+      "title": "Evaluation design",
+      "text": "We build test sets and scoring rules with your team.",
+      "deliverable": "Evaluation datasets and rubric"
+    },
+    {
+      "title": "Model comparison",
+      "text": "Shortlisted models are run and compared on quality, speed and cost.",
+      "deliverable": "Model selection report and fixed estimate"
+    },
+    {
+      "title": "Integration",
+      "text": "We build the feature behind a gateway with weekly demos and CI/CD.",
+      "deliverable": "Working feature on staging"
+    },
+    {
+      "title": "Monitor and revisit",
+      "text": "We track quality and cost in production and re-test when better options appear.",
+      "deliverable": "Dashboards and re-evaluation plan"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "OpenAI"
+    },
+    {
+      "name": "Gemini"
+    },
+    {
+      "name": "Llama"
+    },
+    {
+      "name": "Mistral"
+    },
+    {
+      "name": "DeepSeek"
+    },
+    {
+      "name": "Amazon Bedrock"
+    },
+    {
+      "name": "Azure OpenAI"
+    },
+    {
+      "name": "Vertex AI"
+    },
+    {
+      "name": "LiteLLM"
+    },
+    {
+      "name": "LangChain"
+    },
+    {
+      "name": "LlamaIndex"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "HealthTech SaaS",
+    "Construction",
+    "Professional Services"
+  ],
+  "pricing": {
+    "title": "What Model Choice Does to Your Costs",
+    "range": "",
+    "intro": "The model you pick can change your monthly AI bill many times over for the same feature, so we price it before you build.",
+    "paragraphs": [
+      "Model comparison is part of the Product and AI Discovery Workshop, which runs 2 or 4 weeks and ends with scope, architecture and a fixed estimate. The discovery fee is credited to the build."
+    ],
+    "factors": [
+      {
+        "title": "Tokens per task",
+        "text": "Long documents, long system prompts and reasoning output all add tokens to every call."
+      },
+      {
+        "title": "Model tier",
+        "text": "Flagship models cost much more per token than their smaller, faster siblings."
+      },
+      {
+        "title": "Hosting route",
+        "text": "Direct APIs, cloud platforms and self-hosted GPUs each price differently at different volumes."
+      },
+      {
+        "title": "Caching and batching",
+        "text": "Prompt caching and batch APIs can lower cost a lot for repeated or non-urgent work."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Which LLM should I use for my product?",
+      "a": "The one that passes your evaluation set at an acceptable cost and latency. For many products that means a mix: a strong model for hard steps and a cheaper one for routine work."
+    },
+    {
+      "q": "Is Claude or GPT better?",
+      "a": "Neither wins everywhere. Each leads on different tasks, and versions change often, so we compare them on your own examples rather than public benchmarks."
+    },
+    {
+      "q": "When should we self-host an open model?",
+      "a": "When data cannot leave your network, when you need to run offline, or when steady high volume makes GPUs cheaper than per-token pricing. Otherwise hosted APIs are simpler."
+    },
+    {
+      "q": "Can we switch models later?",
+      "a": "Yes, if you plan for it. A gateway and an evaluation set in CI turn a model switch into a short, measurable project."
+    },
+    {
+      "q": "Do model providers train on our data?",
+      "a": "Business API terms from the major providers generally exclude API data from training by default, but the terms differ and change. We show you the current terms for each option before you choose."
+    }
+  ],
+  "relatedSlugs": [
+    "automation-platforms",
+    "integrations",
+    "anthropic-claude-integration-services",
+    "google-gemini-integration-services"
+  ],
+  "finalCta": {
+    "title": "Pick Your Model on Evidence",
+    "text": "Tell us the AI features you are planning. We will build a test set from your data and show you which model wins, at what cost.",
+    "bullets": [
+      "Shortlist tested on your inputs",
+      "Monthly cost at your real volume",
+      "Gateway design so you can switch later"
+    ]
+  },
+  "matrix": {
+    "title": "Picking one model by reputation vs testing on your own data",
+    "intro": "This compares committing to a single vendor early with a tested, swappable model choice.",
+    "columns": [
+      "On",
+      "Single-vendor default",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Whatever the first model costs at scale",
+        "Cost per task compared across candidates before choosing"
+      ],
+      [
+        "Selection",
+        "Blog posts and benchmarks",
+        "Your real inputs scored side by side"
+      ],
+      [
+        "Switching",
+        "Prompts tied to one vendor",
+        "One interface so models can be swapped"
+      ],
+      [
+        "Mix",
+        "One model for everything",
+        "Smaller model for simple steps, larger for hard ones"
+      ],
+      [
+        "Quality",
+        "Judged by feel",
+        "Evaluation set before launch, monitoring after"
+      ],
+      [
+        "Ownership",
+        "Personal accounts",
+        "Your org accounts, keys and prompt library"
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Model selection sprint",
+      "text": "A 2 or 4 week workshop testing candidate models on your data, ending in a fixed estimate.",
+      "bestFor": "Teams choosing between Claude, OpenAI and Gemini",
+      "featured": false
+    },
+    {
+      "title": "Fixed-price AI build",
+      "text": "Pipeline with swappable models, evaluation set and monitoring delivered in milestones.",
+      "bestFor": "A defined feature ready to build",
+      "featured": true
+    },
+    {
+      "title": "Dedicated engineers",
+      "text": "AI engineers from $23 per hour to tune and add models.",
+      "bestFor": "Products with a growing AI roadmap",
+      "featured": false
+    }
+  ]
+}

@@ -42,7 +42,7 @@ export const INDUSTRY_SHOWCASES: IndustryShowcase[] = [
   {
     id: 'logistics',
     label: 'Logistics',
-    accent: '#1C2BFF',
+    accent: '#002C70',
     accentSoft: '#E8EBFF',
     brand: 'Haulwise',
     dashboard: {
@@ -183,7 +183,7 @@ export const INDUSTRY_SHOWCASES: IndustryShowcase[] = [
   {
     id: 'ai-agents',
     label: 'AI Agents',
-    accent: '#1C2BFF',
+    accent: '#002C70',
     accentSoft: '#E8EBFF',
     brand: 'RhinonOS',
     dashboard: {

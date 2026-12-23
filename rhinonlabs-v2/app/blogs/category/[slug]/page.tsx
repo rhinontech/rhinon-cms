@@ -10,6 +10,8 @@ import {
   findCategoryBySlug,
   getCategorySlugForBlog,
 } from "@/lib/blog-categories";
+import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
+import { EyebrowPill } from "@/components/ui/eyebrow-pill";
 import { SCHEMA_IDS } from "@/lib/site";
 
 export const revalidate = 300;
@@ -120,7 +122,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   };
 
   return (
-    <div className="landing-polish relative flex flex-col selection:bg-[#1c2bff]/50 overflow-x-clip min-h-screen">
+    <div className="landing-polish relative flex flex-col selection:bg-[#002C70]/50 overflow-x-clip min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
 
@@ -131,20 +133,20 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             href="/blogs"
             className="inline-flex items-center gap-2 text-sm text-[#4A5670] hover:text-[#0B0F19] transition-colors"
           >
-            <ArrowLeft className="w-4 h-4" /> Back to all articles
+            <ArrowLeft className="w-5 h-5" /> Back to all articles
           </Link>
         </div>
 
-        <div className="mb-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md">
-          <span className="w-2 h-2 rounded-full bg-[#1C2BFF]" />
-          <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">
-            Category Hub
-          </span>
+        <div className="mb-4">
+          <EyebrowPill>Category Hub</EyebrowPill>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-medium tracking-tight text-[#0B0F19] mb-4">
-          {category.name}
-        </h1>
+        <ScrollRevealText
+          as="h1"
+          text={category.name}
+          accentLastWord
+          className="font-display text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-[-0.03em] leading-[1.06] text-[#0B0F19] mb-4"
+        />
         <p className="text-base sm:text-lg text-[#4A5670] max-w-2xl leading-relaxed">
           {category.description}
         </p>

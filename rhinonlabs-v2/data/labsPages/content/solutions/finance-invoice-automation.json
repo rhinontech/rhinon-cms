@@ -1,0 +1,342 @@
+{
+  "n": 53,
+  "type": "solution",
+  "category": "solutions",
+  "slug": "finance-invoice-automation",
+  "nav": "Finance and Invoice Automation",
+  "menuGroup": "HR & OPERATIONS",
+  "seo": {
+    "metaTitle": "Invoice Processing Automation Software | Rhinon Labs",
+    "metaDesc": "Automate invoice capture, approvals, reconciliation and payment reminders in QuickBooks, Xero or NetSuite. Built for SMB finance teams, with audit logs."
+  },
+  "hero": {
+    "title": "Accounting Automation Solutions for Invoices, Payables and Collections",
+    "intro": "Your finance team should review exceptions. They should not key in vendor invoices or chase the same overdue client every Tuesday. We build automations that read invoices and match them to purchase orders and payments. They post drafts to your accounting system. A person approves anything that moves money.",
+    "ctaLabel": "Plan My Invoice Automation",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "No payment without approval",
+        "text": "Bills, refunds and write-offs wait in an approval queue with the source document attached."
+      },
+      {
+        "title": "Posted as drafts",
+        "text": "Entries land in QuickBooks, Xero or NetSuite as drafts your accountant can check before they post."
+      },
+      {
+        "title": "Full audit trail",
+        "text": "Every extraction, match and approval is logged with who did what and when."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "You get invoice capture from email and uploads, PO and payment matching, approval routing and reminder emails. An exceptions screen shows what needs a person. All of it is logged."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SMB finance teams, construction firms handling subcontractor bills, and SaaS companies with usage-based billing that outgrew spreadsheets."
+    },
+    {
+      "title": "Timeline",
+      "text": "Invoice capture with approval routing usually takes 3 to 6 weeks. Matching against bank feeds adds 2 to 4 weeks."
+    },
+    {
+      "title": "Team",
+      "text": "A backend engineer who knows accounting APIs. An AI engineer for reading documents. A lead who works with your controller or bookkeeper."
+    },
+    {
+      "title": "Ownership",
+      "text": "Code, prompts, extraction rules and logs live in your cloud account. Your accounting data never sits on our systems."
+    },
+    {
+      "title": "Accounting systems",
+      "text": "QuickBooks Online, Xero, NetSuite, Zoho Books, Stripe, Bill.com and bank feeds through Plaid or your bank's export files."
+    }
+  ],
+  "overview": {
+    "title": "Invoice Automation Software That Your Accountant Can Audit",
+    "paragraphs": [
+      "Finance automation fails when nobody can explain why a number is what it is. So every invoice our system processes keeps a link to the original PDF, the fields extracted from it, the confidence for each field, the PO or contract it matched, and the person who approved it. Low-confidence fields are highlighted for review rather than guessed. Your accountant can open any entry and trace it back in two clicks.",
+      "On the receivables side, payment reminder automation is often the quickest return. Reminders go out on a schedule you set, in your tone, and stop the moment a payment lands. Clients on a payment plan or in a dispute are excluded automatically. If you need billing automation software beyond reminders, such as usage-based invoices from product data, we build that as a separate, tested service.",
+      "A month-end close slips when someone is hunting for the right purchase order. Invoice automation helps most at that point: it reads each invoice, finds the matching PO and receipt, flags a price or quantity mismatch and proposes the account coding from past bills. A person approves the exceptions. We build collection reminders the same way, with a tone that changes by days overdue and a hold if the client has raised a dispute. Drafts post to QuickBooks, Xero or NetSuite only after approval."
+    ],
+    "callout": {
+      "title": "Close delayed by invoice chasing?",
+      "text": "Book a call and we will walk through your payables and receivables steps with you.",
+      "cta": "Walk through your close"
+    }
+  },
+  "workflow": {
+    "title": "How a vendor invoice moves through the system",
+    "steps": [
+      {
+        "title": "Capture",
+        "text": "Invoices arrive at a dedicated inbox or upload screen and are read by an extraction model."
+      },
+      {
+        "title": "Match",
+        "text": "Vendor, amount, line items and tax are matched to the purchase order and receiving record."
+      },
+      {
+        "title": "Approve",
+        "text": "Matched invoices go to the budget owner, mismatches go to the exceptions queue with the reason shown."
+      },
+      {
+        "title": "Post",
+        "text": "Approved bills are created as drafts in your accounting system with the PDF attached."
+      }
+    ],
+    "banner": {
+      "text": "Send us ten sample invoices under NDA and we will show you what extraction returns.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Automated Invoice Reminders, Reconciliation and Payables Work",
+    "items": [
+      {
+        "title": "Accounts Payable Automation From Inbox to Draft Bill",
+        "text": "Vendor invoices are extracted, coded to the right GL account and cost center, matched to POs and routed for approval. Duplicate invoices are caught before they are paid twice."
+      },
+      {
+        "title": "Invoice Reconciliation Automation Against Bank and Stripe",
+        "text": "Incoming payments are matched to open invoices, including partial payments and one payment covering several invoices. Anything unmatched goes to a review list with suggested matches."
+      },
+      {
+        "title": "Finance Process Automation for Month-End",
+        "text": "Recurring journal drafts, accrual checklists and variance reports are prepared before close starts. Your team reviews and posts instead of building them from scratch."
+      },
+      {
+        "title": "Overdue Invoice Reminders",
+        "text": "Reminder sequences go out from your finance mailbox at intervals you set, with the invoice attached. A reply from the client pauses the sequence and notifies the account owner."
+      },
+      {
+        "title": "Expense and Receipt Capture",
+        "text": "Staff photograph receipts or forward them by email. The system extracts merchant, amount and tax, and flags receipts that break policy."
+      },
+      {
+        "title": "Subcontractor Billing for Construction",
+        "text": "Pay applications, retainage and lien waivers are tracked per project. Payments are held automatically until the required waiver is on file."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Finance Teams Should Review, and What They Should Not",
+    "items": [
+      {
+        "title": "Drafts, not auto-posts",
+        "text": "Nothing posts to your ledger without a person confirming it, unless you choose otherwise for a specific rule."
+      },
+      {
+        "title": "Field-level confidence",
+        "text": "Reviewers see which extracted fields the model was unsure about."
+      },
+      {
+        "title": "Tested on your documents",
+        "text": "We measure extraction against a set of your real invoices before launch, then monitor it after."
+      },
+      {
+        "title": "Access by role",
+        "text": "Approvers, reviewers and admins see only what their role allows, and all access is logged."
+      },
+      {
+        "title": "Encrypted throughout",
+        "text": "Documents and financial data are encrypted at rest and in transit inside your own cloud account."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Discovery",
+      "text": "Walk through your AP, AR and close processes and gather sample documents.",
+      "deliverable": "Process map and automation shortlist"
+    },
+    {
+      "title": "Extraction test",
+      "text": "Run extraction on a sample of your invoices and receipts to measure field quality.",
+      "deliverable": "Extraction test results"
+    },
+    {
+      "title": "Build",
+      "text": "Capture, matching, approval and accounting integration built against a sandbox company file.",
+      "deliverable": "Working pipeline in staging"
+    },
+    {
+      "title": "Parallel run",
+      "text": "Your team processes invoices both ways for a short period to compare results.",
+      "deliverable": "Comparison log and sign-off"
+    },
+    {
+      "title": "Launch",
+      "text": "Go live with monitoring, an exceptions screen and documentation for your finance team.",
+      "deliverable": "Live automation and runbook"
+    }
+  ],
+  "tech": [
+    {
+      "name": "QuickBooks Online API"
+    },
+    {
+      "name": "Xero API"
+    },
+    {
+      "name": "NetSuite SuiteTalk"
+    },
+    {
+      "name": "Stripe API"
+    },
+    {
+      "name": "Plaid"
+    },
+    {
+      "name": "AWS Textract"
+    },
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "Python"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "n8n"
+    }
+  ],
+  "industries": [
+    "Construction and ConTech",
+    "B2B SaaS",
+    "Professional services",
+    "Wholesale and distribution"
+  ],
+  "pricing": {
+    "title": "Finance automation pricing",
+    "range": "$4,000 to $39,000 per automation",
+    "intro": "Each automation, such as AP capture or payment reminders, is priced separately after a short discovery.",
+    "paragraphs": [
+      "Reminder sequences connected to one accounting system sit at the lower end. Three-way matching across POs, receiving records and bills with multi-entity accounting sits higher. Document extraction and model usage are billed to your own cloud and AI accounts."
+    ],
+    "factors": [
+      {
+        "title": "Document variety",
+        "text": "Many vendor formats, handwritten notes or scanned copies need more extraction testing."
+      },
+      {
+        "title": "Matching rules",
+        "text": "Three-way matching, partial payments and multi-currency add logic and test cases."
+      },
+      {
+        "title": "Accounting system",
+        "text": "NetSuite and multi-entity setups take more integration work than a single QuickBooks file."
+      },
+      {
+        "title": "Approval structure",
+        "text": "Approval chains by amount, department or project add routing rules and screens."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Will the system pay bills automatically?",
+      "a": "No, not by default. Bills are created as drafts and payments are queued for approval by a named person."
+    },
+    {
+      "q": "How accurate is invoice extraction?",
+      "a": "It depends on your documents, so we test it on a sample of your real invoices before you commit. Fields the model is unsure about are flagged for review instead of guessed."
+    },
+    {
+      "q": "Which accounting systems do you support?",
+      "a": "QuickBooks Online, Xero, NetSuite and Zoho Books are the most common. Others work if they offer an API or reliable import files."
+    },
+    {
+      "q": "Is our financial data safe?",
+      "a": "The system runs in your cloud account with encryption at rest and in transit, role-based access and audit logs. Any compliance scope is agreed in writing for each project."
+    },
+    {
+      "q": "Can you handle construction pay applications and retainage?",
+      "a": "Yes. We track pay apps, retainage and lien waivers per project and can hold payments until required documents are on file."
+    },
+    {
+      "q": "Do we need to replace our accounting software?",
+      "a": "No. The automations sit alongside your current system and write to it through its API."
+    }
+  ],
+  "relatedSlugs": [
+    "sales-automation",
+    "customer-support-automation",
+    "employee-onboarding-automation"
+  ],
+  "finalCta": {
+    "title": "Spend month-end on review, not data entry",
+    "text": "Share a sample of invoices and your current process. We will show you what can be automated and what it costs.",
+    "bullets": [
+      "Drafts and approvals before anything posts",
+      "Every entry traceable to its source document",
+      "Runs in your own cloud account"
+    ]
+  },
+  "matrix": {
+    "title": "Finance automation: accounting add-ons vs a built workflow",
+    "intro": "Compare standard add-ons with automation shaped to your approval and coding rules.",
+    "columns": [
+      "On",
+      "Accounting add-on tool",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "Capture",
+        "Works on clean PDFs from known vendors.",
+        "Reads emailed PDFs, scans and photos."
+      ],
+      [
+        "Matching",
+        "Basic two-way match.",
+        "PO, receipt and invoice matching with exception reasons."
+      ],
+      [
+        "Coding",
+        "Same default account every time.",
+        "Proposed from your past coding and rules."
+      ],
+      [
+        "Approvals",
+        "Fixed chain.",
+        "Routing by amount, department and vendor."
+      ],
+      [
+        "Collections",
+        "Generic reminder emails.",
+        "Reminders by days overdue, paused on disputes."
+      ],
+      [
+        "Pricing",
+        "Per-document and per-user fees.",
+        "Fixed build, then hosting you control."
+      ]
+    ]
+  },
+  "models": [
+    {
+      "title": "Finance workflow discovery",
+      "text": "A 2 week review of your payables and receivables process, ending in a design and fixed estimate.",
+      "bestFor": "Finance leads unsure what to automate first.",
+      "featured": false
+    },
+    {
+      "title": "Fixed-scope finance automation",
+      "text": "Invoice capture, matching and posting built with approval gates and logs to agreed milestones.",
+      "bestFor": "A defined process and accounting system.",
+      "featured": true
+    },
+    {
+      "title": "Dedicated automation engineer",
+      "text": "An engineer on your board from $23 per hour extending workflows.",
+      "bestFor": "Teams adding entities and systems.",
+      "featured": false
+    }
+  ]
+}

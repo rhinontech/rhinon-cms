@@ -83,7 +83,7 @@ export default function SolutionLeadForm({ needs, current }: { needs: string[]; 
       <button
         type="submit"
         disabled={loading}
-        className="w-full py-3 rounded-full bg-[#1C2BFF] hover:bg-[#1522D9] text-white text-sm font-semibold transition-colors cursor-pointer disabled:opacity-60"
+        className="w-full py-3 rounded-full bg-[#002C70] hover:bg-[#001F52] text-white text-sm font-semibold transition-colors cursor-pointer disabled:opacity-60"
       >
         {loading ? 'Sending...' : 'Request Proposal'}
       </button>

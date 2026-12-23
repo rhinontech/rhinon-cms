@@ -26,7 +26,7 @@ const PANEL_VARS =
   '[--panel-w:calc(100%_-_20px)] [--panel-radius:24px] sm:[--panel-w:calc(100%_-_40px)] sm:[--panel-radius:32px] lg:[--panel-w:92%] lg:[--panel-radius:40px] xl:[--panel-w:min(92%,1680px)]';
 
 /** Content wrapper for a ScrollPanel: matches the resting card width so nothing is clipped. */
-export const PANEL_CONTAINER = 'relative mx-auto w-[var(--panel-w)] px-5 sm:px-8 lg:px-10';
+export const PANEL_CONTAINER = 'relative mx-auto w-[var(--panel-w)] max-w-[calc(87.5rem+2.5rem)] px-5 sm:max-w-[calc(87.5rem+4rem)] sm:px-8 lg:max-w-[calc(87.5rem+5rem)] lg:px-10';
 
 /**
  * A section that rests as an inset rounded card and grows to full-bleed as its top edge

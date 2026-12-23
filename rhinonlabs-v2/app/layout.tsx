@@ -5,11 +5,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.rhinonlabs.com"),
-  title: "RhinonLabs — AI-Native Product Engineering Company",
+  title: "Rhinon Labs — AI-Native Product Engineering Company",
   description:
     "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and growing businesses in the US, UK, UAE and India.",
   openGraph: {
-    title: "RhinonLabs — AI-Native Product Engineering Company",
+    title: "Rhinon Labs — AI-Native Product Engineering Company",
     description:
       "AI software development company that designs, builds and runs AI agents, mobile apps and web platforms for startups and growing businesses in the US, UK, UAE and India.",
     type: "website",
@@ -39,7 +39,7 @@ export default async function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#1C2BFF] selection:text-white" suppressHydrationWarning>
+      <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#002C70] selection:text-white" suppressHydrationWarning>
         <SiteShell menus={menus}>{children}</SiteShell>
       </body>
     </html>

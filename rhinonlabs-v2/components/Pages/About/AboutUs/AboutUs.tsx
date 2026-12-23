@@ -53,7 +53,7 @@ const AboutUs = () => {
                     >
                         <div className="flex items-center gap-3">
                             <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-[#F2F5FC] text-[#4A5670]">
-                                <p.icon className="h-4 w-4" />
+                                <p.icon className="h-5 w-5" />
                             </span>
                             <div>
                                 <h3 className="font-semibold text-[#0B0F19]">{p.name}</h3>
@@ -75,14 +75,14 @@ const AboutUs = () => {
                     href="/case-studies"
                     className="inline-flex items-center gap-2 text-sm font-medium text-[#4A5670] hover:text-[#0B0F19] transition-colors"
                 >
-                    See case studies <ArrowRight className="h-4 w-4" />
+                    See case studies <ArrowRight className="h-5 w-5" />
                 </Link>
                 <span className="text-[#0B0F19]/20">·</span>
                 <Link
                     href="/schedule-call"
                     className="inline-flex items-center gap-2 text-sm font-medium text-[#4A5670] hover:text-[#0B0F19] transition-colors"
                 >
-                    Book a free discovery call <ArrowRight className="h-4 w-4" />
+                    Book a free discovery call <ArrowRight className="h-5 w-5" />
                 </Link>
             </div>
         </div>

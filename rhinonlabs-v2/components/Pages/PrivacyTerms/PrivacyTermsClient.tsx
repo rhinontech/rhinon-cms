@@ -3,6 +3,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Shield, Lock, Scale } from 'lucide-react';
+import { ScrollRevealText } from '@/components/motion/ScrollRevealText';
+import { PANEL_CONTAINER, ScrollPanel } from '@/components/motion/ScrollPanel';
 
 export default function PrivacyTermsClient() {
   const sections = [
@@ -65,10 +67,12 @@ export default function PrivacyTermsClient() {
           transition={{ duration: 0.6 }}
           className="mb-20 text-center"
         >
-          <h1 className="text-5xl md:text-6xl font-display font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-b from-[#0B0F19] to-[#4A5670]">
-            Legal Transparency
-          </h1>
-          <p className="text-lg text-[#6B7891] max-w-2xl mx-auto leading-relaxed">
+          <ScrollRevealText
+            as="h1"
+            text="Legal Transparency"
+            className="text-5xl md:text-6xl font-display font-extrabold tracking-[-0.03em] mb-6 text-[#0B0F19]"
+          />
+          <p className="text-lg text-[#1F2937] max-w-2xl mx-auto leading-relaxed">
             Detailed protocols governing privacy, security, and service architecture at Rhinon Labs.
             Our commitment to enterprise-grade integrity.
           </p>
@@ -88,7 +92,7 @@ export default function PrivacyTermsClient() {
                 <div className="p-3 rounded-2xl bg-[#F2F5FC] border border-gray-200 backdrop-blur-sm">
                   {section.icon}
                 </div>
-                <h2 className="text-3xl font-semibold tracking-tight">{section.title}</h2>
+                <ScrollRevealText as="h2" text={section.title} className="text-3xl font-semibold tracking-tight" />
               </div>
 
               <div className="grid gap-12 border-l border-gray-200 pl-8 ml-6">
@@ -96,7 +100,7 @@ export default function PrivacyTermsClient() {
                   <div key={item.heading} className="relative group">
                     <div className="absolute -left-[37px] top-1 w-2.5 h-2.5 rounded-full bg-white/20 group-hover:bg-cyan-500/50 transition-colors border border-background" />
                     <h3 className="text-xl font-medium mb-4 text-[#0B0F19]/90">{item.heading}</h3>
-                    <p className="text-[#4A5670] leading-relaxed font-light">
+                    <p className="text-[#1F2937] leading-relaxed font-light">
                       {item.text}
                     </p>
                   </div>
@@ -106,27 +110,33 @@ export default function PrivacyTermsClient() {
           ))}
         </div>
 
-        <motion.div 
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          className="mt-32 p-10 rounded-3xl bg-[#F2F5FC] border border-gray-200 backdrop-blur-xl text-center relative overflow-hidden group"
-        >
-          <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-violet-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-          <Lock className="w-10 h-10 text-[#6B7891] mx-auto mb-6" />
-          <h3 className="text-2xl font-semibold mb-4">Have questions about our protocols?</h3>
-          <p className="text-[#6B7891] mb-8 max-w-md mx-auto">
-            Our legal and security teams are available to discuss specific compliance requirements for your enterprise.
-          </p>
-          <a 
-            href="mailto:legal@rhinon.tech"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-black font-semibold hover:bg-white/90 transition-all active:scale-95"
-          >
-            Contact Legal Dept
-          </a>
-        </motion.div>
+      <div className="mt-16 sm:mt-20 w-screen relative left-1/2 -translate-x-1/2">
+        <ScrollPanel tone="gradient" className="py-8 sm:py-10">
+          <div className={`${PANEL_CONTAINER} text-center text-white`}>
+            <Lock className="w-8 h-8 text-white mx-auto mb-4" />
+            <ScrollRevealText as="h3" text="Have questions about our protocols?" className="font-display text-2xl font-bold mb-3 text-white" />
+            <p className="text-white/90 mb-6 max-w-md mx-auto text-sm sm:text-base">
+              Our legal and security teams are available to discuss specific compliance requirements for your enterprise.
+            </p>
+            <a 
+              href="mailto:info@rhinonlabs.com"
+              className="inline-flex sm:hidden items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#002C70] text-sm font-semibold hover:bg-[#EEF1FF] transition-all active:scale-95"
+            >
+              Contact Legal Dept
+            </a>
+            <a 
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=info@rhinonlabs.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden sm:inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white text-[#002C70] text-sm font-semibold hover:bg-[#EEF1FF] transition-all active:scale-95"
+            >
+              Contact Legal Dept
+            </a>
+          </div>
+        </ScrollPanel>
+      </div>
         
-        <div className="mt-20 text-center text-sm text-[#4A5670] uppercase tracking-[0.3em] font-medium">
+        <div className="mt-20 text-center text-sm text-[#1F2937] uppercase tracking-[0.3em] font-medium">
           Last Updated: March 16, 2026 • © Rhinon Technical Group
         </div>
       </div>

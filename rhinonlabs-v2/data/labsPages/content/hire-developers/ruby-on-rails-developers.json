@@ -1,0 +1,343 @@
+{
+  "n": 182,
+  "type": "solution",
+  "category": "hire-developers",
+  "slug": "ruby-on-rails-developers",
+  "nav": "Ruby on Rails Developers",
+  "menuGroup": "BACKEND",
+  "seo": {
+    "metaTitle": "Hire Ruby on Rails Developers, From $23/Hour | Rhinon Labs",
+    "metaDesc": "Rails engineers for SaaS monoliths: Hotwire, Sidekiq, RSpec and version upgrades. India-based, US and UK overlap, from $23 an hour, no minimum term."
+  },
+  "hero": {
+    "title": "Ruby on Rails Developers for Hire to Keep Your Monolith Moving",
+    "intro": "Plenty of profitable SaaS products run on a Rails app that is a few versions behind. Few people on the team know it well. Rhinon Labs gives you Rails engineers who read the existing code first. They add tests where tests are missing, then ship features. Rates start at $23 an hour, with no minimum commitment.",
+    "ctaLabel": "Talk Through My Rails Hire",
+    "ndaNote": "NDA signed before we look at anything.",
+    "pillars": [
+      {
+        "title": "Convention first",
+        "text": "Fat models and skinny controllers where it helps, service objects where it does not, and no new framework inside Rails."
+      },
+      {
+        "title": "Specs as a safety net",
+        "text": "RSpec or Minitest coverage goes around code before it changes."
+      },
+      {
+        "title": "Upgrade experience",
+        "text": "Developers who have moved apps across Rails and Ruby major versions."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "title": "What you get",
+      "text": "A Rails developer who picks up tickets from your board, writes tests and ships to staging through your CI. That can be GitHub Actions, CircleCI or Buildkite."
+    },
+    {
+      "title": "Who it is for",
+      "text": "SaaS companies with a Rails app and a thin team, CTOs planning a Rails upgrade, and founders starting a new product who want Rails speed."
+    },
+    {
+      "title": "Timeline",
+      "text": "Shortlist and interviews take a few days. The developer is usually merging code within the first week."
+    },
+    {
+      "title": "Team",
+      "text": "Start with one engineer. A Rhinon tech lead reviews risky changes, such as database changes on large tables. You can add frontend or QA help later."
+    },
+    {
+      "title": "Ownership",
+      "text": "You own all code, repositories, cloud accounts and IP. Commits go to your repos under your org."
+    },
+    {
+      "title": "Vetting",
+      "text": "We test candidates on ActiveRecord query plans and N+1 fixes. We also test Sidekiq background jobs, Hotwire screens, and writing tests for legacy code they did not write."
+    }
+  ],
+  "overview": {
+    "title": "Dedicated Ruby on Rails Developers for Long-Lived Apps",
+    "paragraphs": [
+      "Rails apps tend to live a long time. The value is in years of business rules sitting in models, callbacks, concerns and rake tasks. A dedicated developer learns where those rules are and stays long enough to change them safely. That is why we place developers on your product full-time or on fixed weekly hours, rather than rotating people across clients.",
+      "When you compare Ruby on Rails developers vs freelancers, the difference shows up on the second and third month. A freelancer may vanish mid-upgrade. A dedicated developer from Rhinon Labs has a tech lead behind them, works your hours, and is replaced at no cost if it is not working.",
+      "We see Rails most often in B2B SaaS and marketplaces, plus internal tools for construction and HealthTech SaaS teams. Typical work is billing changes, admin screens in ActiveAdmin or Avo, API endpoints for a React Native app, and moving slow work into Sidekiq or Solid Queue. If your app also feeds an AI feature, such as document parsing or a support assistant, the developer can wire it in through a background job.",
+      "A ten-year-old Rails app holds business rules in callbacks, concerns and rake tasks that nobody fully remembers. Without a steady developer, gem upgrades are skipped and a Rails version goes out of support. Our Rails developers read the app, add tests where behavior is risky, upgrade Ruby and Rails in small steps and clean slow queries. Shipping continues throughout, with a staging demo each week."
+    ],
+    "callout": {
+      "title": "Rails monolith falling behind?",
+      "text": "Book a call and tell us your Rails and Ruby versions.",
+      "cta": "Book a Call"
+    }
+  },
+  "workflow": {
+    "title": "The First Month With a Rails Developer",
+    "steps": [
+      {
+        "title": "Read the app",
+        "text": "Schema, routes, the biggest models and the slowest endpoints. The developer writes up what they found and where the risk is."
+      },
+      {
+        "title": "Fix something real",
+        "text": "A bug from your tracker, with a failing spec first and the fix second."
+      },
+      {
+        "title": "Take a feature end to end",
+        "text": "Migration, model, controller or Turbo stream, specs and a staging demo."
+      },
+      {
+        "title": "Propose cleanup",
+        "text": "A short list of refactors or upgrades worth doing, priced in hours, for you to approve or park."
+      }
+    ],
+    "banner": {
+      "text": "Share your Rails and Ruby versions and your Gemfile. We will tell you what an upgrade path looks like.",
+      "cta": "Book a Discovery Call"
+    }
+  },
+  "offerings": {
+    "title": "Ruby on Rails Developers in India Working Your Hours",
+    "items": [
+      {
+        "title": "Ruby on Rails Developers for Startups That Need to Ship",
+        "text": "Rails still gets a working product with auth, admin and billing out the door quickly. We set up Rails with Devise or the built-in authentication generator, Hotwire screens, Stripe billing and a staging deploy in the first sprint."
+      },
+      {
+        "title": "Ruby on Rails Developers Hourly Rate, Explained",
+        "text": "Dedicated Rails developers start at $23 an hour. Senior engineers who own an upgrade, a sharding plan or a payments rewrite are priced higher, and you see that rate before the interview."
+      },
+      {
+        "title": "Ruby on Rails Developers Hiring Process From Brief to First Commit",
+        "text": "You share the app, we shortlist engineers already tested on Rails, you interview, and they start on a scoped ticket. There is no minimum term."
+      },
+      {
+        "title": "Rails and Ruby Version Upgrades",
+        "text": "We step through one minor version at a time, fix deprecations, update gems and keep the app deployable at each step. Dual-boot setups let you run the next version in CI before you switch."
+      },
+      {
+        "title": "Performance Work on Slow Endpoints",
+        "text": "We find N+1 queries, missing indexes and heavy callbacks using your APM or rack-mini-profiler, then fix them with eager loading, counter caches or background jobs."
+      },
+      {
+        "title": "APIs for Mobile and Partner Apps",
+        "text": "JSON APIs with versioning, token auth and request specs, for a React Native app or a partner integration. Teams searching for the best Ruby on Rails developers solutions often need exactly this: an existing monolith that can serve a new client."
+      }
+    ]
+  },
+  "edge": {
+    "title": "What Rails Developers Fix in the First Month",
+    "items": [
+      {
+        "title": "They respect your conventions",
+        "text": "No sudden switch to a new architecture. Changes follow what the team already does, unless you agree otherwise."
+      },
+      {
+        "title": "Migrations reviewed twice",
+        "text": "Schema changes on big tables get a second look from a tech lead, with a plan for locks and backfills."
+      },
+      {
+        "title": "US and UK overlap",
+        "text": "Developers overlap US mornings or the UK working day for standups and pairing."
+      },
+      {
+        "title": "Replacement without the restart",
+        "text": "If you need a new developer, the old one writes handover notes and pairs for a few days."
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Brief",
+      "text": "Your Rails and Ruby versions, hosting, test setup and the work waiting.",
+      "deliverable": "Role brief and skills checklist"
+    },
+    {
+      "title": "Shortlist",
+      "text": "We pick engineers who have done the same kind of work, such as upgrades or API builds.",
+      "deliverable": "One to three developer profiles"
+    },
+    {
+      "title": "Interview",
+      "text": "You meet them, and can pair on a small problem from your codebase.",
+      "deliverable": "Hiring decision"
+    },
+    {
+      "title": "Onboarding",
+      "text": "Access, a working local setup and a first spec-backed fix.",
+      "deliverable": "First merged pull request"
+    },
+    {
+      "title": "Ongoing review",
+      "text": "Monthly check-ins on output and code quality, plus staffing changes when you need them.",
+      "deliverable": "Check-in notes"
+    }
+  ],
+  "tech": [
+    {
+      "name": "Ruby on Rails"
+    },
+    {
+      "name": "Ruby"
+    },
+    {
+      "name": "Hotwire"
+    },
+    {
+      "name": "Sidekiq"
+    },
+    {
+      "name": "RSpec"
+    },
+    {
+      "name": "PostgreSQL"
+    },
+    {
+      "name": "Redis"
+    },
+    {
+      "name": "Devise"
+    },
+    {
+      "name": "Kamal"
+    },
+    {
+      "name": "Heroku"
+    },
+    {
+      "name": "AWS"
+    }
+  ],
+  "industries": [
+    "B2B SaaS",
+    "Marketplaces",
+    "Construction",
+    "HealthTech SaaS"
+  ],
+  "pricing": {
+    "title": "Rails Developer Rates and What Changes Them",
+    "range": "From $23 per hour",
+    "intro": "Hourly billing for a dedicated developer, with no placement fee and no minimum commitment.",
+    "paragraphs": [
+      "The starting rate covers a mid-level Rails engineer doing feature work and bug fixes. Upgrades across several major versions, database performance work and payments changes usually need a senior engineer, and we quote that rate up front."
+    ],
+    "factors": [
+      {
+        "title": "App age",
+        "text": "An app on old Rails and Ruby versions needs more senior time for upgrades and gem replacements."
+      },
+      {
+        "title": "Test coverage",
+        "text": "Thin coverage means spec-writing before changes, which adds hours early on."
+      },
+      {
+        "title": "Hours and overlap",
+        "text": "Full-time versus part-time, and how much overlap with US hours you need."
+      },
+      {
+        "title": "Team size",
+        "text": "Adding a second Rails developer, frontend or QA support."
+      }
+    ]
+  },
+  "models": [
+    {
+      "title": "Dedicated Rails developer",
+      "text": "Full-time on your app, in your standups, your repos and your on-call rotation if you want.",
+      "bestFor": "SaaS teams with a steady backlog",
+      "featured": true
+    },
+    {
+      "title": "Part-time maintenance",
+      "text": "Fixed weekly hours for gem updates, security patches and small fixes.",
+      "bestFor": "Stable apps that still need care",
+      "featured": false
+    },
+    {
+      "title": "Upgrade squad",
+      "text": "Two Rails engineers and a tech lead for a planned version upgrade or performance project.",
+      "bestFor": "Apps several versions behind",
+      "featured": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you upgrade an app that is several Rails versions behind?",
+      "a": "Yes. We go one version at a time, keep the app deployable at each step and fix deprecations as we go. The first step is a written upgrade plan with an hour estimate."
+    },
+    {
+      "q": "Do your developers use Hotwire or a JavaScript frontend?",
+      "a": "Both. We build with Turbo and Stimulus when the app suits it, and we work with React or Vue frontends that talk to a Rails API."
+    },
+    {
+      "q": "Which hosting do you work with?",
+      "a": "Heroku, Render, AWS, and Kamal deploys to your own servers. Accounts stay in your name."
+    },
+    {
+      "q": "What if there are almost no tests?",
+      "a": "The developer writes specs around the code they are about to change. Coverage grows where the work is, without a separate testing project."
+    },
+    {
+      "q": "How much overlap with US time zones do I get?",
+      "a": "Usually a few hours with US Eastern mornings and most of the UK day. We agree the exact window before the start date."
+    },
+    {
+      "q": "Can I replace the developer?",
+      "a": "Yes, at no cost. We handle the handover so the new developer starts with context."
+    }
+  ],
+  "relatedSlugs": [
+    "backend-developers",
+    "laravel-developers",
+    "python-developers",
+    "django-developers"
+  ],
+  "finalCta": {
+    "title": "Put a Rails Developer on Your Backlog",
+    "text": "Tell us your Rails version, hosting and what is waiting. We send a shortlist of engineers who have done that work.",
+    "bullets": [
+      "From $23 an hour, no minimum term",
+      "Specs before refactors, tech lead on migrations",
+      "Free replacement with handover"
+    ]
+  },
+  "matrix": {
+    "title": "Hiring Ruby on Rails developers: the usual route vs Rhinon Labs",
+    "intro": "This compares common ways to add Ruby on Rails capacity with our vetted, replaceable developers.",
+    "columns": [
+      "On",
+      "Rails freelancer",
+      "Rhinon Labs fixed-price delivery"
+    ],
+    "rows": [
+      [
+        "How you pay",
+        "Recruiter fee plus salary, or agency hours that drift",
+        "Dedicated developers from $23 per hour, no minimum commitment"
+      ],
+      [
+        "Vetting",
+        "CV screen and one interview",
+        "Code exercise and review on real Ruby on Rails tasks"
+      ],
+      [
+        "Week one",
+        "Weeks of onboarding and laptop setup",
+        "Build running, tests read and a first small ticket merged"
+      ],
+      [
+        "Time zone",
+        "Whatever the hire's location gives you",
+        "Overlap with US and UK hours agreed up front"
+      ],
+      [
+        "If it is not working",
+        "Notice period and a new search",
+        "Free replacement guarantee"
+      ],
+      [
+        "Ownership",
+        "Contract terms vary",
+        "You own all code, repos and cloud accounts, NDA first"
+      ]
+    ]
+  }
+}

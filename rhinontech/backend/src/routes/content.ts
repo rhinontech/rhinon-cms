@@ -5,11 +5,14 @@ import { keepTenantContext } from "../services/tenantContext";
 import { Blog, BlogTopic, CaseStudy, Event, Site } from "../models";
 import type { BlogDomain } from "../models/Blog";
 import { authenticate, authorize, requirePlatformOrg, AuthRequest } from "../middleware/authenticate";
-import { uploadBuffer, publicUrl } from "../services/storage";
+import { uploadBuffer, uploadFile, publicUrl } from "../services/storage";
+import fs from "fs";
+import os from "os";
 import eventsRouter from "./events";
 import servicePagesRouter from "./servicePages";
 import solutionsRouter from "./solutions";
 import industriesRouter from "./industries";
+import pageImagesRouter from "./pageImages";
 import { generateBlogDraft, readTimeFor, RHINONTECH_BRAND, RHINONLABS_BRAND, type LinkTarget } from "../services/blogGenerator";
 import { generateBlogImage } from "../services/aiImage";
 import { pingIndexNow } from "../services/indexNow";
@@ -67,9 +70,11 @@ async function resolveSite(query: Record<string, unknown>): Promise<Site | null>
 }
 
 const router = Router();
-const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 8 * 1024 * 1024 } });
-const MAX_VIDEO_MB = 100;
-const uploadVideo = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_VIDEO_MB * 1024 * 1024 } });
+const MAX_IMAGE_MB = 50;
+const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: MAX_IMAGE_MB * 1024 * 1024 } });
+const MAX_VIDEO_MB = 1024;
+// Videos go to temp disk, not memory: a 1 GB file must not sit in RAM on a 4 GB server.
+const uploadVideo = multer({ dest: os.tmpdir(), limits: { fileSize: MAX_VIDEO_MB * 1024 * 1024 } });
 
 router.use("/services", servicePagesRouter);
 router.use("/solutions", solutionsRouter);
@@ -80,6 +85,9 @@ router.use(authenticate);
 // workspace. Sites/Blog stay tenant-scoped so the data model needs no special
 // case, but only the platform org can reach the admin CRUD.
 router.use(requirePlatformOrg);
+
+// Image library for the Rhinon Labs pages (pages themselves are JSON in rhinonlabs-v2).
+router.use("/page-images", pageImagesRouter);
 
 // GET /content/sites — the workspace's publishing brands. A tenant normally has
 // exactly one, so the admin UI hides the picker when this returns a single row.
@@ -94,9 +102,8 @@ router.post("/upload-image", authorize("content:write"), keepTenantContext(uploa
     res.status(400).json({ message: "No file provided" });
     return;
   }
-  const allowed = ["image/jpeg", "image/png", "image/webp", "image/gif"];
-  if (!allowed.includes(req.file.mimetype)) {
-    res.status(400).json({ message: "Only JPEG, PNG, WebP, or GIF images are allowed" });
+  if (!req.file.mimetype.startsWith("image/")) {
+    res.status(400).json({ message: "Only image files are allowed" });
     return;
   }
   try {
@@ -116,7 +123,7 @@ router.post(
     uploadVideo.single("video")(req as any, res as any, (err: any) => {
       if (err) {
         if (err.code === "LIMIT_FILE_SIZE") {
-          res.status(413).json({ message: `Video exceeds the ${MAX_VIDEO_MB} MB limit` });
+          res.status(413).json({ message: `Video exceeds the ${MAX_VIDEO_MB / 1024} GB limit` });
           return;
         }
         res.status(400).json({ message: err.message || "Video upload failed" });
@@ -130,17 +137,19 @@ router.post(
       res.status(400).json({ message: "No file provided" });
       return;
     }
-    const allowed = ["video/mp4", "video/webm", "video/quicktime"];
-    if (!allowed.includes(req.file.mimetype)) {
-      res.status(400).json({ message: "Only MP4, WebM, or MOV videos are allowed" });
-      return;
-    }
+    const file = req.file;
     try {
-      const key = await uploadBuffer(req.file.buffer, req.file.originalname, "content", req.file.mimetype);
+      if (!file.mimetype.startsWith("video/")) {
+        res.status(400).json({ message: "Only video files are allowed" });
+        return;
+      }
+      const key = await uploadFile(file.path, file.originalname, "content", file.mimetype, file.size);
       res.status(201).json({ url: publicUrl(key), key });
     } catch (err: any) {
       console.error("Content video upload failed:", err);
       res.status(500).json({ message: "Video upload failed" });
+    } finally {
+      fs.promises.unlink(file.path).catch(() => {});
     }
   }
 );

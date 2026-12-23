@@ -19,6 +19,7 @@
     "db:seed:leadership-template": "ts-node src/config/seedLeadershipTemplate.ts",
     "db:seed:content": "ts-node src/config/seedAllContent.ts",
     "db:seed:labs-pages": "ts-node src/config/seedLabsPages.ts",
+    "db:seed:case-studies": "ts-node src/config/seedCaseStudies.ts",
     "grant:crm": "ts-node src/config/grantCrm.ts",
     "verify:tenancy": "DATABASE_URL=postgres://verify:verify@127.0.0.1:1/verify ts-node --transpile-only src/scripts/verifyTenantScope.ts",
     "verify:sites": "DATABASE_URL=postgres://verify:verify@127.0.0.1:1/verify ts-node --transpile-only src/scripts/verifySiteScope.ts",

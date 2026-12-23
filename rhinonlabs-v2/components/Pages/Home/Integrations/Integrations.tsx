@@ -1,6 +1,6 @@
 import { Layers } from 'lucide-react';
 import {
-    siAirtable, siAnthropic, siAsana, siCalendly, siClickup, siFirebase, siGmail, siGooglecalendar,
+    siAirtable, siClaude, siAsana, siCalendly, siClickup, siFirebase, siGmail, siGooglecalendar,
     siGoogledrive, siGooglegemini, siGooglesheets, siHubspot, siIntercom, siJira, siMake, siN8n, siNotion,
     siPostgresql, siQuickbooks, siRazorpay, siShopify, siStripe, siSupabase, siTelegram, siWebflow,
     siWhatsapp, siWordpress, siXero, siZapier, siZoho, siZoom,
@@ -68,7 +68,7 @@ const GROUPS: { title: string; blurb: string; tools: { name: string; icon: Simpl
             { name: 'Make', icon: siMake },
             { name: 'n8n', icon: siN8n },
             { name: 'Gemini', icon: siGooglegemini },
-            { name: 'Claude', icon: siAnthropic },
+            { name: 'Claude', icon: siClaude },
         ],
     },
     {
@@ -104,8 +104,8 @@ export function Integrations() {
         <section id="integrations" className="py-24 relative overflow-hidden">
             <div className="max-w-[1200px] mx-auto px-6 relative z-10 flex flex-col items-center text-center">
                 <div className="mb-8 inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-gray-200 bg-[#F2F5FC] backdrop-blur-md shadow-[inset_0_2px_1px_rgba(207,231,255,0.2)]">
-                    <Layers className="w-4 h-4 text-[#0B0F19]" />
-                    <span className="text-xs font-semibold tracking-widest text-[#1C2BFF] uppercase font-sans">
+                    <Layers className="w-5 h-5 text-[#0B0F19]" />
+                    <span className="text-xs font-semibold tracking-widest text-[#002C70] uppercase font-sans">
                         Integrations
                     </span>
                 </div>
