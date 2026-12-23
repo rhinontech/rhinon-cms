@@ -326,5 +326,10 @@ Every enquiry is saved the moment it's sent, with the button's ID, its label, th
 1. ~~**Approve the schema change.**~~ **Done on 23 Dec 2026, with approval.** The production `leads.email` column now accepts empty values. No existing lead changed.
    - **How it was applied:** a startup migration in `syncDatabase` (`rhinontech/backend/src/models/index.ts`). Changing the model alone does nothing to an existing table: `sync({ alter: { drop: false } })` only adds new columns and tables, and never alters existing ones.
    - The migration is committed. It runs only while the column still requires an email, so other databases such as beta pick it up the first time this code starts there.
-2. **Add analytics to the site.** Every button sends `cta_click`, `lead_modal_open` and `generate_lead` events, but rhinonlabs-v2 loads no analytics script, so today they go nowhere. The CRM still gets the context, because it travels with each lead.
+2. ~~**Add analytics to the site.**~~ **Analytics restored.** rhinonlabs-v2 is the live `www.rhinonlabs.com`, but it had dropped both of the old site's trackers, so the live site reported nothing.
+   - Both now load from the root layout:
+     - Google Analytics: `G-HQ0812RTEQ`, the old site's property.
+     - The first-party `PageviewTracker`: page views and campaign-link (`?r=`) visits for the admin Analytics module and Outreach.
+   - Both report only from `rhinonlabs.com` and `www.rhinonlabs.com` (`lib/liveSite.ts`), so local dev and Vercel previews stay out of the numbers.
+   - **Still to do in GA4:** to break reports down by button, register `cta_id`, `cta_label` and `form` as event-scoped custom dimensions (Admin → Custom definitions). Also check that `generate_lead` is marked as a key event.
 3. **Deploy the backend before the site.** The live backend still runs the old code, which requires an email, so phone-only enquiries are rejected until the new backend is out.
