@@ -38,8 +38,8 @@ export const STITCH_IMAGES = {
 };
 
 export const IMPACT_TICKER = [
-  { name: 'FurrCircle', tag: 'PET TECH', stat: 'Web + iOS + Android', delta: 'Our own product' },
   { name: 'Apexis Pro', tag: 'CONSTRUCTION', stat: '3 months', delta: 'Web and mobile build' },
+  { name: 'FurrCircle', tag: 'PET TECH', stat: 'Web + iOS + Android', delta: 'Our own product' },
   { name: 'SR Fitout', tag: 'FIT-OUT', stat: 'Site + portal', delta: 'Intake and admin' },
   { name: 'MVPs', tag: 'TIMELINE', stat: '4 to 10 weeks', delta: 'Typical focused build' },
   { name: 'Ownership', tag: 'IP', stat: '100%', delta: 'Your code and cloud' },

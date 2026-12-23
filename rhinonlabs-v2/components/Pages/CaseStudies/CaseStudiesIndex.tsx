@@ -45,7 +45,7 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
     );
   });
 
-  const recentCaseStudies = caseStudies.slice(0, 2);
+  const featuredCaseStudies = caseStudies.slice(0, 2);
   const displayedAll = searchQuery ? filteredAll : caseStudies.slice(2);
 
   return (
@@ -91,6 +91,12 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
             </p>
             <div className="rounded-2xl border border-gray-200 bg-[#F2F5FC] backdrop-blur-md divide-y divide-white/5 text-left shadow-[inset_0_1px_1px_rgba(207,231,255,0.12)]">
               <div className="flex items-start sm:items-center gap-3 px-5 py-3.5">
+                <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
+                <p className="text-xs sm:text-[13px] text-[#4A5670] leading-relaxed">
+                  <strong className="text-[#0B0F19] font-semibold">Apexis Pro</strong> — A construction SaaS managing drawings, snag tracking and handover across sites.
+                </p>
+              </div>
+              <div className="flex items-start sm:items-center gap-3 px-5 py-3.5">
                 <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-cyan-400 shadow-[0_0_8px_rgba(34,211,238,0.8)]" />
                 <p className="text-xs sm:text-[13px] text-[#4A5670] leading-relaxed">
                   <strong className="text-[#0B0F19] font-semibold">FurrCircle</strong> — A pet-parent app on iOS and Android.
@@ -100,12 +106,6 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
                 <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)]" />
                 <p className="text-xs sm:text-[13px] text-[#4A5670] leading-relaxed">
                   <strong className="text-[#0B0F19] font-semibold">SR Fitout</strong> — A Bengaluru interiors studio&apos;s client portal and admin dashboard.
-                </p>
-              </div>
-              <div className="flex items-start sm:items-center gap-3 px-5 py-3.5">
-                <span className="mt-1.5 sm:mt-0 h-2 w-2 shrink-0 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]" />
-                <p className="text-xs sm:text-[13px] text-[#4A5670] leading-relaxed">
-                  <strong className="text-[#0B0F19] font-semibold">Apexis Pro</strong> — A construction SaaS managing drawings, snag tracking and handover across sites.
                 </p>
               </div>
             </div>
@@ -121,12 +121,12 @@ export default function CaseStudiesIndex({ caseStudies }: { caseStudies: CaseStu
           </motion.div>
         </motion.div>
 
-        {/* Recent Work Section (Only visible when no search query is active) */}
-        {!searchQuery && recentCaseStudies.length > 0 && (
+        {/* Featured Work Section: the flagship (pinned first in getCaseStudies) plus the next one. Only visible when no search query is active */}
+        {!searchQuery && featuredCaseStudies.length > 0 && (
           <div className="w-full max-w-[calc(87.5rem+3rem)] mx-auto px-6 mb-20 relative z-10">
-            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19] mb-8 border-b border-gray-200 pb-4">Recent Work</h2>
+            <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B0F19] mb-8 border-b border-gray-200 pb-4">Featured Work</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {recentCaseStudies.map((cs, idx) => {
+              {featuredCaseStudies.map((cs, idx) => {
                 const cover = cs.image || cs.images?.[0] || FALLBACK_COVER;
                 return (
                   <Link

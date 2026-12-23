@@ -112,12 +112,12 @@ export function HeroShowcase({ onNavigateContact, onOpenScheduler, heading }: He
                   aria-hidden="true"
                 />
               </button>
-              <a
-                href="#work"
+              <Link
+                href="/case-studies"
                 className="bg-[#F2F5FC] hover:bg-gray-200/80 text-[#0B0F19] font-semibold px-7 py-4 rounded-full text-base transition-colors"
               >
                 Explore Case Studies
-              </a>
+              </Link>
             </motion.div>
 
             <motion.p

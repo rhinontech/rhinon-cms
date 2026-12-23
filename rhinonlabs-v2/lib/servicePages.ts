@@ -2,7 +2,7 @@ import type { ServiceCategory, ServicePageData, SharedData } from "@/types/servi
 import type { SolutionCategory, SolutionPageData } from "@/types/solutionPage";
 import type { IndustryPageData } from "@/types/industryPage";
 // import { getCaseStudies, type CaseStudy } from "@/lib/api";
-import type { CaseStudy } from "@/lib/api";
+import { flagshipFirst, type CaseStudy } from "@/lib/api";
 import localCaseStudies from "@/data/labsPages/caseStudies.json";
 import { getLabsPage, listLabsPages } from "@/lib/labsPages";
 
@@ -32,7 +32,7 @@ function toDeliveredWork(caseStudies: CaseStudy[]): SharedData["projects"] {
 async function attachDeliveredWork<T extends { shared: SharedData }>(data: T): Promise<T> {
   // "Delivered work" cards now come from data/labsPages/caseStudies.json (a copy of the live case studies).
   // const caseStudies = await getCaseStudies().catch(() => []);
-  const caseStudies = localCaseStudies as CaseStudy[];
+  const caseStudies = flagshipFirst(localCaseStudies as CaseStudy[]);
   return { ...data, shared: { ...data.shared, projects: toDeliveredWork(caseStudies) } };
 }
 
