@@ -321,6 +321,38 @@ section[id],
   animation: floatY 5s ease-in-out infinite;
 }
 
+/* Homepage hero entrance (components/HeroShowcase.tsx). In CSS so it starts with the first paint
+   and never waits for JavaScript. The paragraph only slides: browsers don't count text that starts
+   fully transparent when they time a page's main content (LCP). */
+@keyframes heroWordRise {
+  from { transform: translateY(110%); }
+}
+
+@keyframes heroRise {
+  from { transform: translateY(16px); }
+}
+
+@keyframes heroFadeRise {
+  from { opacity: 0; transform: translateY(12px); }
+}
+
+.hero-word {
+  animation: heroWordRise 0.9s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.hero-rise {
+  animation: heroRise 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-fade-rise {
+  animation: heroFadeRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+/* The label's ring already spins, and a second animation rule would replace it. */
+.hero-fade-rise.gradient-ring {
+  animation: heroFadeRise 0.6s cubic-bezier(0.16, 1, 0.3, 1) backwards, ringSpin 3s linear infinite;
+}
+
 /* Shared polish for the pages carried over from the previous site build. */
 .landing-polish {
   background-color: transparent;
@@ -472,7 +504,10 @@ section[id],
 @media (prefers-reduced-motion: reduce) {
   .marquee-track-slow,
   .gradient-ring,
-  .float-y {
+  .float-y,
+  .hero-word,
+  .hero-rise,
+  .hero-fade-rise {
     animation: none !important;
   }
   .landing-polish * {

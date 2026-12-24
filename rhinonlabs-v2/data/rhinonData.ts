@@ -32,7 +32,8 @@ export const PHOTOS = {
 export const STITCH_IMAGES = {
   /** White rhino + RHINON LABS wordmark — for dark backgrounds. */
     logoLight: '/images/photos/Logo_Rhinon_Labs_Light.png',
-  logoDark: '/images/photos/Rhinon Labs Blue Logo.png',
+  /** Blue logo for light backgrounds: a display-size copy of 'Rhinon Labs Blue Logo.png' (1.3 MB). */
+  logoDark: '/images/photos/rhinon-labs-blue-logo.webp',
   /** Square blue rhino mark on black. */
   brandMark: '/images/photos/RhinonLabs_Transparent.png',
 };

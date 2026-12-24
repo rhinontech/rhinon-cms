@@ -38,7 +38,7 @@ export function TeamProfileCard({ member, index }: { member: TeamMemberProfile; 
             <Link href="/" aria-label="Rhinon Labs Home" className="shrink-0 transition-opacity hover:opacity-80">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/photos/Rhinon Labs Blue Logo.png"
+                src="/images/photos/rhinon-labs-blue-logo.webp"
                 alt="Rhinon Labs"
                 className="h-6 w-auto object-contain"
               />

@@ -39,6 +39,10 @@ const nextConfig: NextConfig = {
         destination: "/blogs/ai-agents-vs-traditional-automation",
         permanent: true,
       },
+      // Addresses from earlier builds of this site that no longer have a page.
+      { source: "/about-us", destination: "/about", permanent: true },
+      { source: "/book-a-discovery-call", destination: "/schedule-call", permanent: true },
+      { source: "/resources/calculators", destination: "/tools", permanent: true },
       {
         source: "/startup",
         destination: "/services/mvp-development",

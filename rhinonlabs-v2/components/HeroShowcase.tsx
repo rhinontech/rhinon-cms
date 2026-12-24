@@ -42,36 +42,34 @@ export function HeroShowcase({ heading }: { heading: string }) {
         </svg>
         <div className="relative grid items-center lg:grid-cols-12 lg:gap-0">
           <div className="space-y-6 lg:col-span-5 lg:pr-2">
-            <motion.p
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, ease: EASE_OUT }}
-              className="gradient-ring inline-flex max-w-full xl:max-w-none items-center gap-2 rounded-2xl sm:rounded-full px-3.5 py-1.5 font-label text-[10px] sm:text-[11px] xl:text-[10px] uppercase tracking-[0.05em] xl:tracking-[0.04em] xl:whitespace-nowrap text-[#0B0F19]"
+            {/* This column's entrance runs in CSS (hero-* in globals.css), so the text shows with the
+                first paint. With motion/react it stayed hidden until the JavaScript had loaded. */}
+            <p
+              className="hero-fade-rise gradient-ring inline-flex max-w-full xl:max-w-none items-center gap-2 rounded-2xl sm:rounded-full px-3.5 py-1.5 font-label text-[10px] sm:text-[11px] xl:text-[10px] uppercase tracking-[0.05em] xl:tracking-[0.04em] xl:whitespace-nowrap text-[#0B0F19]"
             >
               <span className="relative flex h-2 w-2" aria-hidden="true">
                 <span className="absolute inline-flex h-full w-full rounded-full bg-[#002C70] opacity-60 animate-ping" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#002C70]" />
               </span>
               For startups and growing businesses
-            </motion.p>
+            </p>
 
             <h1 className="font-display text-5xl sm:text-6xl xl:text-[62px] font-extrabold tracking-[-0.04em] leading-[1.02] text-[#0B0F19]">
               {[heading, "Make room for what’s next."].map((line, lineIdx) => (
                 <span key={line} className="block">
+                  {lineIdx > 0 && ' '}
                   {line.split(' ').map((word, i) => {
-                    const delay = 0.08 + wordIdx++ * 0.07;
+                    const delay = wordIdx++ * 0.04;
                     return (
                       <Fragment key={`${lineIdx}-${i}`}>
                         {i > 0 && ' '}
                         <span className="inline-block overflow-hidden align-bottom pb-[0.14em] -mb-[0.14em]">
-                          <motion.span
-                            className={`inline-block ${lineIdx === ACCENT_LINE ? 'serif-accent text-[1.08em]' : ''}`}
-                            initial={{ y: '110%' }}
-                            animate={{ y: '0%' }}
-                            transition={{ duration: 0.9, delay, ease: EASE_OUT }}
+                          <span
+                            className={`hero-word inline-block ${lineIdx === ACCENT_LINE ? 'serif-accent text-[1.08em]' : ''}`}
+                            style={{ animationDelay: `${delay.toFixed(2)}s` }}
                           >
                             {word}
-                          </motion.span>
+                          </span>
                         </span>
                       </Fragment>
                     );
@@ -80,24 +78,14 @@ export function HeroShowcase({ heading }: { heading: string }) {
               ))}
             </h1>
 
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.35, ease: EASE_OUT }}
-              className="text-lg sm:text-xl text-[#1F2937] max-w-xl leading-relaxed"
-            >
+            <p className="hero-rise text-lg sm:text-xl text-[#1F2937] max-w-xl leading-relaxed">
               We build operations software for growing businesses—custom software that scales
               operations, from web and mobile apps to dashboards and thoughtful AI automation.
               Bring us one recurring handoff and explore how a smoother workflow could help your
               team focus on what comes next.
-            </motion.p>
+            </p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.45, ease: EASE_OUT }}
-              className="flex flex-wrap items-center gap-3.5 pt-2"
-            >
+            <div className="hero-fade-rise flex flex-wrap items-center gap-3.5 pt-2" style={{ animationDelay: '0.3s' }}>
               <button
                 type="button"
                 onClick={() => openLead('project', { cta: 'home.hero.next-step', ctaLabel: 'Explore your next step' })}
@@ -115,16 +103,11 @@ export function HeroShowcase({ heading }: { heading: string }) {
               >
                 Explore Case Studies
               </Link>
-            </motion.div>
+            </div>
 
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.55 }}
-              className="text-sm text-[#6B7891]"
-            >
+            <p className="hero-fade-rise text-sm text-[#6B7891]" style={{ animationDelay: '0.4s' }}>
               A relaxed 30-minute conversation with an engineer. NDA before project details.
-            </motion.p>
+            </p>
           </div>
 
           <motion.div
@@ -179,9 +162,9 @@ export function HeroShowcase({ heading }: { heading: string }) {
                 >
                   {(() => {
                     const logos: Record<string, { src: string; dark?: boolean }> = {
-                      'Apexis Pro': { src: '/images/photos/apexispro.png' },
-                      FurrCircle: { src: '/images/photos/furrcircle-light.png' },
-                      'SR Fitout': { src: '/images/photos/sr-fitout-white.png', dark: true },
+                      'Apexis Pro': { src: '/images/photos/apexispro.webp' },
+                      FurrCircle: { src: '/images/photos/furrcircle-light.webp' },
+                      'SR Fitout': { src: '/images/photos/sr-fitout-white.webp', dark: true },
                     };
                     const logo = logos[item.name];
                     if (logo) {

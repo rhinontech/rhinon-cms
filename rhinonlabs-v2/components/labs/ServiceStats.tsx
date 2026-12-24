@@ -6,19 +6,19 @@ import { useEffect, useState } from 'react';
 const STATS_WITH_LOGOS = [
   {
     brand: 'FurrCircle',
-    logo: '/images/photos/furrcircle-light.png',
+    logo: '/images/photos/furrcircle-light.webp',
     value: '3',
     label: 'Platforms shipped',
   },
   {
     brand: 'Apexis Pro',
-    logo: '/images/photos/apexispro.png',
+    logo: '/images/photos/apexispro.webp',
     value: '3 months',
     label: 'Web and mobile build',
   },
   {
     brand: 'SR Fitout',
-    logo: '/images/photos/srfitout_black.png',
+    logo: '/images/photos/srfitout-black.webp',
     value: '4 weeks',
     label: 'From kick-off to launch',
   },
