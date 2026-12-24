@@ -18,6 +18,14 @@ import { runAsSystem, runForOrg } from "../services/tenantContext";
 import { verifyVisitRef } from "../services/visitRef";
 import { legal } from "../config/legal";
 import { parseBeaconBody, recordPageview, enrichGeoInBackground } from "../services/pageviewIngest";
+import {
+  describeLeadFormContext,
+  findLeadByContact,
+  hasLeadFormContext,
+  isPlausiblePhone,
+  leadFormContextRows,
+  parseLeadFormContext,
+} from "../services/leadCapture";
 
 const router = Router();
 
@@ -52,11 +60,12 @@ const PUBLIC_EVENT_DETAIL_FIELDS = [
 ] as const;
 
 // Fire-and-forget heads-up to the team when a new lead lands. Never throws.
+// Visitor-typed values are escaped (escapeHtml, further down) so they can't add markup to the email.
 // Exported so routes/scheduleCall.ts can reuse it rather than keeping a second copy.
 export async function notifyNewLead(
   lead: {
     name: string;
-    email: string;
+    email: string | null;
     whatsapp: string | null;
     message: string | null;
     company: string | null;
@@ -75,12 +84,12 @@ export async function notifyNewLead(
       ...(opts?.extra || []),
     ];
     const rows = allRows
-      .map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;font-weight:600">${k}</td><td>${v || "—"}</td></tr>`)
+      .map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;font-weight:600">${escapeHtml(k)}</td><td>${v ? escapeHtml(v) : "—"}</td></tr>`)
       .join("");
     await sendEmail({
       to: env.leadsNotifyEmail,
       subject: `New ${originLabel} lead: ${lead.name}`,
-      html: `<p>A new lead came in from the Rhinon Labs ${originLabel}.</p><table>${rows}</table>`,
+      html: `<p>A new lead came in from the Rhinon Labs ${escapeHtml(originLabel)}.</p><table>${rows}</table>`,
       text: `New ${originLabel} lead\n${allRows.map(([k, v]) => `${k}: ${v || "—"}`).join("\n")}`,
     });
   } catch (err) {
@@ -207,13 +216,25 @@ router.post("/web-leads", async (req: Request, res: Response) => {
     const utmTerm = str(b.utmTerm, 200);
     const utmContent = str(b.utmContent, 200);
     const referrer = str(b.referrer, 500);
+    const context = parseLeadFormContext(b);
+    const withContext = hasLeadFormContext(context);
 
-    if (!name || !email) {
-      res.status(400).json({ message: "Name and email are required" });
+    // The site's lead forms ask for a name and a phone number, with email optional; the contact
+    // page still asks for an email. Either way, there has to be some way to reach them.
+    if (!name) {
+      res.status(400).json({ message: "Please tell us your name" });
       return;
     }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (!email && !whatsapp) {
+      res.status(400).json({ message: "Please give us a phone number or an email address" });
+      return;
+    }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       res.status(400).json({ message: "Please provide a valid email address" });
+      return;
+    }
+    if (whatsapp && !isPlausiblePhone(whatsapp)) {
+      res.status(400).json({ message: "Please provide a valid phone number" });
       return;
     }
 
@@ -228,35 +249,46 @@ router.post("/web-leads", async (req: Request, res: Response) => {
       utmTerm,
       utmContent,
       referrer,
+      ...(withContext ? context : {}),
       submittedAt: new Date().toISOString()
     };
 
-    // Avoid duplicate leads: if this email already exists, append the new enquiry to its notes
-    // instead of failing on the unique constraint.
-    const existing = await Lead.findOne({ where: { email } });
+    // What the form knew about the visit, ahead of what they typed. Without it (the contact
+    // page, older clients) the notes stay exactly the message, as they always were.
+    const contextLine = withContext ? describeLeadFormContext(context) : "";
+    const summary = [contextLine, message && (contextLine ? `Message: ${message}` : message)].filter(Boolean).join(" · ") || null;
+
+    // Avoid duplicate leads: a repeat enquiry from the same email, or failing that the same
+    // phone number, is appended to the lead's notes instead of creating a second lead.
+    const existing = await findLeadByContact(email, whatsapp);
+    let lead: Lead;
     if (existing) {
       const stamp = new Date().toISOString().slice(0, 16).replace("T", " ");
-      const appended = [existing.notes, `[${stamp}] Website enquiry: ${message || "(no message)"}`]
+      const entry = withContext ? `${source}: ${summary || "(no details)"}` : `Website enquiry: ${message || "(no message)"}`;
+      const appended = [existing.notes, `[${stamp}] ${entry}`]
         .filter(Boolean)
         .join("\n");
       await existing.update({
         notes: appended,
+        // A lead first captured from a phone-only form picks up the address once they give one.
+        email: existing.email || email || undefined,
         phone: existing.phone || whatsapp || undefined,
         raw: { ...(existing.raw || {}), ...raw },
       });
+      lead = existing;
       res.status(200).json({ ok: true, deduped: true });
     } else {
       // Which brand's form this was. Uppercurve posts `?domain=uppercurve`;
       // rhinonlabs.com posts nothing and lands on the default site — so a
       // website lead shows up in the CRM of the site that actually captured it.
       const site = await resolvePublicSite(b.site ?? b.domain ?? req.query.domain, req);
-      await Lead.create({
+      lead = await Lead.create({
         name,
         email,
         siteId: site?.id ?? null,
         company: company || "Website Enquiry",
         phone: whatsapp,
-        notes: message,
+        notes: summary,
         source,
         status: "New",
         raw,
@@ -264,14 +296,15 @@ router.post("/web-leads", async (req: Request, res: Response) => {
       res.status(201).json({ ok: true });
     }
 
-    // Trigger real-time workflow enrollment for Contact Us Form
-    const createdOrUpdatedLead = existing || (await Lead.findOne({ where: { email } }));
-    if (createdOrUpdatedLead) {
-      void enrollRealtimeLead(createdOrUpdatedLead, "Contact Us Form");
-    }
+    // Trigger real-time workflow enrollment for Contact Us Form. It skips leads with no
+    // email, since every step it can take is an email.
+    void enrollRealtimeLead(lead, "Contact Us Form");
 
     // Best-effort, after the response — never blocks or fails the request.
-    void notifyNewLead({ name, email, whatsapp, message, company });
+    void notifyNewLead(
+      { name, email, whatsapp, message, company },
+      withContext ? { originLabel: source, extra: leadFormContextRows(context) } : undefined
+    );
   } catch (error: any) {
     console.error("Failed to save web lead:", error);
     res.status(500).json({ message: "Failed to save lead" });
@@ -451,7 +484,7 @@ router.post("/visitors", express.text({ type: ["text/plain"] }), async (req: Req
     const lead = leadId
       ? await runAsSystem("visit-ref", () => Lead.findByPk(leadId, { attributes: ["id", "email", "organizationId", "siteId"] }))
       : null;
-    const rawEmail = lead ? lead.email.trim().toLowerCase() : typeof b.email === "string" ? b.email.trim().toLowerCase() : "";
+    const rawEmail = lead ? (lead.email || "").trim().toLowerCase() : typeof b.email === "string" ? b.email.trim().toLowerCase() : "";
     if (!rawEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rawEmail)) {
       res.status(400).json({ message: "A visit code or a valid email is required" });
       return;

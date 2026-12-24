@@ -13,6 +13,9 @@ import { ReferenceList, WorkCarousel, type WorkCard } from "@/components/labs/La
 import techLogos from "@/data/techLogos.json";
 import type { SharedData } from "@/types/servicePage";
 import { visibleOffices } from "@/lib/utils";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
+import { leadRouteFor } from "@/components/lead/LeadLink";
+import type { LeadFormId } from "@/lib/leadForms";
 
 /**
  * One template for every keyword page (services, solutions, industries, healthcare, AI,
@@ -33,8 +36,9 @@ type HeadingKey = "offerings" | "work" | "how" | "process" | "tech" | "industrie
 type PageCta = { primary?: string; href?: string; secondary?: PageLink; band?: { title?: string; text?: string } };
 const has = <X,>(a?: X[] | null): a is X[] => Array.isArray(a) && a.length > 0;
 const BLUE = "#002C70";
-/** Booking page; /schedule-call permanently redirects here, so link to it directly. */
-const BOOK_CALL = "/schedule-call";
+/** Labels that promise a call ("Book a Call", "Book a 30-minute call") open the scheduler, not a form. */
+const BOOKS_A_CALL = /\bbook\b.*\bcall\b/i;
+const slugOf = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export type LabsFamily =
   | "services" | "solutions" | "industries" | "healthcare" | "ai-ml" | "ai-platforms"
@@ -160,11 +164,26 @@ function WhatsAppIcon({ className = "h-5 w-5 text-[#25D366]" }: { className?: st
   );
 }
 
-function CtaButton({ href = "/schedule-call", children, light }: { href?: string; children: ReactNode; light?: boolean }) {
+/**
+ * What a CTA does: open a lead form, or the scheduler, tagged with the page topic and the section
+ * it sits in (`cta`). With `href` (a page's own cta.href to some other page) it stays a plain link.
+ */
+type CtaAction = { cta: string; interest: string; form?: LeadFormId; schedule?: boolean; values?: Record<string, string>; href?: string };
+
+function CtaButton({ action, children, light }: { action: CtaAction; children: ReactNode; light?: boolean }) {
+  const className = `inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-base font-semibold whitespace-nowrap shrink-0 transition-colors ${light ? "bg-white text-[#0B0F19] hover:bg-white/90" : "bg-[#002C70] text-white hover:bg-[#001F52]"}`;
+  const { href, ...lead } = action;
+  if (href) {
+    return (
+      <Link href={href} className={className}>
+        {children} <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
+      </Link>
+    );
+  }
   return (
-    <Link href={href} className={`inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-base font-semibold whitespace-nowrap shrink-0 transition-colors ${light ? "bg-white text-[#0B0F19] hover:bg-white/90" : "bg-[#002C70] text-white hover:bg-[#001F52]"}`}>
+    <LeadTrigger {...lead} className={className}>
       {children} <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
-    </Link>
+    </LeadTrigger>
   );
 }
 
@@ -194,14 +213,14 @@ function ReadMore({ links }: { links?: PageLink[] }) {
   );
 }
 
-function Callout({ title, text, cta, href }: { title: string; text?: string; cta?: string; href?: string }) {
+function Callout({ title, text, label, action }: { title: string; text?: string; label: string; action: CtaAction }) {
   return (
     <div className="mx-auto flex max-w-3xl flex-col gap-4 rounded-2xl border border-[#E3E8F2] bg-white hover:border-[#002C70]/40 active:border-[#002C70]/40 hover:shadow-lg transition-all p-6 shadow-[0_10px_30px_-20px_rgba(26,31,54,0.35)] sm:flex-row sm:items-center sm:justify-between">
       <div className="space-y-1">
         <p className="font-display text-base font-bold">{title}</p>
         {text && <p className="text-[15px] sm:text-base lg:text-[17px] leading-[1.75] text-[#1F2937]">{text}</p>}
       </div>
-      <CtaButton href={href}>{cta || "Talk to an engineer"}</CtaButton>
+      <CtaButton action={action}>{label}</CtaButton>
     </div>
   );
 }
@@ -302,13 +321,33 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
   };
   const bg = blocks.heroBackgrounds?.[BG_KEY[fam]] || `/images/backgrounds/${BG_KEY[fam]}.webp`;
   const models = has(s.models) ? s.models : has(blocks.defaultModels) ? blocks.defaultModels : DEFAULT_MODELS;
-  const wa = `https://wa.me/${shared.contact?.whatsapp ?? ""}`;
+  // The chat opens with the page named, so the team knows what the visitor was reading.
+  const waText = fam === "hire-developers" ? `Hi Rhinon Labs, I'm interested in hiring ${s.nav}.` : `Hi Rhinon Labs, I'm interested in ${s.nav}.`;
+  const wa = `https://wa.me/${shared.contact?.whatsapp ?? ""}?text=${encodeURIComponent(waText)}`;
   const founder = shared.founder;
   const proof = (shared.projects ?? []).flatMap((p) => (p.stats ?? []).slice(0, 1).map((st) => ({ name: p.title, ...st }))).slice(0, 5);
   const cta = s.cta;
-  const ctaHref = cta.href || BOOK_CALL;
   /** Primary CTA wording: the page's single message when set, else the template's wording for that spot. */
   const ctaLabel = (fallback: string) => cta.primary || fallback;
+  /** Hire pages ask about a role (pre-filled from the page); every other page asks about a project. */
+  const leadForm: LeadFormId = fam === "hire-developers" ? "hire" : "project";
+  const leadValues = fam === "hire-developers" ? { role: s.nav.replace(/\bDevelopers\b/, "developer") } : undefined;
+  /** A page whose cta.href points at some other page (not booking or contact) keeps that link. */
+  const customHref = cta.href && !leadRouteFor(cta.href) ? cta.href : undefined;
+  /**
+   * The action for one CTA: the scheduler when its label promises a call, else `form`. `section`
+   * becomes the button id ("labs.hero"); the page itself is recorded with every enquiry.
+   */
+  const act = (section: string, label: string, form: LeadFormId = leadForm, opts: { interest?: string; usePageHref?: boolean } = {}): CtaAction => {
+    const base = { cta: `labs.${section}`, interest: opts.interest ?? s.nav };
+    if (opts.usePageHref && customHref) return { ...base, href: customHref };
+    if (BOOKS_A_CALL.test(label)) return { ...base, schedule: true };
+    return { ...base, form, values: form === leadForm ? leadValues : undefined };
+  };
+  const heroCta = s.hero.ctaLabel || "Book a 30-minute call";
+  const calloutCta = cta.primary || s.overview?.callout?.cta || "Talk to an engineer";
+  const howCta = ctaLabel("Ask us how we build");
+  const finalCta = ctaLabel("Book a 30-minute call");
   const head = (key: HeadingKey, fallback: Required<Pick<Heading, "eyebrow" | "title">> & Heading) => ({ ...fallback, ...s.heads[key] });
   const trustBadges = s.trustBadges ?? shared.trustBadges;
   const portfolio = cta.secondary ?? { label: "View portfolio", href: "/case-studies" };
@@ -329,11 +368,11 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             <h1 className="font-display text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] text-balance sm:text-4xl lg:text-[46px]">{s.hero.title}</h1>
             <p className="text-[15px] leading-7 text-[#1F2937] sm:text-base">{s.hero.intro}</p>
             <div className="flex flex-wrap items-center gap-4">
-              <CtaButton>{s.hero.ctaLabel || "Book a 30-minute call"}</CtaButton>
+              <CtaButton action={act("hero", heroCta)}>{heroCta}</CtaButton>
               {(s.hero.ndaNote || s.hero.auditNote) && <span className="text-xs text-[#1F2937]">{s.hero.ndaNote || s.hero.auditNote}</span>}
             </div>
-            {has(shared.trustBadges) && (
-              <p className="text-xs font-medium text-[#1F2937]">{shared.trustBadges.join("  ·  ")}</p>
+            {has(trustBadges) && (
+              <p className="text-xs font-medium text-[#1F2937]">{trustBadges.join("  ·  ")}</p>
             )}
           </div>
           {has(s.hero.pillars) && (
@@ -381,7 +420,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
             </dl>
             <div className="mt-8 flex flex-col gap-5 border-t border-[#E3E8F2] pt-6 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex flex-wrap gap-3">
-                <CtaButton>Get my quote</CtaButton>
+                <CtaButton action={act("answers", "Get my quote", "estimate")}>Get my quote</CtaButton>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border border-[#E3E8F2] px-5 py-2.5 text-base font-semibold hover:bg-[#E7F8EF] hover:border-[#25D366]/60 hover:text-[#128C4A] transition-colors"><WhatsAppIcon className="h-5 w-5 text-[#25D366]" />Chat on WhatsApp</a>
               </div>
               {founder?.name && (
@@ -417,7 +456,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <ExplainerDoodle palette={themeFor(fam)} />
             </div>
           </div>
-          {s.overview.callout?.title && <Callout title={s.overview.callout.title} text={s.overview.callout.text} cta={cta.primary || s.overview.callout.cta} href={ctaHref} />}
+          {s.overview.callout?.title && <Callout title={s.overview.callout.title} text={s.overview.callout.text} label={calloutCta} action={act("overview", calloutCta, leadForm, { usePageHref: true })} />}
         </Section>
       )}
 
@@ -486,7 +525,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <p className="text-base text-white/80">Tell us what you are building. An engineer replies within one working day with a fixed price after a 30-minute call.</p>
             </div>
             <div className="flex flex-col gap-2">
-              <CtaButton light>Get my fixed-price quote</CtaButton>
+              <CtaButton light action={act("band", "Get my fixed-price quote", "estimate")}>Get my fixed-price quote</CtaButton>
               <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex w-fit mx-auto items-center justify-center gap-2 rounded-full border border-white/25 bg-[#0B0F19]/35 px-4 py-2 text-sm font-semibold text-white whitespace-nowrap shrink-0 hover:bg-[#4ADE80]/30 hover:border-[#4ADE80] hover:-translate-y-0.5 transition-all"><WhatsAppIcon className="h-5 w-5 text-[#25D366]" />Chat on WhatsApp</a>
             </div>
           </div>
@@ -518,7 +557,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
                     </li>
                   ))}
                 </ul>
-                <div className="mt-6"><CtaButton light href={ctaHref}>{ctaLabel("Ask us how we build")}</CtaButton></div>
+                <div className="mt-6"><CtaButton light action={act("how", howCta, cta.primary ? leadForm : "question", { usePageHref: true })}>{howCta}</CtaButton></div>
               </aside>
             )}
           </div>
@@ -674,7 +713,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <p className="font-display text-lg font-bold">Need an exact figure?</p>
               <p className="mt-2 text-[15px] sm:text-base lg:text-[17px] leading-[1.75] text-[#1F2937]">A 30-minute call with an engineer, then a written scope, one fixed price and a release date.</p>
               <div className="mt-5 flex flex-col gap-2">
-                <CtaButton>Get my fixed-price quote</CtaButton>
+                <CtaButton action={act("pricing", "Get my fixed-price quote", "estimate")}>Get my fixed-price quote</CtaButton>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border border-[#E3E8F2] px-5 py-2.5 text-center text-base font-semibold text-[#128C4A] hover:bg-[#E7F8EF] hover:border-[#25D366]/60 transition-colors"><WhatsAppIcon className="h-5 w-5 text-[#25D366]" />Chat on WhatsApp</a>
               </div>
             </div>
@@ -710,7 +749,13 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <p className="mt-5 text-[10px] font-semibold uppercase tracking-wider text-[#002C70]">Best for</p>
               <p className="mt-1 text-base font-semibold">{m.bestFor}</p>
               <div className="mt-5">
-                {m.featured ? <CtaButton>Get my fixed-price quote</CtaButton> : <Link href="/schedule-call" className="inline-flex items-center gap-1 text-base font-semibold text-[#002C70]">Talk to us <ArrowRight className="h-5 w-5" /></Link>}
+                {m.featured ? (
+                  <CtaButton action={act(`models.${slugOf(m.title)}`, "Get my fixed-price quote", "estimate", { interest: `${s.nav}: ${m.title}` })}>Get my fixed-price quote</CtaButton>
+                ) : (
+                  <LeadTrigger form={leadForm} values={leadValues} cta={`labs.models.${slugOf(m.title)}`} interest={`${s.nav}: ${m.title}`} className="inline-flex items-center gap-1 text-base font-semibold text-[#002C70]">
+                    Talk to us <ArrowRight className="h-5 w-5" aria-hidden="true" />
+                  </LeadTrigger>
+                )}
               </div>
             </div>
           ))}
@@ -727,8 +772,8 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               <FaqDoodle palette={themeFor(fam)} />
               <div className="mt-2 space-y-3">
                 <p className="font-display text-lg font-bold">Question not on the list?</p>
-                <p className="text-[15px] sm:text-base lg:text-[17px] leading-[1.75] text-white/60">Bring it to a 30-minute call and get a straight answer.</p>
-                <CtaButton light>Ask your question</CtaButton>
+                <p className="text-[15px] sm:text-base lg:text-[17px] leading-[1.75] text-white/60">Send it over and an engineer replies within one working day with a straight answer.</p>
+                <CtaButton light action={act("faq", "Ask your question", "question")}>Ask your question</CtaButton>
               </div>
             </aside>
           </div>
@@ -749,7 +794,7 @@ export default function LabsPageTemplate({ page, shared, family, showStats = fal
               </ul>
             )}
             <div className="flex flex-wrap items-center gap-3">
-              <CtaButton href={ctaHref}>{ctaLabel("Book a 30-minute call")}</CtaButton>
+              <CtaButton action={act("final", finalCta, leadForm, { usePageHref: true })}>{finalCta}</CtaButton>
               {cta.secondary && <SecondaryCta {...cta.secondary} />}
             </div>
           </div>

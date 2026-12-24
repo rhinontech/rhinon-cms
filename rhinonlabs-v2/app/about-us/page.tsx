@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -369,13 +370,13 @@ export default function AboutPage() {
             Book a 30-minute discovery call to scope your MVP, AI agent, or internal tool.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule cta="about.final"
               className="group inline-flex items-center gap-2 rounded-full bg-white hover:bg-[#F2F5FC] px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-colors"
             >
               Book a Free Discovery Call
               <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-0.5" />
-            </Link>
+            </LeadTrigger>
             <Link
               href="/case-studies"
               className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 hover:bg-white/20 px-6 py-3.5 text-sm font-semibold text-white transition-colors"

@@ -78,7 +78,7 @@ async function processTarget(target: LeadFinderTarget): Promise<void> {
 async function saveLeads(target: LeadFinderTarget, result: FinderResult, added: AddedLead[]): Promise<number> {
   if (!added.length) return 0;
   const existing = await Lead.findAll({ where: { email: { [Op.in]: added.map((a) => a.email) } }, attributes: ["email"] });
-  const known = new Set(existing.map((l) => l.email.toLowerCase()));
+  const known = new Set(existing.map((l) => (l.email ?? "").toLowerCase()));
   const fresh = added.filter((a) => !known.has(a.email));
   if (!fresh.length) return 0;
 

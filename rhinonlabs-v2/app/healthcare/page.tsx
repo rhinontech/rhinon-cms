@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { LeadTrigger } from '@/components/lead/LeadTrigger';
 import { ArrowRight, ArrowUpRight, Check, HeartPulse } from 'lucide-react';
 import { fetchAllPublishedSolutions } from '@/lib/servicePages';
 import { AiReviewDoodle, ConversationDoodle, HeroDoodle, PainDoodles, StepDoodles } from '@/components/doodles/HealthcareDoodles';
@@ -116,12 +117,12 @@ export default async function HealthcareLandingPage() {
               Healthcare software rarely exists in isolation. Your product has to exchange data with other systems, support complex workflows and meet enterprise buyer expectations, without disrupting the people who depend on it. We engineer those connections and product capabilities.
             </p>
             <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-              <Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#002C70] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#001F52]">
+              <LeadTrigger cta="hub.healthcare.hero" interest="HealthTech product" className="inline-flex items-center gap-2 rounded-full bg-[#002C70] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#001F52]">
                 Discuss your HealthTech product <ArrowUpRight size={17} />
-              </Link>
-              <Link href="/schedule-call" className="inline-flex items-center gap-2 rounded-full border border-[#D5DCEB] bg-white px-6 py-3.5 font-semibold text-[#0B0F19] transition hover:border-[#AAB8FF]">
+              </LeadTrigger>
+              <LeadTrigger schedule cta="hub.healthcare.book-call" interest="HealthTech product" className="inline-flex items-center gap-2 rounded-full border border-[#D5DCEB] bg-white px-6 py-3.5 font-semibold text-[#0B0F19] transition hover:border-[#AAB8FF]">
                 Book a call <ArrowRight size={17} />
-              </Link>
+              </LeadTrigger>
             </div>
           </div>
           <HeroDoodle className="mx-auto w-full max-w-md lg:max-w-none" />
@@ -295,7 +296,7 @@ export default async function HealthcareLandingPage() {
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#002C70]">FAQ</p>
             <ScrollRevealText as="h2" text="Questions about healthcare software." className="mt-3 font-display text-3xl font-bold sm:text-5xl" />
             <p className="mt-4 text-[#6B7891]">
-              Something else? <Link className="font-semibold text-[#002C70]" href="/contact-us">Ask an engineer.</Link>
+              Something else? <LeadTrigger form="question" cta="hub.healthcare.faq" interest="Healthcare software" className="font-semibold text-[#002C70]">Ask an engineer.</LeadTrigger>
             </p>
           </div>
           <div className="divide-y divide-[#E3E8F2] border-y border-[#E3E8F2]">
@@ -326,9 +327,9 @@ export default async function HealthcareLandingPage() {
                 <li className="flex items-center gap-2" key={item}><Check size={16} />{item}</li>
               ))}
             </ul>
-            <Link href="/contact-us" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-[#001F52] transition hover:bg-[#EEF1FF]">
+            <LeadTrigger cta="hub.healthcare.contact" interest="HealthTech product" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 font-semibold text-[#001F52] transition hover:bg-[#EEF1FF]">
               Discuss your HealthTech product <ArrowUpRight size={17} />
-            </Link>
+            </LeadTrigger>
           </div>
           <ConversationDoodle className="pointer-events-none absolute bottom-0 right-10 hidden w-64 lg:block xl:w-72" />
         </div>

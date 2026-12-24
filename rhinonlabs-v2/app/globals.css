@@ -380,6 +380,27 @@ section[id],
     top: max(84px, 15vh) !important;
   }
 
+  /* Tab list: all eight solution tabs must fit beside the card on a 13" laptop window. */
+  .showcase-tab {
+    padding-top: 9px !important;
+    padding-bottom: 9px !important;
+  }
+
+  .showcase-tab-label {
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+  }
+
+  .showcase-tab-note {
+    padding-top: 4px !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+  }
+
+  .showcase-tab-prompt {
+    padding-bottom: 6px !important;
+  }
+
   .showcase-card {
     padding: 10px !important;
     gap: 6px !important;
@@ -436,6 +457,15 @@ section[id],
   .labs-showcase-card .showcase-card-actions button {
     padding-top: 8px !important;
     padding-bottom: 8px !important;
+  }
+}
+
+/* Taller laptop windows (a 13" MacBook Air shows ~1470x845): at its natural height the
+   card image pushed the card's buttons below the fold, and while the section is pinned
+   scrolling changes the tab instead of revealing them. Give the image what is left. */
+@media (min-height: 801px) and (min-width: 1024px) {
+  .showcase-card-image {
+    max-height: max(220px, calc(100vh - 570px));
   }
 }
 

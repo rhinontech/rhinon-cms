@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { TrendingUp, Clock, Percent, ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { trackToolComplete } from "@/lib/analytics-events";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 
 function fmt(n: number) {
   if (n >= 10000000) return `₹${(n / 10000000).toFixed(1)}Cr`;
@@ -203,12 +204,14 @@ export default function CrmRoiCalculator() {
                     Built-in CRM, outreach automation, AI lead research, and live pipeline tracking — designed and built for your workflow.
                   </p>
                   <div className="mt-6 flex flex-wrap items-center gap-3">
-                    <Link
-                      href="/schedule-call"
+                    <LeadTrigger
+                      schedule
+                      cta="tools.crm-roi.result"
+                      interest={`Custom CRM: ${teamSize} reps, ${fmt(parseInt(dealValue) || 0)} deals, ${winRate}% win rate, about ${fmt(result.revenueUplift)} a year in extra revenue`}
                       className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-black font-bold text-sm hover:bg-white/90 transition-all"
                     >
                       Book a free call <ArrowRight className="w-6 h-6" />
-                    </Link>
+                    </LeadTrigger>
                     <Link
                       href="/services/mvp-development"
                       className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-gray-300 text-[#0B0F19] font-medium text-sm hover:border-white/40 hover:text-[#0B0F19] transition-all"

@@ -348,7 +348,7 @@ export function LeadsPage() {
   const startEdit = () => {
     if (!selected) return;
     setForm({
-      name: selected.name, company: selected.company, email: selected.email,
+      name: selected.name, company: selected.company, email: selected.email || "",
       title: selected.title || "", phone: selected.phone || "", linkedinUrl: selected.linkedinUrl || "", instagramUrl: selected.instagramUrl || "", notes: selected.notes || "",
     });
     setPanelMode("edit");
@@ -526,7 +526,7 @@ export function LeadsPage() {
 
                   <span className="flex min-w-0 flex-col leading-tight">
                     <span className="truncate font-medium text-foreground">{lead.name}</span>
-                    <span className="truncate text-2xs text-muted-foreground">{lead.email}</span>
+                    <span className="truncate text-2xs text-muted-foreground">{lead.email || lead.phone}</span>
                   </span>
 
                   {!compact && (
@@ -818,7 +818,8 @@ export function LeadsPage() {
                     <FormField label="Company" value={form.company} onChange={(v) => setForm({ ...form, company: v })} required />
                     <FormField label="Job title" value={form.title} onChange={(v) => setForm({ ...form, title: v })} />
                   </div>
-                  <FormField label="Email" type="email" value={form.email} onChange={(v) => setForm({ ...form, email: v })} required />
+                  {/* Editing a website lead that left only a phone number must not force an email. */}
+                  <FormField label="Email" type="email" value={form.email} onChange={(v) => setForm({ ...form, email: v })} required={panelMode === "create" || !form.phone.trim()} />
                   <FormField label="Phone" value={form.phone} onChange={(v) => setForm({ ...form, phone: v })} />
                   <FormField label="LinkedIn URL" value={form.linkedinUrl} onChange={(v) => setForm({ ...form, linkedinUrl: v })} />
                   <FormField label="Instagram (@name or URL)" value={form.instagramUrl} onChange={(v) => setForm({ ...form, instagramUrl: v })} />

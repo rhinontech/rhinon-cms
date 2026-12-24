@@ -8,12 +8,11 @@ import { ArrowRight, Search, Sparkles, ChevronLeft, ChevronRight } from "lucide-
 import { type Blog } from "@/lib/api";
 import { motion, Variants } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import dynamic from "next/dynamic";
 import { getDynamicCategories } from "@/lib/blog-categories";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 import { EyebrowPill } from "@/components/ui/eyebrow-pill";
+import { useLeadCapture } from "@/components/lead/LeadCaptureProvider";
 
-const SchedulerModal = dynamic(() => import("@/components/CTA/SchedulerModal"));
 
 interface SearchableBlogsProps {
   initialBlogs: Blog[];
@@ -43,7 +42,7 @@ const PAGE_SIZE = 9;
 export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
-  const [isSchedulerOpen, setIsSchedulerOpen] = useState(false);
+  const { openScheduler } = useLeadCapture();
 
   // Dynamically extract categories from all blogs
   const categories = getDynamicCategories(initialBlogs);
@@ -134,7 +133,7 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
           </motion.p>
           <motion.div variants={fadeUpVariant} className="flex flex-col items-center">
             <Button
-              onClick={() => setIsSchedulerOpen(true)}
+              onClick={() => openScheduler({ cta: "blogs.index.book-call", ctaLabel: "Book a Free Discovery Call" })}
               size="lg"
               className="rounded-2xl max-sm:py-5 px-8 bg-[#002C70] hover:bg-[#001F52] text-white max-sm:text-sm font-medium mb-8"
             >
@@ -373,7 +372,6 @@ export default function SearchableBlogs({ initialBlogs }: SearchableBlogsProps) 
           zIndex: 1,
         }}
       />
-      <SchedulerModal isOpen={isSchedulerOpen} onClose={() => setIsSchedulerOpen(false)} />
     </div>
   );
 }

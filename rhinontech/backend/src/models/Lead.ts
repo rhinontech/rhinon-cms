@@ -19,7 +19,8 @@ interface LeadAttributes {
   name: string;
   company: string;
   title?: string | null;
-  email: string;
+  /** Null for a phone-only enquiry from a website lead form; every other source has one. */
+  email: string | null;
   linkedinUrl?: string | null;
   instagramUrl?: string | null;
   // Enrichment fields (e.g. populated from an Apollo CSV import)
@@ -65,7 +66,7 @@ interface LeadAttributes {
 interface LeadCreationAttributes
   extends Optional<
     LeadAttributes,
-    "siteId" | "id" | "title" | "linkedinUrl" | "instagramUrl" | "campaignId" | "aiDraft" | "source" | "notes" | "addedAt"
+    "siteId" | "id" | "title" | "email" | "linkedinUrl" | "instagramUrl" | "campaignId" | "aiDraft" | "source" | "notes" | "addedAt"
     | "phone" | "seniority" | "department" | "industry" | "employeeCount" | "location"
     | "website" | "companyLinkedinUrl" | "emailStatus" | "emailConfidence" | "keywords" | "apolloContactId"
     | "technologies" | "annualRevenue" | "raw" | "enrichment" | "draftSubject" | "draftApproved"
@@ -79,7 +80,7 @@ export class Lead extends Model<LeadAttributes, LeadCreationAttributes> implemen
   declare name: string;
   declare company: string;
   declare title: string | null;
-  declare email: string;
+  declare email: string | null;
   declare linkedinUrl: string | null;
   declare instagramUrl: string | null;
   declare phone: string | null;
@@ -124,7 +125,8 @@ Lead.init(
     name: { type: DataTypes.STRING, allowNull: false },
     company: { type: DataTypes.STRING, allowNull: false },
     title: { type: DataTypes.STRING, allowNull: true },
-    email: { type: DataTypes.STRING, allowNull: false },
+    // Nullable: website lead forms ask for a name and phone, with email optional.
+    email: { type: DataTypes.STRING, allowNull: true },
     linkedinUrl: { type: DataTypes.STRING, allowNull: true },
     instagramUrl: { type: DataTypes.STRING, allowNull: true },
     phone: { type: DataTypes.STRING, allowNull: true },

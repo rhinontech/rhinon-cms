@@ -174,14 +174,22 @@ router.post("/:id/enroll", authorize("outreach:write"), async (req: AuthRequest,
     return;
   }
 
-  await Lead.update(
+  // A campaign is email, so leads captured with only a phone number stay out of it.
+  const [enrolled] = await Lead.update(
     { campaignId: campaign.id, status: "Enrolled", aiDraft: null, emailOpened: false, openedAt: null },
-    { where: { id: { [Op.in]: leadIds } } }
+    { where: { id: { [Op.in]: leadIds }, email: { [Op.ne]: null } } }
   );
+  const skipped = leadIds.length - enrolled;
 
   await syncCampaignCounts(campaign);
 
-  res.json({ message: `${leadIds.length} leads enrolled` });
+  res.json({
+    message: skipped > 0
+      ? `${enrolled} leads enrolled; ${skipped} skipped because they have no email address`
+      : `${enrolled} leads enrolled`,
+    enrolled,
+    skipped,
+  });
 });
 
 // DELETE /campaigns/:id/leads/:leadId - remove a single lead from this campaign
@@ -624,7 +632,7 @@ export async function runEmailSend(
       skippedCount++;
       log("warn", `Skipped ${lead.email} — ${outcome.reason || "not eligible"}`);
     } else {
-      failures.push({ email: lead.email, reason: outcome.reason || "unknown error" });
+      failures.push({ email: lead.email ?? "", reason: outcome.reason || "unknown error" });
       console.error(`Send error for lead ${lead.id} (${lead.email}):`, outcome.reason);
       log(
         "error",

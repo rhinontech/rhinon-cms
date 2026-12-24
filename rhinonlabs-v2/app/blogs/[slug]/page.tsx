@@ -14,6 +14,7 @@ import { BlogFaq } from "@/components/Common/Blog/BlogFaq";
 import { BlogSideRail } from "@/components/Common/Blog/BlogSideRail";
 import { extractToc, extractTocFromMarkdown } from "@/components/Common/Blog/blocks";
 import StickyCallButton from "@/components/Common/CTA/StickyCallButton";
+import { LeadLinkCatcher } from "@/components/lead/LeadLinkCatcher";
 import { getServiceByBlogSlug } from "@/lib/services";
 
 import { SCHEMA_IDS } from "@/lib/site";
@@ -475,14 +476,16 @@ export default async function BlogDetailsPage({ params }: PageProps) {
             {/* Mobile TOC */}
             <TableOfContents items={toc} variant="mobile" />
 
-            {/* Body */}
-            {blocks ? (
-              <BlockRenderer blocks={blocks} />
-            ) : (
-              <div className="prose prose-invert max-w-none">
-                <MarkdownRenderer content={blog.content} />
-              </div>
-            )}
+            {/* Body. Booking and contact links written into the article open the scheduler or a form in place. */}
+            <LeadLinkCatcher cta="blog.article.link">
+              {blocks ? (
+                <BlockRenderer blocks={blocks} />
+              ) : (
+                <div className="prose prose-invert max-w-none">
+                  <MarkdownRenderer content={blog.content} />
+                </div>
+              )}
+            </LeadLinkCatcher>
 
             {/* Dynamic Contextual Companion Playbook (Audit H-02 & H-05) */}
             {contextualContent.companionArticle && (

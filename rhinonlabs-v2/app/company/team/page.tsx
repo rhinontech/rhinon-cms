@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LeadTrigger } from "@/components/lead/LeadTrigger";
 import { ArrowRight, Clock, ShieldCheck, Sparkles } from "lucide-react";
 import { keywordMetadata } from "@/components/KeywordPage";
 import { COMPANY } from "@/lib/site";
@@ -163,13 +164,13 @@ export default function TeamPage() {
             your MVP, AI agent, or internal tool.
           </p>
           <div className="pt-2">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule cta="team.final"
               className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF1FF]"
             >
               <span>Book a Free Discovery Call</span>
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
-            </Link>
+            </LeadTrigger>
           </div>
         </div>
       </ScrollPanel>

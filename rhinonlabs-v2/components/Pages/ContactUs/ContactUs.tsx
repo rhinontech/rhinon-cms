@@ -21,7 +21,8 @@ import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
-const ContactUs = ({ heading }: { heading?: string } = {}) => {
+/** `source` tells the CRM which page the enquiry came from (/contact-us or /get-a-proposal). */
+const ContactUs = ({ heading, source = "contact_us_page" }: { heading?: string; source?: string } = {}) => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -59,7 +60,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
           whatsapp: formData.whatsapp || undefined,
           company: formData.company || undefined,
           message: formData.message,
-          source: "contact_us_page",
+          source,
           ...utm,
         }),
       });
@@ -69,7 +70,7 @@ const ContactUs = ({ heading }: { heading?: string } = {}) => {
         throw new Error(data.message || "Something went wrong. Please try again.");
       }
 
-      trackGenerateLead({ lead_type: "contact_submitted", source: "contact_us_page" });
+      trackGenerateLead({ lead_type: "contact_submitted", source });
       setSuccess(true);
       setFormData({
         name: "",

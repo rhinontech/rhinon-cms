@@ -2,6 +2,8 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { LeadTrigger } from '@/components/lead/LeadTrigger';
+import type { LeadContext, LeadFormId } from '@/lib/leadForms';
 import {
   Bot,
   Cloud,
@@ -321,11 +323,15 @@ export function NeedARoleCard({
   description,
   ctaLabel,
   ctaHref,
+  lead,
 }: {
   title: string;
   description: string;
   ctaLabel: string;
+  /** Where the button goes without JavaScript, or on a cmd/ctrl-click. */
   ctaHref: string;
+  /** What a plain click opens instead: a lead form, or the scheduler. */
+  lead: Omit<LeadContext, 'ctaLabel'> & { form?: LeadFormId; schedule?: boolean };
 }) {
   return (
     <aside className="flex h-full flex-col justify-between rounded-2xl border border-dashed border-[#002C70]/40 bg-[#EEF3FF]/60 p-6 transition-all hover:border-[#002C70]">
@@ -343,12 +349,13 @@ export function NeedARoleCard({
         <p className="mt-2 text-sm leading-relaxed text-[#1F2937]">{description}</p>
       </div>
 
-      <Link
+      <LeadTrigger
         href={ctaHref}
+        {...lead}
         className="mt-6 inline-flex w-fit items-center rounded-full bg-[#002C70] px-5 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#001F52]"
       >
         {ctaLabel} →
-      </Link>
+      </LeadTrigger>
     </aside>
   );
 }

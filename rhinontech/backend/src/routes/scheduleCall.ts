@@ -3,7 +3,14 @@ import { fallbackFromAddress, getCompanyProfile } from "../services/companyProfi
 import { resolvePublicSite } from "../services/publicTenant";
 import { publicCalendar } from "../services/meetingCalendar";
 import { sendMeetingInvite } from "../services/meetingInvite";
-import { findOrMergeLead, str } from "../services/leadCapture";
+import {
+  describeLeadFormContext,
+  findOrMergeLead,
+  hasLeadFormContext,
+  leadFormContextRows,
+  parseLeadFormContext,
+  str,
+} from "../services/leadCapture";
 import { logMeetingOnLeads } from "../services/crmActivity";
 import { enrollRealtimeLead } from "../services/workflowEngine";
 import { notifyNewLead } from "./public";
@@ -119,6 +126,10 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
     const utmTerm = str(b.utmTerm, 200);
     const utmContent = str(b.utmContent, 200);
     const referrer = str(b.referrer, 500);
+    // Which button opened the scheduler, on which page, about what. The source stays
+    // "Scheduler" so existing filters keep working; this rides along in the notes and raw.
+    const context = parseLeadFormContext(b);
+    const withContext = hasLeadFormContext(context);
 
     let company = str(b.company, 200);
     if (!company && website) {
@@ -148,9 +159,14 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
       idealStartDate && `Ideal start date: ${idealStartDate}`,
       teamSize && `Team size: ${teamSize}`,
       message && `Message: ${message}`,
+      withContext && describeLeadFormContext(context, { origin: false }),
     ]
       .filter(Boolean)
       .join(" · ");
+    // `summary` goes into the visitor's calendar invite. The CRM copy also names the button and
+    // page the booking came from (interest and details are already in `summary`).
+    const origin = withContext ? describeLeadFormContext({ ...context, interest: null, details: null }) : "";
+    const crmSummary = [summary, origin].filter(Boolean).join(" · ");
 
     const raw = {
       buildTarget: buildTarget || institutionType,
@@ -168,6 +184,7 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
       utmTerm,
       utmContent,
       referrer,
+      ...(withContext ? context : {}),
       submittedAt: new Date().toISOString(),
     };
 
@@ -182,7 +199,7 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
       website,
       industry: institutionType,
       source: SOURCE,
-      summary,
+      summary: crmSummary,
       raw,
     });
 
@@ -209,7 +226,7 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
         summary: `Discovery call booked: ${name}`,
         startTime: slot.startTime,
         endTime: slot.endTime,
-        description: summary || "Booked via rhinonlabs.com/schedule-call",
+        description: crmSummary || "Booked via rhinonlabs.com/schedule-call",
         meetingLink: event.meetLink,
         eventId: (event as any).id || null,
       });
@@ -246,6 +263,7 @@ router.post("/schedule-call", async (req: Request, res: Response) => {
           ["Budget Range", budgetRange || annualLeadVolume],
           ["Ideal Start Date", idealStartDate],
           ["Team Size", teamSize],
+          ...leadFormContextRows(context),
         ],
       }
     );

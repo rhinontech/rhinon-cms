@@ -73,6 +73,8 @@ export async function enrollStaticListLeads(workflowId: string) {
     let enrolledCount = 0;
 
     for (const lead of targetLeads) {
+      // Every workflow step is an email; a phone-only website lead has nowhere to send it.
+      if (!lead.email) continue;
       // Check if lead is already enrolled (if allowReEnrollment is false, prevent re-enrolling completed/active leads)
       const existing = await WorkflowEnrollment.findOne({
         where: {

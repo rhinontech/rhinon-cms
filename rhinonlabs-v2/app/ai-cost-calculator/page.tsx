@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { LeadTrigger } from '@/components/lead/LeadTrigger';
 import { ArrowRight, Calculator, Cpu, ShieldCheck } from 'lucide-react';
 import AiCostCalculator from '@/components/AiCostCalculator';
 import { EyebrowPill } from '@/components/ui/eyebrow-pill';
@@ -88,12 +89,15 @@ export default function AiCostCalculatorPage() {
             >
               Launch Calculator
             </a>
-            <Link
+            <LeadTrigger
+              form="estimate"
               href="/get-a-proposal"
+              cta="tools.ai-cost.hero"
+              interest="AI build cost"
               className="rounded-full border border-[#E3E8F2] bg-[#F5F7FC] px-6 py-3 text-sm font-semibold text-[#0B0F19] transition-colors hover:border-[#002C70]/40 hover:bg-[#EEF3FF]"
             >
               Get a Scoped Estimate →
-            </Link>
+            </LeadTrigger>
           </div>
 
           <div className="mt-8 grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
@@ -168,13 +172,13 @@ export default function AiCostCalculatorPage() {
             your exact workflow.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-            <Link
-              href="/schedule-call"
+            <LeadTrigger
+              schedule cta="tools.ai-cost.final" interest="AI architecture and cost review"
               className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-[#002C70] transition-all hover:-translate-y-0.5 hover:shadow-lg"
             >
               <span>Schedule 30-Min Call</span>
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
-            </Link>
+            </LeadTrigger>
           </div>
         </div>
       </ScrollPanel>

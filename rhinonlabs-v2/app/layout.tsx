@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { GoogleAnalytics } from "@/components/Common/Analytics/GoogleAnalytics";
+import { PageviewTracker } from "@/components/Common/Analytics/PageviewTracker";
 import { SiteShell } from "@/components/SiteShell";
 import { getNavMenus } from "@/lib/navMenus";
 import "./globals.css";
@@ -41,6 +44,11 @@ export default async function RootLayout({
       </head>
       <body className="bg-white text-[#0B0F19] font-body antialiased selection:bg-[#002C70] selection:text-white" suppressHydrationWarning>
         <SiteShell menus={menus}>{children}</SiteShell>
+        <GoogleAnalytics />
+        {/* useSearchParams needs a Suspense boundary on statically rendered pages. */}
+        <Suspense fallback={null}>
+          <PageviewTracker />
+        </Suspense>
       </body>
     </html>
   );

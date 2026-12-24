@@ -2,6 +2,7 @@
 
 import { ArrowRight, Check, Terminal } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
+import Link from 'next/link';
 import { useState } from 'react';
 import {
   CASE_STUDIES,
@@ -22,6 +23,7 @@ import {
   useScrollTabs,
 } from './motion/ScrollTabs';
 import { ResilientImage } from './ResilientImage';
+import { useLeadCapture } from './lead/LeadCaptureProvider';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 /** Pinned scroll spent on each Labs product before the next one takes over. */
@@ -29,16 +31,15 @@ const LAB_STEP_PX = 480;
 const pad2 = (n: number) => String(n).padStart(2, '0');
 
 interface LabsAndIndustriesProps {
-  onNavigateContact: (presetTopic?: string, presetRequest?: string) => void;
   onSelectCase: (cs: CaseStudy) => void;
   onSelectTestimonial: (item: TestimonialItem) => void;
 }
 
 export function LabsAndIndustries({
-  onNavigateContact,
   onSelectCase,
   onSelectTestimonial,
 }: LabsAndIndustriesProps) {
+  const { openLead } = useLeadCapture();
   const labTabs = useScrollTabs(LABS_PRODUCTS.length);
   const [activeIndustryId, setActiveIndustryId] = useState('construction');
   const [showAllVoices, setShowAllVoices] = useState(false);
@@ -221,26 +222,39 @@ export function LabsAndIndustries({
                     </div>
 
                     <div className="showcase-card-actions flex flex-wrap items-center gap-3">
+                      {/* A live product links to its case study; a concept has no page yet, so it takes early-access sign-ups. */}
+                      {activeLab.caseStudyHref ? (
+                        <Link
+                          href={activeLab.caseStudyHref}
+                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                        >
+                          <span>Explore {activeLab.title}</span>
+                          <ArrowRight className="w-5 h-5" aria-hidden="true" />
+                        </Link>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            openLead('early-access', {
+                              cta: `home.labs.${activeLab.id}.early-access`,
+                              ctaLabel: 'Get early access',
+                              interest: activeLab.title,
+                            })
+                          }
+                          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
+                        >
+                          <span>Get early access</span>
+                          <ArrowRight className="w-5 h-5" aria-hidden="true" />
+                        </button>
+                      )}
                       <button
                         type="button"
                         onClick={() =>
-                          onNavigateContact(
-                            'AI or AI agents',
-                            `Interested in exploring ${activeLab.title} for our organization.`
-                          )
-                        }
-                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-[#0B0F19] hover:bg-gray-100 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
-                      >
-                        <span>Explore {activeLab.title}</span>
-                        <ArrowRight className="w-5 h-5" aria-hidden="true" />
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          onNavigateContact(
-                            'AI or AI agents',
-                            `Requesting a live demo of ${activeLab.title}.`
-                          )
+                          openLead('demo', {
+                            cta: `home.labs.${activeLab.id}.demo`,
+                            ctaLabel: 'Book a demo',
+                            interest: activeLab.title,
+                          })
                         }
                         className="px-5 py-2.5 rounded-full border border-white/15 text-white hover:bg-white/10 font-semibold text-sm transition-colors cursor-pointer whitespace-nowrap"
                       >
@@ -281,18 +295,12 @@ export function LabsAndIndustries({
                 security, scale, and compliance cannot slip.
               </p>
             </div>
-            <button
-              type="button"
-              onClick={() =>
-                onNavigateContact(
-                  'New product or MVP',
-                  'Inquiry across regulated industry product engineering.'
-                )
-              }
+            <Link
+              href="/industries"
               className="self-start md:self-auto text-sm font-semibold text-[#0B0F19] hover:text-[#002C70] cursor-pointer whitespace-nowrap"
             >
               All industries →
-            </button>
+            </Link>
           </div>
 
           <div role="tablist" aria-label="Industries" className="flex flex-wrap gap-2">
@@ -353,10 +361,11 @@ export function LabsAndIndustries({
                     <button
                       type="button"
                       onClick={() =>
-                        onNavigateContact(
-                          'New product or MVP',
-                          `Exploring a ${activeIndustry.title} build.`
-                        )
+                        openLead('project', {
+                          cta: `home.industries.${activeIndustry.id}`,
+                          ctaLabel: `Explore ${activeIndustry.title}`,
+                          interest: activeIndustry.title,
+                        })
                       }
                       className="px-6 py-3 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-white text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
                     >

@@ -3,8 +3,12 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { DrawIn } from '@/components/doodles/DrawIn';
 import { CurlyArrow, DotGrid, INK, ScribbleUnderline, Sparkle, Squiggle } from '@/components/doodles/HubDoodles';
 import { HUB_ACCENT, HUB_FACTS, HUB_HERO_IMAGE, type HubId } from './hubVisuals';
+import { LeadLink } from '@/components/lead/LeadLink';
+import type { LeadFormId } from '@/lib/leadForms';
 
 type Cta = { label: string; href: string };
+/** The main button: a booking or contact href opens the scheduler or `form`, tagged `cta`. */
+type PrimaryCta = Cta & { cta: string; form?: LeadFormId; interest?: string };
 
 /**
  * Shared hero for the three hubs: copy on the left, the hub's illustration on a tilted
@@ -24,7 +28,7 @@ export function HubHero({
   eyebrow: string;
   heading: string;
   intro: string;
-  primary: Cta;
+  primary: PrimaryCta;
   secondary?: Cta;
   note?: string;
 }) {
@@ -56,13 +60,16 @@ export function HubHero({
           </h1>
           <p className="mt-7 max-w-xl text-lg leading-8 text-[#4A5670]">{intro}</p>
           <div className="mt-9 flex flex-wrap items-center gap-3">
-            <Link
+            <LeadLink
               href={primary.href}
+              cta={primary.cta}
+              form={primary.form}
+              interest={primary.interest}
               className="group inline-flex items-center gap-2 rounded-full bg-[#002C70] px-6 py-3.5 font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#001F52]"
             >
               {primary.label}
               <ArrowUpRight size={17} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </Link>
+            </LeadLink>
             {secondary && (
               <Link
                 href={secondary.href}

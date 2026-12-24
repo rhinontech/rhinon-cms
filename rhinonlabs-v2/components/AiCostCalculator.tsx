@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
+import { useLeadCapture } from "@/components/lead/LeadCaptureProvider";
 
 const fields = [
   { name: "requestsPerMonth", label: "Requests per month", placeholder: "e.g. 50000", step: "1" },
@@ -12,18 +13,38 @@ const fields = [
 ] as const;
 
 const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+const count = new Intl.NumberFormat("en-US");
+
+type Inputs = Record<(typeof fields)[number]["name"], number>;
 
 const inputClass =
   "w-full border border-[#DCE3F2] rounded-full px-5 py-3.5 text-sm text-[#0B0F19] placeholder:text-[#6B7891] focus:outline-none focus:border-[#002C70] transition-colors bg-[#F2F5FC]";
 
 export default function AiCostCalculator() {
   const [estimate, setEstimate] = useState<number | null>(null);
+  const [inputs, setInputs] = useState<Inputs | null>(null);
   const [error, setError] = useState("");
+  const { openLead } = useLeadCapture();
+
+  // The estimate form opens with the visitor's numbers already in its scope box.
+  function askForEstimate() {
+    if (estimate === null || !inputs) return;
+    const monthly = currency.format(estimate);
+    openLead("estimate", {
+      cta: "tools.ai-cost.result",
+      ctaLabel: "Get a scoped estimate for this",
+      interest: `AI build with about ${monthly} a month in model usage`,
+      message:
+        `From the AI cost calculator: ${count.format(inputs.requestsPerMonth)} requests a month, ` +
+        `${count.format(inputs.inputTokens)} input and ${count.format(inputs.outputTokens)} output tokens per request, ` +
+        `at $${inputs.inputPricePerMillion} / $${inputs.outputPricePerMillion} per million tokens: about ${monthly} a month.`,
+    });
+  }
 
   function calculate(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
-    const values = Object.fromEntries(fields.map(({ name }) => [name, Number(form.get(name))]));
+    const values = Object.fromEntries(fields.map(({ name }) => [name, Number(form.get(name))])) as Inputs;
     if (Object.values(values).some((value) => !Number.isFinite(value) || value < 0)) {
       setEstimate(null);
       setError("Enter zero or a positive number in every field.");
@@ -32,6 +53,7 @@ export default function AiCostCalculator() {
     const inputCost = (values.requestsPerMonth * values.inputTokens * values.inputPricePerMillion) / 1_000_000;
     const outputCost = (values.requestsPerMonth * values.outputTokens * values.outputPricePerMillion) / 1_000_000;
     setError("");
+    setInputs(values);
     setEstimate(inputCost + outputCost);
   }
 
@@ -104,6 +126,20 @@ export default function AiCostCalculator() {
               {currency.format(estimate)}
               <span className="ml-1.5 text-base font-medium text-[#4A5670]">/ month</span>
             </p>
+          </div>
+        )}
+
+        {estimate !== null && !error && (
+          <div className="flex flex-col items-center gap-2 text-center">
+            <p className="text-sm text-[#4A5670]">Model usage is one part of the cost. Get the build priced too.</p>
+            <button
+              type="button"
+              onClick={askForEstimate}
+              className="inline-flex items-center gap-2 rounded-full border border-[#002C70] px-6 py-3 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#002C70] hover:text-white"
+            >
+              Get a scoped estimate for this
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </button>
           </div>
         )}
       </form>

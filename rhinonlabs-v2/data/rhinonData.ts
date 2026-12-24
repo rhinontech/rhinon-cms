@@ -522,6 +522,8 @@ export interface LabProduct {
   image: string;
   agentExample: string;
   capabilities: string[];
+  /** Live products only: where "Explore" goes. Concepts have no page and take early-access sign-ups. */
+  caseStudyHref?: string;
 }
 
 export const LABS_PRODUCTS: LabProduct[] = [
@@ -542,6 +544,7 @@ export const LABS_PRODUCTS: LabProduct[] = [
     image: 'https://rhinontech-assets.s3.ap-south-1.amazonaws.com/content/c4e6b20e-146e-444c-8e1f-22fe35adbb7d.png',
     agentExample: 'Health passport: vaccines, vet visits and reminders for every pet',
     capabilities: ['Pet-first social feed', 'Digital health passport', 'Local pet community'],
+    caseStudyHref: '/case-studies/furrcircle-the-all-in-one-app-for-pet-parents',
   },
   {
     id: 'rhinonos',
