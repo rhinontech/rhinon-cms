@@ -263,30 +263,6 @@
       }
     ]
   },
-  "/resources/calculators": {
-    "title": "App Development Cost Calculator",
-    "heading": "AI Development Cost Calculator",
-    "intro": "A CRM development cost calculator is useful once you know which records, integrations and reporting flows need to be in the first release.",
-    "details": "When estimating ecommerce app development cost, account for inventory sync, payment handling, refunds and the systems your team already uses.",
-    "sections": [
-      "Automation Savings Calculator",
-      "SaaS Development Cost Calculator"
-    ],
-    "cards": [
-      {
-        "title": "Website Development Cost Calculator",
-        "text": "A site estimate depends on the content model, page types and publishing workflow."
-      },
-      {
-        "title": "How Much Does Software Development Cost",
-        "text": "Start with one user workflow and inventory its data sources, integrations and access rules."
-      },
-      {
-        "title": "App Maintenance Cost Calculator",
-        "text": "Forecast maintenance separately from build costs and name who will own releases and support."
-      }
-    ]
-  },
   "/resources": {
     "title": "Software Development Resources",
     "heading": "Startup Software Resources",
@@ -332,30 +308,6 @@
       {
         "title": "Software Project Enquiry",
         "text": "Include the first task you want automated and the systems that hold the source records."
-      }
-    ]
-  },
-  "/about-us": {
-    "title": "About Rhinon Labs",
-    "heading": "Software Development Partner for Startups",
-    "intro": "Rhinon Labs is a software and AI automation partner for startups and growing businesses.",
-    "details": "As your product engineering partner, we can help with discovery, a first release and the engineering needed to support it.",
-    "sections": [
-      "Custom Software Development Partner",
-      "AI Automation Team"
-    ],
-    "cards": [
-      {
-        "title": "How We Work with Startups",
-        "text": "Define a first milestone you can review with users and adjust from feedback."
-      },
-      {
-        "title": "Our Software Development Approach",
-        "text": "Review the work on staging and make ownership and acceptance criteria clear from discovery."
-      },
-      {
-        "title": "Why Choose Rhinon Labs",
-        "text": "Work with an India-based engineering team on web, mobile and AI products."
       }
     ]
   },
@@ -572,6 +524,30 @@
       {
         "title": "Software Engineering Careers",
         "text": "Tell us what system you worked on, what you owned and what you learned from operating it."
+      }
+    ]
+  },
+  "/about-us": {
+    "title": "About Rhinon Labs",
+    "heading": "Software Development Partner for Startups",
+    "intro": "Rhinon Labs is a software and AI automation partner for startups and growing businesses.",
+    "details": "As your product engineering partner, we can help with discovery, a first release and the engineering needed to support it.",
+    "sections": [
+      "Custom Software Development Partner",
+      "AI Automation Team"
+    ],
+    "cards": [
+      {
+        "title": "How We Work with Startups",
+        "text": "Define a first milestone you can review with users and adjust from feedback."
+      },
+      {
+        "title": "Our Software Development Approach",
+        "text": "Review the work on staging and make ownership and acceptance criteria clear from discovery."
+      },
+      {
+        "title": "Why Choose Rhinon Labs",
+        "text": "Work with an India-based engineering team on web, mobile and AI products."
       }
     ]
   }

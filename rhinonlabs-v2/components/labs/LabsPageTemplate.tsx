@@ -49,7 +49,7 @@ export const CRUMB: Record<LabsFamily, { label: string; href: string }> = {
   "ai-platforms": { label: "AI Platforms", href: "/ai-platforms" },
   "hire-developers": { label: "Hire Developers", href: "/hire-developers" },
   technologies: { label: "Technologies", href: "/technologies" },
-  regional: { label: "Rhinon Labs", href: "/about" },
+  regional: { label: "Rhinon Labs", href: "/about-us" },
 };
 
 const BG_KEY: Record<LabsFamily, string> = {
