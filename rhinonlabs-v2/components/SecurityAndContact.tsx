@@ -105,7 +105,7 @@ export function SecurityAndContact({ onOpenSecurityModal }: SecurityAndContactPr
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
               <div className="space-y-1">
                 <span className="font-label text-xs uppercase tracking-[0.14em] text-[#002C70]">
-                  Awards and recognition
+                  Our commitments
                 </span>
                 <h3 className="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0B0F19]">
                   The promises we put in writing

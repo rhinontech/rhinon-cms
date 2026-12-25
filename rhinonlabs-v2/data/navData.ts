@@ -182,9 +182,8 @@ export const MEGA_MENUS: MegaMenuConfig[] = [
     ],
     promo: {
       title: 'Built for regulated industries',
-      description: 'Engineering that passes compliance review from day one.',
+      description: 'Compliance scope agreed in writing for each project.',
       bullets: [
-        'HIPAA and GDPR ready delivery',
         'IP protection in every contract',
         'Security documentation on request',
       ],
