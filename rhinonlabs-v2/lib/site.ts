@@ -10,7 +10,8 @@ export const COMPANY = {
   cin: "U62090OD2025PTC050800",
   foundingDate: "2024-06",
   url: SITE_URL,
-  logo: `${SITE_URL}/Logo_Rhinon_Labs_Light.png`,
+  /** The blue logo: search engines show it on white, where the light one would disappear. */
+  logo: `${SITE_URL}/images/photos/rhinon-labs-blue-logo.webp`,
   tagline: "AI automation agency for startups and SMBs.",
   /** One-sentence description used for meta, JSON-LD and the llms.txt summary */
   description:
@@ -28,7 +29,8 @@ export const COMPANY = {
     name: "Prabhat Patra",
     jobTitle: "Founder & Product Builder",
     linkedin: "https://www.linkedin.com/in/rhinon/",
-    image: `${SITE_URL}/founder.jfif`,
+    /** Same file as founder.jfif, which the host serves as a download rather than an image. */
+    image: `${SITE_URL}/images/photos/founder.jpg`,
   },
   // Same number the site shows in the hero, contact page and floating button
   phone: "+91 8249 291 789",

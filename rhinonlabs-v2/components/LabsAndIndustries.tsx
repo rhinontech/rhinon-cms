@@ -48,15 +48,6 @@ export function LabsAndIndustries({
   const activeIndustry = INDUSTRIES.find((i) => i.id === activeIndustryId) ?? INDUSTRIES[0];
   const visibleVoices = showAllVoices ? TESTIMONIALS : TESTIMONIALS.slice(0, 3);
 
-  const handleOpenIndustryCase = () => {
-    const found = CASE_STUDIES.find((c) => c.name === activeIndustry.linkedCaseName);
-    if (found) {
-      onSelectCase(found);
-    } else {
-      document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <>
       {/* Rhinon Labs products — narrow card → full-bleed; inside, scroll steps through the products
@@ -358,26 +349,20 @@ export function LabsAndIndustries({
                     {activeIndustry.cs}
                   </p>
                   <div className="flex flex-wrap items-center gap-4 pt-2">
-                    <button
-                      type="button"
-                      onClick={() =>
-                        openLead('project', {
-                          cta: `home.industries.${activeIndustry.id}`,
-                          ctaLabel: `Explore ${activeIndustry.title}`,
-                          interest: activeIndustry.title,
-                        })
-                      }
-                      className="px-6 py-3 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-white text-sm font-semibold transition-colors cursor-pointer whitespace-nowrap"
+                    <Link
+                      href={activeIndustry.href}
+                      className="px-6 py-3 rounded-full bg-[#0B0F19] hover:bg-[#1A2238] text-white text-sm font-semibold transition-colors whitespace-nowrap"
                     >
                       Explore {activeIndustry.title}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={handleOpenIndustryCase}
-                      className="text-sm font-semibold text-[#0B0F19] hover:text-[#002C70] cursor-pointer"
-                    >
-                      Read the {activeIndustry.linkedCaseName ?? activeIndustry.title} case study →
-                    </button>
+                    </Link>
+                    {activeIndustry.linkedCase && (
+                      <Link
+                        href={activeIndustry.linkedCase.href}
+                        className="text-sm font-semibold text-[#0B0F19] hover:text-[#002C70]"
+                      >
+                        Read the {activeIndustry.linkedCase.name} case study →
+                      </Link>
+                    )}
                   </div>
                 </div>
 

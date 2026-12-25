@@ -6,12 +6,12 @@
   "nav": "Construction Software Development",
   "menuGroup": "COMMERCE & OPERATIONS",
   "seo": {
-    "metaTitle": "Construction Surveying Software and Field Apps | Rhinon Labs",
-    "metaDesc": "Custom construction software for contractors and ConTech teams: offline field apps, site reports, snag lists, survey data imports and client portals you own."
+    "metaTitle": "Construction Software Development | Rhinon Labs",
+    "metaDesc": "Custom construction software for contractors and ConTech teams: offline field apps, daily reports, punch lists, survey data imports and client portals you own."
   },
   "hero": {
     "title": "Construction Software Development for Contractors and ConTech Teams",
-    "intro": "We build construction software that works where the job does: on a phone in a basement with one bar of signal. That means field apps, daily site diaries, snag lists, survey data imports and client portals. We connect them to the systems your office already runs. You own the code, the repositories and the cloud account.",
+    "intro": "We build construction software that works where the job does: on a phone in a basement with one bar of signal. That means field apps, daily reports, punch lists (snag lists), survey data imports and client portals. We connect them to the systems your office already runs. You own the code, the repositories and the cloud account.",
     "ctaLabel": "Plan My Construction App",
     "ndaNote": "NDA signed before we look at anything.",
     "pillars": [
@@ -59,13 +59,13 @@
     "title": "Construction Project Management Software Built Around Your Site Process",
     "paragraphs": [
       "Most construction project management software is built for the general case: a schedule, a document register, an RFI log. Your firm runs on details the general case misses. Who signs off a pour, how a variation gets priced, what the client sees and when. We start by mapping those steps with your site managers and QS team, then build only the screens and records that carry them. Construction workflow automation follows from that map, not the other way round.",
-      "Survey data is a common gap. Setting-out points, as-built levels and progress measurements arrive as CSV or LandXML files from the instrument or the surveyor, and someone retypes them into a spreadsheet. We build importers that validate those files, tie each point to a drawing and a work package, and flag readings outside tolerance. The same records feed construction dashboard development: progress against programme, open snags by trade and valued work for the monthly application.",
+      "Survey data is a common gap. Setting-out points, as-built levels and progress measurements arrive as CSV or LandXML files from the instrument or the surveyor, and someone retypes them into a spreadsheet. We build importers that validate those files, tie each point to a drawing and a work package, and flag readings outside tolerance. The same records feed construction dashboard development: progress against programme, open punch list items by trade and valued work for the monthly application.",
       "Everything is built to be handed over. You get the repositories, the AWS account, the database schema and a runbook. If you later hire an in-house team, they start from working code with tests, not a black box they have to reverse engineer.",
-      "On a construction site the office plan and the real site drift apart within a day. Foremen log progress on paper, snag photos sit in a WhatsApp group, and the project manager learns about a delay when an invoice arrives. Our construction software development builds the layer between them: offline-first field apps that save daily reports, photos and snag items without signal, then sync to a back office with RFIs, subcontractor tracking and a cost-to-date view for the project manager."
+      "On a construction site the office plan and the real site drift apart within a day. Foremen log progress on paper, snag photos sit in a WhatsApp group, and the project manager learns about a delay when an invoice arrives. Our construction software development builds the layer between them: offline-first field apps that save daily reports, photos and punch list items without signal, then sync to a back office with RFIs, subcontractor tracking and a cost-to-date view for the project manager."
     ],
     "callout": {
       "title": "Site data still on paper?",
-      "text": "Book a call and we will go through your daily report, snag and RFI steps and sketch an offline-first app around them.",
+      "text": "Book a call and we will go through your daily report, punch list and RFI steps and sketch an offline-first app around them.",
       "cta": "Sketch my site app"
     }
   },
@@ -102,8 +102,8 @@
         "text": "React Native or Flutter apps for daily diaries, permits to work, inspections and toolbox talks. Forms work offline, photos are compressed and geotagged, and sync conflicts follow a clear rule instead of silently overwriting each other."
       },
       {
-        "title": "Snag List Software With Drawing Pins",
-        "text": "Pin each defect on the PDF drawing, assign it to a trade and attach before and after photos. Subcontractors get a link to their own list, so they do not need a full licence to close out their items."
+        "title": "Punch List Software With Drawing Pins",
+        "text": "Your punch list, or snag list, on the drawing itself. Pin each defect on the PDF, assign it to a trade and attach before and after photos. Subcontractors get a link to their own list, so they do not need a full licence to close out their items."
       },
       {
         "title": "Construction Client Portal",
@@ -326,7 +326,7 @@
       [
         "Your forms",
         "Vendor's templates you work around",
-        "Your daily report, snag and inspection forms as built"
+        "Your daily report, punch list and inspection forms as built"
       ],
       [
         "Integrations",
@@ -354,7 +354,7 @@
     },
     {
       "title": "Fixed-price field and office app",
-      "text": "Offline field app, project dashboard, RFIs and snag tracking at a fixed scope.",
+      "text": "Offline field app, project dashboard, RFIs and punch list tracking at a fixed scope.",
       "bestFor": "Firms with a clear reporting problem",
       "featured": true
     },

@@ -340,6 +340,28 @@ export const getServiceByBlogSlug = (blogSlug: string): Service | undefined => {
   return services.find((s) => s.relatedBlogs.includes(blogSlug));
 };
 
+/**
+ * Posts whose best match is a page outside the six services above. The post's "Looking for
+ * production delivery?" line links here; the banner under it still shows the mapped service.
+ */
+const CLOSEST_PAGE_BY_BLOG: Record<string, { href: string; label: string }> = {
+  "how-to-choose-custom-software-development-company-india": { href: "/services/custom-software-development", label: "custom software development services" },
+  "custom-internal-dashboard-development-india": { href: "/services/custom-software-development", label: "custom software development services" },
+  "ai-agent-development-company-guide": { href: "/ai-consulting-services", label: "AI consulting services" },
+  "ai-agents-for-business-use-cases": { href: "/services/ai-integration", label: "AI integration services" },
+  "ai-agent-security-for-businesses-india-2027": { href: "/services/ai-integration", label: "AI integration services" },
+  "chatbot-vs-ai-agent-real-difference": { href: "/ai-chatbot-development", label: "AI chatbot development services" },
+  "mvp-development-cost-india-2027-guide": { href: "/solutions/saas-app-development", label: "SaaS development services" },
+  "how-long-does-it-take-to-build-an-mvp-india-guide": { href: "/solutions/saas-app-development", label: "SaaS development services" },
+};
+
+/** The page a post's inline service line links to: its closest page, or else its mapped service. */
+export const getServiceLinkForBlog = (blogSlug: string): { href: string; label: string } | undefined => {
+  if (CLOSEST_PAGE_BY_BLOG[blogSlug]) return CLOSEST_PAGE_BY_BLOG[blogSlug];
+  const service = getServiceByBlogSlug(blogSlug);
+  return service && { href: `/services/${service.slug}`, label: `${service.name.toLowerCase()} services` };
+};
+
 /** 16:9 banner for a service (Gemini-generated, in public/assets/services). Also its social share image. */
 export const serviceBanner = (slug: string) => `/assets/services/${slug}.jpg`;
 

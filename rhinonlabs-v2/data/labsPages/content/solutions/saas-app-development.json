@@ -6,11 +6,11 @@
   "nav": "SaaS App Development",
   "menuGroup": "PRODUCT TYPES",
   "seo": {
-    "metaTitle": "SaaS Development for B2B Founders | Rhinon Labs",
+    "metaTitle": "SaaS Development Company | Rhinon Labs",
     "metaDesc": "SaaS development for founders and software companies: tenant isolation, subscription billing, onboarding and admin tooling, built on a stack you own outright."
   },
   "hero": {
-    "title": "SaaS Application Engineering: Tenants, Billing and Onboarding Done Right",
+    "title": "SaaS Development: Tenants, Billing and Onboarding Done Right",
     "intro": "A SaaS app has to serve many customers from one codebase without leaking data between them. It has to charge them correctly. It has to let them start without a sales call. We design those foundations first. Then we build the features your buyers pay for.",
     "ctaLabel": "Plan My SaaS Product",
     "ndaNote": "NDA signed before we look at anything.",

@@ -1,6 +1,7 @@
 'use client';
 
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowUpRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import Link from 'next/link';
 import { useRef } from 'react';
 import { SHOWCASE_ITEMS } from '@/data/rhinonData';
 import { ResilientImage } from './ResilientImage';
@@ -53,7 +54,7 @@ export function BuiltWorkShowcase() {
           const isConcept = item.tag.startsWith('CONCEPT');
           const accent = CARD_ACCENTS[item.id] ?? item.accentColor;
           return (
-            <article data-product-card key={item.id} style={{ borderColor: `${accent}55`, boxShadow: `0 18px 48px -30px ${accent}45` }} className="group flex w-[min(86vw,360px)] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] border-2 bg-gradient-to-br from-white to-[#EEF2FF] transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_56px_-24px_rgba(11,15,25,0.32)] sm:w-[min(47vw,390px)] xl:w-[380px]">
+            <article data-product-card key={item.id} style={{ borderColor: `${accent}55`, boxShadow: `0 18px 48px -30px ${accent}45` }} className="group relative flex w-[min(86vw,360px)] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] border-2 bg-gradient-to-br from-white to-[#EEF2FF] transition duration-300 hover:-translate-y-1 hover:shadow-[0_28px_56px_-24px_rgba(11,15,25,0.32)] sm:w-[min(47vw,390px)] xl:w-[380px]">
               <div style={{ borderColor: `${accent}35` }} className="relative h-48 shrink-0 border-b-2 bg-white/70 p-3">
                 <ResilientImage src={item.image} alt={`${item.title} product preview`} className="h-full w-full rounded-2xl object-cover" fallbackTitle={item.title} fallbackSubtitle={item.desc} loading="lazy" />
                 <span style={{ color: accent, borderColor: `${accent}55` }} className="absolute left-5 top-5 rounded-full border bg-white/95 px-3.5 py-1.5 text-xs font-bold shadow-md transition-transform duration-300 group-hover:scale-105">
@@ -63,7 +64,18 @@ export function BuiltWorkShowcase() {
               <div style={{ background: `linear-gradient(180deg, ${accent}0C 0%, rgba(255,255,255,.96) 48%)` }} className="flex flex-1 flex-col p-5 sm:p-6">
                 <div style={{ borderColor: `${accent}35`, borderLeftColor: accent }} className="border-b border-l-4 pb-4 pl-3">
                   <p style={{ color: accent }} className="font-label text-[10px] font-bold uppercase tracking-[0.12em]">{item.tag}</p>
-                  <h3 style={{ color: accent }} className="mt-2 font-display text-2xl font-extrabold tracking-[-0.035em] transition-colors">{item.title}</h3>
+                  <h3 style={{ color: accent }} className="mt-2 font-display text-2xl font-extrabold tracking-[-0.035em] transition-colors">
+                    {item.caseStudyHref ? (
+                      // The ::after covers the card, so a click anywhere on it opens the case study.
+                      <Link href={item.caseStudyHref} className="inline-flex items-center gap-1.5 after:absolute after:inset-0 after:rounded-[1.6rem] focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-inset focus-visible:after:ring-[#002C70]">
+                        {item.title}
+                        <span className="sr-only"> case study</span>
+                        <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
+                      </Link>
+                    ) : (
+                      item.title
+                    )}
+                  </h3>
                 </div>
                 <p style={{ borderColor: `${accent}30`, backgroundColor: `${accent}0A` }} className="mt-4 min-h-[4.5rem] rounded-xl border px-3.5 py-3 text-sm leading-relaxed text-[#1F2937] shadow-sm">{item.desc}</p>
                 <div className="mt-auto pt-4">

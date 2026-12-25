@@ -58,6 +58,11 @@ const nextConfig: NextConfig = {
         destination: "/blogs/mobile-app-development-cost-india-2027",
         permanent: true,
       },
+      {
+        source: "/blogs/a-founder-s-guide-to-automating-onboarding-invoicing-and-client-reporting",
+        destination: "/blogs/automating-onboarding",
+        permanent: true,
+      },
     ];
   },
   // Security headers for browser protection, clickjacking defense, and MIME-sniffing prevention

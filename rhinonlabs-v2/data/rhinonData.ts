@@ -60,11 +60,14 @@ export interface ShowcaseItem {
   accentColor: string;
   image: string;
   highlights: string[];
+  /** Set for live products only; concepts have no page yet. */
+  caseStudyHref?: string;
 }
 
 export const SHOWCASE_ITEMS: ShowcaseItem[] = [
   {
     id: 'apexis',
+    caseStudyHref: '/case-studies/apexispro',
     pillLabel: 'Apexis Pro',
     tag: 'CONSTRUCTION SAAS',
     title: 'Apexis Pro',
@@ -79,6 +82,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
   },
   {
     id: 'furrcircle',
+    caseStudyHref: '/case-studies/furrcircle-the-all-in-one-app-for-pet-parents',
     pillLabel: 'FurrCircle',
     tag: 'OUR OWN PRODUCT',
     title: 'FurrCircle',
@@ -93,6 +97,7 @@ export const SHOWCASE_ITEMS: ShowcaseItem[] = [
   },
   {
     id: 'srfitout',
+    caseStudyHref: '/case-studies/srfitout',
     pillLabel: 'SR Fitout',
     tag: 'FIT-OUT STUDIO',
     title: 'SR Fitout',
@@ -165,6 +170,7 @@ export const VALUE_STRIP = [
 
 export interface BentoServiceCard {
   id: string;
+  href: string;
   iconName: 'bot' | 'smartphone' | 'globe' | 'rocket';
   title: string;
   desc: string;
@@ -178,6 +184,7 @@ export interface BentoServiceCard {
 export const BENTO_SERVICES: BentoServiceCard[] = [
   {
     id: 'ai-agents',
+    href: '/services/ai-agents',
     iconName: 'bot',
     title: 'Custom AI, RAG & Agents',
     desc: 'Production LLM apps, enterprise RAG, and autonomous workflow agents running inside your CRM, ERP, and documents—with human approval on every write.',
@@ -189,6 +196,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
   },
   {
     id: 'mobile-apps',
+    href: '/services/mobile-app-development',
     iconName: 'smartphone',
     title: 'Mobile App Engineering',
     desc: 'Native iOS, Android, and Flutter applications built from the first screen to store release, including Bluetooth device sync where you need it.',
@@ -200,6 +208,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
   },
   {
     id: 'web-platforms',
+    href: '/solutions/saas-app-development',
     iconName: 'globe',
     title: 'Web Apps & SaaS Platforms',
     desc: 'Customer portals, multi-tenant B2B SaaS platforms, and mission-critical internal operations built to grow with your customers.',
@@ -211,6 +220,7 @@ export const BENTO_SERVICES: BentoServiceCard[] = [
   },
   {
     id: 'mvp-pods',
+    href: '/services/mvp-development',
     iconName: 'rocket',
     title: 'Fixed-Price MVPs & Senior Pods',
     desc: 'A 2 or 4-week discovery workshop, a working MVP in 4 to 10 weeks, or dedicated developers from $23 per hour, all under NDA.',
@@ -250,6 +260,7 @@ export const WHY_PILLARS = [
 ];
 
 export interface ServiceItem {
+  href: string;
   iconName: 'brain' | 'bot' | 'smartphone' | 'globe' | 'rocket' | 'userPlus';
   iconColor: string;
   title: string;
@@ -261,6 +272,7 @@ export const SERVICES: ServiceItem[] = [
   {
     iconName: 'brain',
     iconColor: 'text-[#5B7BFF]',
+    href: '/artificial-intelligence-development',
     title: 'AI development',
     desc: 'LLM apps, enterprise RAG, computer vision and custom ML pipelines trained on your data and deployed inside your private cloud.',
     formOption: 'AI or AI agents',
@@ -268,6 +280,7 @@ export const SERVICES: ServiceItem[] = [
   {
     iconName: 'bot',
     iconColor: 'text-[#002C70]',
+    href: '/services/ai-agents',
     title: 'AI agents and automation',
     desc: 'Autonomous agents that read, decide and act inside your CRM, ERP and documents, with a human approving every production write.',
     formOption: 'AI or AI agents',
@@ -275,6 +288,7 @@ export const SERVICES: ServiceItem[] = [
   {
     iconName: 'smartphone',
     iconColor: 'text-[#5B7BFF]',
+    href: '/services/mobile-app-development',
     title: 'Mobile app development',
     desc: 'iOS, Android and Flutter applications built for speed, offline use, analytics and a clean store launch.',
     formOption: 'Mobile app',
@@ -282,6 +296,7 @@ export const SERVICES: ServiceItem[] = [
   {
     iconName: 'globe',
     iconColor: 'text-[#002C70]',
+    href: '/services/web-application-development',
     title: 'Web apps and platforms',
     desc: 'Customer portals, B2B SaaS architectures and real-time operational consoles built to grow cleanly from beta to a busy product.',
     formOption: 'Web app or platform',
@@ -289,6 +304,7 @@ export const SERVICES: ServiceItem[] = [
   {
     iconName: 'rocket',
     iconColor: 'text-[#5B7BFF]',
+    href: '/services/mvp-development',
     title: 'MVP development',
     desc: 'A 2 or 4-week discovery workshop, then a production-ready MVP in 4 to 10 weeks. The workshop fee is credited to the build.',
     formOption: 'New product or MVP',
@@ -296,10 +312,20 @@ export const SERVICES: ServiceItem[] = [
   {
     iconName: 'userPlus',
     iconColor: 'text-[#002C70]',
+    href: '/hire-developers',
     title: 'Hire dedicated developers',
     desc: 'Dedicated developers from $23 per hour, with US and UK hours overlap, no minimum term and a free replacement guarantee.',
     formOption: 'Extend my team with developers',
   },
+];
+
+/** Services without a card of their own above, linked in the row under the grid. */
+export const MORE_SERVICES = [
+  { href: '/services/custom-software-development', label: 'Custom software development' },
+  { href: '/ai-consulting-services', label: 'AI consulting services' },
+  { href: '/services/ai-integration', label: 'AI integration services' },
+  { href: '/ai-chatbot-development', label: 'AI chatbot development' },
+  { href: '/services/workflow-automation', label: 'Workflow automation services' },
 ];
 
 export interface AutomationSolutionItem {
@@ -623,6 +649,7 @@ export const LABS_PRODUCTS: LabProduct[] = [
 
 export interface IndustryItem {
   id: string;
+  href: string;
   label: string;
   title: string;
   desc: string;
@@ -631,12 +658,14 @@ export interface IndustryItem {
   l1: string;
   m2: string;
   l2: string;
-  linkedCaseName?: string;
+  /** Only for industries with a published case study. */
+  linkedCase?: { name: string; href: string };
 }
 
 export const INDUSTRIES: IndustryItem[] = [
   {
     id: 'construction',
+    href: '/industries/construction-software-development',
     label: 'Construction',
     title: 'Construction and fit-out',
     desc: 'Field apps, drawing and snag tracking, RFIs and client portals for builders, fit-out studios and architects.',
@@ -645,10 +674,11 @@ export const INDUSTRIES: IndustryItem[] = [
     l1: 'Apexis Pro, web and mobile',
     m2: 'Site + portal',
     l2: 'SR Fitout intake and admin',
-    linkedCaseName: 'Apexis Pro',
+    linkedCase: { name: 'Apexis Pro', href: '/case-studies/apexispro' },
   },
   {
     id: 'healthcare',
+    href: '/healthcare',
     label: 'HealthTech SaaS',
     title: 'HealthTech SaaS',
     desc: 'Software for HealthTech vendors: EHR integrations, patient apps and clinical AI built on FHIR R4 and HL7 v2, with the compliance scope agreed in writing for each project.',
@@ -660,6 +690,7 @@ export const INDUSTRIES: IndustryItem[] = [
   },
   {
     id: 'saas',
+    href: '/solutions/saas-app-development',
     label: 'B2B SaaS',
     title: 'B2B SaaS',
     desc: 'Multi-tenant products, admin panels, billing and the AI features your customers now ask for.',
@@ -671,6 +702,7 @@ export const INDUSTRIES: IndustryItem[] = [
   },
   {
     id: 'consumer',
+    href: '/industries/social-media-app-development',
     label: 'Consumer apps',
     title: 'Consumer apps',
     desc: 'Social, community and health-tracking apps on web, iOS and Android.',
@@ -679,7 +711,7 @@ export const INDUSTRIES: IndustryItem[] = [
     l1: 'platforms: web, iOS, Android',
     m2: 'In-house',
     l2: 'built and run by us',
-    linkedCaseName: 'FurrCircle',
+    linkedCase: { name: 'FurrCircle', href: '/case-studies/furrcircle-the-all-in-one-app-for-pet-parents' },
   },
 ];
 

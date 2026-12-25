@@ -24,10 +24,12 @@ import {
   Zap,
 } from 'lucide-react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'motion/react';
+import Link from 'next/link';
 import { ReactNode, useRef } from 'react';
 import {
   AUTOMATION_SOLUTIONS,
   BENTO_SERVICES,
+  MORE_SERVICES,
   SERVICES,
   WHY_PILLARS,
 } from '../data/rhinonData';
@@ -43,6 +45,7 @@ import { ResilientImage } from './ResilientImage';
 import { useLeadCapture } from './lead/LeadCaptureProvider';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
+const MotionLink = motion.create(Link);
 /** Pinned scroll spent on each AI solution before the next one takes over. */
 const SOLUTION_STEP_PX = 420;
 const pad2 = (n: number) => String(n).padStart(2, '0');
@@ -58,8 +61,6 @@ function ParallaxMedia({ children }: { children: ReactNode }) {
     </div>
   );
 }
-
-const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function BentoIcon({ name }: { name: 'bot' | 'smartphone' | 'globe' | 'rocket' }) {
   switch (name) {
@@ -156,16 +157,13 @@ export function ServicesAndSolutions() {
 
         <div className="grid md:grid-cols-2 gap-6">
           {BENTO_SERVICES.map((card, idx) => (
-            <motion.button
+            <MotionLink
               key={card.id}
-              type="button"
+              href={card.href}
               initial={{ opacity: 0, y: 48 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.7, delay: (idx % 2) * 0.12, ease: EASE_OUT }}
-              onClick={() =>
-                openLead('project', { cta: `home.services.${card.id}`, ctaLabel: card.ctaLabel, interest: card.title })
-              }
               className="text-left brand-card-glow rounded-3xl p-8 sm:p-10 border border-gray-200/80 hover:border-[#002C70]/50 hover:shadow-[0_30px_60px_-30px_rgba(28,43,255,0.35)] flex flex-col justify-between transition-[border-color,box-shadow,translate] duration-300 hover:-translate-y-1 cursor-pointer group"
             >
               <div>
@@ -228,27 +226,20 @@ export function ServicesAndSolutions() {
                   </span>
                 </div>
               </div>
-            </motion.button>
+            </MotionLink>
           ))}
         </div>
 
         {/* All 6 Engineering Services Quick Grid */}
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 hairline-grid rounded-3xl overflow-hidden border border-gray-200/80">
           {SERVICES.map((service, idx) => (
-            <motion.button
+            <MotionLink
               key={service.title}
-              type="button"
+              href={service.href}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.55, delay: (idx % 3) * 0.08, ease: EASE_OUT }}
-              onClick={() =>
-                openLead('project', {
-                  cta: `home.services-list.${slug(service.title)}`,
-                  ctaLabel: service.title,
-                  interest: service.title,
-                })
-              }
               className="relative text-left p-7 bg-white hover:bg-[#F7F9FE] transition-colors flex flex-col justify-between gap-3 cursor-pointer group overflow-hidden"
             >
               <span
@@ -269,7 +260,20 @@ export function ServicesAndSolutions() {
               </div>
               <h3 className="relative font-display text-lg font-bold text-[#0B0F19]">{service.title}</h3>
               <p className="relative text-base text-[#1F2937] leading-relaxed">{service.desc}</p>
-            </motion.button>
+            </MotionLink>
+          ))}
+        </div>
+
+        <div className="mt-6 flex flex-wrap items-center gap-2.5">
+          <span className="mr-1 text-sm font-semibold text-[#4A5670]">More services</span>
+          {MORE_SERVICES.map((service) => (
+            <Link
+              key={service.href}
+              href={service.href}
+              className="inline-flex rounded-full border border-[#C8D2FF] bg-white px-4 py-2 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EDF1FF]"
+            >
+              {service.label}
+            </Link>
           ))}
         </div>
       </section>

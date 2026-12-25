@@ -15,7 +15,7 @@ import { BlogSideRail } from "@/components/Common/Blog/BlogSideRail";
 import { extractToc, extractTocFromMarkdown } from "@/components/Common/Blog/blocks";
 import StickyCallButton from "@/components/Common/CTA/StickyCallButton";
 import { LeadLinkCatcher } from "@/components/lead/LeadLinkCatcher";
-import { getServiceByBlogSlug } from "@/lib/services";
+import { getServiceByBlogSlug, getServiceLinkForBlog } from "@/lib/services";
 
 import { SCHEMA_IDS } from "@/lib/site";
 export const revalidate = 300;
@@ -238,6 +238,7 @@ export default async function BlogDetailsPage({ params }: PageProps) {
 
   // Contextual matching service derived from lib/services.ts (Single Source of Truth)
   const matchingService = getServiceByBlogSlug(blog.slug);
+  const serviceLink = getServiceLinkForBlog(blog.slug);
 
   // Dynamic contextual content (companion article, service link, relevant free tools)
   const contextualContent = getRelatedContextualContent(blog, relatedArticles, matchingService);
@@ -515,14 +516,14 @@ export default async function BlogDetailsPage({ params }: PageProps) {
             )}
 
             {/* Dynamic Service Anchor Link */}
-            {contextualContent.service && (
+            {serviceLink && (
               <div className="my-8 rounded-xl border border-gray-200 bg-white p-4 text-sm text-[#0B0F19]">
                 <span className="font-semibold text-[#0B0F19]">Looking for production delivery?</span> Explore our tailored{" "}
                 <Link
-                  href={`/services/${contextualContent.service.slug}`}
+                  href={serviceLink.href}
                   className="font-medium text-[#0B0F19] underline hover:text-[#0B0F19] transition-colors"
                 >
-                  {contextualContent.service.name.toLowerCase()} services →
+                  {serviceLink.label} →
                 </Link>
               </div>
             )}
