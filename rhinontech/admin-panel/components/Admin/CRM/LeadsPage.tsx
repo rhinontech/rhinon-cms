@@ -34,11 +34,11 @@ import { NativeSelect } from "@/components/ui/native-select";
 import { confirmDialog } from "@/components/ui/dialogs";
 /**
  * Two column sets. With the detail panel open the table has roughly 550px to
- * work with, so all eight columns overflow and clip the right-hand edge. The
- * lower-priority ones (account, outreach state, last touch) drop out instead —
+ * work with, so the full set overflows and clips the right-hand edge. The
+ * lower-priority ones (account, source, outreach state, last touch) drop out instead —
  * they're still on the record, just not worth a scrollbar.
  */
-const COLS_FULL = "26px minmax(200px,2.2fr) minmax(140px,1.2fr) minmax(150px,1.3fr) 118px 150px 104px 84px 32px";
+const COLS_FULL = "26px minmax(200px,2.2fr) minmax(140px,1.2fr) minmax(150px,1.3fr) minmax(120px,1fr) 118px 150px 104px 84px 32px";
 const COLS_COMPACT = "26px minmax(150px,2.4fr) 104px 34px 28px";
 const LIMIT = 50;
 
@@ -495,7 +495,7 @@ export function LeadsPage() {
             )}
           </ul>
 
-          <TableShell minWidth={compact ? undefined : 1040} className="max-md:hidden">
+          <TableShell minWidth={compact ? undefined : 1172} className="max-md:hidden">
             <HeaderRow cols={COLS}>
               <span className="flex justify-center">
                 <input type="checkbox" checked={allSelected} onChange={toggleAll} className="h-3.5 w-3.5 cursor-pointer accent-blue-600" title="Select all" />
@@ -503,6 +503,7 @@ export function LeadsPage() {
               <span>Lead</span>
               {!compact && <span>Account</span>}
               {!compact && <span>Campaign / list</span>}
+              {!compact && <span>Source</span>}
               <span>Stage</span>
               {compact ? <span /> : <span>Owner</span>}
               {!compact && <span>Outreach</span>}
@@ -566,6 +567,12 @@ export function LeadsPage() {
                         </span>
                       ) : null}
                       {!lead.campaign?.name && !lead.lists?.length && <span className="text-muted-foreground/60">—</span>}
+                    </span>
+                  )}
+
+                  {!compact && (
+                    <span className="truncate text-xs text-foreground/70" title={lead.source || undefined}>
+                      {lead.source || <span className="text-muted-foreground/60">—</span>}
                     </span>
                   )}
 
