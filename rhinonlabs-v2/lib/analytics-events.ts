@@ -2,6 +2,7 @@
 // GA4 Conversion & Event Tracking Helpers for Rhinon Labs (Audit H-08)
 
 import { isLiveSite } from "@/lib/liveSite";
+import { journeyParams } from "@/lib/visitJourney";
 
 declare global {
   interface Window {
@@ -13,10 +14,11 @@ declare global {
 }
 
 /**
- * Send an event to GA4 via gtag. On the live site, events fired before gtag is ready wait for it.
+ * Send an event to GA4 via gtag, with the kind of page it happened on and what the visit has read. On the live site, events fired before gtag is ready wait for it.
  */
-export function trackGAEvent(eventName: string, params: Record<string, any> = {}) {
+export function trackGAEvent(eventName: string, extra: Record<string, any> = {}) {
   if (typeof window === "undefined") return;
+  const params = { ...journeyParams(), ...extra };
 
   if (typeof window.gtag === "function") {
     window.gtag("event", eventName, params);

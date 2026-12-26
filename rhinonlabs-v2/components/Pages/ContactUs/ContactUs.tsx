@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { trackGenerateLead, getUtmParams } from "@/lib/analytics-events";
 import { useFormTracking } from "@/lib/useFormTracking";
+import { journeyDetails } from "@/lib/visitJourney";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
@@ -64,6 +65,7 @@ const ContactUs = ({ heading, source = "contact_us_page" }: { heading?: string; 
           company: formData.company || undefined,
           message: formData.message,
           source,
+          details: journeyDetails(),
           ...utm,
         }),
       });

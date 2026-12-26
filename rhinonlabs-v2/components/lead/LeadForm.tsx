@@ -6,6 +6,7 @@ import { useId, useRef, useState, useSyncExternalStore, type FormEvent, type Ref
 import { submitLeadForm } from '@/lib/api';
 import { getUtmParams, trackGenerateLead } from '@/lib/analytics-events';
 import { useFormTracking } from '@/lib/useFormTracking';
+import { journeyDetails } from '@/lib/visitJourney';
 import {
   COUNTRY_CODES,
   LEAD_FORMS,
@@ -133,6 +134,8 @@ export function LeadForm({ form, context, page, nameRef, onPickTime, onDone }: L
       }
     }
 
+    Object.assign(details, journeyDetails());
+
     const utm = getUtmParams();
     try {
       await submitLeadForm({
@@ -147,7 +150,7 @@ export function LeadForm({ form, context, page, nameRef, onPickTime, onDone }: L
         ctaLabel: context.ctaLabel,
         page,
         interest: context.interest,
-        details: Object.keys(details).length > 0 ? details : undefined,
+        details,
         utmSource: utm.utmSource,
         utmMedium: utm.utmMedium,
         utmCampaign: utm.utmCampaign,

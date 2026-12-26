@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { trackGAEvent } from "@/lib/analytics-events";
+import { pageType } from "@/lib/visitJourney";
 
 /** Why a request failed, as a short code. Never the server's message, which could repeat what was typed. */
 function failureType(err: unknown): string {
@@ -17,14 +18,22 @@ function failureType(err: unknown): string {
  * trackGenerateLead.
  */
 export function useFormTracking(form: string, cta?: string) {
-  const state = useRef({ started: false, left: false, last: "", invalid: false });
+  const state = useRef({ started: false, left: false, last: "", invalid: false, page: "" });
 
   useEffect(() => {
     const s = state.current;
     const leave = () => {
       if (!s.started || s.left) return;
       s.left = true;
-      trackGAEvent("lead_form_abandon", { form, cta_id: cta, last_field: s.last, transport_type: "beacon" });
+      trackGAEvent("lead_form_abandon", {
+        form,
+        cta_id: cta,
+        last_field: s.last,
+        // By now the address bar may already show the next page, so name the one the form was on.
+        page_type: pageType(s.page),
+        page_location: window.location.origin + s.page,
+        transport_type: "beacon",
+      });
     };
     window.addEventListener("pagehide", leave);
     return () => {
@@ -41,6 +50,7 @@ export function useFormTracking(form: string, cta?: string) {
         s.last = field;
         if (s.started) return;
         s.started = true;
+        s.page = window.location.pathname;
         trackGAEvent("lead_form_start", { form, cta_id: cta });
       },
       /** A field stopped the form. The browser reports every bad field at once; only the first counts. */
