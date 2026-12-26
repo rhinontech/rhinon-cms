@@ -4,7 +4,6 @@ import { ArrowUpRight, ChevronDown, HelpCircle, MessageSquareMore } from 'lucide
 import { AnimatePresence, motion } from 'motion/react';
 import Link from 'next/link';
 import { useState } from 'react';
-import { trackClickWhatsApp } from '@/lib/analytics-events';
 import { faqs } from './faqs';
 
 const EASE_OUT = [0.16, 1, 0.3, 1] as const;
@@ -59,7 +58,6 @@ export function FAQ({ items = faqs }: { items?: { question: string; answer: stri
               <div className="pt-2">
                 <Link
                   href="https://wa.me/918249291789"
-                  onClick={() => trackClickWhatsApp('faq_section')}
                   target="_blank"
                   rel="nofollow noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#002C70] hover:bg-[#001F52] text-white text-sm font-semibold shadow-sm transition-colors"

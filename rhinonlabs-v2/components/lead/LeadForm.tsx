@@ -5,6 +5,7 @@ import { ArrowUpRight, CheckCircle2, ChevronDown, Loader2 } from 'lucide-react';
 import { useId, useRef, useState, useSyncExternalStore, type FormEvent, type RefObject } from 'react';
 import { submitLeadForm } from '@/lib/api';
 import { getUtmParams, trackGenerateLead } from '@/lib/analytics-events';
+import { useFormTracking } from '@/lib/useFormTracking';
 import {
   COUNTRY_CODES,
   LEAD_FORMS,
@@ -72,7 +73,10 @@ export function LeadForm({ form, context, page, nameRef, onPickTime, onDone }: L
   const formRef = useRef<HTMLFormElement>(null);
   const sentRef = useRef<HTMLDivElement>(null);
 
+  const track = useFormTracking(form, context.cta);
+
   const set = (name: string, value: string) => {
+    track.use(name);
     setValues((prev) => ({ ...prev, [name]: value }));
     if (errors[name]) {
       setErrors((prev) => {
@@ -108,6 +112,7 @@ export function LeadForm({ form, context, page, nameRef, onPickTime, onDone }: L
     setErrors(found);
     if (Object.keys(found).length > 0) {
       const first = Object.keys(found)[0];
+      track.invalid(first);
       formRef.current?.querySelector<HTMLElement>(`[data-field="${first}"]`)?.focus();
       return;
     }
@@ -150,10 +155,12 @@ export function LeadForm({ form, context, page, nameRef, onPickTime, onDone }: L
         utmContent: utm.utmContent,
         referrer: utm.referrer,
       });
-      trackGenerateLead({ lead_type: 'lead_form', source: context.cta, category: form });
+      trackGenerateLead({ lead_type: 'lead_form', form, cta: context.cta });
+      track.sent();
       setStatus('sent');
       requestAnimationFrame(() => sentRef.current?.focus({ preventScroll: true }));
     } catch (err) {
+      track.failed(err);
       setStatus('idle');
       setSubmitError(err instanceof Error ? err.message : "We couldn't send that. Please try again.");
     }

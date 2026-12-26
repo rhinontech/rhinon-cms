@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { trackPageview, trackEmailVisitor, trackKnownVisitor } from "@/lib/analytics";
+import { getUtmParams } from "@/lib/analytics-events";
 import { isLiveSite } from "@/lib/liveSite";
 
 // Fires exactly one pageview per client-side navigation. Reads useSearchParams so UTM tags
@@ -17,6 +18,8 @@ export function PageviewTracker() {
   const lastTrackedPath = useRef<string | null>(null);
 
   useEffect(() => {
+    // Remember how the visit began before a second page drops the campaign tags.
+    getUtmParams();
     // Local dev and Vercel previews also post to the production API; only count the live site.
     if (!isLiveSite()) return;
     if (!pathname || pathname === lastTrackedPath.current) return;

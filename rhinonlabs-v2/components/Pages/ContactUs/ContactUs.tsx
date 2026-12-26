@@ -16,6 +16,7 @@ import {
   Loader2,
 } from "lucide-react";
 import { trackGenerateLead, getUtmParams } from "@/lib/analytics-events";
+import { useFormTracking } from "@/lib/useFormTracking";
 import { ScrollRevealText } from "@/components/motion/ScrollRevealText";
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "https://api.rhinontech.in";
@@ -33,10 +34,12 @@ const ContactUs = ({ heading, source = "contact_us_page" }: { heading?: string; 
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
+  const track = useFormTracking(source);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
+    track.use(e.target.name);
     setFormData((prev) => ({
       ...prev,
       [e.target.name]: e.target.value,
@@ -67,10 +70,11 @@ const ContactUs = ({ heading, source = "contact_us_page" }: { heading?: string; 
 
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
-        throw new Error(data.message || "Something went wrong. Please try again.");
+        throw Object.assign(new Error(data.message || "Something went wrong. Please try again."), { status: res.status });
       }
 
-      trackGenerateLead({ lead_type: "contact_submitted", source });
+      trackGenerateLead({ lead_type: "contact_submitted", form: source });
+      track.sent();
       setSuccess(true);
       setFormData({
         name: "",
@@ -80,6 +84,7 @@ const ContactUs = ({ heading, source = "contact_us_page" }: { heading?: string; 
         message: "",
       });
     } catch (err: unknown) {
+      track.failed(err);
       setError(err instanceof Error ? err.message : "Failed to send message.");
     } finally {
       setLoading(false);
@@ -266,6 +271,7 @@ const ContactUs = ({ heading, source = "contact_us_page" }: { heading?: string; 
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   onSubmit={handleSubmit}
+                  onInvalid={(e) => track.invalid((e.target as HTMLInputElement).name)}
                   className="space-y-5"
                 >
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">

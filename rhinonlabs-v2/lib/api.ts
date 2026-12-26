@@ -210,7 +210,7 @@ export async function createPlatformLead(payload: PlatformLeadPayload): Promise<
 
   if (!res.ok) {
     const errData = await res.json().catch(() => ({}));
-    throw new Error(errData.message || "Failed to submit lead");
+    throw Object.assign(new Error(errData.message || "Failed to submit lead"), { status: res.status });
   }
 }
 
@@ -279,8 +279,9 @@ export async function bookScheduleCall(payload: ScheduleCallPayload): Promise<Sc
 
   if (!res.ok) {
     const errData = await res.json().catch(() => ({}));
-    const err = new Error(errData.message || "Could not book that time") as Error & { code?: string };
+    const err = new Error(errData.message || "Could not book that time") as Error & { code?: string; status?: number };
     err.code = errData.code;
+    err.status = res.status;
     throw err;
   }
   return res.json();
@@ -314,7 +315,7 @@ export async function submitLeadForm(payload: LeadFormPayload): Promise<void> {
   });
   if (!res.ok) {
     const errData = await res.json().catch(() => ({}));
-    throw new Error(errData.message || "We couldn't send that. Please try again.");
+    throw Object.assign(new Error(errData.message || "We couldn't send that. Please try again."), { status: res.status });
   }
 }
 

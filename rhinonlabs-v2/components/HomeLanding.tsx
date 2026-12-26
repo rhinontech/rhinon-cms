@@ -15,6 +15,7 @@ import { ProcessAndCases } from '@/components/ProcessAndCases';
 import { SecurityAndContact } from '@/components/SecurityAndContact';
 import { ServicesAndSolutions } from '@/components/ServicesAndSolutions';
 import { CaseStudy, TestimonialItem } from '@/data/rhinonData';
+import { trackPopupOpen } from '@/lib/analytics-events';
 
 // Lead buttons on this page open the shared lead form or the scheduler themselves (useLeadCapture),
 // each with its own context, so only the page's own pop-ups are managed here.
@@ -33,16 +34,28 @@ export default function HomeLanding({ heading }: { heading: string }) {
           <BuiltWorkShowcase />
 
           <ProcessAndCases
-            onOpenEstimator={() => setEstimatorOpen(true)}
+            onOpenEstimator={() => {
+              trackPopupOpen('estimator');
+              setEstimatorOpen(true);
+            }}
           />
 
           <LabsAndIndustries
-            onSelectCase={(cs) => setSelectedCase(cs)}
-            onSelectTestimonial={(item) => setSelectedTestimonial(item)}
+            onSelectCase={(cs) => {
+              trackPopupOpen('case_study', cs.name);
+              setSelectedCase(cs);
+            }}
+            onSelectTestimonial={(item) => {
+              trackPopupOpen('testimonial');
+              setSelectedTestimonial(item);
+            }}
           />
 
           <SecurityAndContact
-            onOpenSecurityModal={() => setSecurityOpen(true)}
+            onOpenSecurityModal={() => {
+              trackPopupOpen('security');
+              setSecurityOpen(true);
+            }}
           />
 
         <EstimatorModal

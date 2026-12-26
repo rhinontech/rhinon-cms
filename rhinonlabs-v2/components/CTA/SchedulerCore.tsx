@@ -33,6 +33,7 @@ import {
   trackGenerateLead,
   getUtmParams,
 } from "@/lib/analytics-events";
+import { useFormTracking } from "@/lib/useFormTracking";
 import type { LeadContext } from "@/lib/leadForms";
 import type { SchedulerPrefill } from "@/components/lead/LeadForm";
 
@@ -79,6 +80,7 @@ export default function SchedulerCore({
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [meetLink, setMeetLink] = useState<string | null>(null);
   const [booked, setBooked] = useState(true);
+  const track = useFormTracking("scheduler", context?.cta);
 
   const [formData, setFormData] = useState({
     name: prefill?.name ?? "",
@@ -120,6 +122,7 @@ export default function SchedulerCore({
       })
       .catch((err) => {
         if (cancelled) return;
+        track.failed(err);
         setSlots([]);
         setSlotsError(
           err.code === "CALENDAR_UNAVAILABLE"
@@ -134,7 +137,7 @@ export default function SchedulerCore({
     return () => {
       cancelled = true;
     };
-  }, [selectedDate]);
+  }, [selectedDate, track]);
 
   const year = currentDate.getFullYear();
   const month = currentDate.getMonth();
@@ -161,12 +164,14 @@ export default function SchedulerCore({
     today.setHours(0, 0, 0, 0);
 
     if (isBefore(selected, today)) return;
+    track.use("date");
     setSelectedDate(selected);
     setSelectedSlot(null);
   };
 
   const handleTimeSelect = (slot: AvailabilitySlot) => {
     if (!slot.available) return;
+    track.use("time");
     setSelectedSlot(slot);
     setStep(2);
   };
@@ -174,6 +179,7 @@ export default function SchedulerCore({
   const handleInputChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>
   ) => {
+    track.use(e.target.name);
     setFormData({
       ...formData,
       [e.target.name]: e.target.value,
@@ -245,11 +251,13 @@ export default function SchedulerCore({
 
       trackGenerateLead({
         lead_type: "call_booked",
-        source: context?.cta || utms.utmSource || utms.landingPath || "schedule-call",
-        category: formData.buildTarget || "discovery_call",
+        form: "scheduler",
+        cta: context?.cta,
       });
+      track.sent();
     } catch (err: unknown) {
       const eObj = err as { code?: string; message?: string };
+      track.failed(err);
       console.error("Failed to submit scheduled call:", err);
       if (eObj.code === "SLOT_TAKEN") {
         setSelectedSlot(null);
@@ -589,7 +597,11 @@ export default function SchedulerCore({
               exit={{ opacity: 0, x: -16 }}
               className="w-full max-w-lg mx-auto"
             >
-              <form onSubmit={handleFormSubmit} className="space-y-4">
+              <form
+                onSubmit={handleFormSubmit}
+                onInvalid={(e) => track.invalid((e.target as HTMLInputElement).name)}
+                className="space-y-4"
+              >
                 {submitError && (
                   <div className="p-3.5 bg-red-50 border border-red-200 text-red-700 text-xs font-medium rounded-xl">
                     {submitError}
@@ -713,9 +725,10 @@ export default function SchedulerCore({
                     id="buildTarget"
                     required
                     value={formData.buildTarget}
-                    onChange={(val) =>
-                      setFormData((prev) => ({ ...prev, buildTarget: val }))
-                    }
+                    onChange={(val) => {
+                      track.use("buildTarget");
+                      setFormData((prev) => ({ ...prev, buildTarget: val }));
+                    }}
                     placeholder="Select an option"
                     options={[
                       { value: "MVP", label: "MVP" },
@@ -740,9 +753,10 @@ export default function SchedulerCore({
                     <CustomSelect
                       id="budgetRange"
                       value={formData.budgetRange}
-                      onChange={(val) =>
-                        setFormData((prev) => ({ ...prev, budgetRange: val }))
-                      }
+                      onChange={(val) => {
+                        track.use("budgetRange");
+                        setFormData((prev) => ({ ...prev, budgetRange: val }));
+                      }}
                       placeholder="Select range"
                       options={[
                         { value: "Under 10k", label: "Under 10k" },
@@ -764,9 +778,10 @@ export default function SchedulerCore({
                     <CustomSelect
                       id="idealStartDate"
                       value={formData.idealStartDate}
-                      onChange={(val) =>
-                        setFormData((prev) => ({ ...prev, idealStartDate: val }))
-                      }
+                      onChange={(val) => {
+                        track.use("idealStartDate");
+                        setFormData((prev) => ({ ...prev, idealStartDate: val }));
+                      }}
                       placeholder="Select timeframe"
                       options={[
                         {
@@ -795,9 +810,10 @@ export default function SchedulerCore({
                   <CustomSelect
                     id="teamSize"
                     value={formData.teamSize}
-                    onChange={(val) =>
-                      setFormData((prev) => ({ ...prev, teamSize: val }))
-                    }
+                    onChange={(val) => {
+                      track.use("teamSize");
+                      setFormData((prev) => ({ ...prev, teamSize: val }));
+                    }}
                     placeholder="Select option"
                     options={[
                       { value: "Just me (1)", label: "Just me (1)" },

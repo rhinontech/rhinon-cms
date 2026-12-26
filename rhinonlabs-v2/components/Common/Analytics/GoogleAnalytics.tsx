@@ -28,6 +28,8 @@ export function GoogleAnalytics() {
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag("js", new Date());
   window.gtag("config", "${GA_ID}");
+  (window.gaQueue || []).forEach(function (e) { window.gtag("event", e[0], e[1]); });
+  window.gaQueue = [];
 })();`}
     </Script>
   );

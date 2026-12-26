@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { ArrowRight } from "lucide-react";
 import { useLeadCapture } from "@/components/lead/LeadCaptureProvider";
+import { trackCalculatorUse } from "@/lib/analytics-events";
 
 const fields = [
   { name: "requestsPerMonth", label: "Requests per month", placeholder: "e.g. 50000", step: "1" },
@@ -55,6 +56,7 @@ export default function AiCostCalculator() {
     setError("");
     setInputs(values);
     setEstimate(inputCost + outputCost);
+    trackCalculatorUse("ai_cost_calculator");
   }
 
   return (

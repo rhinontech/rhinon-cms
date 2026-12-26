@@ -40,6 +40,7 @@ export function CustomSelect({
       {required && (
         <input
           type="text"
+          name={id}
           value={value}
           onChange={() => {}}
           required

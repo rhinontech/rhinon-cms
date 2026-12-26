@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { CheckCircle2, Download, Loader2, Mail, ArrowRight } from "lucide-react";
 import { createPlatformLead } from "@/lib/api";
 import { trackToolComplete, trackGenerateLead, getUtmParams } from "@/lib/analytics-events";
+import { useFormTracking } from "@/lib/useFormTracking";
 
 const CHECKLIST_ITEMS = [
   { phase: "Before Day 1", items: ["Send offer letter and get it signed", "Set up email and system accounts", "Order equipment and access cards", "Assign an onboarding buddy", "Send welcome package with company handbook"] },
@@ -26,6 +27,7 @@ export default function EmployeeOnboardingChecklist() {
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
   const [error, setError] = useState("");
+  const track = useFormTracking("employee_onboarding_checklist");
 
   function handleGenerate(e: React.FormEvent) {
     e.preventDefault();
@@ -33,7 +35,6 @@ export default function EmployeeOnboardingChecklist() {
     setGenerated(true);
     // Track tool completion (Audit H-08)
     trackToolComplete("employee_onboarding_checklist", {
-      company: companyName,
       hires: hires || "1-5",
     });
   }
@@ -65,10 +66,11 @@ export default function EmployeeOnboardingChecklist() {
       // Track lead generation from tool (Audit H-08)
       trackGenerateLead({
         lead_type: "tool_lead",
-        source: utms.utmSource || "tools/employee-onboarding-checklist",
-        category: "employee_onboarding_checklist",
+        form: "employee_onboarding_checklist",
       });
-    } catch {
+      track.sent();
+    } catch (err) {
+      track.failed(err);
       setError("Something went wrong. Please try again.");
     } finally {
       setSending(false);
@@ -207,7 +209,10 @@ export default function EmployeeOnboardingChecklist() {
                         <input
                           type="email"
                           value={email}
-                          onChange={(e) => setEmail(e.target.value)}
+                          onChange={(e) => {
+                      track.use("email");
+                      setEmail(e.target.value);
+                    }}
                           placeholder="your@email.com"
                           required
                           aria-label="Your email"
