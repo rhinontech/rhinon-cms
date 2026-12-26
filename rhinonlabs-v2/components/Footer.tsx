@@ -104,7 +104,7 @@ export function Footer({ menus = [] }: FooterProps) {
 
             <div className="flex flex-col gap-2">
               <span className="font-display text-sm font-bold text-white mb-1">Company</span>
-              <Link href="/about" className="hover:text-white">
+              <Link href="/about-us" className="hover:text-white">
                 About Rhinon Labs
               </Link>
               <Link href="/company/careers" className="hover:text-white">

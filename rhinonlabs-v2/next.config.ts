@@ -22,6 +22,7 @@ const nextConfig: NextConfig = {
   // Permanent redirects for renamed URLs, so links and Google's index carry over.
   async redirects() {
     return [
+      { source: "/about", destination: "/about-us", permanent: true },
       { source: "/build", destination: "/services/mvp-development", permanent: true },
       {
         source: "/:path*",

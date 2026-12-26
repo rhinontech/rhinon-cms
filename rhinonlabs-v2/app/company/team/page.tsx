@@ -80,7 +80,7 @@ export default function TeamPage() {
 
           <div className="mt-7 flex flex-wrap gap-3">
             <Link
-              href="/about"
+              href="/about-us"
               className="rounded-full border border-[#DDE4FF] bg-[#F5F7FC] px-5 py-2 text-sm font-semibold text-[#002C70] transition-colors hover:bg-[#EEF3FF]"
             >
               About Rhinon Labs
